@@ -23,7 +23,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 
@@ -281,6 +281,41 @@ def article_is_safe(url):
         return False, "Could not verify article page: " + str(exc)[:160]
 
 
+RETENTION_DAYS = 3
+MAX_ARTICLES = 400
+
+
+def merge_recent(new_articles, out_path, days=RETENTION_DAYS, cap=MAX_ARTICLES):
+    """Merge freshly collected articles with recent ones from the last run.
+
+    An older article is kept while its collected_at is within `days` days,
+    so the site covers the last few days instead of only the current feed
+    snapshot. Fresh copies win on URL duplicates. Capped at `cap` articles.
+    """
+    cutoff = datetime.now(timezone.utc) - timedelta(days=days)
+    merged = {}
+    if out_path.exists():
+        try:
+            old = json.loads(out_path.read_text(encoding="utf-8"))
+            for article in old.get("articles", []):
+                try:
+                    collected = datetime.fromisoformat(article.get("collected_at", ""))
+                except (TypeError, ValueError):
+                    continue
+                if collected >= cutoff and article.get("url"):
+                    merged[article["url"]] = article
+        except Exception:
+            pass
+    for article in new_articles:
+        merged[article["url"]] = article
+    result = sorted(
+        merged.values(),
+        key=lambda a: a.get("published_at") or "",
+        reverse=True,
+    )
+    return result[:cap]
+
+
 def main():
     if not SOURCES_FILE.exists():
         raise FileNotFoundError("sources.json not found")
@@ -365,6 +400,9 @@ def main():
                 "source": source_name,
                 "error": str(exc)[:200],
             })
+
+    # Keep recent articles from the previous run (last few days).
+    all_articles = merge_recent(all_articles, OUT)
 
     # Newest first, then a stable pass so priority-country articles lead.
     all_articles.sort(
