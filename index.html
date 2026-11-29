@@ -18,6 +18,12 @@ article{background:linear-gradient(145deg,var(--panel),#0a1726);border:1px solid
 .ad-label{font-size:11px;letter-spacing:.25em;color:#8fa3bf;margin:0 0 6px}
 .ad-text{font-size:14px;color:#dbe4f0;margin:0 0 12px}
 .ad-box img{max-width:100%;height:auto}
+
+.ad-bar{position:fixed;left:0;right:0;bottom:0;z-index:60;background:rgba(9,18,32,.97);border-top:1px solid rgba(255,255,255,.18);padding:8px 44px 8px 10px;text-align:center}
+.ad-bar .pr{position:absolute;top:3px;left:8px;font-size:10px;letter-spacing:.2em;color:#8fa3bf}
+.ad-bar img{max-width:100%;height:auto;vertical-align:middle}
+.ad-close{position:absolute;top:50%;right:8px;transform:translateY(-50%);width:30px;height:30px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:transparent;color:#dbe4f0;font-size:16px;line-height:1;cursor:pointer}
+body{padding-bottom:86px}
 </style>
 </head>
 <body>
@@ -86,12 +92,13 @@ document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',
 load();
 </script>
 
-<div class="ad-box">
-<p class="ad-label">PR</p>
-<p class="ad-text">英語でニュースを読む練習に。オンライン英会話レアジョブ、無料体験レッスン実施中</p>
-<a href="https://px.a8.net/svt/ejp?a8mat=4BGWQF+3UQ1I2+1SVU+5YRHD" rel="nofollow">
-<img border="0" width="300" height="250" alt="" src="https://www22.a8.net/svt/bgt?aid=261129399233&wid=002&eno=01&mid=s00000008409001002000&mc=1"></a>
-<img border="0" width="1" height="1" src="https://www16.a8.net/0.gif?a8mat=4BGWQF+3UQ1I2+1SVU+5YRHD" alt="">
+
+<div class="ad-bar" id="adbar">
+<span class="pr">PR</span>
+<a href="https://px.a8.net/svt/ejp?a8mat=4BGWQF+3UQ1I2+1SVU+6A4FL" rel="nofollow">
+<img border="0" width="468" height="60" alt="" src="https://www27.a8.net/svt/bgt?aid=261129399233&wid=002&eno=01&mid=s00000008409001055000&mc=1"></a>
+<img border="0" width="1" height="1" src="https://www18.a8.net/0.gif?a8mat=4BGWQF+3UQ1I2+1SVU+6A4FL" alt="">
+<button class="ad-close" aria-label="広告を閉じる" onclick="document.getElementById('adbar').style.display='none';document.body.style.paddingBottom='0'">×</button>
 </div>
 </body>
 </html>
