@@ -39,6 +39,7 @@ ALLOWED_DOMAINS = [
     "reuters.com",
     "apnews.com",
     "bbc.com",
+    "bbc.co.uk",           # BBC記事ページのドメイン（RSSのリンク先）
     "bbci.co.uk",          # BBC公式RSS配信ホスト
     "theguardian.com",
     "aljazeera.com",
@@ -57,6 +58,17 @@ BLOCK_TERMS = [
     "porn", "pornography", "xxx", "sexually explicit",
     "アダルト", "成人向け", "18歳以上", "年齢制限",
     "ギャンブル", "カジノ", "賭博", "ポルノ",
+]
+
+# 記事ページ本文の検査用：年齢制限・アダルト系のみ。
+# 賭博系の語は広告・ナビ等にも出るため、ページ全体の検査には使わない
+# （URL・見出し・概要の検査には引き続き BLOCK_TERMS 全部を使う）。
+PAGE_BLOCK_TERMS = [
+    "18+", "18 plus", "over 18", "18 and over",
+    "adults only", "adult content", "adult-only",
+    "age restricted", "age-restricted", "age verification",
+    "porn", "pornography", "xxx", "sexually explicit",
+    "アダルト", "成人向け", "18歳以上", "年齢制限", "ポルノ",
 ]
 
 # ============================================================
@@ -166,9 +178,9 @@ def is_allowed_url(url):
                for domain in ALLOWED_DOMAINS)
 
 
-def contains_block_term(*values):
+def contains_block_term(*values, terms=None):
     text = " ".join(str(v or "") for v in values).casefold()
-    return any(term.casefold() in text for term in BLOCK_TERMS)
+    return any(term.casefold() in text for term in (terms or BLOCK_TERMS))
 
 
 def detect_priority_country(priority_countries, *values):
@@ -258,9 +270,11 @@ def article_is_safe(url):
         ):
             return False, "Could not verify HTML age/restriction notices"
         page = data.decode("utf-8", errors="ignore")
-        # Check metadata and visible page text. Do not execute page scripts.
-        page_text = clean(page)
-        if contains_block_term(final_url, page, page_text):
+        # スクリプト・スタイル内は検査対象から外す（'xxxxxxxxxxxx' のような
+        # コード片が 'xxx' に誤反応するため）。表示される本文だけを検査する。
+        visible_page = re.sub(r"(?is)<(script|style)\b.*?</\1>", " ", page)
+        page_text = clean(visible_page)
+        if contains_block_term(final_url, visible_page, page_text, terms=PAGE_BLOCK_TERMS):
             return False, "Age-restricted/adult-content keyword detected"
         return True, ""
     except Exception as exc:
