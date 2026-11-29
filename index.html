@@ -13,6 +13,11 @@
 .tabs{display:flex;gap:8px;overflow:auto;padding:8px 18px 15px}.tabs button{white-space:nowrap;border:1px solid var(--line);background:var(--panel);color:var(--muted);padding:9px 13px;border-radius:99px}.tabs button.active{background:#14364a;border-color:var(--cyan);color:#fff}
 .status{padding:0 18px 12px;color:var(--muted);font-size:12px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:13px;padding:0 18px 35px}
 article{background:linear-gradient(145deg,var(--panel),#0a1726);border:1px solid var(--line);border-radius:15px;padding:17px;min-width:0}article .meta{font-size:11px;color:var(--cyan);letter-spacing:.04em;margin-bottom:10px}article h2{font-size:18px;line-height:1.45;margin:0 0 10px}article p{color:#b6c6d8;font-size:13px;line-height:1.65;margin:0 0 14px;overflow-wrap:anywhere}article a{color:var(--gold);font-size:13px;text-decoration:none}article a:after{content:" ↗"} .empty{grid-column:1/-1;padding:30px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:14px}
+
+.ad-box{max-width:640px;margin:36px auto 28px;padding:18px 16px 8px;text-align:center;border-top:1px solid rgba(255,255,255,.14)}
+.ad-label{font-size:11px;letter-spacing:.25em;color:#8fa3bf;margin:0 0 6px}
+.ad-text{font-size:14px;color:#dbe4f0;margin:0 0 12px}
+.ad-box img{max-width:100%;height:auto}
 </style>
 </head>
 <body>
@@ -80,5 +85,13 @@ $('region').addEventListener('change',render);
 document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.tabs button').forEach(x=>x.classList.remove('active'));b.classList.add('active');currentFilter=b.dataset.filter;render()}));
 load();
 </script>
+
+<div class="ad-box">
+<p class="ad-label">PR</p>
+<p class="ad-text">英語でニュースを読む練習に。オンライン英会話レアジョブ、無料体験レッスン実施中</p>
+<a href="https://px.a8.net/svt/ejp?a8mat=4BGWQF+3UQ1I2+1SVU+5YRHD" rel="nofollow">
+<img border="0" width="300" height="250" alt="" src="https://www22.a8.net/svt/bgt?aid=261129399233&wid=002&eno=01&mid=s00000008409001002000&mc=1"></a>
+<img border="0" width="1" height="1" src="https://www16.a8.net/0.gif?a8mat=4BGWQF+3UQ1I2+1SVU+5YRHD" alt="">
+</div>
 </body>
 </html>
