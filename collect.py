@@ -3,6 +3,15 @@
 
 Only article URLs on ALLOWED_DOMAINS (or their subdomains) are saved.
 Uses Python standard library only; no pip install is required.
+
+Revision (2026-11-29): priority-country support.
+- Reads "priority_countries" from sources.json.
+- Detects a priority country in each article's title/summary and fills
+  the "country" field, setting "priority": true.
+- Priority-country articles are placed first in the output
+  (newest first within each group), so the front page can show
+  minor-country news ahead of general world news.
+Everything else (allowlist, screening, output fields) is unchanged.
 """
 
 import hashlib
@@ -50,6 +59,34 @@ BLOCK_TERMS = [
     "ギャンブル", "カジノ", "賭博", "ポルノ",
 ]
 
+# ============================================================
+# 優先国（マイナー国）の検出用キーワード。
+# sources.json の priority_countries と対応させてください。
+# 国名（英語・日本語）を見出し・概要から探します。
+# ============================================================
+COUNTRY_ALIASES = {
+    "Namibia": ["Namibia", "ナミビア"],
+    "Mongolia": ["Mongolia", "モンゴル"],
+    "Moldova": ["Moldova", "モルドバ"],
+    "Oman": ["Oman", "オマーン"],
+    "Bhutan": ["Bhutan", "ブータン"],
+    "Rwanda": ["Rwanda", "ルワンダ"],
+    "Uruguay": ["Uruguay", "ウルグアイ"],
+    "Fiji": ["Fiji", "フィジー"],
+    "Senegal": ["Senegal", "セネガル"],
+    "Laos": ["Laos", "ラオス"],
+    "Botswana": ["Botswana", "ボツワナ"],
+    "Georgia": ["Georgia", "ジョージア"],
+    "Armenia": ["Armenia", "アルメニア"],
+    "Kyrgyzstan": ["Kyrgyzstan", "キルギス"],
+    "Tajikistan": ["Tajikistan", "タジキスタン"],
+    "Papua New Guinea": ["Papua New Guinea", "パプアニューギニア"],
+    "Paraguay": ["Paraguay", "パラグアイ"],
+    "Suriname": ["Suriname", "スリナム"],
+    "Mauritania": ["Mauritania", "モーリタニア"],
+    "Timor-Leste": ["Timor-Leste", "Timor Leste", "East Timor", "東ティモール"],
+}
+
 USER_AGENT = "LYTORA-NewsCollector/1.0 (+https://github.com/gakubox3/lytora-news)"
 TIMEOUT_SECONDS = 15
 MAX_ARTICLE_BYTES = 350_000
@@ -90,6 +127,23 @@ def is_allowed_url(url):
 def contains_block_term(*values):
     text = " ".join(str(v or "") for v in values).casefold()
     return any(term.casefold() in text for term in BLOCK_TERMS)
+
+
+def detect_priority_country(priority_countries, *values):
+    """Return the first priority country named in the given texts, else ""."""
+    text = " ".join(str(v or "") for v in values)
+    if not text:
+        return ""
+    for country in priority_countries:
+        aliases = COUNTRY_ALIASES.get(country, [country])
+        for alias in aliases:
+            if alias.isascii():
+                pattern = r"(?<![A-Za-z])" + re.escape(alias) + r"(?![A-Za-z])"
+                if re.search(pattern, text, flags=re.IGNORECASE):
+                    return country
+            elif alias in text:
+                return country
+    return ""
 
 
 def fetch(url, max_bytes=None):
@@ -176,6 +230,7 @@ def main():
         raise FileNotFoundError("sources.json not found")
     config = json.loads(SOURCES_FILE.read_text(encoding="utf-8"))
     feeds = config.get("regional_feeds", [])
+    priority_countries = [str(c).strip() for c in config.get("priority_countries", []) if str(c).strip()]
     all_articles = []
     errors = []
     seen = set()
@@ -229,6 +284,12 @@ def main():
                     "{http://www.w3.org/2005/Atom}published",
                     "{http://www.w3.org/2005/Atom}updated",
                 ])
+
+                country = str(feed.get("country", "")).strip()
+                if not country:
+                    country = detect_priority_country(priority_countries, title, summary)
+                is_priority = country in priority_countries
+
                 all_articles.append({
                     "id": hashlib.sha256(canonical.encode("utf-8")).hexdigest()[:16],
                     "title": title,
@@ -237,7 +298,8 @@ def main():
                     "source": source_name,
                     "publisher": source_name,
                     "region": str(feed.get("region", "")),
-                    "country": str(feed.get("country", "")),
+                    "country": country,
+                    "priority": is_priority,
                     "published_at": parse_date(pub),
                     "collected_at": datetime.now(timezone.utc).isoformat(),
                 })
@@ -248,14 +310,20 @@ def main():
                 "error": str(exc)[:200],
             })
 
+    # Newest first, then a stable pass so priority-country articles lead.
     all_articles.sort(
         key=lambda article: article["published_at"] or "",
         reverse=True,
     )
+    all_articles.sort(key=lambda article: 0 if article["priority"] else 1)
+
+    priority_count = sum(1 for article in all_articles if article["priority"])
+
     payload = {
         "project": "LYTORA",
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "count": len(all_articles),
+        "priority_count": priority_count,
         "articles": all_articles,
         "source_errors": errors,
         "notice": (
@@ -266,7 +334,8 @@ def main():
     }
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"Saved {len(all_articles)} allowlisted articles; {len(errors)} feed errors.")
+    print(f"Saved {len(all_articles)} allowlisted articles "
+          f"({priority_count} priority-country); {len(errors)} feed errors.")
 
 
 if __name__ == "__main__":
