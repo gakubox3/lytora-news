@@ -324,14 +324,19 @@ def article_is_safe(url):
 RETENTION_DAYS = 3
 MAX_ARTICLES = 400
 MAX_ITEMS_PER_FEED = 12  # 1フィードあたり先頭12件まで（新しい順前提）。物量の多い大手紙フィードで実行時間が膨らむのを防ぐ。
+CAP_US = 150  # アメリカ地方紙の上限
+CAP_OTHER = 250  # それ以外（世界＋優先国）の上限。優先国の記事は上限内でも優先的に残す。
 
 
-def merge_recent(new_articles, out_path, days=RETENTION_DAYS, cap=MAX_ARTICLES):
+def merge_recent(new_articles, out_path, days=RETENTION_DAYS, cap_us=CAP_US, cap_other=CAP_OTHER):
     """Merge freshly collected articles with recent ones from the last run.
 
     An older article is kept while its collected_at is within `days` days,
     so the site covers the last few days instead of only the current feed
-    snapshot. Fresh copies win on URL duplicates. Capped at `cap` articles.
+    snapshot. Fresh copies win on URL duplicates. Caps are split by group:
+    US regional papers (region == "アメリカ") are capped at `cap_us`, all
+    other articles at `cap_other`, and within the other group priority-
+    country articles are kept first so they are not crowded out.
     """
     cutoff = datetime.now(timezone.utc) - timedelta(days=days)
     merged = {}
@@ -354,7 +359,14 @@ def merge_recent(new_articles, out_path, days=RETENTION_DAYS, cap=MAX_ARTICLES):
         key=lambda a: a.get("published_at") or "",
         reverse=True,
     )
-    return result[:cap]
+    us = [a for a in result if a.get("region") == "アメリカ"][:cap_us]
+    others_all = [a for a in result if a.get("region") != "アメリカ"]
+    others = sorted(others_all, key=lambda a: 0 if a.get("priority") else 1)[:cap_other]
+    return sorted(
+        us + others,
+        key=lambda a: a.get("published_at") or "",
+        reverse=True,
+    )
 
 
 def main():
