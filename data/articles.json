@@ -1,8 +1,8 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-01T19:44:43.603487+00:00",
+  "generated_at": "2026-12-01T20:45:38.536150+00:00",
   "count": 400,
-  "priority_count": 11,
+  "priority_count": 9,
   "articles": [
     {
       "id": "007fb0382ac1889c",
@@ -15,7 +15,7 @@
       "country": "Cameroon",
       "priority": true,
       "published_at": "2026-12-01T19:24:34+00:00",
-      "collected_at": "2026-12-01T19:37:14.591958+00:00"
+      "collected_at": "2026-12-01T20:43:13.310051+00:00"
     },
     {
       "id": "d3922a33a4f666f3",
@@ -28,7 +28,7 @@
       "country": "Lebanon",
       "priority": true,
       "published_at": "2026-12-01T17:47:29+00:00",
-      "collected_at": "2026-12-01T19:37:30.182423+00:00"
+      "collected_at": "2026-12-01T20:43:21.419575+00:00"
     },
     {
       "id": "4471d5cd4ef2e0c7",
@@ -41,7 +41,7 @@
       "country": "Mauritania",
       "priority": true,
       "published_at": "2026-12-01T17:24:49+00:00",
-      "collected_at": "2026-12-01T19:37:14.661599+00:00"
+      "collected_at": "2026-12-01T20:43:13.438550+00:00"
     },
     {
       "id": "019da7fed0535aa3",
@@ -122,30 +122,550 @@
       "collected_at": "2026-12-01T19:38:08.427733+00:00"
     },
     {
-      "id": "4f63d93ce1b792e1",
-      "title": "Who is Bassam al-Hassan, the Syrian general arrested in Lebanon?",
-      "summary": "Former adviser to Bashar al-Assad wanted by France over alleged role in chemical weapons attacks in Syria in 2013.",
-      "url": "https://www.aljazeera.com/news/2026/12/1/who-is-bassam-al-hassan-the-syrian-general-arrested-in-lebanon?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "publisher": "Al Jazeera English",
-      "region": "世界",
-      "country": "Lebanon",
-      "priority": true,
-      "published_at": "2026-12-01T11:28:32+00:00",
-      "collected_at": "2026-12-01T16:40:59.731585+00:00"
+      "id": "4cd2b7b553201401",
+      "title": "Storm pounding Southern California with extreme rains and causing water rescues",
+      "summary": "Millions of people were under flood warnings and watches, and neighborhoods scarred by recent wildfires faced a high risk of mudslides and debris flows.",
+      "url": "https://www.inquirer.com/news/nation-world/los-angeles-southern-california-extreme-rain-floods-mudslides-evacuations-20261201.html",
+      "source": "The Philadelphia Inquirer",
+      "publisher": "The Philadelphia Inquirer",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T20:35:58+00:00",
+      "collected_at": "2026-12-01T20:43:48.781935+00:00"
     },
     {
-      "id": "94f4e1937161d19a",
-      "title": "Uzbekistan’s Sindarov leads Gukesh 4-2 in World Chess Championship",
-      "summary": "India's reigning chess champion, Gukesh Dommaraju, trails Javokhir Sindarov in the championship in Switzerland.",
-      "url": "https://www.aljazeera.com/sports/2026/12/1/uzbekistans-sindarov-leads-gukesh-4-2-in-world-chess-championship?traffic_source=rss",
+      "id": "2283aea0334d4ddd",
+      "title": "Feast Week winners and losers: Archrivals Louisville, Kentucky headed in opposite directions",
+      "summary": "Leftover containers filled with turkey, mashed potatoes and cranberry sauce fill refrigerators around the country. Tryptophan slowly has worked its way out of the systems of millions of Americans.",
+      "url": "https://www.stltoday.com/sports/college/basketball/men/article_075a0a96-c46b-5ad3-843a-b5dfcd8aed81.html",
+      "source": "St. Louis Post-Dispatch",
+      "publisher": "St. Louis Post-Dispatch",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T20:30:00+00:00",
+      "collected_at": "2026-12-01T20:43:54.051820+00:00"
+    },
+    {
+      "id": "aa7c1b8f9faef2b0",
+      "title": "Feast Week winners and losers: Archrivals Louisville, Kentucky headed in opposite directions",
+      "summary": "Leftover containers filled with turkey, mashed potatoes and cranberry sauce fill refrigerators around the country. Tryptophan slowly has worked its way out of the systems of millions of Americans.",
+      "url": "https://buffalonews.com/sports/college/basketball/men/article_5a79b45d-1d54-5520-9bf1-b2eea180aafb.html",
+      "source": "The Buffalo News",
+      "publisher": "The Buffalo News",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T20:30:00+00:00",
+      "collected_at": "2026-12-01T20:45:03.823617+00:00"
+    },
+    {
+      "id": "21c8fe9813fa9009",
+      "title": "Hanahan city administrator will resign this month after turbulent year",
+      "summary": "After more than four years running Hanahan’s government, City Administrator Courtney Soler announced she is resigning from her post, capping off a turbulent year for the city.",
+      "url": "https://www.postandcourier.com/news/hanahan-city-adminstrator-courtney-soler-resigns/article_ddf9cbb5-0b31-4cf2-a4df-9ee3488c6255.html",
+      "source": "The Post and Courier",
+      "publisher": "The Post and Courier",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T20:30:00+00:00",
+      "collected_at": "2026-12-01T20:45:06.865955+00:00"
+    },
+    {
+      "id": "48457aa64435d665",
+      "title": "Anonymous donation of nearly $1 million funds Thoreau Elementary’s new library",
+      "summary": "Thoreau Elementary’s extensive library renovations included adding walls to make it less open-concept and, therefore, a quieter space for reading.",
+      "url": "https://madison.com/news/local/education/local_schools/article_a90f6f7f-126b-4670-8287-8096e114dd94.html",
+      "source": "Wisconsin State Journal",
+      "publisher": "Wisconsin State Journal",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T20:30:00+00:00",
+      "collected_at": "2026-12-01T20:45:18.478579+00:00"
+    },
+    {
+      "id": "f88beee84e64a358",
+      "title": "Authorities release video, 911 calls in fatal Hibbing shooting",
+      "summary": "Nico Sacchetti twice called 911 and was heard making paranoid comments before he was seen shoving an officer and retrieving a shotgun.",
+      "url": "https://www.inforum.com/news/minnesota/authorities-release-video-911-calls-in-fatal-hibbing-shooting",
+      "source": "The Forum of Fargo-Moorhead",
+      "publisher": "The Forum of Fargo-Moorhead",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T20:30:00+00:00",
+      "collected_at": "2026-12-01T20:45:23.625351+00:00"
+    },
+    {
+      "id": "0575f2e917629f72",
+      "title": "Falmouth police chief to retire this month after 3 decades serving town",
+      "summary": "FALMOUTH, ME &#8211; AUGUST 11: Falmouth police chief John Kilbride asks the public to be on the lookout for the remains of Anneliese Heinig, who was last seen on Interstate 295 in December 2019. (Staff photo by Ben McCanna/Staff Photographer) \" data-image-caption=\" Falmouth police Chief John Kilbride is pictured at a press conference in 2020. (Ben McCanna/Staff Photographer) \" data-large-file=\"https://www.pressherald.com/wp-content/uploads/sites/4/2026/12/18988999_20200811_Heinig_0008.jpg?w=780\" /> John Kilbride joined the Falmouth Police Department in 1997, rising to chief in 2018.",
+      "url": "https://www.pressherald.com/2026/12/01/falmouth-police-chief-to-retire-this-month-after-3-decades-serving-town/",
+      "source": "Portland Press Herald",
+      "publisher": "Portland Press Herald",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T20:28:00+00:00",
+      "collected_at": "2026-12-01T20:45:35.647002+00:00"
+    },
+    {
+      "id": "a3e7392024e99ca0",
+      "title": "Towns scramble to budget for increased Shelburne Dispatch expenses",
+      "summary": "A dispatcher sits at a desk with multiple monitors displaying data. Photo courtesy of Shelburne News \" data-large-file=\"https://vtdigger.org/wp-content/uploads/2026/12/shelburne-dispatch.webp\" /> Vermont employs a patchwork system of dispatch centers to handle emergency calls. Read the story on VTDigger here: Towns scramble to budget for increased Shelburne Dispatch expenses .",
+      "url": "https://vtdigger.org/2026/12/01/towns-scramble-to-budget-for-increased-shelburne-dispatch-expenses/",
+      "source": "VTDigger",
+      "publisher": "VTDigger",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T20:27:48+00:00",
+      "collected_at": "2026-12-01T20:45:12.886772+00:00"
+    },
+    {
+      "id": "969acde574c1db25",
+      "title": "No snow in sight, and another warm-up coming after Philly’s second-warmest fall",
+      "summary": "The storminess may be a \"precursor\" to what's to come this winter.",
+      "url": "https://www.inquirer.com/weather/el-nino-snow-december-winter-forecast-20261201.html",
+      "source": "The Philadelphia Inquirer",
+      "publisher": "The Philadelphia Inquirer",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T20:26:07+00:00",
+      "collected_at": "2026-12-01T20:43:49.148385+00:00"
+    },
+    {
+      "id": "347493b8401f1236",
+      "title": "Letters to the editor, Thursday Dec. 3",
+      "summary": "University City’s summer camp needs scholarships for families",
+      "url": "https://www.stltoday.com/article_df3785f6-4167-416f-a956-c147c77c6c26.html",
+      "source": "St. Louis Post-Dispatch",
+      "publisher": "St. Louis Post-Dispatch",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T20:23:00+00:00",
+      "collected_at": "2026-12-01T20:43:54.315227+00:00"
+    },
+    {
+      "id": "6539394cde609911",
+      "title": "Fire contained at new Windham wastewater treatment plant",
+      "summary": "A fire broke out at the new North Windham Wastewater Treatment Plant on Dec. 1. (Rory Sweeting/Staff Writer) \" data-large-file=\"https://www.pressherald.com/wp-content/uploads/sites/4/2026/12/WINDHAM_WASTEWATER_PLAN_120126.jpg?w=780\" /> The facility was in development for 5 years and became operational in August.",
+      "url": "https://www.pressherald.com/2026/12/01/fire-contained-at-new-windham-wastewater-treatment-plant/",
+      "source": "Portland Press Herald",
+      "publisher": "Portland Press Herald",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T20:22:59+00:00",
+      "collected_at": "2026-12-01T20:45:35.834276+00:00"
+    },
+    {
+      "id": "65761b28051fca10",
+      "title": "GTA 6 file size reaches 212 GB, and the boxed copy holds only a download code",
+      "summary": "Provided content. GTA 6 needs up to 212 GB on PS5 and Xbox Series X|S. Boxed copies hold a download code, not a disc, and there is still no PC release date.",
+      "url": "https://buffalonews.com/exclusive/article_ef504998-3c62-56bc-8e3e-479b7d4922d7.html",
+      "source": "The Buffalo News",
+      "publisher": "The Buffalo News",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T20:21:00+00:00",
+      "collected_at": "2026-12-01T20:45:03.939115+00:00"
+    },
+    {
+      "id": "4e7afda960e9520b",
+      "title": "$5 billion Moorhead sustainable aviation fuel plant on hold",
+      "summary": "In 2024, DG Fuels, a Washington, D.C. based company, announced it chose Moorhead as the site for a $5 billion biofuel facility. DG Fuels CEO Michael Darcy confirmed the project has been halted.",
+      "url": "https://www.inforum.com/news/moorhead/5-billion-moorhead-sustainable-aviation-fuel-plant-on-hold",
+      "source": "The Forum of Fargo-Moorhead",
+      "publisher": "The Forum of Fargo-Moorhead",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T20:20:01+00:00",
+      "collected_at": "2026-12-01T20:45:23.789703+00:00"
+    },
+    {
+      "id": "d07094df83c4f8e9",
+      "title": "A woman who laundered $2 million for a man she thought was her internet boyfriend was sentenced to one day in jail",
+      "summary": "Emily Zawacki, 65, of Coatesville, believed she was cashing checks for a man online who called himself \"Dave Thomas,\" even after Zawacki was warned that she might be acting as a money mule.",
+      "url": "https://www.inquirer.com/crime/online-internet-romance-scam-money-laundering-prison-20261201.html",
+      "source": "The Philadelphia Inquirer",
+      "publisher": "The Philadelphia Inquirer",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T20:19:58+00:00",
+      "collected_at": "2026-12-01T20:43:49.599834+00:00"
+    },
+    {
+      "id": "43f876495890a0a0",
+      "title": "Chesco residents raised $25,000 in under two weeks to halt demolition of a house at the center of a preservation fight",
+      "summary": "Save Forsythe Farm dropped off a $25,000 check this month, keeping a historic-but-deteriorated house from demolition while they pursue appeal.",
+      "url": "https://www.inquirer.com/news/pennsylvania/forsythe-farm-west-goshen-20261201.html",
+      "source": "The Philadelphia Inquirer",
+      "publisher": "The Philadelphia Inquirer",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T20:17:28+00:00",
+      "collected_at": "2026-12-01T20:43:49.832084+00:00"
+    },
+    {
+      "id": "06d448d9f8c57589",
+      "title": "UMaine and URI researchers hope AI will help decode ‘marine snow’",
+      "summary": "EAST BLUE HILL, ME &#8211; SEPTEMBER 6: General split-waterline images of the Gulf of Maine taken at Curtis Cove in East Blue Hill on Sunday, September 6, 2015. (Photo by Gregory Rec/Staff Photographer) \" data-image-caption=\" The Gulf of Maine is seen at Curtis Cove in East Blue Hill in Sept. 2015. \" data-large-file=\"https://www.pressherald.com/wp-content/uploads/sites/4/2025/05/20150906_gulf-of-maine_384-1746393269.jpg?w=780\" /> Scientists at the schools are planning to photograph the tiny particles falling to the sea floor and use artificial intelligence to analyze the data and better understand changes in the ocean.",
+      "url": "https://www.pressherald.com/2026/12/01/umaine-and-uri-researchers-hope-ai-will-help-decode-marine-snow/",
+      "source": "Portland Press Herald",
+      "publisher": "Portland Press Herald",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T20:17:13+00:00",
+      "collected_at": "2026-12-01T20:45:35.975840+00:00"
+    },
+    {
+      "id": "fe7b37b9485f9d06",
+      "title": "New Greek restaurant Fílos receives warm welcome in Rock Hill",
+      "summary": "Rock Hill’s dining scene gained a new addition the Saturday after Thanksgiving — a Greek spot run by a husband-wife duo whose dreams of opening a restaurant brought them from Greece to York County. Here’s how their dream became a…",
+      "url": "https://www.postandcourier.com/york-county/news/filos-new-greek-restaurant-opens-rock-hill/article_b0a2b9bd-2383-4ca0-8d0e-96102d9fa1f8.html",
+      "source": "The Post and Courier",
+      "publisher": "The Post and Courier",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T20:15:00+00:00",
+      "collected_at": "2026-12-01T20:45:07.438846+00:00"
+    },
+    {
+      "id": "8964505cd62774a6",
+      "title": "Buckle up: NFR trophies make ultimate fashion statement",
+      "summary": "Olympic medals are just going to hang somewhere. No one’s ever heading out on the town wearing a boxing or wrestling title. Super Bowl rings are just cumbersome. But a gold buckle? That’s handy for life.",
+      "url": "https://www.reviewjournal.com/sports/rodeo/national-finals-rodeo/buckle-up-nfr-trophies-make-ultimate-fashion-statement-3921324/",
+      "source": "Las Vegas Review-Journal",
+      "publisher": "Las Vegas Review-Journal",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T20:14:39+00:00",
+      "collected_at": "2026-12-01T20:44:02.908443+00:00"
+    },
+    {
+      "id": "d5c14dbeeb12402e",
+      "title": "Moab woman killed by husband in ‘terrible accident’ outside car wash",
+      "summary": "Authorities say it appears the 73-year-old woman was outside the vehicle, perhaps guiding her 79- or 80-year-old husband out of the car wash, when he accelerated and struck her.",
+      "url": "https://www.sltrib.com/news/2026/12/01/moab-woman-killed-accident-car/",
+      "source": "The Salt Lake Tribune",
+      "publisher": "The Salt Lake Tribune",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T20:13:30+00:00",
+      "collected_at": "2026-12-01T20:44:26.633614+00:00"
+    },
+    {
+      "id": "ccb83a4f89b10471",
+      "title": "He stood by SC’s governor during hurricanes, COVID. Now he’s retiring.",
+      "summary": "The departing director took the lead of the South Carolina Emergency Management Division in June 2013 and has worked for the state for nearly 30 years.",
+      "url": "https://www.postandcourier.com/columbia/news/kim-stenson-retire-sc-emergency-management-director/article_910b3c4e-0933-47f0-8cb2-1c9316708ca3.html",
+      "source": "The Post and Courier",
+      "publisher": "The Post and Courier",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T20:13:00+00:00",
+      "collected_at": "2026-12-01T20:45:07.158322+00:00"
+    },
+    {
+      "id": "4ab75e93a2dc0d32",
+      "title": "From the saddle to the stage: How Chancey Williams went from cowboy to country singer",
+      "summary": "Like late country singer and fellow Wyoming native Chris LeDoux, Chancey Williams laid the groundwork for his music career on the rodeo circuit.",
+      "url": "https://www.reviewjournal.com/sports/rodeo/national-finals-rodeo/from-the-saddle-to-the-stage-how-chancey-williams-went-from-cowboy-to-country-singer-3921313/",
+      "source": "Las Vegas Review-Journal",
+      "publisher": "Las Vegas Review-Journal",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T20:11:52+00:00",
+      "collected_at": "2026-12-01T20:44:03.140496+00:00"
+    },
+    {
+      "id": "f1c7ab428a591fa7",
+      "title": "BDN is partnering with United Ways of Maine for emergency heating assistance",
+      "summary": "All dollars raised through this link will be distributed proportionally statewide through a partnership of Maine's United Ways, community action agencies, and 211 Maine to meet the needs of the families they serve.",
+      "url": "https://www.bangordailynews.com/2026/12/01/bangor/bangor-culture/bdn-united-ways-of-maine-heating-assistance-fundraiser/",
+      "source": "Bangor Daily News",
+      "publisher": "Bangor Daily News",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T20:10:33+00:00",
+      "collected_at": "2026-12-01T20:45:10.810423+00:00"
+    },
+    {
+      "id": "05af3675ae820899",
+      "title": "Tampa cites anti-DEI bill in pulling support for Pride, other events",
+      "summary": "",
+      "url": "https://www.tampabay.com/news/2026/12/01/anti-dei-bill-desantis-tampa-pride/",
+      "source": "Tampa Bay Times",
+      "publisher": "Tampa Bay Times",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T20:08:44+00:00",
+      "collected_at": "2026-12-01T20:43:59.996956+00:00"
+    },
+    {
+      "id": "489dcd3f8cc93370",
+      "title": "Storm forces widespread school closures, relocations and online college classes",
+      "summary": "A major Southern California rainstorm closed dozens of K-12 schools, forced four LAUSD campuses to relocate and moved several college classes online Tuesday.",
+      "url": "https://www.latimes.com/california/story/2026-12-01/southern-california-storm-school-closures-online-classes",
+      "source": "Los Angeles Times",
+      "publisher": "Los Angeles Times",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T20:07:18+00:00",
+      "collected_at": "2026-12-01T20:43:43.415493+00:00"
+    },
+    {
+      "id": "567a5ef46c828c16",
+      "title": "Why is the City Hall holiday tree smaller this year? Blame a cold spring.",
+      "summary": "While Philadelphia's holiday tree is a bit shorter this year, Christmas tree growth across the region and country holds strong.",
+      "url": "https://www.inquirer.com/things-to-do/holidays/city-hall-holiday-tree-smaller-christmas-center-city-20261201.html",
+      "source": "The Philadelphia Inquirer",
+      "publisher": "The Philadelphia Inquirer",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T20:06:40+00:00",
+      "collected_at": "2026-12-01T20:43:49.388480+00:00"
+    },
+    {
+      "id": "6f26a831b01635d6",
+      "title": "State report details widespread violations by ICE one year after Operation Metro Surge officially launched",
+      "summary": "Those who worked on the report say they hope it acts as a public record for the largest immigration operation in the nation’s history.",
+      "url": "https://www.inforum.com/news/minnesota/state-report-details-widespread-violations-by-ice-one-year-after-operation-metro-surge-officially-launched",
+      "source": "The Forum of Fargo-Moorhead",
+      "publisher": "The Forum of Fargo-Moorhead",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T20:06:02+00:00",
+      "collected_at": "2026-12-01T20:45:24.626835+00:00"
+    },
+    {
+      "id": "6435decb964e2d94",
+      "title": "Roping great Fred Whitfield, announcer Bob Tallman to be honored as Icons",
+      "summary": "Tie-down roper Fred Whitfield and announcer Bob Tallman were inducted into the ProRodeo Hall of Fame in 2004. During the National Finals Rodeo, they’ll be honored as Vegas NFR Icons.",
+      "url": "https://www.reviewjournal.com/sports/rodeo/national-finals-rodeo/roping-great-fred-whitfield-announcer-bob-tallman-to-be-honored-as-icons-3921287/",
+      "source": "Las Vegas Review-Journal",
+      "publisher": "Las Vegas Review-Journal",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T20:05:48+00:00",
+      "collected_at": "2026-12-01T20:44:03.736645+00:00"
+    },
+    {
+      "id": "ae2f24893895ea02",
+      "title": "Trump says he and Israeli opposition leader Eisenkot are on the ‘same wavelength’ on Iran",
+      "summary": "President Donald Trump, who endorsed Prime Minister Benjamin Netanyahu before Israel’s October elections, added that Eisenkot “sounded like he’s got the same views as I have.\"",
+      "url": "https://www.inquirer.com/news/nation-world/trump-eisenkot-wavelength-iran-war-netanyahu-attack-rubio-20261201.html",
+      "source": "The Philadelphia Inquirer",
+      "publisher": "The Philadelphia Inquirer",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T20:05:44+00:00",
+      "collected_at": "2026-12-01T20:43:50.380225+00:00"
+    },
+    {
+      "id": "a85ccea1c104e6f4",
+      "title": "Voice of Rodeo: 3-time Announcer of the Year humbled to call NFR again",
+      "summary": "Anthony Lucia enters his second National Finals Rodeo as the Professional Rodeo Cowboy Association’s three-time (and reigning) Announcer of the Year, putting him in high demand throughout the U.S. and Canada.",
+      "url": "https://www.reviewjournal.com/sports/rodeo/national-finals-rodeo/voice-of-rodeo-3-time-announcer-of-the-year-humbled-to-call-nfr-again-3921280/",
+      "source": "Las Vegas Review-Journal",
+      "publisher": "Las Vegas Review-Journal",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T20:01:43+00:00",
+      "collected_at": "2026-12-01T20:44:04.040772+00:00"
+    },
+    {
+      "id": "2483b03fe6b2c065",
+      "title": "Suspect charged in missing man's death",
+      "summary": "Detectives with the Charleston County Sheriff’s Office (CCSO) have arrested Caleb Asa Celious, 27, of Charleston, and charged him with Destruction of Human Remains in connection with the death of Rodney Graham, 49, of Anderson, South Carolina. Graham who was…",
+      "url": "https://www.postandcourier.com/moultrie-news/news/suspect-charged-in-missing-man-s-death/article_9a1f0d8b-6a3c-45c6-9aaa-55e39d8f588f.html",
+      "source": "The Post and Courier",
+      "publisher": "The Post and Courier",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T20:00:00+00:00",
+      "collected_at": "2026-12-01T20:45:07.720714+00:00"
+    },
+    {
+      "id": "5b2017d35c99a2af",
+      "title": "A 12-pack of country concerts for NFR",
+      "summary": "Jason Aldean and Luke Bryan, Koe Wetzel, and The Red Clay Strays are among the big names performing during the rodeo’s marquee event.",
+      "url": "https://www.reviewjournal.com/sports/rodeo/national-finals-rodeo/a-12-pack-of-country-concerts-for-nfr-3921265/",
+      "source": "Las Vegas Review-Journal",
+      "publisher": "Las Vegas Review-Journal",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T19:58:32+00:00",
+      "collected_at": "2026-12-01T20:44:04.265911+00:00"
+    },
+    {
+      "id": "f431ceca4714f20d",
+      "title": "5 restaurants to go big to celebrate National Finals Rodeo",
+      "summary": "For nearly 70 years, the National Finals Rodeo has stood as a bastion of Western traditions. But there’s another time-honored custom that’s practically just as important: a hearty meal after the riding and roping are done.",
+      "url": "https://www.reviewjournal.com/sports/rodeo/national-finals-rodeo/5-restaurants-to-go-big-to-celebrate-national-finals-rodeo-3921257/",
+      "source": "Las Vegas Review-Journal",
+      "publisher": "Las Vegas Review-Journal",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T19:57:16+00:00",
+      "collected_at": "2026-12-01T20:44:04.586541+00:00"
+    },
+    {
+      "id": "c795d8476095ebf2",
+      "title": "3 streaming holiday romcoms to check out in 2026",
+      "summary": "It's officially the holiday season, which means one thing: new streaming holiday romcoms. You know the vibes. When you want to cozy up on the sofa under a blanket with a feel good flick that probably features a lot of…",
+      "url": "https://www.postandcourier.com/nation-world/3-streaming-holiday-romcoms-to-check-out-in-2026/article_b4f2268c-e7f5-4018-ae17-751791a233e6.html",
+      "source": "The Post and Courier",
+      "publisher": "The Post and Courier",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T19:57:00+00:00",
+      "collected_at": "2026-12-01T20:45:08.023850+00:00"
+    },
+    {
+      "id": "090bbcc9bb07942b",
+      "title": "Trump says Turkiye will give up Russian defence systems and get F-35s",
+      "summary": "Washington removed NATO ally Turkiye from advanced jet programme in 2019, after it purchased Russian S-400 missiles.",
+      "url": "https://www.aljazeera.com/news/2026/12/1/trump-says-turkiye-will-give-up-russian-defense-system-and-get-f-35s?traffic_source=rss",
       "source": "Al Jazeera English",
       "publisher": "Al Jazeera English",
       "region": "世界",
-      "country": "Uzbekistan",
-      "priority": true,
-      "published_at": "2026-12-01T10:22:49+00:00",
-      "collected_at": "2026-12-01T15:27:08.306412+00:00"
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T19:56:33+00:00",
+      "collected_at": "2026-12-01T20:43:37.934658+00:00"
+    },
+    {
+      "id": "3b3ff9554e5f5cbb",
+      "title": "Protests erupt in Beirut over Hezbollah explosives case",
+      "summary": "Hezbollah supporters burnt tyres and blocked roads in Beirut.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/protests-erupt-in-beirut-over-hezbollah-explosives-case?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "publisher": "Al Jazeera English",
+      "region": "世界",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T19:55:43+00:00",
+      "collected_at": "2026-12-01T20:43:38.228355+00:00"
+    },
+    {
+      "id": "16fef5870ddebae4",
+      "title": "Mark Wahlberg’s new gym in Downtown Summerlin sets opening date",
+      "summary": "The movie star is weeks away from the debut of his new upscale fitness facility in Las Vegas.",
+      "url": "https://www.reviewjournal.com/business/vegas-business/building-las-vegas/mark-wahlbergs-new-gym-in-downtown-summerlin-sets-opening-date-3921251/",
+      "source": "Las Vegas Review-Journal",
+      "publisher": "Las Vegas Review-Journal",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T19:52:30+00:00",
+      "collected_at": "2026-12-01T20:44:04.943731+00:00"
+    },
+    {
+      "id": "3d2420e0cd9d22b4",
+      "title": "‘Very good conversation’: Eisenkot and Trump speak by phone",
+      "summary": "US President Donald Trump called Israeli opposition leader Gadi Eisenkot for their first conversation.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/very-good-conversation-eisenkot-and-trump-speak-by-phone-2?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "publisher": "Al Jazeera English",
+      "region": "世界",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T19:52:18+00:00",
+      "collected_at": "2026-12-01T20:43:38.353863+00:00"
+    },
+    {
+      "id": "f7cd530dc469e10d",
+      "title": "Sanctioned Russian cargo ship said to have sunk off the coast of Egypt after coming under attack",
+      "summary": "The ship is believed to have sunk after it was attacked by four swiftly moving vessels as well as drones.",
+      "url": "https://www.inquirer.com/news/nation-world/sanctioned-russian-ship-sinks-egypt-coast-attack-20261201.html",
+      "source": "The Philadelphia Inquirer",
+      "publisher": "The Philadelphia Inquirer",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T19:48:51+00:00",
+      "collected_at": "2026-12-01T20:43:51.232741+00:00"
+    },
+    {
+      "id": "eca90eb0cec62f4c",
+      "title": "Maine’s only Catholic college is starting a business school",
+      "summary": "The new school will offer two new business programs in 2027: Sports Communication and Digital Commerce Lab.",
+      "url": "https://www.bangordailynews.com/2026/12/01/portland/portland-education/st-josephs-college-of-maine-business-school/",
+      "source": "Bangor Daily News",
+      "publisher": "Bangor Daily News",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T19:48:50+00:00",
+      "collected_at": "2026-12-01T20:45:10.966892+00:00"
+    },
+    {
+      "id": "ab836661aa830cd4",
+      "title": "Tiger Woods feels he’s on the ‘good side’ of recovery and thinks he has more left",
+      "summary": "The golf legend returns this week at the Hero World Challenge in the Bahamas in his first competition in 867 days — the longest layoff of his storied career.",
+      "url": "https://www.adn.com/sports/national-sports/2026/12/01/tiger-woods-feels-hes-on-the-good-side-of-recovery-and-thinks-he-has-more-left/",
+      "source": "Anchorage Daily News",
+      "publisher": "Anchorage Daily News",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T19:46:00+00:00",
+      "collected_at": "2026-12-01T20:44:08.764428+00:00"
+    },
+    {
+      "id": "f814c413d1a8f743",
+      "title": "Deal allows more concerts at Breese Stevens, prompting pushback by neighbors",
+      "summary": "The current contract allows for seven concerts annually. That would rise to 14 in 2027 and gradually increase to 20 beginning in 2031.",
+      "url": "https://madison.com/news/local/government-politics/article_93ba1ff7-b816-4d53-a45e-53c49c25c4e7.html",
+      "source": "Wisconsin State Journal",
+      "publisher": "Wisconsin State Journal",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T19:45:00+00:00",
+      "collected_at": "2026-12-01T20:45:18.613115+00:00"
+    },
+    {
+      "id": "ab7935fc53224a20",
+      "title": "Dorchester lacks enough child care slots for working families, study finds",
+      "summary": "A Childcare Dorchester study examined childcare availability and affordability across the county and found significant gaps that officials say have implications for economic growth and workforce stability.",
+      "url": "https://www.postandcourier.com/journal-scene/business/dorchester-lacks-enough-child-care-slots-for-working-families-study-finds/article_abd623e2-1545-41bd-9003-af91f086031b.html",
+      "source": "The Post and Courier",
+      "publisher": "The Post and Courier",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T19:43:00+00:00",
+      "collected_at": "2026-12-01T20:45:08.296530+00:00"
     },
     {
       "id": "44a767094684332c",
@@ -158,7 +678,72 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T19:42:17+00:00",
-      "collected_at": "2026-12-01T19:44:38.584086+00:00"
+      "collected_at": "2026-12-01T20:45:36.167984+00:00"
+    },
+    {
+      "id": "0b79d5e876e5cd16",
+      "title": "7 home equity scams to avoid: Tips to protect yourself",
+      "summary": "Splitero reports on seven home equity scams to avoid, highlighting risks like equity stripping and mortgage servicing abuses.",
+      "url": "https://www.stltoday.com/news/nation-world/article_b2a3e160-3119-57b7-9be8-a3ee60f4a9ca.html",
+      "source": "St. Louis Post-Dispatch",
+      "publisher": "St. Louis Post-Dispatch",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T19:40:07+00:00",
+      "collected_at": "2026-12-01T20:43:54.970534+00:00"
+    },
+    {
+      "id": "0693692ac91accbb",
+      "title": "7 home equity scams to avoid: Tips to protect yourself",
+      "summary": "Splitero reports on seven home equity scams to avoid, highlighting risks like equity stripping and mortgage servicing abuses.",
+      "url": "https://buffalonews.com/news/nation-world/article_620140d9-396f-5bd4-8b4e-db74982c4153.html",
+      "source": "The Buffalo News",
+      "publisher": "The Buffalo News",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T19:40:07+00:00",
+      "collected_at": "2026-12-01T20:45:04.120762+00:00"
+    },
+    {
+      "id": "ffdc588c035b5dcd",
+      "title": "Trump says he and Israeli opposition leader Eisenkot are on the ‘same wavelength’ on Iran",
+      "summary": "The leader of the Yashar party faces a Sunday deadline to build his 48-seat bloc and form a new government.",
+      "url": "https://www.reviewjournal.com/news/politics-and-government/trump-says-he-and-israeli-opposition-leader-eisenkot-are-on-the-same-wavelength-on-iran-3921242/",
+      "source": "Las Vegas Review-Journal",
+      "publisher": "Las Vegas Review-Journal",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T19:38:53+00:00",
+      "collected_at": "2026-12-01T20:44:05.271846+00:00"
+    },
+    {
+      "id": "0b111c1c0d926d15",
+      "title": "Birthday lessons",
+      "summary": "",
+      "url": "https://www.postandcourier.com/berkeley-independent/opinion/birthday-lessons/article_6dee18bf-1b66-46e2-9d39-e8c6306d52e2.html",
+      "source": "The Post and Courier",
+      "publisher": "The Post and Courier",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T19:38:00+00:00",
+      "collected_at": "2026-12-01T20:45:08.581401+00:00"
+    },
+    {
+      "id": "ecc74854c32d9529",
+      "title": "Why Blues forward Mason McTavish moves slowly on shootout attempts",
+      "summary": "This season, Mason McTavish is 1 for 3 during his first year with the Blues, but it’s his shootout style that has garnered attention.",
+      "url": "https://www.stltoday.com/sports/professional/nhl/blues/article_bb010d25-096b-4b6c-9579-f1865a7228bf.html",
+      "source": "St. Louis Post-Dispatch",
+      "publisher": "St. Louis Post-Dispatch",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T19:35:00+00:00",
+      "collected_at": "2026-12-01T20:43:55.251242+00:00"
     },
     {
       "id": "8d817c1c1e404ac1",
@@ -171,20 +756,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T19:30:00+00:00",
-      "collected_at": "2026-12-01T19:38:55.474720+00:00"
-    },
-    {
-      "id": "ecc74854c32d9529",
-      "title": "Why Blues forward Mason McTavish goes slowly on his shootout attempts",
-      "summary": "This season, Mason McTavish is 1 for 3 during his first year with the Blues, but it’s his shootout style that has garnered attention.",
-      "url": "https://www.stltoday.com/sports/professional/nhl/blues/article_bb010d25-096b-4b6c-9579-f1865a7228bf.html",
-      "source": "St. Louis Post-Dispatch",
-      "publisher": "St. Louis Post-Dispatch",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-01T19:30:00+00:00",
-      "collected_at": "2026-12-01T19:38:55.957034+00:00"
+      "collected_at": "2026-12-01T20:43:55.563533+00:00"
     },
     {
       "id": "889994e70aa0c0ee",
@@ -197,7 +769,46 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T19:30:00+00:00",
-      "collected_at": "2026-12-01T19:41:42.539045+00:00"
+      "collected_at": "2026-12-01T20:45:04.277346+00:00"
+    },
+    {
+      "id": "f311779286312ab5",
+      "title": "Senate Democrats reelect Schumer; leader vows ‘economic populism’",
+      "summary": "WASHINGTON >> Newly reelected US Senate Democratic leader Chuck Schumer today vowed to pursue an agenda of “economic populism” in a joint appearance with his challenger Senator Chris Van Hollen shortly after winning the party’s leadership election.",
+      "url": "https://www.staradvertiser.com/2026/12/01/breaking-news/senate-democrats-reelect-schumer-leader-vows-economic-populism/",
+      "source": "Honolulu Star-Advertiser",
+      "publisher": "Honolulu Star-Advertiser",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T19:30:00+00:00",
+      "collected_at": "2026-12-01T20:44:06.602808+00:00"
+    },
+    {
+      "id": "ce31da99cd42b0e2",
+      "title": "With costly legal bills, Greenville Co. moves to reshape its Planning Commission, development rules",
+      "summary": "At the heart of the potential changes are questions over how Greenville County can avoid future costly legal battles that developers bring.",
+      "url": "https://www.postandcourier.com/greenville/news/greenville-county-planning-development-rules/article_d5a33a4a-3afb-49d3-b7bd-d68e8353f528.html",
+      "source": "The Post and Courier",
+      "publisher": "The Post and Courier",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T19:30:00+00:00",
+      "collected_at": "2026-12-01T20:45:08.799993+00:00"
+    },
+    {
+      "id": "20f1be1e96ed1722",
+      "title": "Phil Hands cartoon: Madison police still have work to do after Corey Ruiz killing",
+      "summary": "",
+      "url": "https://madison.com/opinion/cartoon/article_3b3358eb-1f75-4e87-ba49-d8aec6337b86.html",
+      "source": "Wisconsin State Journal",
+      "publisher": "Wisconsin State Journal",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T19:30:00+00:00",
+      "collected_at": "2026-12-01T20:45:18.763079+00:00"
     },
     {
       "id": "77bcf49f74b38582",
@@ -236,20 +847,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T19:28:01+00:00",
-      "collected_at": "2026-12-01T19:38:32.213981+00:00"
-    },
-    {
-      "id": "969acde574c1db25",
-      "title": "No snow in sight, and another warmup coming after a toasty November in Philly",
-      "summary": "The storminess may be a \"precursor\" to what's to come this winter.",
-      "url": "https://www.inquirer.com/weather/el-nino-snow-december-winter-forecast-20261201.html",
-      "source": "The Philadelphia Inquirer",
-      "publisher": "The Philadelphia Inquirer",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-01T19:27:08+00:00",
-      "collected_at": "2026-12-01T19:38:32.345059+00:00"
+      "collected_at": "2026-12-01T20:43:50.254435+00:00"
     },
     {
       "id": "d398e942cdc88f42",
@@ -288,7 +886,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T19:25:01+00:00",
-      "collected_at": "2026-12-01T19:37:50.688631+00:00"
+      "collected_at": "2026-12-01T20:43:38.450872+00:00"
     },
     {
       "id": "02805e6bc3925fcb",
@@ -301,24 +899,11 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T19:24:32+00:00",
-      "collected_at": "2026-12-01T19:42:56.121669+00:00"
-    },
-    {
-      "id": "567a5ef46c828c16",
-      "title": "Why is the City Hall Christmas tree so small? Blame a cold spring.",
-      "summary": "While Philadelphia's holiday tree is a bit shorter this year, Christmas tree growth across the region and country holds strong.",
-      "url": "https://www.inquirer.com/things-to-do/holidays/city-hall-holiday-tree-smaller-christmas-center-city-20261201.html",
-      "source": "The Philadelphia Inquirer",
-      "publisher": "The Philadelphia Inquirer",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-01T19:21:25+00:00",
-      "collected_at": "2026-12-01T19:38:32.879169+00:00"
+      "collected_at": "2026-12-01T20:45:25.061981+00:00"
     },
     {
       "id": "d9848be51a05f0da",
-      "title": "Judge to sentence man found guilty of cruelty to flamingo he stole from Strip resort",
+      "title": "Judge orders probation for man found guilty of cruelty to flamingo he stole from Strip resort",
       "summary": "Mitchell Fairbarn, a visitor from Canada, testified that he drank 30 to 40 beers before the incident. Authorities alleged that he tortured Peachy the flamingo.",
       "url": "https://www.reviewjournal.com/crime/courts/judge-to-sentence-man-found-guilty-of-cruelty-to-flamingo-he-stole-from-strip-resort-3921234/",
       "source": "Las Vegas Review-Journal",
@@ -327,7 +912,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T19:20:34+00:00",
-      "collected_at": "2026-12-01T19:39:44.570313+00:00"
+      "collected_at": "2026-12-01T20:44:05.617564+00:00"
     },
     {
       "id": "e5a9e6fa0f5e24f9",
@@ -340,7 +925,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T19:20:00+00:00",
-      "collected_at": "2026-12-01T19:38:56.432157+00:00"
+      "collected_at": "2026-12-01T20:43:56.080661+00:00"
     },
     {
       "id": "ba3774ab46d7d266",
@@ -366,7 +951,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T19:16:36+00:00",
-      "collected_at": "2026-12-01T19:41:42.894192+00:00"
+      "collected_at": "2026-12-01T20:45:04.408695+00:00"
     },
     {
       "id": "cbef9f9ca692669c",
@@ -379,7 +964,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T19:15:20+00:00",
-      "collected_at": "2026-12-01T19:42:52.338880+00:00"
+      "collected_at": "2026-12-01T20:45:13.302879+00:00"
     },
     {
       "id": "1cc8c7031e9d0ee0",
@@ -392,7 +977,20 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T19:15:00+00:00",
-      "collected_at": "2026-12-01T19:42:03.109563+00:00"
+      "collected_at": "2026-12-01T20:45:09.093891+00:00"
+    },
+    {
+      "id": "b70bf1fbab1df49a",
+      "title": "Wisconsin men's hockey forwards get Big Ten's top two weekly stars",
+      "summary": "The Badgers' Zach Wooten and Grady Deering were the top scorers of the week in the Big Ten.",
+      "url": "https://madison.com/sports/college/hockey/men/article_80c51ac6-da30-5c08-bca2-2126133f1b9f.html",
+      "source": "Wisconsin State Journal",
+      "publisher": "Wisconsin State Journal",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T19:13:00+00:00",
+      "collected_at": "2026-12-01T20:45:18.865774+00:00"
     },
     {
       "id": "125dd978b6cc4281",
@@ -405,7 +1003,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T19:12:51+00:00",
-      "collected_at": "2026-12-01T19:39:54.146300+00:00"
+      "collected_at": "2026-12-01T20:44:08.960030+00:00"
     },
     {
       "id": "1baf879f3441a7a9",
@@ -418,7 +1016,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T19:12:17+00:00",
-      "collected_at": "2026-12-01T19:42:50.495263+00:00"
+      "collected_at": "2026-12-01T20:45:11.100634+00:00"
     },
     {
       "id": "c64fc18ad99ce91b",
@@ -431,7 +1029,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T19:08:48+00:00",
-      "collected_at": "2026-12-01T19:37:51.111467+00:00"
+      "collected_at": "2026-12-01T20:43:38.623424+00:00"
     },
     {
       "id": "1f69eb06b7d6e9d6",
@@ -444,7 +1042,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T19:08:14+00:00",
-      "collected_at": "2026-12-01T19:39:54.264975+00:00"
+      "collected_at": "2026-12-01T20:44:09.260897+00:00"
     },
     {
       "id": "0372162d940aebf7",
@@ -457,7 +1055,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T19:08:00+00:00",
-      "collected_at": "2026-12-01T19:39:51.006110+00:00"
+      "collected_at": "2026-12-01T20:44:06.755825+00:00"
     },
     {
       "id": "3fa2810fc6b3a6da",
@@ -483,7 +1081,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T19:05:05+00:00",
-      "collected_at": "2026-12-01T19:37:30.535074+00:00"
+      "collected_at": "2026-12-01T20:43:21.654480+00:00"
     },
     {
       "id": "ff2b07a8ab9d4f34",
@@ -496,7 +1094,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T19:04:16+00:00",
-      "collected_at": "2026-12-01T19:42:52.405250+00:00"
+      "collected_at": "2026-12-01T20:45:15.494976+00:00"
     },
     {
       "id": "ae37e104aad2761f",
@@ -509,7 +1107,33 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T19:01:13+00:00",
-      "collected_at": "2026-12-01T19:37:51.543514+00:00"
+      "collected_at": "2026-12-01T20:43:38.711749+00:00"
+    },
+    {
+      "id": "90f2407a49a88bdf",
+      "title": "What research found about the materials used to make blankets and stuffed animals",
+      "summary": "Naturepedic reports that many baby soft goods contain hidden chemicals, with no federal restrictions on harmful substances like PFAS.",
+      "url": "https://www.stltoday.com/life-entertainment/nation-world/parenting/article_791c6308-8419-575e-966c-e079097a1c5f.html",
+      "source": "St. Louis Post-Dispatch",
+      "publisher": "St. Louis Post-Dispatch",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T19:00:10+00:00",
+      "collected_at": "2026-12-01T20:43:56.318424+00:00"
+    },
+    {
+      "id": "386ebfbeeb51f8d2",
+      "title": "What research found about the materials used to make blankets and stuffed animals",
+      "summary": "Naturepedic reports that many baby soft goods contain hidden chemicals, with no federal restrictions on harmful substances like PFAS.",
+      "url": "https://buffalonews.com/life-entertainment/nation-world/parenting/article_e9daf6e9-c875-57b3-9b62-6d3af61af825.html",
+      "source": "The Buffalo News",
+      "publisher": "The Buffalo News",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T19:00:10+00:00",
+      "collected_at": "2026-12-01T20:45:04.590014+00:00"
     },
     {
       "id": "d75e60f857f2f701",
@@ -535,7 +1159,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T19:00:08+00:00",
-      "collected_at": "2026-12-01T19:39:44.812483+00:00"
+      "collected_at": "2026-12-01T20:44:06.017063+00:00"
     },
     {
       "id": "f897df2da9e3cea1",
@@ -561,7 +1185,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T18:59:28+00:00",
-      "collected_at": "2026-12-01T19:38:33.801608+00:00"
+      "collected_at": "2026-12-01T20:43:51.037372+00:00"
     },
     {
       "id": "849f64f253006f6a",
@@ -574,7 +1198,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T18:53:33+00:00",
-      "collected_at": "2026-12-01T19:37:52.018756+00:00"
+      "collected_at": "2026-12-01T20:43:38.792944+00:00"
     },
     {
       "id": "9358d657b3c297d9",
@@ -587,7 +1211,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T18:53:06+00:00",
-      "collected_at": "2026-12-01T19:38:13.314310+00:00"
+      "collected_at": "2026-12-01T20:43:43.595733+00:00"
     },
     {
       "id": "29869718af538f40",
@@ -613,7 +1237,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T18:47:17+00:00",
-      "collected_at": "2026-12-01T19:37:52.457809+00:00"
+      "collected_at": "2026-12-01T20:43:38.894228+00:00"
     },
     {
       "id": "303306ae4aa809aa",
@@ -626,7 +1250,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T18:43:48+00:00",
-      "collected_at": "2026-12-01T19:42:50.555704+00:00"
+      "collected_at": "2026-12-01T20:45:11.234376+00:00"
     },
     {
       "id": "5d961b0a8d45c18b",
@@ -639,7 +1263,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T18:43:26+00:00",
-      "collected_at": "2026-12-01T19:44:38.661059+00:00"
+      "collected_at": "2026-12-01T20:45:36.395849+00:00"
     },
     {
       "id": "5dd808bfdbef7098",
@@ -652,7 +1276,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T18:42:34+00:00",
-      "collected_at": "2026-12-01T19:40:13.902960+00:00"
+      "collected_at": "2026-12-01T20:44:26.871845+00:00"
     },
     {
       "id": "ec1e247875a2a257",
@@ -665,7 +1289,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T18:42:09+00:00",
-      "collected_at": "2026-12-01T19:39:54.466438+00:00"
+      "collected_at": "2026-12-01T20:44:09.687685+00:00"
     },
     {
       "id": "5a6cb72ab76b70f1",
@@ -704,7 +1328,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T18:36:00+00:00",
-      "collected_at": "2026-12-01T19:38:57.020174+00:00"
+      "collected_at": "2026-12-01T20:43:56.586515+00:00"
     },
     {
       "id": "6c73143fe5c5b557",
@@ -717,7 +1341,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T18:35:40+00:00",
-      "collected_at": "2026-12-01T19:42:50.893641+00:00"
+      "collected_at": "2026-12-01T20:45:11.354560+00:00"
     },
     {
       "id": "5efaf2722965cb5a",
@@ -730,7 +1354,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T18:31:13+00:00",
-      "collected_at": "2026-12-01T19:37:52.926557+00:00"
+      "collected_at": "2026-12-01T20:43:39.077145+00:00"
     },
     {
       "id": "36ff0f548563d617",
@@ -743,7 +1367,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T18:30:00+00:00",
-      "collected_at": "2026-12-01T19:38:57.566292+00:00"
+      "collected_at": "2026-12-01T20:43:56.827461+00:00"
     },
     {
       "id": "395f29556e1bf9d9",
@@ -756,7 +1380,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T18:30:00+00:00",
-      "collected_at": "2026-12-01T19:39:51.086193+00:00"
+      "collected_at": "2026-12-01T20:44:06.837881+00:00"
     },
     {
       "id": "a97fb939c0fc37be",
@@ -769,7 +1393,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T18:30:00+00:00",
-      "collected_at": "2026-12-01T19:41:43.273150+00:00"
+      "collected_at": "2026-12-01T20:45:04.749808+00:00"
     },
     {
       "id": "78aca9308fc63e2e",
@@ -782,7 +1406,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T18:30:00+00:00",
-      "collected_at": "2026-12-01T19:42:03.594294+00:00"
+      "collected_at": "2026-12-01T20:45:09.427005+00:00"
     },
     {
       "id": "0af595918c6c7ddc",
@@ -808,7 +1432,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T18:26:19+00:00",
-      "collected_at": "2026-12-01T19:39:54.566231+00:00"
+      "collected_at": "2026-12-01T20:44:09.929480+00:00"
     },
     {
       "id": "022b6db01113edc6",
@@ -821,7 +1445,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T18:26:06+00:00",
-      "collected_at": "2026-12-01T19:44:38.744286+00:00"
+      "collected_at": "2026-12-01T20:45:36.565635+00:00"
     },
     {
       "id": "fe19702e8da9fa12",
@@ -834,7 +1458,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T18:26:03+00:00",
-      "collected_at": "2026-12-01T19:42:52.466037+00:00"
+      "collected_at": "2026-12-01T20:45:15.912977+00:00"
     },
     {
       "id": "4a7b84d8e7665e9e",
@@ -847,7 +1471,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T18:20:59+00:00",
-      "collected_at": "2026-12-01T19:37:53.361963+00:00"
+      "collected_at": "2026-12-01T20:43:39.274950+00:00"
     },
     {
       "id": "b4a41798ba385f93",
@@ -860,7 +1484,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T18:18:46+00:00",
-      "collected_at": "2026-12-01T19:39:32.950005+00:00"
+      "collected_at": "2026-12-01T20:44:00.277400+00:00"
     },
     {
       "id": "67843cc865921465",
@@ -873,7 +1497,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T18:16:19+00:00",
-      "collected_at": "2026-12-01T19:37:53.794571+00:00"
+      "collected_at": "2026-12-01T20:43:39.461546+00:00"
     },
     {
       "id": "312f3508383eaab6",
@@ -886,7 +1510,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T18:15:00+00:00",
-      "collected_at": "2026-12-01T19:38:58.053293+00:00"
+      "collected_at": "2026-12-01T20:43:57.079177+00:00"
     },
     {
       "id": "9bf2b43460f972e5",
@@ -899,7 +1523,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T18:15:00+00:00",
-      "collected_at": "2026-12-01T19:41:43.646691+00:00"
+      "collected_at": "2026-12-01T20:45:04.843716+00:00"
     },
     {
       "id": "613f35a4110678bb",
@@ -912,7 +1536,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T18:13:34+00:00",
-      "collected_at": "2026-12-01T19:42:50.956025+00:00"
+      "collected_at": "2026-12-01T20:45:11.829556+00:00"
     },
     {
       "id": "17f1601ae3fd5aec",
@@ -925,7 +1549,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T18:12:01+00:00",
-      "collected_at": "2026-12-01T19:37:54.249692+00:00"
+      "collected_at": "2026-12-01T20:43:39.635419+00:00"
     },
     {
       "id": "b9301ac73d8c7473",
@@ -938,7 +1562,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T18:10:08+00:00",
-      "collected_at": "2026-12-01T19:38:23.759545+00:00"
+      "collected_at": "2026-12-01T20:43:46.065457+00:00"
     },
     {
       "id": "6e4fa2ca1e25c262",
@@ -951,7 +1575,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T18:08:18+00:00",
-      "collected_at": "2026-12-01T19:39:54.368885+00:00"
+      "collected_at": "2026-12-01T20:44:09.395430+00:00"
     },
     {
       "id": "d9967738cbec57ba",
@@ -1003,7 +1627,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T18:07:00+00:00",
-      "collected_at": "2026-12-01T19:42:04.088428+00:00"
+      "collected_at": "2026-12-01T20:45:09.669367+00:00"
     },
     {
       "id": "391a3548929bf5e6",
@@ -1029,7 +1653,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T18:02:00+00:00",
-      "collected_at": "2026-12-01T19:39:54.776976+00:00"
+      "collected_at": "2026-12-01T20:44:10.142690+00:00"
     },
     {
       "id": "555b65f025a507d0",
@@ -1133,7 +1757,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T18:00:00+00:00",
-      "collected_at": "2026-12-01T19:42:04.569360+00:00"
+      "collected_at": "2026-12-01T20:45:09.959824+00:00"
     },
     {
       "id": "e139d55ab81929b9",
@@ -1224,7 +1848,20 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T17:50:49+00:00",
-      "collected_at": "2026-12-01T19:42:51.070183+00:00"
+      "collected_at": "2026-12-01T20:45:12.073899+00:00"
+    },
+    {
+      "id": "19ca9bf540e525e9",
+      "title": "Democrats should end lawmaker exemption from records rule | Peter Cameron",
+      "summary": "",
+      "url": "https://madison.com/opinion/column/article_a9c70d3b-16bf-47e8-9653-d55a0426eae4.html",
+      "source": "Wisconsin State Journal",
+      "publisher": "Wisconsin State Journal",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T17:50:00+00:00",
+      "collected_at": "2026-12-01T20:45:19.001377+00:00"
     },
     {
       "id": "9d567120ca5f157e",
@@ -1237,7 +1874,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T17:49:20+00:00",
-      "collected_at": "2026-12-01T19:44:38.823457+00:00"
+      "collected_at": "2026-12-01T20:45:37.650614+00:00"
     },
     {
       "id": "ac0b9bdae23ad30f",
@@ -1250,7 +1887,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T17:47:03+00:00",
-      "collected_at": "2026-12-01T19:42:51.127662+00:00"
+      "collected_at": "2026-12-01T20:45:12.258073+00:00"
     },
     {
       "id": "107f18d963d9281a",
@@ -1302,7 +1939,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T17:42:51+00:00",
-      "collected_at": "2026-12-01T19:44:38.897157+00:00"
+      "collected_at": "2026-12-01T20:45:37.877886+00:00"
     },
     {
       "id": "59d5fc878500d38e",
@@ -1315,7 +1952,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T17:42:27+00:00",
-      "collected_at": "2026-12-01T19:39:33.145892+00:00"
+      "collected_at": "2026-12-01T20:44:00.128770+00:00"
     },
     {
       "id": "9ce915bdfa33e9b2",
@@ -1341,7 +1978,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T17:40:00+00:00",
-      "collected_at": "2026-12-01T19:39:51.145663+00:00"
+      "collected_at": "2026-12-01T20:44:06.941906+00:00"
     },
     {
       "id": "7ad877988bba34f7",
@@ -1432,7 +2069,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T17:32:04+00:00",
-      "collected_at": "2026-12-01T19:42:51.189054+00:00"
+      "collected_at": "2026-12-01T20:45:12.413772+00:00"
     },
     {
       "id": "8386994e07ad113b",
@@ -1523,7 +2160,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T17:25:17+00:00",
-      "collected_at": "2026-12-01T19:38:23.834708+00:00"
+      "collected_at": "2026-12-01T20:43:46.170337+00:00"
     },
     {
       "id": "01e8b2535b5c73ae",
@@ -1575,7 +2212,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T17:20:00+00:00",
-      "collected_at": "2026-12-01T19:39:51.222325+00:00"
+      "collected_at": "2026-12-01T20:44:07.038720+00:00"
     },
     {
       "id": "92d0e6721e19bfcd",
@@ -1588,7 +2225,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T17:19:07+00:00",
-      "collected_at": "2026-12-01T19:38:23.900252+00:00"
+      "collected_at": "2026-12-01T20:43:46.267004+00:00"
     },
     {
       "id": "587130d356cb5c30",
@@ -1601,7 +2238,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T17:18:09+00:00",
-      "collected_at": "2026-12-01T19:38:02.895544+00:00"
+      "collected_at": "2026-12-01T20:43:41.498143+00:00"
     },
     {
       "id": "be751503e60e5f26",
@@ -1614,7 +2251,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T17:17:07+00:00",
-      "collected_at": "2026-12-01T19:42:51.246866+00:00"
+      "collected_at": "2026-12-01T20:45:12.509125+00:00"
     },
     {
       "id": "887be318d97028fa",
@@ -1627,7 +2264,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T17:16:25+00:00",
-      "collected_at": "2026-12-01T19:39:55.052054+00:00"
+      "collected_at": "2026-12-01T20:44:10.498966+00:00"
     },
     {
       "id": "9d764d78a20f2cc9",
@@ -1653,7 +2290,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T17:07:01+00:00",
-      "collected_at": "2026-12-01T19:44:38.968877+00:00"
+      "collected_at": "2026-12-01T20:45:38.103479+00:00"
     },
     {
       "id": "217aa001607892bf",
@@ -1692,7 +2329,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T17:02:39+00:00",
-      "collected_at": "2026-12-01T19:38:23.967585+00:00"
+      "collected_at": "2026-12-01T20:43:46.343714+00:00"
     },
     {
       "id": "ba2b8add8990e121",
@@ -1705,7 +2342,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T17:00:54+00:00",
-      "collected_at": "2026-12-01T19:44:39.033638+00:00"
+      "collected_at": "2026-12-01T20:45:38.321160+00:00"
     },
     {
       "id": "0b0457cc23447a70",
@@ -1783,7 +2420,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T17:00:00+00:00",
-      "collected_at": "2026-12-01T19:39:51.284945+00:00"
+      "collected_at": "2026-12-01T20:44:07.129625+00:00"
     },
     {
       "id": "fcb5a3ed2e01e1fd",
@@ -1809,7 +2446,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T17:00:00+00:00",
-      "collected_at": "2026-12-01T19:44:39.115932+00:00"
+      "collected_at": "2026-12-01T20:45:38.439968+00:00"
     },
     {
       "id": "84bde9b4ea55d6c5",
@@ -1822,7 +2459,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T16:59:40+00:00",
-      "collected_at": "2026-12-01T19:38:34.396747+00:00"
+      "collected_at": "2026-12-01T20:43:50.828571+00:00"
     },
     {
       "id": "e2ac8349b041b768",
@@ -1861,7 +2498,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T16:57:12+00:00",
-      "collected_at": "2026-12-01T19:42:51.306217+00:00"
+      "collected_at": "2026-12-01T20:45:12.622294+00:00"
     },
     {
       "id": "bdcf1db2fb837fcb",
@@ -1887,7 +2524,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T16:54:50+00:00",
-      "collected_at": "2026-12-01T19:37:15.276320+00:00"
+      "collected_at": "2026-12-01T20:43:13.806009+00:00"
     },
     {
       "id": "74b8ec11a932d6a7",
@@ -1916,6 +2553,19 @@
       "collected_at": "2026-12-01T19:38:00.156515+00:00"
     },
     {
+      "id": "1510a41743b4ab20",
+      "title": "Flags ordered to half-staff Tuesday in honor of World War II veteran who died in Pearl Harbor attack",
+      "summary": "Gov. Tony Evers ordered the flags to be lowered Tuesday, the day U.S. Navy Boatswain’s Mate Second Class Kenneth Mace Gift’s remains will be buried in Blanchardville.",
+      "url": "https://madison.com/news/state-regional/government-politics/article_36ae830c-42a9-4516-986c-810073e1384e.html",
+      "source": "Wisconsin State Journal",
+      "publisher": "Wisconsin State Journal",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T16:52:00+00:00",
+      "collected_at": "2026-12-01T20:45:19.135477+00:00"
+    },
+    {
       "id": "414b728338ffdd5e",
       "title": "Recount confirms Massie defeats McCabe in Mat-Su state House race by 3 votes",
       "summary": "An appeal to state courts is still possible. Recounts in two other state House races are scheduled this week.",
@@ -1926,7 +2576,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T16:50:18+00:00",
-      "collected_at": "2026-12-01T19:39:55.195755+00:00"
+      "collected_at": "2026-12-01T20:44:10.811814+00:00"
     },
     {
       "id": "936865a4603e6bf3",
@@ -1952,7 +2602,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T16:44:17+00:00",
-      "collected_at": "2026-12-01T19:37:14.964757+00:00"
+      "collected_at": "2026-12-01T20:43:13.572643+00:00"
     },
     {
       "id": "c9705759c46c8107",
@@ -2004,11 +2654,11 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T16:39:17+00:00",
-      "collected_at": "2026-12-01T19:38:24.029584+00:00"
+      "collected_at": "2026-12-01T20:43:46.448573+00:00"
     },
     {
       "id": "29569136dc69d1f7",
-      "title": "Storm pounds Southern California with potential for deadly flash flooding",
+      "title": "Storm pounds Southern California with extreme rains and causing water rescues",
       "summary": "The monster storm could dump torrential rains as far inland as Las Vegas and huge amounts of snow across the highest elevations of Nevada’s southern mountain ranges.",
       "url": "https://www.adn.com/nation-world/2026/12/01/storm-pounds-southern-california-with-potential-for-deadly-flash-flooding/",
       "source": "Anchorage Daily News",
@@ -2017,7 +2667,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T16:38:13+00:00",
-      "collected_at": "2026-12-01T19:39:55.413306+00:00"
+      "collected_at": "2026-12-01T20:44:08.619040+00:00"
     },
     {
       "id": "a50645fd5417cecd",
@@ -2095,7 +2745,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T16:35:00+00:00",
-      "collected_at": "2026-12-01T16:46:03.004621+00:00"
+      "collected_at": "2026-12-01T20:45:19.288452+00:00"
     },
     {
       "id": "6a7869b6c2e64da1",
@@ -2173,7 +2823,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T16:30:00+00:00",
-      "collected_at": "2026-12-01T19:39:51.343748+00:00"
+      "collected_at": "2026-12-01T20:44:07.211692+00:00"
     },
     {
       "id": "81e5aecb7eb0777f",
@@ -2277,7 +2927,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T16:14:00+00:00",
-      "collected_at": "2026-12-01T16:46:03.438836+00:00"
+      "collected_at": "2026-12-01T20:45:19.424488+00:00"
     },
     {
       "id": "c0581767f21dd794",
@@ -2290,7 +2940,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T16:13:14+00:00",
-      "collected_at": "2026-12-01T19:39:54.879259+00:00"
+      "collected_at": "2026-12-01T20:44:10.373732+00:00"
     },
     {
       "id": "fa3e040321052a67",
@@ -2303,7 +2953,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T16:12:27+00:00",
-      "collected_at": "2026-12-01T19:39:33.718267+00:00"
+      "collected_at": "2026-12-01T20:44:00.602341+00:00"
     },
     {
       "id": "df775216e01878ac",
@@ -2316,7 +2966,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T16:12:27+00:00",
-      "collected_at": "2026-12-01T19:44:40.181400+00:00"
+      "collected_at": "2026-12-01T20:45:38.534508+00:00"
     },
     {
       "id": "e571926ac04c0b6c",
@@ -2381,7 +3031,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T16:01:05+00:00",
-      "collected_at": "2026-12-01T19:37:16.201752+00:00"
+      "collected_at": "2026-12-01T20:43:14.632526+00:00"
     },
     {
       "id": "84b7eb039406d720",
@@ -2420,7 +3070,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T16:00:00+00:00",
-      "collected_at": "2026-12-01T19:39:51.418246+00:00"
+      "collected_at": "2026-12-01T20:44:07.313485+00:00"
     },
     {
       "id": "c7a611fc0020d8e1",
@@ -2433,7 +3083,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T16:00:00+00:00",
-      "collected_at": "2026-12-01T19:42:57.027375+00:00"
+      "collected_at": "2026-12-01T20:45:26.363159+00:00"
     },
     {
       "id": "5367b3a660c20fc0",
@@ -2459,7 +3109,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T15:58:01+00:00",
-      "collected_at": "2026-12-01T19:37:44.942272+00:00"
+      "collected_at": "2026-12-01T20:43:33.535410+00:00"
     },
     {
       "id": "544422faa84dc6f6",
@@ -2472,7 +3122,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T15:54:53+00:00",
-      "collected_at": "2026-12-01T19:39:33.281442+00:00"
+      "collected_at": "2026-12-01T20:44:00.486128+00:00"
     },
     {
       "id": "6b90fead4605e8ad",
@@ -2498,7 +3148,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T15:42:00+00:00",
-      "collected_at": "2026-12-01T16:46:03.831844+00:00"
+      "collected_at": "2026-12-01T20:45:19.583699+00:00"
     },
     {
       "id": "6a8ec85d5dc28b55",
@@ -2511,7 +3161,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T15:36:57+00:00",
-      "collected_at": "2026-12-01T19:37:45.010087+00:00"
+      "collected_at": "2026-12-01T20:43:33.649253+00:00"
     },
     {
       "id": "24842b626b6e74b8",
@@ -2706,7 +3356,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T15:17:25+00:00",
-      "collected_at": "2026-12-01T19:37:15.892055+00:00"
+      "collected_at": "2026-12-01T20:43:14.264466+00:00"
     },
     {
       "id": "0c901f43466e8eca",
@@ -2823,7 +3473,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T15:00:00+00:00",
-      "collected_at": "2026-12-01T19:39:35.079807+00:00"
+      "collected_at": "2026-12-01T20:44:01.704963+00:00"
     },
     {
       "id": "d8670606465b71e9",
@@ -2836,7 +3486,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T15:00:00+00:00",
-      "collected_at": "2026-12-01T19:39:51.478956+00:00"
+      "collected_at": "2026-12-01T20:44:07.395770+00:00"
     },
     {
       "id": "2a435623718b9947",
@@ -2875,7 +3525,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T14:50:35+00:00",
-      "collected_at": "2026-12-01T19:38:04.040602+00:00"
+      "collected_at": "2026-12-01T20:43:43.066458+00:00"
     },
     {
       "id": "e046b9c2abaa9bc2",
@@ -2953,7 +3603,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T14:31:03+00:00",
-      "collected_at": "2026-12-01T19:42:57.078084+00:00"
+      "collected_at": "2026-12-01T20:45:26.839361+00:00"
     },
     {
       "id": "e96e02f15acf4a06",
@@ -3057,7 +3707,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T14:26:50+00:00",
-      "collected_at": "2026-12-01T19:39:35.928819+00:00"
+      "collected_at": "2026-12-01T20:44:02.276467+00:00"
     },
     {
       "id": "83a1a2ba9de1f5a6",
@@ -3174,7 +3824,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T14:11:21+00:00",
-      "collected_at": "2026-12-01T19:37:25.429717+00:00"
+      "collected_at": "2026-12-01T20:43:16.596236+00:00"
     },
     {
       "id": "a2b1c0ff896322d5",
@@ -3317,7 +3967,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T14:00:07+00:00",
-      "collected_at": "2026-12-01T19:39:34.921340+00:00"
+      "collected_at": "2026-12-01T20:44:01.293609+00:00"
     },
     {
       "id": "41f8f920822298ae",
@@ -3473,7 +4123,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T13:46:27+00:00",
-      "collected_at": "2026-12-01T19:37:30.241743+00:00"
+      "collected_at": "2026-12-01T20:43:21.538292+00:00"
     },
     {
       "id": "4a8376c4d3ef1038",
@@ -3577,7 +4227,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T13:28:00+00:00",
-      "collected_at": "2026-12-01T19:39:51.540104+00:00"
+      "collected_at": "2026-12-01T20:44:07.487752+00:00"
     },
     {
       "id": "e72541368f49ea68",
@@ -3616,7 +4266,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T13:16:00+00:00",
-      "collected_at": "2026-12-01T16:46:04.722526+00:00"
+      "collected_at": "2026-12-01T20:45:19.845336+00:00"
     },
     {
       "id": "c4f3cab34bbaf659",
@@ -3629,7 +4279,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T13:15:00+00:00",
-      "collected_at": "2026-12-01T16:46:04.263685+00:00"
+      "collected_at": "2026-12-01T20:45:19.712442+00:00"
     },
     {
       "id": "e7094c29973a4a85",
@@ -3668,7 +4318,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T13:10:00+00:00",
-      "collected_at": "2026-12-01T16:46:05.162309+00:00"
+      "collected_at": "2026-12-01T20:45:19.972574+00:00"
     },
     {
       "id": "6437fd79eb3ee8a8",
@@ -3772,7 +4422,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T13:00:01+00:00",
-      "collected_at": "2026-12-01T19:40:14.100182+00:00"
+      "collected_at": "2026-12-01T20:44:27.104447+00:00"
     },
     {
       "id": "9b1f89f9b33f5fb3",
@@ -3785,7 +4435,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T13:00:01+00:00",
-      "collected_at": "2026-12-01T19:40:14.534067+00:00"
+      "collected_at": "2026-12-01T20:44:27.263753+00:00"
     },
     {
       "id": "12e9886f85d258c5",
@@ -3811,7 +4461,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T13:00:00+00:00",
-      "collected_at": "2026-12-01T19:40:14.732742+00:00"
+      "collected_at": "2026-12-01T20:44:27.530120+00:00"
     },
     {
       "id": "9d623fd7845c41d7",
@@ -3824,7 +4474,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T13:00:00+00:00",
-      "collected_at": "2026-12-01T19:40:14.957285+00:00"
+      "collected_at": "2026-12-01T20:44:27.779393+00:00"
     },
     {
       "id": "6b376c3a75002330",
@@ -4006,7 +4656,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T12:41:00+00:00",
-      "collected_at": "2026-12-01T19:42:57.426305+00:00"
+      "collected_at": "2026-12-01T20:45:27.424205+00:00"
     },
     {
       "id": "626a426466534046",
@@ -4071,7 +4721,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T12:30:16+00:00",
-      "collected_at": "2026-12-01T19:37:39.399664+00:00"
+      "collected_at": "2026-12-01T20:43:27.275399+00:00"
     },
     {
       "id": "05769a23c30a289e",
@@ -4214,7 +4864,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T12:02:35+00:00",
-      "collected_at": "2026-12-01T19:37:15.582431+00:00"
+      "collected_at": "2026-12-01T20:43:14.152573+00:00"
     },
     {
       "id": "f7b50ac443157531",
@@ -4553,659 +5203,13 @@
       "priority": false,
       "published_at": "2026-12-01T11:30:00+00:00",
       "collected_at": "2026-12-01T19:42:01.338591+00:00"
-    },
-    {
-      "id": "c686b774f27e6a75",
-      "title": "Reserve Bank chief says she has the ‘guts’ to fight ‘uncomfortably’ high inflation",
-      "summary": "Michele Bullock says spending cuts could help fight price pressure but interest rates remained the best weapon Get our daily political email , free app or daily news podcast The Reserve Bank governor has said government spending cuts and project delays could help fight “uncomfortably high” inflation, while warning against “random” cuts. Speaking in Sydney on Tuesday night, Michele Bullock said tackling inflation was still the ultimate aim and that unemployment would rise as a result, but she predicted Australia would avoid “stagflation” or recession. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/01/reserve-bank-chief-warns-against-random-spending-cuts-to-fight-uncomfortably-high-inflation",
-      "source": "The Guardian World",
-      "publisher": "The Guardian World",
-      "region": "世界",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-01T11:25:40+00:00",
-      "collected_at": "2026-12-01T19:38:05.282464+00:00"
-    },
-    {
-      "id": "f5b988f6742b13a7",
-      "title": "Why is North Korea’s Kim Jong Un visiting China now?",
-      "summary": "Analysts see the visit as an opportunity for North Korea to renew diplomacy with the US through China's help.",
-      "url": "https://www.aljazeera.com/news/2026/12/1/why-is-north-koreas-kim-jong-un-visiting-china-now?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "publisher": "Al Jazeera English",
-      "region": "世界",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-01T11:17:08+00:00",
-      "collected_at": "2026-12-01T16:40:59.963010+00:00"
-    },
-    {
-      "id": "297660f1f811dc25",
-      "title": "French mother sentenced to 16 years for role as IS propagandist",
-      "summary": "Émilie König admitted joining the armed group in Syria and her role in radicalising others at a trial in Paris.",
-      "url": "https://www.bbc.co.uk/news/articles/cj04wgw4z6zno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Europe",
-      "publisher": "BBC Europe",
-      "region": "ヨーロッパ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-01T11:16:35+00:00",
-      "collected_at": "2026-12-01T19:37:45.769939+00:00"
-    },
-    {
-      "id": "9504afebe626e712",
-      "title": "Russian attacks kill six in Ukraine’s Kyiv region, one in Zaporizhia",
-      "summary": "Zelenskyy said the attacks on Kyiv involved four ballistic missiles, 36 cruise missiles and nearly 100 drones.",
-      "url": "https://www.aljazeera.com/news/2026/12/1/russian-daytime-attacks-kill-four-people-in-ukraines-capital-kyiv?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "publisher": "Al Jazeera English",
-      "region": "世界",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-01T11:15:45+00:00",
-      "collected_at": "2026-12-01T16:41:00.184057+00:00"
-    },
-    {
-      "id": "a9e2ef4f7b7bc286",
-      "title": "Letter: Hydrogen gas could help with global warming",
-      "summary": "An important benefit is that when burning hydrogen gas the hot exhaust gas is approximately 67% nitrogen and 33% water vapor - not carbon dioxide",
-      "url": "https://buffalonews.com/opinion/letters/article_f4d24dcf-c13e-479c-816a-9848e8203934.html",
-      "source": "The Buffalo News",
-      "publisher": "The Buffalo News",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-01T11:15:00+00:00",
-      "collected_at": "2026-12-01T16:45:02.131758+00:00"
-    },
-    {
-      "id": "def602bdc9b7ec6e",
-      "title": "Letter: Federal legislation could modernize grid",
-      "summary": "We must update and streamline the energy permitting process and the Bipartisan American Affordability and Jobs Act (BAAJA) does just that.",
-      "url": "https://buffalonews.com/opinion/letters/article_d100b787-bab9-41ec-969a-367c9d1ec5a9.html",
-      "source": "The Buffalo News",
-      "publisher": "The Buffalo News",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-01T11:15:00+00:00",
-      "collected_at": "2026-12-01T19:42:02.249266+00:00"
-    },
-    {
-      "id": "0ba61edebf8515c0",
-      "title": "Another Voice: New York State can be a model for eradicating PFAS from well water",
-      "summary": "An estimated one million private wells serve roughly two million New Yorkers, and most lack mandatory PFAS monitoring outside of specific industrial contamination zones or ongoing pilots.",
-      "url": "https://buffalonews.com/opinion/article_f47ac4b9-7164-41dd-94f8-505ba2ad1abb.html",
-      "source": "The Buffalo News",
-      "publisher": "The Buffalo News",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-01T11:15:00+00:00",
-      "collected_at": "2026-12-01T16:45:02.833815+00:00"
-    },
-    {
-      "id": "cd880d6dda42eb9b",
-      "title": "From parades to markets, December is packed with holiday events",
-      "summary": "Brandon Henson will perform from 6-9 p.m. Friday, Nov. 20, at the Rick N. Osbon Amphitheater, 2441 Whiskey Road, as part of the Aiken Towne Park Live Friday Night Concert Series. Admission is free.",
-      "url": "https://www.postandcourier.com/aikenstandard/entertainment/from-parades-to-markets-december-is-packed-with-holiday-events/article_88da4685-6c75-4dff-bedb-54415d77f3e4.html",
-      "source": "The Post and Courier",
-      "publisher": "The Post and Courier",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-01T11:15:00+00:00",
-      "collected_at": "2026-12-01T19:42:14.608324+00:00"
-    },
-    {
-      "id": "d174fdcf3f20a800",
-      "title": "Holiday festivities: Tree lightings open Aiken's Christmas season",
-      "summary": "The City of Aiken is preparing to usher in the holiday season with several events, including two tree lightings and a visit from Santa.",
-      "url": "https://www.postandcourier.com/aikenstandard/news/local/holiday-festivities-tree-lightings-open-aikens-christmas-season/article_d9adc606-7b61-49d7-b6b6-42581273ed33.html",
-      "source": "The Post and Courier",
-      "publisher": "The Post and Courier",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-01T11:15:00+00:00",
-      "collected_at": "2026-12-01T19:42:15.149913+00:00"
-    },
-    {
-      "id": "5538485c7fe049ae",
-      "title": "Florida’s children can’t wait for better autism policy | Column",
-      "summary": "",
-      "url": "https://www.tampabay.com/viewpoints/2026/12/01/florida-autistic-children-diagnosis-therapy/",
-      "source": "Tampa Bay Times",
-      "publisher": "Tampa Bay Times",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-01T11:10:00+00:00",
-      "collected_at": "2026-12-01T19:39:39.523411+00:00"
-    },
-    {
-      "id": "f0e63b317ddf608c",
-      "title": "What to know about Wisconsin men's basketball's opponent, Northwestern",
-      "summary": "Both Northwestern and the University of Wisconsin men's basketball team look to open Big Ten Conference play with a victory when they face off Tuesday night.",
-      "url": "https://madison.com/sports/college/basketball/men/article_06d4c34b-34f2-576f-ab85-6fc395caa2a4.html",
-      "source": "Wisconsin State Journal",
-      "publisher": "Wisconsin State Journal",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-01T11:03:00+00:00",
-      "collected_at": "2026-12-01T16:46:10.348441+00:00"
-    },
-    {
-      "id": "0782830fd63c90cf",
-      "title": "Lawmakers ask Army to investigate ‘outrageous failure’ in how it handled Iowa lead azide detonation",
-      "summary": "Several lawmakers have called for an investigation into the U.S. Army's handling of 5 tons of lead azide at an Iowa ammunition plant.",
-      "url": "https://www.seattletimes.com/seattle-news/health/lawmakers-ask-army-to-investigate-outrageous-failure-in-how-it-handled-iowa-lead-azide-detonation/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_seattle-news",
-      "source": "The Seattle Times",
-      "publisher": "The Seattle Times",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-01T11:01:14+00:00",
-      "collected_at": "2026-12-01T19:38:25.739177+00:00"
-    },
-    {
-      "id": "ebdda474c68a3a6e",
-      "title": "A Merchantville preschooler won a naming contest for Camden County’s new robot police dog",
-      "summary": "The name was selected out of more than 100 submissions from kids across Camden County.",
-      "url": "https://www.inquirer.com/south-jersey/camden-county-robot-dog-debo-20261201.html",
-      "source": "The Philadelphia Inquirer",
-      "publisher": "The Philadelphia Inquirer",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-01T11:01:00+00:00",
-      "collected_at": "2026-12-01T19:38:35.963045+00:00"
-    },
-    {
-      "id": "f0cf8dc76067b31a",
-      "title": "Lawmakers ask Army to investigate ‘outrageous failure’ in how it handled Iowa lead azide detonation",
-      "summary": "DES MOINES, Iowa (AP) — Several lawmakers on Tuesday called for an investigation into what they described as an “outrageous failure” of the U.S. Army to safely store 5 tons of lead azide at an Iowa ammunition plant and to transparently communicate plans to detonate the toxic material. Sen. Tammy Duckworth of Illinois initiated the […]",
-      "url": "https://www.bangordailynews.com/2026/12/01/nation/lawmakers-ask-army-to-investigate-outrageous-failure-in-how-it-handled-iowa-lead-azide-detonation/",
-      "source": "Bangor Daily News",
-      "publisher": "Bangor Daily News",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-01T11:00:16+00:00",
-      "collected_at": "2026-12-01T16:45:51.206669+00:00"
-    },
-    {
-      "id": "d6d1d1d495876236",
-      "title": "These Florida community colleges rank among America’s best",
-      "summary": "",
-      "url": "https://www.tampabay.com/news/education/2026/12/01/these-florida-community-colleges-rank-among-americas-best/",
-      "source": "Tampa Bay Times",
-      "publisher": "Tampa Bay Times",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-01T11:00:01+00:00",
-      "collected_at": "2026-12-01T19:39:39.647924+00:00"
-    },
-    {
-      "id": "ce2219c111fcb02a",
-      "title": "Flood fix for Sponge Docks worries Tarpon Springs business owners",
-      "summary": "",
-      "url": "https://www.tampabay.com/news/pinellas/2026/12/01/tarpon-springs-sponge-docks-flooding-construction-dodecanese-boulevard/",
-      "source": "Tampa Bay Times",
-      "publisher": "Tampa Bay Times",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-01T11:00:01+00:00",
-      "collected_at": "2026-12-01T19:39:39.817259+00:00"
-    },
-    {
-      "id": "3adabf5dc71a06fb",
-      "title": "California's biggest water agencies sue to challenge plan for central water hub",
-      "summary": "California's largest water agencies have sued the state over a new plan for the Sacramento-San Joaquin River Delta. They say it could severely restrict how much water they pump to cities.",
-      "url": "https://www.latimes.com/environment/story/2026-12-01/california-water-agencies-delta-plan",
-      "source": "Los Angeles Times",
-      "publisher": "Los Angeles Times",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-01T11:00:00+00:00",
-      "collected_at": "2026-12-01T19:38:13.420478+00:00"
-    },
-    {
-      "id": "856b3174951b58be",
-      "title": "California tribes warn sacred sites are at risk in federal permitting overhaul",
-      "summary": "The permitting changes would make tribal projects on reservations easier to build but also would limit protections for tribes' cultural sites off-reservation.",
-      "url": "https://www.latimes.com/environment/story/2026-12-01/california-tribes-say-sacred-sites-at-risk-in-federal-permitting-bill",
-      "source": "Los Angeles Times",
-      "publisher": "Los Angeles Times",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-01T11:00:00+00:00",
-      "collected_at": "2026-12-01T19:38:13.365494+00:00"
-    },
-    {
-      "id": "63be5a0b8e6641fa",
-      "title": "Tensions mount between ICE and LAPD as immigration agents linger outside city jails",
-      "summary": "U.S. Immigration and Customs Enforcement agents have gotten into standoffs with Los Angeles police officers in recent months as the federal authorities have sought to detain people being released from jail.",
-      "url": "https://www.latimes.com/california/story/2026-12-01/ice-lapd-tensions-jail-arrests",
-      "source": "Los Angeles Times",
-      "publisher": "Los Angeles Times",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-01T11:00:00+00:00",
-      "collected_at": "2026-12-01T19:38:13.476675+00:00"
-    },
-    {
-      "id": "0ffb5b966d12e522",
-      "title": "Letter: A welcome reminder of the good work done by sisters and nuns",
-      "summary": "Letter: Their work was overwhelmingly positive.",
-      "url": "https://www.stltoday.com/opinion/letters/article_50c2f749-17b3-40f7-a93f-0e00e49d780e.html",
-      "source": "St. Louis Post-Dispatch",
-      "publisher": "St. Louis Post-Dispatch",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-01T11:00:00+00:00",
-      "collected_at": "2026-12-01T19:39:23.223657+00:00"
-    },
-    {
-      "id": "3c235e756ecffc72",
-      "title": "Letter: Campaign spending limits could help ideas rise above attacks",
-      "summary": "Letter: Have you ever purchased a product because of constant promotion in the media, only to discover it didn’t live up to expectations?",
-      "url": "https://www.stltoday.com/opinion/letters/article_3d494bb6-4eb1-4816-881b-496e0fd92961.html",
-      "source": "St. Louis Post-Dispatch",
-      "publisher": "St. Louis Post-Dispatch",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-01T11:00:00+00:00",
-      "collected_at": "2026-12-01T16:42:13.559540+00:00"
-    },
-    {
-      "id": "66a352a22bdf70da",
-      "title": "Letter: Nvidia’s board must answer for its decision to reinstate Huang",
-      "summary": "Letter: Reinstating Jensen Huang at Nvidia broadcasts to the world that, for the right share price, the U.S. is for sale; national security be damned.",
-      "url": "https://www.stltoday.com/opinion/letters/article_d51a2c08-1896-4dd7-8032-f2b44aba3cdc.html",
-      "source": "St. Louis Post-Dispatch",
-      "publisher": "St. Louis Post-Dispatch",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-01T11:00:00+00:00",
-      "collected_at": "2026-12-01T16:42:14.050279+00:00"
-    },
-    {
-      "id": "fe4054b0fc0531a7",
-      "title": "Letter: Fossil fuel companies must answer for decades of climate doubt",
-      "summary": "Letter: Our community, along with the rest of the world, is paying the price for this terrible deception through extreme weather, rising sea levels, melting ice caps and economic instability.",
-      "url": "https://www.stltoday.com/opinion/letters/article_d3eae390-3701-4ed4-8a73-90e35deeb6cf.html",
-      "source": "St. Louis Post-Dispatch",
-      "publisher": "St. Louis Post-Dispatch",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-01T11:00:00+00:00",
-      "collected_at": "2026-12-01T16:42:14.524043+00:00"
-    },
-    {
-      "id": "23c3b8c8d776dcd4",
-      "title": "Letter: Limit presidents to one term to avoid second-term troubles",
-      "summary": "Letter: History shows missteps during second-term administrations going all the way back to President Dwight Eisenhower.",
-      "url": "https://www.stltoday.com/opinion/letters/article_868648b5-a158-4070-bdb6-da63424725c2.html",
-      "source": "St. Louis Post-Dispatch",
-      "publisher": "St. Louis Post-Dispatch",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-01T11:00:00+00:00",
-      "collected_at": "2026-12-01T16:42:15.000451+00:00"
-    },
-    {
-      "id": "b76d7950ac401fd4",
-      "title": "UF revives its ‘Gator bait’ cheer, reversing a ban over its racial history | Column",
-      "summary": "",
-      "url": "https://www.tampabay.com/viewpoints/2026/12/01/gaitor-bait-cheer-univerity-florida-football/",
-      "source": "Tampa Bay Times",
-      "publisher": "Tampa Bay Times",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-01T11:00:00+00:00",
-      "collected_at": "2026-12-01T19:39:39.958927+00:00"
-    },
-    {
-      "id": "aa799f20c9569fac",
-      "title": "Good Morning, Buffalo: For men facing homelessness, an East Side shelter offers help beyond the overnight stay",
-      "summary": "Dec. 1, 2026",
-      "url": "https://buffalonews.com/online/article_627b6d20-4856-48f2-b53f-eb57170ef405.html",
-      "source": "The Buffalo News",
-      "publisher": "The Buffalo News",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-01T11:00:00+00:00",
-      "collected_at": "2026-12-01T16:45:03.189061+00:00"
-    },
-    {
-      "id": "f6ce7d87548637af",
-      "title": "For men facing homelessness, an East Side shelter offers help beyond the overnight stay",
-      "summary": "Through Amy's Place of Hope, Build Promise provides a 96-bed shelter for homeless men and a Community Access Center that brings together services and providers on Buffalo's East Side.",
-      "url": "https://buffalonews.com/news/local/government-politics/article_d7d1a3a4-59a4-4679-9a74-be206379151c.html",
-      "source": "The Buffalo News",
-      "publisher": "The Buffalo News",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-01T11:00:00+00:00",
-      "collected_at": "2026-12-01T16:45:03.539270+00:00"
-    },
-    {
-      "id": "ebc43a4e637e4023",
-      "title": "My View: Chaos, when it is joyful, can be one of life's great things",
-      "summary": "With all the excitement, there comes an equal amount of chaos and responsibility. We don’t have any human children, so Richard and now Ruthie are our kids",
-      "url": "https://buffalonews.com/opinion/article_0c051642-9409-4651-9698-20291e06d608.html",
-      "source": "The Buffalo News",
-      "publisher": "The Buffalo News",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-01T11:00:00+00:00",
-      "collected_at": "2026-12-01T16:45:03.887226+00:00"
-    },
-    {
-      "id": "ae49aeaa1a44b4db",
-      "title": "Reasonable Republicans must stand up for science | Dan Stier",
-      "summary": "",
-      "url": "https://madison.com/opinion/letters/article_ff7343f6-6d58-40ca-9d38-833460ed0a22.html",
-      "source": "Wisconsin State Journal",
-      "publisher": "Wisconsin State Journal",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-01T11:00:00+00:00",
-      "collected_at": "2026-12-01T16:46:10.700462+00:00"
-    },
-    {
-      "id": "203cb71519f2e5ad",
-      "title": "Madison's police oversight board should be impartial | Lyle Krall",
-      "summary": "",
-      "url": "https://madison.com/opinion/letters/article_d7b51690-ae47-4021-b5d6-ee5e0008dac5.html",
-      "source": "Wisconsin State Journal",
-      "publisher": "Wisconsin State Journal",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-01T11:00:00+00:00",
-      "collected_at": "2026-12-01T16:46:11.055278+00:00"
-    },
-    {
-      "id": "0145898040fabf12",
-      "title": "Newly-elected leaders should put the people before their party | Terry Schmeckpeper",
-      "summary": "",
-      "url": "https://madison.com/opinion/letters/article_c65ed1bf-a482-4302-ad43-7246c85b35c0.html",
-      "source": "Wisconsin State Journal",
-      "publisher": "Wisconsin State Journal",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-01T11:00:00+00:00",
-      "collected_at": "2026-12-01T16:46:11.407731+00:00"
-    },
-    {
-      "id": "bcaf403ee15c6008",
-      "title": "Palestine weekly: Israel kills Gaza officials; settlers run amok",
-      "summary": "Israeli attacks kill senior Gaza officials while settler violence increasingly exposes fissures within Israeli military.",
-      "url": "https://www.aljazeera.com/news/2026/12/1/palestine-weekly-israel-kills-gaza-officials-settlers-run-amok?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "publisher": "Al Jazeera English",
-      "region": "世界",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-01T10:55:08+00:00",
-      "collected_at": "2026-12-01T15:27:08.128546+00:00"
-    },
-    {
-      "id": "d99272e8432fce14",
-      "title": "Your Party polls members on rebrand as The Alternative",
-      "summary": "Members asked to vote on potential changes including new name and move from collective leadership to elected leader Your Party, the troubled leftwing group set up by Jeremy Corbyn and Zarah Sultana, is consulting members on a potential organisational overhaul and relaunch, including the idea of renaming it as The Alternative. Members are being asked to vote on a series of potential changes under the banner of “a new chapter”, including the possibility of moving from a collective leadership to a single elected leader and an executive, described as “a changed structure for maximum impact”. Continue reading...",
-      "url": "https://www.theguardian.com/politics/2026/dec/01/your-party-members-vote-rebrand-the-alternative",
-      "source": "The Guardian World",
-      "publisher": "The Guardian World",
-      "region": "世界",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-01T10:50:59+00:00",
-      "collected_at": "2026-12-01T11:09:37.971635+00:00"
-    },
-    {
-      "id": "455cc2608c44198f",
-      "title": "Police chief clashes with lawmakers over Flock | Inquirer Greater Abington",
-      "summary": "Plus, two Abington hospitals earn B grade in new ranking.",
-      "url": "https://www.inquirer.com/news/pennsylvania/abington-flock-data-storage-montgomery-county-hospitals-20261201.html",
-      "source": "The Philadelphia Inquirer",
-      "publisher": "The Philadelphia Inquirer",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-01T10:45:00+00:00",
-      "collected_at": "2026-12-01T19:38:38.335640+00:00"
-    },
-    {
-      "id": "a762b5c22a4d898c",
-      "title": "Struggling builder Crest Nicholson gets two more months to strike debt deal",
-      "summary": "Firm’s shares rise after it says it is in ‘constructive’ talks with banks including Barclays, HSBC, Lloyds and NatWest UK annual house price growth flatlines in weakest performance in nearly three years Business live – latest updates Beleaguered housebuilder Crest Nicholson has agreed breathing space on a key debt deadline, as analysts questioned whether its struggle to secure a new financing package will see it “thrive or merely survive”. The company, which has been trying to renegotiate its banking covenants with lenders since April, has secured a third extension to a waiver on one of its debt covenants until 31 January. The deadline had been midnight on Monday. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/01/crest-nicholson-debt-deal-shares-banking-covenants",
-      "source": "The Guardian World",
-      "publisher": "The Guardian World",
-      "region": "世界",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-01T10:39:02+00:00",
-      "collected_at": "2026-12-01T11:09:38.718707+00:00"
-    },
-    {
-      "id": "d6b006bb9fc580d7",
-      "title": "How to watch, stream, listen to Wisconsin men's basketball vs. Northwestern",
-      "summary": "How to tune in for the University of Wisconsin men's basketball team's Big Ten opener against Northwestern on Tuesday.",
-      "url": "https://madison.com/sports/college/basketball/men/article_2cb07df4-a416-5b3d-81d3-867e3cd28c87.html",
-      "source": "Wisconsin State Journal",
-      "publisher": "Wisconsin State Journal",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-01T10:37:00+00:00",
-      "collected_at": "2026-12-01T16:46:11.843770+00:00"
-    },
-    {
-      "id": "5241157667f33867",
-      "title": "Savannah River Site turns to ‘super intelligence’ to boost efficiency",
-      "summary": "The U.S. Department of Energy’s liquid waste contractor at the Savannah River Site is using advanced technology to accelerate one of the nation’s key environmental cleanup efforts.",
-      "url": "https://www.postandcourier.com/aikenstandard/news/savannah-river-site/savannah-river-site-si/article_f5b6b93f-58e5-4c5d-bd0e-baac7128610e.html",
-      "source": "The Post and Courier",
-      "publisher": "The Post and Courier",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-01T10:30:00+00:00",
-      "collected_at": "2026-12-01T19:42:15.635462+00:00"
-    },
-    {
-      "id": "62cc0eecf4a2f0ab",
-      "title": "Iran, Ukraine: It’s time for the hard work of peace | Column",
-      "summary": "",
-      "url": "https://www.tampabay.com/viewpoints/2026/12/01/iran-ukraine-wars-yalta-roosevelt-churchill-stalin/",
-      "source": "Tampa Bay Times",
-      "publisher": "Tampa Bay Times",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-01T10:20:00+00:00",
-      "collected_at": "2026-12-01T19:39:40.162377+00:00"
-    },
-    {
-      "id": "31dd64c29f56f1c5",
-      "title": "HIV infections rise in several countries as prevention funding falls",
-      "summary": "December 1 marks World AIDS Day, as nearly 41 million around the world still live with HIV.",
-      "url": "https://www.aljazeera.com/news/2026/12/1/hiv-infections-rise-in-several-countries-as-prevention-funding-falls?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "publisher": "Al Jazeera English",
-      "region": "世界",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-01T10:17:13+00:00",
-      "collected_at": "2026-12-01T15:27:08.389664+00:00"
-    },
-    {
-      "id": "cbfd5e06ea18c28d",
-      "title": "’Bows in search of rebounds and wins on the road",
-      "summary": "The Hawaii basketball team is in search of the defense and rebounding of old in a two-game road trip against West Coast Conference teams.",
-      "url": "https://www.staradvertiser.com/2026/12/01/sports/bows-in-search-of-rebounds-and-wins-on-the-road/",
-      "source": "Honolulu Star-Advertiser",
-      "publisher": "Honolulu Star-Advertiser",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-01T10:06:00+00:00",
-      "collected_at": "2026-12-01T19:39:51.602209+00:00"
-    },
-    {
-      "id": "256d66c63e200d22",
-      "title": "Mayor backs off Reworld termination; names new Environmental Services leadership",
-      "summary": "Mayor Rick Blangiardi on Monday said an earlier pledge to terminate the city’s high-dollar contract with H-POWER operator Reworld Honolulu following an estimated 403,000-gallon diesel fuel spill at the Kapolei facility won’t happen right away.",
-      "url": "https://www.staradvertiser.com/2026/12/01/hawaii-news/mayor-backs-off-reworld-termination-names-new-environmental-services-leadership/",
-      "source": "Honolulu Star-Advertiser",
-      "publisher": "Honolulu Star-Advertiser",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-01T10:06:00+00:00",
-      "collected_at": "2026-12-01T19:39:51.670024+00:00"
-    },
-    {
-      "id": "ea470951531e2fa2",
-      "title": "Television and radio – December 1, 2026",
-      "summary": "ON THE AIR: Listings are for Spectrum and Hawaiian Telcom analog/digital. *—premium station. **—retelecast. ***—delayed. Check your TV guide for latest updates. Event Time TV / Station CH HT TODAY BASKETBALL: NBA Knicks at Bulls...",
-      "url": "https://www.staradvertiser.com/2026/12/01/sports/television-and-radio-december-1-2026/",
-      "source": "Honolulu Star-Advertiser",
-      "publisher": "Honolulu Star-Advertiser",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-01T10:05:54+00:00",
-      "collected_at": "2026-12-01T19:39:51.755512+00:00"
-    },
-    {
-      "id": "a5534900fc416888",
-      "title": "Scoreboard – December 1, 2026",
-      "summary": "CALENDAR TODAY SOCCER ILH girls Punahou I-AA at Punahou Mid-Pacific at ‘Iolani 4:15 p.m. 4:15 p.m. WEDNESDAY No local sports scheduled. UH SCHEDULES: MEN’S BASKETBALL SCHEDULE Record: 4-2 Date Opponent Result / Time Sun,...",
-      "url": "https://www.staradvertiser.com/2026/12/01/sports/scoreboard/scoreboard-december-1-2026/",
-      "source": "Honolulu Star-Advertiser",
-      "publisher": "Honolulu Star-Advertiser",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-01T10:05:49+00:00",
-      "collected_at": "2026-12-01T19:39:51.813895+00:00"
-    },
-    {
-      "id": "254df1586421db25",
-      "title": "Hawaii island man convicted of multiple offenses; faces possible life sentence",
-      "summary": "HILO >> A Circuit Court jury has found a 51-year-old Mountain View man guilty of offenses that could result in a life sentence.",
-      "url": "https://www.staradvertiser.com/2026/12/01/hawaii-news/hawaii-island-man-convicted-of-multiple-offenses-faces-possible-life-sentence/",
-      "source": "Honolulu Star-Advertiser",
-      "publisher": "Honolulu Star-Advertiser",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-01T10:05:00+00:00",
-      "collected_at": "2026-12-01T19:39:51.874269+00:00"
-    },
-    {
-      "id": "6412d23f9a6eb6c5",
-      "title": "UH place-kicker Olvera-Harle earns MWC honor",
-      "summary": "University of Hawaii place-kicker Sean Olvera-Harle, who made a 43-yard game-winning field goal with eight seconds left to beat Sacramento State on Saturday, was named the Old Trapper Mountain West Special Teams Player of the Week, the conference announced Monday.",
-      "url": "https://www.staradvertiser.com/2026/12/01/sports/uh-place-kicker-olvera-harle-earns-mwc-honor/",
-      "source": "Honolulu Star-Advertiser",
-      "publisher": "Honolulu Star-Advertiser",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-01T10:05:00+00:00",
-      "collected_at": "2026-12-01T19:39:51.943614+00:00"
-    },
-    {
-      "id": "3db47cee6ea5c71f",
-      "title": "2-time state wrestling champ Analu Woode of Nanakuli sticks to his roots",
-      "summary": "He is tight with his wrestling club ohana, fellow wrestlers from around Oahu, but on campus, Analu Woode usually prefers to blend in.",
-      "url": "https://www.staradvertiser.com/2026/12/01/sports/hawaii-prep-world/2-time-state-wrestling-champ-analu-woode-of-nanakuli-sticks-to-his-roots/",
-      "source": "Honolulu Star-Advertiser",
-      "publisher": "Honolulu Star-Advertiser",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-01T10:05:00+00:00",
-      "collected_at": "2026-12-01T19:39:52.008428+00:00"
-    },
-    {
-      "id": "89fa0ea796c447db",
-      "title": "Stephen Tsai: Reset button has been pressed for UH football in 2027",
-      "summary": "In the days leading to this past weekend’s regular-season finale, Dennis Thurman reiterated his intent to return for a fourth year as the Hawaii football team’s defensive coordinator.",
-      "url": "https://www.staradvertiser.com/2026/12/01/sports/stephen-tsai-reset-button-has-been-pressed-for-uh-football-in-2027/",
-      "source": "Honolulu Star-Advertiser",
-      "publisher": "Honolulu Star-Advertiser",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-01T10:05:00+00:00",
-      "collected_at": "2026-12-01T19:39:52.072987+00:00"
-    },
-    {
-      "id": "afd425335808ddd2",
-      "title": "Chaminade men’s basketball beats HPU in final seconds",
-      "summary": "Kanaan Holder hit two free throws with 10 seconds left to send Chaminade to a 72-71 win over Hawaii Pacific on Monday night in a preconference game at St. Francis’ Shark Tank.",
-      "url": "https://www.staradvertiser.com/2026/12/01/sports/hawaii-beat/chaminade-mens-basketball-beats-hpu-in-final-seconds/",
-      "source": "Honolulu Star-Advertiser",
-      "publisher": "Honolulu Star-Advertiser",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-01T10:05:00+00:00",
-      "collected_at": "2026-12-01T19:39:52.142543+00:00"
-    },
-    {
-      "id": "9064c170277330d8",
-      "title": "Elite defense carries Kapolei to first title, final No. 1 football ranking",
-      "summary": "Offense sells tickets. Defense wins Kapolei a first football state championship.",
-      "url": "https://www.staradvertiser.com/2026/12/01/sports/hawaii-prep-world/elite-defense-carries-kapolei-to-first-title-final-no-1-football-ranking/",
-      "source": "Honolulu Star-Advertiser",
-      "publisher": "Honolulu Star-Advertiser",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-01T10:05:00+00:00",
-      "collected_at": "2026-12-01T19:39:52.214456+00:00"
-    },
-    {
-      "id": "7a90348409cb854c",
-      "title": "Hawaii judge again rules deep-sea lease sale approval unlawful",
-      "summary": "A federal judge in Hawaii ruled for the second time that the federal government auctioning more than 30 million acres of the ocean off the coast of U.S. Pacific territories to mining companies was not properly approved — but the question is whether the Trump administration will actually follow it.",
-      "url": "https://www.staradvertiser.com/2026/12/01/hawaii-news/hawaii-judge-again-rules-deep-sea-lease-sale-approval-unlawful/",
-      "source": "Honolulu Star-Advertiser",
-      "publisher": "Honolulu Star-Advertiser",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-01T10:05:00+00:00",
-      "collected_at": "2026-12-01T19:39:52.277845+00:00"
     }
   ],
   "source_errors": [
+    {
+      "source": "The Seattle Times",
+      "error": "no element found: line 1, column 0"
+    },
     {
       "source": "The Denver Post",
       "error": "HTTP Error 403: Forbidden"
@@ -5235,7 +5239,7 @@
       "error": "not well-formed (invalid token): line 14, column 4"
     },
     {
-      "source": "Wisconsin State Journal",
+      "source": "Arizona Daily Star",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -5245,10 +5249,6 @@
     {
       "source": "The Virginian-Pilot",
       "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "source": "Casper Star-Tribune",
-      "error": "HTTP Error 429: Too Many Requests"
     }
   ],
   "notice": "許可ドメインのRSSから見出し・短い概要・リンクを取得しています。年齢制限・アダルト関連の語句を検査し、確認できないページは除外します。記事本文の転載ではありません。公開前に編集確認してください。"
