@@ -71,7 +71,7 @@ let list=articles.filter(a=>{
 const hay=[a.title,a.summary,a.country,a.region,a.source].join(' ').toLowerCase();
 const regionOK=region==='all'||String(a.region).toLowerCase().includes(region.toLowerCase());
 const qOK=!q||hay.includes(q);
-const under=currentFilter!=='underreported'||/africa|middle east|central asia|south asia|southeast asia|oceania|pacific|latin america|caribbean/i.test([a.region,a.country].join(' '));
+const under=currentFilter!=='underreported'||a.priority||['アフリカ','中東','中南米'].includes(a.region);
 const usa=currentFilter!=='america'||String(a.region)==='アメリカ';
 return regionOK&&qOK&&under&&usa;
 });
