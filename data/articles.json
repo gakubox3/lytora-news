@@ -1,8 +1,8 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-01T04:45:27.227987+00:00",
+  "generated_at": "2026-12-01T07:58:15.558209+00:00",
   "count": 400,
-  "priority_count": 33,
+  "priority_count": 34,
   "articles": [
     {
       "id": "f0fdd1909f496b23",
@@ -15,7 +15,7 @@
       "country": "Yemen",
       "priority": true,
       "published_at": "2026-12-01T03:47:08+00:00",
-      "collected_at": "2026-12-01T04:45:12.333019+00:00"
+      "collected_at": "2026-12-01T07:58:07.002259+00:00"
     },
     {
       "id": "0d559c71d37c79c5",
@@ -28,7 +28,20 @@
       "country": "Estonia",
       "priority": true,
       "published_at": "2026-12-01T02:23:35+00:00",
-      "collected_at": "2026-12-01T04:45:12.429852+00:00"
+      "collected_at": "2026-12-01T07:58:07.055204+00:00"
+    },
+    {
+      "id": "4db5171e0524ba81",
+      "title": "Military setbacks cloud future of Yemen’s Presidential Leadership Council",
+      "summary": "Yemen's ruling body faces growing calls for restructuring after failing to reverse the Houthis' military gains.",
+      "url": "https://www.aljazeera.com/news/2026/12/1/military-setbacks-cloud-future-of-yemens-presidential-leadership-council?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "publisher": "Al Jazeera English",
+      "region": "世界",
+      "country": "Yemen",
+      "priority": true,
+      "published_at": "2026-12-01T02:10:27+00:00",
+      "collected_at": "2026-12-01T07:58:07.119509+00:00"
     },
     {
       "id": "f0576d29dffcc118",
@@ -41,7 +54,7 @@
       "country": "Estonia",
       "priority": true,
       "published_at": "2026-11-30T22:03:24+00:00",
-      "collected_at": "2026-12-01T04:44:58.885717+00:00"
+      "collected_at": "2026-12-01T07:57:57.779473+00:00"
     },
     {
       "id": "707f68e8f347778e",
@@ -54,7 +67,7 @@
       "country": "Lebanon",
       "priority": true,
       "published_at": "2026-11-30T19:37:09+00:00",
-      "collected_at": "2026-12-01T04:44:36.126258+00:00"
+      "collected_at": "2026-12-01T07:57:44.361845+00:00"
     },
     {
       "id": "c697aae91b10b0e2",
@@ -145,7 +158,7 @@
       "country": "Guatemala",
       "priority": true,
       "published_at": "2026-11-30T14:51:15+00:00",
-      "collected_at": "2026-12-01T04:44:51.214457+00:00"
+      "collected_at": "2026-12-01T07:57:51.377659+00:00"
     },
     {
       "id": "a01498a6848947bd",
@@ -171,7 +184,7 @@
       "country": "Senegal",
       "priority": true,
       "published_at": "2026-11-30T12:40:53+00:00",
-      "collected_at": "2026-12-01T04:44:14.543885+00:00"
+      "collected_at": "2026-12-01T07:57:31.657599+00:00"
     },
     {
       "id": "280d2ba53590fc29",
@@ -184,7 +197,7 @@
       "country": "Senegal",
       "priority": true,
       "published_at": "2026-11-30T11:35:34+00:00",
-      "collected_at": "2026-12-01T04:44:11.910928+00:00"
+      "collected_at": "2026-12-01T07:57:30.823732+00:00"
     },
     {
       "id": "2d4fe1fa7654f284",
@@ -405,7 +418,7 @@
       "country": "Ecuador",
       "priority": true,
       "published_at": "2026-11-28T21:47:53+00:00",
-      "collected_at": "2026-12-01T04:45:19.103942+00:00"
+      "collected_at": "2026-12-01T07:58:09.696833+00:00"
     },
     {
       "id": "8a18bfec6ab6e98d",
@@ -434,9 +447,256 @@
       "collected_at": "2026-11-30T18:48:04.232867+00:00"
     },
     {
+      "id": "6a5456602c0f3b07",
+      "title": "India’s annual pollution season is a public health crisis. Will it ever be tackled?",
+      "summary": "An acrid haze has enveloped Delhi and for those who can afford it, there are ways to mitigate its effects. But this is an emergency that authorities have repeatedly failed to address Every year, pollution season arrives in Delhi like clockwork, just before Diwali. An acrid haze envelops the city, as if a Mordor-esque filter has been laid over the sky. Emergency measures (the Graded Response Action Plan, or Grap in technocratic-speak) are imposed: construction sites are shut, coal-based tandoors are banned, the use of diesel generators is curbed, schools move online. Those who can escape the dystopian smog leave until visibility improves. The rest have no choice but to carry on. What is in re",
+      "url": "https://www.theguardian.com/world/2026/nov/30/india-annual-pollution-season-public-health-crisis-delhi",
+      "source": "The Guardian World",
+      "publisher": "The Guardian World",
+      "region": "世界",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T07:30:16+00:00",
+      "collected_at": "2026-12-01T07:58:13.207740+00:00"
+    },
+    {
+      "id": "e1bb2bb40cff24da",
+      "title": "Thames Water creditors put forward £10bn ‘final’ rescue offer",
+      "summary": "Creditors pledge to write off £6.4bn, about 40% of their debt, as well as offering government ‘golden share’ Thames Water’s creditors have revealed their final rescue offer for the stricken utility after months of talks to try to avoid the government stepping in and taking it under public control. Britain’s largest water company by customers would receive an equity investment of £3.5bn and access to more than £6.5bn in new debt from its creditors, according to a statement released on Tuesday. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/01/thames-water-creditors-final-rescue-offer",
+      "source": "The Guardian World",
+      "publisher": "The Guardian World",
+      "region": "世界",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T07:14:15+00:00",
+      "collected_at": "2026-12-01T07:58:14.610429+00:00"
+    },
+    {
+      "id": "58200c66d663dea0",
+      "title": "TG Jones owner suggests 100 more stores may need to close",
+      "summary": "Modella Capital tells potential buyers that former WH Smith high street chain may need to shrink to 200 stores The owner of TG Jones has suggested the chain should close more than 100 more stores in order to build a profitable business, in documents sent to prospective bidders set to post their first offers on Monday. It is understood that Modella Capital has suggested a buyer of TG Jones should reduce the chain to about 200 stores, down from about 350 at present. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/01/tg-jones-owner-suggests-100-more-stores-may-need-to-close-modella-capital",
+      "source": "The Guardian World",
+      "publisher": "The Guardian World",
+      "region": "世界",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T07:00:17+00:00",
+      "collected_at": "2026-12-01T07:58:14.794594+00:00"
+    },
+    {
+      "id": "7d64e5d1ea5b4660",
+      "title": "Kim Jong-un arrives in Beijing on armoured train for first state visit to China",
+      "summary": "The trip underscores the importance of the Beijing-Pyongyang relationship, with Kim set to hold talks with Xi Jinping on ‘issues of common concern’ North Korean leader Kim Jong-un arrived in Beijing on Tuesday in a surprise trip that reflects his deepening relationship with China. Kim arrived in Beijing on his bulletproof train at around 2pm local time, having departed from Pyongyang on Monday evening. An image released by North Korea’s official news agency KCNA on Tuesday showed Kim, accompanied by his wife, Ri Sol Ju, apparently chatting to foreign minister Choe Son Hui in front of his train. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china",
+      "source": "The Guardian World",
+      "publisher": "The Guardian World",
+      "region": "世界",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T06:46:14+00:00",
+      "collected_at": "2026-12-01T07:58:09.879221+00:00"
+    },
+    {
+      "id": "48a0097efcaef9c9",
+      "title": "An Iran-US deal is still possible",
+      "summary": "But it needs concerted international effort and persuasion to materialise.",
+      "url": "https://www.aljazeera.com/opinions/2026/12/1/an-iran-us-deal-is-still-possible?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "publisher": "Al Jazeera English",
+      "region": "世界",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T06:44:31+00:00",
+      "collected_at": "2026-12-01T07:58:06.437349+00:00"
+    },
+    {
+      "id": "a40c1339f67feda7",
+      "title": "Eight people charged for allegedly assisting fugitive who gunned down police",
+      "summary": "Eight people have been arrested across three Australian states for helping fugitive murderer Dezi Freeman.",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2el4knly2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Asia",
+      "publisher": "BBC Asia",
+      "region": "アジア",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T06:41:45+00:00",
+      "collected_at": "2026-12-01T07:57:41.687036+00:00"
+    },
+    {
+      "id": "46e61f279f360227",
+      "title": "Cosmetics a luxury for Palestinians in Gaza as shortages bite",
+      "summary": "As prices soar and supplies dwindle, women in Gaza struggle to afford cosmetics once part of their daily routines.",
+      "url": "https://www.aljazeera.com/news/2026/12/1/cosmetics-a-luxury-for-palestinians-in-gaza-as-shortages-bite?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "publisher": "Al Jazeera English",
+      "region": "世界",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T06:30:53+00:00",
+      "collected_at": "2026-12-01T07:58:06.481201+00:00"
+    },
+    {
+      "id": "99361e2c0ec8e40d",
+      "title": "US military says six killed in strike on alleged drug boat in Caribbean Sea",
+      "summary": "Attack brings the number of people killed in such boat strikes since September last year to at least 246.",
+      "url": "https://www.aljazeera.com/news/2026/12/1/us-military-says-six-killed-in-strike-on-alleged-drug-boat-in-caribbean-sea?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "publisher": "Al Jazeera English",
+      "region": "世界",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T06:29:40+00:00",
+      "collected_at": "2026-12-01T07:58:06.528841+00:00"
+    },
+    {
+      "id": "11333dba0ee00b95",
+      "title": "New Zealand-India series drawn as rain washes out second Test",
+      "summary": "India needed 303 runs and New Zealand were hunting for 9 wickets to win the second Test and the series in Christchurch.",
+      "url": "https://www.aljazeera.com/sports/2026/12/1/new-zealand-india-series-drawn-as-rain-washes-out-second-test?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "publisher": "Al Jazeera English",
+      "region": "世界",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T06:22:40+00:00",
+      "collected_at": "2026-12-01T07:58:06.579219+00:00"
+    },
+    {
+      "id": "67e6d65d2bb6a01c",
+      "title": "‘Will die fighting’: Tribals in Indian border state protest Modi’s dam plan",
+      "summary": "The Adis in Arunachal Pradesh say the 290-metre high power project will submerge their villages and displace thousands.",
+      "url": "https://www.aljazeera.com/news/2026/12/1/will-die-fighting-tribals-in-indian-border-state-protest-modis-dam-plan?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "publisher": "Al Jazeera English",
+      "region": "世界",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T06:15:31+00:00",
+      "collected_at": "2026-12-01T07:58:06.638842+00:00"
+    },
+    {
+      "id": "99d0c4deec6712d6",
+      "title": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
+      "summary": "They are trying to prevent attacks on Palestinians harvesting olives after a surge in settler violence this year.",
+      "url": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Middle East",
+      "publisher": "BBC Middle East",
+      "region": "中東",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T06:12:20+00:00",
+      "collected_at": "2026-12-01T07:57:44.289096+00:00"
+    },
+    {
+      "id": "a186da8656a18f3e",
+      "title": "Update to NHS guidelines aims to identify more victims of domestic abuse",
+      "summary": "Doctors, nurses and social care workers urged to raise topic with men, older women and people from ethnic minorities Doctors, nurses and social care workers are being urged to ask men, older women and people from ethnic minorities about domestic abuse in the first update to NHS guidelines in more than a decade. Almost 5 million people in England and Wales have experienced domestic abuse in the last year, according to official estimates from the Office for National Statistics published last week . In the UK, call the national domestic abuse helpline on 0808 2000 247, or visit Women’s Aid or the Men’s Advice Line . In the US, the domestic violence hotline is 1-800-799-SAFE (7233). In Australia",
+      "url": "https://www.theguardian.com/society/2026/dec/01/update-nhs-guidelines-domestic-abuse",
+      "source": "The Guardian World",
+      "publisher": "The Guardian World",
+      "region": "世界",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T06:00:16+00:00",
+      "collected_at": "2026-12-01T07:58:15.036787+00:00"
+    },
+    {
+      "id": "08eab74beee2dab8",
+      "title": "Dezi Freeman: eight people charged in three states over alleged help to slain fugitive",
+      "summary": "Arrests made in Victoria, NSW and Western Australia, after seven-month search for cop-killer ended in his death in police shooting in March Get our breaking news email , free app or daily news podcast Eight people have been charged with allegedly assisting Porepunkah shooter Dezi Freeman during his months on the run after he killed two police officers in August 2025. Detectives arrested five people at two residential properties in Lucyvale and Stanley, in north-eastern Victoria, shortly after 7am on Tuesday morning, police said in a statement. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/01/dezi-freeman-investigation-eight-people-arrested-wa-nsw-victoria-ntwnfb",
+      "source": "The Guardian World",
+      "publisher": "The Guardian World",
+      "region": "世界",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T05:56:01+00:00",
+      "collected_at": "2026-12-01T07:58:10.505973+00:00"
+    },
+    {
+      "id": "8688ba5e91bc3147",
+      "title": "Greens set to be Victorian opposition after securing more seats than Labor",
+      "summary": "Multiple Labor sources concede they will not win more seats than the minor party after losing government Victorian election results: live votes tracker, map and seat counts Get our daily political email , free app or daily news podcast The Victorian Greens are set to become the state’s new opposition after securing the historically Labor-held seat of Williamstown on Tuesday. The Greens are projected to have won eight seats in Victoria’s lower house, after the Coalition’s thumping victory on Saturday. On Tuesday afternoon, Labor had secured just four seats. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/01/greens-set-to-be-victorian-opposition-after-securing-more-seats-than-labor",
+      "source": "The Guardian World",
+      "publisher": "The Guardian World",
+      "region": "世界",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T05:41:13+00:00",
+      "collected_at": "2026-12-01T07:58:10.671478+00:00"
+    },
+    {
+      "id": "c11c277479a37aca",
+      "title": "North Korea’s Kim Jong Un in China for first state visit",
+      "summary": "Kim and Xi expected to discuss bilateral relations, regional issues and strategic trust during talks in Beijing.",
+      "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "publisher": "Al Jazeera English",
+      "region": "世界",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T05:15:15+00:00",
+      "collected_at": "2026-12-01T07:58:06.692700+00:00"
+    },
+    {
+      "id": "726d5144cf87513a",
+      "title": "UK business leaders join forces to protect diversity initiatives from rightwing attacks",
+      "summary": "Exclusive: Lloyds Bank, Fortnum & Mason and Bar Council among bodies to join campaign to strengthen Equality Act Business leaders from Lloyds Bank, Fortnum & Mason and the Bar Council are among those setting up a campaign to protect the Equality Act from rightwing politicians. Initiatives that provide internships and job opportunities for under-represented groups, including ethnic minorities and people with disabilities, have been under attack from rightwing campaigns in recent years. Reform UK, led by Nigel Farage, has pledged to abolish the Equality Act. Continue reading...",
+      "url": "https://www.theguardian.com/law/2026/dec/01/uk-business-leaders-diversity-initiatives-equality-act",
+      "source": "The Guardian World",
+      "publisher": "The Guardian World",
+      "region": "世界",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T05:01:13+00:00",
+      "collected_at": "2026-12-01T07:58:15.158104+00:00"
+    },
+    {
+      "id": "9a8928a481eedab4",
+      "title": "Mass deportations and priority for Spaniards: what far-right Vox wants to do in power",
+      "summary": "Party’s record in regional government offers clues as to what it will demand in a national coalition, say observers A stone’s throw from the party resort of Magaluf, the far-right Vox candidate Jorge Buxadé laid out his plans to “save Spain”. Speaking to supporters in Mallorca last month, he called for deregulation and a “national priority” policy that, while short on detail, would give Spaniards preferential access to social housing, public services and welfare benefits. The third plank was “remigration”, the politician said. “Deport, deport as if there were no tomorrow.” Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/01/mass-deportations-priority-for-spaniards-vox-pp-spain-election",
+      "source": "The Guardian World",
+      "publisher": "The Guardian World",
+      "region": "世界",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T05:00:15+00:00",
+      "collected_at": "2026-12-01T07:58:11.152271+00:00"
+    },
+    {
+      "id": "9074da623c875ad6",
+      "title": "Former Syrian general arrested for ties to 2013 chemical attack",
+      "summary": "Bassam al-Hassan, a former Syrian major general wanted by France has been arrested.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-reported-bassam-al-hassan-arrested-lebanon?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "publisher": "Al Jazeera English",
+      "region": "世界",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T04:51:49+00:00",
+      "collected_at": "2026-12-01T07:58:06.743559+00:00"
+    },
+    {
+      "id": "19ec95c6497c5de9",
+      "title": "Court rejects Sarkozy appeal in Libya financing case",
+      "summary": "A French appeals court has upheld former President Nicolas Sarkozy’s five-year prison sentence.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/court-rejects-sarkozy-appeal-in-libya-financing-case?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "publisher": "Al Jazeera English",
+      "region": "世界",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-01T04:47:22+00:00",
+      "collected_at": "2026-12-01T07:58:06.800381+00:00"
+    },
+    {
       "id": "ac6d0973802f1a7a",
       "title": "Celebrity-backed protesters march to protect Adelaide parklands as MotoGP tree felling begins",
-      "summary": "‘Stop the Chop’ protestors march through city, with Cate Blanchett, Sia and Paul Kelly among those opposing loss of 288 trees Protesters have mobilised in central Adelaide to oppose the Malinauskas government’s felling of hundreds of trees in the city’s historic parklands to make way for an international motorcycle race. Trees came down overnight amid strong community opposition, with “Stop the Chop” protestors marching through the CBD on Tuesday morning, temporarily blocking traffic, the ABC reported . Continue reading...",
+      "summary": "‘Stop the Chop’ protesters march through city, with Cate Blanchett, Sia and Paul Kelly among those opposing loss of 288 trees Get our breaking news email , free app or daily news podcast Protesters have mobilised in central Adelaide to oppose the Malinauskas government’s felling of hundreds of trees in the city’s historic parklands to make way for an international motorcycle race. Trees came down overnight amid strong community opposition, with “Stop the Chop” protesters marching through the CBD on Tuesday morning, temporarily blocking traffic, the ABC reported . Continue reading...",
       "url": "https://www.theguardian.com/environment/2026/dec/01/cate-blanchett-sia-paul-kelly-celebs-march-adelaide-motogp-tree-felling",
       "source": "The Guardian World",
       "publisher": "The Guardian World",
@@ -444,7 +704,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T04:22:29+00:00",
-      "collected_at": "2026-12-01T04:45:20.350674+00:00"
+      "collected_at": "2026-12-01T07:58:10.695798+00:00"
     },
     {
       "id": "17f2a26f405da379",
@@ -457,12 +717,12 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T04:02:53+00:00",
-      "collected_at": "2026-12-01T04:45:12.100860+00:00"
+      "collected_at": "2026-12-01T07:58:06.854554+00:00"
     },
     {
       "id": "fdeaa962f7ef3964",
       "title": "Canada says some websites may go offline after ‘AI-enabled’ cyberattacks",
-      "summary": "Some public services could be temporarily suspended following attacks, Office of the Chief Information Officer says",
+      "summary": "Foreign minister says Canada's trade portal was temporarily suspended following a security breach.",
       "url": "https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks?traffic_source=rss",
       "source": "Al Jazeera English",
       "publisher": "Al Jazeera English",
@@ -470,7 +730,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T04:01:01+00:00",
-      "collected_at": "2026-12-01T04:45:12.207040+00:00"
+      "collected_at": "2026-12-01T07:58:06.936531+00:00"
     },
     {
       "id": "99b996f9bbeba2e3",
@@ -483,7 +743,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T03:19:08+00:00",
-      "collected_at": "2026-12-01T04:45:18.008432+00:00"
+      "collected_at": "2026-12-01T07:58:09.084130+00:00"
     },
     {
       "id": "85aed6077f7bc3eb",
@@ -496,20 +756,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T03:03:56+00:00",
-      "collected_at": "2026-12-01T04:45:26.667604+00:00"
-    },
-    {
-      "id": "8688ba5e91bc3147",
-      "title": "Greens set to be Victorian opposition after securing more seats than Labor",
-      "summary": "Multiple Labor sources concede they will not win more seats than the minor party after losing government Victorian election results: live votes tracker, map and seat counts Get our daily political email , free app or daily news podcast The Victorian Greens are set to become the state’s new opposition after securing the historically Labor-held seat of Williamstown on Tuesday. The Greens are projected to have won eight seats in Victoria’s lower house, after the Coalition’s thumping victory on Saturday. On Tuesday afternoon, Labor had secured just four seats. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/01/greens-set-to-be-victorian-opposition-after-securing-more-seats-than-labor",
-      "source": "The Guardian World",
-      "publisher": "The Guardian World",
-      "region": "世界",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-01T02:48:04+00:00",
-      "collected_at": "2026-12-01T04:45:20.559191+00:00"
+      "collected_at": "2026-12-01T07:58:15.327964+00:00"
     },
     {
       "id": "4fcfea8e849993c1",
@@ -522,7 +769,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T02:39:19+00:00",
-      "collected_at": "2026-12-01T04:45:26.753629+00:00"
+      "collected_at": "2026-12-01T07:58:15.360082+00:00"
     },
     {
       "id": "64b7490c6ced3969",
@@ -535,7 +782,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T02:30:40+00:00",
-      "collected_at": "2026-12-01T04:45:26.819343+00:00"
+      "collected_at": "2026-12-01T07:58:15.387228+00:00"
     },
     {
       "id": "1e2f2b9a76fe39be",
@@ -548,7 +795,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T02:09:22+00:00",
-      "collected_at": "2026-12-01T04:45:12.537551+00:00"
+      "collected_at": "2026-12-01T07:58:07.189553+00:00"
     },
     {
       "id": "6970a951d3e30f78",
@@ -561,7 +808,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T02:01:25+00:00",
-      "collected_at": "2026-12-01T04:45:12.652669+00:00"
+      "collected_at": "2026-12-01T07:58:07.280124+00:00"
     },
     {
       "id": "907c08a3dff99a0e",
@@ -574,7 +821,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T01:56:47+00:00",
-      "collected_at": "2026-12-01T04:45:27.009669+00:00"
+      "collected_at": "2026-12-01T07:58:15.528572+00:00"
     },
     {
       "id": "3772046edba40284",
@@ -587,7 +834,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T01:55:08+00:00",
-      "collected_at": "2026-12-01T04:45:20.762183+00:00"
+      "collected_at": "2026-12-01T07:58:10.903915+00:00"
     },
     {
       "id": "d1cd9fef6aafa961",
@@ -600,7 +847,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T01:55:03+00:00",
-      "collected_at": "2026-12-01T04:44:29.752445+00:00"
+      "collected_at": "2026-12-01T07:57:41.370595+00:00"
     },
     {
       "id": "af3c15d8c13911eb",
@@ -613,7 +860,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T01:29:58+00:00",
-      "collected_at": "2026-12-01T04:45:21.078958+00:00"
+      "collected_at": "2026-12-01T07:58:11.027043+00:00"
     },
     {
       "id": "48c9b92d58c7357f",
@@ -626,7 +873,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T00:57:54+00:00",
-      "collected_at": "2026-12-01T04:44:29.856877+00:00"
+      "collected_at": "2026-12-01T07:57:41.642657+00:00"
     },
     {
       "id": "5acc739d938d21d0",
@@ -639,7 +886,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T00:48:30+00:00",
-      "collected_at": "2026-12-01T04:45:12.781768+00:00"
+      "collected_at": "2026-12-01T07:58:07.349766+00:00"
     },
     {
       "id": "4bd7744985aeb470",
@@ -665,7 +912,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T00:43:23+00:00",
-      "collected_at": "2026-12-01T04:45:12.968935+00:00"
+      "collected_at": "2026-12-01T07:58:07.413914+00:00"
     },
     {
       "id": "1c11426afc00ac3a",
@@ -678,20 +925,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T00:40:19+00:00",
-      "collected_at": "2026-12-01T04:44:11.356290+00:00"
-    },
-    {
-      "id": "a40c1339f67feda7",
-      "title": "Eight people arrested for allegedly assisting fugitive who gunned down police",
-      "summary": "Eight people have been arrested across three Australian states for assisting fugitive murderer Dezi Freeman.",
-      "url": "https://www.bbc.co.uk/news/articles/cqx2el4knly2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Asia",
-      "publisher": "BBC Asia",
-      "region": "アジア",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-01T00:28:30+00:00",
-      "collected_at": "2026-12-01T04:44:29.944170+00:00"
+      "collected_at": "2026-12-01T07:57:30.430271+00:00"
     },
     {
       "id": "430606413d5f2a5d",
@@ -708,7 +942,7 @@
     },
     {
       "id": "c5810507a1d63be4",
-      "title": "Iran war live: Iran vows new naval steps to counter US blockade ‘soon’",
+      "title": "Iran war live: Tehran says new steps to counter US naval blockade ‘soon’",
       "summary": "Iranian Navy Commander Shahram Irani says Tehran will \"soon\" take new actions at sea to counter the US naval blockade.",
       "url": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack?traffic_source=rss",
       "source": "Al Jazeera English",
@@ -717,7 +951,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T00:00:00+00:00",
-      "collected_at": "2026-12-01T04:45:13.095496+00:00"
+      "collected_at": "2026-12-01T07:58:07.512779+00:00"
     },
     {
       "id": "d096b9558bd176a2",
@@ -730,7 +964,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-30T23:59:43+00:00",
-      "collected_at": "2026-12-01T04:45:13.242259+00:00"
+      "collected_at": "2026-12-01T07:58:07.572736+00:00"
     },
     {
       "id": "7fed7600b38bef02",
@@ -743,20 +977,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-30T23:34:17+00:00",
-      "collected_at": "2026-12-01T04:45:27.226890+00:00"
-    },
-    {
-      "id": "08eab74beee2dab8",
-      "title": "Dezi Freeman: eight people arrested in three states over alleged help to slain fugitive, police say",
-      "summary": "Arrests made in Victoria, NSW and Western Australia, after seven-month search for cop-killer ended in his death in police shooting in March Get our breaking news email , free app or daily news podcast Eight people have been arrested for allegedly assisting Porepunkah shooter Dezi Freeman during his months on the run after he killed two police officers in August 2025. Detectives arrested five people at two residential properties in Lucyvale and Stanley, in north-eastern Victoria, shortly after 7am on Tuesday morning, police said in a statement. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/01/dezi-freeman-investigation-eight-people-arrested-wa-nsw-victoria-ntwnfb",
-      "source": "The Guardian World",
-      "publisher": "The Guardian World",
-      "region": "世界",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-11-30T23:11:29+00:00",
-      "collected_at": "2026-12-01T00:54:50.760099+00:00"
+      "collected_at": "2026-12-01T07:58:15.556233+00:00"
     },
     {
       "id": "593e0f96ea82e81c",
@@ -795,7 +1016,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-30T22:23:38+00:00",
-      "collected_at": "2026-12-01T04:45:25.397789+00:00"
+      "collected_at": "2026-12-01T07:58:15.189629+00:00"
     },
     {
       "id": "3843c202bdd4aa87",
@@ -808,7 +1029,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-30T22:22:05+00:00",
-      "collected_at": "2026-12-01T04:45:13.390798+00:00"
+      "collected_at": "2026-12-01T07:58:07.630305+00:00"
     },
     {
       "id": "68d28cecc158b23a",
@@ -821,7 +1042,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-30T22:21:39+00:00",
-      "collected_at": "2026-12-01T04:45:13.531063+00:00"
+      "collected_at": "2026-12-01T07:58:07.683981+00:00"
     },
     {
       "id": "5c1a27ca6df147a4",
@@ -834,7 +1055,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-30T22:10:16+00:00",
-      "collected_at": "2026-12-01T04:45:13.665368+00:00"
+      "collected_at": "2026-12-01T07:58:07.723586+00:00"
     },
     {
       "id": "39ffd634959c40f2",
@@ -873,7 +1094,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-30T21:23:57+00:00",
-      "collected_at": "2026-12-01T04:45:19.296916+00:00"
+      "collected_at": "2026-12-01T07:58:10.001631+00:00"
     },
     {
       "id": "3a3ee0a3991324f1",
@@ -899,7 +1120,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-30T20:54:48+00:00",
-      "collected_at": "2026-12-01T04:45:13.926244+00:00"
+      "collected_at": "2026-12-01T07:58:07.852657+00:00"
     },
     {
       "id": "d0c4dafae2b742cb",
@@ -912,7 +1133,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-30T20:51:35+00:00",
-      "collected_at": "2026-12-01T04:45:14.278073+00:00"
+      "collected_at": "2026-12-01T07:58:07.947185+00:00"
     },
     {
       "id": "aa3349f07239b074",
@@ -1003,7 +1224,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-30T19:51:44+00:00",
-      "collected_at": "2026-12-01T04:45:18.225000+00:00"
+      "collected_at": "2026-12-01T07:58:09.332823+00:00"
     },
     {
       "id": "b78cefb797e9e369",
@@ -1042,7 +1263,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-30T19:45:38+00:00",
-      "collected_at": "2026-12-01T04:45:21.496342+00:00"
+      "collected_at": "2026-12-01T07:58:11.284276+00:00"
     },
     {
       "id": "c581fad24e940ca9",
@@ -1081,7 +1302,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-30T19:23:04+00:00",
-      "collected_at": "2026-12-01T04:44:58.597783+00:00"
+      "collected_at": "2026-12-01T07:57:57.670318+00:00"
     },
     {
       "id": "eaf86670639b437f",
@@ -1107,7 +1328,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-30T18:41:40+00:00",
-      "collected_at": "2026-12-01T04:44:36.030094+00:00"
+      "collected_at": "2026-12-01T07:57:44.326824+00:00"
     },
     {
       "id": "6ff20d11c2972866",
@@ -1146,7 +1367,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-30T18:21:19+00:00",
-      "collected_at": "2026-12-01T04:45:18.576423+00:00"
+      "collected_at": "2026-12-01T07:58:09.454049+00:00"
     },
     {
       "id": "8a86671701980e17",
@@ -1224,7 +1445,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-30T17:56:34+00:00",
-      "collected_at": "2026-12-01T04:44:14.661549+00:00"
+      "collected_at": "2026-12-01T07:57:31.943265+00:00"
     },
     {
       "id": "01ed7c50f6419988",
@@ -1315,7 +1536,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-30T17:28:42+00:00",
-      "collected_at": "2026-12-01T04:45:21.735389+00:00"
+      "collected_at": "2026-12-01T07:58:11.404350+00:00"
     },
     {
       "id": "23af96186aadd95a",
@@ -1380,7 +1601,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-30T17:12:42+00:00",
-      "collected_at": "2026-12-01T04:44:30.048462+00:00"
+      "collected_at": "2026-12-01T07:57:41.720594+00:00"
     },
     {
       "id": "e41fa8c301f0e942",
@@ -1394,6 +1615,19 @@
       "priority": false,
       "published_at": "2026-11-30T17:12:40+00:00",
       "collected_at": "2026-11-30T21:42:42.449277+00:00"
+    },
+    {
+      "id": "6ddbdbf1b2e0641d",
+      "title": "Who are Spain's People's Party and what do they stand for?",
+      "summary": "Spain's conservative People's Party (PP) leader Alberto Núñez Feijóo has won snap elections, opening the door to the far-right taking a share of power for the first time in more than half a century.",
+      "url": "https://www.bbc.co.uk/news/videos/c3ewv48g2lj4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Europe",
+      "publisher": "BBC Europe",
+      "region": "ヨーロッパ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-11-30T17:08:12+00:00",
+      "collected_at": "2026-12-01T07:58:04.288057+00:00"
     },
     {
       "id": "700e30f327e8e435",
@@ -1471,7 +1705,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-30T16:04:22+00:00",
-      "collected_at": "2026-12-01T04:45:22.182345+00:00"
+      "collected_at": "2026-12-01T07:58:11.642122+00:00"
     },
     {
       "id": "df94b34a4f57cbb9",
@@ -1484,7 +1718,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-30T15:46:43+00:00",
-      "collected_at": "2026-12-01T04:44:58.782781+00:00"
+      "collected_at": "2026-12-01T07:57:57.747170+00:00"
     },
     {
       "id": "5705bfa9dfb6552e",
@@ -1497,7 +1731,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-30T15:42:06+00:00",
-      "collected_at": "2026-12-01T04:44:59.321786+00:00"
+      "collected_at": "2026-12-01T07:57:58.061451+00:00"
     },
     {
       "id": "e58df1b07f695968",
@@ -1523,7 +1757,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-30T15:36:37+00:00",
-      "collected_at": "2026-12-01T04:44:58.687806+00:00"
+      "collected_at": "2026-12-01T07:57:57.706604+00:00"
     },
     {
       "id": "3942996a9b69505b",
@@ -1549,7 +1783,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-30T15:19:59+00:00",
-      "collected_at": "2026-12-01T04:45:22.422231+00:00"
+      "collected_at": "2026-12-01T07:58:11.801493+00:00"
     },
     {
       "id": "ac24a07e07e33856",
@@ -1562,7 +1796,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-30T15:10:33+00:00",
-      "collected_at": "2026-12-01T04:45:19.540156+00:00"
+      "collected_at": "2026-12-01T07:58:10.130674+00:00"
     },
     {
       "id": "e3309fffb2a02045",
@@ -1666,7 +1900,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-30T14:28:39+00:00",
-      "collected_at": "2026-12-01T04:44:59.224246+00:00"
+      "collected_at": "2026-12-01T07:57:58.002833+00:00"
     },
     {
       "id": "61963d61ceac8dd5",
@@ -1848,7 +2082,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-30T12:45:13+00:00",
-      "collected_at": "2026-12-01T04:44:11.456042+00:00"
+      "collected_at": "2026-12-01T07:57:30.480332+00:00"
     },
     {
       "id": "bc2687cc5bbf99a8",
@@ -1900,7 +2134,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-30T12:09:09+00:00",
-      "collected_at": "2026-12-01T04:44:12.006153+00:00"
+      "collected_at": "2026-12-01T07:57:31.199611+00:00"
     },
     {
       "id": "2c831196eec97006",
@@ -1926,7 +2160,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-30T12:03:53+00:00",
-      "collected_at": "2026-12-01T04:45:19.745495+00:00"
+      "collected_at": "2026-12-01T07:58:10.251622+00:00"
     },
     {
       "id": "8c63b9b187823d68",
@@ -2069,7 +2303,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-30T10:40:54+00:00",
-      "collected_at": "2026-12-01T04:44:31.915981+00:00"
+      "collected_at": "2026-12-01T07:57:42.366305+00:00"
     },
     {
       "id": "dfdfe0098a3beb9b",
@@ -2095,7 +2329,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-30T10:17:10+00:00",
-      "collected_at": "2026-12-01T04:44:35.645509+00:00"
+      "collected_at": "2026-12-01T07:57:43.929589+00:00"
     },
     {
       "id": "e19350c19fff51ae",
@@ -2121,7 +2355,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-30T10:07:27+00:00",
-      "collected_at": "2026-12-01T04:44:30.233372+00:00"
+      "collected_at": "2026-12-01T07:57:42.148518+00:00"
     },
     {
       "id": "6df3cd1195315565",
@@ -2134,7 +2368,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-30T10:07:17+00:00",
-      "collected_at": "2026-12-01T04:45:06.886546+00:00"
+      "collected_at": "2026-12-01T07:58:03.460574+00:00"
     },
     {
       "id": "547d5e0d9994dcc0",
@@ -2199,7 +2433,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-30T09:12:54+00:00",
-      "collected_at": "2026-12-01T04:44:30.143937+00:00"
+      "collected_at": "2026-12-01T07:57:41.757010+00:00"
     },
     {
       "id": "c3ebeedc033c3e92",
@@ -2238,7 +2472,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-30T08:44:51+00:00",
-      "collected_at": "2026-12-01T04:44:20.166418+00:00"
+      "collected_at": "2026-12-01T07:57:35.826097+00:00"
     },
     {
       "id": "98cbde436e0e0156",
@@ -2290,7 +2524,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-30T08:07:46+00:00",
-      "collected_at": "2026-12-01T04:44:52.196207+00:00"
+      "collected_at": "2026-12-01T07:57:51.670331+00:00"
     },
     {
       "id": "33e5f23ea74e74a0",
@@ -2433,7 +2667,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-30T06:29:34+00:00",
-      "collected_at": "2026-12-01T04:44:51.872227+00:00"
+      "collected_at": "2026-12-01T07:57:51.623737+00:00"
     },
     {
       "id": "4417460357558dfb",
@@ -2498,7 +2732,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-30T05:46:03+00:00",
-      "collected_at": "2026-12-01T04:44:13.903341+00:00"
+      "collected_at": "2026-12-01T07:57:31.250567+00:00"
     },
     {
       "id": "2805e6a019983826",
@@ -2537,7 +2771,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-30T05:00:30+00:00",
-      "collected_at": "2026-12-01T04:45:16.311299+00:00"
+      "collected_at": "2026-12-01T07:58:08.288434+00:00"
     },
     {
       "id": "1309899a5290f953",
@@ -2615,7 +2849,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-30T04:11:36+00:00",
-      "collected_at": "2026-12-01T04:45:19.974557+00:00"
+      "collected_at": "2026-12-01T07:58:10.372839+00:00"
     },
     {
       "id": "5fb9009949ccb89f",
@@ -2680,7 +2914,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-30T03:06:39+00:00",
-      "collected_at": "2026-12-01T04:44:32.498982+00:00"
+      "collected_at": "2026-12-01T07:57:42.682033+00:00"
     },
     {
       "id": "253093ecb6053a7c",
@@ -2719,7 +2953,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-30T02:00:50+00:00",
-      "collected_at": "2026-12-01T04:44:35.545172+00:00"
+      "collected_at": "2026-12-01T07:57:43.884944+00:00"
     },
     {
       "id": "467b2b3e0eb05e96",
@@ -2797,7 +3031,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-30T00:20:52+00:00",
-      "collected_at": "2026-12-01T04:44:35.350637+00:00"
+      "collected_at": "2026-12-01T07:57:43.623230+00:00"
     },
     {
       "id": "30f9d6a41cb2746d",
@@ -2940,7 +3174,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-29T23:19:35+00:00",
-      "collected_at": "2026-12-01T04:44:35.449259+00:00"
+      "collected_at": "2026-12-01T07:57:43.662975+00:00"
     },
     {
       "id": "899d38ce72149f18",
@@ -3005,7 +3239,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-29T21:25:49+00:00",
-      "collected_at": "2026-12-01T04:44:37.012986+00:00"
+      "collected_at": "2026-12-01T07:57:44.856515+00:00"
     },
     {
       "id": "c3dabc225fe96896",
@@ -3174,7 +3408,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-29T19:20:51+00:00",
-      "collected_at": "2026-12-01T04:44:20.504096+00:00"
+      "collected_at": "2026-12-01T07:57:36.270552+00:00"
     },
     {
       "id": "c91a192de935f0c0",
@@ -3291,7 +3525,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-29T17:36:28+00:00",
-      "collected_at": "2026-12-01T04:44:59.580421+00:00"
+      "collected_at": "2026-12-01T07:57:58.787534+00:00"
     },
     {
       "id": "59c5a27b540fe4e6",
@@ -3512,7 +3746,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-29T15:27:23+00:00",
-      "collected_at": "2026-12-01T04:44:52.522709+00:00"
+      "collected_at": "2026-12-01T07:57:51.925872+00:00"
     },
     {
       "id": "02b3924c3cdc5373",
@@ -3551,7 +3785,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-29T15:00:12+00:00",
-      "collected_at": "2026-12-01T04:45:18.776391+00:00"
+      "collected_at": "2026-12-01T07:58:09.579353+00:00"
     },
     {
       "id": "5cabad6a8b842b7f",
@@ -3564,7 +3798,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-29T14:58:55+00:00",
-      "collected_at": "2026-12-01T04:45:22.682562+00:00"
+      "collected_at": "2026-12-01T07:58:11.938103+00:00"
     },
     {
       "id": "71a58385d1d924e1",
@@ -3603,7 +3837,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-29T14:47:03+00:00",
-      "collected_at": "2026-12-01T04:44:36.228704+00:00"
+      "collected_at": "2026-12-01T07:57:44.610319+00:00"
     },
     {
       "id": "641e71d819da1e8c",
@@ -3629,7 +3863,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-29T14:09:46+00:00",
-      "collected_at": "2026-12-01T04:44:59.496822+00:00"
+      "collected_at": "2026-12-01T07:57:58.525481+00:00"
     },
     {
       "id": "bd6e322d24c5bdf6",
@@ -4123,7 +4357,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-29T08:41:47+00:00",
-      "collected_at": "2026-12-01T04:45:09.074967+00:00"
+      "collected_at": "2026-12-01T07:58:04.773702+00:00"
     },
     {
       "id": "cde025568e773cfc",
@@ -4305,7 +4539,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-29T05:44:25+00:00",
-      "collected_at": "2026-12-01T04:44:32.925870+00:00"
+      "collected_at": "2026-12-01T07:57:42.914632+00:00"
     },
     {
       "id": "9a2c930e0d51b26d",
@@ -4448,7 +4682,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-29T02:28:05+00:00",
-      "collected_at": "2026-12-01T04:44:59.996591+00:00"
+      "collected_at": "2026-12-01T07:57:59.026040+00:00"
     },
     {
       "id": "a5c3a3099e3fcd64",
@@ -4474,7 +4708,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-29T02:17:31+00:00",
-      "collected_at": "2026-12-01T04:44:33.035592+00:00"
+      "collected_at": "2026-12-01T07:57:43.143859+00:00"
     },
     {
       "id": "8d00021e39f359d7",
@@ -4539,7 +4773,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-29T00:58:01+00:00",
-      "collected_at": "2026-12-01T04:44:14.981650+00:00"
+      "collected_at": "2026-12-01T07:57:32.219129+00:00"
     },
     {
       "id": "87cbad1348b386df",
@@ -4630,7 +4864,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-28T23:14:55+00:00",
-      "collected_at": "2026-12-01T04:44:35.745843+00:00"
+      "collected_at": "2026-12-01T07:57:44.183741+00:00"
     },
     {
       "id": "9b3a16d068d5252e",
@@ -4682,7 +4916,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-28T21:40:35+00:00",
-      "collected_at": "2026-12-01T04:45:24.193056+00:00"
+      "collected_at": "2026-12-01T07:58:13.524057+00:00"
     },
     {
       "id": "791ea9aca8c2feb9",
@@ -4695,7 +4929,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-28T21:38:05+00:00",
-      "collected_at": "2026-12-01T04:44:17.814024+00:00"
+      "collected_at": "2026-12-01T07:57:33.039382+00:00"
     },
     {
       "id": "d865cf1b4e748216",
@@ -4721,7 +4955,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-28T20:57:51+00:00",
-      "collected_at": "2026-12-01T04:44:53.711930+00:00"
+      "collected_at": "2026-12-01T07:57:53.708900+00:00"
     },
     {
       "id": "4ce16b73e57cba00",
@@ -4760,7 +4994,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-28T20:40:49+00:00",
-      "collected_at": "2026-12-01T04:45:24.476476+00:00"
+      "collected_at": "2026-12-01T07:58:13.738641+00:00"
     },
     {
       "id": "4b09ef741d4750e1",
@@ -4799,7 +5033,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-28T18:01:05+00:00",
-      "collected_at": "2026-12-01T04:44:53.392078+00:00"
+      "collected_at": "2026-12-01T07:57:52.172760+00:00"
     },
     {
       "id": "c947fbc15042f577",
@@ -4851,7 +5085,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-28T16:53:20+00:00",
-      "collected_at": "2026-12-01T04:44:34.269352+00:00"
+      "collected_at": "2026-12-01T07:57:43.396598+00:00"
     },
     {
       "id": "3bedfc9c4f0458ad",
@@ -4877,7 +5111,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-28T16:18:58+00:00",
-      "collected_at": "2026-12-01T04:45:04.771525+00:00"
+      "collected_at": "2026-12-01T07:58:02.157769+00:00"
     },
     {
       "id": "d7f31d7f03774a97",
@@ -4942,7 +5176,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-28T12:14:49+00:00",
-      "collected_at": "2026-12-01T04:45:22.895366+00:00"
+      "collected_at": "2026-12-01T07:58:12.260943+00:00"
     },
     {
       "id": "b88e4c954a8a97b0",
@@ -4955,7 +5189,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-28T06:00:34+00:00",
-      "collected_at": "2026-12-01T04:45:22.970998+00:00"
+      "collected_at": "2026-12-01T07:58:12.520743+00:00"
     },
     {
       "id": "6ab5d6559ff0df91",
@@ -4969,240 +5203,6 @@
       "priority": false,
       "published_at": "2026-11-28T05:00:30+00:00",
       "collected_at": "2026-11-29T07:18:11.285581+00:00"
-    },
-    {
-      "id": "0a792c60da7e6215",
-      "title": "La succession: France’s wealthiest family said to be battling over who will take over LVMH",
-      "summary": "Bernard Arnault’s children – described as ‘modern-day French royals’ – are subject of rivalry rumours over who will succeed him They are France’s richest family, leading the world’s biggest luxury goods empire, dressed in matching Dior suits – a clan so powerful they have been described as modern-day French royals. But in recent months, the family dynasty of Bernard Arnault , 77, the billionaire head of the LVMH group whose brands range from Louis Vuitton handbags to Tiffany jewellery, has become the subject of speculation about internal rivalry over which of his children could take over the company. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/nov/28/french-succession-bernard-arnault-lvmh",
-      "source": "The Guardian World",
-      "publisher": "The Guardian World",
-      "region": "世界",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-11-28T05:00:30+00:00",
-      "collected_at": "2026-11-29T09:42:49.731505+00:00"
-    },
-    {
-      "id": "0b2a52c951b978bc",
-      "title": "Eight killed in Peruvian military helicopter crash",
-      "summary": "The pilot was the sole survivor of the crash during a rescue mission in a remote area known for drug trafficking.",
-      "url": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Latin America",
-      "publisher": "BBC Latin America",
-      "region": "中南米",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-11-28T04:19:16+00:00",
-      "collected_at": "2026-12-01T04:44:54.010619+00:00"
-    },
-    {
-      "id": "58b7ceb1a51005c1",
-      "title": "Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC",
-      "summary": "The headquarters of Halk TV were raided last month, the latest in a series of crackdowns on news sources deemed critical of the government.",
-      "url": "https://www.bbc.co.uk/news/articles/cq36gk151xkdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Europe",
-      "publisher": "BBC Europe",
-      "region": "ヨーロッパ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-11-28T04:13:45+00:00",
-      "collected_at": "2026-12-01T04:45:00.118233+00:00"
-    },
-    {
-      "id": "5ebdf7f6465550fb",
-      "title": "Nigeria's acting legend who was loved across Africa and beyond",
-      "summary": "Before becoming a household name in the Nigerian film industry, Edochie built a career in broadcasting.",
-      "url": "https://www.bbc.co.uk/news/articles/cm3vg3lkrk03o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Africa",
-      "publisher": "BBC Africa",
-      "region": "アフリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-11-28T01:20:35+00:00",
-      "collected_at": "2026-12-01T04:44:15.359732+00:00"
-    },
-    {
-      "id": "d78f8d306811d4ce",
-      "title": "The Indian 'Tamasha queen' whose fans paid for a show that never happened",
-      "summary": "A new Bollywood flim spotlights the remarkable life of dancer and singer Vithabhai Narayangaonkar.",
-      "url": "https://www.bbc.co.uk/news/articles/cj20q9pw0116o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Asia",
-      "publisher": "BBC Asia",
-      "region": "アジア",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-11-28T00:50:11+00:00",
-      "collected_at": "2026-11-30T21:41:54.776020+00:00"
-    },
-    {
-      "id": "dd6d2bba2a651706",
-      "title": "Behind China's spectacular rise, voices who defied it say they are being drowned out",
-      "summary": "China's immense clout now also has the flex of soft power. Critics and dissidents say their voices are being drowned out.",
-      "url": "https://www.bbc.co.uk/news/articles/cme3d4y094x7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Asia",
-      "publisher": "BBC Asia",
-      "region": "アジア",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-11-27T23:02:35+00:00",
-      "collected_at": "2026-12-01T00:54:04.883225+00:00"
-    },
-    {
-      "id": "65e067513a05324a",
-      "title": "Spanish PM and rivals rally supporters in final pitch for votes",
-      "summary": "Prime Minister Pedro Sánchez wants to defy the polls, and his main rivals accuse him of not telling the truth and of \"betrayal\".",
-      "url": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Europe",
-      "publisher": "BBC Europe",
-      "region": "ヨーロッパ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-11-27T21:55:53+00:00",
-      "collected_at": "2026-11-29T12:42:18.196923+00:00"
-    },
-    {
-      "id": "17509216a0f52cbf",
-      "title": "‘Abusive and insulting to Canadians’: campaign to oust US ambassador presented to parliament",
-      "summary": "Hundreds of thousands of Canadians call for Pete Hoekstra to be declared ‘persona non grata’ A petition signed by nearly 290,000 Canadians calling on Mark Carney’s government to oust Pete Hoekstra as US ambassador to Canada was formally presented to the House of Commons on Thursday, a sign of the strained relations between the neighboring countries. Elizabeth May, a Canadian Green party member, originally opened the petition for signatures in July 2026 after a woman from Calgary sponsored it. The petition requests that the Canadian government declare Hoekstra “persona non grata” due to his “US” diplomatic interference in Canadian domestic affairs”. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/nov/27/pete-hoekstra-canada-us-ambassador-petition",
-      "source": "The Guardian World",
-      "publisher": "The Guardian World",
-      "region": "世界",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-11-27T21:24:10+00:00",
-      "collected_at": "2026-11-29T12:42:30.539917+00:00"
-    },
-    {
-      "id": "1bc3f2e2255b4e74",
-      "title": "Capsized tanker carrying 7,000 tonnes of diesel to be towed away from Ibiza",
-      "summary": "There are fears of a major oil spillage off Ibiza but the ship's fuel tanks are so far intact.",
-      "url": "https://www.bbc.co.uk/news/articles/cvrlgz6g0ekgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Europe",
-      "publisher": "BBC Europe",
-      "region": "ヨーロッパ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-11-27T20:34:45+00:00",
-      "collected_at": "2026-12-01T04:45:01.127656+00:00"
-    },
-    {
-      "id": "a84f71235d1a87c8",
-      "title": "New satellite data shows how fast some African cities are sinking",
-      "summary": "Cities including Lagos and Alexandria are sinking faster than previously thought, a new study shows.",
-      "url": "https://www.bbc.co.uk/news/articles/cq074p95z4llo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Africa",
-      "publisher": "BBC Africa",
-      "region": "アフリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-11-27T19:03:18+00:00",
-      "collected_at": "2026-11-30T10:03:38.013773+00:00"
-    },
-    {
-      "id": "1eab93bf7e54c93e",
-      "title": "Weary of war but with no sign of backing down, Kyiv faces another punishing winter",
-      "summary": "Ukraine settles in for another devastating winter as the questions persists: how will it all end?",
-      "url": "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Europe",
-      "publisher": "BBC Europe",
-      "region": "ヨーロッパ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-11-27T18:42:50+00:00",
-      "collected_at": "2026-12-01T04:45:05.169070+00:00"
-    },
-    {
-      "id": "2eccc11da40e85e3",
-      "title": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
-      "summary": "Ukraine's president voices frustration with US and says it is not pushing Russia hard enough in peace talks to end the war.",
-      "url": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Europe",
-      "publisher": "BBC Europe",
-      "region": "ヨーロッパ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-11-27T18:00:40+00:00",
-      "collected_at": "2026-12-01T04:45:00.454180+00:00"
-    },
-    {
-      "id": "60bd6b1a9655a231",
-      "title": "Kenyan doomsday cult leader convicted over further 123 deaths",
-      "summary": "Paul Mackenzie is found guilty of killing his followers, weeks after being jailed for the mass murder of children.",
-      "url": "https://www.bbc.co.uk/news/articles/cmy49de4xx1zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Africa",
-      "publisher": "BBC Africa",
-      "region": "アフリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-11-27T17:19:31+00:00",
-      "collected_at": "2026-11-30T10:03:37.730585+00:00"
-    },
-    {
-      "id": "f53be474bc7fc47c",
-      "title": "Brazil pushes back on Macron calling its meat 'doped'",
-      "summary": "France's president made the comment while speaking to French farming representatives, months after the EU banned Brazil beef and poultry products.",
-      "url": "https://www.bbc.co.uk/news/articles/c6rrg28npvzeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Europe",
-      "publisher": "BBC Europe",
-      "region": "ヨーロッパ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-11-27T15:54:15+00:00",
-      "collected_at": "2026-12-01T04:45:01.593354+00:00"
-    },
-    {
-      "id": "e056cc8e97bf4372",
-      "title": "Rare turtles found inside baggage at Amsterdam airport",
-      "summary": "The endangered reptiles were bound with duct tape to prevent them moving, officials say.",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y1380q3vgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Europe",
-      "publisher": "BBC Europe",
-      "region": "ヨーロッパ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-11-27T13:38:07+00:00",
-      "collected_at": "2026-12-01T04:45:04.310911+00:00"
-    },
-    {
-      "id": "9035963a629573df",
-      "title": "Spanish election: What you need to know and what's at stake",
-      "summary": "After eight years of Socialist-led rule, snap elections are taking place on Sunday with conservative Alberto Núñez Feijóo vying to win office.",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy4ejnyvdyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Europe",
-      "publisher": "BBC Europe",
-      "region": "ヨーロッパ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-11-27T13:11:03+00:00",
-      "collected_at": "2026-12-01T04:45:07.331600+00:00"
-    },
-    {
-      "id": "88cd0cc8f59ee648",
-      "title": "Ex-media executive admits saying Australian child sex abuse survivor 'looking to be raped again'",
-      "summary": "The former Murdoch media executive was overheard at an event referring to the way Grace Tame was dressed.",
-      "url": "https://www.bbc.co.uk/news/articles/ckr5grlq78n9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Asia",
-      "publisher": "BBC Asia",
-      "region": "アジア",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-11-27T11:44:40+00:00",
-      "collected_at": "2026-11-30T07:01:53.940149+00:00"
-    },
-    {
-      "id": "1e82c20bfd294eeb",
-      "title": "Ex-Kenyan governor jailed for 25 years over pregnant girlfriend's murder",
-      "summary": "The pregnant student was murdered after leaving a hotel with a journalist she had contacted to discuss her affair with the governor.",
-      "url": "https://www.bbc.co.uk/news/articles/crx209ekq5xdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Africa",
-      "publisher": "BBC Africa",
-      "region": "アフリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-11-27T11:22:02+00:00",
-      "collected_at": "2026-11-30T00:35:00.310818+00:00"
     }
   ],
   "source_errors": [],
