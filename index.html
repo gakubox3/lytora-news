@@ -61,7 +61,7 @@ url:pick(a,['url','link','article_url']),
 country:pick(a,['country','source_country']),
 region:pick(a,['region','continent']),
 date:pick(a,['published','published_at','pubDate','date']),
-source:pick(a,['source','publisher'])
+source:pick(a,['source','publisher']),priority:!!a.priority
 })).filter(a=>a.title);
 }
 function fmtDate(s){const d=new Date(s);if(!s||isNaN(d))return s||'';return (d.getMonth()+1)+'月'+d.getDate()+'日 '+String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0')}
