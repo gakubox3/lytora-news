@@ -323,6 +323,7 @@ def article_is_safe(url):
 
 RETENTION_DAYS = 3
 MAX_ARTICLES = 400
+MAX_ITEMS_PER_FEED = 12  # 1フィードあたり先頭12件まで（新しい順前提）。物量の多い大手紙フィードで実行時間が膨らむのを防ぐ。
 
 
 def merge_recent(new_articles, out_path, days=RETENTION_DAYS, cap=MAX_ARTICLES):
@@ -384,7 +385,7 @@ def main():
                 ns = {"a": "http://www.w3.org/2005/Atom"}
                 items = root.findall(".//a:entry", ns)
 
-            for item in items:
+            for item in items[:MAX_ITEMS_PER_FEED]:
                 title = node_text(item, [
                     "title", "{http://www.w3.org/2005/Atom}title"
                 ])
