@@ -1,11 +1,11 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-02T12:43:46.595829+00:00",
+  "generated_at": "2026-12-02T13:02:32.283847+00:00",
   "api_usage": {
     "date": "2026-12-02",
-    "calls": 8
+    "calls": 16
   },
-  "count": 25,
+  "count": 26,
   "drafts": [
     {
       "id": "d6cf02b8ff20f958",
@@ -31,7 +31,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T04:50:35+00:00",
-      "updated_at": "2026-12-02T12:43:45.949668+00:00",
+      "updated_at": "2026-12-02T13:02:31.266409+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -72,7 +72,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T03:09:44+00:00",
-      "updated_at": "2026-12-02T12:43:46.060798+00:00",
+      "updated_at": "2026-12-02T13:02:31.423882+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -113,7 +113,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:47:29+00:00",
-      "updated_at": "2026-12-02T12:43:46.145885+00:00",
+      "updated_at": "2026-12-02T13:02:31.542432+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -154,7 +154,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:24:49+00:00",
-      "updated_at": "2026-12-02T12:43:46.231492+00:00",
+      "updated_at": "2026-12-02T13:02:31.650779+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -167,6 +167,40 @@
           "title": "More than 100 killed after boat carrying migrants capsizes off Mauritania",
           "url": "https://www.aljazeera.com/news/2026/12/1/more-than-100-killed-after-boat-carrying-migrants-capsizes-off-mauritania?traffic_source=rss",
           "published_at": "2026-12-01T13:41:44+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d0a12b10d55811bd",
+      "signature": "d0a12b10d55811bd",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Pressure on Hezbollah as Lebanon gov’t refers explosives case to court",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Lebanon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-02T11:31:45+00:00",
+      "updated_at": "2026-12-02T13:02:31.803003+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Pressure on Hezbollah as Lebanon gov’t refers explosives case to court",
+          "url": "https://www.aljazeera.com/features/2026/12/2/pressure-on-hezbollah-as-beirut-refers-explosives-case-to-judicial-council?traffic_source=rss",
+          "published_at": "2026-12-02T11:31:45+00:00"
         }
       ]
     },
@@ -194,7 +228,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T04:28:06+00:00",
-      "updated_at": "2026-12-02T12:43:46.323220+00:00",
+      "updated_at": "2026-12-02T13:02:31.935592+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -234,7 +268,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T01:04:56+00:00",
-      "updated_at": "2026-12-02T12:43:46.397875+00:00",
+      "updated_at": "2026-12-02T13:02:32.047385+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -268,7 +302,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T00:03:10+00:00",
-      "updated_at": "2026-12-02T12:43:46.468220+00:00",
+      "updated_at": "2026-12-02T13:02:32.161204+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -302,7 +336,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T19:24:34+00:00",
-      "updated_at": "2026-12-02T12:43:46.543990+00:00",
+      "updated_at": "2026-12-02T13:02:32.283600+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -336,7 +370,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T15:36:17+00:00",
-      "updated_at": "2026-12-02T12:43:46.595421+00:00",
+      "updated_at": "2026-12-02T13:02:32.283632+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -370,7 +404,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T12:40:28+00:00",
-      "updated_at": "2026-12-02T12:43:46.595455+00:00",
+      "updated_at": "2026-12-02T13:02:32.283641+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -404,7 +438,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T11:33:37+00:00",
-      "updated_at": "2026-12-02T12:43:46.595472+00:00",
+      "updated_at": "2026-12-02T13:02:32.283649+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -438,7 +472,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T22:03:24+00:00",
-      "updated_at": "2026-12-02T12:43:46.595487+00:00",
+      "updated_at": "2026-12-02T13:02:32.283656+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -472,7 +506,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T19:37:09+00:00",
-      "updated_at": "2026-12-02T12:43:46.595501+00:00",
+      "updated_at": "2026-12-02T13:02:32.283662+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -506,7 +540,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T14:51:15+00:00",
-      "updated_at": "2026-12-02T12:43:46.595514+00:00",
+      "updated_at": "2026-12-02T13:02:32.283668+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -540,7 +574,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T11:35:34+00:00",
-      "updated_at": "2026-12-02T12:43:46.595526+00:00",
+      "updated_at": "2026-12-02T13:02:32.283675+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -574,7 +608,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-25T14:03:18+00:00",
-      "updated_at": "2026-12-02T12:43:46.595539+00:00",
+      "updated_at": "2026-12-02T13:02:32.283681+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -607,7 +641,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-02T05:04:02+00:00",
-      "updated_at": "2026-12-02T12:43:46.595569+00:00",
+      "updated_at": "2026-12-02T13:02:32.283701+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -657,7 +691,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-02T12:30:00+00:00",
-      "updated_at": "2026-12-02T12:43:46.595605+00:00",
+      "updated_at": "2026-12-02T13:02:32.283713+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -695,7 +729,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-02T10:05:52+00:00",
-      "updated_at": "2026-12-02T12:43:46.595643+00:00",
+      "updated_at": "2026-12-02T13:02:32.283735+00:00",
       "sources": [
         {
           "source": "Honolulu Star-Advertiser",
@@ -758,7 +792,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-02T00:07:40+00:00",
-      "updated_at": "2026-12-02T12:43:46.595670+00:00",
+      "updated_at": "2026-12-02T13:02:32.283751+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -802,7 +836,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-01T21:02:33+00:00",
-      "updated_at": "2026-12-02T12:43:46.595702+00:00",
+      "updated_at": "2026-12-02T13:02:32.283781+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -859,7 +893,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-01T19:05:05+00:00",
-      "updated_at": "2026-12-02T12:43:46.595727+00:00",
+      "updated_at": "2026-12-02T13:02:32.283811+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -904,7 +938,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-01T18:47:17+00:00",
-      "updated_at": "2026-12-02T12:43:46.595771+00:00",
+      "updated_at": "2026-12-02T13:02:32.283822+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -942,7 +976,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-01T18:36:16+00:00",
-      "updated_at": "2026-12-02T12:43:46.595801+00:00",
+      "updated_at": "2026-12-02T13:02:32.283831+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -981,7 +1015,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-01T15:33:47+00:00",
-      "updated_at": "2026-12-02T12:43:46.595824+00:00",
+      "updated_at": "2026-12-02T13:02:32.283844+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",

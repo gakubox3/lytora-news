@@ -1,9 +1,22 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-02T12:43:45.826699+00:00",
-  "count": 384,
-  "priority_count": 20,
+  "generated_at": "2026-12-02T13:02:31.187556+00:00",
+  "count": 386,
+  "priority_count": 21,
   "articles": [
+    {
+      "id": "aecee85b0e1bc0ec",
+      "title": "Pressure on Hezbollah as Lebanon gov’t refers explosives case to court",
+      "summary": "Hezbollah is under pressure from Israel and the Lebanese government, who have restricted their freedom of movement.",
+      "url": "https://www.aljazeera.com/features/2026/12/2/pressure-on-hezbollah-as-beirut-refers-explosives-case-to-judicial-council?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "publisher": "Al Jazeera English",
+      "region": "世界",
+      "country": "Lebanon",
+      "priority": true,
+      "published_at": "2026-12-02T11:31:45+00:00",
+      "collected_at": "2026-12-02T13:00:13.061486+00:00"
+    },
     {
       "id": "085e5b5ef41c869f",
       "title": "Papua New Guinea rejects Bougainville’s bid for independence",
@@ -41,7 +54,7 @@
       "country": "Papua New Guinea",
       "priority": true,
       "published_at": "2026-12-02T04:11:43+00:00",
-      "collected_at": "2026-12-02T12:42:01.254953+00:00"
+      "collected_at": "2026-12-02T13:00:17.094407+00:00"
     },
     {
       "id": "c55e09c1b6bb679e",
@@ -106,7 +119,7 @@
       "country": "Cameroon",
       "priority": true,
       "published_at": "2026-12-01T19:24:34+00:00",
-      "collected_at": "2026-12-02T12:41:49.776208+00:00"
+      "collected_at": "2026-12-02T12:59:43.018260+00:00"
     },
     {
       "id": "d3922a33a4f666f3",
@@ -119,7 +132,7 @@
       "country": "Lebanon",
       "priority": true,
       "published_at": "2026-12-01T17:47:29+00:00",
-      "collected_at": "2026-12-02T12:41:51.570230+00:00"
+      "collected_at": "2026-12-02T12:59:50.171207+00:00"
     },
     {
       "id": "4471d5cd4ef2e0c7",
@@ -132,7 +145,7 @@
       "country": "Mauritania",
       "priority": true,
       "published_at": "2026-12-01T17:24:49+00:00",
-      "collected_at": "2026-12-02T12:41:49.628376+00:00"
+      "collected_at": "2026-12-02T12:59:42.064870+00:00"
     },
     {
       "id": "019da7fed0535aa3",
@@ -223,7 +236,7 @@
       "country": "Lebanon",
       "priority": true,
       "published_at": "2026-11-30T19:37:09+00:00",
-      "collected_at": "2026-12-02T12:41:52.572273+00:00"
+      "collected_at": "2026-12-02T12:59:53.855187+00:00"
     },
     {
       "id": "9fb711316f0aac9b",
@@ -236,7 +249,7 @@
       "country": "Guatemala",
       "priority": true,
       "published_at": "2026-11-30T14:51:15+00:00",
-      "collected_at": "2026-12-02T12:41:53.479385+00:00"
+      "collected_at": "2026-12-02T12:59:59.719587+00:00"
     },
     {
       "id": "280d2ba53590fc29",
@@ -265,6 +278,45 @@
       "collected_at": "2026-12-02T04:51:33.508295+00:00"
     },
     {
+      "id": "52aa5fabe7921ae1",
+      "title": "Firefighter fell through floor battling Lincoln blaze",
+      "summary": "Several pets died in the fire.",
+      "url": "https://www.bangordailynews.com/2026/12/02/penobscot/penobscot-police-courts/lincoln-maine-station-road-house-fire/",
+      "source": "Bangor Daily News",
+      "publisher": "Bangor Daily News",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-02T13:01:09+00:00",
+      "collected_at": "2026-12-02T13:01:54.995414+00:00"
+    },
+    {
+      "id": "b5024a21c311da40",
+      "title": "Hammock Coast Happenings: Longstanding tribute artist debuts original project in Murrells Inlet",
+      "summary": "Catch Cash Jackson Wednesdays at ACME Bar & Grill in Murrells Inlet from 6:30-9:30 p.m.",
+      "url": "https://www.postandcourier.com/georgetown/news/kid-rock-cash-jackson-murrells-inlet-tribute-sc/article_868b7ca6-21ed-46c5-837b-2e246fd8be5b.html",
+      "source": "The Post and Courier",
+      "publisher": "The Post and Courier",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-02T13:00:00+00:00",
+      "collected_at": "2026-12-02T13:01:43.445973+00:00"
+    },
+    {
+      "id": "566ff4cf716116ad",
+      "title": "Displaced families seek shelter from another storm as flooding hits Gaza",
+      "summary": "Palestinians fear another night of flooding as heavy rain exposes the dangers of life in Gaza.",
+      "url": "https://www.aljazeera.com/features/2026/12/2/displaced-families-seek-shelter-from-another-storm-as-flooding-hits-gaza?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "publisher": "Al Jazeera English",
+      "region": "世界",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-02T12:47:28+00:00",
+      "collected_at": "2026-12-02T13:00:12.516503+00:00"
+    },
+    {
       "id": "d02e80065c38c3be",
       "title": "Falling light pole hurts Ellsworth city worker",
       "summary": "The worker was installing holiday decorations near the Union River bridge when the pole fell.",
@@ -275,7 +327,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T12:42:59+00:00",
-      "collected_at": "2026-12-02T12:43:24.669573+00:00"
+      "collected_at": "2026-12-02T13:01:55.795449+00:00"
     },
     {
       "id": "8270f1477acdfac1",
@@ -288,7 +340,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T12:42:00+00:00",
-      "collected_at": "2026-12-02T12:43:34.974090+00:00"
+      "collected_at": "2026-12-02T13:02:09.911929+00:00"
     },
     {
       "id": "b411f9a6e172e088",
@@ -301,7 +353,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T12:30:00+00:00",
-      "collected_at": "2026-12-02T12:42:09.510868+00:00"
+      "collected_at": "2026-12-02T13:00:25.167071+00:00"
     },
     {
       "id": "653130ff09a58b11",
@@ -314,7 +366,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T12:30:00+00:00",
-      "collected_at": "2026-12-02T12:43:20.126231+00:00"
+      "collected_at": "2026-12-02T13:01:37.860361+00:00"
     },
     {
       "id": "c93e26387f4f0bde",
@@ -327,7 +379,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T12:30:00+00:00",
-      "collected_at": "2026-12-02T12:43:20.336030+00:00"
+      "collected_at": "2026-12-02T13:01:38.311269+00:00"
     },
     {
       "id": "6c9a998984688782",
@@ -340,7 +392,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T12:29:46+00:00",
-      "collected_at": "2026-12-02T12:43:24.762570+00:00"
+      "collected_at": "2026-12-02T13:01:56.410129+00:00"
     },
     {
       "id": "e6ebcd3620665694",
@@ -353,7 +405,20 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T12:29:00+00:00",
-      "collected_at": "2026-12-02T12:42:09.662796+00:00"
+      "collected_at": "2026-12-02T13:00:25.701160+00:00"
+    },
+    {
+      "id": "6da0e0d0d25353f0",
+      "title": "Why Britain’s stepping up war readiness, and what that means",
+      "summary": "The UK has a new Defence Finance and Investment Strategy which includes establishing a new Defence Investment Unit.",
+      "url": "https://www.aljazeera.com/news/2026/12/2/why-britains-stepping-up-war-readiness-and-what-that-means?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "publisher": "Al Jazeera English",
+      "region": "世界",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-02T12:26:29+00:00",
+      "collected_at": "2026-12-02T13:00:12.608078+00:00"
     },
     {
       "id": "a88173649e4ea24f",
@@ -366,12 +431,12 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T12:19:47+00:00",
-      "collected_at": "2026-12-02T12:41:49.344542+00:00"
+      "collected_at": "2026-12-02T12:59:40.261317+00:00"
     },
     {
       "id": "a67bbeff3c331bf2",
       "title": "Rubio warns of growing Russia-Ukraine war spillover threats",
-      "summary": "The US Secretary of State says at NATO meeting that any broader conflict would pose 'almost unimaginable' dangers.",
+      "summary": "The US secretary of state says at NATO meeting that any broader conflict would pose 'almost unimaginable' dangers.",
       "url": "https://www.aljazeera.com/news/2026/12/2/rubio-warns-of-growing-russia-ukraine-war-spillover-threats?traffic_source=rss",
       "source": "Al Jazeera English",
       "publisher": "Al Jazeera English",
@@ -379,7 +444,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T12:17:05+00:00",
-      "collected_at": "2026-12-02T12:41:56.823116+00:00"
+      "collected_at": "2026-12-02T13:00:12.703318+00:00"
     },
     {
       "id": "f6a5ffa63c2dea45",
@@ -392,7 +457,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T12:15:00+00:00",
-      "collected_at": "2026-12-02T12:42:09.762920+00:00"
+      "collected_at": "2026-12-02T13:00:26.124136+00:00"
     },
     {
       "id": "e27ebf594853d38f",
@@ -405,7 +470,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T12:15:00+00:00",
-      "collected_at": "2026-12-02T12:43:22.505344+00:00"
+      "collected_at": "2026-12-02T13:01:43.869209+00:00"
     },
     {
       "id": "2487ae3b6b30d99c",
@@ -431,7 +496,20 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T12:05:00+00:00",
-      "collected_at": "2026-12-02T12:42:09.889240+00:00"
+      "collected_at": "2026-12-02T13:00:26.660326+00:00"
+    },
+    {
+      "id": "10672afff7b5b87a",
+      "title": "Gamecock Signing Day headquarters: Stay tuned as names roll in",
+      "summary": "South Carolina will welcome its newest recruiting class today. Stay tuned for updates.",
+      "url": "https://www.postandcourier.com/sports/carolina/gamecocks-football-signing-day-recruiting/article_0a1d71dc-9c0e-4820-8979-8fd8aae5e2c6.html",
+      "source": "The Post and Courier",
+      "publisher": "The Post and Courier",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-02T12:05:00+00:00",
+      "collected_at": "2026-12-02T13:01:44.331675+00:00"
     },
     {
       "id": "e1394d497f2125f0",
@@ -444,7 +522,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T12:02:57+00:00",
-      "collected_at": "2026-12-02T12:42:13.905773+00:00"
+      "collected_at": "2026-12-02T13:00:32.310429+00:00"
     },
     {
       "id": "6fe42d8d51cad92f",
@@ -457,7 +535,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T12:01:48+00:00",
-      "collected_at": "2026-12-02T12:41:57.054333+00:00"
+      "collected_at": "2026-12-02T13:00:12.791636+00:00"
     },
     {
       "id": "f2b451655b7e1a4a",
@@ -470,7 +548,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T12:00:00+00:00",
-      "collected_at": "2026-12-02T12:42:10.085452+00:00"
+      "collected_at": "2026-12-02T13:00:27.628337+00:00"
     },
     {
       "id": "a540c31fcaae9587",
@@ -483,7 +561,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T12:00:00+00:00",
-      "collected_at": "2026-12-02T12:42:10.205707+00:00"
+      "collected_at": "2026-12-02T13:00:28.055554+00:00"
     },
     {
       "id": "90d890d2f8eafa1b",
@@ -496,7 +574,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T12:00:00+00:00",
-      "collected_at": "2026-12-02T12:42:10.326608+00:00"
+      "collected_at": "2026-12-02T13:00:28.523862+00:00"
     },
     {
       "id": "6f8dad0c17435899",
@@ -509,7 +587,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T12:00:00+00:00",
-      "collected_at": "2026-12-02T12:42:10.426667+00:00"
+      "collected_at": "2026-12-02T13:00:28.943933+00:00"
     },
     {
       "id": "4a8cd689ac070fe5",
@@ -522,7 +600,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T12:00:00+00:00",
-      "collected_at": "2026-12-02T12:42:10.525283+00:00"
+      "collected_at": "2026-12-02T13:00:29.355997+00:00"
     },
     {
       "id": "74fa44a503281f17",
@@ -548,7 +626,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T12:00:00+00:00",
-      "collected_at": "2026-12-02T12:42:10.793551+00:00"
+      "collected_at": "2026-12-02T13:00:29.779404+00:00"
     },
     {
       "id": "d1ac1c2139166a89",
@@ -561,7 +639,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T12:00:00+00:00",
-      "collected_at": "2026-12-02T12:42:14.383005+00:00"
+      "collected_at": "2026-12-02T13:00:32.437405+00:00"
     },
     {
       "id": "bc701b708c4b86c4",
@@ -574,11 +652,11 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T12:00:00+00:00",
-      "collected_at": "2026-12-02T12:43:22.630155+00:00"
+      "collected_at": "2026-12-02T13:01:44.824692+00:00"
     },
     {
       "id": "457a2af127df3356",
-      "title": "Clemson Signing Day tracker: Tigers make next QB official",
+      "title": "Clemson Signing Day tracker: Tigers sign highest-rated commit in class",
       "summary": "National Signing Day is here. Meet the newest Tigers as Clemson football and head coach Dabo Swinney make the Class of 2027 official starting on Dec. 2.",
       "url": "https://www.postandcourier.com/sports/clemson/clemson-national-signing-day-tracker-2027-meet-new-tigers/article_f7308f9f-cc74-4110-8df2-3a87d1e5d45e.html",
       "source": "The Post and Courier",
@@ -587,7 +665,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T12:00:00+00:00",
-      "collected_at": "2026-12-02T12:43:22.742190+00:00"
+      "collected_at": "2026-12-02T13:01:45.254261+00:00"
     },
     {
       "id": "590291fdbc4e387a",
@@ -600,7 +678,20 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T12:00:00+00:00",
-      "collected_at": "2026-12-02T12:43:35.060595+00:00"
+      "collected_at": "2026-12-02T13:02:10.508149+00:00"
+    },
+    {
+      "id": "8ccae341d0ea8e62",
+      "title": "‘White Christmas’ brings a father’s wartime legacy to the stage at the St. Louis Rep",
+      "summary": "The film and musical are about World War II veterans, particularly about what happens when you lose your purpose after the war.",
+      "url": "https://www.stltoday.com/life-entertainment/local/art-theater/article_8c55f7db-b336-43c7-b067-876598aedde7.html",
+      "source": "St. Louis Post-Dispatch",
+      "publisher": "St. Louis Post-Dispatch",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-02T12:00:00+00:00",
+      "collected_at": "2026-12-02T13:00:30.189764+00:00"
     },
     {
       "id": "958a3c69b8777800",
@@ -613,7 +704,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T11:56:59+00:00",
-      "collected_at": "2026-12-02T12:41:57.298151+00:00"
+      "collected_at": "2026-12-02T13:00:12.876515+00:00"
     },
     {
       "id": "78c7bba0f0e8611c",
@@ -626,7 +717,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T11:49:45+00:00",
-      "collected_at": "2026-12-02T12:41:57.540596+00:00"
+      "collected_at": "2026-12-02T13:00:12.964950+00:00"
     },
     {
       "id": "6e9973d53eb5b893",
@@ -639,7 +730,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T11:45:00+00:00",
-      "collected_at": "2026-12-02T12:43:22.842101+00:00"
+      "collected_at": "2026-12-02T13:01:45.672149+00:00"
     },
     {
       "id": "03b17aeb434db4fa",
@@ -652,7 +743,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T11:37:05+00:00",
-      "collected_at": "2026-12-02T12:42:04.653852+00:00"
+      "collected_at": "2026-12-02T13:00:21.766421+00:00"
     },
     {
       "id": "49c4828039bc8310",
@@ -668,19 +759,6 @@
       "collected_at": "2026-12-02T12:43:28.162878+00:00"
     },
     {
-      "id": "aecee85b0e1bc0ec",
-      "title": "Pressure on Hezbollah as Beirut refers explosives case to Judicial Council",
-      "summary": "Hezbollah is under pressure from Israel and the Lebanese government, who have restricted their freedom of movement.",
-      "url": "https://www.aljazeera.com/features/2026/12/2/pressure-on-hezbollah-as-beirut-refers-explosives-case-to-judicial-council?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "publisher": "Al Jazeera English",
-      "region": "世界",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-02T11:31:45+00:00",
-      "collected_at": "2026-12-02T12:41:57.901162+00:00"
-    },
-    {
       "id": "6e9305b6c5c07385",
       "title": "The Editorial Board: East Side Trails project has laudable goals and funding in place - approve it",
       "summary": "Buffalo’s Common Council should not let misunderstandings impede it from accepting $4 million in funding for East Side infrastructure.",
@@ -691,7 +769,20 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T11:30:00+00:00",
-      "collected_at": "2026-12-02T12:43:20.516692+00:00"
+      "collected_at": "2026-12-02T13:01:38.772451+00:00"
+    },
+    {
+      "id": "c5c0b38db77cce14",
+      "title": "Bills basics: What’s ahead vs. Patriots and how the Chiefs win impacted 2026",
+      "summary": "The Buffalo Bills defeated the Kansas City Chiefs in Week 12 and now face the New England Patriots Sunday. What do the standings look like? What are people saying?",
+      "url": "https://buffalonews.com/sports/professional/nfl/bills/article_e962592b-5c0e-4b4e-8074-8379456be14d.html",
+      "source": "The Buffalo News",
+      "publisher": "The Buffalo News",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-02T11:30:00+00:00",
+      "collected_at": "2026-12-02T13:01:39.146141+00:00"
     },
     {
       "id": "92e15fd78c9c1ce6",
@@ -704,7 +795,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T11:26:40+00:00",
-      "collected_at": "2026-12-02T12:41:49.487548+00:00"
+      "collected_at": "2026-12-02T12:59:41.240226+00:00"
     },
     {
       "id": "63935512dfd9c95d",
@@ -717,7 +808,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T11:15:00+00:00",
-      "collected_at": "2026-12-02T12:42:05.178003+00:00"
+      "collected_at": "2026-12-02T13:00:22.060874+00:00"
     },
     {
       "id": "7a52882d68b2b2ca",
@@ -730,7 +821,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T11:15:00+00:00",
-      "collected_at": "2026-12-02T12:43:20.851126+00:00"
+      "collected_at": "2026-12-02T13:01:39.595018+00:00"
     },
     {
       "id": "9009ea1bdeffb524",
@@ -743,7 +834,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T11:15:00+00:00",
-      "collected_at": "2026-12-02T12:43:21.049959+00:00"
+      "collected_at": "2026-12-02T13:01:40.044831+00:00"
     },
     {
       "id": "8b0d63eb3cd0b224",
@@ -756,7 +847,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T11:15:00+00:00",
-      "collected_at": "2026-12-02T12:43:21.233625+00:00"
+      "collected_at": "2026-12-02T13:01:40.500849+00:00"
     },
     {
       "id": "a07a4c4afbcd7f51",
@@ -769,7 +860,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T11:10:28+00:00",
-      "collected_at": "2026-12-02T12:41:50.739015+00:00"
+      "collected_at": "2026-12-02T12:59:45.907488+00:00"
     },
     {
       "id": "0d40f13ba6d9bab3",
@@ -795,7 +886,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T11:00:31+00:00",
-      "collected_at": "2026-12-02T12:42:22.573629+00:00"
+      "collected_at": "2026-12-02T13:00:40.576774+00:00"
     },
     {
       "id": "006ab109ae612d1d",
@@ -808,7 +899,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T11:00:01+00:00",
-      "collected_at": "2026-12-02T12:42:14.543673+00:00"
+      "collected_at": "2026-12-02T13:00:32.562506+00:00"
     },
     {
       "id": "0a1d2a91af0be2e9",
@@ -834,7 +925,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T11:00:00+00:00",
-      "collected_at": "2026-12-02T12:43:21.579612+00:00"
+      "collected_at": "2026-12-02T13:01:41.038412+00:00"
     },
     {
       "id": "92d52d062dc505b3",
@@ -847,7 +938,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T11:00:00+00:00",
-      "collected_at": "2026-12-02T12:43:21.921215+00:00"
+      "collected_at": "2026-12-02T13:01:41.919117+00:00"
     },
     {
       "id": "2d47fb9b0b0d33d3",
@@ -860,7 +951,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T11:00:00+00:00",
-      "collected_at": "2026-12-02T12:43:22.967540+00:00"
+      "collected_at": "2026-12-02T13:01:46.192208+00:00"
     },
     {
       "id": "3aa64e957e2a3580",
@@ -873,7 +964,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T11:00:00+00:00",
-      "collected_at": "2026-12-02T12:43:23.073792+00:00"
+      "collected_at": "2026-12-02T13:01:46.667140+00:00"
     },
     {
       "id": "f338752b47006018",
@@ -886,7 +977,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T11:00:00+00:00",
-      "collected_at": "2026-12-02T12:43:23.169208+00:00"
+      "collected_at": "2026-12-02T13:01:47.084927+00:00"
     },
     {
       "id": "bd9123edeb47b905",
@@ -899,7 +990,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T11:00:00+00:00",
-      "collected_at": "2026-12-02T12:42:01.409932+00:00"
+      "collected_at": "2026-12-02T13:00:17.242378+00:00"
     },
     {
       "id": "7a351a749c94a591",
@@ -912,7 +1003,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T11:00:00+00:00",
-      "collected_at": "2026-12-02T12:42:01.476071+00:00"
+      "collected_at": "2026-12-02T13:00:17.301307+00:00"
     },
     {
       "id": "4b447b5797de61aa",
@@ -925,7 +1016,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T11:00:00+00:00",
-      "collected_at": "2026-12-02T12:43:21.759978+00:00"
+      "collected_at": "2026-12-02T13:01:41.483994+00:00"
     },
     {
       "id": "14b58b58c7de94fc",
@@ -990,7 +1081,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T10:57:01+00:00",
-      "collected_at": "2026-12-02T12:41:58.146655+00:00"
+      "collected_at": "2026-12-02T13:00:13.143300+00:00"
     },
     {
       "id": "a7397421b52f1055",
@@ -1003,7 +1094,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T10:56:57+00:00",
-      "collected_at": "2026-12-02T12:42:22.280716+00:00"
+      "collected_at": "2026-12-02T13:00:40.349260+00:00"
     },
     {
       "id": "a90b5742a68c99fc",
@@ -1016,7 +1107,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T10:49:42+00:00",
-      "collected_at": "2026-12-02T12:42:22.793721+00:00"
+      "collected_at": "2026-12-02T13:00:40.644525+00:00"
     },
     {
       "id": "2fcdb5374686db13",
@@ -1029,7 +1120,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T10:45:01+00:00",
-      "collected_at": "2026-12-02T12:42:02.413787+00:00"
+      "collected_at": "2026-12-02T13:00:19.206138+00:00"
     },
     {
       "id": "94e8497f11e94c01",
@@ -1042,7 +1133,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T10:39:38+00:00",
-      "collected_at": "2026-12-02T12:42:23.019987+00:00"
+      "collected_at": "2026-12-02T13:00:41.359032+00:00"
     },
     {
       "id": "2aee871d9143cbec",
@@ -1055,7 +1146,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T10:38:46+00:00",
-      "collected_at": "2026-12-02T12:41:58.559533+00:00"
+      "collected_at": "2026-12-02T13:00:13.223151+00:00"
     },
     {
       "id": "32e25012b42a478f",
@@ -1081,7 +1172,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T10:36:24+00:00",
-      "collected_at": "2026-12-02T12:41:58.831426+00:00"
+      "collected_at": "2026-12-02T13:00:13.326781+00:00"
     },
     {
       "id": "e8787b4c39ccfe4a",
@@ -1094,7 +1185,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T10:30:00+00:00",
-      "collected_at": "2026-12-02T12:43:23.272245+00:00"
+      "collected_at": "2026-12-02T13:01:47.519118+00:00"
     },
     {
       "id": "c4849a4b27500135",
@@ -1107,7 +1198,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T10:30:00+00:00",
-      "collected_at": "2026-12-02T12:43:23.375308+00:00"
+      "collected_at": "2026-12-02T13:01:47.974065+00:00"
     },
     {
       "id": "d11146cb2e195a21",
@@ -1120,7 +1211,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T10:23:00+00:00",
-      "collected_at": "2026-12-02T12:43:23.480540+00:00"
+      "collected_at": "2026-12-02T13:01:48.389115+00:00"
     },
     {
       "id": "8dd75db14fe842bf",
@@ -1133,7 +1224,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T10:10:35+00:00",
-      "collected_at": "2026-12-02T12:41:59.110021+00:00"
+      "collected_at": "2026-12-02T13:00:13.415808+00:00"
     },
     {
       "id": "8b3b741f6ef57373",
@@ -1159,7 +1250,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T10:06:00+00:00",
-      "collected_at": "2026-12-02T12:42:20.879887+00:00"
+      "collected_at": "2026-12-02T13:00:39.130234+00:00"
     },
     {
       "id": "19253543e70e5b41",
@@ -1172,7 +1263,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T10:06:00+00:00",
-      "collected_at": "2026-12-02T12:42:20.977726+00:00"
+      "collected_at": "2026-12-02T13:00:39.219818+00:00"
     },
     {
       "id": "768cd3fcae0076ed",
@@ -1185,7 +1276,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T10:06:00+00:00",
-      "collected_at": "2026-12-02T12:42:21.062330+00:00"
+      "collected_at": "2026-12-02T13:00:39.313062+00:00"
     },
     {
       "id": "6e5947289943f50e",
@@ -1198,7 +1289,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T10:05:52+00:00",
-      "collected_at": "2026-12-02T12:42:21.144059+00:00"
+      "collected_at": "2026-12-02T13:00:39.393411+00:00"
     },
     {
       "id": "14178995fb18d5c2",
@@ -1211,7 +1302,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T10:05:08+00:00",
-      "collected_at": "2026-12-02T12:42:21.219533+00:00"
+      "collected_at": "2026-12-02T13:00:39.471575+00:00"
     },
     {
       "id": "86856ed0b22abb65",
@@ -1224,7 +1315,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T10:05:00+00:00",
-      "collected_at": "2026-12-02T12:42:21.293280+00:00"
+      "collected_at": "2026-12-02T13:00:39.561732+00:00"
     },
     {
       "id": "7287c35e4e5515c2",
@@ -1237,7 +1328,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T10:05:00+00:00",
-      "collected_at": "2026-12-02T12:42:21.356986+00:00"
+      "collected_at": "2026-12-02T13:00:39.650064+00:00"
     },
     {
       "id": "59f62b23cfafe2af",
@@ -1250,7 +1341,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T10:05:00+00:00",
-      "collected_at": "2026-12-02T12:42:21.444813+00:00"
+      "collected_at": "2026-12-02T13:00:39.729921+00:00"
     },
     {
       "id": "69eef7c2dcf18292",
@@ -1263,7 +1354,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T10:05:00+00:00",
-      "collected_at": "2026-12-02T12:42:21.536295+00:00"
+      "collected_at": "2026-12-02T13:00:39.817889+00:00"
     },
     {
       "id": "bf112b40bde9939d",
@@ -1276,7 +1367,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T10:05:00+00:00",
-      "collected_at": "2026-12-02T12:42:21.603851+00:00"
+      "collected_at": "2026-12-02T13:00:39.905505+00:00"
     },
     {
       "id": "7b7b16ffc9a2ddda",
@@ -1289,7 +1380,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T10:05:00+00:00",
-      "collected_at": "2026-12-02T12:42:21.687032+00:00"
+      "collected_at": "2026-12-02T13:00:40.000605+00:00"
     },
     {
       "id": "32bc1d25f87ebfaa",
@@ -1302,7 +1393,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T10:05:00+00:00",
-      "collected_at": "2026-12-02T12:42:21.749600+00:00"
+      "collected_at": "2026-12-02T13:00:40.092029+00:00"
     },
     {
       "id": "a9b08b08c17376c1",
@@ -1341,7 +1432,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T10:02:28+00:00",
-      "collected_at": "2026-12-02T12:41:59.362335+00:00"
+      "collected_at": "2026-12-02T13:00:13.501153+00:00"
     },
     {
       "id": "fdce4a72b999e6b9",
@@ -1458,7 +1549,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T09:59:50+00:00",
-      "collected_at": "2026-12-02T12:41:49.558579+00:00"
+      "collected_at": "2026-12-02T12:59:41.580877+00:00"
     },
     {
       "id": "ac9059c66cb0daae",
@@ -1484,7 +1575,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T09:25:26+00:00",
-      "collected_at": "2026-12-02T12:41:49.418637+00:00"
+      "collected_at": "2026-12-02T12:59:40.862813+00:00"
     },
     {
       "id": "b42955b368adfe19",
@@ -1497,7 +1588,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T09:19:00+00:00",
-      "collected_at": "2026-12-02T12:42:23.169892+00:00"
+      "collected_at": "2026-12-02T13:00:41.677900+00:00"
     },
     {
       "id": "3ccb81dc1ccf4fb7",
@@ -1510,7 +1601,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T09:17:00+00:00",
-      "collected_at": "2026-12-02T12:42:23.466067+00:00"
+      "collected_at": "2026-12-02T13:00:41.976452+00:00"
     },
     {
       "id": "cdb1991b368be1a5",
@@ -1523,7 +1614,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T09:15:00+00:00",
-      "collected_at": "2026-12-02T12:42:23.641943+00:00"
+      "collected_at": "2026-12-02T13:00:42.269477+00:00"
     },
     {
       "id": "ecb51b2f4b85ec2c",
@@ -1653,7 +1744,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T08:23:26+00:00",
-      "collected_at": "2026-12-02T12:41:50.672197+00:00"
+      "collected_at": "2026-12-02T12:59:45.828174+00:00"
     },
     {
       "id": "639df3540b141fb2",
@@ -1874,7 +1965,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T07:19:41+00:00",
-      "collected_at": "2026-12-02T12:41:50.804250+00:00"
+      "collected_at": "2026-12-02T12:59:45.993367+00:00"
     },
     {
       "id": "590ef1930bd51947",
@@ -1900,7 +1991,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T07:07:36+00:00",
-      "collected_at": "2026-12-02T12:42:17.829478+00:00"
+      "collected_at": "2026-12-02T13:00:34.958457+00:00"
     },
     {
       "id": "6bd847be3bf378a6",
@@ -2030,7 +2121,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T07:00:25+00:00",
-      "collected_at": "2026-12-02T12:42:00.083337+00:00"
+      "collected_at": "2026-12-02T13:00:14.062332+00:00"
     },
     {
       "id": "392361b8e111938d",
@@ -2043,7 +2134,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T06:53:41+00:00",
-      "collected_at": "2026-12-02T12:42:18.045371+00:00"
+      "collected_at": "2026-12-02T13:00:35.173816+00:00"
     },
     {
       "id": "fb9ece6c2a2b9728",
@@ -2069,7 +2160,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T06:28:52+00:00",
-      "collected_at": "2026-12-02T12:42:01.204031+00:00"
+      "collected_at": "2026-12-02T13:00:16.857341+00:00"
     },
     {
       "id": "fcd3394a39a2d709",
@@ -2121,7 +2212,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T06:07:53+00:00",
-      "collected_at": "2026-12-02T12:42:19.159434+00:00"
+      "collected_at": "2026-12-02T13:00:35.617725+00:00"
     },
     {
       "id": "fc7051ed39cf4a40",
@@ -2134,7 +2225,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T06:07:14+00:00",
-      "collected_at": "2026-12-02T12:42:19.386075+00:00"
+      "collected_at": "2026-12-02T13:00:35.821339+00:00"
     },
     {
       "id": "57ce9c4e3fce5d6c",
@@ -2160,7 +2251,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T06:00:23+00:00",
-      "collected_at": "2026-12-02T12:43:24.821486+00:00"
+      "collected_at": "2026-12-02T13:01:56.504509+00:00"
     },
     {
       "id": "0d714951cf60dbf4",
@@ -2199,7 +2290,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T06:00:00+00:00",
-      "collected_at": "2026-12-02T12:43:24.932541+00:00"
+      "collected_at": "2026-12-02T13:01:56.636113+00:00"
     },
     {
       "id": "90005fb2c095985c",
@@ -2212,7 +2303,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T06:00:00+00:00",
-      "collected_at": "2026-12-02T12:43:24.995274+00:00"
+      "collected_at": "2026-12-02T13:01:56.715916+00:00"
     },
     {
       "id": "874cbb8febdbe2fc",
@@ -2225,7 +2316,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T06:00:00+00:00",
-      "collected_at": "2026-12-02T12:43:25.091186+00:00"
+      "collected_at": "2026-12-02T13:01:56.756782+00:00"
     },
     {
       "id": "ab46e48dc56fa215",
@@ -2238,7 +2329,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T06:00:00+00:00",
-      "collected_at": "2026-12-02T12:43:25.201065+00:00"
+      "collected_at": "2026-12-02T13:01:56.808181+00:00"
     },
     {
       "id": "788841fb38cab2a7",
@@ -2251,7 +2342,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T06:00:00+00:00",
-      "collected_at": "2026-12-02T12:43:25.327404+00:00"
+      "collected_at": "2026-12-02T13:01:56.845721+00:00"
     },
     {
       "id": "621b4f03647a73e8",
@@ -2264,7 +2355,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T06:00:00+00:00",
-      "collected_at": "2026-12-02T12:43:25.416986+00:00"
+      "collected_at": "2026-12-02T13:01:56.940176+00:00"
     },
     {
       "id": "25ce56ec02b26e33",
@@ -2277,7 +2368,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T06:00:00+00:00",
-      "collected_at": "2026-12-02T12:43:25.514806+00:00"
+      "collected_at": "2026-12-02T13:01:57.040165+00:00"
     },
     {
       "id": "86f200cfe2d9202a",
@@ -2316,7 +2407,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T05:09:58+00:00",
-      "collected_at": "2026-12-02T12:43:25.573830+00:00"
+      "collected_at": "2026-12-02T13:01:57.099880+00:00"
     },
     {
       "id": "c601ecbf7dc5212c",
@@ -2329,7 +2420,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T05:04:02+00:00",
-      "collected_at": "2026-12-02T12:41:50.604268+00:00"
+      "collected_at": "2026-12-02T12:59:45.753649+00:00"
     },
     {
       "id": "1d0ae95d002b7f96",
@@ -2355,7 +2446,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T05:02:01+00:00",
-      "collected_at": "2026-12-02T12:42:19.566432+00:00"
+      "collected_at": "2026-12-02T13:00:36.049705+00:00"
     },
     {
       "id": "c5ba3349d4dab5b2",
@@ -2368,7 +2459,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T05:01:47+00:00",
-      "collected_at": "2026-12-02T12:42:19.759369+00:00"
+      "collected_at": "2026-12-02T13:00:36.255630+00:00"
     },
     {
       "id": "6b0d4a27da1dce5c",
@@ -2381,7 +2472,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T05:01:35+00:00",
-      "collected_at": "2026-12-02T12:42:19.952026+00:00"
+      "collected_at": "2026-12-02T13:00:36.447236+00:00"
     },
     {
       "id": "ae0ab8cd3471342d",
@@ -2394,7 +2485,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T05:01:23+00:00",
-      "collected_at": "2026-12-02T12:42:20.140107+00:00"
+      "collected_at": "2026-12-02T13:00:36.665029+00:00"
     },
     {
       "id": "1d28d68f64b6abde",
@@ -2407,7 +2498,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T05:01:01+00:00",
-      "collected_at": "2026-12-02T12:42:20.329519+00:00"
+      "collected_at": "2026-12-02T13:00:36.902800+00:00"
     },
     {
       "id": "e4fffd408ebd2b92",
@@ -2420,7 +2511,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T05:00:49+00:00",
-      "collected_at": "2026-12-02T12:42:20.496653+00:00"
+      "collected_at": "2026-12-02T13:00:38.695309+00:00"
     },
     {
       "id": "04f5ad9599dc2c84",
@@ -2433,7 +2524,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T05:00:37+00:00",
-      "collected_at": "2026-12-02T12:42:20.666262+00:00"
+      "collected_at": "2026-12-02T13:00:38.907071+00:00"
     },
     {
       "id": "0bb7545db7f5601f",
@@ -2628,7 +2719,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T04:35:19+00:00",
-      "collected_at": "2026-12-02T12:43:36.183814+00:00"
+      "collected_at": "2026-12-02T13:02:11.523141+00:00"
     },
     {
       "id": "05496cee2988d8e5",
@@ -2667,7 +2758,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T04:27:27+00:00",
-      "collected_at": "2026-12-02T12:43:37.006904+00:00"
+      "collected_at": "2026-12-02T13:02:12.057471+00:00"
     },
     {
       "id": "f96ea83439abe5fd",
@@ -2707,71 +2798,6 @@
       "priority": false,
       "published_at": "2026-12-02T04:07:00+00:00",
       "collected_at": "2026-12-02T12:43:29.967272+00:00"
-    },
-    {
-      "id": "5c2636f3131e520f",
-      "title": "Most schools plan to open Wednesday after storm forced many campus closures",
-      "summary": "Most schools and colleges across Southern California will resume normal operations Wednesday after a major rainstorm forced closures and relocations.",
-      "url": "https://www.latimes.com/california/story/2026-12-01/most-southern-california-schools-plan-to-reopen-after-rainstorm",
-      "source": "Los Angeles Times",
-      "publisher": "Los Angeles Times",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-02T03:51:11+00:00",
-      "collected_at": "2026-12-02T12:42:01.535151+00:00"
-    },
-    {
-      "id": "03288eeb8942d482",
-      "title": "Golden Knights rookie leaves game against Kings with lower-body injury",
-      "summary": "Vegas Golden Knights rookie forward Trevor Connelly was injured in the first period against the Los Angeles Kings on Tuesday and had to be helped to the locker room.",
-      "url": "https://www.reviewjournal.com/sports/goldenknights/golden-knights-rookie-leaves-game-against-kings-with-lower-body-injury-3921531/",
-      "source": "Las Vegas Review-Journal",
-      "publisher": "Las Vegas Review-Journal",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-02T03:38:56+00:00",
-      "collected_at": "2026-12-02T04:51:55.636405+00:00"
-    },
-    {
-      "id": "5df0b86c91ba9926",
-      "title": "St. Charles City Council blocks Circle K gas station following outcry from neighbors",
-      "summary": "Circle K Stores, Inc., had hoped to build an almost 4,000-square-foot convenience store at 2601 Muegge Road where a defunct car wash currently stands.",
-      "url": "https://www.stltoday.com/news/local/stcharles/article_97b38500-35f2-4037-8a8e-37a3179e5cfa.html",
-      "source": "St. Louis Post-Dispatch",
-      "publisher": "St. Louis Post-Dispatch",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-02T03:18:00+00:00",
-      "collected_at": "2026-12-02T04:51:44.298694+00:00"
-    },
-    {
-      "id": "cb2943c7c4f21865",
-      "title": "Opinion: Measles doesn’t care how far away Alaska is",
-      "summary": "Protecting children takes reliable information, accessible vaccines and a community willing to help.",
-      "url": "https://www.adn.com/opinions/2026/12/01/opinion-measles-doesnt-care-how-far-away-alaska-is/",
-      "source": "Anchorage Daily News",
-      "publisher": "Anchorage Daily News",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-02T03:15:32+00:00",
-      "collected_at": "2026-12-02T12:42:23.864785+00:00"
-    },
-    {
-      "id": "99707aa2cfb2ae5d",
-      "title": "Opinion: Before you ban trawling, figure out how to replace the food it provides",
-      "summary": "Politicians and activists have vilified a gear type that the science says can be sustainable.",
-      "url": "https://www.adn.com/opinions/2026/12/01/opinion-before-you-ban-trawling-figure-out-how-to-replace-the-food-it-provides/",
-      "source": "Anchorage Daily News",
-      "publisher": "Anchorage Daily News",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-02T03:14:05+00:00",
-      "collected_at": "2026-12-02T12:42:24.098545+00:00"
     },
     {
       "id": "443549c22ee02c12",
@@ -2888,7 +2914,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T00:23:36+00:00",
-      "collected_at": "2026-12-02T12:41:54.767884+00:00"
+      "collected_at": "2026-12-02T13:00:05.498238+00:00"
     },
     {
       "id": "b2667d97588c671b",
@@ -2927,7 +2953,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-02T00:07:32+00:00",
-      "collected_at": "2026-12-02T12:41:53.407025+00:00"
+      "collected_at": "2026-12-02T12:59:58.833301+00:00"
     },
     {
       "id": "e6284b54e3dc1989",
@@ -2992,7 +3018,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T22:32:29+00:00",
-      "collected_at": "2026-12-02T12:41:53.262004+00:00"
+      "collected_at": "2026-12-02T12:59:58.066172+00:00"
     },
     {
       "id": "0f0d2475b6d0c2bf",
@@ -3148,7 +3174,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T19:43:01+00:00",
-      "collected_at": "2026-12-02T12:41:54.830591+00:00"
+      "collected_at": "2026-12-02T13:00:05.970689+00:00"
     },
     {
       "id": "77bcf49f74b38582",
@@ -3239,7 +3265,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T19:05:05+00:00",
-      "collected_at": "2026-12-02T12:41:51.710785+00:00"
+      "collected_at": "2026-12-02T12:59:51.121305+00:00"
     },
     {
       "id": "ae37e104aad2761f",
@@ -3512,7 +3538,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T17:18:09+00:00",
-      "collected_at": "2026-12-02T12:42:00.611119+00:00"
+      "collected_at": "2026-12-02T13:00:15.592181+00:00"
     },
     {
       "id": "217aa001607892bf",
@@ -3616,7 +3642,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T16:44:17+00:00",
-      "collected_at": "2026-12-02T12:41:49.703450+00:00"
+      "collected_at": "2026-12-02T12:59:42.525118+00:00"
     },
     {
       "id": "6a7869b6c2e64da1",
@@ -3746,7 +3772,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T15:58:01+00:00",
-      "collected_at": "2026-12-02T12:41:55.412052+00:00"
+      "collected_at": "2026-12-02T13:00:09.898975+00:00"
     },
     {
       "id": "6b90fead4605e8ad",
@@ -3772,7 +3798,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T15:36:57+00:00",
-      "collected_at": "2026-12-02T12:41:54.902660+00:00"
+      "collected_at": "2026-12-02T13:00:07.293732+00:00"
     },
     {
       "id": "471786b3d746c316",
@@ -3824,7 +3850,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T15:17:25+00:00",
-      "collected_at": "2026-12-02T12:41:49.842803+00:00"
+      "collected_at": "2026-12-02T12:59:43.380874+00:00"
     },
     {
       "id": "0c901f43466e8eca",
@@ -3980,7 +4006,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T14:11:21+00:00",
-      "collected_at": "2026-12-02T12:41:50.869824+00:00"
+      "collected_at": "2026-12-02T12:59:46.303555+00:00"
     },
     {
       "id": "41f8f920822298ae",
@@ -4045,7 +4071,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T13:46:27+00:00",
-      "collected_at": "2026-12-02T12:41:51.638568+00:00"
+      "collected_at": "2026-12-02T12:59:51.046658+00:00"
     },
     {
       "id": "b5626f9dce0d7aa6",
@@ -4084,7 +4110,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T13:35:54+00:00",
-      "collected_at": "2026-12-02T12:41:50.937152+00:00"
+      "collected_at": "2026-12-02T12:59:46.757716+00:00"
     },
     {
       "id": "bc7b817355b9b752",
@@ -4214,7 +4240,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T12:30:16+00:00",
-      "collected_at": "2026-12-02T12:41:53.324303+00:00"
+      "collected_at": "2026-12-02T12:59:58.384869+00:00"
     },
     {
       "id": "178d969729090624",
@@ -4357,7 +4383,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T11:16:35+00:00",
-      "collected_at": "2026-12-02T12:41:55.158259+00:00"
+      "collected_at": "2026-12-02T13:00:07.872249+00:00"
     },
     {
       "id": "6c9465fe2ec505b9",
@@ -4370,7 +4396,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T07:33:52+00:00",
-      "collected_at": "2026-12-02T12:41:50.999736+00:00"
+      "collected_at": "2026-12-02T12:59:47.333265+00:00"
     },
     {
       "id": "a40c1339f67feda7",
@@ -4396,7 +4422,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T06:12:20+00:00",
-      "collected_at": "2026-12-02T12:41:52.445647+00:00"
+      "collected_at": "2026-12-02T12:59:52.656348+00:00"
     },
     {
       "id": "99b996f9bbeba2e3",
@@ -4409,7 +4435,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T03:19:08+00:00",
-      "collected_at": "2026-12-02T12:42:00.741074+00:00"
+      "collected_at": "2026-12-02T13:00:15.798663+00:00"
     },
     {
       "id": "d1cd9fef6aafa961",
@@ -4422,7 +4448,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-01T01:55:03+00:00",
-      "collected_at": "2026-12-02T12:41:51.062090+00:00"
+      "collected_at": "2026-12-02T12:59:47.412265+00:00"
     },
     {
       "id": "48c9b92d58c7357f",
@@ -4461,7 +4487,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-30T19:51:44+00:00",
-      "collected_at": "2026-12-02T12:42:00.871668+00:00"
+      "collected_at": "2026-12-02T13:00:16.023727+00:00"
     },
     {
       "id": "4fc12a77f8d14e1b",
@@ -4474,7 +4500,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-30T19:23:04+00:00",
-      "collected_at": "2026-12-02T12:41:55.220203+00:00"
+      "collected_at": "2026-12-02T13:00:08.491420+00:00"
     },
     {
       "id": "7643c67b0895d7ce",
@@ -4487,7 +4513,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-30T18:41:40+00:00",
-      "collected_at": "2026-12-02T12:41:52.508943+00:00"
+      "collected_at": "2026-12-02T12:59:53.262607+00:00"
     },
     {
       "id": "421c8f15b3b29a11",
@@ -4500,7 +4526,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-30T18:21:19+00:00",
-      "collected_at": "2026-12-02T12:42:00.935279+00:00"
+      "collected_at": "2026-12-02T13:00:16.242704+00:00"
     },
     {
       "id": "df94b34a4f57cbb9",
@@ -4513,7 +4539,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-30T15:46:43+00:00",
-      "collected_at": "2026-12-02T12:41:55.290506+00:00"
+      "collected_at": "2026-12-02T13:00:08.938143+00:00"
     },
     {
       "id": "5705bfa9dfb6552e",
@@ -4526,7 +4552,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-30T15:42:06+00:00",
-      "collected_at": "2026-12-02T12:41:55.886711+00:00"
+      "collected_at": "2026-12-02T13:00:11.250376+00:00"
     },
     {
       "id": "a4f31b2a79c838c6",
@@ -4539,7 +4565,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-30T15:24:17+00:00",
-      "collected_at": "2026-12-02T12:41:53.734655+00:00"
+      "collected_at": "2026-12-02T13:00:03.240801+00:00"
     },
     {
       "id": "c9c7c6e5f09c030c",
@@ -4552,7 +4578,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-30T14:28:39+00:00",
-      "collected_at": "2026-12-02T12:41:55.351688+00:00"
+      "collected_at": "2026-12-02T13:00:09.541027+00:00"
     },
     {
       "id": "f804501c545a6d2f",
@@ -4565,7 +4591,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-30T12:09:09+00:00",
-      "collected_at": "2026-12-02T12:41:55.476677+00:00"
+      "collected_at": "2026-12-02T13:00:10.491107+00:00"
     },
     {
       "id": "dffbc28c661e5cb7",
@@ -4578,7 +4604,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-30T10:40:54+00:00",
-      "collected_at": "2026-12-02T12:41:51.249325+00:00"
+      "collected_at": "2026-12-02T12:59:48.912742+00:00"
     },
     {
       "id": "f01f5a94a766dc1b",
@@ -4591,7 +4617,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-30T10:07:27+00:00",
-      "collected_at": "2026-12-02T12:41:51.197810+00:00"
+      "collected_at": "2026-12-02T12:59:48.467963+00:00"
     },
     {
       "id": "927a5bdb4c9cdc35",
@@ -4604,7 +4630,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-30T09:12:54+00:00",
-      "collected_at": "2026-12-02T12:41:51.128785+00:00"
+      "collected_at": "2026-12-02T12:59:48.150520+00:00"
     },
     {
       "id": "8f67913a8d01da7b",
@@ -4630,7 +4656,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-30T06:29:34+00:00",
-      "collected_at": "2026-12-02T12:41:53.541556+00:00"
+      "collected_at": "2026-12-02T13:00:00.437799+00:00"
     },
     {
       "id": "d88141d7b77584e9",
@@ -4643,7 +4669,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-30T05:46:03+00:00",
-      "collected_at": "2026-12-02T12:41:49.912185+00:00"
+      "collected_at": "2026-12-02T12:59:43.868955+00:00"
     },
     {
       "id": "537335e67cea00be",
@@ -4656,7 +4682,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-30T05:00:30+00:00",
-      "collected_at": "2026-12-02T12:42:00.225099+00:00"
+      "collected_at": "2026-12-02T13:00:14.579222+00:00"
     },
     {
       "id": "12d9485fccc14b68",
@@ -4669,7 +4695,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-30T03:06:39+00:00",
-      "collected_at": "2026-12-02T12:41:51.323186+00:00"
+      "collected_at": "2026-12-02T12:59:49.390445+00:00"
     },
     {
       "id": "3897b6292c1ee9ad",
@@ -4695,7 +4721,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-29T21:25:49+00:00",
-      "collected_at": "2026-12-02T12:41:52.696345+00:00"
+      "collected_at": "2026-12-02T12:59:54.735316+00:00"
     },
     {
       "id": "9298aca89c00db4f",
@@ -4708,7 +4734,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-29T17:36:28+00:00",
-      "collected_at": "2026-12-02T12:41:56.204673+00:00"
+      "collected_at": "2026-12-02T13:00:12.202796+00:00"
     },
     {
       "id": "09d4dccb80cdacb9",
@@ -4721,7 +4747,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-29T15:27:23+00:00",
-      "collected_at": "2026-12-02T12:41:53.601887+00:00"
+      "collected_at": "2026-12-02T13:00:00.896607+00:00"
     },
     {
       "id": "1d89d11d9499d826",
@@ -4734,7 +4760,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-29T15:00:12+00:00",
-      "collected_at": "2026-12-02T12:42:01.070089+00:00"
+      "collected_at": "2026-12-02T13:00:16.491425+00:00"
     },
     {
       "id": "9fed1dea1be17427",
@@ -4747,7 +4773,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-29T14:47:03+00:00",
-      "collected_at": "2026-12-02T12:41:52.634232+00:00"
+      "collected_at": "2026-12-02T12:59:54.427442+00:00"
     },
     {
       "id": "280d002e42020d82",
@@ -4760,7 +4786,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-29T14:09:46+00:00",
-      "collected_at": "2026-12-02T12:41:56.141424+00:00"
+      "collected_at": "2026-12-02T13:00:11.723102+00:00"
     },
     {
       "id": "29537421cb1631c0",
@@ -4799,7 +4825,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-29T00:58:01+00:00",
-      "collected_at": "2026-12-02T12:41:49.978996+00:00"
+      "collected_at": "2026-12-02T12:59:44.380623+00:00"
     },
     {
       "id": "4b58b1108ce0ef72",
@@ -4825,7 +4851,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-28T18:01:05+00:00",
-      "collected_at": "2026-12-02T12:41:53.671967+00:00"
+      "collected_at": "2026-12-02T13:00:02.208256+00:00"
     },
     {
       "id": "5ebdf7f6465550fb",
@@ -4838,7 +4864,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-28T01:20:35+00:00",
-      "collected_at": "2026-12-02T12:41:50.045901+00:00"
+      "collected_at": "2026-12-02T12:59:44.605797+00:00"
     },
     {
       "id": "da1e6fed24ce0ae9",
@@ -4851,7 +4877,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-27T06:04:51+00:00",
-      "collected_at": "2026-12-02T12:41:52.760002+00:00"
+      "collected_at": "2026-12-02T12:59:55.343045+00:00"
     },
     {
       "id": "d69a88649a9e22bd",
@@ -4864,7 +4890,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-27T06:00:56+00:00",
-      "collected_at": "2026-12-02T12:42:00.278157+00:00"
+      "collected_at": "2026-12-02T13:00:14.955583+00:00"
     },
     {
       "id": "efe7c65837100c2f",
@@ -4877,7 +4903,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-27T00:48:11+00:00",
-      "collected_at": "2026-12-02T12:41:50.117517+00:00"
+      "collected_at": "2026-12-02T12:59:45.061333+00:00"
     },
     {
       "id": "0f889ad86b232033",
@@ -4890,7 +4916,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-26T21:17:53+00:00",
-      "collected_at": "2026-12-02T12:41:52.823369+00:00"
+      "collected_at": "2026-12-02T12:59:56.767117+00:00"
     },
     {
       "id": "64197c66139c41ea",
@@ -4903,7 +4929,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-26T12:37:42+00:00",
-      "collected_at": "2026-12-02T12:42:00.333994+00:00"
+      "collected_at": "2026-12-02T13:00:15.173967+00:00"
     },
     {
       "id": "dd4c603c20bbf197",
@@ -4916,7 +4942,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-26T10:14:08+00:00",
-      "collected_at": "2026-12-02T12:41:52.885523+00:00"
+      "collected_at": "2026-12-02T12:59:57.082193+00:00"
     },
     {
       "id": "d256b509bbc86a95",
@@ -4929,7 +4955,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-26T06:01:58+00:00",
-      "collected_at": "2026-12-02T12:41:52.937182+00:00"
+      "collected_at": "2026-12-02T12:59:57.499485+00:00"
     },
     {
       "id": "7583f52321a2849b",
@@ -4942,7 +4968,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-26T00:39:10+00:00",
-      "collected_at": "2026-12-02T12:42:00.476448+00:00"
+      "collected_at": "2026-12-02T13:00:15.386206+00:00"
     },
     {
       "id": "cc77c38ca8f56d4a",
@@ -4955,7 +4981,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-13T18:34:45+00:00",
-      "collected_at": "2026-12-02T12:41:53.800512+00:00"
+      "collected_at": "2026-12-02T13:00:03.973576+00:00"
     },
     {
       "id": "78fa4d08006b669d",
@@ -4968,7 +4994,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-11T00:19:42+00:00",
-      "collected_at": "2026-12-02T12:41:54.197516+00:00"
+      "collected_at": "2026-12-02T13:00:04.312219+00:00"
     },
     {
       "id": "53531bc0aac69a86",
@@ -4981,7 +5007,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-07T07:28:50+00:00",
-      "collected_at": "2026-12-02T12:41:54.273264+00:00"
+      "collected_at": "2026-12-02T13:00:04.957388+00:00"
     },
     {
       "id": "c048521dfb35ed91",
@@ -4994,7 +5020,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-11-05T22:04:44+00:00",
-      "collected_at": "2026-12-02T12:41:54.335079+00:00"
+      "collected_at": "2026-12-02T13:00:05.345463+00:00"
     }
   ],
   "source_errors": [
@@ -5031,11 +5057,7 @@
       "error": "not well-formed (invalid token): line 14, column 4"
     },
     {
-      "source": "Arizona Daily Star",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Missoulian",
+      "source": "Wisconsin State Journal",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
