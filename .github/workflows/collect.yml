@@ -25,7 +25,11 @@ jobs:
 
       - name: ニュースを収集
         run: python collect.py
-
+      - name: Verify and draft (確かめ・下書き生成)
+        if: always()
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python verify.py
       - name: Git設定
         run: |
           git config user.name "github-actions[bot]"
