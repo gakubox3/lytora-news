@@ -1,12 +1,59 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-02T13:43:03.505974+00:00",
+  "generated_at": "2026-12-02T16:53:19.513561+00:00",
   "api_usage": {
     "date": "2026-12-02",
     "calls": 24
   },
-  "count": 27,
+  "count": 33,
   "drafts": [
+    {
+      "id": "20e32b2d37bb5056",
+      "signature": "20e32b2d37bb5056",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Paraguay's ex-first lady arrested in wake of bank collapse",
+      "source_count": 2,
+      "regions": [
+        "世界",
+        "中南米"
+      ],
+      "countries": [
+        "Paraguay"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-02T15:24:09+00:00",
+      "updated_at": "2026-12-02T16:53:19.513144+00:00",
+      "sources": [
+        {
+          "source": "BBC Latin America",
+          "title": "Paraguay's ex-first lady arrested in wake of bank collapse",
+          "url": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-02T15:24:09+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Paraguay arrests former first lady in Ueno bank collapse inquiry",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/paraguay-arrests-former-first-lady-in-ueno-bank-collapse-inquiry?traffic_source=rss",
+          "published_at": "2026-12-02T04:28:06+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Paraguay’s former first lady arrested over Ueno Bank scandal",
+          "url": "https://www.aljazeera.com/news/2026/12/1/paraguays-former-first-lady-arrested-over-ueno-bank-scandal?traffic_source=rss",
+          "published_at": "2026-12-01T20:54:35+00:00"
+        }
+      ]
+    },
     {
       "id": "d6cf02b8ff20f958",
       "signature": "d6cf02b8ff20f958",
@@ -31,7 +78,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T04:50:35+00:00",
-      "updated_at": "2026-12-02T13:43:02.564420+00:00",
+      "updated_at": "2026-12-02T16:53:19.513184+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -72,7 +119,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T03:09:44+00:00",
-      "updated_at": "2026-12-02T13:43:02.693812+00:00",
+      "updated_at": "2026-12-02T16:53:19.513203+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -113,7 +160,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:47:29+00:00",
-      "updated_at": "2026-12-02T13:43:02.797170+00:00",
+      "updated_at": "2026-12-02T16:53:19.513221+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -154,7 +201,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:24:49+00:00",
-      "updated_at": "2026-12-02T13:43:02.892823+00:00",
+      "updated_at": "2026-12-02T16:53:19.513235+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -167,6 +214,182 @@
           "title": "More than 100 killed after boat carrying migrants capsizes off Mauritania",
           "url": "https://www.aljazeera.com/news/2026/12/1/more-than-100-killed-after-boat-carrying-migrants-capsizes-off-mauritania?traffic_source=rss",
           "published_at": "2026-12-01T13:41:44+00:00"
+        }
+      ]
+    },
+    {
+      "id": "66d76b66f9ba064a",
+      "signature": "66d76b66f9ba064a",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Yemen’s southern separatists see opening for resurgence after Houthi gains",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Yemen"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-02T15:58:11+00:00",
+      "updated_at": "2026-12-02T16:53:19.513247+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Yemen’s southern separatists see opening for resurgence after Houthi gains",
+          "url": "https://www.aljazeera.com/news-analysis/2026/12/2/yemens-southern-separatists-see-opening-for-resurgence-after-houthi-gains?traffic_source=rss",
+          "published_at": "2026-12-02T15:58:11+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c2cf7608fe40ae01",
+      "signature": "c2cf7608fe40ae01",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "UN tells BBC it's ending support for third country migrants deported from US to Cameroon",
+      "source_count": 1,
+      "regions": [
+        "アフリカ"
+      ],
+      "countries": [
+        "Cameroon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-02T15:18:20+00:00",
+      "updated_at": "2026-12-02T16:53:19.513256+00:00",
+      "sources": [
+        {
+          "source": "BBC Africa",
+          "title": "UN tells BBC it's ending support for third country migrants deported from US to Cameroon",
+          "url": "https://www.bbc.co.uk/news/articles/crgqxz05zz1jo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-02T15:18:20+00:00"
+        }
+      ]
+    },
+    {
+      "id": "4528971ad3520db1",
+      "signature": "4528971ad3520db1",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "CAF Awards 2026 live: Winners, reactions and latest news",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Cameroon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-02T15:05:19+00:00",
+      "updated_at": "2026-12-02T16:53:19.513271+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "CAF Awards 2026 live: Winners, reactions and latest news",
+          "url": "https://www.aljazeera.com/sports/liveblog/2026/12/2/caf-awards-2026-live-winners-reactions-and-latest-news?traffic_source=rss",
+          "published_at": "2026-12-02T15:05:19+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "When are the 2026 CAF Awards, who are the favourites and how to watch them?",
+          "url": "https://www.aljazeera.com/sports/2026/12/1/when-are-the-2026-caf-awards-who-are-the-favourites-and-how-to-watch-them?traffic_source=rss",
+          "published_at": "2026-12-01T15:36:17+00:00"
+        }
+      ]
+    },
+    {
+      "id": "366daf389f494eaa",
+      "signature": "366daf389f494eaa",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Albania uses Israeli drones to curb protests",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Albania"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-02T14:11:00+00:00",
+      "updated_at": "2026-12-02T16:53:19.513281+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Albania uses Israeli drones to curb protests",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/albania-uses-israeli-drones-to-curb-protests?traffic_source=rss",
+          "published_at": "2026-12-02T14:11:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "fb7e4f56d0930362",
+      "signature": "fb7e4f56d0930362",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Jordan Wood wants to lead the Maine Democratic Party",
+      "source_count": 1,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [
+        "Jordan"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-02T13:53:43+00:00",
+      "updated_at": "2026-12-02T16:53:19.513291+00:00",
+      "sources": [
+        {
+          "source": "Bangor Daily News",
+          "title": "Jordan Wood wants to lead the Maine Democratic Party",
+          "url": "https://www.bangordailynews.com/2026/12/02/politics/state-politics/jordan-wood-maine-democratic-party-chair-race/",
+          "published_at": "2026-12-02T13:53:43+00:00"
         }
       ]
     },
@@ -194,53 +417,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T11:31:45+00:00",
-      "updated_at": "2026-12-02T13:43:03.044393+00:00",
+      "updated_at": "2026-12-02T16:53:19.513300+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Pressure on Hezbollah as Lebanon gov’t refers explosives case to court",
           "url": "https://www.aljazeera.com/features/2026/12/2/pressure-on-hezbollah-as-beirut-refers-explosives-case-to-judicial-council?traffic_source=rss",
           "published_at": "2026-12-02T11:31:45+00:00"
-        }
-      ]
-    },
-    {
-      "id": "0040c774483d7c22",
-      "signature": "0040c774483d7c22",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Paraguay arrests former first lady in Ueno bank collapse inquiry",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Paraguay"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-02T04:28:06+00:00",
-      "updated_at": "2026-12-02T13:43:03.201745+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Paraguay arrests former first lady in Ueno bank collapse inquiry",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/paraguay-arrests-former-first-lady-in-ueno-bank-collapse-inquiry?traffic_source=rss",
-          "published_at": "2026-12-02T04:28:06+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Paraguay’s former first lady arrested over Ueno Bank scandal",
-          "url": "https://www.aljazeera.com/news/2026/12/1/paraguays-former-first-lady-arrested-over-ueno-bank-scandal?traffic_source=rss",
-          "published_at": "2026-12-01T20:54:35+00:00"
         }
       ]
     },
@@ -268,7 +451,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T01:04:56+00:00",
-      "updated_at": "2026-12-02T13:43:03.313297+00:00",
+      "updated_at": "2026-12-02T16:53:19.513309+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -302,81 +485,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T00:03:10+00:00",
-      "updated_at": "2026-12-02T13:43:03.416249+00:00",
+      "updated_at": "2026-12-02T16:53:19.513318+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Can Germany’s skills programme offer Namibia’s young people a way forward?",
           "url": "https://www.aljazeera.com/news/2026/12/2/can-germanys-skills-programme-offer-namibias-young-people-a-way-forward?traffic_source=rss",
           "published_at": "2026-12-02T00:03:10+00:00"
-        }
-      ]
-    },
-    {
-      "id": "c2cf7608fe40ae01",
-      "signature": "c2cf7608fe40ae01",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "UN tells BBC it's ending support for third country migrants deported from US to Cameroon",
-      "source_count": 1,
-      "regions": [
-        "アフリカ"
-      ],
-      "countries": [
-        "Cameroon"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-01T19:24:34+00:00",
-      "updated_at": "2026-12-02T13:43:03.505603+00:00",
-      "sources": [
-        {
-          "source": "BBC Africa",
-          "title": "UN tells BBC it's ending support for third country migrants deported from US to Cameroon",
-          "url": "https://www.bbc.co.uk/news/articles/crgqxz05zz1jo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-01T19:24:34+00:00"
-        }
-      ]
-    },
-    {
-      "id": "3ff2c796a992f54e",
-      "signature": "3ff2c796a992f54e",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "When are the 2026 CAF Awards, who are the favourites and how to watch them?",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Cameroon"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-01T15:36:17+00:00",
-      "updated_at": "2026-12-02T13:43:03.505643+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "When are the 2026 CAF Awards, who are the favourites and how to watch them?",
-          "url": "https://www.aljazeera.com/sports/2026/12/1/when-are-the-2026-caf-awards-who-are-the-favourites-and-how-to-watch-them?traffic_source=rss",
-          "published_at": "2026-12-01T15:36:17+00:00"
         }
       ]
     },
@@ -404,7 +519,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T12:40:28+00:00",
-      "updated_at": "2026-12-02T13:43:03.505659+00:00",
+      "updated_at": "2026-12-02T16:53:19.513326+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -438,7 +553,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T11:33:37+00:00",
-      "updated_at": "2026-12-02T13:43:03.505673+00:00",
+      "updated_at": "2026-12-02T16:53:19.513335+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -472,7 +587,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T22:03:24+00:00",
-      "updated_at": "2026-12-02T13:43:03.505686+00:00",
+      "updated_at": "2026-12-02T16:53:19.513343+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -506,7 +621,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T19:37:09+00:00",
-      "updated_at": "2026-12-02T13:43:03.505699+00:00",
+      "updated_at": "2026-12-02T16:53:19.513351+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -540,7 +655,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T14:51:15+00:00",
-      "updated_at": "2026-12-02T13:43:03.505712+00:00",
+      "updated_at": "2026-12-02T16:53:19.513359+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -574,7 +689,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T11:35:34+00:00",
-      "updated_at": "2026-12-02T13:43:03.505725+00:00",
+      "updated_at": "2026-12-02T16:53:19.513367+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -608,7 +723,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-25T14:03:18+00:00",
-      "updated_at": "2026-12-02T13:43:03.505738+00:00",
+      "updated_at": "2026-12-02T16:53:19.513375+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -641,7 +756,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-02T05:04:02+00:00",
-      "updated_at": "2026-12-02T13:43:03.505768+00:00",
+      "updated_at": "2026-12-02T16:53:19.513395+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -670,6 +785,158 @@
       ]
     },
     {
+      "id": "bf1f9cff56e8fb49",
+      "signature": "bf1f9cff56e8fb49",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "'Slopaganda,' the word of the year, gives me hope | Bill Goodykoontz",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-02T15:15:00+00:00",
+      "updated_at": "2026-12-02T16:53:19.513409+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "'Slopaganda,' the word of the year, gives me hope | Bill Goodykoontz",
+          "url": "https://www.stltoday.com/opinion/column/article_44728c71-a97b-5e2e-ba41-c0e256973fd2.html",
+          "published_at": "2026-12-02T15:15:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "'Slopaganda,' the word of the year, gives me hope | Bill Goodykoontz",
+          "url": "https://buffalonews.com/opinion/column/article_5c47f6de-20a0-5579-b2fa-a90beb2e222c.html",
+          "published_at": "2026-12-02T15:15:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "7dd7d8ff8a96d98a",
+      "signature": "7dd7d8ff8a96d98a",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Revenue orchestration platforms, explained: How AI is reshaping RevOps",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-02T15:00:10+00:00",
+      "updated_at": "2026-12-02T16:53:19.513420+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Revenue orchestration platforms, explained: How AI is reshaping RevOps",
+          "url": "https://www.stltoday.com/news/nation-world/business/article_6569b1b4-84e1-51f1-a506-80b94a9d5404.html",
+          "published_at": "2026-12-02T15:00:10+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Revenue orchestration platforms, explained: How AI is reshaping RevOps",
+          "url": "https://buffalonews.com/news/nation-world/business/article_54d30231-340e-57c2-b218-cf96fb70b320.html",
+          "published_at": "2026-12-02T15:00:10+00:00"
+        }
+      ]
+    },
+    {
+      "id": "a68c587dce2027c4",
+      "signature": "a68c587dce2027c4",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Can Democrats be the party of fiscal responsibility? | Dallas Morning News",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-02T14:45:00+00:00",
+      "updated_at": "2026-12-02T16:53:19.513432+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Can Democrats be the party of fiscal responsibility? | Dallas Morning News",
+          "url": "https://www.stltoday.com/opinion/column/article_d674a21e-d85f-56b9-9af5-469ba9a5941a.html",
+          "published_at": "2026-12-02T14:45:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Can Democrats be the party of fiscal responsibility? | Dallas Morning News",
+          "url": "https://buffalonews.com/opinion/column/article_b8a7c89b-b0ff-54d0-aa02-b0b1fffe1811.html",
+          "published_at": "2026-12-02T14:45:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "4a5e61a1dd477ffb",
+      "signature": "4a5e61a1dd477ffb",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Why Gen Z is giving up on doctor’s appointments before they even begin",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-02T14:30:10+00:00",
+      "updated_at": "2026-12-02T16:53:19.513443+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Why Gen Z is giving up on doctor’s appointments before they even begin",
+          "url": "https://www.stltoday.com/life-entertainment/nation-world/wellness/article_e5bb9ef8-3720-52a3-9771-26e45df8f28c.html",
+          "published_at": "2026-12-02T14:30:10+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Why Gen Z is giving up on doctor’s appointments before they even begin",
+          "url": "https://buffalonews.com/life-entertainment/nation-world/wellness/article_820bbb5b-cc15-5ade-9e9a-b1a0eaeaf7b0.html",
+          "published_at": "2026-12-02T14:30:10+00:00"
+        }
+      ]
+    },
+    {
       "id": "ec6b831cf1cffad1",
       "signature": "ec6b831cf1cffad1",
       "labels": [
@@ -691,7 +958,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-02T13:30:00+00:00",
-      "updated_at": "2026-12-02T13:43:03.505788+00:00",
+      "updated_at": "2026-12-02T16:53:19.513454+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -704,44 +971,6 @@
           "title": "Millions of Trump Accounts remain unclaimed, Michael Dell says",
           "url": "https://buffalonews.com/news/nation-world/government-politics/article_54e2b462-6f8d-578c-ae08-553813511293.html",
           "published_at": "2026-12-02T13:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "5a353704be4adf1c",
-      "signature": "5a353704be4adf1c",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "MLB owners lock out players for 2nd time in 5 years, with 2027 season at risk",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-02T13:00:00+00:00",
-      "updated_at": "2026-12-02T13:43:03.505817+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "MLB owners lock out players for 2nd time in 5 years, with 2027 season at risk",
-          "url": "https://www.stltoday.com/sports/professional/mlb/cardinals/article_83de9d4b-fcde-4aba-9bb2-ba34349a9bf9.html",
-          "published_at": "2026-12-02T13:00:00+00:00"
-        },
-        {
-          "source": "Las Vegas Review-Journal",
-          "title": "MLB locks out its players in salary cap fight that risks 2027 season",
-          "url": "https://www.reviewjournal.com/sports/baseball/mlb-locks-out-its-players-in-salary-cap-fight-that-risks-2027-season-3921677/",
-          "published_at": "2026-12-02T07:07:36+00:00"
         }
       ]
     },
@@ -767,7 +996,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-02T12:30:00+00:00",
-      "updated_at": "2026-12-02T13:43:03.505835+00:00",
+      "updated_at": "2026-12-02T16:53:19.513466+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -806,7 +1035,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-02T00:07:40+00:00",
-      "updated_at": "2026-12-02T13:43:03.505858+00:00",
+      "updated_at": "2026-12-02T16:53:19.513482+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -850,7 +1079,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-01T21:02:33+00:00",
-      "updated_at": "2026-12-02T13:43:03.505891+00:00",
+      "updated_at": "2026-12-02T16:53:19.513504+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -907,7 +1136,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-01T19:05:05+00:00",
-      "updated_at": "2026-12-02T13:43:03.505914+00:00",
+      "updated_at": "2026-12-02T16:53:19.513520+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -952,7 +1181,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-01T18:47:17+00:00",
-      "updated_at": "2026-12-02T13:43:03.505931+00:00",
+      "updated_at": "2026-12-02T16:53:19.513533+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -990,7 +1219,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-01T18:36:16+00:00",
-      "updated_at": "2026-12-02T13:43:03.505948+00:00",
+      "updated_at": "2026-12-02T16:53:19.513544+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1029,7 +1258,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-01T15:33:47+00:00",
-      "updated_at": "2026-12-02T13:43:03.505970+00:00",
+      "updated_at": "2026-12-02T16:53:19.513558+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
