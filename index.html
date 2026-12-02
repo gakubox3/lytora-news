@@ -26,6 +26,18 @@
 .tabs{display:flex;gap:8px;overflow:auto;padding:8px 18px 15px}.tabs button{white-space:nowrap;border:1px solid var(--line);background:var(--panel);color:var(--muted);padding:9px 13px;border-radius:99px}.tabs button.active{background:#14364a;border-color:var(--cyan);color:#fff}
 .status{padding:0 18px 12px;color:var(--muted);font-size:12px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:13px;padding:0 18px 35px}
 article{background:linear-gradient(145deg,var(--panel),#0a1726);border:1px solid var(--line);border-radius:15px;padding:17px;min-width:0}article .meta{font-size:11px;color:var(--cyan);letter-spacing:.04em;margin-bottom:10px}article h2{font-size:18px;line-height:1.45;margin:0 0 10px}article p{color:#b6c6d8;font-size:13px;line-height:1.65;margin:0 0 14px;overflow-wrap:anywhere}article a{color:var(--gold);font-size:13px;text-decoration:none}article a:after{content:" ↗"} .empty{grid-column:1/-1;padding:30px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:14px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
+.chip{font-size:11px;padding:3px 9px;border-radius:99px;border:1px solid var(--cyan);color:var(--cyan)}
+.chip.warn{border-color:#e88a7a;color:#e88a7a}
+.chip.gold{border-color:var(--gold);color:var(--gold)}
+.chip.muted{border-color:var(--line);color:var(--muted)}
+.draft-badge{display:inline-block;font-size:11px;padding:3px 9px;border-radius:99px;background:#14364a;color:#fff;margin-bottom:10px}
+.check{border-top:1px solid var(--line);margin-top:12px;padding-top:10px}
+.check h3{font-size:12px;color:var(--gold);margin:10px 0 5px;letter-spacing:.05em}
+.check ul{margin:0;padding-left:18px;color:#b6c6d8;font-size:13px;line-height:1.65}
+.check li{overflow-wrap:anywhere}
+.srclist{border-top:1px solid var(--line);margin-top:12px;padding-top:10px}
+.srclist div{font-size:12px;color:var(--muted);margin-bottom:6px;overflow-wrap:anywhere}
 
 .ad-box{max-width:640px;margin:36px auto 28px;padding:18px 16px 8px;text-align:center;border-top:1px solid rgba(255,255,255,.14)}
 .ad-label{font-size:11px;letter-spacing:.25em;color:#8fa3bf;margin:0 0 6px}
@@ -44,9 +56,10 @@ body{padding-bottom:86px}
 <header style="padding:22px 18px 16px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:14px"><img src="icon-192.png" alt="LYTORA" style="width:56px;height:56px;border-radius:14px;flex:none"><div><div class="brand">LYTORA</div><div class="tag">SEE BEYOND THE HEADLINES.</div></div></header>
 <section class="intro"><div class="eyebrow">GLOBAL NEWS · JAPAN CONNECTION</div><h1>世界を知る。<br>未来を読む。</h1><p>見出しの、その先へ。世界各地のニュースを集め、まだ知られていない地域の動きにも目を向けます。</p></section>
 <div class="tools"><input id="search" type="search" placeholder="国名・キーワードで検索"><select id="region"><option value="all">すべての地域</option><option value="アフリカ">アフリカ</option><option value="アジア">アジア</option><option value="中東">中東</option><option value="ヨーロッパ">ヨーロッパ</option><option value="中南米">中南米</option><option value="アメリカ">アメリカ</option></select></div>
-<div class="tabs"><button class="active" data-filter="all">最新ニュース</button><button data-filter="underreported">注目されにくい地域</button><button data-filter="america">アメリカ地方紙</button></div>
+<div class="tabs"><button class="active" data-filter="all">最新ニュース</button><button data-filter="underreported">注目されにくい地域</button><button data-filter="america">アメリカ地方紙</button><button data-filter="verify">確かめ・下書き</button></div>
 <div class="status" id="status">ニュースを読み込んでいます…</div>
 <section class="grid" id="news"><div class="empty">ニュースを読み込んでいます…</div></section>
+<section class="grid" id="drafts" hidden><div class="empty">確かめカードを読み込んでいます…</div></section>
 </main>
 <script>
 let articles=[], currentFilter='all';
@@ -66,6 +79,9 @@ source:pick(a,['source','publisher']),priority:!!a.priority
 }
 function fmtDate(s){const d=new Date(s);if(!s||isNaN(d))return s||'';return (d.getMonth()+1)+'月'+d.getDate()+'日 '+String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0')}
 function render(){
+if(currentFilter==='verify'){renderDrafts();return}
+$('drafts').hidden=true;$('news').hidden=false;
+$('status').textContent='掲載中：'+articles.length+'件 · 配信元の記事リンクから原文を確認できます';
 const q=$('search').value.trim().toLowerCase(), region=$('region').value;
 let list=articles.filter(a=>{
 const hay=[a.title,a.summary,a.country,a.region,a.source].join(' ').toLowerCase();
@@ -86,6 +102,82 @@ const p=document.createElement('p');p.textContent=a.summary||'記事の概要は
 el.append(m,h,p);
 if(a.url){const link=document.createElement('a');link.href=a.url;link.target='_blank';link.rel='noopener noreferrer';link.textContent='原文を読む';el.append(link)}
 $('news').append(el);
+});
+}
+/* === 確かめ・下書き（追加分）: data/drafts.json を読み、照合カードを表示する。
+   drafts.json が無くても既存タブには影響しない。 === */
+let drafts=null, draftsLoading=false;
+async function loadDrafts(){
+if(drafts||draftsLoading)return;draftsLoading=true;
+try{
+const r=await fetch('./data/drafts.json',{cache:'no-store'});
+if(!r.ok)throw new Error('HTTP '+r.status);
+const raw=await r.json();
+drafts=Array.isArray(raw)?raw:(raw.drafts||[]);
+}catch(e){drafts=[]}
+draftsLoading=false;
+if(currentFilter==='verify')renderDrafts();
+}
+function chipClass(label){
+if(label==='食い違いあり')return 'chip warn';
+if(label==='一次情報あり')return 'chip gold';
+if(label==='単独報道')return 'chip muted';
+return 'chip';
+}
+function renderDrafts(){
+$('news').hidden=true;$('drafts').hidden=false;
+if(!drafts){loadDrafts();$('status').textContent='確かめカードを読み込んでいます…';return}
+const q=$('search').value.trim().toLowerCase();
+let list=drafts.filter(d=>{
+if(!q)return true;
+const hay=[d.headline_ja||'',d.title||'',d.summary_ja||'',(d.countries||[]).join(' '),(d.regions||[]).join(' ')].join(' ').toLowerCase();
+return hay.includes(q);
+});
+$('status').textContent='確かめカード：'+list.length+'件 · ラベルは確認の度合いを示します（真実の断言ではありません）· 下書きは公開前に編集確認が必要です';
+const box=$('drafts');box.innerHTML='';
+if(!list.length){box.innerHTML='<div class="empty">確かめカードがまだありません。収集と照合の実行後に表示されます。</div>';return}
+list.forEach(d=>{
+const el=document.createElement('article');
+const badge=document.createElement('span');badge.className='draft-badge';badge.textContent='下書き（未公開）';el.append(badge);
+const chips=document.createElement('div');chips.className='chips';
+(d.labels||[]).forEach(l=>{const c=document.createElement('span');c.className=chipClass(l);c.textContent=l;chips.append(c)});
+const st=document.createElement('span');st.className='chip muted';st.textContent=d.check_status==='gemini'?'AI照合済み':'ルール判定のみ';chips.append(st);
+el.append(chips);
+const meta=document.createElement('div');meta.className='meta';
+meta.textContent=[(d.countries||[]).join('・'),(d.regions||[]).join('・'),(d.source_count||'')+'社が報道',fmtDate(d.latest_at)].filter(Boolean).join(' · ')||'VERIFY';
+el.append(meta);
+const h=document.createElement('h2');h.textContent=d.headline_ja||d.title||'Untitled';el.append(h);
+if(d.summary_ja){const p=document.createElement('p');p.textContent=d.summary_ja;el.append(p)}
+const chk=d.check||{};
+const sections=[['各社で一致している点',chk.agreed],['食い違い',chk.discrepancies],['まだ確認できていない点',chk.unconfirmed]];
+const hasCheck=sections.some(s=>s[1]&&s[1].length);
+if(hasCheck){
+const cd=document.createElement('div');cd.className='check';
+const ct=document.createElement('h3');ct.textContent='確かめ';cd.append(ct);
+sections.forEach(s=>{
+if(!s[1]||!s[1].length)return;
+const sh=document.createElement('h3');sh.textContent=s[0];cd.append(sh);
+const ul=document.createElement('ul');
+s[1].forEach(t=>{const li=document.createElement('li');li.textContent=t;ul.append(li)});
+cd.append(ul);
+});
+el.append(cd);
+}else if(d.check_status!=='gemini'){
+const note=document.createElement('p');note.textContent='AI照合はまだです。現時点ではルール判定のラベルのみ表示しています。';el.append(note);
+}
+if(d.sources&&d.sources.length){
+const sd=document.createElement('div');sd.className='srclist';
+const sh=document.createElement('h3');sh.style.cssText='font-size:12px;color:var(--gold);margin:0 0 6px';sh.textContent='ソース';sd.append(sh);
+d.sources.forEach(s=>{
+const row=document.createElement('div');
+row.append(document.createTextNode((s.source||'')+'：'));
+if(s.url){const a=document.createElement('a');a.href=s.url;a.target='_blank';a.rel='noopener noreferrer';a.textContent=s.title||s.url;row.append(a)}
+else row.append(document.createTextNode(s.title||''));
+sd.append(row);
+});
+el.append(sd);
+}
+box.append(el);
 });
 }
 async function load(){
