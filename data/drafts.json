@@ -1,12 +1,53 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-02T19:41:36.389710+00:00",
+  "generated_at": "2026-12-02T22:34:40.123234+00:00",
   "api_usage": {
     "date": "2026-12-02",
     "calls": 24
   },
-  "count": 42,
+  "count": 40,
   "drafts": [
+    {
+      "id": "a8e96fe84e2b2264",
+      "signature": "a8e96fe84e2b2264",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Lebanon extradites Syrian general to France over 2013 chemical attacks",
+      "source_count": 2,
+      "regions": [
+        "世界",
+        "中東"
+      ],
+      "countries": [
+        "Lebanon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-02T21:24:49+00:00",
+      "updated_at": "2026-12-02T22:34:40.122562+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Lebanon extradites Syrian general to France over 2013 chemical attacks",
+          "url": "https://www.aljazeera.com/news/2026/12/2/lebanon-extradites-syrian-general-to-france-over-2013-chemical-attacks?traffic_source=rss",
+          "published_at": "2026-12-02T21:24:49+00:00"
+        },
+        {
+          "source": "BBC Middle East",
+          "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
+          "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-11-30T19:37:09+00:00"
+        }
+      ]
+    },
     {
       "id": "e638d8a19b6074eb",
       "signature": "e638d8a19b6074eb",
@@ -32,7 +73,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T19:10:02+00:00",
-      "updated_at": "2026-12-02T19:41:36.389272+00:00",
+      "updated_at": "2026-12-02T22:34:40.122610+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -84,7 +125,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T04:50:35+00:00",
-      "updated_at": "2026-12-02T19:41:36.389298+00:00",
+      "updated_at": "2026-12-02T22:34:40.122636+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -125,7 +166,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T03:09:44+00:00",
-      "updated_at": "2026-12-02T19:41:36.389315+00:00",
+      "updated_at": "2026-12-02T22:34:40.122658+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -166,7 +207,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:47:29+00:00",
-      "updated_at": "2026-12-02T19:41:36.389333+00:00",
+      "updated_at": "2026-12-02T22:34:40.122677+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -207,7 +248,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:24:49+00:00",
-      "updated_at": "2026-12-02T19:41:36.389345+00:00",
+      "updated_at": "2026-12-02T22:34:40.122695+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -220,6 +261,40 @@
           "title": "More than 100 killed after boat carrying migrants capsizes off Mauritania",
           "url": "https://www.aljazeera.com/news/2026/12/1/more-than-100-killed-after-boat-carrying-migrants-capsizes-off-mauritania?traffic_source=rss",
           "published_at": "2026-12-01T13:41:44+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3cc7739bd7d1e5c4",
+      "signature": "3cc7739bd7d1e5c4",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Confusion as hundreds feared dead in boat incident off Mauritania",
+      "source_count": 1,
+      "regions": [
+        "アフリカ"
+      ],
+      "countries": [
+        "Senegal"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-02T20:42:41+00:00",
+      "updated_at": "2026-12-02T22:34:40.122708+00:00",
+      "sources": [
+        {
+          "source": "BBC Africa",
+          "title": "Confusion as hundreds feared dead in boat incident off Mauritania",
+          "url": "https://www.bbc.co.uk/news/videos/cqy80jm9497go?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-02T20:42:41+00:00"
         }
       ]
     },
@@ -247,7 +322,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T18:30:00+00:00",
-      "updated_at": "2026-12-02T19:41:36.389354+00:00",
+      "updated_at": "2026-12-02T22:34:40.122723+00:00",
       "sources": [
         {
           "source": "The Post and Courier",
@@ -281,7 +356,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T18:15:42+00:00",
-      "updated_at": "2026-12-02T19:41:36.389362+00:00",
+      "updated_at": "2026-12-02T22:34:40.122737+00:00",
       "sources": [
         {
           "source": "Las Vegas Review-Journal",
@@ -315,7 +390,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T17:46:00+00:00",
-      "updated_at": "2026-12-02T19:41:36.389372+00:00",
+      "updated_at": "2026-12-02T22:34:40.122749+00:00",
       "sources": [
         {
           "source": "The Post and Courier",
@@ -349,7 +424,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T15:58:11+00:00",
-      "updated_at": "2026-12-02T19:41:36.389380+00:00",
+      "updated_at": "2026-12-02T22:34:40.122761+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -383,7 +458,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T15:18:20+00:00",
-      "updated_at": "2026-12-02T19:41:36.389387+00:00",
+      "updated_at": "2026-12-02T22:34:40.122772+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -417,7 +492,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T15:05:19+00:00",
-      "updated_at": "2026-12-02T19:41:36.389398+00:00",
+      "updated_at": "2026-12-02T22:34:40.122788+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -457,7 +532,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T14:11:00+00:00",
-      "updated_at": "2026-12-02T19:41:36.389405+00:00",
+      "updated_at": "2026-12-02T22:34:40.122800+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -491,7 +566,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T11:31:45+00:00",
-      "updated_at": "2026-12-02T19:41:36.389413+00:00",
+      "updated_at": "2026-12-02T22:34:40.122811+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -525,7 +600,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T01:04:56+00:00",
-      "updated_at": "2026-12-02T19:41:36.389420+00:00",
+      "updated_at": "2026-12-02T22:34:40.122821+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -559,7 +634,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T00:03:10+00:00",
-      "updated_at": "2026-12-02T19:41:36.389427+00:00",
+      "updated_at": "2026-12-02T22:34:40.122832+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -593,7 +668,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T12:40:28+00:00",
-      "updated_at": "2026-12-02T19:41:36.389435+00:00",
+      "updated_at": "2026-12-02T22:34:40.122843+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -627,7 +702,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T11:33:37+00:00",
-      "updated_at": "2026-12-02T19:41:36.389442+00:00",
+      "updated_at": "2026-12-02T22:34:40.122854+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -661,47 +736,13 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T22:03:24+00:00",
-      "updated_at": "2026-12-02T19:41:36.389449+00:00",
+      "updated_at": "2026-12-02T22:34:40.122865+00:00",
       "sources": [
         {
           "source": "BBC Europe",
           "title": "Estonia's border shutdown with Russia poses dilemma for families",
           "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-11-30T22:03:24+00:00"
-        }
-      ]
-    },
-    {
-      "id": "5be495a738e44873",
-      "signature": "5be495a738e44873",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
-      "source_count": 1,
-      "regions": [
-        "中東"
-      ],
-      "countries": [
-        "Lebanon"
-      ],
-      "priority": true,
-      "latest_at": "2026-11-30T19:37:09+00:00",
-      "updated_at": "2026-12-02T19:41:36.389456+00:00",
-      "sources": [
-        {
-          "source": "BBC Middle East",
-          "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
-          "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-11-30T19:37:09+00:00"
         }
       ]
     },
@@ -729,7 +770,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T14:51:15+00:00",
-      "updated_at": "2026-12-02T19:41:36.389463+00:00",
+      "updated_at": "2026-12-02T22:34:40.122876+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -763,7 +804,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T11:35:34+00:00",
-      "updated_at": "2026-12-02T19:41:36.389470+00:00",
+      "updated_at": "2026-12-02T22:34:40.122887+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -797,7 +838,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-25T14:03:18+00:00",
-      "updated_at": "2026-12-02T19:41:36.389477+00:00",
+      "updated_at": "2026-12-02T22:34:40.122898+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -808,58 +849,8 @@
       ]
     },
     {
-      "id": "28c492daa411009b",
-      "signature": "28c492daa411009b",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Supreme Court seems split on assault weapons bans",
-      "source_count": 4,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-02T19:20:50+00:00",
-      "updated_at": "2026-12-02T19:41:36.389494+00:00",
-      "sources": [
-        {
-          "source": "Syracuse.com",
-          "title": "Supreme Court seems split on assault weapons bans",
-          "url": "https://www.syracuse.com/politics/2026/12/supreme-court-seems-split-on-whether-assault-weapons-bans-violate-the-second-amendment.html",
-          "published_at": "2026-12-02T19:20:50+00:00"
-        },
-        {
-          "source": "Los Angeles Times",
-          "title": "Supreme Court sounds split over state bans on assault weapons",
-          "url": "https://www.latimes.com/politics/story/2026-12-02/supreme-court-sounds-split-over-state-bans-on-assault-weapons",
-          "published_at": "2026-12-02T19:13:19+00:00"
-        },
-        {
-          "source": "The Seattle Times",
-          "title": "Supreme Court takes up assault weapons bans, with implications for WA",
-          "url": "https://www.seattletimes.com/seattle-news/politics/supreme-court-takes-up-assault-weapons-bans-with-implications-for-wa/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_seattle-news",
-          "published_at": "2026-12-02T19:05:03+00:00"
-        },
-        {
-          "source": "Anchorage Daily News",
-          "title": "Supreme Court seems split on whether assault weapons bans violate Second Amendment",
-          "url": "https://www.adn.com/nation-world/2026/12/02/supreme-court-weighs-assault-weapons-bans-in-major-second-amendment-showdown/",
-          "published_at": "2026-12-02T17:04:26+00:00"
-        }
-      ]
-    },
-    {
-      "id": "f70746e2274db373",
-      "signature": "f70746e2274db373",
+      "id": "8bb0036121397160",
+      "signature": "8bb0036121397160",
       "labels": [
         "複数社一致"
       ],
@@ -881,7 +872,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-02T18:35:09+00:00",
-      "updated_at": "2026-12-02T19:41:36.389513+00:00",
+      "updated_at": "2026-12-02T22:34:40.122922+00:00",
       "sources": [
         {
           "source": "The Philadelphia Inquirer",
@@ -906,18 +897,12 @@
           "title": "Kim Jong Un arrives in China for state visit",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/kim-jong-un-arrives-in-china-for-state-visit?traffic_source=rss",
           "published_at": "2026-12-01T12:54:20+00:00"
-        },
-        {
-          "source": "BBC Asia",
-          "title": "Will Kim Jong Un's visit to China set up Trump meeting?",
-          "url": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-11-30T09:12:54+00:00"
         }
       ]
     },
     {
-      "id": "d4ed6c7ac82bc835",
-      "signature": "d4ed6c7ac82bc835",
+      "id": "6eb15e51a5cafd93",
+      "signature": "6eb15e51a5cafd93",
       "labels": [
         "複数社一致"
       ],
@@ -929,34 +914,199 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "US Senate passes new Epstein transparency bill, sending it to Trump’s desk",
+      "title": "‘Crazy’ November record heat was so far above normal, it hit levels not expected until the 2030s",
       "source_count": 3,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-02T22:27:37+00:00",
+      "updated_at": "2026-12-02T22:34:40.122944+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "‘Crazy’ November record heat was so far above normal, it hit levels not expected until the 2030s",
+          "url": "https://www.adn.com/nation-world/2026/12/02/crazy-november-record-heat-was-so-far-above-normal-it-hit-levels-not-expected-until-the-2030s/",
+          "published_at": "2026-12-02T22:27:37+00:00"
+        },
+        {
+          "source": "Tampa Bay Times",
+          "title": "‘Crazy’ November record heat hit levels not expected until the 2030s",
+          "url": "https://www.tampabay.com/news/environment/2026/12/02/record-heat-november-climate-change-el-nino/",
+          "published_at": "2026-12-02T21:51:54+00:00"
+        },
+        {
+          "source": "Bangor Daily News",
+          "title": "‘Crazy’ November record heat was so far above normal, it hit levels not expected until the 2030s",
+          "url": "https://www.bangordailynews.com/2026/12/02/nation/crazy-november-record-heat-was-so-far-above-normal-it-hit-levels-not-expected-until-the-2030s/",
+          "published_at": "2026-12-02T20:02:14+00:00"
+        }
+      ]
+    },
+    {
+      "id": "5d4c43875ab5ec51",
+      "signature": "5d4c43875ab5ec51",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Supreme Court seems split on assault weapons bans",
+      "source_count": 3,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-02T19:20:50+00:00",
+      "updated_at": "2026-12-02T22:34:40.122965+00:00",
+      "sources": [
+        {
+          "source": "Syracuse.com",
+          "title": "Supreme Court seems split on assault weapons bans",
+          "url": "https://www.syracuse.com/politics/2026/12/supreme-court-seems-split-on-whether-assault-weapons-bans-violate-the-second-amendment.html",
+          "published_at": "2026-12-02T19:20:50+00:00"
+        },
+        {
+          "source": "Los Angeles Times",
+          "title": "Supreme Court sounds split over state bans on AR-15-style assault weapons",
+          "url": "https://www.latimes.com/politics/story/2026-12-02/supreme-court-sounds-split-over-state-bans-on-assault-weapons",
+          "published_at": "2026-12-02T19:13:19+00:00"
+        },
+        {
+          "source": "The Seattle Times",
+          "title": "Supreme Court takes up assault weapons bans, with implications for WA",
+          "url": "https://www.seattletimes.com/seattle-news/politics/supreme-court-takes-up-assault-weapons-bans-with-implications-for-wa/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_seattle-news",
+          "published_at": "2026-12-02T19:05:03+00:00"
+        }
+      ]
+    },
+    {
+      "id": "857be46a8a4d3981",
+      "signature": "857be46a8a4d3981",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "$10 million for this? Deion Sanders, Bill Belichick top college football’s most overpaid coaches",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-02T22:30:00+00:00",
+      "updated_at": "2026-12-02T22:34:40.122982+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "$10 million for this? Deion Sanders, Bill Belichick top college football’s most overpaid coaches",
+          "url": "https://www.stltoday.com/sports/college/football/article_d42666eb-eb0e-55f8-ae43-b3c515bc5468.html",
+          "published_at": "2026-12-02T22:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "$10 million for this? Deion Sanders, Bill Belichick top college football’s most overpaid coaches",
+          "url": "https://buffalonews.com/sports/college/football/article_d4aef5ef-5764-58fa-9b8c-48d5d175d7bd.html",
+          "published_at": "2026-12-02T22:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "e27ac34cc20df3c7",
+      "signature": "e27ac34cc20df3c7",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Rubio: Russia-Ukraine war could spread across the globe",
+      "source_count": 2,
       "regions": [
         "アメリカ",
         "世界"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-02T19:22:56+00:00",
-      "updated_at": "2026-12-02T19:41:36.389527+00:00",
+      "latest_at": "2026-12-02T20:37:33+00:00",
+      "updated_at": "2026-12-02T22:34:40.123019+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
-          "title": "US Senate passes new Epstein transparency bill, sending it to Trump’s desk",
-          "url": "https://www.aljazeera.com/news/2026/12/2/us-senate-passes-new-epstein-transparency-bill-sending-it-to-trumps-desk?traffic_source=rss",
-          "published_at": "2026-12-02T19:22:56+00:00"
-        },
-        {
-          "source": "Anchorage Daily News",
-          "title": "Senate passes bill allowing states and victims to sue for Epstein files, sending to Trump",
-          "url": "https://www.adn.com/nation-world/2026/12/02/senate-passes-bill-allowing-states-and-victims-to-sue-for-epstein-files-sending-to-trump/",
-          "published_at": "2026-12-02T17:42:36+00:00"
+          "title": "Rubio: Russia-Ukraine war could spread across the globe",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/rubio-russia-ukraine-war-could-spread-across-the-globe?traffic_source=rss",
+          "published_at": "2026-12-02T20:37:33+00:00"
         },
         {
           "source": "Honolulu Star-Advertiser",
-          "title": "Epstein bill heads to Trump’s desk after Senate passage",
-          "url": "https://www.staradvertiser.com/2026/12/02/breaking-news/epstein-bill-heads-to-trumps-desk-after-senate-passage/",
-          "published_at": "2026-12-02T17:00:00+00:00"
+          "title": "Rubio warns of Russia-Ukraine war spillover with ‘unimaginable’ dangers",
+          "url": "https://www.staradvertiser.com/2026/12/02/breaking-news/rubio-warns-of-russia-ukraine-war-spillover-with-unimaginable-dangers/",
+          "published_at": "2026-12-02T18:00:00+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Rubio warns of growing Russia-Ukraine war spillover threats",
+          "url": "https://www.aljazeera.com/news/2026/12/2/rubio-warns-of-growing-russia-ukraine-war-spillover-threats?traffic_source=rss",
+          "published_at": "2026-12-02T12:17:05+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8c145133d967b76c",
+      "signature": "8c145133d967b76c",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "China tested space weapon in orbit in October, sources say",
+      "source_count": 2,
+      "regions": [
+        "アジア",
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-02T20:30:00+00:00",
+      "updated_at": "2026-12-02T22:34:40.123037+00:00",
+      "sources": [
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "China tested space weapon in orbit in October, sources say",
+          "url": "https://www.staradvertiser.com/2026/12/02/breaking-news/china-tested-space-weapon-in-orbit-in-october-sources-say/",
+          "published_at": "2026-12-02T20:30:00+00:00"
+        },
+        {
+          "source": "BBC Asia",
+          "title": "China tested a new space-based weapon, Pentagon says",
+          "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-02T11:10:28+00:00"
         }
       ]
     },
@@ -982,7 +1132,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-02T19:30:00+00:00",
-      "updated_at": "2026-12-02T19:41:36.389537+00:00",
+      "updated_at": "2026-12-02T22:34:40.123053+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -995,6 +1145,83 @@
           "title": "What do older Americans owe the next generation? | The Ethical Life podcast",
           "url": "https://buffalonews.com/opinion/column/article_6426a20d-63a9-5c6b-aa4a-00333198983e.html",
           "published_at": "2026-12-02T19:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "168219d49b2aa3b0",
+      "signature": "168219d49b2aa3b0",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Judge dismisses federal lawsuit against Maine schools over transgender athletes",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-02T19:24:08+00:00",
+      "updated_at": "2026-12-02T22:34:40.123068+00:00",
+      "sources": [
+        {
+          "source": "Portland Press Herald",
+          "title": "Judge dismisses federal lawsuit against Maine schools over transgender athletes",
+          "url": "https://www.pressherald.com/2026/12/02/judge-dismisses-federal-lawsuit-against-maine-schools-over-transgender-athletes/",
+          "published_at": "2026-12-02T19:24:08+00:00"
+        },
+        {
+          "source": "Bangor Daily News",
+          "title": "Judge tosses Trump administration’s lawsuit over transgender athletes in Maine",
+          "url": "https://www.bangordailynews.com/2026/12/02/state/state-police-courts/maine-trump-transgender-athlete-lawsuit-tossed/",
+          "published_at": "2026-12-02T18:28:32+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ac549c1279574af2",
+      "signature": "ac549c1279574af2",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "US Senate passes new Epstein transparency bill, sending it to Trump’s desk",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-02T19:22:56+00:00",
+      "updated_at": "2026-12-02T22:34:40.123084+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "US Senate passes new Epstein transparency bill, sending it to Trump’s desk",
+          "url": "https://www.aljazeera.com/news/2026/12/2/us-senate-passes-new-epstein-transparency-bill-sending-it-to-trumps-desk?traffic_source=rss",
+          "published_at": "2026-12-02T19:22:56+00:00"
+        },
+        {
+          "source": "Anchorage Daily News",
+          "title": "Senate passes bill allowing states and victims to sue for Epstein files, sending to Trump",
+          "url": "https://www.adn.com/nation-world/2026/12/02/senate-passes-bill-allowing-states-and-victims-to-sue-for-epstein-files-sending-to-trump/",
+          "published_at": "2026-12-02T17:42:36+00:00"
         }
       ]
     },
@@ -1020,7 +1247,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-02T18:35:08+00:00",
-      "updated_at": "2026-12-02T19:41:36.389547+00:00",
+      "updated_at": "2026-12-02T22:34:40.123098+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1058,7 +1285,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-02T18:35:07+00:00",
-      "updated_at": "2026-12-02T19:41:36.389557+00:00",
+      "updated_at": "2026-12-02T22:34:40.123113+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1096,7 +1323,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-02T18:30:00+00:00",
-      "updated_at": "2026-12-02T19:41:36.389566+00:00",
+      "updated_at": "2026-12-02T22:34:40.123128+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1109,275 +1336,6 @@
           "title": "MLB salary cap fight explained: What owners want and why players say no",
           "url": "https://buffalonews.com/sports/professional/mlb/article_ffa5852d-d97b-5650-9733-cc10f9ffa1e7.html",
           "published_at": "2026-12-02T18:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "73fe86d0c7ec8443",
-      "signature": "73fe86d0c7ec8443",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Rubio warns of Russia-Ukraine war spillover with ‘unimaginable’ dangers",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-02T18:00:00+00:00",
-      "updated_at": "2026-12-02T19:41:36.389576+00:00",
-      "sources": [
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Rubio warns of Russia-Ukraine war spillover with ‘unimaginable’ dangers",
-          "url": "https://www.staradvertiser.com/2026/12/02/breaking-news/rubio-warns-of-russia-ukraine-war-spillover-with-unimaginable-dangers/",
-          "published_at": "2026-12-02T18:00:00+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Rubio warns of growing Russia-Ukraine war spillover threats",
-          "url": "https://www.aljazeera.com/news/2026/12/2/rubio-warns-of-growing-russia-ukraine-war-spillover-threats?traffic_source=rss",
-          "published_at": "2026-12-02T12:17:05+00:00"
-        }
-      ]
-    },
-    {
-      "id": "9a88c4b9da156c66",
-      "signature": "9a88c4b9da156c66",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "US carmaker Ford recalls nearly 800,000 SUVs over carbon monoxide risk",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-02T17:38:01+00:00",
-      "updated_at": "2026-12-02T19:41:36.389585+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "US carmaker Ford recalls nearly 800,000 SUVs over carbon monoxide risk",
-          "url": "https://www.aljazeera.com/news/2026/12/2/us-carmaker-ford-recalls-nearly-800000-suvs-over-carbon-monoxide-risk?traffic_source=rss",
-          "published_at": "2026-12-02T17:38:01+00:00"
-        },
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Ford recalls 800,000 SUVs after deaths linked to exhaust leaks",
-          "url": "https://www.staradvertiser.com/2026/12/02/breaking-news/ford-recalls-800000-suvs-after-deaths-linked-to-exhaust-leaks/",
-          "published_at": "2026-12-02T16:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "9fa86c0fc4da3467",
-      "signature": "9fa86c0fc4da3467",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "What happens to Warren Buffett’s vast wealth?",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-02T17:13:02+00:00",
-      "updated_at": "2026-12-02T19:41:36.389595+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "What happens to Warren Buffett’s vast wealth?",
-          "url": "https://www.adn.com/business-economy/2026/12/02/what-happens-to-warren-buffetts-vast-wealth/",
-          "published_at": "2026-12-02T17:13:02+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "What happens to Warren Buffett’s $160bn fortune after his death?",
-          "url": "https://www.aljazeera.com/news/2026/12/2/what-happens-to-warren-buffetts-160bn-fortune-after-his-death?traffic_source=rss",
-          "published_at": "2026-12-02T09:41:06+00:00"
-        }
-      ]
-    },
-    {
-      "id": "bf1f9cff56e8fb49",
-      "signature": "bf1f9cff56e8fb49",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "'Slopaganda,' the word of the year, gives me hope | Bill Goodykoontz",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-02T15:15:00+00:00",
-      "updated_at": "2026-12-02T19:41:36.389605+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "'Slopaganda,' the word of the year, gives me hope | Bill Goodykoontz",
-          "url": "https://www.stltoday.com/opinion/column/article_44728c71-a97b-5e2e-ba41-c0e256973fd2.html",
-          "published_at": "2026-12-02T15:15:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "'Slopaganda,' the word of the year, gives me hope | Bill Goodykoontz",
-          "url": "https://buffalonews.com/opinion/column/article_5c47f6de-20a0-5579-b2fa-a90beb2e222c.html",
-          "published_at": "2026-12-02T15:15:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "7dd7d8ff8a96d98a",
-      "signature": "7dd7d8ff8a96d98a",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Revenue orchestration platforms, explained: How AI is reshaping RevOps",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-02T15:00:10+00:00",
-      "updated_at": "2026-12-02T19:41:36.389614+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Revenue orchestration platforms, explained: How AI is reshaping RevOps",
-          "url": "https://www.stltoday.com/news/nation-world/business/article_6569b1b4-84e1-51f1-a506-80b94a9d5404.html",
-          "published_at": "2026-12-02T15:00:10+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Revenue orchestration platforms, explained: How AI is reshaping RevOps",
-          "url": "https://buffalonews.com/news/nation-world/business/article_54d30231-340e-57c2-b218-cf96fb70b320.html",
-          "published_at": "2026-12-02T15:00:10+00:00"
-        }
-      ]
-    },
-    {
-      "id": "a68c587dce2027c4",
-      "signature": "a68c587dce2027c4",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Can Democrats be the party of fiscal responsibility? | Dallas Morning News",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-02T14:45:00+00:00",
-      "updated_at": "2026-12-02T19:41:36.389623+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Can Democrats be the party of fiscal responsibility? | Dallas Morning News",
-          "url": "https://www.stltoday.com/opinion/column/article_d674a21e-d85f-56b9-9af5-469ba9a5941a.html",
-          "published_at": "2026-12-02T14:45:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Can Democrats be the party of fiscal responsibility? | Dallas Morning News",
-          "url": "https://buffalonews.com/opinion/column/article_b8a7c89b-b0ff-54d0-aa02-b0b1fffe1811.html",
-          "published_at": "2026-12-02T14:45:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "4a5e61a1dd477ffb",
-      "signature": "4a5e61a1dd477ffb",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Why Gen Z is giving up on doctor’s appointments before they even begin",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-02T14:30:10+00:00",
-      "updated_at": "2026-12-02T19:41:36.389633+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Why Gen Z is giving up on doctor’s appointments before they even begin",
-          "url": "https://www.stltoday.com/life-entertainment/nation-world/wellness/article_e5bb9ef8-3720-52a3-9771-26e45df8f28c.html",
-          "published_at": "2026-12-02T14:30:10+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Why Gen Z is giving up on doctor’s appointments before they even begin",
-          "url": "https://buffalonews.com/life-entertainment/nation-world/wellness/article_820bbb5b-cc15-5ade-9e9a-b1a0eaeaf7b0.html",
-          "published_at": "2026-12-02T14:30:10+00:00"
         }
       ]
     },
@@ -1404,7 +1362,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-02T00:07:40+00:00",
-      "updated_at": "2026-12-02T19:41:36.389646+00:00",
+      "updated_at": "2026-12-02T22:34:40.123148+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1448,7 +1406,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-01T21:02:33+00:00",
-      "updated_at": "2026-12-02T19:41:36.389663+00:00",
+      "updated_at": "2026-12-02T22:34:40.123176+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1505,7 +1463,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-01T19:05:05+00:00",
-      "updated_at": "2026-12-02T19:41:36.389676+00:00",
+      "updated_at": "2026-12-02T22:34:40.123196+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1524,45 +1482,6 @@
           "title": "Israeli settlers set fire to three churches in West Bank",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/israeli-settlers-set-fire-to-three-churches-in-west-bank?traffic_source=rss",
           "published_at": "2026-12-01T12:00:20+00:00"
-        }
-      ]
-    },
-    {
-      "id": "1ea6431cd5a0db13",
-      "signature": "1ea6431cd5a0db13",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Chile arrests French athletes for desecrating archaeological site",
-      "source_count": 2,
-      "regions": [
-        "世界",
-        "中南米"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-01T18:47:17+00:00",
-      "updated_at": "2026-12-02T19:41:36.389686+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Chile arrests French athletes for desecrating archaeological site",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/chile-arrests-french-athletes-for-desecrating-archaeological-site?traffic_source=rss",
-          "published_at": "2026-12-01T18:47:17+00:00"
-        },
-        {
-          "source": "BBC Latin America",
-          "title": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
-          "url": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-11-30T06:29:34+00:00"
         }
       ]
     },
@@ -1588,7 +1507,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-01T18:36:16+00:00",
-      "updated_at": "2026-12-02T19:41:36.389696+00:00",
+      "updated_at": "2026-12-02T22:34:40.123212+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1627,7 +1546,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-01T15:33:47+00:00",
-      "updated_at": "2026-12-02T19:41:36.389707+00:00",
+      "updated_at": "2026-12-02T22:34:40.123230+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
