@@ -1,11 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-03T00:19:59.532693+00:00",
+  "generated_at": "2026-12-03T00:36:02.221425+00:00",
   "api_usage": {
     "date": "2026-12-03",
-    "calls": 16
+    "calls": 24,
+    "model": "gemini-3.5-flash-lite"
   },
-  "count": 33,
+  "count": 34,
   "drafts": [
     {
       "id": "a8e96fe84e2b2264",
@@ -32,7 +33,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T21:24:49+00:00",
-      "updated_at": "2026-12-03T00:19:59.038187+00:00",
+      "updated_at": "2026-12-03T00:35:55.046158+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -52,15 +53,26 @@
       "id": "e638d8a19b6074eb",
       "signature": "e638d8a19b6074eb",
       "labels": [
-        "複数社一致"
+        "複数社一致",
+        "食い違いあり"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "パラグアイの元大統領夫人レティシア・オカンポス氏がマネーロンダリングなどの疑いで訴追・逮捕",
+      "summary_ja": "パラグアイの元ファーストレディであるレティシア・オカンポス氏が、マネーロンダリングなどの疑いで訴追および逮捕された。報道によると、夫であり元大統領であるサンティアゴ・ペニャ氏と共に、ウエノ銀行の経営破綻やそれに伴う金融危機、不正な資金流用に関連しているとされる。オカンポス氏は共同正犯であることを否定している。本件では同氏のほかにも多くの人々が逮捕されている。",
       "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
+        "agreed": [
+          "パラグアイの元ファーストレディであるレティシア・オカンポス氏がマネーロンダリングの疑いに関連していること",
+          "オカンポス氏が元大統領サンティアゴ・ペニャ氏の妻であること",
+          "ウエノ銀行の破綻やスキャンダル、不正な資金操作が背景にあること"
+        ],
+        "discrepancies": [
+          "一部の記事では12月1日や12月2日に逮捕されたと報じられている一方、別の記事では同容疑で訴追されたと報じられている",
+          "事件の具体的な容疑内容として、別荘への資金流用とする記述と、銀行破綻や不正蓄財に関する記述の間で焦点に差異がある"
+        ],
+        "unconfirmed": [
+          "司法判断や裁判の最終的な結果",
+          "逮捕された総人数や関係者の全容"
+        ]
       },
       "title": "Ex-first lady of Paraguay charged over alleged money laundering scheme",
       "source_count": 2,
@@ -73,7 +85,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T19:10:02+00:00",
-      "updated_at": "2026-12-03T00:19:59.109922+00:00",
+      "updated_at": "2026-12-03T00:35:56.206782+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -105,15 +117,23 @@
       "id": "d6cf02b8ff20f958",
       "signature": "d6cf02b8ff20f958",
       "labels": [
-        "複数社一致"
+        "複数社一致",
+        "食い違いあり"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "パプアニューギニア、ブーゲンビルの独立要求を拒否",
+      "summary_ja": "パプアニューギニアの議会が、ブーゲンビルの独立を問う住民投票の結果を批准する動議を否決した。住民投票では圧倒的多数が独立を選択していたが、議員による投票により独立への試みが退けられた。この決定は同国にとって重要な局面となる。",
       "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
+        "agreed": [
+          "パプアニューギニアの議会がブーゲンビルの独立要求（住民投票の結果の批准）を拒否したこと",
+          "住民投票で住民が圧倒的多数で独立を選択していたこと"
+        ],
+        "discrepancies": [
+          "The Guardianが「81対25の票差で否決されたこと」「2019年の住民投票であること」「人口約30万人であること」「数十年におよぶ独立の追求であること」などの詳細な数値を報じている一方、Al Jazeeraはこれらを記載していない。"
+        ],
+        "unconfirmed": [
+          "否決に関する詳細な投票数や、過去の経緯などの背景情報（Al Jazeera側では未記載の点）"
+        ]
       },
       "title": "Papua New Guinea rejects Bougainville’s bid for independence",
       "source_count": 2,
@@ -125,7 +145,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T04:50:35+00:00",
-      "updated_at": "2026-12-03T00:19:59.181101+00:00",
+      "updated_at": "2026-12-03T00:35:57.415294+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -147,13 +167,18 @@
       "labels": [
         "複数社一致"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "トランプ米大統領が自身の顔が織り込まれたアゼルバイジャンからの絨毯を絶賛",
+      "summary_ja": "アゼルバイジャンから自身の顔が描かれた絨毯が贈呈された。ドナルド・トランプ米大統領はこの絨毯を「見事な傑作」と称賛した。アゼルバイジャンのイルハム・アリエフ大統領がこの贈り物をしたと報じられている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "トランプ氏の顔が織り込まれた絨毯が贈られたこと",
+          "トランプ氏がその絨毯を「magnificent masterpiece（見事な傑作）」と称賛したこと"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "この絨毯が贈られた正確な日時や背景"
+        ]
       },
       "title": "Trump praises Azerbaijani rug featuring his face",
       "source_count": 2,
@@ -166,7 +191,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T03:09:44+00:00",
-      "updated_at": "2026-12-03T00:19:59.257184+00:00",
+      "updated_at": "2026-12-03T00:35:58.678376+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -186,15 +211,25 @@
       "id": "945a596df5b0a63d",
       "signature": "945a596df5b0a63d",
       "labels": [
-        "複数社一致"
+        "複数社一致",
+        "食い違いあり"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "国連がイスラエルとヒズボラ、またはイスラエルのレバノン紛争における戦争犯罪の可能性を指摘",
+      "summary_ja": "国連人権事務所の調査により、レバノン紛争においてイスラエルとヒズボラ、またはイスラエル単独で戦争犯罪に関与した可能性があるとの見解が示されたことが報じられた。アルジャジーラによれば、国連の調査ではイスラエルがレバノンで戦争犯罪を犯したと信じる合理的な根拠があるとしている。一方、BBCによれば、イスラエルはこの報告書を偏向していると拒絶し、国連からのメッセージは「テロには見返りがある」というものだと主張している。",
       "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
+        "agreed": [
+          "国連の調査や機関が、レバノンにおけるイスラエルの戦争犯罪（の可能性）に関する見解や調査結果を示したこと",
+          "イスラエル側がこの問題に関連して何らかの反応を示していること"
+        ],
+        "discrepancies": [
+          "BBCの見出しでは「イスラエルとヒズボラの両方が戦争犯罪を犯した可能性がある」としているのに対し、Al Jazeeraの見出しでは「イスラエルがレバノンで戦争犯罪を犯した」とイスラエルを主体に報じている点",
+          "公開日時に約1時間の差がある点（Al Jazeeraが16:49、BBCが17:47）"
+        ],
+        "unconfirmed": [
+          "報告書の具体的な詳細や、ヒズボラに対する調査結果の詳細な内容",
+          "イスラエル政府の公式な報復措置や今後の対応"
+        ]
       },
       "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
       "source_count": 2,
@@ -207,7 +242,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:47:29+00:00",
-      "updated_at": "2026-12-03T00:19:59.326729+00:00",
+      "updated_at": "2026-12-03T00:35:59.387475+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -227,15 +262,26 @@
       "id": "abcce423c7230ce7",
       "signature": "abcce423c7230ce7",
       "labels": [
-        "複数社一致"
+        "複数社一致",
+        "食い違いあり"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "モーリタニア沖で移民船が転覆、多数の死者が出る",
+      "summary_ja": "モーリタニア沖で移民を乗せた船が転覆する事故が発生した。この船はスペインのカナリア諸島または同国へ向かう途中であったとされる。今回の事故は、同ルートにおける一連の悲劇の最新の事例である。犠牲者数については、100人以上とする報道と、220人以上とする公式発表が存在する。",
       "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
+        "agreed": [
+          "モーリタニア沖で移民を乗せた船が転覆した",
+          "スペイン（カナリア諸島）へ向かうルート上の出来事である",
+          "多数の死者が出ている"
+        ],
+        "discrepancies": [
+          "死者数に関する数値（Al Jazeeraは100人以上、BBC Africaは公式情報として220人以上と報道）",
+          "出発地や航路の詳細（Al Jazeeraはセネガルの船がスペインへ向かう途中としており、BBC Africaはスペインのカナリア諸島へ向かう危険な移民ルート上の悲劇としている）"
+        ],
+        "unconfirmed": [
+          "正確な犠牲者の最終的な総数",
+          "乗船していた正確な人数や行方不明者の詳細"
+        ]
       },
       "title": "More than 220 migrants die after boat capsizes off Mauritania, official says",
       "source_count": 2,
@@ -248,7 +294,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:24:49+00:00",
-      "updated_at": "2026-12-03T00:19:59.395420+00:00",
+      "updated_at": "2026-12-03T00:36:00.915404+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -288,7 +334,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T22:57:54+00:00",
-      "updated_at": "2026-12-03T00:19:59.461167+00:00",
+      "updated_at": "2026-12-03T00:36:02.221012+00:00",
       "sources": [
         {
           "source": "VTDigger",
@@ -322,7 +368,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T20:42:41+00:00",
-      "updated_at": "2026-12-03T00:19:59.532232+00:00",
+      "updated_at": "2026-12-03T00:36:02.221047+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -356,7 +402,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T15:58:11+00:00",
-      "updated_at": "2026-12-03T00:19:59.532268+00:00",
+      "updated_at": "2026-12-03T00:36:02.221060+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -390,7 +436,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T15:18:20+00:00",
-      "updated_at": "2026-12-03T00:19:59.532285+00:00",
+      "updated_at": "2026-12-03T00:36:02.221071+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -424,7 +470,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T15:05:19+00:00",
-      "updated_at": "2026-12-03T00:19:59.532307+00:00",
+      "updated_at": "2026-12-03T00:36:02.221089+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -464,7 +510,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T14:11:00+00:00",
-      "updated_at": "2026-12-03T00:19:59.532322+00:00",
+      "updated_at": "2026-12-03T00:36:02.221100+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -498,7 +544,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T11:31:45+00:00",
-      "updated_at": "2026-12-03T00:19:59.532336+00:00",
+      "updated_at": "2026-12-03T00:36:02.221110+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -532,7 +578,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T01:04:56+00:00",
-      "updated_at": "2026-12-03T00:19:59.532348+00:00",
+      "updated_at": "2026-12-03T00:36:02.221120+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -566,7 +612,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T00:03:10+00:00",
-      "updated_at": "2026-12-03T00:19:59.532360+00:00",
+      "updated_at": "2026-12-03T00:36:02.221130+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -600,7 +646,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T12:40:28+00:00",
-      "updated_at": "2026-12-03T00:19:59.532373+00:00",
+      "updated_at": "2026-12-03T00:36:02.221140+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -634,7 +680,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T11:33:37+00:00",
-      "updated_at": "2026-12-03T00:19:59.532385+00:00",
+      "updated_at": "2026-12-03T00:36:02.221149+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -668,7 +714,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T22:03:24+00:00",
-      "updated_at": "2026-12-03T00:19:59.532397+00:00",
+      "updated_at": "2026-12-03T00:36:02.221159+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -702,7 +748,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T14:51:15+00:00",
-      "updated_at": "2026-12-03T00:19:59.532410+00:00",
+      "updated_at": "2026-12-03T00:36:02.221169+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -736,7 +782,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T11:35:34+00:00",
-      "updated_at": "2026-12-03T00:19:59.532422+00:00",
+      "updated_at": "2026-12-03T00:36:02.221180+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -770,7 +816,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-25T14:03:18+00:00",
-      "updated_at": "2026-12-03T00:19:59.532433+00:00",
+      "updated_at": "2026-12-03T00:36:02.221189+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -802,7 +848,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-02T22:27:37+00:00",
-      "updated_at": "2026-12-03T00:19:59.532457+00:00",
+      "updated_at": "2026-12-03T00:36:02.221210+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -847,7 +893,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-02T05:04:02+00:00",
-      "updated_at": "2026-12-03T00:19:59.532480+00:00",
+      "updated_at": "2026-12-03T00:36:02.221232+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -891,7 +937,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-02T23:34:00+00:00",
-      "updated_at": "2026-12-03T00:19:59.532499+00:00",
+      "updated_at": "2026-12-03T00:36:02.221248+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -929,7 +975,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-02T23:30:00+00:00",
-      "updated_at": "2026-12-03T00:19:59.532517+00:00",
+      "updated_at": "2026-12-03T00:36:02.221263+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -942,6 +988,82 @@
           "title": "CFP rankings winners, losers: Iowa in, Alabama out of College Football Playoff",
           "url": "https://buffalonews.com/sports/college/football/article_267866f5-06b0-5b1c-9954-d2ef3dd9f646.html",
           "published_at": "2026-12-02T23:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "a8ac2719a608c5c4",
+      "signature": "a8ac2719a608c5c4",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "The whole family can match in these Grinch pajamas this Christmas — and they’re up to 50% off",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-02T23:22:00+00:00",
+      "updated_at": "2026-12-03T00:36:02.221277+00:00",
+      "sources": [
+        {
+          "source": "Cleveland.com",
+          "title": "The whole family can match in these Grinch pajamas this Christmas — and they’re up to 50% off",
+          "url": "https://www.cleveland.com/shopping/2026/12/the-whole-family-can-match-in-these-grinch-pajamas-this-christmas-and-theyre-up-to-50-off.html",
+          "published_at": "2026-12-02T23:22:00+00:00"
+        },
+        {
+          "source": "Syracuse.com",
+          "title": "The whole family can match in these Grinch pajamas this Christmas — and they’re up to 50% off",
+          "url": "https://www.syracuse.com/shopping/2026/12/the-whole-family-can-match-in-these-grinch-pajamas-this-christmas-and-theyre-up-to-50-off.html",
+          "published_at": "2026-12-02T23:22:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "39233fb8436e655a",
+      "signature": "39233fb8436e655a",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Where to watch some of Michael Caine’s best movies online for free",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-02T23:13:00+00:00",
+      "updated_at": "2026-12-03T00:36:02.221292+00:00",
+      "sources": [
+        {
+          "source": "Cleveland.com",
+          "title": "Where to watch some of Michael Caine’s best movies online for free",
+          "url": "https://www.cleveland.com/tv/2026/12/where-to-watch-some-of-michael-caines-best-movies-online-for-free.html",
+          "published_at": "2026-12-02T23:13:00+00:00"
+        },
+        {
+          "source": "The Oregonian",
+          "title": "Where to watch some of Michael Caine’s best movies online for free",
+          "url": "https://www.oregonlive.com/tv/2026/12/where-to-watch-some-of-michael-caines-best-movies-online-for-free.html",
+          "published_at": "2026-12-02T23:13:00+00:00"
         }
       ]
     },
@@ -967,7 +1089,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-02T22:30:00+00:00",
-      "updated_at": "2026-12-03T00:19:59.532535+00:00",
+      "updated_at": "2026-12-03T00:36:02.221306+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1006,7 +1128,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-02T20:30:00+00:00",
-      "updated_at": "2026-12-03T00:19:59.532553+00:00",
+      "updated_at": "2026-12-03T00:36:02.221321+00:00",
       "sources": [
         {
           "source": "Honolulu Star-Advertiser",
@@ -1019,44 +1141,6 @@
           "title": "China tested a new space-based weapon, Pentagon says",
           "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-02T11:10:28+00:00"
-        }
-      ]
-    },
-    {
-      "id": "f29bdc0cec89f0a2",
-      "signature": "f29bdc0cec89f0a2",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "What do older Americans owe the next generation? | The Ethical Life podcast",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-02T19:30:00+00:00",
-      "updated_at": "2026-12-03T00:19:59.532570+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "What do older Americans owe the next generation? | The Ethical Life podcast",
-          "url": "https://www.stltoday.com/opinion/column/article_497d6acf-7af3-543c-9bb2-152730b96e17.html",
-          "published_at": "2026-12-02T19:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "What do older Americans owe the next generation? | The Ethical Life podcast",
-          "url": "https://buffalonews.com/opinion/column/article_6426a20d-63a9-5c6b-aa4a-00333198983e.html",
-          "published_at": "2026-12-02T19:30:00+00:00"
         }
       ]
     },
@@ -1083,7 +1167,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-02T00:07:40+00:00",
-      "updated_at": "2026-12-03T00:19:59.532593+00:00",
+      "updated_at": "2026-12-03T00:36:02.221340+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1127,7 +1211,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-01T21:02:33+00:00",
-      "updated_at": "2026-12-03T00:19:59.532624+00:00",
+      "updated_at": "2026-12-03T00:36:02.221368+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1184,7 +1268,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-01T19:05:05+00:00",
-      "updated_at": "2026-12-03T00:19:59.532648+00:00",
+      "updated_at": "2026-12-03T00:36:02.221387+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1228,7 +1312,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-01T18:36:16+00:00",
-      "updated_at": "2026-12-03T00:19:59.532666+00:00",
+      "updated_at": "2026-12-03T00:36:02.221402+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1267,7 +1351,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-01T15:33:47+00:00",
-      "updated_at": "2026-12-03T00:19:59.532688+00:00",
+      "updated_at": "2026-12-03T00:36:02.221421+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
