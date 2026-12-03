@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-03T04:58:43.379917+00:00",
+  "generated_at": "2026-12-03T08:01:57.865712+00:00",
   "api_usage": {
     "date": "2026-12-03",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 33,
+  "count": 31,
   "drafts": [
     {
       "id": "76230c36a56d6a6b",
@@ -33,7 +33,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:36:27+00:00",
-      "updated_at": "2026-12-03T04:58:43.379517+00:00",
+      "updated_at": "2026-12-03T08:01:57.865206+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -92,7 +92,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T21:24:49+00:00",
-      "updated_at": "2026-12-03T04:58:43.379558+00:00",
+      "updated_at": "2026-12-03T08:01:57.865241+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -140,7 +140,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T04:50:35+00:00",
-      "updated_at": "2026-12-03T04:58:43.379578+00:00",
+      "updated_at": "2026-12-03T08:01:57.865265+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -186,7 +186,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T03:09:44+00:00",
-      "updated_at": "2026-12-03T04:58:43.379596+00:00",
+      "updated_at": "2026-12-03T08:01:57.865288+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -237,7 +237,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:47:29+00:00",
-      "updated_at": "2026-12-03T04:58:43.379611+00:00",
+      "updated_at": "2026-12-03T08:01:57.865309+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -289,7 +289,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:24:49+00:00",
-      "updated_at": "2026-12-03T04:58:43.379625+00:00",
+      "updated_at": "2026-12-03T08:01:57.865329+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -302,6 +302,74 @@
           "title": "More than 100 killed after boat carrying migrants capsizes off Mauritania",
           "url": "https://www.aljazeera.com/news/2026/12/1/more-than-100-killed-after-boat-carrying-migrants-capsizes-off-mauritania?traffic_source=rss",
           "published_at": "2026-12-01T13:41:44+00:00"
+        }
+      ]
+    },
+    {
+      "id": "43ea3c419330b582",
+      "signature": "43ea3c419330b582",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
+      "source_count": 1,
+      "regions": [
+        "アフリカ"
+      ],
+      "countries": [
+        "Senegal"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-03T07:16:28+00:00",
+      "updated_at": "2026-12-03T08:01:57.865344+00:00",
+      "sources": [
+        {
+          "source": "BBC Africa",
+          "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
+          "url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-03T07:16:28+00:00"
+        }
+      ]
+    },
+    {
+      "id": "f8cccb7667ee91b3",
+      "signature": "f8cccb7667ee91b3",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Nepal confirms thousands more deaths from August floods",
+      "source_count": 1,
+      "regions": [
+        "アジア"
+      ],
+      "countries": [
+        "Nepal"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-03T06:21:46+00:00",
+      "updated_at": "2026-12-03T08:01:57.865360+00:00",
+      "sources": [
+        {
+          "source": "BBC Asia",
+          "title": "Nepal confirms thousands more deaths from August floods",
+          "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-03T06:21:46+00:00"
         }
       ]
     },
@@ -329,47 +397,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:31:39+00:00",
-      "updated_at": "2026-12-03T04:58:43.379636+00:00",
+      "updated_at": "2026-12-03T08:01:57.865373+00:00",
       "sources": [
         {
           "source": "BBC Africa",
           "title": "Malawi motorists spend days in queues as shortages drive up prices",
           "url": "https://www.bbc.co.uk/news/articles/cqdr1nnjmde7o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-03T00:31:39+00:00"
-        }
-      ]
-    },
-    {
-      "id": "7dbb1b37149cf235",
-      "signature": "7dbb1b37149cf235",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Dartmouth Health cuts 51 positions in transition to Conifer Health Solutions",
-      "source_count": 1,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [
-        "Lebanon"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-02T22:57:54+00:00",
-      "updated_at": "2026-12-03T04:58:43.379647+00:00",
-      "sources": [
-        {
-          "source": "VTDigger",
-          "title": "Dartmouth Health cuts 51 positions in transition to Conifer Health Solutions",
-          "url": "https://vtdigger.org/2026/12/02/dartmouth-health-cuts-51-positions-in-transition-to-conifer-health-solutions/",
-          "published_at": "2026-12-02T22:57:54+00:00"
         }
       ]
     },
@@ -397,7 +431,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T20:42:41+00:00",
-      "updated_at": "2026-12-03T04:58:43.379656+00:00",
+      "updated_at": "2026-12-03T08:01:57.865386+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -431,7 +465,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T15:58:11+00:00",
-      "updated_at": "2026-12-03T04:58:43.379665+00:00",
+      "updated_at": "2026-12-03T08:01:57.865398+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -465,7 +499,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T15:18:20+00:00",
-      "updated_at": "2026-12-03T04:58:43.379673+00:00",
+      "updated_at": "2026-12-03T08:01:57.865410+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -499,7 +533,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T15:05:19+00:00",
-      "updated_at": "2026-12-03T04:58:43.379685+00:00",
+      "updated_at": "2026-12-03T08:01:57.865427+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -539,7 +573,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T14:11:00+00:00",
-      "updated_at": "2026-12-03T04:58:43.379694+00:00",
+      "updated_at": "2026-12-03T08:01:57.865439+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -573,7 +607,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T11:31:45+00:00",
-      "updated_at": "2026-12-03T04:58:43.379702+00:00",
+      "updated_at": "2026-12-03T08:01:57.865451+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -607,7 +641,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T01:04:56+00:00",
-      "updated_at": "2026-12-03T04:58:43.379710+00:00",
+      "updated_at": "2026-12-03T08:01:57.865462+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -641,7 +675,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T00:03:10+00:00",
-      "updated_at": "2026-12-03T04:58:43.379718+00:00",
+      "updated_at": "2026-12-03T08:01:57.865474+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -675,7 +709,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T12:40:28+00:00",
-      "updated_at": "2026-12-03T04:58:43.379727+00:00",
+      "updated_at": "2026-12-03T08:01:57.865485+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -709,7 +743,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T11:33:37+00:00",
-      "updated_at": "2026-12-03T04:58:43.379735+00:00",
+      "updated_at": "2026-12-03T08:01:57.865496+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -743,7 +777,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T22:03:24+00:00",
-      "updated_at": "2026-12-03T04:58:43.379744+00:00",
+      "updated_at": "2026-12-03T08:01:57.865508+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -777,7 +811,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T14:51:15+00:00",
-      "updated_at": "2026-12-03T04:58:43.379752+00:00",
+      "updated_at": "2026-12-03T08:01:57.865519+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -811,7 +845,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T11:35:34+00:00",
-      "updated_at": "2026-12-03T04:58:43.379760+00:00",
+      "updated_at": "2026-12-03T08:01:57.865531+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -845,58 +879,13 @@
       ],
       "priority": true,
       "latest_at": "2026-11-25T14:03:18+00:00",
-      "updated_at": "2026-12-03T04:58:43.379767+00:00",
+      "updated_at": "2026-12-03T08:01:57.865542+00:00",
       "sources": [
         {
           "source": "The Guardian World",
           "title": "Swiss tourist killed and British and Americans injured by elephants in Cameroon",
           "url": "https://www.theguardian.com/environment/2026/nov/25/swiss-tourist-killed-british-americans-injured-elephants-cameroon",
           "published_at": "2026-11-25T14:03:18+00:00"
-        }
-      ]
-    },
-    {
-      "id": "4a0868e032f30fef",
-      "signature": "4a0868e032f30fef",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "North Korea and China pledged closer ties in Kim's first state visit",
-      "source_count": 3,
-      "regions": [
-        "アジア",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-02T05:04:02+00:00",
-      "updated_at": "2026-12-03T04:58:43.379783+00:00",
-      "sources": [
-        {
-          "source": "BBC Asia",
-          "title": "North Korea and China pledged closer ties in Kim's first state visit",
-          "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-02T05:04:02+00:00"
-        },
-        {
-          "source": "The Guardian World",
-          "title": "Kim Jong-un holds talks with Xi Jinping during first state visit to China",
-          "url": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china",
-          "published_at": "2026-12-01T14:50:35+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Kim Jong Un arrives in China for state visit",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/kim-jong-un-arrives-in-china-for-state-visit?traffic_source=rss",
-          "published_at": "2026-12-01T12:54:20+00:00"
         }
       ]
     },
@@ -922,7 +911,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-03T02:48:06+00:00",
-      "updated_at": "2026-12-03T04:58:43.379795+00:00",
+      "updated_at": "2026-12-03T08:01:57.865558+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -961,7 +950,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-03T02:18:48+00:00",
-      "updated_at": "2026-12-03T04:58:43.379807+00:00",
+      "updated_at": "2026-12-03T08:01:57.865575+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -974,44 +963,6 @@
           "title": "U.S. Supreme Court conservatives skeptical of bans on assault rifles",
           "url": "https://www.staradvertiser.com/2026/12/02/breaking-news/u-s-supreme-court-conservatives-skeptical-of-bans-on-assault-rifles/",
           "published_at": "2026-12-03T00:54:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "1088daad503165ba",
-      "signature": "1088daad503165ba",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Fort Hood gunman’s execution by firing squad can proceed, US appeals court rules",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-02T23:34:00+00:00",
-      "updated_at": "2026-12-03T04:58:43.379819+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "Fort Hood gunman’s execution by firing squad can proceed, US appeals court rules",
-          "url": "https://www.adn.com/alaska-news/military/2026/12/02/fort-hood-gunmans-execution-by-firing-squad-can-proceed-us-appeals-court-rules/",
-          "published_at": "2026-12-02T23:34:00+00:00"
-        },
-        {
-          "source": "Bangor Daily News",
-          "title": "Fort Hood gunman Nidal Hasan’s execution by firing squad can proceed, US appeals court rules",
-          "url": "https://www.bangordailynews.com/2026/12/02/nation/fort-hood-gunman-nidal-hasans-execution-by-firing-squad-can-proceed-us-appeals-court-rules/",
-          "published_at": "2026-12-02T22:40:47+00:00"
         }
       ]
     },
@@ -1037,7 +988,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-02T23:30:00+00:00",
-      "updated_at": "2026-12-03T04:58:43.379831+00:00",
+      "updated_at": "2026-12-03T08:01:57.865596+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1075,7 +1026,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-02T23:22:00+00:00",
-      "updated_at": "2026-12-03T04:58:43.379843+00:00",
+      "updated_at": "2026-12-03T08:01:57.865613+00:00",
       "sources": [
         {
           "source": "Cleveland.com",
@@ -1113,7 +1064,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-02T23:13:00+00:00",
-      "updated_at": "2026-12-03T04:58:43.379854+00:00",
+      "updated_at": "2026-12-03T08:01:57.865629+00:00",
       "sources": [
         {
           "source": "Cleveland.com",
@@ -1126,44 +1077,6 @@
           "title": "Where to watch some of Michael Caine’s best movies online for free",
           "url": "https://www.oregonlive.com/tv/2026/12/where-to-watch-some-of-michael-caines-best-movies-online-for-free.html",
           "published_at": "2026-12-02T23:13:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "857be46a8a4d3981",
-      "signature": "857be46a8a4d3981",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "$10 million for this? Deion Sanders, Bill Belichick top college football’s most overpaid coaches",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-02T22:30:00+00:00",
-      "updated_at": "2026-12-03T04:58:43.379866+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "$10 million for this? Deion Sanders, Bill Belichick top college football’s most overpaid coaches",
-          "url": "https://www.stltoday.com/sports/college/football/article_d42666eb-eb0e-55f8-ae43-b3c515bc5468.html",
-          "published_at": "2026-12-02T22:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "$10 million for this? Deion Sanders, Bill Belichick top college football’s most overpaid coaches",
-          "url": "https://buffalonews.com/sports/college/football/article_d4aef5ef-5764-58fa-9b8c-48d5d175d7bd.html",
-          "published_at": "2026-12-02T22:30:00+00:00"
         }
       ]
     },
@@ -1190,7 +1103,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-02T00:07:40+00:00",
-      "updated_at": "2026-12-03T04:58:43.379880+00:00",
+      "updated_at": "2026-12-03T08:01:57.865662+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1234,7 +1147,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-01T21:02:33+00:00",
-      "updated_at": "2026-12-03T04:58:43.379902+00:00",
+      "updated_at": "2026-12-03T08:01:57.865692+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1290,7 +1203,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-01T18:36:16+00:00",
-      "updated_at": "2026-12-03T04:58:43.379914+00:00",
+      "updated_at": "2026-12-03T08:01:57.865709+00:00",
       "sources": [
         {
           "source": "The Guardian World",
