@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-03T16:53:07.024875+00:00",
+  "generated_at": "2026-12-03T19:35:37.616521+00:00",
   "api_usage": {
     "date": "2026-12-03",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 33,
+  "count": 34,
   "drafts": [
     {
       "id": "8f76d88bf21884a9",
@@ -33,7 +33,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T10:20:11+00:00",
-      "updated_at": "2026-12-03T16:53:07.024324+00:00",
+      "updated_at": "2026-12-03T19:35:37.615986+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -74,7 +74,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:36:27+00:00",
-      "updated_at": "2026-12-03T16:53:07.024397+00:00",
+      "updated_at": "2026-12-03T19:35:37.616035+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -133,7 +133,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T21:24:49+00:00",
-      "updated_at": "2026-12-03T16:53:07.024427+00:00",
+      "updated_at": "2026-12-03T19:35:37.616061+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -181,7 +181,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T04:50:35+00:00",
-      "updated_at": "2026-12-03T16:53:07.024449+00:00",
+      "updated_at": "2026-12-03T19:35:37.616081+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -227,7 +227,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T03:09:44+00:00",
-      "updated_at": "2026-12-03T16:53:07.024471+00:00",
+      "updated_at": "2026-12-03T19:35:37.616102+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -278,7 +278,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:47:29+00:00",
-      "updated_at": "2026-12-03T16:53:07.024492+00:00",
+      "updated_at": "2026-12-03T19:35:37.616121+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -330,7 +330,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:24:49+00:00",
-      "updated_at": "2026-12-03T16:53:07.024511+00:00",
+      "updated_at": "2026-12-03T19:35:37.616156+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -343,6 +343,74 @@
           "title": "More than 100 killed after boat carrying migrants capsizes off Mauritania",
           "url": "https://www.aljazeera.com/news/2026/12/1/more-than-100-killed-after-boat-carrying-migrants-capsizes-off-mauritania?traffic_source=rss",
           "published_at": "2026-12-01T13:41:44+00:00"
+        }
+      ]
+    },
+    {
+      "id": "0c10c75e65321263",
+      "signature": "0c10c75e65321263",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+      "source_count": 1,
+      "regions": [
+        "中東"
+      ],
+      "countries": [
+        "Yemen"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-03T19:10:57+00:00",
+      "updated_at": "2026-12-03T19:35:37.616174+00:00",
+      "sources": [
+        {
+          "source": "BBC Middle East",
+          "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+          "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-03T19:10:57+00:00"
+        }
+      ]
+    },
+    {
+      "id": "54d294f35ce87d17",
+      "signature": "54d294f35ce87d17",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Is Lebanon descending into instability?",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Lebanon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-03T18:16:17+00:00",
+      "updated_at": "2026-12-03T19:35:37.616187+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Is Lebanon descending into instability?",
+          "url": "https://www.aljazeera.com/video/inside-story/2026/12/3/is-lebanon-descending-into-instability?traffic_source=rss",
+          "published_at": "2026-12-03T18:16:17+00:00"
         }
       ]
     },
@@ -370,7 +438,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:46:35+00:00",
-      "updated_at": "2026-12-03T16:53:07.024530+00:00",
+      "updated_at": "2026-12-03T19:35:37.616199+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -404,7 +472,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:26:47+00:00",
-      "updated_at": "2026-12-03T16:53:07.024544+00:00",
+      "updated_at": "2026-12-03T19:35:37.616211+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -438,47 +506,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T13:56:25+00:00",
-      "updated_at": "2026-12-03T16:53:07.024556+00:00",
+      "updated_at": "2026-12-03T19:35:37.616222+00:00",
       "sources": [
         {
           "source": "BBC Africa",
           "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
           "url": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-03T13:56:25+00:00"
-        }
-      ]
-    },
-    {
-      "id": "009ae85be14240b1",
-      "signature": "009ae85be14240b1",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Barbie for the win",
-      "source_count": 1,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [
-        "Jordan"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-03T12:15:00+00:00",
-      "updated_at": "2026-12-03T16:53:07.024568+00:00",
-      "sources": [
-        {
-          "source": "The Post and Courier",
-          "title": "Barbie for the win",
-          "url": "https://www.postandcourier.com/moultrie-news/opinion/barbie-for-the-win/article_aebb5c98-a4e4-429a-98b8-42c69ca1908c.html",
-          "published_at": "2026-12-03T12:15:00+00:00"
         }
       ]
     },
@@ -506,7 +540,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:31:39+00:00",
-      "updated_at": "2026-12-03T16:53:07.024579+00:00",
+      "updated_at": "2026-12-03T19:35:37.616233+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -540,7 +574,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T20:42:41+00:00",
-      "updated_at": "2026-12-03T16:53:07.024590+00:00",
+      "updated_at": "2026-12-03T19:35:37.616244+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -574,7 +608,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T15:58:11+00:00",
-      "updated_at": "2026-12-03T16:53:07.024601+00:00",
+      "updated_at": "2026-12-03T19:35:37.616255+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -608,7 +642,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T15:18:20+00:00",
-      "updated_at": "2026-12-03T16:53:07.024612+00:00",
+      "updated_at": "2026-12-03T19:35:37.616265+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -642,7 +676,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T15:05:19+00:00",
-      "updated_at": "2026-12-03T16:53:07.024629+00:00",
+      "updated_at": "2026-12-03T19:35:37.616281+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -682,7 +716,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T14:11:00+00:00",
-      "updated_at": "2026-12-03T16:53:07.024641+00:00",
+      "updated_at": "2026-12-03T19:35:37.616293+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -716,7 +750,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T11:31:45+00:00",
-      "updated_at": "2026-12-03T16:53:07.024652+00:00",
+      "updated_at": "2026-12-03T19:35:37.616304+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -750,7 +784,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T01:04:56+00:00",
-      "updated_at": "2026-12-03T16:53:07.024663+00:00",
+      "updated_at": "2026-12-03T19:35:37.616316+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -784,7 +818,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T00:03:10+00:00",
-      "updated_at": "2026-12-03T16:53:07.024674+00:00",
+      "updated_at": "2026-12-03T19:35:37.616327+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -818,7 +852,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T12:40:28+00:00",
-      "updated_at": "2026-12-03T16:53:07.024685+00:00",
+      "updated_at": "2026-12-03T19:35:37.616338+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -852,7 +886,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T11:33:37+00:00",
-      "updated_at": "2026-12-03T16:53:07.024696+00:00",
+      "updated_at": "2026-12-03T19:35:37.616349+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -886,7 +920,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T22:03:24+00:00",
-      "updated_at": "2026-12-03T16:53:07.024707+00:00",
+      "updated_at": "2026-12-03T19:35:37.616359+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -920,7 +954,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T14:51:15+00:00",
-      "updated_at": "2026-12-03T16:53:07.024719+00:00",
+      "updated_at": "2026-12-03T19:35:37.616371+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -954,7 +988,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T11:35:34+00:00",
-      "updated_at": "2026-12-03T16:53:07.024730+00:00",
+      "updated_at": "2026-12-03T19:35:37.616382+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -988,7 +1022,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-25T14:03:18+00:00",
-      "updated_at": "2026-12-03T16:53:07.024741+00:00",
+      "updated_at": "2026-12-03T19:35:37.616393+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -999,8 +1033,8 @@
       ]
     },
     {
-      "id": "8a32dda8e35abfca",
-      "signature": "8a32dda8e35abfca",
+      "id": "c9cc4289411e6ff2",
+      "signature": "c9cc4289411e6ff2",
       "labels": [
         "複数社一致"
       ],
@@ -1012,34 +1046,104 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "US Senate unanimously passes Epstein bill, Trump signing uncertain",
-      "source_count": 3,
+      "title": "Ethiopia’s PM Abiy Ahmed to become president amid constitutional overhaul",
+      "source_count": 2,
       "regions": [
-        "アメリカ",
+        "アフリカ",
         "世界"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-03T12:30:00+00:00",
-      "updated_at": "2026-12-03T16:53:07.024763+00:00",
+      "latest_at": "2026-12-03T19:04:01+00:00",
+      "updated_at": "2026-12-03T19:35:37.616409+00:00",
       "sources": [
         {
-          "source": "St. Louis Post-Dispatch",
-          "title": "US Senate unanimously passes Epstein bill, Trump signing uncertain",
-          "url": "https://www.stltoday.com/news/nation-world/government-politics/article_8125c533-12fc-53e0-95ed-d41d9a2a5a4e.html",
-          "published_at": "2026-12-03T12:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "US Senate unanimously passes Epstein bill, Trump signing uncertain",
-          "url": "https://buffalonews.com/news/nation-world/government-politics/article_21ca3b60-d0ea-5d37-92d4-f1f5ce11edac.html",
-          "published_at": "2026-12-03T12:30:00+00:00"
-        },
-        {
           "source": "Al Jazeera English",
-          "title": "US Senate passes new Epstein transparency bill, sending it to Trump’s desk",
-          "url": "https://www.aljazeera.com/news/2026/12/2/us-senate-passes-new-epstein-transparency-bill-sending-it-to-trumps-desk?traffic_source=rss",
-          "published_at": "2026-12-02T19:22:56+00:00"
+          "title": "Ethiopia’s PM Abiy Ahmed to become president amid constitutional overhaul",
+          "url": "https://www.aljazeera.com/news/2026/12/3/ethiopias-pm-abiy-ahmed-to-become-president-amid-constitutional-overhaul?traffic_source=rss",
+          "published_at": "2026-12-03T19:04:01+00:00"
+        },
+        {
+          "source": "BBC Africa",
+          "title": "Ethiopia backs plans for Prime Minister Abiy to become president",
+          "url": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-03T18:50:25+00:00"
+        }
+      ]
+    },
+    {
+      "id": "894d6b7a4050e336",
+      "signature": "894d6b7a4050e336",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "The number of billionaires surges past 3,000 as their wealth hits nearly $20 trillion",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-03T18:56:01+00:00",
+      "updated_at": "2026-12-03T19:35:37.616425+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "The number of billionaires surges past 3,000 as their wealth hits nearly $20 trillion",
+          "url": "https://www.adn.com/nation-world/2026/12/03/the-number-of-billionaires-surges-past-3000-as-their-wealth-hits-nearly-20-trillion/",
+          "published_at": "2026-12-03T18:56:01+00:00"
+        },
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "The number of billionaires surges past 3,000 as their wealth hits nearly $20 trillion",
+          "url": "https://www.inquirer.com/business/billionaires-wealth-increase-income-inequality-invest-20261203.html",
+          "published_at": "2026-12-03T18:34:44+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1953695cca98df74",
+      "signature": "1953695cca98df74",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Army prepares for firing squad execution of Nidal Hasan as he makes a final Supreme Court appeal",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-03T17:26:44+00:00",
+      "updated_at": "2026-12-03T19:35:37.616450+00:00",
+      "sources": [
+        {
+          "source": "Bangor Daily News",
+          "title": "Army prepares for firing squad execution of Nidal Hasan as he makes a final Supreme Court appeal",
+          "url": "https://www.bangordailynews.com/2026/12/03/nation/army-prepares-for-firing-squad-execution-of-nidal-hasan-as-he-makes-a-final-supreme-court-appeal/",
+          "published_at": "2026-12-03T17:26:44+00:00"
+        },
+        {
+          "source": "Anchorage Daily News",
+          "title": "Army prepares for firing squad execution of Nidal Hasan as he makes final Supreme Court appeal",
+          "url": "https://www.adn.com/nation-world/2026/12/03/fort-hood-gunman-asks-supreme-court-to-delay-his-execution-set-for-saturday/",
+          "published_at": "2026-12-03T16:45:56+00:00"
         }
       ]
     },
@@ -1065,7 +1169,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-03T16:29:11+00:00",
-      "updated_at": "2026-12-03T16:53:07.024780+00:00",
+      "updated_at": "2026-12-03T19:35:37.616466+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1078,44 +1182,6 @@
           "title": "Judge will consider halting Washington’s voter-approved ban on transgender athletes in girls sports",
           "url": "https://www.bangordailynews.com/2026/12/03/nation/judge-will-consider-halting-washingtons-voter-approved-ban-on-transgender-athletes-in-girls-sports/",
           "published_at": "2026-12-03T15:04:45+00:00"
-        }
-      ]
-    },
-    {
-      "id": "10eb9a60262d759d",
-      "signature": "10eb9a60262d759d",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Fort Hood gunman asks Supreme Court to delay his execution that Army says will happen Saturday",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-03T15:36:56+00:00",
-      "updated_at": "2026-12-03T16:53:07.024796+00:00",
-      "sources": [
-        {
-          "source": "Houston Chronicle",
-          "title": "Fort Hood gunman asks Supreme Court to delay his execution that Army says will happen Saturday",
-          "url": "https://www.chron.com/news/article/fort-hood-gunman-execution-22562633.php",
-          "published_at": "2026-12-03T15:36:56+00:00"
-        },
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Fort Hood gunman asks Supreme Court to delay his execution that Army says will happen Saturday",
-          "url": "https://www.inquirer.com/news/nation-world/fort-hood-gunman-execution-delay-supreme-court-20261203.html",
-          "published_at": "2026-12-03T12:20:34+00:00"
         }
       ]
     },
@@ -1141,7 +1207,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-03T13:55:56+00:00",
-      "updated_at": "2026-12-03T16:53:07.024812+00:00",
+      "updated_at": "2026-12-03T19:35:37.616482+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1180,7 +1246,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-02T00:07:40+00:00",
-      "updated_at": "2026-12-03T16:53:07.024839+00:00",
+      "updated_at": "2026-12-03T19:35:37.616502+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1224,7 +1290,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-01T21:02:33+00:00",
-      "updated_at": "2026-12-03T16:53:07.024855+00:00",
+      "updated_at": "2026-12-03T19:35:37.616518+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1237,44 +1303,6 @@
           "title": "‘A heavy responsibility’: Chuck Schumer vows to fight ‘dark cloud of Trump’ after winning Senate majority leader — live",
           "url": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates",
           "published_at": "2026-12-01T19:26:58+00:00"
-        }
-      ]
-    },
-    {
-      "id": "181acb14e73eac11",
-      "signature": "181acb14e73eac11",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Faulty router caused rare nationwide ground stop of US flights, FAA chief says",
-      "source_count": 2,
-      "regions": [
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-01T18:36:16+00:00",
-      "updated_at": "2026-12-03T16:53:07.024871+00:00",
-      "sources": [
-        {
-          "source": "The Guardian World",
-          "title": "Faulty router caused rare nationwide ground stop of US flights, FAA chief says",
-          "url": "https://www.theguardian.com/us-news/2026/dec/01/flights-ground-stop-router-faa",
-          "published_at": "2026-12-01T18:36:16+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "FAA chief tells US lawmakers ground stop caused by bad installation",
-          "url": "https://www.aljazeera.com/news/2026/12/1/faa-chief-tells-us-lawmakers-ground-stop-caused-by-bad-installation?traffic_source=rss",
-          "published_at": "2026-12-01T18:12:01+00:00"
         }
       ]
     }
