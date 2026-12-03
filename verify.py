@@ -171,7 +171,51 @@ def cluster_signature(members):
 # ============================================================
 # Gemini API（公式 REST: generateContent、キーは x-goog-api-key ヘッダー）
 # ============================================================
-def call_gemini(api_key, members):
+def probe_model(api_key):
+    """キーで実際に使えるモデルを1回の問い合わせで確認し、使うモデル名を返す。
+
+    失敗したら Google が返した理由をそのままログに出して None を返す。
+    """
+    url = "https://generativelanguage.googleapis.com/v1beta/models"
+    request = urllib.request.Request(
+        url, headers={"x-goog-api-key": api_key}, method="GET"
+    )
+    try:
+        with urllib.request.urlopen(request, timeout=GEMINI_TIMEOUT) as response:
+            payload = json.loads(response.read().decode("utf-8"))
+    except urllib.error.HTTPError as exc:
+        body = ""
+        try:
+            body = exc.read().decode("utf-8", "replace")
+        except Exception:
+            pass
+        print(f"モデル確認に失敗: HTTP {exc.code}: {body[:400]}")
+        return None
+    except Exception as exc:
+        print(f"モデル確認に失敗: {str(exc)[:200]}")
+        return None
+    usable = []
+    for m in payload.get("models", []):
+        methods = m.get("supportedGenerationMethods", [])
+        if "generateContent" in methods:
+            usable.append(m.get("name", "").replace("models/", ""))
+    print("利用可能なモデル: " + ", ".join(usable)[:300])
+    for preferred in ("gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-2.0-flash"):
+        if preferred in usable:
+            print(f"使用モデル: {preferred}")
+            return preferred
+    for name in usable:
+        if "flash" in name:
+            print(f"使用モデル: {name}")
+            return name
+    if usable:
+        print(f"使用モデル: {usable[0]}")
+        return usable[0]
+    print("generateContent 対応モデルが見つかりませんでした。")
+    return None
+
+
+def call_gemini(api_key, model, members):
     """1クラスタ分の照合＋下書き生成を1回の呼び出しで行う。
 
     戻り値: dict（headline_ja / summary_ja / agreed / discrepancies /
@@ -211,7 +255,7 @@ def call_gemini(api_key, members):
     }
     url = (
         "https://generativelanguage.googleapis.com/v1beta/models/"
-        + GEMINI_MODEL
+        + model
         + ":generateContent"
     )
     request = urllib.request.Request(
@@ -276,6 +320,14 @@ def main():
     calls_left_run = MAX_CALLS_PER_RUN
     calls_left_day = max(0, MAX_CALLS_PER_DAY - int(usage.get("calls", 0)))
 
+    # キーが実際に使えるモデルを先に1回だけ確認する（この確認も1回分に数える）
+    active_model = None
+    if api_key and calls_left_run > 0 and calls_left_day > 0:
+        active_model = probe_model(api_key)
+        calls_left_run -= 1
+        calls_left_day -= 1
+        usage["calls"] = int(usage.get("calls", 0)) + 1
+
     clusters = cluster_articles(articles)
 
     # カード化する対象: 複数ソースのクラスタ＋優先国の単独クラスタ
@@ -337,9 +389,9 @@ def main():
             draft["check"] = cached.get("check", draft["check"])
             if "食い違いあり" in cached.get("labels", []):
                 draft["labels"] = labels + ["食い違いあり"]
-        elif api_key and calls_left_run > 0 and calls_left_day > 0:
+        elif api_key and active_model and calls_left_run > 0 and calls_left_day > 0:
             try:
-                result = call_gemini(api_key, members_sorted)
+                result = call_gemini(api_key, active_model, members_sorted)
                 calls_left_run -= 1
                 calls_left_day -= 1
                 api_calls_made += 1
@@ -357,10 +409,17 @@ def main():
                         draft["labels"] = labels + ["食い違いあり"]
             except Exception as exc:
                 # APIが失敗しても全体は止めない。ルール判定のカードのまま出す。
+                # HTTPエラーの場合は本文（理由が書かれている）もログに出す。
                 calls_left_run -= 1
                 calls_left_day -= 1
                 usage["calls"] = int(usage.get("calls", 0)) + 1
-                print(f"Gemini呼び出し失敗（このクラスタはルール判定のみ）: {str(exc)[:160]}")
+                detail = str(exc)
+                if isinstance(exc, urllib.error.HTTPError):
+                    try:
+                        detail += " / " + exc.read().decode("utf-8", "replace")
+                    except Exception:
+                        pass
+                print(f"Gemini呼び出し失敗（このクラスタはルール判定のみ）: {detail[:400]}")
 
         drafts.append(draft)
 
