@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-03T13:47:54.084502+00:00",
+  "generated_at": "2026-12-03T16:53:07.024875+00:00",
   "api_usage": {
     "date": "2026-12-03",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 32,
+  "count": 33,
   "drafts": [
     {
       "id": "8f76d88bf21884a9",
@@ -33,7 +33,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T10:20:11+00:00",
-      "updated_at": "2026-12-03T13:47:54.084149+00:00",
+      "updated_at": "2026-12-03T16:53:07.024324+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -74,7 +74,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:36:27+00:00",
-      "updated_at": "2026-12-03T13:47:54.084193+00:00",
+      "updated_at": "2026-12-03T16:53:07.024397+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -133,7 +133,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T21:24:49+00:00",
-      "updated_at": "2026-12-03T13:47:54.084212+00:00",
+      "updated_at": "2026-12-03T16:53:07.024427+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -181,7 +181,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T04:50:35+00:00",
-      "updated_at": "2026-12-03T13:47:54.084225+00:00",
+      "updated_at": "2026-12-03T16:53:07.024449+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -227,7 +227,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T03:09:44+00:00",
-      "updated_at": "2026-12-03T13:47:54.084239+00:00",
+      "updated_at": "2026-12-03T16:53:07.024471+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -278,7 +278,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:47:29+00:00",
-      "updated_at": "2026-12-03T13:47:54.084251+00:00",
+      "updated_at": "2026-12-03T16:53:07.024492+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -330,7 +330,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:24:49+00:00",
-      "updated_at": "2026-12-03T13:47:54.084269+00:00",
+      "updated_at": "2026-12-03T16:53:07.024511+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -343,6 +343,108 @@
           "title": "More than 100 killed after boat carrying migrants capsizes off Mauritania",
           "url": "https://www.aljazeera.com/news/2026/12/1/more-than-100-killed-after-boat-carrying-migrants-capsizes-off-mauritania?traffic_source=rss",
           "published_at": "2026-12-01T13:41:44+00:00"
+        }
+      ]
+    },
+    {
+      "id": "43ea3c419330b582",
+      "signature": "43ea3c419330b582",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
+      "source_count": 1,
+      "regions": [
+        "アフリカ"
+      ],
+      "countries": [
+        "Senegal"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-03T16:46:35+00:00",
+      "updated_at": "2026-12-03T16:53:07.024530+00:00",
+      "sources": [
+        {
+          "source": "BBC Africa",
+          "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
+          "url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-03T16:46:35+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9e6781b5c5517293",
+      "signature": "9e6781b5c5517293",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "What we know about the Senegal migrant boat tragedy",
+      "source_count": 1,
+      "regions": [
+        "アフリカ"
+      ],
+      "countries": [
+        "Senegal"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-03T16:26:47+00:00",
+      "updated_at": "2026-12-03T16:53:07.024544+00:00",
+      "sources": [
+        {
+          "source": "BBC Africa",
+          "title": "What we know about the Senegal migrant boat tragedy",
+          "url": "https://www.bbc.co.uk/news/videos/c8752xd211k3o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-03T16:26:47+00:00"
+        }
+      ]
+    },
+    {
+      "id": "560da2460fbc8afd",
+      "signature": "560da2460fbc8afd",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
+      "source_count": 1,
+      "regions": [
+        "アフリカ"
+      ],
+      "countries": [
+        "Botswana"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-03T13:56:25+00:00",
+      "updated_at": "2026-12-03T16:53:07.024556+00:00",
+      "sources": [
+        {
+          "source": "BBC Africa",
+          "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
+          "url": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-03T13:56:25+00:00"
         }
       ]
     },
@@ -370,81 +472,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T12:15:00+00:00",
-      "updated_at": "2026-12-03T13:47:54.084282+00:00",
+      "updated_at": "2026-12-03T16:53:07.024568+00:00",
       "sources": [
         {
           "source": "The Post and Courier",
           "title": "Barbie for the win",
           "url": "https://www.postandcourier.com/moultrie-news/opinion/barbie-for-the-win/article_aebb5c98-a4e4-429a-98b8-42c69ca1908c.html",
           "published_at": "2026-12-03T12:15:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "560da2460fbc8afd",
-      "signature": "560da2460fbc8afd",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
-      "source_count": 1,
-      "regions": [
-        "アフリカ"
-      ],
-      "countries": [
-        "Botswana"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-03T11:58:17+00:00",
-      "updated_at": "2026-12-03T13:47:54.084290+00:00",
-      "sources": [
-        {
-          "source": "BBC Africa",
-          "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
-          "url": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-03T11:58:17+00:00"
-        }
-      ]
-    },
-    {
-      "id": "43ea3c419330b582",
-      "signature": "43ea3c419330b582",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
-      "source_count": 1,
-      "regions": [
-        "アフリカ"
-      ],
-      "countries": [
-        "Senegal"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-03T07:16:28+00:00",
-      "updated_at": "2026-12-03T13:47:54.084298+00:00",
-      "sources": [
-        {
-          "source": "BBC Africa",
-          "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
-          "url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-03T07:16:28+00:00"
         }
       ]
     },
@@ -472,7 +506,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:31:39+00:00",
-      "updated_at": "2026-12-03T13:47:54.084305+00:00",
+      "updated_at": "2026-12-03T16:53:07.024579+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -506,7 +540,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T20:42:41+00:00",
-      "updated_at": "2026-12-03T13:47:54.084312+00:00",
+      "updated_at": "2026-12-03T16:53:07.024590+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -540,7 +574,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T15:58:11+00:00",
-      "updated_at": "2026-12-03T13:47:54.084320+00:00",
+      "updated_at": "2026-12-03T16:53:07.024601+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -574,7 +608,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T15:18:20+00:00",
-      "updated_at": "2026-12-03T13:47:54.084327+00:00",
+      "updated_at": "2026-12-03T16:53:07.024612+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -608,7 +642,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T15:05:19+00:00",
-      "updated_at": "2026-12-03T13:47:54.084338+00:00",
+      "updated_at": "2026-12-03T16:53:07.024629+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -648,7 +682,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T14:11:00+00:00",
-      "updated_at": "2026-12-03T13:47:54.084345+00:00",
+      "updated_at": "2026-12-03T16:53:07.024641+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -682,7 +716,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T11:31:45+00:00",
-      "updated_at": "2026-12-03T13:47:54.084352+00:00",
+      "updated_at": "2026-12-03T16:53:07.024652+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -716,7 +750,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T01:04:56+00:00",
-      "updated_at": "2026-12-03T13:47:54.084359+00:00",
+      "updated_at": "2026-12-03T16:53:07.024663+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -750,7 +784,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T00:03:10+00:00",
-      "updated_at": "2026-12-03T13:47:54.084367+00:00",
+      "updated_at": "2026-12-03T16:53:07.024674+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -784,7 +818,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T12:40:28+00:00",
-      "updated_at": "2026-12-03T13:47:54.084375+00:00",
+      "updated_at": "2026-12-03T16:53:07.024685+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -818,7 +852,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T11:33:37+00:00",
-      "updated_at": "2026-12-03T13:47:54.084382+00:00",
+      "updated_at": "2026-12-03T16:53:07.024696+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -852,7 +886,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T22:03:24+00:00",
-      "updated_at": "2026-12-03T13:47:54.084390+00:00",
+      "updated_at": "2026-12-03T16:53:07.024707+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -886,7 +920,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T14:51:15+00:00",
-      "updated_at": "2026-12-03T13:47:54.084397+00:00",
+      "updated_at": "2026-12-03T16:53:07.024719+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -920,7 +954,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T11:35:34+00:00",
-      "updated_at": "2026-12-03T13:47:54.084404+00:00",
+      "updated_at": "2026-12-03T16:53:07.024730+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -954,7 +988,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-25T14:03:18+00:00",
-      "updated_at": "2026-12-03T13:47:54.084412+00:00",
+      "updated_at": "2026-12-03T16:53:07.024741+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -987,7 +1021,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-03T12:30:00+00:00",
-      "updated_at": "2026-12-03T13:47:54.084426+00:00",
+      "updated_at": "2026-12-03T16:53:07.024763+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1010,8 +1044,8 @@
       ]
     },
     {
-      "id": "f1a1cc841ae4105a",
-      "signature": "f1a1cc841ae4105a",
+      "id": "d218302a9fe6f8e8",
+      "signature": "d218302a9fe6f8e8",
       "labels": [
         "複数社一致"
       ],
@@ -1023,66 +1057,65 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "What happens to Warren Buffett’s vast wealth?",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-03T10:01:01+00:00",
-      "updated_at": "2026-12-03T13:47:54.084437+00:00",
-      "sources": [
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "What happens to Warren Buffett’s vast wealth?",
-          "url": "https://www.inquirer.com/business/warren-buffett-wealth-fortune-philanthropy-donate-foundation-20261203.html",
-          "published_at": "2026-12-03T10:01:01+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "What happens to Warren Buffett’s $160bn fortune after his death?",
-          "url": "https://www.aljazeera.com/news/2026/12/2/what-happens-to-warren-buffetts-160bn-fortune-after-his-death?traffic_source=rss",
-          "published_at": "2026-12-02T09:41:06+00:00"
-        }
-      ]
-    },
-    {
-      "id": "2f64763aa3125b4c",
-      "signature": "2f64763aa3125b4c",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Seeing the Benefits of an Eye Exam",
+      "title": "Judge will consider halting Washington’s voter-approved ban on transgender athletes in girls sports",
       "source_count": 2,
       "regions": [
         "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-03T08:30:00+00:00",
-      "updated_at": "2026-12-03T13:47:54.084446+00:00",
+      "latest_at": "2026-12-03T16:29:11+00:00",
+      "updated_at": "2026-12-03T16:53:07.024780+00:00",
       "sources": [
         {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Seeing the Benefits of an Eye Exam",
-          "url": "https://www.stltoday.com/online_features/health_and_wellness/article_5df9a608-c80f-5925-b230-7c7071bf94d7.html",
-          "published_at": "2026-12-03T08:30:00+00:00"
+          "source": "Anchorage Daily News",
+          "title": "Judge will consider halting Washington’s voter-approved ban on transgender athletes in girls sports",
+          "url": "https://www.adn.com/nation-world/2026/12/03/judge-will-consider-halting-washingtons-voter-approved-ban-on-transgender-athletes-in-girls-sports/",
+          "published_at": "2026-12-03T16:29:11+00:00"
         },
         {
-          "source": "The Buffalo News",
-          "title": "Seeing the Benefits of an Eye Exam",
-          "url": "https://buffalonews.com/online_features/health_and_wellness/article_09909243-0f50-55f8-bfd3-d1ab69a19101.html",
-          "published_at": "2026-12-03T08:30:00+00:00"
+          "source": "Bangor Daily News",
+          "title": "Judge will consider halting Washington’s voter-approved ban on transgender athletes in girls sports",
+          "url": "https://www.bangordailynews.com/2026/12/03/nation/judge-will-consider-halting-washingtons-voter-approved-ban-on-transgender-athletes-in-girls-sports/",
+          "published_at": "2026-12-03T15:04:45+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10eb9a60262d759d",
+      "signature": "10eb9a60262d759d",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Fort Hood gunman asks Supreme Court to delay his execution that Army says will happen Saturday",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-03T15:36:56+00:00",
+      "updated_at": "2026-12-03T16:53:07.024796+00:00",
+      "sources": [
+        {
+          "source": "Houston Chronicle",
+          "title": "Fort Hood gunman asks Supreme Court to delay his execution that Army says will happen Saturday",
+          "url": "https://www.chron.com/news/article/fort-hood-gunman-execution-22562633.php",
+          "published_at": "2026-12-03T15:36:56+00:00"
+        },
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Fort Hood gunman asks Supreme Court to delay his execution that Army says will happen Saturday",
+          "url": "https://www.inquirer.com/news/nation-world/fort-hood-gunman-execution-delay-supreme-court-20261203.html",
+          "published_at": "2026-12-03T12:20:34+00:00"
         }
       ]
     },
@@ -1100,21 +1133,21 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "At least 17 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
+      "title": "At least 38 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
       "source_count": 2,
       "regions": [
         "世界"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-03T02:48:06+00:00",
-      "updated_at": "2026-12-03T13:47:54.084457+00:00",
+      "latest_at": "2026-12-03T13:55:56+00:00",
+      "updated_at": "2026-12-03T16:53:07.024812+00:00",
       "sources": [
         {
           "source": "The Guardian World",
-          "title": "At least 17 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
+          "title": "At least 38 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
           "url": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary",
-          "published_at": "2026-12-03T02:48:06+00:00"
+          "published_at": "2026-12-03T13:55:56+00:00"
         },
         {
           "source": "Al Jazeera English",
@@ -1147,7 +1180,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-02T00:07:40+00:00",
-      "updated_at": "2026-12-03T13:47:54.084472+00:00",
+      "updated_at": "2026-12-03T16:53:07.024839+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1170,8 +1203,8 @@
       ]
     },
     {
-      "id": "2d8bb66c825bcb98",
-      "signature": "2d8bb66c825bcb98",
+      "id": "30c532dd3706a9b5",
+      "signature": "30c532dd3706a9b5",
       "labels": [
         "複数社一致"
       ],
@@ -1191,7 +1224,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-01T21:02:33+00:00",
-      "updated_at": "2026-12-03T13:47:54.084488+00:00",
+      "updated_at": "2026-12-03T16:53:07.024855+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1204,18 +1237,6 @@
           "title": "‘A heavy responsibility’: Chuck Schumer vows to fight ‘dark cloud of Trump’ after winning Senate majority leader — live",
           "url": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates",
           "published_at": "2026-12-01T19:26:58+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Chuck Schumer to return as Senate majority leader, now what?",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/chuck-schumer-to-return-as-senate-majority-leader-now-what?traffic_source=rss",
-          "published_at": "2026-12-01T16:52:29+00:00"
-        },
-        {
-          "source": "The Guardian World",
-          "title": "Democrats pick Chuck Schumer for Senate leader despite progressive challenge",
-          "url": "https://www.theguardian.com/us-news/2026/dec/01/democrats-senate-leader-chris-van-hollen-chuck-schumer",
-          "published_at": "2026-12-01T16:02:10+00:00"
         }
       ]
     },
@@ -1241,7 +1262,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-01T18:36:16+00:00",
-      "updated_at": "2026-12-03T13:47:54.084499+00:00",
+      "updated_at": "2026-12-03T16:53:07.024871+00:00",
       "sources": [
         {
           "source": "The Guardian World",
