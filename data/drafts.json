@@ -1,13 +1,72 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-03T00:36:02.221425+00:00",
+  "generated_at": "2026-12-03T01:46:03.522268+00:00",
   "api_usage": {
     "date": "2026-12-03",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 34,
+  "count": 35,
   "drafts": [
+    {
+      "id": "76230c36a56d6a6b",
+      "signature": "76230c36a56d6a6b",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Paraguay’s former first lady charged with money laundering",
+      "source_count": 2,
+      "regions": [
+        "世界",
+        "中南米"
+      ],
+      "countries": [
+        "Paraguay"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-03T00:36:27+00:00",
+      "updated_at": "2026-12-03T01:46:03.521757+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Paraguay’s former first lady charged with money laundering",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/paraguays-former-first-lady-charged-with-money-laundering?traffic_source=rss",
+          "published_at": "2026-12-03T00:36:27+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Ex-first lady of Paraguay charged over alleged money laundering scheme",
+          "url": "https://www.aljazeera.com/news/2026/12/2/ex-first-lady-of-paraguay-charged-over-alleged-money-laundering-scheme?traffic_source=rss",
+          "published_at": "2026-12-02T19:10:02+00:00"
+        },
+        {
+          "source": "BBC Latin America",
+          "title": "Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
+          "url": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-02T17:17:36+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Paraguay arrests former first lady in Ueno bank collapse inquiry",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/paraguay-arrests-former-first-lady-in-ueno-bank-collapse-inquiry?traffic_source=rss",
+          "published_at": "2026-12-02T04:28:06+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Paraguay’s former first lady arrested over Ueno Bank scandal",
+          "url": "https://www.aljazeera.com/news/2026/12/1/paraguays-former-first-lady-arrested-over-ueno-bank-scandal?traffic_source=rss",
+          "published_at": "2026-12-01T20:54:35+00:00"
+        }
+      ]
+    },
     {
       "id": "a8e96fe84e2b2264",
       "signature": "a8e96fe84e2b2264",
@@ -33,7 +92,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T21:24:49+00:00",
-      "updated_at": "2026-12-03T00:35:55.046158+00:00",
+      "updated_at": "2026-12-03T01:46:03.521796+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -46,70 +105,6 @@
           "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
           "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-11-30T19:37:09+00:00"
-        }
-      ]
-    },
-    {
-      "id": "e638d8a19b6074eb",
-      "signature": "e638d8a19b6074eb",
-      "labels": [
-        "複数社一致",
-        "食い違いあり"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "パラグアイの元大統領夫人レティシア・オカンポス氏がマネーロンダリングなどの疑いで訴追・逮捕",
-      "summary_ja": "パラグアイの元ファーストレディであるレティシア・オカンポス氏が、マネーロンダリングなどの疑いで訴追および逮捕された。報道によると、夫であり元大統領であるサンティアゴ・ペニャ氏と共に、ウエノ銀行の経営破綻やそれに伴う金融危機、不正な資金流用に関連しているとされる。オカンポス氏は共同正犯であることを否定している。本件では同氏のほかにも多くの人々が逮捕されている。",
-      "check": {
-        "agreed": [
-          "パラグアイの元ファーストレディであるレティシア・オカンポス氏がマネーロンダリングの疑いに関連していること",
-          "オカンポス氏が元大統領サンティアゴ・ペニャ氏の妻であること",
-          "ウエノ銀行の破綻やスキャンダル、不正な資金操作が背景にあること"
-        ],
-        "discrepancies": [
-          "一部の記事では12月1日や12月2日に逮捕されたと報じられている一方、別の記事では同容疑で訴追されたと報じられている",
-          "事件の具体的な容疑内容として、別荘への資金流用とする記述と、銀行破綻や不正蓄財に関する記述の間で焦点に差異がある"
-        ],
-        "unconfirmed": [
-          "司法判断や裁判の最終的な結果",
-          "逮捕された総人数や関係者の全容"
-        ]
-      },
-      "title": "Ex-first lady of Paraguay charged over alleged money laundering scheme",
-      "source_count": 2,
-      "regions": [
-        "世界",
-        "中南米"
-      ],
-      "countries": [
-        "Paraguay"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-02T19:10:02+00:00",
-      "updated_at": "2026-12-03T00:35:56.206782+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Ex-first lady of Paraguay charged over alleged money laundering scheme",
-          "url": "https://www.aljazeera.com/news/2026/12/2/ex-first-lady-of-paraguay-charged-over-alleged-money-laundering-scheme?traffic_source=rss",
-          "published_at": "2026-12-02T19:10:02+00:00"
-        },
-        {
-          "source": "BBC Latin America",
-          "title": "Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
-          "url": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-02T17:17:36+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Paraguay arrests former first lady in Ueno bank collapse inquiry",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/paraguay-arrests-former-first-lady-in-ueno-bank-collapse-inquiry?traffic_source=rss",
-          "published_at": "2026-12-02T04:28:06+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Paraguay’s former first lady arrested over Ueno Bank scandal",
-          "url": "https://www.aljazeera.com/news/2026/12/1/paraguays-former-first-lady-arrested-over-ueno-bank-scandal?traffic_source=rss",
-          "published_at": "2026-12-01T20:54:35+00:00"
         }
       ]
     },
@@ -145,7 +140,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T04:50:35+00:00",
-      "updated_at": "2026-12-03T00:35:57.415294+00:00",
+      "updated_at": "2026-12-03T01:46:03.521820+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -191,7 +186,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T03:09:44+00:00",
-      "updated_at": "2026-12-03T00:35:58.678376+00:00",
+      "updated_at": "2026-12-03T01:46:03.521840+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -242,7 +237,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:47:29+00:00",
-      "updated_at": "2026-12-03T00:35:59.387475+00:00",
+      "updated_at": "2026-12-03T01:46:03.521858+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -294,7 +289,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:24:49+00:00",
-      "updated_at": "2026-12-03T00:36:00.915404+00:00",
+      "updated_at": "2026-12-03T01:46:03.521874+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -307,6 +302,40 @@
           "title": "More than 100 killed after boat carrying migrants capsizes off Mauritania",
           "url": "https://www.aljazeera.com/news/2026/12/1/more-than-100-killed-after-boat-carrying-migrants-capsizes-off-mauritania?traffic_source=rss",
           "published_at": "2026-12-01T13:41:44+00:00"
+        }
+      ]
+    },
+    {
+      "id": "fa88f42fc6c1c12b",
+      "signature": "fa88f42fc6c1c12b",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Malawi fuel crisis: 'I have waited a week just to get back to work'",
+      "source_count": 1,
+      "regions": [
+        "アフリカ"
+      ],
+      "countries": [
+        "Malawi"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-03T00:31:39+00:00",
+      "updated_at": "2026-12-03T01:46:03.521887+00:00",
+      "sources": [
+        {
+          "source": "BBC Africa",
+          "title": "Malawi fuel crisis: 'I have waited a week just to get back to work'",
+          "url": "https://www.bbc.co.uk/news/articles/cqdr1nnjmde7o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-03T00:31:39+00:00"
         }
       ]
     },
@@ -334,7 +363,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T22:57:54+00:00",
-      "updated_at": "2026-12-03T00:36:02.221012+00:00",
+      "updated_at": "2026-12-03T01:46:03.521902+00:00",
       "sources": [
         {
           "source": "VTDigger",
@@ -368,7 +397,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T20:42:41+00:00",
-      "updated_at": "2026-12-03T00:36:02.221047+00:00",
+      "updated_at": "2026-12-03T01:46:03.521913+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -402,7 +431,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T15:58:11+00:00",
-      "updated_at": "2026-12-03T00:36:02.221060+00:00",
+      "updated_at": "2026-12-03T01:46:03.521924+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -436,7 +465,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T15:18:20+00:00",
-      "updated_at": "2026-12-03T00:36:02.221071+00:00",
+      "updated_at": "2026-12-03T01:46:03.521934+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -470,7 +499,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T15:05:19+00:00",
-      "updated_at": "2026-12-03T00:36:02.221089+00:00",
+      "updated_at": "2026-12-03T01:46:03.521948+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -510,7 +539,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T14:11:00+00:00",
-      "updated_at": "2026-12-03T00:36:02.221100+00:00",
+      "updated_at": "2026-12-03T01:46:03.521958+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -544,7 +573,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T11:31:45+00:00",
-      "updated_at": "2026-12-03T00:36:02.221110+00:00",
+      "updated_at": "2026-12-03T01:46:03.521969+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -578,7 +607,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T01:04:56+00:00",
-      "updated_at": "2026-12-03T00:36:02.221120+00:00",
+      "updated_at": "2026-12-03T01:46:03.521979+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -612,7 +641,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T00:03:10+00:00",
-      "updated_at": "2026-12-03T00:36:02.221130+00:00",
+      "updated_at": "2026-12-03T01:46:03.521988+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -646,7 +675,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T12:40:28+00:00",
-      "updated_at": "2026-12-03T00:36:02.221140+00:00",
+      "updated_at": "2026-12-03T01:46:03.521998+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -680,7 +709,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T11:33:37+00:00",
-      "updated_at": "2026-12-03T00:36:02.221149+00:00",
+      "updated_at": "2026-12-03T01:46:03.522008+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -714,7 +743,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T22:03:24+00:00",
-      "updated_at": "2026-12-03T00:36:02.221159+00:00",
+      "updated_at": "2026-12-03T01:46:03.522017+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -748,7 +777,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T14:51:15+00:00",
-      "updated_at": "2026-12-03T00:36:02.221169+00:00",
+      "updated_at": "2026-12-03T01:46:03.522026+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -782,7 +811,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T11:35:34+00:00",
-      "updated_at": "2026-12-03T00:36:02.221180+00:00",
+      "updated_at": "2026-12-03T01:46:03.522036+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -816,57 +845,13 @@
       ],
       "priority": true,
       "latest_at": "2026-11-25T14:03:18+00:00",
-      "updated_at": "2026-12-03T00:36:02.221189+00:00",
+      "updated_at": "2026-12-03T01:46:03.522045+00:00",
       "sources": [
         {
           "source": "The Guardian World",
           "title": "Swiss tourist killed and British and Americans injured by elephants in Cameroon",
           "url": "https://www.theguardian.com/environment/2026/nov/25/swiss-tourist-killed-british-americans-injured-elephants-cameroon",
           "published_at": "2026-11-25T14:03:18+00:00"
-        }
-      ]
-    },
-    {
-      "id": "6eb15e51a5cafd93",
-      "signature": "6eb15e51a5cafd93",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "‘Crazy’ November record heat was so far above normal, it hit levels not expected until the 2030s",
-      "source_count": 3,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-02T22:27:37+00:00",
-      "updated_at": "2026-12-03T00:36:02.221210+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "‘Crazy’ November record heat was so far above normal, it hit levels not expected until the 2030s",
-          "url": "https://www.adn.com/nation-world/2026/12/02/crazy-november-record-heat-was-so-far-above-normal-it-hit-levels-not-expected-until-the-2030s/",
-          "published_at": "2026-12-02T22:27:37+00:00"
-        },
-        {
-          "source": "Tampa Bay Times",
-          "title": "‘Crazy’ November record heat hit levels not expected until the 2030s",
-          "url": "https://www.tampabay.com/news/environment/2026/12/02/record-heat-november-climate-change-el-nino/",
-          "published_at": "2026-12-02T21:51:54+00:00"
-        },
-        {
-          "source": "Bangor Daily News",
-          "title": "‘Crazy’ November record heat was so far above normal, it hit levels not expected until the 2030s",
-          "url": "https://www.bangordailynews.com/2026/12/02/nation/crazy-november-record-heat-was-so-far-above-normal-it-hit-levels-not-expected-until-the-2030s/",
-          "published_at": "2026-12-02T20:02:14+00:00"
         }
       ]
     },
@@ -893,7 +878,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-02T05:04:02+00:00",
-      "updated_at": "2026-12-03T00:36:02.221232+00:00",
+      "updated_at": "2026-12-03T01:46:03.522065+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -937,7 +922,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-02T23:34:00+00:00",
-      "updated_at": "2026-12-03T00:36:02.221248+00:00",
+      "updated_at": "2026-12-03T01:46:03.522081+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -975,7 +960,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-02T23:30:00+00:00",
-      "updated_at": "2026-12-03T00:36:02.221263+00:00",
+      "updated_at": "2026-12-03T01:46:03.522096+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1013,7 +998,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-02T23:22:00+00:00",
-      "updated_at": "2026-12-03T00:36:02.221277+00:00",
+      "updated_at": "2026-12-03T01:46:03.522110+00:00",
       "sources": [
         {
           "source": "Cleveland.com",
@@ -1051,7 +1036,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-02T23:13:00+00:00",
-      "updated_at": "2026-12-03T00:36:02.221292+00:00",
+      "updated_at": "2026-12-03T01:46:03.522128+00:00",
       "sources": [
         {
           "source": "Cleveland.com",
@@ -1089,7 +1074,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-02T22:30:00+00:00",
-      "updated_at": "2026-12-03T00:36:02.221306+00:00",
+      "updated_at": "2026-12-03T01:46:03.522142+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1102,6 +1087,44 @@
           "title": "$10 million for this? Deion Sanders, Bill Belichick top college football’s most overpaid coaches",
           "url": "https://buffalonews.com/sports/college/football/article_d4aef5ef-5764-58fa-9b8c-48d5d175d7bd.html",
           "published_at": "2026-12-02T22:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "6a59c25006bac8fe",
+      "signature": "6a59c25006bac8fe",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "‘Crazy’ November record heat was so far above normal, it hit levels not expected until the 2030s",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-02T22:27:37+00:00",
+      "updated_at": "2026-12-03T01:46:03.522155+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "‘Crazy’ November record heat was so far above normal, it hit levels not expected until the 2030s",
+          "url": "https://www.adn.com/nation-world/2026/12/02/crazy-november-record-heat-was-so-far-above-normal-it-hit-levels-not-expected-until-the-2030s/",
+          "published_at": "2026-12-02T22:27:37+00:00"
+        },
+        {
+          "source": "Tampa Bay Times",
+          "title": "‘Crazy’ November record heat hit levels not expected until the 2030s",
+          "url": "https://www.tampabay.com/news/environment/2026/12/02/record-heat-november-climate-change-el-nino/",
+          "published_at": "2026-12-02T21:51:54+00:00"
         }
       ]
     },
@@ -1128,7 +1151,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-02T20:30:00+00:00",
-      "updated_at": "2026-12-03T00:36:02.221321+00:00",
+      "updated_at": "2026-12-03T01:46:03.522170+00:00",
       "sources": [
         {
           "source": "Honolulu Star-Advertiser",
@@ -1167,7 +1190,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-02T00:07:40+00:00",
-      "updated_at": "2026-12-03T00:36:02.221340+00:00",
+      "updated_at": "2026-12-03T01:46:03.522188+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1211,7 +1234,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-01T21:02:33+00:00",
-      "updated_at": "2026-12-03T00:36:02.221368+00:00",
+      "updated_at": "2026-12-03T01:46:03.522214+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1268,7 +1291,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-01T19:05:05+00:00",
-      "updated_at": "2026-12-03T00:36:02.221387+00:00",
+      "updated_at": "2026-12-03T01:46:03.522234+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1312,7 +1335,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-01T18:36:16+00:00",
-      "updated_at": "2026-12-03T00:36:02.221402+00:00",
+      "updated_at": "2026-12-03T01:46:03.522248+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1351,7 +1374,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-01T15:33:47+00:00",
-      "updated_at": "2026-12-03T00:36:02.221421+00:00",
+      "updated_at": "2026-12-03T01:46:03.522265+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
