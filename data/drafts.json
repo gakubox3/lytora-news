@@ -1,6 +1,6 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-03T08:01:57.865712+00:00",
+  "generated_at": "2026-12-03T11:14:34.701918+00:00",
   "api_usage": {
     "date": "2026-12-03",
     "calls": 24,
@@ -8,6 +8,47 @@
   },
   "count": 31,
   "drafts": [
+    {
+      "id": "8f76d88bf21884a9",
+      "signature": "8f76d88bf21884a9",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Nepal declares dead thousands of people missing after August floods",
+      "source_count": 2,
+      "regions": [
+        "アジア",
+        "世界"
+      ],
+      "countries": [
+        "Nepal"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-03T10:20:11+00:00",
+      "updated_at": "2026-12-03T11:14:34.701532+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Nepal declares dead thousands of people missing after August floods",
+          "url": "https://www.aljazeera.com/news/2026/12/3/nepal-declares-dead-thousands-of-people-missing-after-august-floods?traffic_source=rss",
+          "published_at": "2026-12-03T10:20:11+00:00"
+        },
+        {
+          "source": "BBC Asia",
+          "title": "Nepal confirms thousands more deaths from August floods",
+          "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-03T09:28:18+00:00"
+        }
+      ]
+    },
     {
       "id": "76230c36a56d6a6b",
       "signature": "76230c36a56d6a6b",
@@ -33,7 +74,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:36:27+00:00",
-      "updated_at": "2026-12-03T08:01:57.865206+00:00",
+      "updated_at": "2026-12-03T11:14:34.701581+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -92,7 +133,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T21:24:49+00:00",
-      "updated_at": "2026-12-03T08:01:57.865241+00:00",
+      "updated_at": "2026-12-03T11:14:34.701601+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -140,7 +181,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T04:50:35+00:00",
-      "updated_at": "2026-12-03T08:01:57.865265+00:00",
+      "updated_at": "2026-12-03T11:14:34.701617+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -186,7 +227,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T03:09:44+00:00",
-      "updated_at": "2026-12-03T08:01:57.865288+00:00",
+      "updated_at": "2026-12-03T11:14:34.701632+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -237,7 +278,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:47:29+00:00",
-      "updated_at": "2026-12-03T08:01:57.865309+00:00",
+      "updated_at": "2026-12-03T11:14:34.701646+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -289,7 +330,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:24:49+00:00",
-      "updated_at": "2026-12-03T08:01:57.865329+00:00",
+      "updated_at": "2026-12-03T11:14:34.701659+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -302,6 +343,40 @@
           "title": "More than 100 killed after boat carrying migrants capsizes off Mauritania",
           "url": "https://www.aljazeera.com/news/2026/12/1/more-than-100-killed-after-boat-carrying-migrants-capsizes-off-mauritania?traffic_source=rss",
           "published_at": "2026-12-01T13:41:44+00:00"
+        }
+      ]
+    },
+    {
+      "id": "560da2460fbc8afd",
+      "signature": "560da2460fbc8afd",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
+      "source_count": 1,
+      "regions": [
+        "アフリカ"
+      ],
+      "countries": [
+        "Botswana"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-03T09:25:15+00:00",
+      "updated_at": "2026-12-03T11:14:34.701672+00:00",
+      "sources": [
+        {
+          "source": "BBC Africa",
+          "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
+          "url": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-03T09:25:15+00:00"
         }
       ]
     },
@@ -329,47 +404,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T07:16:28+00:00",
-      "updated_at": "2026-12-03T08:01:57.865344+00:00",
+      "updated_at": "2026-12-03T11:14:34.701681+00:00",
       "sources": [
         {
           "source": "BBC Africa",
           "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
           "url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-03T07:16:28+00:00"
-        }
-      ]
-    },
-    {
-      "id": "f8cccb7667ee91b3",
-      "signature": "f8cccb7667ee91b3",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Nepal confirms thousands more deaths from August floods",
-      "source_count": 1,
-      "regions": [
-        "アジア"
-      ],
-      "countries": [
-        "Nepal"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-03T06:21:46+00:00",
-      "updated_at": "2026-12-03T08:01:57.865360+00:00",
-      "sources": [
-        {
-          "source": "BBC Asia",
-          "title": "Nepal confirms thousands more deaths from August floods",
-          "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-03T06:21:46+00:00"
         }
       ]
     },
@@ -397,7 +438,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:31:39+00:00",
-      "updated_at": "2026-12-03T08:01:57.865373+00:00",
+      "updated_at": "2026-12-03T11:14:34.701689+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -431,7 +472,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T20:42:41+00:00",
-      "updated_at": "2026-12-03T08:01:57.865386+00:00",
+      "updated_at": "2026-12-03T11:14:34.701697+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -465,7 +506,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T15:58:11+00:00",
-      "updated_at": "2026-12-03T08:01:57.865398+00:00",
+      "updated_at": "2026-12-03T11:14:34.701705+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -499,7 +540,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T15:18:20+00:00",
-      "updated_at": "2026-12-03T08:01:57.865410+00:00",
+      "updated_at": "2026-12-03T11:14:34.701713+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -533,7 +574,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T15:05:19+00:00",
-      "updated_at": "2026-12-03T08:01:57.865427+00:00",
+      "updated_at": "2026-12-03T11:14:34.701725+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -573,7 +614,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T14:11:00+00:00",
-      "updated_at": "2026-12-03T08:01:57.865439+00:00",
+      "updated_at": "2026-12-03T11:14:34.701733+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -607,7 +648,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T11:31:45+00:00",
-      "updated_at": "2026-12-03T08:01:57.865451+00:00",
+      "updated_at": "2026-12-03T11:14:34.701741+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -641,7 +682,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T01:04:56+00:00",
-      "updated_at": "2026-12-03T08:01:57.865462+00:00",
+      "updated_at": "2026-12-03T11:14:34.701749+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -675,7 +716,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T00:03:10+00:00",
-      "updated_at": "2026-12-03T08:01:57.865474+00:00",
+      "updated_at": "2026-12-03T11:14:34.701757+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -709,7 +750,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T12:40:28+00:00",
-      "updated_at": "2026-12-03T08:01:57.865485+00:00",
+      "updated_at": "2026-12-03T11:14:34.701765+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -743,7 +784,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T11:33:37+00:00",
-      "updated_at": "2026-12-03T08:01:57.865496+00:00",
+      "updated_at": "2026-12-03T11:14:34.701773+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -777,7 +818,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T22:03:24+00:00",
-      "updated_at": "2026-12-03T08:01:57.865508+00:00",
+      "updated_at": "2026-12-03T11:14:34.701780+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -811,7 +852,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T14:51:15+00:00",
-      "updated_at": "2026-12-03T08:01:57.865519+00:00",
+      "updated_at": "2026-12-03T11:14:34.701788+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -845,7 +886,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T11:35:34+00:00",
-      "updated_at": "2026-12-03T08:01:57.865531+00:00",
+      "updated_at": "2026-12-03T11:14:34.701796+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -879,13 +920,146 @@
       ],
       "priority": true,
       "latest_at": "2026-11-25T14:03:18+00:00",
-      "updated_at": "2026-12-03T08:01:57.865542+00:00",
+      "updated_at": "2026-12-03T11:14:34.701804+00:00",
       "sources": [
         {
           "source": "The Guardian World",
           "title": "Swiss tourist killed and British and Americans injured by elephants in Cameroon",
           "url": "https://www.theguardian.com/environment/2026/nov/25/swiss-tourist-killed-british-americans-injured-elephants-cameroon",
           "published_at": "2026-11-25T14:03:18+00:00"
+        }
+      ]
+    },
+    {
+      "id": "f60a7d2b47ad56e4",
+      "signature": "f60a7d2b47ad56e4",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Scoreboard – December 3, 2026",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-03T10:05:41+00:00",
+      "updated_at": "2026-12-03T11:14:34.701826+00:00",
+      "sources": [
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Scoreboard – December 3, 2026",
+          "url": "https://www.staradvertiser.com/2026/12/03/sports/scoreboard-december-3-2026/",
+          "published_at": "2026-12-03T10:05:41+00:00"
+        },
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Television and radio – December 3, 2026",
+          "url": "https://www.staradvertiser.com/2026/12/03/sports/television-and-radio-december-3-2026/",
+          "published_at": "2026-12-03T10:05:31+00:00"
+        },
+        {
+          "source": "The Post and Courier",
+          "title": "Dear Abby for December 3, 2026",
+          "url": "https://www.postandcourier.com/features/dear-abby-for-december-3-2026/article_9f6c4950-e8bd-43c1-b9c0-db98dac0fb7d.html",
+          "published_at": "2026-12-03T05:00:00+00:00"
+        },
+        {
+          "source": "The Post and Courier",
+          "title": "Deaths and Funerals for Thursday, December 3, 2026",
+          "url": "https://www.postandcourier.com/news/obituaries/deaths-and-funerals-for-thursday-december-3-2026/article_cdbd9702-3d8f-401f-a6d1-b1db7342597a.html",
+          "published_at": "2026-12-03T05:00:00+00:00"
+        },
+        {
+          "source": "The Post and Courier",
+          "title": "Deaths Summary for Thursday, December 3, 2026",
+          "url": "https://www.postandcourier.com/news/obituaries/deaths-summary-for-thursday-december-3-2026/article_c7d33444-5ae9-4899-8f84-70bdc55da19d.html",
+          "published_at": "2026-12-03T05:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "f1a1cc841ae4105a",
+      "signature": "f1a1cc841ae4105a",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "What happens to Warren Buffett’s vast wealth?",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-03T10:01:01+00:00",
+      "updated_at": "2026-12-03T11:14:34.701840+00:00",
+      "sources": [
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "What happens to Warren Buffett’s vast wealth?",
+          "url": "https://www.inquirer.com/business/warren-buffett-wealth-fortune-philanthropy-donate-foundation-20261203.html",
+          "published_at": "2026-12-03T10:01:01+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "What happens to Warren Buffett’s $160bn fortune after his death?",
+          "url": "https://www.aljazeera.com/news/2026/12/2/what-happens-to-warren-buffetts-160bn-fortune-after-his-death?traffic_source=rss",
+          "published_at": "2026-12-02T09:41:06+00:00"
+        }
+      ]
+    },
+    {
+      "id": "2f64763aa3125b4c",
+      "signature": "2f64763aa3125b4c",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Seeing the Benefits of an Eye Exam",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-03T08:30:00+00:00",
+      "updated_at": "2026-12-03T11:14:34.701852+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Seeing the Benefits of an Eye Exam",
+          "url": "https://www.stltoday.com/online_features/health_and_wellness/article_5df9a608-c80f-5925-b230-7c7071bf94d7.html",
+          "published_at": "2026-12-03T08:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Seeing the Benefits of an Eye Exam",
+          "url": "https://buffalonews.com/online_features/health_and_wellness/article_09909243-0f50-55f8-bfd3-d1ab69a19101.html",
+          "published_at": "2026-12-03T08:30:00+00:00"
         }
       ]
     },
@@ -911,7 +1085,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-03T02:48:06+00:00",
-      "updated_at": "2026-12-03T08:01:57.865558+00:00",
+      "updated_at": "2026-12-03T11:14:34.701863+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -924,159 +1098,6 @@
           "title": "17 killed in Indonesia’s Papua region in independence anniversary unrest",
           "url": "https://www.aljazeera.com/news/2026/12/2/17-killed-in-indonesias-papua-region-in-independence-anniversary-unrest?traffic_source=rss",
           "published_at": "2026-12-02T16:08:12+00:00"
-        }
-      ]
-    },
-    {
-      "id": "298ec5137c0e4bcc",
-      "signature": "298ec5137c0e4bcc",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "US Supreme Court weighs challenge to bans on AR-15-style rifles",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-03T02:18:48+00:00",
-      "updated_at": "2026-12-03T08:01:57.865575+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "US Supreme Court weighs challenge to bans on AR-15-style rifles",
-          "url": "https://www.aljazeera.com/news/2026/12/3/us-supreme-court-weighs-challenge-to-bans-on-ar-15-style-rifles?traffic_source=rss",
-          "published_at": "2026-12-03T02:18:48+00:00"
-        },
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "U.S. Supreme Court conservatives skeptical of bans on assault rifles",
-          "url": "https://www.staradvertiser.com/2026/12/02/breaking-news/u-s-supreme-court-conservatives-skeptical-of-bans-on-assault-rifles/",
-          "published_at": "2026-12-03T00:54:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "90df0abf0bac2762",
-      "signature": "90df0abf0bac2762",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "CFP rankings winners, losers: Iowa in, Alabama out of College Football Playoff",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-02T23:30:00+00:00",
-      "updated_at": "2026-12-03T08:01:57.865596+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "CFP rankings winners, losers: Iowa in, Alabama out of College Football Playoff",
-          "url": "https://www.stltoday.com/sports/college/football/article_4b0bfc9a-afd6-59d1-925e-21f1b10d1ee4.html",
-          "published_at": "2026-12-02T23:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "CFP rankings winners, losers: Iowa in, Alabama out of College Football Playoff",
-          "url": "https://buffalonews.com/sports/college/football/article_267866f5-06b0-5b1c-9954-d2ef3dd9f646.html",
-          "published_at": "2026-12-02T23:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "a8ac2719a608c5c4",
-      "signature": "a8ac2719a608c5c4",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "The whole family can match in these Grinch pajamas this Christmas — and they’re up to 50% off",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-02T23:22:00+00:00",
-      "updated_at": "2026-12-03T08:01:57.865613+00:00",
-      "sources": [
-        {
-          "source": "Cleveland.com",
-          "title": "The whole family can match in these Grinch pajamas this Christmas — and they’re up to 50% off",
-          "url": "https://www.cleveland.com/shopping/2026/12/the-whole-family-can-match-in-these-grinch-pajamas-this-christmas-and-theyre-up-to-50-off.html",
-          "published_at": "2026-12-02T23:22:00+00:00"
-        },
-        {
-          "source": "Syracuse.com",
-          "title": "The whole family can match in these Grinch pajamas this Christmas — and they’re up to 50% off",
-          "url": "https://www.syracuse.com/shopping/2026/12/the-whole-family-can-match-in-these-grinch-pajamas-this-christmas-and-theyre-up-to-50-off.html",
-          "published_at": "2026-12-02T23:22:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "39233fb8436e655a",
-      "signature": "39233fb8436e655a",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Where to watch some of Michael Caine’s best movies online for free",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-02T23:13:00+00:00",
-      "updated_at": "2026-12-03T08:01:57.865629+00:00",
-      "sources": [
-        {
-          "source": "Cleveland.com",
-          "title": "Where to watch some of Michael Caine’s best movies online for free",
-          "url": "https://www.cleveland.com/tv/2026/12/where-to-watch-some-of-michael-caines-best-movies-online-for-free.html",
-          "published_at": "2026-12-02T23:13:00+00:00"
-        },
-        {
-          "source": "The Oregonian",
-          "title": "Where to watch some of Michael Caine’s best movies online for free",
-          "url": "https://www.oregonlive.com/tv/2026/12/where-to-watch-some-of-michael-caines-best-movies-online-for-free.html",
-          "published_at": "2026-12-02T23:13:00+00:00"
         }
       ]
     },
@@ -1103,7 +1124,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-02T00:07:40+00:00",
-      "updated_at": "2026-12-03T08:01:57.865662+00:00",
+      "updated_at": "2026-12-03T11:14:34.701882+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1147,7 +1168,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-01T21:02:33+00:00",
-      "updated_at": "2026-12-03T08:01:57.865692+00:00",
+      "updated_at": "2026-12-03T11:14:34.701904+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1203,7 +1224,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-01T18:36:16+00:00",
-      "updated_at": "2026-12-03T08:01:57.865709+00:00",
+      "updated_at": "2026-12-03T11:14:34.701916+00:00",
       "sources": [
         {
           "source": "The Guardian World",
