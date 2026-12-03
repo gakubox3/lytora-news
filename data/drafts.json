@@ -1,6 +1,6 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-03T19:35:37.616521+00:00",
+  "generated_at": "2026-12-03T22:30:07.115638+00:00",
   "api_usage": {
     "date": "2026-12-03",
     "calls": 24,
@@ -33,7 +33,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T10:20:11+00:00",
-      "updated_at": "2026-12-03T19:35:37.615986+00:00",
+      "updated_at": "2026-12-03T22:30:07.115157+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -74,7 +74,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:36:27+00:00",
-      "updated_at": "2026-12-03T19:35:37.616035+00:00",
+      "updated_at": "2026-12-03T22:30:07.115224+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -133,7 +133,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T21:24:49+00:00",
-      "updated_at": "2026-12-03T19:35:37.616061+00:00",
+      "updated_at": "2026-12-03T22:30:07.115249+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -181,7 +181,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T04:50:35+00:00",
-      "updated_at": "2026-12-03T19:35:37.616081+00:00",
+      "updated_at": "2026-12-03T22:30:07.115265+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -194,52 +194,6 @@
           "title": "Papua New Guinea rejects Bougainville’s bid for independence in ‘defining moment’ for Pacific nation",
           "url": "https://www.theguardian.com/world/2026/dec/02/png-rejects-bougainville-independence-bid-referendum-vote",
           "published_at": "2026-12-02T04:11:43+00:00"
-        }
-      ]
-    },
-    {
-      "id": "519920558457064a",
-      "signature": "519920558457064a",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "トランプ米大統領が自身の顔が織り込まれたアゼルバイジャンからの絨毯を絶賛",
-      "summary_ja": "アゼルバイジャンから自身の顔が描かれた絨毯が贈呈された。ドナルド・トランプ米大統領はこの絨毯を「見事な傑作」と称賛した。アゼルバイジャンのイルハム・アリエフ大統領がこの贈り物をしたと報じられている。",
-      "check": {
-        "agreed": [
-          "トランプ氏の顔が織り込まれた絨毯が贈られたこと",
-          "トランプ氏がその絨毯を「magnificent masterpiece（見事な傑作）」と称賛したこと"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "この絨毯が贈られた正確な日時や背景"
-        ]
-      },
-      "title": "Trump praises Azerbaijani rug featuring his face",
-      "source_count": 2,
-      "regions": [
-        "ヨーロッパ",
-        "世界"
-      ],
-      "countries": [
-        "Azerbaijan"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-02T03:09:44+00:00",
-      "updated_at": "2026-12-03T19:35:37.616102+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Trump praises Azerbaijani rug featuring his face",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/2-12-clip-trump-praises-portrait-rug-from-azerbaijan?traffic_source=rss",
-          "published_at": "2026-12-02T03:09:44+00:00"
-        },
-        {
-          "source": "BBC Europe",
-          "title": "Trump given ‘magnificent’ rug with his face on it",
-          "url": "https://www.bbc.co.uk/news/videos/cm62pvkkrl56o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-01T19:43:01+00:00"
         }
       ]
     },
@@ -278,7 +232,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:47:29+00:00",
-      "updated_at": "2026-12-03T19:35:37.616121+00:00",
+      "updated_at": "2026-12-03T22:30:07.115285+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -330,7 +284,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:24:49+00:00",
-      "updated_at": "2026-12-03T19:35:37.616156+00:00",
+      "updated_at": "2026-12-03T22:30:07.115302+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -370,7 +324,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T19:10:57+00:00",
-      "updated_at": "2026-12-03T19:35:37.616174+00:00",
+      "updated_at": "2026-12-03T22:30:07.115315+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -404,7 +358,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T18:16:17+00:00",
-      "updated_at": "2026-12-03T19:35:37.616187+00:00",
+      "updated_at": "2026-12-03T22:30:07.115329+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -438,7 +392,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:46:35+00:00",
-      "updated_at": "2026-12-03T19:35:37.616199+00:00",
+      "updated_at": "2026-12-03T22:30:07.115340+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -472,7 +426,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:26:47+00:00",
-      "updated_at": "2026-12-03T19:35:37.616211+00:00",
+      "updated_at": "2026-12-03T22:30:07.115350+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -506,7 +460,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T13:56:25+00:00",
-      "updated_at": "2026-12-03T19:35:37.616222+00:00",
+      "updated_at": "2026-12-03T22:30:07.115359+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -540,7 +494,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:31:39+00:00",
-      "updated_at": "2026-12-03T19:35:37.616233+00:00",
+      "updated_at": "2026-12-03T22:30:07.115368+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -574,7 +528,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T20:42:41+00:00",
-      "updated_at": "2026-12-03T19:35:37.616244+00:00",
+      "updated_at": "2026-12-03T22:30:07.115378+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -608,7 +562,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T15:58:11+00:00",
-      "updated_at": "2026-12-03T19:35:37.616255+00:00",
+      "updated_at": "2026-12-03T22:30:07.115387+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -642,7 +596,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T15:18:20+00:00",
-      "updated_at": "2026-12-03T19:35:37.616265+00:00",
+      "updated_at": "2026-12-03T22:30:07.115396+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -676,7 +630,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T15:05:19+00:00",
-      "updated_at": "2026-12-03T19:35:37.616281+00:00",
+      "updated_at": "2026-12-03T22:30:07.115410+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -716,7 +670,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T14:11:00+00:00",
-      "updated_at": "2026-12-03T19:35:37.616293+00:00",
+      "updated_at": "2026-12-03T22:30:07.115419+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -750,13 +704,47 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T11:31:45+00:00",
-      "updated_at": "2026-12-03T19:35:37.616304+00:00",
+      "updated_at": "2026-12-03T22:30:07.115429+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Pressure on Hezbollah as Lebanon gov’t refers explosives case to court",
           "url": "https://www.aljazeera.com/features/2026/12/2/pressure-on-hezbollah-as-beirut-refers-explosives-case-to-judicial-council?traffic_source=rss",
           "published_at": "2026-12-02T11:31:45+00:00"
+        }
+      ]
+    },
+    {
+      "id": "f21b995adf5cf4a8",
+      "signature": "f21b995adf5cf4a8",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Trump praises Azerbaijani rug featuring his face",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Azerbaijan"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-02T03:09:44+00:00",
+      "updated_at": "2026-12-03T22:30:07.115439+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Trump praises Azerbaijani rug featuring his face",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/2-12-clip-trump-praises-portrait-rug-from-azerbaijan?traffic_source=rss",
+          "published_at": "2026-12-02T03:09:44+00:00"
         }
       ]
     },
@@ -784,7 +772,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T01:04:56+00:00",
-      "updated_at": "2026-12-03T19:35:37.616316+00:00",
+      "updated_at": "2026-12-03T22:30:07.115449+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -818,7 +806,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T00:03:10+00:00",
-      "updated_at": "2026-12-03T19:35:37.616327+00:00",
+      "updated_at": "2026-12-03T22:30:07.115458+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -852,7 +840,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T12:40:28+00:00",
-      "updated_at": "2026-12-03T19:35:37.616338+00:00",
+      "updated_at": "2026-12-03T22:30:07.115467+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -886,7 +874,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T11:33:37+00:00",
-      "updated_at": "2026-12-03T19:35:37.616349+00:00",
+      "updated_at": "2026-12-03T22:30:07.115477+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -920,7 +908,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T22:03:24+00:00",
-      "updated_at": "2026-12-03T19:35:37.616359+00:00",
+      "updated_at": "2026-12-03T22:30:07.115487+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -954,7 +942,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T14:51:15+00:00",
-      "updated_at": "2026-12-03T19:35:37.616371+00:00",
+      "updated_at": "2026-12-03T22:30:07.115496+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -988,7 +976,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T11:35:34+00:00",
-      "updated_at": "2026-12-03T19:35:37.616382+00:00",
+      "updated_at": "2026-12-03T22:30:07.115505+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1022,13 +1010,115 @@
       ],
       "priority": true,
       "latest_at": "2026-11-25T14:03:18+00:00",
-      "updated_at": "2026-12-03T19:35:37.616393+00:00",
+      "updated_at": "2026-12-03T22:30:07.115514+00:00",
       "sources": [
         {
           "source": "The Guardian World",
           "title": "Swiss tourist killed and British and Americans injured by elephants in Cameroon",
           "url": "https://www.theguardian.com/environment/2026/nov/25/swiss-tourist-killed-british-americans-injured-elephants-cameroon",
           "published_at": "2026-11-25T14:03:18+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9c2cd91c6010da45",
+      "signature": "9c2cd91c6010da45",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Takeaways from a combative Senate hearing for Nvidia CEO Jensen Huang",
+      "source_count": 3,
+      "regions": [
+        "アジア",
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-03T21:36:16+00:00",
+      "updated_at": "2026-12-03T22:30:07.115543+00:00",
+      "sources": [
+        {
+          "source": "Bangor Daily News",
+          "title": "Takeaways from a combative Senate hearing for Nvidia CEO Jensen Huang",
+          "url": "https://www.bangordailynews.com/2026/12/03/nation/senate-hearing-nvidia-ceo-jensen-huang/",
+          "published_at": "2026-12-03T21:36:16+00:00"
+        },
+        {
+          "source": "BBC Asia",
+          "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+          "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-03T21:35:35+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Nvidia CEO Jensen Huang testifies before US Senate: Key takeaways",
+          "url": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways?traffic_source=rss",
+          "published_at": "2026-12-03T20:45:35+00:00"
+        },
+        {
+          "source": "BBC Asia",
+          "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
+          "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-03T17:17:29+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Live: Nvidia CEO Jensen Huang to face US Senate hearing over China ties",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/live-nvidia-ceo-jensen-huang-faces-us-senate-hearing-over-china-ties?traffic_source=rss",
+          "published_at": "2026-12-03T12:00:00+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Nvidia’s Jensen Huang to face the US Senate: What to know, what’s at stake",
+          "url": "https://www.aljazeera.com/news/2026/12/3/nvidias-jensen-huang-to-face-the-us-senate-what-to-know-whats-at-stake?traffic_source=rss",
+          "published_at": "2026-12-03T08:49:53+00:00"
+        }
+      ]
+    },
+    {
+      "id": "28653ec5827e2d3a",
+      "signature": "28653ec5827e2d3a",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Report finds illicit groups expanding their reach across Brazilian Amazon",
+      "source_count": 2,
+      "regions": [
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-03T21:09:36+00:00",
+      "updated_at": "2026-12-03T22:30:07.115561+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Report finds illicit groups expanding their reach across Brazilian Amazon",
+          "url": "https://www.aljazeera.com/news/2026/12/3/report-finds-illicit-groups-expanding-their-reach-across-brazilian-amazon?traffic_source=rss",
+          "published_at": "2026-12-03T21:09:36+00:00"
+        },
+        {
+          "source": "The Guardian World",
+          "title": "Criminal drug groups strengthening hold on Brazilian Amazon, report finds",
+          "url": "https://www.theguardian.com/world/2026/dec/03/criminal-drug-groups-strengthening-hold-on-brazilian-amazon-report-finds",
+          "published_at": "2026-12-03T17:27:47+00:00"
         }
       ]
     },
@@ -1055,7 +1145,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-03T19:04:01+00:00",
-      "updated_at": "2026-12-03T19:35:37.616409+00:00",
+      "updated_at": "2026-12-03T22:30:07.115578+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1093,7 +1183,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-03T18:56:01+00:00",
-      "updated_at": "2026-12-03T19:35:37.616425+00:00",
+      "updated_at": "2026-12-03T22:30:07.115592+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1131,7 +1221,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-03T17:26:44+00:00",
-      "updated_at": "2026-12-03T19:35:37.616450+00:00",
+      "updated_at": "2026-12-03T22:30:07.115606+00:00",
       "sources": [
         {
           "source": "Bangor Daily News",
@@ -1144,44 +1234,6 @@
           "title": "Army prepares for firing squad execution of Nidal Hasan as he makes final Supreme Court appeal",
           "url": "https://www.adn.com/nation-world/2026/12/03/fort-hood-gunman-asks-supreme-court-to-delay-his-execution-set-for-saturday/",
           "published_at": "2026-12-03T16:45:56+00:00"
-        }
-      ]
-    },
-    {
-      "id": "d218302a9fe6f8e8",
-      "signature": "d218302a9fe6f8e8",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Judge will consider halting Washington’s voter-approved ban on transgender athletes in girls sports",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-03T16:29:11+00:00",
-      "updated_at": "2026-12-03T19:35:37.616466+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "Judge will consider halting Washington’s voter-approved ban on transgender athletes in girls sports",
-          "url": "https://www.adn.com/nation-world/2026/12/03/judge-will-consider-halting-washingtons-voter-approved-ban-on-transgender-athletes-in-girls-sports/",
-          "published_at": "2026-12-03T16:29:11+00:00"
-        },
-        {
-          "source": "Bangor Daily News",
-          "title": "Judge will consider halting Washington’s voter-approved ban on transgender athletes in girls sports",
-          "url": "https://www.bangordailynews.com/2026/12/03/nation/judge-will-consider-halting-washingtons-voter-approved-ban-on-transgender-athletes-in-girls-sports/",
-          "published_at": "2026-12-03T15:04:45+00:00"
         }
       ]
     },
@@ -1207,7 +1259,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-03T13:55:56+00:00",
-      "updated_at": "2026-12-03T19:35:37.616482+00:00",
+      "updated_at": "2026-12-03T22:30:07.115619+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1246,7 +1298,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-02T00:07:40+00:00",
-      "updated_at": "2026-12-03T19:35:37.616502+00:00",
+      "updated_at": "2026-12-03T22:30:07.115635+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1265,44 +1317,6 @@
           "title": "El Salvador holds second mass trial for hundreds of suspected gang members",
           "url": "https://www.aljazeera.com/news/2026/12/1/el-salvador-holds-second-mass-trial-for-hundreds-of-suspected-gang-members?traffic_source=rss",
           "published_at": "2026-12-01T21:47:11+00:00"
-        }
-      ]
-    },
-    {
-      "id": "30c532dd3706a9b5",
-      "signature": "30c532dd3706a9b5",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Who is Chuck Schumer, US Senate majority leader?",
-      "source_count": 2,
-      "regions": [
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-01T21:02:33+00:00",
-      "updated_at": "2026-12-03T19:35:37.616518+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Who is Chuck Schumer, US Senate majority leader?",
-          "url": "https://www.aljazeera.com/news/2026/12/1/who-is-chuck-schumer-us-senate-majority-leader?traffic_source=rss",
-          "published_at": "2026-12-01T21:02:33+00:00"
-        },
-        {
-          "source": "The Guardian World",
-          "title": "‘A heavy responsibility’: Chuck Schumer vows to fight ‘dark cloud of Trump’ after winning Senate majority leader — live",
-          "url": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates",
-          "published_at": "2026-12-01T19:26:58+00:00"
         }
       ]
     }
