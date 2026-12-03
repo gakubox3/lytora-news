@@ -1,11 +1,11 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-02T22:34:40.123234+00:00",
+  "generated_at": "2026-12-03T00:05:26.312495+00:00",
   "api_usage": {
-    "date": "2026-12-02",
-    "calls": 24
+    "date": "2026-12-03",
+    "calls": 8
   },
-  "count": 40,
+  "count": 34,
   "drafts": [
     {
       "id": "a8e96fe84e2b2264",
@@ -32,7 +32,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T21:24:49+00:00",
-      "updated_at": "2026-12-02T22:34:40.122562+00:00",
+      "updated_at": "2026-12-03T00:05:25.679976+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -73,7 +73,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T19:10:02+00:00",
-      "updated_at": "2026-12-02T22:34:40.122610+00:00",
+      "updated_at": "2026-12-03T00:05:25.790658+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -125,7 +125,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T04:50:35+00:00",
-      "updated_at": "2026-12-02T22:34:40.122636+00:00",
+      "updated_at": "2026-12-03T00:05:25.878850+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -166,7 +166,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T03:09:44+00:00",
-      "updated_at": "2026-12-02T22:34:40.122658+00:00",
+      "updated_at": "2026-12-03T00:05:25.953320+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -207,7 +207,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:47:29+00:00",
-      "updated_at": "2026-12-02T22:34:40.122677+00:00",
+      "updated_at": "2026-12-03T00:05:26.030443+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -248,7 +248,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:24:49+00:00",
-      "updated_at": "2026-12-02T22:34:40.122695+00:00",
+      "updated_at": "2026-12-03T00:05:26.101436+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -261,6 +261,40 @@
           "title": "More than 100 killed after boat carrying migrants capsizes off Mauritania",
           "url": "https://www.aljazeera.com/news/2026/12/1/more-than-100-killed-after-boat-carrying-migrants-capsizes-off-mauritania?traffic_source=rss",
           "published_at": "2026-12-01T13:41:44+00:00"
+        }
+      ]
+    },
+    {
+      "id": "7dbb1b37149cf235",
+      "signature": "7dbb1b37149cf235",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Dartmouth Health cuts 51 positions in transition to Conifer Health Solutions",
+      "source_count": 1,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [
+        "Lebanon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-02T22:57:54+00:00",
+      "updated_at": "2026-12-03T00:05:26.165772+00:00",
+      "sources": [
+        {
+          "source": "VTDigger",
+          "title": "Dartmouth Health cuts 51 positions in transition to Conifer Health Solutions",
+          "url": "https://vtdigger.org/2026/12/02/dartmouth-health-cuts-51-positions-in-transition-to-conifer-health-solutions/",
+          "published_at": "2026-12-02T22:57:54+00:00"
         }
       ]
     },
@@ -288,115 +322,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T20:42:41+00:00",
-      "updated_at": "2026-12-02T22:34:40.122708+00:00",
+      "updated_at": "2026-12-03T00:05:26.227984+00:00",
       "sources": [
         {
           "source": "BBC Africa",
           "title": "Confusion as hundreds feared dead in boat incident off Mauritania",
           "url": "https://www.bbc.co.uk/news/videos/cqy80jm9497go?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-02T20:42:41+00:00"
-        }
-      ]
-    },
-    {
-      "id": "70902976d36b087c",
-      "signature": "70902976d36b087c",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Google announces $17 billion data center campus for Columbia County",
-      "source_count": 1,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [
-        "Georgia"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-02T18:30:00+00:00",
-      "updated_at": "2026-12-02T22:34:40.122723+00:00",
-      "sources": [
-        {
-          "source": "The Post and Courier",
-          "title": "Google announces $17 billion data center campus for Columbia County",
-          "url": "https://www.postandcourier.com/aikenstandard/business/google-data-center-columbia-county-georgia-investment/article_6716e61a-7832-4326-8ccf-4a1f48b809ba.html",
-          "published_at": "2026-12-02T18:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "c047007c8093a609",
-      "signature": "c047007c8093a609",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "College football trends, predictions: New Mexico, Georgia, UCLA among best plays",
-      "source_count": 1,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [
-        "Georgia"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-02T18:15:42+00:00",
-      "updated_at": "2026-12-02T22:34:40.122737+00:00",
-      "sources": [
-        {
-          "source": "Las Vegas Review-Journal",
-          "title": "College football trends, predictions: New Mexico, Georgia, UCLA among best plays",
-          "url": "https://www.reviewjournal.com/sports/betting/college-football-trends-predictions-new-mexico-georgia-ucla-among-best-plays-3921808/",
-          "published_at": "2026-12-02T18:15:42+00:00"
-        }
-      ]
-    },
-    {
-      "id": "50de72e88c4a3614",
-      "signature": "50de72e88c4a3614",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Georgia, Tennessee dominate USA TODAY Sports’ All-SEC team",
-      "source_count": 1,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [
-        "Georgia"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-02T17:46:00+00:00",
-      "updated_at": "2026-12-02T22:34:40.122749+00:00",
-      "sources": [
-        {
-          "source": "The Post and Courier",
-          "title": "Georgia, Tennessee dominate USA TODAY Sports’ All-SEC team",
-          "url": "https://www.postandcourier.com/aikenstandard/zz_print_only/georgia-tennessee-dominate-usa-today-sports-all-sec-team/article_95f93446-262f-41c9-b9a2-1580ddf7e264.html",
-          "published_at": "2026-12-02T17:46:00+00:00"
         }
       ]
     },
@@ -424,7 +356,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T15:58:11+00:00",
-      "updated_at": "2026-12-02T22:34:40.122761+00:00",
+      "updated_at": "2026-12-03T00:05:26.311889+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -458,7 +390,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T15:18:20+00:00",
-      "updated_at": "2026-12-02T22:34:40.122772+00:00",
+      "updated_at": "2026-12-03T00:05:26.311926+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -492,7 +424,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T15:05:19+00:00",
-      "updated_at": "2026-12-02T22:34:40.122788+00:00",
+      "updated_at": "2026-12-03T00:05:26.311951+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -532,7 +464,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T14:11:00+00:00",
-      "updated_at": "2026-12-02T22:34:40.122800+00:00",
+      "updated_at": "2026-12-03T00:05:26.311967+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -566,7 +498,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T11:31:45+00:00",
-      "updated_at": "2026-12-02T22:34:40.122811+00:00",
+      "updated_at": "2026-12-03T00:05:26.311982+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -600,7 +532,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T01:04:56+00:00",
-      "updated_at": "2026-12-02T22:34:40.122821+00:00",
+      "updated_at": "2026-12-03T00:05:26.311996+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -634,7 +566,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T00:03:10+00:00",
-      "updated_at": "2026-12-02T22:34:40.122832+00:00",
+      "updated_at": "2026-12-03T00:05:26.312009+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -668,7 +600,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T12:40:28+00:00",
-      "updated_at": "2026-12-02T22:34:40.122843+00:00",
+      "updated_at": "2026-12-03T00:05:26.312023+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -702,7 +634,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T11:33:37+00:00",
-      "updated_at": "2026-12-02T22:34:40.122854+00:00",
+      "updated_at": "2026-12-03T00:05:26.312036+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -736,7 +668,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T22:03:24+00:00",
-      "updated_at": "2026-12-02T22:34:40.122865+00:00",
+      "updated_at": "2026-12-03T00:05:26.312050+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -770,7 +702,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T14:51:15+00:00",
-      "updated_at": "2026-12-02T22:34:40.122876+00:00",
+      "updated_at": "2026-12-03T00:05:26.312063+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -804,7 +736,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T11:35:34+00:00",
-      "updated_at": "2026-12-02T22:34:40.122887+00:00",
+      "updated_at": "2026-12-03T00:05:26.312076+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -838,65 +770,13 @@
       ],
       "priority": true,
       "latest_at": "2026-11-25T14:03:18+00:00",
-      "updated_at": "2026-12-02T22:34:40.122898+00:00",
+      "updated_at": "2026-12-03T00:05:26.312088+00:00",
       "sources": [
         {
           "source": "The Guardian World",
           "title": "Swiss tourist killed and British and Americans injured by elephants in Cameroon",
           "url": "https://www.theguardian.com/environment/2026/nov/25/swiss-tourist-killed-british-americans-injured-elephants-cameroon",
           "published_at": "2026-11-25T14:03:18+00:00"
-        }
-      ]
-    },
-    {
-      "id": "8bb0036121397160",
-      "signature": "8bb0036121397160",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation",
-      "source_count": 4,
-      "regions": [
-        "アジア",
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-02T18:35:09+00:00",
-      "updated_at": "2026-12-02T22:34:40.122922+00:00",
-      "sources": [
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation",
-          "url": "https://www.inquirer.com/news/nation-world/china-north-korea-relations-xi-kim-20261202.html",
-          "published_at": "2026-12-02T18:35:09+00:00"
-        },
-        {
-          "source": "BBC Asia",
-          "title": "North Korea and China pledged closer ties in Kim's first state visit",
-          "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-02T05:04:02+00:00"
-        },
-        {
-          "source": "The Guardian World",
-          "title": "Kim Jong-un holds talks with Xi Jinping during first state visit to China",
-          "url": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china",
-          "published_at": "2026-12-01T14:50:35+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Kim Jong Un arrives in China for state visit",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/kim-jong-un-arrives-in-china-for-state-visit?traffic_source=rss",
-          "published_at": "2026-12-01T12:54:20+00:00"
         }
       ]
     },
@@ -922,7 +802,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-02T22:27:37+00:00",
-      "updated_at": "2026-12-02T22:34:40.122944+00:00",
+      "updated_at": "2026-12-03T00:05:26.312204+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -945,8 +825,8 @@
       ]
     },
     {
-      "id": "5d4c43875ab5ec51",
-      "signature": "5d4c43875ab5ec51",
+      "id": "4a0868e032f30fef",
+      "signature": "4a0868e032f30fef",
       "labels": [
         "複数社一致"
       ],
@@ -958,33 +838,148 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Supreme Court seems split on assault weapons bans",
+      "title": "North Korea and China pledged closer ties in Kim's first state visit",
       "source_count": 3,
+      "regions": [
+        "アジア",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-02T05:04:02+00:00",
+      "updated_at": "2026-12-03T00:05:26.312233+00:00",
+      "sources": [
+        {
+          "source": "BBC Asia",
+          "title": "North Korea and China pledged closer ties in Kim's first state visit",
+          "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-02T05:04:02+00:00"
+        },
+        {
+          "source": "The Guardian World",
+          "title": "Kim Jong-un holds talks with Xi Jinping during first state visit to China",
+          "url": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china",
+          "published_at": "2026-12-01T14:50:35+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Kim Jong Un arrives in China for state visit",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/kim-jong-un-arrives-in-china-for-state-visit?traffic_source=rss",
+          "published_at": "2026-12-01T12:54:20+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1088daad503165ba",
+      "signature": "1088daad503165ba",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Fort Hood gunman’s execution by firing squad can proceed, US appeals court rules",
+      "source_count": 2,
       "regions": [
         "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-02T19:20:50+00:00",
-      "updated_at": "2026-12-02T22:34:40.122965+00:00",
+      "latest_at": "2026-12-02T23:34:00+00:00",
+      "updated_at": "2026-12-03T00:05:26.312253+00:00",
       "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "Fort Hood gunman’s execution by firing squad can proceed, US appeals court rules",
+          "url": "https://www.adn.com/alaska-news/military/2026/12/02/fort-hood-gunmans-execution-by-firing-squad-can-proceed-us-appeals-court-rules/",
+          "published_at": "2026-12-02T23:34:00+00:00"
+        },
+        {
+          "source": "Bangor Daily News",
+          "title": "Fort Hood gunman Nidal Hasan’s execution by firing squad can proceed, US appeals court rules",
+          "url": "https://www.bangordailynews.com/2026/12/02/nation/fort-hood-gunman-nidal-hasans-execution-by-firing-squad-can-proceed-us-appeals-court-rules/",
+          "published_at": "2026-12-02T22:40:47+00:00"
+        }
+      ]
+    },
+    {
+      "id": "90df0abf0bac2762",
+      "signature": "90df0abf0bac2762",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "CFP rankings winners, losers: Iowa in, Alabama out of College Football Playoff",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-02T23:30:00+00:00",
+      "updated_at": "2026-12-03T00:05:26.312290+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "CFP rankings winners, losers: Iowa in, Alabama out of College Football Playoff",
+          "url": "https://www.stltoday.com/sports/college/football/article_4b0bfc9a-afd6-59d1-925e-21f1b10d1ee4.html",
+          "published_at": "2026-12-02T23:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "CFP rankings winners, losers: Iowa in, Alabama out of College Football Playoff",
+          "url": "https://buffalonews.com/sports/college/football/article_267866f5-06b0-5b1c-9954-d2ef3dd9f646.html",
+          "published_at": "2026-12-02T23:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8935f9ab8197eedc",
+      "signature": "8935f9ab8197eedc",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Supreme Court seems split on whether assault weapons bans violate the Second Amendment",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-02T22:56:13+00:00",
+      "updated_at": "2026-12-03T00:05:26.312309+00:00",
+      "sources": [
+        {
+          "source": "Portland Press Herald",
+          "title": "Supreme Court seems split on whether assault weapons bans violate the Second Amendment",
+          "url": "https://www.pressherald.com/2026/12/02/supreme-court-seems-split-on-whether-assault-weapons-bans-violate-the-second-amendment/",
+          "published_at": "2026-12-02T22:56:13+00:00"
+        },
         {
           "source": "Syracuse.com",
           "title": "Supreme Court seems split on assault weapons bans",
           "url": "https://www.syracuse.com/politics/2026/12/supreme-court-seems-split-on-whether-assault-weapons-bans-violate-the-second-amendment.html",
           "published_at": "2026-12-02T19:20:50+00:00"
-        },
-        {
-          "source": "Los Angeles Times",
-          "title": "Supreme Court sounds split over state bans on AR-15-style assault weapons",
-          "url": "https://www.latimes.com/politics/story/2026-12-02/supreme-court-sounds-split-over-state-bans-on-assault-weapons",
-          "published_at": "2026-12-02T19:13:19+00:00"
-        },
-        {
-          "source": "The Seattle Times",
-          "title": "Supreme Court takes up assault weapons bans, with implications for WA",
-          "url": "https://www.seattletimes.com/seattle-news/politics/supreme-court-takes-up-assault-weapons-bans-with-implications-for-wa/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_seattle-news",
-          "published_at": "2026-12-02T19:05:03+00:00"
         }
       ]
     },
@@ -1010,7 +1005,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-02T22:30:00+00:00",
-      "updated_at": "2026-12-02T22:34:40.122982+00:00",
+      "updated_at": "2026-12-03T00:05:26.312328+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1023,51 +1018,6 @@
           "title": "$10 million for this? Deion Sanders, Bill Belichick top college football’s most overpaid coaches",
           "url": "https://buffalonews.com/sports/college/football/article_d4aef5ef-5764-58fa-9b8c-48d5d175d7bd.html",
           "published_at": "2026-12-02T22:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "e27ac34cc20df3c7",
-      "signature": "e27ac34cc20df3c7",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Rubio: Russia-Ukraine war could spread across the globe",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-02T20:37:33+00:00",
-      "updated_at": "2026-12-02T22:34:40.123019+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Rubio: Russia-Ukraine war could spread across the globe",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/rubio-russia-ukraine-war-could-spread-across-the-globe?traffic_source=rss",
-          "published_at": "2026-12-02T20:37:33+00:00"
-        },
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Rubio warns of Russia-Ukraine war spillover with ‘unimaginable’ dangers",
-          "url": "https://www.staradvertiser.com/2026/12/02/breaking-news/rubio-warns-of-russia-ukraine-war-spillover-with-unimaginable-dangers/",
-          "published_at": "2026-12-02T18:00:00+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Rubio warns of growing Russia-Ukraine war spillover threats",
-          "url": "https://www.aljazeera.com/news/2026/12/2/rubio-warns-of-growing-russia-ukraine-war-spillover-threats?traffic_source=rss",
-          "published_at": "2026-12-02T12:17:05+00:00"
         }
       ]
     },
@@ -1094,7 +1044,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-02T20:30:00+00:00",
-      "updated_at": "2026-12-02T22:34:40.123037+00:00",
+      "updated_at": "2026-12-03T00:05:26.312347+00:00",
       "sources": [
         {
           "source": "Honolulu Star-Advertiser",
@@ -1132,7 +1082,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-02T19:30:00+00:00",
-      "updated_at": "2026-12-02T22:34:40.123053+00:00",
+      "updated_at": "2026-12-03T00:05:26.312365+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1145,197 +1095,6 @@
           "title": "What do older Americans owe the next generation? | The Ethical Life podcast",
           "url": "https://buffalonews.com/opinion/column/article_6426a20d-63a9-5c6b-aa4a-00333198983e.html",
           "published_at": "2026-12-02T19:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "168219d49b2aa3b0",
-      "signature": "168219d49b2aa3b0",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Judge dismisses federal lawsuit against Maine schools over transgender athletes",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-02T19:24:08+00:00",
-      "updated_at": "2026-12-02T22:34:40.123068+00:00",
-      "sources": [
-        {
-          "source": "Portland Press Herald",
-          "title": "Judge dismisses federal lawsuit against Maine schools over transgender athletes",
-          "url": "https://www.pressherald.com/2026/12/02/judge-dismisses-federal-lawsuit-against-maine-schools-over-transgender-athletes/",
-          "published_at": "2026-12-02T19:24:08+00:00"
-        },
-        {
-          "source": "Bangor Daily News",
-          "title": "Judge tosses Trump administration’s lawsuit over transgender athletes in Maine",
-          "url": "https://www.bangordailynews.com/2026/12/02/state/state-police-courts/maine-trump-transgender-athlete-lawsuit-tossed/",
-          "published_at": "2026-12-02T18:28:32+00:00"
-        }
-      ]
-    },
-    {
-      "id": "ac549c1279574af2",
-      "signature": "ac549c1279574af2",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "US Senate passes new Epstein transparency bill, sending it to Trump’s desk",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-02T19:22:56+00:00",
-      "updated_at": "2026-12-02T22:34:40.123084+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "US Senate passes new Epstein transparency bill, sending it to Trump’s desk",
-          "url": "https://www.aljazeera.com/news/2026/12/2/us-senate-passes-new-epstein-transparency-bill-sending-it-to-trumps-desk?traffic_source=rss",
-          "published_at": "2026-12-02T19:22:56+00:00"
-        },
-        {
-          "source": "Anchorage Daily News",
-          "title": "Senate passes bill allowing states and victims to sue for Epstein files, sending to Trump",
-          "url": "https://www.adn.com/nation-world/2026/12/02/senate-passes-bill-allowing-states-and-victims-to-sue-for-epstein-files-sending-to-trump/",
-          "published_at": "2026-12-02T17:42:36+00:00"
-        }
-      ]
-    },
-    {
-      "id": "63324995e9fbe616",
-      "signature": "63324995e9fbe616",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "New York schools named in nearly 2,000 child sex abuse claims",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-02T18:35:08+00:00",
-      "updated_at": "2026-12-02T22:34:40.123098+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "New York schools named in nearly 2,000 child sex abuse claims",
-          "url": "https://www.stltoday.com/news/nation-world/article_4b58d32f-b28e-5b81-b731-4d701fe3a2f3.html",
-          "published_at": "2026-12-02T18:35:08+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "New York schools named in nearly 2,000 child sex abuse claims",
-          "url": "https://buffalonews.com/news/nation-world/article_210aff3a-2e40-52be-9659-9ffb34189855.html",
-          "published_at": "2026-12-02T18:35:08+00:00"
-        }
-      ]
-    },
-    {
-      "id": "8b0190d794f84847",
-      "signature": "8b0190d794f84847",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "The most congested airports before Christmas, and private airports to avoid them",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-02T18:35:07+00:00",
-      "updated_at": "2026-12-02T22:34:40.123113+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "The most congested airports before Christmas, and private airports to avoid them",
-          "url": "https://www.stltoday.com/news/nation-world/business/article_c9574a4c-26ef-500f-9660-3146350368bd.html",
-          "published_at": "2026-12-02T18:35:07+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "The most congested airports before Christmas, and private airports to avoid them",
-          "url": "https://buffalonews.com/news/nation-world/business/article_84bd5f35-d887-5ee6-92d4-f267fb78116e.html",
-          "published_at": "2026-12-02T18:35:07+00:00"
-        }
-      ]
-    },
-    {
-      "id": "585163e531bfe994",
-      "signature": "585163e531bfe994",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "MLB salary cap fight explained: What owners want and why players say no",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-02T18:30:00+00:00",
-      "updated_at": "2026-12-02T22:34:40.123128+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "MLB salary cap fight explained: What owners want and why players say no",
-          "url": "https://www.stltoday.com/sports/professional/mlb/article_7d67ab76-54a1-5089-9191-1f74eac1dc27.html",
-          "published_at": "2026-12-02T18:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "MLB salary cap fight explained: What owners want and why players say no",
-          "url": "https://buffalonews.com/sports/professional/mlb/article_ffa5852d-d97b-5650-9733-cc10f9ffa1e7.html",
-          "published_at": "2026-12-02T18:30:00+00:00"
         }
       ]
     },
@@ -1362,7 +1121,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-02T00:07:40+00:00",
-      "updated_at": "2026-12-02T22:34:40.123148+00:00",
+      "updated_at": "2026-12-03T00:05:26.312388+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1406,7 +1165,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-01T21:02:33+00:00",
-      "updated_at": "2026-12-02T22:34:40.123176+00:00",
+      "updated_at": "2026-12-03T00:05:26.312423+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1463,7 +1222,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-01T19:05:05+00:00",
-      "updated_at": "2026-12-02T22:34:40.123196+00:00",
+      "updated_at": "2026-12-03T00:05:26.312447+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1507,7 +1266,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-01T18:36:16+00:00",
-      "updated_at": "2026-12-02T22:34:40.123212+00:00",
+      "updated_at": "2026-12-03T00:05:26.312467+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1546,7 +1305,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-01T15:33:47+00:00",
-      "updated_at": "2026-12-02T22:34:40.123230+00:00",
+      "updated_at": "2026-12-03T00:05:26.312490+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
