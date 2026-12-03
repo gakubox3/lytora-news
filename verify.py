@@ -171,11 +171,48 @@ def cluster_signature(members):
 # ============================================================
 # Gemini API（公式 REST: generateContent、キーは x-goog-api-key ヘッダー）
 # ============================================================
-def probe_model(api_key):
-    """キーで実際に使えるモデルを1回の問い合わせで確認し、使うモデル名を返す。
+def test_model(api_key, model):
+    """最小のリクエストで、そのモデルが実際に使えるか試す。使えたら True。"""
+    url = (
+        "https://generativelanguage.googleapis.com/v1beta/models/"
+        + model
+        + ":generateContent"
+    )
+    body = {
+        "contents": [{"parts": [{"text": "OKとだけ答えてください。"}]}],
+        "generationConfig": {"temperature": 0, "maxOutputTokens": 8},
+    }
+    request = urllib.request.Request(
+        url,
+        data=json.dumps(body).encode("utf-8"),
+        headers={"Content-Type": "application/json", "x-goog-api-key": api_key},
+        method="POST",
+    )
+    try:
+        with urllib.request.urlopen(request, timeout=GEMINI_TIMEOUT) as response:
+            json.loads(response.read().decode("utf-8"))
+        print(f"モデル {model} が使えました。")
+        return True
+    except urllib.error.HTTPError as exc:
+        body_txt = ""
+        try:
+            body_txt = exc.read().decode("utf-8", "replace")
+        except Exception:
+            pass
+        print(f"モデル {model} は使えませんでした: HTTP {exc.code}: {body_txt[:200]}")
+        return False
+    except Exception as exc:
+        print(f"モデル {model} の確認でエラー: {str(exc)[:200]}")
+        return False
 
-    失敗したら Google が返した理由をそのままログに出して None を返す。
+
+def probe_model(api_key, last_model, calls_left_run, calls_left_day):
+    """キーで使えるモデルを探し、(モデル名, 使った呼び出し回数) を返す。
+
+    一覧の取得で1回、候補モデルの実地テストで最大4回まで使う。
+    見つからなければ (None, 使った回数)。
     """
+    used = 0
     url = "https://generativelanguage.googleapis.com/v1beta/models"
     request = urllib.request.Request(
         url, headers={"x-goog-api-key": api_key}, method="GET"
@@ -184,35 +221,54 @@ def probe_model(api_key):
         with urllib.request.urlopen(request, timeout=GEMINI_TIMEOUT) as response:
             payload = json.loads(response.read().decode("utf-8"))
     except urllib.error.HTTPError as exc:
+        used += 1
         body = ""
         try:
             body = exc.read().decode("utf-8", "replace")
         except Exception:
             pass
         print(f"モデル確認に失敗: HTTP {exc.code}: {body[:400]}")
-        return None
+        return None, used
     except Exception as exc:
+        used += 1
         print(f"モデル確認に失敗: {str(exc)[:200]}")
-        return None
+        return None, used
+    used += 1
     usable = []
     for m in payload.get("models", []):
         methods = m.get("supportedGenerationMethods", [])
         if "generateContent" in methods:
             usable.append(m.get("name", "").replace("models/", ""))
     print("利用可能なモデル: " + ", ".join(usable)[:300])
-    for preferred in ("gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-2.0-flash"):
-        if preferred in usable:
-            print(f"使用モデル: {preferred}")
-            return preferred
+    preferred = [
+        "gemini-3.5-flash-lite",  # 新規ユーザー向けに Google が案内する現行モデル
+        "gemini-flash-lite-latest",
+        "gemini-flash-latest",
+        "gemini-2.5-flash-lite",
+        "gemini-3-flash-preview",
+        "gemini-2.5-flash",
+        "gemini-2.0-flash",
+    ]
+    candidates = []
+    if last_model:
+        candidates.append(last_model)
+    for name in preferred:
+        if name in usable and name not in candidates:
+            candidates.append(name)
     for name in usable:
-        if "flash" in name:
-            print(f"使用モデル: {name}")
-            return name
-    if usable:
-        print(f"使用モデル: {usable[0]}")
-        return usable[0]
-    print("generateContent 対応モデルが見つかりませんでした。")
-    return None
+        if "flash" in name and name not in candidates:
+            candidates.append(name)
+    budget = min(calls_left_run, calls_left_day)
+    tests = 0
+    for name in candidates:
+        if tests >= 4 or budget - used < 2:
+            break
+        tests += 1
+        used += 1
+        if test_model(api_key, name):
+            return name, used
+    print("実際に使えるモデルが見つかりませんでした。")
+    return None, used
 
 
 def call_gemini(api_key, model, members):
@@ -320,13 +376,17 @@ def main():
     calls_left_run = MAX_CALLS_PER_RUN
     calls_left_day = max(0, MAX_CALLS_PER_DAY - int(usage.get("calls", 0)))
 
-    # キーが実際に使えるモデルを先に1回だけ確認する（この確認も1回分に数える）
+    # キーが実際に使えるモデルを先に確認する（確認の呼び出しも回数に数える）
     active_model = None
     if api_key and calls_left_run > 0 and calls_left_day > 0:
-        active_model = probe_model(api_key)
-        calls_left_run -= 1
-        calls_left_day -= 1
-        usage["calls"] = int(usage.get("calls", 0)) + 1
+        active_model, probe_used = probe_model(
+            api_key, usage.get("model"), calls_left_run, calls_left_day
+        )
+        calls_left_run -= probe_used
+        calls_left_day -= probe_used
+        usage["calls"] = int(usage.get("calls", 0)) + probe_used
+        if active_model:
+            usage["model"] = active_model
 
     clusters = cluster_articles(articles)
 
