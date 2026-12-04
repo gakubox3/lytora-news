@@ -1,26 +1,36 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-03T22:30:07.115638+00:00",
+  "generated_at": "2026-12-04T01:51:23.162319+00:00",
   "api_usage": {
-    "date": "2026-12-03",
-    "calls": 24,
+    "date": "2026-12-04",
+    "calls": 8,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 34,
+  "count": 33,
   "drafts": [
     {
       "id": "8f76d88bf21884a9",
       "signature": "8f76d88bf21884a9",
       "labels": [
-        "複数社一致"
+        "複数社一致",
+        "食い違いあり"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "ネパール、8月の洪水で行方不明となっていた数千人を死亡と認定",
+      "summary_ja": "ネパールにおいて、8月の洪水で行方不明となっていた数千人が死亡として宣言・確認された。これに伴い、行方不明者としてリストアップされていた遺族らが法的な不確実な状態から解放されることになった。正確な死亡認定の数については、メディアの報道や発表で表現に若干の違いがみられる。正確な人数や今後の対応の詳細についてはまだ明らかになっていない点もある。",
       "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
+        "agreed": [
+          "ネパールで8月に発生した洪水に関連する内容であること",
+          "これまで行方不明とされていた数千人が死亡として宣言または確認されたこと",
+          "行方不明者として扱われていた人々やその家族の状況に変化があったこと"
+        ],
+        "discrepancies": [
+          "行方不明者または死亡者数に関して、Al Jazeeraは正確な数が依然として不透明としつつ過去に5,500人以上がリストされていたとしており、BBC Asiaは約4,000人としている"
+        ],
+        "unconfirmed": [
+          "今回の発表による最終的な正確な死亡者の総数",
+          "発表後の政府の具体的な救済や法的措置の詳細"
+        ]
       },
       "title": "Nepal declares dead thousands of people missing after August floods",
       "source_count": 2,
@@ -33,7 +43,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T10:20:11+00:00",
-      "updated_at": "2026-12-03T22:30:07.115157+00:00",
+      "updated_at": "2026-12-04T01:50:58.489518+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -53,15 +63,26 @@
       "id": "76230c36a56d6a6b",
       "signature": "76230c36a56d6a6b",
       "labels": [
-        "複数社一致"
+        "複数社一致",
+        "食い違いあり"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "パラグアイの元大統領夫人、マネーロンダリングなどの容疑で起訴・逮捕",
+      "summary_ja": "パラグアイのレティシア・オカンポス元大統領夫人が、マネーロンダリングなどの容疑で起訴および逮捕されたと複数メディアが報じている。報道によると、夫であるサンティアゴ・ペニャ前大統領と共に、別荘の家具購入やウエノ銀行の経営破綻に関連して不正な資金操作に関与した疑いが持たれている。ウエノ銀行の破綻は金融危機を引き起こし、元大統領夫人は関与を否定しているという。本件をめぐっては、別荘向けの一連の現金支出や銀行破綻の捜査に関連して複数の逮捕者が出ている。",
       "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
+        "agreed": [
+          "パラグアイの元大統領夫人であるレティシア・オカンポス（Leticia Ocampos）氏がマネーロンダリングの容疑に関連していること",
+          "夫はサンティアゴ・ペニャ（Santiago Peña）前大統領であること",
+          "ウエノ銀行（Ueno bank）の破綻や別荘の家具購入に関連する捜査・疑惑であること"
+        ],
+        "discrepancies": [
+          "逮捕の日時や、起訴と逮捕の時系列の表現（12月1日〜3日にかけて複数の報道が出ている）",
+          "容疑の内容について、別荘への現金支出に焦点を当てるものと、ウエノ銀行の破綻や不正蓄財（illicit enrichment）を含むとするものがある"
+        ],
+        "unconfirmed": [
+          "容疑の法的な最終判断や裁判の行方",
+          "事件に関与したとされる全容疑者の正確な人数"
+        ]
       },
       "title": "Paraguay’s former first lady charged with money laundering",
       "source_count": 2,
@@ -74,7 +95,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:36:27+00:00",
-      "updated_at": "2026-12-03T22:30:07.115224+00:00",
+      "updated_at": "2026-12-04T01:51:01.992386+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -112,15 +133,24 @@
       "id": "a8e96fe84e2b2264",
       "signature": "a8e96fe84e2b2264",
       "labels": [
-        "複数社一致"
+        "複数社一致",
+        "食い違いあり"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "レバノン、2013年の化学兵器攻撃をめぐりシリアの元将軍をフランスへ引き渡し",
+      "summary_ja": "レバノン当局が、2013年8月に発生し1400人が死亡したサリン攻撃に関与した疑いのあるバッサム・アル・ハッサン元将軍を逮捕・拘束したと報じられている。アル・ハッサン氏はシリアの化学兵器計画を監督し、失脚したバッシャール・アル・アサド前大統領の高級顧問を務めていたとされる。Al Jazeeraの報道によれば、同氏はその後フランスへ引き渡された。BBCの報道では逮捕の時点に焦点が当てられている。",
       "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
+        "agreed": [
+          "バッサム・アル・ハッサン（Bassam al-Hassan）氏が対象であること",
+          "同氏がシリアの化学兵器（プログラム・攻撃）に関連していること",
+          "レバノンが関与していること"
+        ],
+        "discrepancies": [
+          "Al Jazeeraは2026年12月2日にレバノンが同氏をフランスへ引き渡したと報じているが、BBCは2026年11月30日の時点で同氏がレバノンで逮捕されたと報じている"
+        ],
+        "unconfirmed": [
+          "フランスへの引き渡しに至った法的・外交的経緯の詳細は確認されていない"
+        ]
       },
       "title": "Lebanon extradites Syrian general to France over 2013 chemical attacks",
       "source_count": 2,
@@ -133,7 +163,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T21:24:49+00:00",
-      "updated_at": "2026-12-03T22:30:07.115249+00:00",
+      "updated_at": "2026-12-04T01:51:05.926865+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -181,7 +211,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T04:50:35+00:00",
-      "updated_at": "2026-12-03T22:30:07.115265+00:00",
+      "updated_at": "2026-12-04T01:51:10.036716+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -232,7 +262,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:47:29+00:00",
-      "updated_at": "2026-12-03T22:30:07.115285+00:00",
+      "updated_at": "2026-12-04T01:51:10.036754+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -284,7 +314,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:24:49+00:00",
-      "updated_at": "2026-12-03T22:30:07.115302+00:00",
+      "updated_at": "2026-12-04T01:51:10.036771+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -301,8 +331,8 @@
       ]
     },
     {
-      "id": "0c10c75e65321263",
-      "signature": "0c10c75e65321263",
+      "id": "e855c73667c14a4f",
+      "signature": "e855c73667c14a4f",
       "labels": [
         "単独報道"
       ],
@@ -314,6 +344,47 @@
         "discrepancies": [],
         "unconfirmed": []
       },
+      "title": "Dartmouth Health posts $76.42 million year-end operating loss",
+      "source_count": 1,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [
+        "Lebanon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-03T22:33:14+00:00",
+      "updated_at": "2026-12-04T01:51:10.036783+00:00",
+      "sources": [
+        {
+          "source": "VTDigger",
+          "title": "Dartmouth Health posts $76.42 million year-end operating loss",
+          "url": "https://vtdigger.org/2026/12/03/dartmouth-health-posts-76-42-million-year-end-operating-loss/",
+          "published_at": "2026-12-03T22:33:14+00:00"
+        }
+      ]
+    },
+    {
+      "id": "0c10c75e65321263",
+      "signature": "0c10c75e65321263",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "シリア当局とフーシ派によるとサウジアラビアでの演習中に海軍トップが死亡",
+      "summary_ja": "シリア当局は、ロイター通信に対し、海軍トップがイエメンのフーシ派による攻撃で死亡したと述べた。一方、フーシ派側は、2つのサウジアラビアの基地を攻撃したと主張している。この出来事はサウジアラビアでの演習中とされる。",
+      "check": {
+        "agreed": [
+          "サウジアラビアでの演習または状況に関連して海軍トップが死亡した",
+          "シリア当局がこの件についてロイター通信に語った",
+          "イエメンのフーシ派がサウジアラビアの2つの基地への攻撃を主張している"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "海軍トップの死亡がフーシ派の攻撃によるものかどうかの確証",
+          "攻撃されたとされるサウジアラビアの2つの基地の具体的な被害状況"
+        ]
+      },
       "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
       "source_count": 1,
       "regions": [
@@ -324,7 +395,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T19:10:57+00:00",
-      "updated_at": "2026-12-03T22:30:07.115315+00:00",
+      "updated_at": "2026-12-04T01:51:12.393983+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -340,13 +411,18 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "レバノンは不安定化に向かっているのか",
+      "summary_ja": "アルジャジーラ・イングリッシュの報道によると、レバノンにおいてヒズボラの支持者らが密輸事件の司法評議会への送致に抗議してデモを行ったと伝えられている。この記事では、レバノンが不安定な状態に陥りつつあるかどうかが議論されている。他メディアとの比較データがないため、一致点や食い違い、未確認の点については現時点での判断ができない。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "ヒズボラの支持者が密輸事件の司法評議会への送致に対して抗議活動を行ったこと"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "他メディアによる同件の報道内容との詳細な比較",
+          "抗議活動の規模やその後の影響"
+        ]
       },
       "title": "Is Lebanon descending into instability?",
       "source_count": 1,
@@ -358,7 +434,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T18:16:17+00:00",
-      "updated_at": "2026-12-03T22:30:07.115329+00:00",
+      "updated_at": "2026-12-04T01:51:17.747050+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -392,7 +468,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:46:35+00:00",
-      "updated_at": "2026-12-03T22:30:07.115340+00:00",
+      "updated_at": "2026-12-04T01:51:23.162049+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -426,7 +502,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:26:47+00:00",
-      "updated_at": "2026-12-03T22:30:07.115350+00:00",
+      "updated_at": "2026-12-04T01:51:23.162079+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -460,7 +536,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T13:56:25+00:00",
-      "updated_at": "2026-12-03T22:30:07.115359+00:00",
+      "updated_at": "2026-12-04T01:51:23.162091+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -494,7 +570,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:31:39+00:00",
-      "updated_at": "2026-12-03T22:30:07.115368+00:00",
+      "updated_at": "2026-12-04T01:51:23.162100+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -528,7 +604,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T20:42:41+00:00",
-      "updated_at": "2026-12-03T22:30:07.115378+00:00",
+      "updated_at": "2026-12-04T01:51:23.162109+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -562,7 +638,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T15:58:11+00:00",
-      "updated_at": "2026-12-03T22:30:07.115387+00:00",
+      "updated_at": "2026-12-04T01:51:23.162119+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -596,7 +672,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T15:18:20+00:00",
-      "updated_at": "2026-12-03T22:30:07.115396+00:00",
+      "updated_at": "2026-12-04T01:51:23.162128+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -630,7 +706,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T15:05:19+00:00",
-      "updated_at": "2026-12-03T22:30:07.115410+00:00",
+      "updated_at": "2026-12-04T01:51:23.162142+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -670,7 +746,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T14:11:00+00:00",
-      "updated_at": "2026-12-03T22:30:07.115419+00:00",
+      "updated_at": "2026-12-04T01:51:23.162151+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -704,7 +780,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T11:31:45+00:00",
-      "updated_at": "2026-12-03T22:30:07.115429+00:00",
+      "updated_at": "2026-12-04T01:51:23.162159+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -738,7 +814,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T03:09:44+00:00",
-      "updated_at": "2026-12-03T22:30:07.115439+00:00",
+      "updated_at": "2026-12-04T01:51:23.162168+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -772,7 +848,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T01:04:56+00:00",
-      "updated_at": "2026-12-03T22:30:07.115449+00:00",
+      "updated_at": "2026-12-04T01:51:23.162176+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -806,7 +882,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T00:03:10+00:00",
-      "updated_at": "2026-12-03T22:30:07.115458+00:00",
+      "updated_at": "2026-12-04T01:51:23.162185+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -840,7 +916,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T12:40:28+00:00",
-      "updated_at": "2026-12-03T22:30:07.115467+00:00",
+      "updated_at": "2026-12-04T01:51:23.162193+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -874,7 +950,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T11:33:37+00:00",
-      "updated_at": "2026-12-03T22:30:07.115477+00:00",
+      "updated_at": "2026-12-04T01:51:23.162202+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -908,7 +984,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T22:03:24+00:00",
-      "updated_at": "2026-12-03T22:30:07.115487+00:00",
+      "updated_at": "2026-12-04T01:51:23.162209+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -942,7 +1018,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T14:51:15+00:00",
-      "updated_at": "2026-12-03T22:30:07.115496+00:00",
+      "updated_at": "2026-12-04T01:51:23.162218+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -976,7 +1052,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T11:35:34+00:00",
-      "updated_at": "2026-12-03T22:30:07.115505+00:00",
+      "updated_at": "2026-12-04T01:51:23.162225+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1010,7 +1086,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-25T14:03:18+00:00",
-      "updated_at": "2026-12-03T22:30:07.115514+00:00",
+      "updated_at": "2026-12-04T01:51:23.162233+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1021,8 +1097,8 @@
       ]
     },
     {
-      "id": "9c2cd91c6010da45",
-      "signature": "9c2cd91c6010da45",
+      "id": "6bd46316b927278d",
+      "signature": "6bd46316b927278d",
       "labels": [
         "複数社一致"
       ],
@@ -1034,8 +1110,8 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Takeaways from a combative Senate hearing for Nvidia CEO Jensen Huang",
-      "source_count": 3,
+      "title": "Senators rebuke Nvidia’s Huang in combative 3-hour hearing",
+      "source_count": 4,
       "regions": [
         "アジア",
         "アメリカ",
@@ -1043,20 +1119,26 @@
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-03T21:36:16+00:00",
-      "updated_at": "2026-12-03T22:30:07.115543+00:00",
+      "latest_at": "2026-12-03T23:32:39+00:00",
+      "updated_at": "2026-12-04T01:51:23.162263+00:00",
       "sources": [
         {
-          "source": "Bangor Daily News",
-          "title": "Takeaways from a combative Senate hearing for Nvidia CEO Jensen Huang",
-          "url": "https://www.bangordailynews.com/2026/12/03/nation/senate-hearing-nvidia-ceo-jensen-huang/",
-          "published_at": "2026-12-03T21:36:16+00:00"
+          "source": "The Philadelphia Inquirer",
+          "title": "Senators rebuke Nvidia’s Huang in combative 3-hour hearing",
+          "url": "https://www.inquirer.com/news/nation-world/nvidia-jensen-huang-senate-testimony-20261203.html",
+          "published_at": "2026-12-03T23:32:39+00:00"
         },
         {
           "source": "BBC Asia",
           "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
           "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-03T21:35:35+00:00"
+          "published_at": "2026-12-03T23:02:31+00:00"
+        },
+        {
+          "source": "Bangor Daily News",
+          "title": "Takeaways from a combative Senate hearing for Nvidia CEO Jensen Huang",
+          "url": "https://www.bangordailynews.com/2026/12/03/nation/senate-hearing-nvidia-ceo-jensen-huang/",
+          "published_at": "2026-12-03T21:36:16+00:00"
         },
         {
           "source": "Al Jazeera English",
@@ -1085,6 +1167,45 @@
       ]
     },
     {
+      "id": "38c713d89fc9b70f",
+      "signature": "38c713d89fc9b70f",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Trump issues 63 pardons and commutations, White House says",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-04T01:22:39+00:00",
+      "updated_at": "2026-12-04T01:51:23.162278+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Trump issues 63 pardons and commutations, White House says",
+          "url": "https://www.aljazeera.com/news/2026/12/4/white-house-says-trump-has-issued-63-pardons-and-commutations?traffic_source=rss",
+          "published_at": "2026-12-04T01:22:39+00:00"
+        },
+        {
+          "source": "Anchorage Daily News",
+          "title": "Trump signs 63 pardons and commutations, including for drug charges and Clean Air Act violations",
+          "url": "https://www.adn.com/nation-world/2026/12/03/trump-signs-63-pardons-and-commutations-including-for-drug-charges-and-clean-air-act-violations/",
+          "published_at": "2026-12-03T21:50:05+00:00"
+        }
+      ]
+    },
+    {
       "id": "28653ec5827e2d3a",
       "signature": "28653ec5827e2d3a",
       "labels": [
@@ -1106,7 +1227,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-03T21:09:36+00:00",
-      "updated_at": "2026-12-03T22:30:07.115561+00:00",
+      "updated_at": "2026-12-04T01:51:23.162292+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1145,7 +1266,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-03T19:04:01+00:00",
-      "updated_at": "2026-12-03T22:30:07.115578+00:00",
+      "updated_at": "2026-12-04T01:51:23.162304+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1158,82 +1279,6 @@
           "title": "Ethiopia backs plans for Prime Minister Abiy to become president",
           "url": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-03T18:50:25+00:00"
-        }
-      ]
-    },
-    {
-      "id": "894d6b7a4050e336",
-      "signature": "894d6b7a4050e336",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "The number of billionaires surges past 3,000 as their wealth hits nearly $20 trillion",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-03T18:56:01+00:00",
-      "updated_at": "2026-12-03T22:30:07.115592+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "The number of billionaires surges past 3,000 as their wealth hits nearly $20 trillion",
-          "url": "https://www.adn.com/nation-world/2026/12/03/the-number-of-billionaires-surges-past-3000-as-their-wealth-hits-nearly-20-trillion/",
-          "published_at": "2026-12-03T18:56:01+00:00"
-        },
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "The number of billionaires surges past 3,000 as their wealth hits nearly $20 trillion",
-          "url": "https://www.inquirer.com/business/billionaires-wealth-increase-income-inequality-invest-20261203.html",
-          "published_at": "2026-12-03T18:34:44+00:00"
-        }
-      ]
-    },
-    {
-      "id": "1953695cca98df74",
-      "signature": "1953695cca98df74",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Army prepares for firing squad execution of Nidal Hasan as he makes a final Supreme Court appeal",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-03T17:26:44+00:00",
-      "updated_at": "2026-12-03T22:30:07.115606+00:00",
-      "sources": [
-        {
-          "source": "Bangor Daily News",
-          "title": "Army prepares for firing squad execution of Nidal Hasan as he makes a final Supreme Court appeal",
-          "url": "https://www.bangordailynews.com/2026/12/03/nation/army-prepares-for-firing-squad-execution-of-nidal-hasan-as-he-makes-a-final-supreme-court-appeal/",
-          "published_at": "2026-12-03T17:26:44+00:00"
-        },
-        {
-          "source": "Anchorage Daily News",
-          "title": "Army prepares for firing squad execution of Nidal Hasan as he makes final Supreme Court appeal",
-          "url": "https://www.adn.com/nation-world/2026/12/03/fort-hood-gunman-asks-supreme-court-to-delay-his-execution-set-for-saturday/",
-          "published_at": "2026-12-03T16:45:56+00:00"
         }
       ]
     },
@@ -1259,7 +1304,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-03T13:55:56+00:00",
-      "updated_at": "2026-12-03T22:30:07.115619+00:00",
+      "updated_at": "2026-12-04T01:51:23.162316+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1272,51 +1317,6 @@
           "title": "17 killed in Indonesia’s Papua region in independence anniversary unrest",
           "url": "https://www.aljazeera.com/news/2026/12/2/17-killed-in-indonesias-papua-region-in-independence-anniversary-unrest?traffic_source=rss",
           "published_at": "2026-12-02T16:08:12+00:00"
-        }
-      ]
-    },
-    {
-      "id": "b331cce7360840fa",
-      "signature": "b331cce7360840fa",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Mass trial of El Salvador ‘gang members’",
-      "source_count": 2,
-      "regions": [
-        "世界",
-        "中南米"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-02T00:07:40+00:00",
-      "updated_at": "2026-12-03T22:30:07.115635+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Mass trial of El Salvador ‘gang members’",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/mass-trial-of-el-salvador-gang?traffic_source=rss",
-          "published_at": "2026-12-02T00:07:40+00:00"
-        },
-        {
-          "source": "BBC Latin America",
-          "title": "Mass trial of more than 560 alleged gang members begins in El Salvador",
-          "url": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-01T22:32:29+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "El Salvador holds second mass trial for hundreds of suspected gang members",
-          "url": "https://www.aljazeera.com/news/2026/12/1/el-salvador-holds-second-mass-trial-for-hundreds-of-suspected-gang-members?traffic_source=rss",
-          "published_at": "2026-12-01T21:47:11+00:00"
         }
       ]
     }
