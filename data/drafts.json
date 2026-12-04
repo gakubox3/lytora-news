@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-04T06:54:21.798322+00:00",
+  "generated_at": "2026-12-04T09:57:11.021387+00:00",
   "api_usage": {
     "date": "2026-12-04",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 37,
+  "count": 40,
   "drafts": [
     {
       "id": "8f76d88bf21884a9",
@@ -43,7 +43,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T10:20:11+00:00",
-      "updated_at": "2026-12-04T06:54:21.797715+00:00",
+      "updated_at": "2026-12-04T09:57:11.020945+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -95,7 +95,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:36:27+00:00",
-      "updated_at": "2026-12-04T06:54:21.797766+00:00",
+      "updated_at": "2026-12-04T09:57:11.020987+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -163,7 +163,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T21:24:49+00:00",
-      "updated_at": "2026-12-04T06:54:21.797793+00:00",
+      "updated_at": "2026-12-04T09:57:11.021007+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -211,7 +211,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T04:50:35+00:00",
-      "updated_at": "2026-12-04T06:54:21.797814+00:00",
+      "updated_at": "2026-12-04T09:57:11.021022+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -262,7 +262,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:47:29+00:00",
-      "updated_at": "2026-12-04T06:54:21.797833+00:00",
+      "updated_at": "2026-12-04T09:57:11.021036+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -314,7 +314,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:24:49+00:00",
-      "updated_at": "2026-12-04T06:54:21.797851+00:00",
+      "updated_at": "2026-12-04T09:57:11.021048+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -331,42 +331,36 @@
       ]
     },
     {
-      "id": "e855c73667c14a4f",
-      "signature": "e855c73667c14a4f",
+      "id": "1cb09c5e33906400",
+      "signature": "1cb09c5e33906400",
       "labels": [
         "単独報道"
       ],
-      "check_status": "gemini",
-      "headline_ja": "ダートマス・ヘルスが7,642万ドルの期末営業損失を計上",
-      "summary_ja": "ダートマス・ヘルスが7,642万ドルの期末営業損失を計上したと報じられている。ニューハンプシャー州レバノンにあるダートマス・ヒッチコック・メディカル・センターの患者パビリオンの様子が伝えられている。記事は2026年12月3日に公開された。",
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
       "check": {
-        "agreed": [
-          "ダートマス・ヘルスが7,642万ドルの期末営業損失を計上したこと",
-          "ニューハンプシャー州レバノンのダートマス・ヒッチコック・メディカル・センターに関する言及があること"
-        ],
+        "agreed": [],
         "discrepancies": [],
-        "unconfirmed": [
-          "損失が発生した背景や詳細な要因",
-          "今後の財務改善に向けた具体的な対策"
-        ]
+        "unconfirmed": []
       },
-      "title": "Dartmouth Health posts $76.42 million year-end operating loss",
+      "title": "Where Soviet tanks once rolled, Uzbekistan and Afghanistan forge new ties",
       "source_count": 1,
       "regions": [
-        "アメリカ"
+        "世界"
       ],
       "countries": [
-        "Lebanon"
+        "Uzbekistan"
       ],
       "priority": true,
-      "latest_at": "2026-12-03T22:33:14+00:00",
-      "updated_at": "2026-12-04T06:54:21.797867+00:00",
+      "latest_at": "2026-12-04T07:36:12+00:00",
+      "updated_at": "2026-12-04T09:57:11.021058+00:00",
       "sources": [
         {
-          "source": "VTDigger",
-          "title": "Dartmouth Health posts $76.42 million year-end operating loss",
-          "url": "https://vtdigger.org/2026/12/03/dartmouth-health-posts-76-42-million-year-end-operating-loss/",
-          "published_at": "2026-12-03T22:33:14+00:00"
+          "source": "Al Jazeera English",
+          "title": "Where Soviet tanks once rolled, Uzbekistan and Afghanistan forge new ties",
+          "url": "https://www.aljazeera.com/news/2026/12/4/where-soviet-tanks-once-rolled-uzbekistan-and-afghanistan-forge-new-ties?traffic_source=rss",
+          "published_at": "2026-12-04T07:36:12+00:00"
         }
       ]
     },
@@ -401,7 +395,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T19:10:57+00:00",
-      "updated_at": "2026-12-04T06:54:21.797884+00:00",
+      "updated_at": "2026-12-04T09:57:11.021070+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -440,7 +434,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T18:16:17+00:00",
-      "updated_at": "2026-12-04T06:54:21.797898+00:00",
+      "updated_at": "2026-12-04T09:57:11.021079+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -480,7 +474,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:46:35+00:00",
-      "updated_at": "2026-12-04T06:54:21.797912+00:00",
+      "updated_at": "2026-12-04T09:57:11.021089+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -520,7 +514,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:26:47+00:00",
-      "updated_at": "2026-12-04T06:54:21.797924+00:00",
+      "updated_at": "2026-12-04T09:57:11.021097+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -562,7 +556,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T13:56:25+00:00",
-      "updated_at": "2026-12-04T06:54:21.797936+00:00",
+      "updated_at": "2026-12-04T09:57:11.021105+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -604,7 +598,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:31:39+00:00",
-      "updated_at": "2026-12-04T06:54:21.797948+00:00",
+      "updated_at": "2026-12-04T09:57:11.021113+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -644,7 +638,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T20:42:41+00:00",
-      "updated_at": "2026-12-04T06:54:21.797960+00:00",
+      "updated_at": "2026-12-04T09:57:11.021121+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -684,7 +678,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T15:58:11+00:00",
-      "updated_at": "2026-12-04T06:54:21.797971+00:00",
+      "updated_at": "2026-12-04T09:57:11.021129+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -724,7 +718,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T15:18:20+00:00",
-      "updated_at": "2026-12-04T06:54:21.797982+00:00",
+      "updated_at": "2026-12-04T09:57:11.021137+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -765,7 +759,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T15:05:19+00:00",
-      "updated_at": "2026-12-04T06:54:21.797999+00:00",
+      "updated_at": "2026-12-04T09:57:11.021148+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -814,7 +808,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T14:11:00+00:00",
-      "updated_at": "2026-12-04T06:54:21.798011+00:00",
+      "updated_at": "2026-12-04T09:57:11.021156+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -848,7 +842,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T11:31:45+00:00",
-      "updated_at": "2026-12-04T06:54:21.798023+00:00",
+      "updated_at": "2026-12-04T09:57:11.021164+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -882,7 +876,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T03:09:44+00:00",
-      "updated_at": "2026-12-04T06:54:21.798034+00:00",
+      "updated_at": "2026-12-04T09:57:11.021171+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -916,7 +910,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T01:04:56+00:00",
-      "updated_at": "2026-12-04T06:54:21.798045+00:00",
+      "updated_at": "2026-12-04T09:57:11.021179+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -950,7 +944,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T00:03:10+00:00",
-      "updated_at": "2026-12-04T06:54:21.798055+00:00",
+      "updated_at": "2026-12-04T09:57:11.021187+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -984,7 +978,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T12:40:28+00:00",
-      "updated_at": "2026-12-04T06:54:21.798066+00:00",
+      "updated_at": "2026-12-04T09:57:11.021194+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1018,7 +1012,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T11:33:37+00:00",
-      "updated_at": "2026-12-04T06:54:21.798077+00:00",
+      "updated_at": "2026-12-04T09:57:11.021205+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1052,7 +1046,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T22:03:24+00:00",
-      "updated_at": "2026-12-04T06:54:21.798094+00:00",
+      "updated_at": "2026-12-04T09:57:11.021213+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1086,7 +1080,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T14:51:15+00:00",
-      "updated_at": "2026-12-04T06:54:21.798105+00:00",
+      "updated_at": "2026-12-04T09:57:11.021220+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1120,7 +1114,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T11:35:34+00:00",
-      "updated_at": "2026-12-04T06:54:21.798116+00:00",
+      "updated_at": "2026-12-04T09:57:11.021227+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1154,7 +1148,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-25T14:03:18+00:00",
-      "updated_at": "2026-12-04T06:54:21.798143+00:00",
+      "updated_at": "2026-12-04T09:57:11.021235+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1165,8 +1159,8 @@
       ]
     },
     {
-      "id": "6bd46316b927278d",
-      "signature": "6bd46316b927278d",
+      "id": "10b03d26ad4cd75d",
+      "signature": "10b03d26ad4cd75d",
       "labels": [
         "複数社一致"
       ],
@@ -1178,8 +1172,8 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Senators rebuke Nvidia’s Huang in combative 3-hour hearing",
-      "source_count": 4,
+      "title": "Takeaways from Nvidia CEO Jensen Huang's grilling by US senators",
+      "source_count": 3,
       "regions": [
         "アジア",
         "アメリカ",
@@ -1187,26 +1181,20 @@
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-03T23:32:39+00:00",
-      "updated_at": "2026-12-04T06:54:21.798183+00:00",
+      "latest_at": "2026-12-04T09:00:00+00:00",
+      "updated_at": "2026-12-04T09:57:11.021259+00:00",
       "sources": [
         {
-          "source": "The Philadelphia Inquirer",
-          "title": "Senators rebuke Nvidia’s Huang in combative 3-hour hearing",
-          "url": "https://www.inquirer.com/news/nation-world/nvidia-jensen-huang-senate-testimony-20261203.html",
-          "published_at": "2026-12-03T23:32:39+00:00"
+          "source": "The Post and Courier",
+          "title": "Takeaways from Nvidia CEO Jensen Huang's grilling by US senators",
+          "url": "https://www.postandcourier.com/nation-world/news/takeaways-from-nvidia-ceo-jensen-huangs-grilling-by-us-senators/article_6cd28e86-fbc5-4df0-9342-4440abde1bff.html",
+          "published_at": "2026-12-04T09:00:00+00:00"
         },
         {
           "source": "BBC Asia",
           "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
           "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-03T23:02:31+00:00"
-        },
-        {
-          "source": "Bangor Daily News",
-          "title": "Takeaways from a combative Senate hearing for Nvidia CEO Jensen Huang",
-          "url": "https://www.bangordailynews.com/2026/12/03/nation/senate-hearing-nvidia-ceo-jensen-huang/",
-          "published_at": "2026-12-03T21:36:16+00:00"
+          "published_at": "2026-12-04T07:16:32+00:00"
         },
         {
           "source": "Al Jazeera English",
@@ -1235,8 +1223,8 @@
       ]
     },
     {
-      "id": "b2cf737381b603c5",
-      "signature": "b2cf737381b603c5",
+      "id": "aa38728c96ce16ff",
+      "signature": "aa38728c96ce16ff",
       "labels": [
         "複数社一致"
       ],
@@ -1248,17 +1236,23 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Hong Kong court finds ex-husband and in-laws guilty of influencer Abby Choi’s murder",
-      "source_count": 2,
+      "title": "Hong Kong court convicts ex-husband, in-laws of Abby Choi’s gruesome murder",
+      "source_count": 3,
       "regions": [
         "アジア",
         "世界"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-04T05:24:48+00:00",
-      "updated_at": "2026-12-04T06:54:21.798206+00:00",
+      "latest_at": "2026-12-04T08:20:17+00:00",
+      "updated_at": "2026-12-04T09:57:11.021275+00:00",
       "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Hong Kong court convicts ex-husband, in-laws of Abby Choi’s gruesome murder",
+          "url": "https://www.aljazeera.com/news/2026/12/4/hong-kong-court-convicts-ex-husband-in-laws-of-abby-chois-gruesome-murder?traffic_source=rss",
+          "published_at": "2026-12-04T08:20:17+00:00"
+        },
         {
           "source": "The Guardian World",
           "title": "Hong Kong court finds ex-husband and in-laws guilty of influencer Abby Choi’s murder",
@@ -1267,9 +1261,244 @@
         },
         {
           "source": "BBC Asia",
-          "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
+          "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
           "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-04T04:38:48+00:00"
+        }
+      ]
+    },
+    {
+      "id": "f3bd1c75d860ee3e",
+      "signature": "f3bd1c75d860ee3e",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
+      "source_count": 2,
+      "regions": [
+        "アフリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-04T09:35:40+00:00",
+      "updated_at": "2026-12-04T09:57:11.021286+00:00",
+      "sources": [
+        {
+          "source": "BBC Africa",
+          "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
+          "url": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-04T09:35:40+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "UNESCO approval of Algeria’s zellige mosaic art reignites Morocco row",
+          "url": "https://www.aljazeera.com/news/2026/12/3/unesco-approval-of-algerias-zellige-mosaic-art-reignites-morocco-row?traffic_source=rss",
+          "published_at": "2026-12-03T23:06:42+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ebbb281b45959100",
+      "signature": "ebbb281b45959100",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Harvesting Uncertainty: How Federal Agricultural Cuts Affect Farmers",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-04T08:30:00+00:00",
+      "updated_at": "2026-12-04T09:57:11.021297+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Harvesting Uncertainty: How Federal Agricultural Cuts Affect Farmers",
+          "url": "https://www.stltoday.com/online_features/community_cares/article_4c913e50-41d8-518a-a5fe-c0b51a1cfdc1.html",
+          "published_at": "2026-12-04T08:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Harvesting Uncertainty: How Federal Agricultural Cuts Affect Farmers",
+          "url": "https://buffalonews.com/online_features/community_cares/article_1c0fba1d-bda3-5b71-82dc-7e8dc4614506.html",
+          "published_at": "2026-12-04T08:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "88656e893fdc3dd8",
+      "signature": "88656e893fdc3dd8",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Winter Weather Readiness: 7 Questions to Ask Before Powering Up the Snow Thrower",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-04T08:30:00+00:00",
+      "updated_at": "2026-12-04T09:57:11.021307+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Winter Weather Readiness: 7 Questions to Ask Before Powering Up the Snow Thrower",
+          "url": "https://www.stltoday.com/online_features/green_living/article_cf9434e2-8d67-59b3-9838-6277d9ff2f61.html",
+          "published_at": "2026-12-04T08:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Winter Weather Readiness: 7 Questions to Ask Before Powering Up the Snow Thrower",
+          "url": "https://buffalonews.com/online_features/green_living/article_cb6c7c25-05ec-5dde-b162-a824384c7f6b.html",
+          "published_at": "2026-12-04T08:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "47314afd0baf1510",
+      "signature": "47314afd0baf1510",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Still Time For A Flu Shot: Pharmacists Answer Common Questions",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-04T08:30:00+00:00",
+      "updated_at": "2026-12-04T09:57:11.021318+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Still Time For A Flu Shot: Pharmacists Answer Common Questions",
+          "url": "https://www.stltoday.com/online_features/health_and_wellness/article_41dc2a06-3a14-5888-815f-c3b9b4220d9a.html",
+          "published_at": "2026-12-04T08:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Still Time For A Flu Shot: Pharmacists Answer Common Questions",
+          "url": "https://buffalonews.com/online_features/health_and_wellness/article_2dadbf86-59f3-58aa-a39e-2bd95ce29ddf.html",
+          "published_at": "2026-12-04T08:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "786389bfc5740b19",
+      "signature": "786389bfc5740b19",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "The Rewind: December 4",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-04T08:07:12+00:00",
+      "updated_at": "2026-12-04T09:57:11.021328+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "The Rewind: December 4",
+          "url": "https://www.stltoday.com/newsletter-templates/paid/rewind/article_6583e8cc-24a1-57ca-9345-ca62527452e5.html",
+          "published_at": "2026-12-04T08:07:12+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "The Rewind: December 4",
+          "url": "https://buffalonews.com/newsletter-templates/paid/rewind/article_d9120bd8-41fe-508f-930c-2189b3011fa3.html",
+          "published_at": "2026-12-04T08:00:53+00:00"
+        }
+      ]
+    },
+    {
+      "id": "cde7eb72a5be87a0",
+      "signature": "cde7eb72a5be87a0",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Riots linked to Papua independence movement kill at least 62 in Indonesia",
+      "source_count": 2,
+      "regions": [
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-04T07:38:20+00:00",
+      "updated_at": "2026-12-04T09:57:11.021342+00:00",
+      "sources": [
+        {
+          "source": "The Guardian World",
+          "title": "Riots linked to Papua independence movement kill at least 62 in Indonesia",
+          "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia",
+          "published_at": "2026-12-04T07:38:20+00:00"
+        },
+        {
+          "source": "The Guardian World",
+          "title": "At least 38 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
+          "url": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary",
+          "published_at": "2026-12-03T13:55:56+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "17 killed in Indonesia’s Papua region in independence anniversary unrest",
+          "url": "https://www.aljazeera.com/news/2026/12/2/17-killed-in-indonesias-papua-region-in-independence-anniversary-unrest?traffic_source=rss",
+          "published_at": "2026-12-02T16:08:12+00:00"
         }
       ]
     },
@@ -1295,7 +1524,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T05:24:32+00:00",
-      "updated_at": "2026-12-04T06:54:21.798223+00:00",
+      "updated_at": "2026-12-04T09:57:11.021353+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1308,44 +1537,6 @@
           "title": "Canada’s controversial bill to fast-track projects clears House of Commons",
           "url": "https://www.aljazeera.com/news/2026/12/4/canadas-controversial-bill-to-fast-track-projects-clears-house-of-commons?traffic_source=rss",
           "published_at": "2026-12-04T02:03:44+00:00"
-        }
-      ]
-    },
-    {
-      "id": "d656660f3f3aeab5",
-      "signature": "d656660f3f3aeab5",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "JONAH GOLDBERG: Trump could learn a few lessons from President Xi",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-04T05:01:46+00:00",
-      "updated_at": "2026-12-04T06:54:21.798240+00:00",
-      "sources": [
-        {
-          "source": "Las Vegas Review-Journal",
-          "title": "JONAH GOLDBERG: Trump could learn a few lessons from President Xi",
-          "url": "https://www.reviewjournal.com/opinion/jonah-goldberg-trump-could-learn-a-few-lessons-from-president-xi-3922652/",
-          "published_at": "2026-12-04T05:01:46+00:00"
-        },
-        {
-          "source": "The Post and Courier",
-          "title": "Goldberg: Trump could learn a few lessons from President Xi",
-          "url": "https://www.postandcourier.com/opinion/commentary/xi-trump-democratic-autocratic/article_3d2f845e-b7a2-4c49-a205-54d12ec294c0.html",
-          "published_at": "2026-12-03T21:30:00+00:00"
         }
       ]
     },
@@ -1372,7 +1563,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T04:22:31+00:00",
-      "updated_at": "2026-12-04T06:54:21.798255+00:00",
+      "updated_at": "2026-12-04T09:57:11.021364+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1385,45 +1576,6 @@
           "title": "Rapturous scenes as Venezuela opposition leader returns from exile",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/rapturous-scenes-as-venezuela-opposition-leader-returns-from-exile?traffic_source=rss",
           "published_at": "2026-12-04T03:07:38+00:00"
-        }
-      ]
-    },
-    {
-      "id": "38c713d89fc9b70f",
-      "signature": "38c713d89fc9b70f",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Trump issues 63 pardons and commutations, White House says",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-04T01:22:39+00:00",
-      "updated_at": "2026-12-04T06:54:21.798271+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Trump issues 63 pardons and commutations, White House says",
-          "url": "https://www.aljazeera.com/news/2026/12/4/white-house-says-trump-has-issued-63-pardons-and-commutations?traffic_source=rss",
-          "published_at": "2026-12-04T01:22:39+00:00"
-        },
-        {
-          "source": "Anchorage Daily News",
-          "title": "Trump signs 63 pardons and commutations, including for drug charges and Clean Air Act violations",
-          "url": "https://www.adn.com/nation-world/2026/12/03/trump-signs-63-pardons-and-commutations-including-for-drug-charges-and-clean-air-act-violations/",
-          "published_at": "2026-12-03T21:50:05+00:00"
         }
       ]
     },
@@ -1449,7 +1601,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-03T21:09:36+00:00",
-      "updated_at": "2026-12-04T06:54:21.798289+00:00",
+      "updated_at": "2026-12-04T09:57:11.021374+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1488,7 +1640,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-03T19:04:01+00:00",
-      "updated_at": "2026-12-04T06:54:21.798304+00:00",
+      "updated_at": "2026-12-04T09:57:11.021385+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1501,44 +1653,6 @@
           "title": "Ethiopia backs plans for Prime Minister Abiy to become president",
           "url": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-03T18:50:25+00:00"
-        }
-      ]
-    },
-    {
-      "id": "871d2aa9115545d9",
-      "signature": "871d2aa9115545d9",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "At least 38 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
-      "source_count": 2,
-      "regions": [
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-03T13:55:56+00:00",
-      "updated_at": "2026-12-04T06:54:21.798319+00:00",
-      "sources": [
-        {
-          "source": "The Guardian World",
-          "title": "At least 38 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
-          "url": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary",
-          "published_at": "2026-12-03T13:55:56+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "17 killed in Indonesia’s Papua region in independence anniversary unrest",
-          "url": "https://www.aljazeera.com/news/2026/12/2/17-killed-in-indonesias-papua-region-in-independence-anniversary-unrest?traffic_source=rss",
-          "published_at": "2026-12-02T16:08:12+00:00"
         }
       ]
     }
