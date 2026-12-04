@@ -1,0 +1,44 @@
+name: LYTORA 記事の下書き生成
+
+# 既存のワークフローには一切手を入れない、追加だけのワークフロー。
+# 翻訳ワークフロー（LYTORA 見出し翻訳）が終わったら自動で動き、
+# draft.py が確かめカードの上位から「記事の型」の下書きを作って
+# data/article-drafts.json をコミットする。
+# 保険として3時間ごとの定期実行も入れてある（作るものが無ければ何もしない）。
+# 公開はしない。下書きまで。
+
+on:
+  workflow_run:
+    workflows: ["LYTORA 見出し翻訳"]
+    types: [completed]
+  schedule:
+    - cron: "55 */3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Draft articles (記事の型の下書き生成)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python draft.py
+
+      - name: Commit article drafts
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@github.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "記事の下書きを更新"
+          git push
