@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-04T04:05:41.272836+00:00",
+  "generated_at": "2026-12-04T06:52:14.515594+00:00",
   "api_usage": {
     "date": "2026-12-04",
-    "calls": 18,
+    "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 33,
+  "count": 37,
   "drafts": [
     {
       "id": "8f76d88bf21884a9",
@@ -43,7 +43,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T10:20:11+00:00",
-      "updated_at": "2026-12-04T04:05:21.969616+00:00",
+      "updated_at": "2026-12-04T06:52:04.669699+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -95,7 +95,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:36:27+00:00",
-      "updated_at": "2026-12-04T04:05:21.969669+00:00",
+      "updated_at": "2026-12-04T06:52:04.669750+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -163,7 +163,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T21:24:49+00:00",
-      "updated_at": "2026-12-04T04:05:21.969696+00:00",
+      "updated_at": "2026-12-04T06:52:04.669769+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -211,7 +211,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T04:50:35+00:00",
-      "updated_at": "2026-12-04T04:05:21.969717+00:00",
+      "updated_at": "2026-12-04T06:52:04.669783+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -262,7 +262,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:47:29+00:00",
-      "updated_at": "2026-12-04T04:05:21.969735+00:00",
+      "updated_at": "2026-12-04T06:52:04.669795+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -314,7 +314,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:24:49+00:00",
-      "updated_at": "2026-12-04T04:05:21.969754+00:00",
+      "updated_at": "2026-12-04T06:52:04.669809+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -360,7 +360,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T22:33:14+00:00",
-      "updated_at": "2026-12-04T04:05:21.969770+00:00",
+      "updated_at": "2026-12-04T06:52:04.669818+00:00",
       "sources": [
         {
           "source": "VTDigger",
@@ -401,7 +401,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T19:10:57+00:00",
-      "updated_at": "2026-12-04T04:05:22.789280+00:00",
+      "updated_at": "2026-12-04T06:52:04.669830+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -440,7 +440,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T18:16:17+00:00",
-      "updated_at": "2026-12-04T04:05:22.789305+00:00",
+      "updated_at": "2026-12-04T06:52:04.669839+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -480,7 +480,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:46:35+00:00",
-      "updated_at": "2026-12-04T04:05:22.789322+00:00",
+      "updated_at": "2026-12-04T06:52:04.669848+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -520,7 +520,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:26:47+00:00",
-      "updated_at": "2026-12-04T04:05:28.748759+00:00",
+      "updated_at": "2026-12-04T06:52:04.669856+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -562,7 +562,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T13:56:25+00:00",
-      "updated_at": "2026-12-04T04:05:34.146116+00:00",
+      "updated_at": "2026-12-04T06:52:04.669864+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -604,7 +604,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:31:39+00:00",
-      "updated_at": "2026-12-04T04:05:35.393591+00:00",
+      "updated_at": "2026-12-04T06:52:04.669871+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -644,7 +644,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T20:42:41+00:00",
-      "updated_at": "2026-12-04T04:05:36.490312+00:00",
+      "updated_at": "2026-12-04T06:52:04.669879+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -660,13 +660,19 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "イエメン南部分離主義勢力、フーシ派の勢力拡大に乗じて再起の機会をうかがう",
+      "summary_ja": "イエメンの分離主義勢力である南部暫定評議会が、政府側の損失とフーシ派の勢力拡大を利用して勢力を立て直す機会を見出していることが報じられた。この動向は、同国の複雑な内戦状況における新たなパワーバランスの変化を示唆している。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "イエメンの南部分離主義勢力（南部暫定評議会）が再起の機会を探っていること",
+          "フーシ派の利益や政府の損失が背景にあること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "南部暫定評議会による具体的な再起の行動や軍事衝突の有無",
+          "政府側が被った損失の具体的な規模"
+        ]
       },
       "title": "Yemen’s southern separatists see opening for resurgence after Houthi gains",
       "source_count": 1,
@@ -678,7 +684,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T15:58:11+00:00",
-      "updated_at": "2026-12-04T04:05:41.272523+00:00",
+      "updated_at": "2026-12-04T06:52:04.669887+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -694,13 +700,19 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "国連、アメリカからカメルーンへ強制送還された第三国移民への支援を打ち切りへ",
+      "summary_ja": "国際移住機関（IOM）がBBCに対して明らかにしたところによると、カメルーンが同国へ送還された移民の生活環境の改善を拒否したことを受け、国連による支援が終了するという。この措置は、米国からカメルーンに送還された第三国からの移民を対象としている。詳細については、カメルーン側の対応が理由であると報じられている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "国連（国際移住機関）が、米国からカメルーンへ強制送還された第三国移民への支援を終了する意向であること",
+          "支援終了の背景に、カメルーン側が移民の環境改善を拒否したという事情があること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "支援打ち切りが実際にいつ発効するのか、あるいはすでに完了しているのかの詳細",
+          "支援対象となった第三国移民の正確な人数や国籍"
+        ]
       },
       "title": "UN tells BBC it's ending support for third country migrants deported from US to Cameroon",
       "source_count": 1,
@@ -712,7 +724,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T15:18:20+00:00",
-      "updated_at": "2026-12-04T04:05:41.272551+00:00",
+      "updated_at": "2026-12-04T06:52:08.947796+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -728,13 +740,20 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "2026年CAFアワード：受賞者、反応、最新ニュースのライブ中継と事前情報",
+      "summary_ja": "ナイジェリアのラゴスで開催される2026年CAFアワード授賞式について報じている。Al Jazeera Englishによると、授賞式はグリニッジ標準時（GMT）の18:00に予定されている。男子部門ではアシュラフ・ハキミとサディオ・マネが有力候補とされ、女子部門ではカメルーンのモニーク・ンゴックがノミネートをリードしている。授賞式の模様や受賞者発表、最新ニュースについてライブブログなどで伝える内容となっている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "2026年のCAFアワードが開催されること",
+          "男子の有力候補としてアシュラフ・ハキミとサディオ・マネの名前が挙げられていること",
+          "女子部門のノミネートに関してカメルーンのモニーク・ンゴックが言及されていること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "実際にどの選手が受賞したのかという結果の詳細",
+          "授賞式における各関係者の実際の反応や発言の詳細"
+        ]
       },
       "title": "CAF Awards 2026 live: Winners, reactions and latest news",
       "source_count": 1,
@@ -746,7 +765,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T15:05:19+00:00",
-      "updated_at": "2026-12-04T04:05:41.272574+00:00",
+      "updated_at": "2026-12-04T06:52:11.106255+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -768,13 +787,22 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "アルバニア、抗議活動抑制にイスラエル製ドローンを使用",
+      "summary_ja": "週末に行われた大規模な反政府デモの際、アルバニア警察がイスラエル製のドローンを使用して人々に催涙ガスを投下したと報じられている。この出来事は週末に発生した抗議活動に関連しており、警察によるドローンの使用が確認されている。報道によれば、一連の対応はデモを抑制する目的で行われたという。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "アルバニア警察が反政府デモで使用された",
+          "イスラエル製のドローンが使われた",
+          "催涙ガスが使用された",
+          "週末に大規模なデモが行われた"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "催涙ガスの被害を受けた正確な人数",
+          "使用されたドローンの具体的な型番や機数",
+          "デモ参加者側の具体的な要求や規模の全容"
+        ]
       },
       "title": "Albania uses Israeli drones to curb protests",
       "source_count": 1,
@@ -786,7 +814,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T14:11:00+00:00",
-      "updated_at": "2026-12-04T04:05:41.272588+00:00",
+      "updated_at": "2026-12-04T06:52:12.446344+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -820,7 +848,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T11:31:45+00:00",
-      "updated_at": "2026-12-04T04:05:41.272600+00:00",
+      "updated_at": "2026-12-04T06:52:14.515357+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -854,7 +882,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T03:09:44+00:00",
-      "updated_at": "2026-12-04T04:05:41.272613+00:00",
+      "updated_at": "2026-12-04T06:52:14.515391+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -888,7 +916,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T01:04:56+00:00",
-      "updated_at": "2026-12-04T04:05:41.272625+00:00",
+      "updated_at": "2026-12-04T06:52:14.515400+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -922,7 +950,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T00:03:10+00:00",
-      "updated_at": "2026-12-04T04:05:41.272637+00:00",
+      "updated_at": "2026-12-04T06:52:14.515408+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -956,7 +984,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T12:40:28+00:00",
-      "updated_at": "2026-12-04T04:05:41.272650+00:00",
+      "updated_at": "2026-12-04T06:52:14.515417+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -990,7 +1018,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T11:33:37+00:00",
-      "updated_at": "2026-12-04T04:05:41.272662+00:00",
+      "updated_at": "2026-12-04T06:52:14.515425+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1024,7 +1052,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T22:03:24+00:00",
-      "updated_at": "2026-12-04T04:05:41.272674+00:00",
+      "updated_at": "2026-12-04T06:52:14.515433+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1058,7 +1086,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T14:51:15+00:00",
-      "updated_at": "2026-12-04T04:05:41.272687+00:00",
+      "updated_at": "2026-12-04T06:52:14.515441+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1092,7 +1120,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T11:35:34+00:00",
-      "updated_at": "2026-12-04T04:05:41.272700+00:00",
+      "updated_at": "2026-12-04T06:52:14.515450+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1126,7 +1154,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-25T14:03:18+00:00",
-      "updated_at": "2026-12-04T04:05:41.272712+00:00",
+      "updated_at": "2026-12-04T06:52:14.515459+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1160,7 +1188,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-03T23:32:39+00:00",
-      "updated_at": "2026-12-04T04:05:41.272757+00:00",
+      "updated_at": "2026-12-04T06:52:14.515492+00:00",
       "sources": [
         {
           "source": "The Philadelphia Inquirer",
@@ -1207,6 +1235,160 @@
       ]
     },
     {
+      "id": "b2cf737381b603c5",
+      "signature": "b2cf737381b603c5",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Hong Kong court finds ex-husband and in-laws guilty of influencer Abby Choi’s murder",
+      "source_count": 2,
+      "regions": [
+        "アジア",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-04T05:24:48+00:00",
+      "updated_at": "2026-12-04T06:52:14.515507+00:00",
+      "sources": [
+        {
+          "source": "The Guardian World",
+          "title": "Hong Kong court finds ex-husband and in-laws guilty of influencer Abby Choi’s murder",
+          "url": "https://www.theguardian.com/world/2026/dec/04/hong-kong-court-finds-ex-husband-and-in-laws-guilty-of-influencer-abby-chois",
+          "published_at": "2026-12-04T05:24:48+00:00"
+        },
+        {
+          "source": "BBC Asia",
+          "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
+          "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-04T04:38:48+00:00"
+        }
+      ]
+    },
+    {
+      "id": "66bd0feeb3999794",
+      "signature": "66bd0feeb3999794",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure projects",
+      "source_count": 2,
+      "regions": [
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-04T05:24:32+00:00",
+      "updated_at": "2026-12-04T06:52:14.515519+00:00",
+      "sources": [
+        {
+          "source": "The Guardian World",
+          "title": "Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure projects",
+          "url": "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics",
+          "published_at": "2026-12-04T05:24:32+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Canada’s controversial bill to fast-track projects clears House of Commons",
+          "url": "https://www.aljazeera.com/news/2026/12/4/canadas-controversial-bill-to-fast-track-projects-clears-house-of-commons?traffic_source=rss",
+          "published_at": "2026-12-04T02:03:44+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d656660f3f3aeab5",
+      "signature": "d656660f3f3aeab5",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "JONAH GOLDBERG: Trump could learn a few lessons from President Xi",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-04T05:01:46+00:00",
+      "updated_at": "2026-12-04T06:52:14.515531+00:00",
+      "sources": [
+        {
+          "source": "Las Vegas Review-Journal",
+          "title": "JONAH GOLDBERG: Trump could learn a few lessons from President Xi",
+          "url": "https://www.reviewjournal.com/opinion/jonah-goldberg-trump-could-learn-a-few-lessons-from-president-xi-3922652/",
+          "published_at": "2026-12-04T05:01:46+00:00"
+        },
+        {
+          "source": "The Post and Courier",
+          "title": "Goldberg: Trump could learn a few lessons from President Xi",
+          "url": "https://www.postandcourier.com/opinion/commentary/xi-trump-democratic-autocratic/article_3d2f845e-b7a2-4c49-a205-54d12ec294c0.html",
+          "published_at": "2026-12-03T21:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "aa701c17ab0a78c6",
+      "signature": "aa701c17ab0a78c6",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Exiled opposition leader Edmundo González returns to Venezuela",
+      "source_count": 2,
+      "regions": [
+        "世界",
+        "中南米"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-04T04:22:31+00:00",
+      "updated_at": "2026-12-04T06:52:14.515542+00:00",
+      "sources": [
+        {
+          "source": "BBC Latin America",
+          "title": "Exiled opposition leader Edmundo González returns to Venezuela",
+          "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-04T04:22:31+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Rapturous scenes as Venezuela opposition leader returns from exile",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/rapturous-scenes-as-venezuela-opposition-leader-returns-from-exile?traffic_source=rss",
+          "published_at": "2026-12-04T03:07:38+00:00"
+        }
+      ]
+    },
+    {
       "id": "38c713d89fc9b70f",
       "signature": "38c713d89fc9b70f",
       "labels": [
@@ -1229,7 +1411,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T01:22:39+00:00",
-      "updated_at": "2026-12-04T04:05:41.272778+00:00",
+      "updated_at": "2026-12-04T06:52:14.515554+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1267,7 +1449,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-03T21:09:36+00:00",
-      "updated_at": "2026-12-04T04:05:41.272796+00:00",
+      "updated_at": "2026-12-04T06:52:14.515565+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1306,7 +1488,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-03T19:04:01+00:00",
-      "updated_at": "2026-12-04T04:05:41.272814+00:00",
+      "updated_at": "2026-12-04T06:52:14.515578+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1344,7 +1526,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-03T13:55:56+00:00",
-      "updated_at": "2026-12-04T04:05:41.272831+00:00",
+      "updated_at": "2026-12-04T06:52:14.515590+00:00",
       "sources": [
         {
           "source": "The Guardian World",
