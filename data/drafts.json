@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-04T18:49:14.756411+00:00",
+  "generated_at": "2026-12-04T21:41:35.536451+00:00",
   "api_usage": {
     "date": "2026-12-04",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 43,
+  "count": 45,
   "drafts": [
     {
       "id": "8f76d88bf21884a9",
@@ -43,7 +43,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T10:20:11+00:00",
-      "updated_at": "2026-12-04T18:49:14.755682+00:00",
+      "updated_at": "2026-12-04T21:41:35.535929+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -95,7 +95,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:36:27+00:00",
-      "updated_at": "2026-12-04T18:49:14.755741+00:00",
+      "updated_at": "2026-12-04T21:41:35.535975+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -163,7 +163,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T21:24:49+00:00",
-      "updated_at": "2026-12-04T18:49:14.755770+00:00",
+      "updated_at": "2026-12-04T21:41:35.535995+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -211,7 +211,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T04:50:35+00:00",
-      "updated_at": "2026-12-04T18:49:14.755792+00:00",
+      "updated_at": "2026-12-04T21:41:35.536010+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -228,53 +228,36 @@
       ]
     },
     {
-      "id": "945a596df5b0a63d",
-      "signature": "945a596df5b0a63d",
+      "id": "abd509573d198634",
+      "signature": "abd509573d198634",
       "labels": [
-        "複数社一致",
-        "食い違いあり"
+        "単独報道"
       ],
-      "check_status": "gemini",
-      "headline_ja": "国連がイスラエルとヒズボラ、またはイスラエルのレバノン紛争における戦争犯罪の可能性を指摘",
-      "summary_ja": "国連人権事務所の調査により、レバノン紛争においてイスラエルとヒズボラ、またはイスラエル単独で戦争犯罪に関与した可能性があるとの見解が示されたことが報じられた。アルジャジーラによれば、国連の調査ではイスラエルがレバノンで戦争犯罪を犯したと信じる合理的な根拠があるとしている。一方、BBCによれば、イスラエルはこの報告書を偏向していると拒絶し、国連からのメッセージは「テロには見返りがある」というものだと主張している。",
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
       "check": {
-        "agreed": [
-          "国連の調査や機関が、レバノンにおけるイスラエルの戦争犯罪（の可能性）に関する見解や調査結果を示したこと",
-          "イスラエル側がこの問題に関連して何らかの反応を示していること"
-        ],
-        "discrepancies": [
-          "BBCの見出しでは「イスラエルとヒズボラの両方が戦争犯罪を犯した可能性がある」としているのに対し、Al Jazeeraの見出しでは「イスラエルがレバノンで戦争犯罪を犯した」とイスラエルを主体に報じている点",
-          "公開日時に約1時間の差がある点（Al Jazeeraが16:49、BBCが17:47）"
-        ],
-        "unconfirmed": [
-          "報告書の具体的な詳細や、ヒズボラに対する調査結果の詳細な内容",
-          "イスラエル政府の公式な報復措置や今後の対応"
-        ]
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
       },
-      "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
-      "source_count": 2,
+      "title": "Is Hezbollah losing its ability to get what it wants in Lebanon?",
+      "source_count": 1,
       "regions": [
-        "世界",
-        "中東"
+        "世界"
       ],
       "countries": [
         "Lebanon"
       ],
       "priority": true,
-      "latest_at": "2026-12-01T17:47:29+00:00",
-      "updated_at": "2026-12-04T18:49:14.755812+00:00",
+      "latest_at": "2026-12-04T21:04:24+00:00",
+      "updated_at": "2026-12-04T21:41:35.536022+00:00",
       "sources": [
         {
-          "source": "BBC Middle East",
-          "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
-          "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-01T17:47:29+00:00"
-        },
-        {
           "source": "Al Jazeera English",
-          "title": "UN: Israel committed war crimes in Lebanon",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/un-israel-committed-war-crimes-in-lebanon?traffic_source=rss",
-          "published_at": "2026-12-01T16:49:31+00:00"
+          "title": "Is Hezbollah losing its ability to get what it wants in Lebanon?",
+          "url": "https://www.aljazeera.com/news/2026/12/4/is-hezbollah-losing-its-ability-to-get-what-it-wants-in-lebanon?traffic_source=rss",
+          "published_at": "2026-12-04T21:04:24+00:00"
         }
       ]
     },
@@ -302,7 +285,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T14:55:25+00:00",
-      "updated_at": "2026-12-04T18:49:14.755829+00:00",
+      "updated_at": "2026-12-04T21:41:35.536031+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -336,7 +319,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T07:36:12+00:00",
-      "updated_at": "2026-12-04T18:49:14.755843+00:00",
+      "updated_at": "2026-12-04T21:41:35.536039+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -377,7 +360,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T19:10:57+00:00",
-      "updated_at": "2026-12-04T18:49:14.755859+00:00",
+      "updated_at": "2026-12-04T21:41:35.536050+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -416,7 +399,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T18:16:17+00:00",
-      "updated_at": "2026-12-04T18:49:14.755872+00:00",
+      "updated_at": "2026-12-04T21:41:35.536060+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -456,7 +439,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:46:35+00:00",
-      "updated_at": "2026-12-04T18:49:14.755885+00:00",
+      "updated_at": "2026-12-04T21:41:35.536069+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -496,7 +479,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:26:47+00:00",
-      "updated_at": "2026-12-04T18:49:14.755898+00:00",
+      "updated_at": "2026-12-04T21:41:35.536078+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -538,7 +521,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T13:56:25+00:00",
-      "updated_at": "2026-12-04T18:49:14.755910+00:00",
+      "updated_at": "2026-12-04T21:41:35.536088+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -580,7 +563,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:31:39+00:00",
-      "updated_at": "2026-12-04T18:49:14.755924+00:00",
+      "updated_at": "2026-12-04T21:41:35.536096+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -620,7 +603,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T20:42:41+00:00",
-      "updated_at": "2026-12-04T18:49:14.755937+00:00",
+      "updated_at": "2026-12-04T21:41:35.536105+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -660,7 +643,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T15:58:11+00:00",
-      "updated_at": "2026-12-04T18:49:14.755949+00:00",
+      "updated_at": "2026-12-04T21:41:35.536114+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -700,7 +683,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T15:18:20+00:00",
-      "updated_at": "2026-12-04T18:49:14.755964+00:00",
+      "updated_at": "2026-12-04T21:41:35.536122+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -743,7 +726,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T14:11:00+00:00",
-      "updated_at": "2026-12-04T18:49:14.755977+00:00",
+      "updated_at": "2026-12-04T21:41:35.536131+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -777,7 +760,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T11:31:45+00:00",
-      "updated_at": "2026-12-04T18:49:14.755990+00:00",
+      "updated_at": "2026-12-04T21:41:35.536139+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -811,7 +794,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T03:09:44+00:00",
-      "updated_at": "2026-12-04T18:49:14.756002+00:00",
+      "updated_at": "2026-12-04T21:41:35.536147+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -845,7 +828,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T01:04:56+00:00",
-      "updated_at": "2026-12-04T18:49:14.756013+00:00",
+      "updated_at": "2026-12-04T21:41:35.536155+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -879,13 +862,47 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T00:03:10+00:00",
-      "updated_at": "2026-12-04T18:49:14.756025+00:00",
+      "updated_at": "2026-12-04T21:41:35.536163+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Can Germany’s skills programme offer Namibia’s young people a way forward?",
           "url": "https://www.aljazeera.com/news/2026/12/2/can-germanys-skills-programme-offer-namibias-young-people-a-way-forward?traffic_source=rss",
           "published_at": "2026-12-02T00:03:10+00:00"
+        }
+      ]
+    },
+    {
+      "id": "4323a6d0445657e5",
+      "signature": "4323a6d0445657e5",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+      "source_count": 1,
+      "regions": [
+        "中東"
+      ],
+      "countries": [
+        "Lebanon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-01T17:47:29+00:00",
+      "updated_at": "2026-12-04T21:41:35.536170+00:00",
+      "sources": [
+        {
+          "source": "BBC Middle East",
+          "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+          "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-01T17:47:29+00:00"
         }
       ]
     },
@@ -913,81 +930,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:24:49+00:00",
-      "updated_at": "2026-12-04T18:49:14.756036+00:00",
+      "updated_at": "2026-12-04T21:41:35.536178+00:00",
       "sources": [
         {
           "source": "BBC Africa",
           "title": "More than 220 migrants die after boat capsizes off Mauritania, official says",
           "url": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-01T17:24:49+00:00"
-        }
-      ]
-    },
-    {
-      "id": "b54398a8d6a6eb0b",
-      "signature": "b54398a8d6a6eb0b",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Houthi strike on Saudi Arabia reportedly kills 60 Yemeni soldiers",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Yemen"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-01T12:40:28+00:00",
-      "updated_at": "2026-12-04T18:49:14.756048+00:00",
-      "sources": [
-        {
-          "source": "The Guardian World",
-          "title": "Houthi strike on Saudi Arabia reportedly kills 60 Yemeni soldiers",
-          "url": "https://www.theguardian.com/world/2026/dec/01/houthi-strike-saudi-arabia-reportedly-kills-yemeni-soldiers",
-          "published_at": "2026-12-01T12:40:28+00:00"
-        }
-      ]
-    },
-    {
-      "id": "fe00bd3bae86bc0d",
-      "signature": "fe00bd3bae86bc0d",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "UN group accuses Israel of crimes against humanity in Lebanon",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Lebanon"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-01T11:33:37+00:00",
-      "updated_at": "2026-12-04T18:49:14.756059+00:00",
-      "sources": [
-        {
-          "source": "The Guardian World",
-          "title": "UN group accuses Israel of crimes against humanity in Lebanon",
-          "url": "https://www.theguardian.com/world/2026/dec/01/israel-crimes-against-humanity-lebanon-hezbollah-un-report-human-rights",
-          "published_at": "2026-12-01T11:33:37+00:00"
         }
       ]
     },
@@ -1015,7 +964,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T22:03:24+00:00",
-      "updated_at": "2026-12-04T18:49:14.756070+00:00",
+      "updated_at": "2026-12-04T21:41:35.536186+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1049,7 +998,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T14:51:15+00:00",
-      "updated_at": "2026-12-04T18:49:14.756082+00:00",
+      "updated_at": "2026-12-04T21:41:35.536193+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1083,7 +1032,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T11:35:34+00:00",
-      "updated_at": "2026-12-04T18:49:14.756093+00:00",
+      "updated_at": "2026-12-04T21:41:35.536202+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1117,13 +1066,146 @@
       ],
       "priority": true,
       "latest_at": "2026-11-25T14:03:18+00:00",
-      "updated_at": "2026-12-04T18:49:14.756104+00:00",
+      "updated_at": "2026-12-04T21:41:35.536210+00:00",
       "sources": [
         {
           "source": "The Guardian World",
           "title": "Swiss tourist killed and British and Americans injured by elephants in Cameroon",
           "url": "https://www.theguardian.com/environment/2026/nov/25/swiss-tourist-killed-british-americans-injured-elephants-cameroon",
           "published_at": "2026-11-25T14:03:18+00:00"
+        }
+      ]
+    },
+    {
+      "id": "faf0841557aea396",
+      "signature": "faf0841557aea396",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Ex-Trump adviser sentenced to prison in classified documents case",
+      "source_count": 3,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-04T20:30:00+00:00",
+      "updated_at": "2026-12-04T21:41:35.536225+00:00",
+      "sources": [
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Ex-Trump adviser sentenced to prison in classified documents case",
+          "url": "https://www.staradvertiser.com/2026/12/04/breaking-news/ex-trump-adviser-sentenced-to-prison-in-classified-documents-case/",
+          "published_at": "2026-12-04T20:30:00+00:00"
+        },
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Trump adviser-turned-critic Bolton gets 6 months in prison in classified documents case",
+          "url": "https://www.stltoday.com/news/nation-world/government-politics/article_ee447430-b5db-54eb-ba77-7e861e5dc99f.html",
+          "published_at": "2026-12-04T19:03:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Trump adviser-turned-critic Bolton gets 6 months in prison in classified documents case",
+          "url": "https://buffalonews.com/news/nation-world/government-politics/article_655c6766-1160-5ad1-9841-a00fc07188e7.html",
+          "published_at": "2026-12-04T19:03:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8766347bd539ebfb",
+      "signature": "8766347bd539ebfb",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "U.S. unexpectedly loses 6,000 jobs in November as labor market stalls",
+      "source_count": 3,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-04T20:19:06+00:00",
+      "updated_at": "2026-12-04T21:41:35.536241+00:00",
+      "sources": [
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "U.S. unexpectedly loses 6,000 jobs in November as labor market stalls",
+          "url": "https://www.inquirer.com/wires/wp/job-losses-6000-labor-market-unemployemnt-immigration-20261204.html",
+          "published_at": "2026-12-04T20:19:06+00:00"
+        },
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "U.S. loses jobs in November as labor market loses momentum",
+          "url": "https://www.staradvertiser.com/2026/12/04/breaking-news/u-s-loses-jobs-in-november-as-labor-market-loses-momentum/",
+          "published_at": "2026-12-04T17:00:00+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "US job market shrinks as economy loses 6,000 jobs",
+          "url": "https://www.aljazeera.com/economy/2026/12/4/us-job-market-shrinks-as-economy-loses-6000-jobs?traffic_source=rss",
+          "published_at": "2026-12-04T15:30:01+00:00"
+        }
+      ]
+    },
+    {
+      "id": "5a4e97606165bd2f",
+      "signature": "5a4e97606165bd2f",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Judge lets Kennedy Center close for 2-year Trump remodel",
+      "source_count": 3,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-04T19:30:00+00:00",
+      "updated_at": "2026-12-04T21:41:35.536256+00:00",
+      "sources": [
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Judge lets Kennedy Center close for 2-year Trump remodel",
+          "url": "https://www.staradvertiser.com/2026/12/04/breaking-news/judge-lets-kennedy-center-close-for-2-year-trump-remodel/",
+          "published_at": "2026-12-04T19:30:00+00:00"
+        },
+        {
+          "source": "Anchorage Daily News",
+          "title": "Federal judge allows Kennedy Center to close for 2-year renovation in win for Trump-controlled board",
+          "url": "https://www.adn.com/nation-world/2026/12/04/federal-judge-allows-kennedy-center-to-close-for-2-year-renovation-in-win-for-trump-controlled-board/",
+          "published_at": "2026-12-04T18:11:17+00:00"
+        },
+        {
+          "source": "Bangor Daily News",
+          "title": "Federal judge allows Kennedy Center to close for 2-year renovation in win for Trump-controlled board",
+          "url": "https://www.bangordailynews.com/2026/12/04/nation/federal-judge-allows-kennedy-center-to-close-for-2-year-renovation-in-win-for-trump-controlled-board/",
+          "published_at": "2026-12-04T17:25:29+00:00"
         }
       ]
     },
@@ -1150,7 +1232,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T14:14:50+00:00",
-      "updated_at": "2026-12-04T18:49:14.756130+00:00",
+      "updated_at": "2026-12-04T21:41:35.536274+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1179,51 +1261,6 @@
       ]
     },
     {
-      "id": "608a2bb62bf63ee8",
-      "signature": "608a2bb62bf63ee8",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "The Latest: Trump signs 63 pardons and commutations, outpacing his first-term clemencies",
-      "source_count": 3,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-04T13:45:25+00:00",
-      "updated_at": "2026-12-04T18:49:14.756153+00:00",
-      "sources": [
-        {
-          "source": "Bangor Daily News",
-          "title": "The Latest: Trump signs 63 pardons and commutations, outpacing his first-term clemencies",
-          "url": "https://www.bangordailynews.com/2026/12/04/nation/the-latest-trump-signs-63-pardons-and-commutations-outpacing-his-first-term-clemencies/",
-          "published_at": "2026-12-04T13:45:25+00:00"
-        },
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Trump signs 63 pardons and commutations, including for drug charges and Clean Air Act violations",
-          "url": "https://www.inquirer.com/politics/nation/trump-signs-pardons-commutations-20261204.html",
-          "published_at": "2026-12-04T11:54:06+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Trump issues 63 pardons and commutations, White House says",
-          "url": "https://www.aljazeera.com/news/2026/12/4/white-house-says-trump-has-issued-63-pardons-and-commutations?traffic_source=rss",
-          "published_at": "2026-12-04T01:22:39+00:00"
-        }
-      ]
-    },
-    {
       "id": "aa38728c96ce16ff",
       "signature": "aa38728c96ce16ff",
       "labels": [
@@ -1246,7 +1283,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T08:20:17+00:00",
-      "updated_at": "2026-12-04T18:49:14.756175+00:00",
+      "updated_at": "2026-12-04T21:41:35.536289+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1265,6 +1302,197 @@
           "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
           "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-04T04:38:48+00:00"
+        }
+      ]
+    },
+    {
+      "id": "cc9e8bc061ec135a",
+      "signature": "cc9e8bc061ec135a",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Doctor connected to ‘plastic muscle’ scandal gets prison term. His bodybuilding ties run deep",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-04T21:30:00+00:00",
+      "updated_at": "2026-12-04T21:41:35.536301+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Doctor connected to ‘plastic muscle’ scandal gets prison term. His bodybuilding ties run deep",
+          "url": "https://www.stltoday.com/sports/professional/other/article_bff8fdd0-634e-5d7d-a376-4eaac3a0bbbf.html",
+          "published_at": "2026-12-04T21:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Doctor connected to ‘plastic muscle’ scandal gets prison term. His bodybuilding ties run deep",
+          "url": "https://buffalonews.com/sports/professional/other/article_44c83753-1686-5230-b28e-f3448089854e.html",
+          "published_at": "2026-12-04T21:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "496214e681120591",
+      "signature": "496214e681120591",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Supreme Court won’t halt firing squad execution of Nidal Hasan, who killed 13 people at Fort Hood",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-04T20:30:43+00:00",
+      "updated_at": "2026-12-04T21:41:35.536312+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "Supreme Court won’t halt firing squad execution of Nidal Hasan, who killed 13 people at Fort Hood",
+          "url": "https://www.adn.com/nation-world/2026/12/04/supreme-court-wont-halt-firing-squad-execution-of-nidal-hasan-who-killed-13-people-at-fort-hood/",
+          "published_at": "2026-12-04T20:30:43+00:00"
+        },
+        {
+          "source": "Bangor Daily News",
+          "title": "Supreme Court won’t halt firing squad execution of Nidal Hasan, who killed 13 people at Fort Hood",
+          "url": "https://www.bangordailynews.com/2026/12/04/nation/supreme-court-wont-halt-firing-squad-execution-of-nidal-hasan-who-killed-13-people-at-fort-hood/",
+          "published_at": "2026-12-04T19:20:39+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8f232fbf3036d913",
+      "signature": "8f232fbf3036d913",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "MLB belongs to its youngest stars. Paul Skenes says labor 'fight' is for future",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-04T20:30:00+00:00",
+      "updated_at": "2026-12-04T21:41:35.536323+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "MLB belongs to its youngest stars. Paul Skenes says labor 'fight' is for future",
+          "url": "https://www.stltoday.com/sports/professional/mlb/article_6bc46342-ae9e-5891-8327-fcaf8ee4ed79.html",
+          "published_at": "2026-12-04T20:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "MLB belongs to its youngest stars. Paul Skenes says labor 'fight' is for future",
+          "url": "https://buffalonews.com/sports/professional/mlb/article_ffaaac86-6102-5f5f-899f-eaee1522fbf4.html",
+          "published_at": "2026-12-04T20:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "219bca558710157c",
+      "signature": "219bca558710157c",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Between the Notes: The Wallflowers in concert — A little more heart, a lot more rock 'n' roll",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-04T20:00:00+00:00",
+      "updated_at": "2026-12-04T21:41:35.536335+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Between the Notes: The Wallflowers in concert — A little more heart, a lot more rock 'n' roll",
+          "url": "https://www.stltoday.com/life-entertainment/article_f6f64b81-e468-54e9-8fc1-2fa58fcded39.html",
+          "published_at": "2026-12-04T20:00:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Between the Notes: The Wallflowers in concert — A little more heart, a lot more rock 'n' roll",
+          "url": "https://buffalonews.com/life-entertainment/article_9548debc-8f63-5147-8045-3138fcd24948.html",
+          "published_at": "2026-12-04T20:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "bdc0ea932b75cb7c",
+      "signature": "bdc0ea932b75cb7c",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Trump backs Nvidia’s Jensen Huang despite bipartisan grilling",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-04T19:00:00+00:00",
+      "updated_at": "2026-12-04T21:41:35.536347+00:00",
+      "sources": [
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Trump backs Nvidia’s Jensen Huang despite bipartisan grilling",
+          "url": "https://www.staradvertiser.com/2026/12/04/breaking-news/trump-backs-nvidias-jensen-huang-despite-bipartisan-grilling/",
+          "published_at": "2026-12-04T19:00:00+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Trump defends Jensen Huang after Senate grilling",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/trump-defends-jensen-huang-after-senate-grilling?traffic_source=rss",
+          "published_at": "2026-12-04T15:44:36+00:00"
         }
       ]
     },
@@ -1290,7 +1518,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T18:45:00+00:00",
-      "updated_at": "2026-12-04T18:49:14.756191+00:00",
+      "updated_at": "2026-12-04T21:41:35.536358+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1328,7 +1556,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T18:30:00+00:00",
-      "updated_at": "2026-12-04T18:49:14.756207+00:00",
+      "updated_at": "2026-12-04T21:41:35.536369+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1341,44 +1569,6 @@
           "title": "If 'baseball is thriving' why is MLB blowing itself up? Fans lose in lockout",
           "url": "https://buffalonews.com/sports/professional/mlb/article_aae177c0-8cbe-5812-88bf-0f51c531c678.html",
           "published_at": "2026-12-04T18:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "e2c7447d7e9a7194",
-      "signature": "e2c7447d7e9a7194",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Federal judge allows Kennedy Center to close for 2-year renovation in win for Trump-controlled board",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-04T18:11:17+00:00",
-      "updated_at": "2026-12-04T18:49:14.756224+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "Federal judge allows Kennedy Center to close for 2-year renovation in win for Trump-controlled board",
-          "url": "https://www.adn.com/nation-world/2026/12/04/federal-judge-allows-kennedy-center-to-close-for-2-year-renovation-in-win-for-trump-controlled-board/",
-          "published_at": "2026-12-04T18:11:17+00:00"
-        },
-        {
-          "source": "Bangor Daily News",
-          "title": "Federal judge allows Kennedy Center to close for 2-year renovation in win for Trump-controlled board",
-          "url": "https://www.bangordailynews.com/2026/12/04/nation/federal-judge-allows-kennedy-center-to-close-for-2-year-renovation-in-win-for-trump-controlled-board/",
-          "published_at": "2026-12-04T17:25:29+00:00"
         }
       ]
     },
@@ -1404,7 +1594,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T18:00:11+00:00",
-      "updated_at": "2026-12-04T18:49:14.756240+00:00",
+      "updated_at": "2026-12-04T21:41:35.536380+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1417,44 +1607,6 @@
           "title": "Your TV is now a holiday gift guide: Retail ads on streaming jumped 56% this season",
           "url": "https://buffalonews.com/life-entertainment/nation-world/movies-tv/article_345bc296-5a15-544f-9d4d-9230e075b0d6.html",
           "published_at": "2026-12-04T18:00:11+00:00"
-        }
-      ]
-    },
-    {
-      "id": "c8329ef77815aba4",
-      "signature": "c8329ef77815aba4",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Hegseth’s former chief of staff implores him to ‘call it quits’",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-04T17:59:33+00:00",
-      "updated_at": "2026-12-04T18:49:14.756257+00:00",
-      "sources": [
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Hegseth’s former chief of staff implores him to ‘call it quits’",
-          "url": "https://www.inquirer.com/news/nation-world/pete-hegseth-defense-secretary-former-chief-staff-joe-kasper-quit-generals-trump-20261204.html",
-          "published_at": "2026-12-04T17:59:33+00:00"
-        },
-        {
-          "source": "Anchorage Daily News",
-          "title": "Hegseth’s former chief of staff implores him to ‘call it quits’",
-          "url": "https://www.adn.com/alaska-news/military/2026/12/04/hegseths-former-chief-of-staff-implores-him-to-call-it-quits/",
-          "published_at": "2026-12-04T16:40:38+00:00"
         }
       ]
     },
@@ -1481,7 +1633,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T16:52:39+00:00",
-      "updated_at": "2026-12-04T18:49:14.756274+00:00",
+      "updated_at": "2026-12-04T21:41:35.536392+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1494,44 +1646,6 @@
           "title": "UNESCO approval of Algeria’s zellige mosaic art reignites Morocco row",
           "url": "https://www.aljazeera.com/news/2026/12/3/unesco-approval-of-algerias-zellige-mosaic-art-reignites-morocco-row?traffic_source=rss",
           "published_at": "2026-12-03T23:06:42+00:00"
-        }
-      ]
-    },
-    {
-      "id": "0e225187dd37cf82",
-      "signature": "0e225187dd37cf82",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "US-led force to enter Gaza in small step for Trump’s peace plan",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-04T16:26:22+00:00",
-      "updated_at": "2026-12-04T18:49:14.756292+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "US-led force to enter Gaza in small step for Trump’s peace plan",
-          "url": "https://www.adn.com/nation-world/2026/12/04/us-led-force-to-enter-gaza-in-small-step-for-trumps-peace-plan/",
-          "published_at": "2026-12-04T16:26:22+00:00"
-        },
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "U.S.-led force to enter Gaza in small step for Trump’s peace plan",
-          "url": "https://www.inquirer.com/news/nation-world/us-led-gaza-force-trump-peace-plan-20261204.html",
-          "published_at": "2026-12-04T12:06:46+00:00"
         }
       ]
     },
@@ -1558,7 +1672,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T12:41:08+00:00",
-      "updated_at": "2026-12-04T18:49:14.756338+00:00",
+      "updated_at": "2026-12-04T21:41:35.536414+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1593,44 +1707,6 @@
       ]
     },
     {
-      "id": "26082cdbbeecb289",
-      "signature": "26082cdbbeecb289",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Senators grill Huang on Nvidia chips reaching China. Here are 6 takeaways from the hearing",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-04T12:30:00+00:00",
-      "updated_at": "2026-12-04T18:49:14.756359+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Senators grill Huang on Nvidia chips reaching China. Here are 6 takeaways from the hearing",
-          "url": "https://www.stltoday.com/news/nation-world/government-politics/article_c077c6cc-fd35-551a-8a5f-cf21ca44ed8e.html",
-          "published_at": "2026-12-04T12:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Senators grill Huang on Nvidia chips reaching China. Here are 6 takeaways from the hearing",
-          "url": "https://buffalonews.com/news/nation-world/government-politics/article_d39d0aab-5c07-51fd-9554-3daca91b8241.html",
-          "published_at": "2026-12-04T12:30:00+00:00"
-        }
-      ]
-    },
-    {
       "id": "66bd0feeb3999794",
       "signature": "66bd0feeb3999794",
       "labels": [
@@ -1652,7 +1728,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T05:24:32+00:00",
-      "updated_at": "2026-12-04T18:49:14.756375+00:00",
+      "updated_at": "2026-12-04T21:41:35.536426+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1690,7 +1766,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-03T21:09:36+00:00",
-      "updated_at": "2026-12-04T18:49:14.756392+00:00",
+      "updated_at": "2026-12-04T21:41:35.536437+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1729,7 +1805,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-03T19:04:01+00:00",
-      "updated_at": "2026-12-04T18:49:14.756408+00:00",
+      "updated_at": "2026-12-04T21:41:35.536449+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
