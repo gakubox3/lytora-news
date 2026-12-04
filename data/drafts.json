@@ -1,6 +1,6 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-04T12:57:59.805102+00:00",
+  "generated_at": "2026-12-04T15:50:21.247518+00:00",
   "api_usage": {
     "date": "2026-12-04",
     "calls": 24,
@@ -43,7 +43,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T10:20:11+00:00",
-      "updated_at": "2026-12-04T12:57:59.804358+00:00",
+      "updated_at": "2026-12-04T15:50:21.246792+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -95,7 +95,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:36:27+00:00",
-      "updated_at": "2026-12-04T12:57:59.804420+00:00",
+      "updated_at": "2026-12-04T15:50:21.246850+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -163,7 +163,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T21:24:49+00:00",
-      "updated_at": "2026-12-04T12:57:59.804449+00:00",
+      "updated_at": "2026-12-04T15:50:21.246878+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -211,7 +211,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T04:50:35+00:00",
-      "updated_at": "2026-12-04T12:57:59.804470+00:00",
+      "updated_at": "2026-12-04T15:50:21.246900+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -262,7 +262,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:47:29+00:00",
-      "updated_at": "2026-12-04T12:57:59.804491+00:00",
+      "updated_at": "2026-12-04T15:50:21.246920+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -314,7 +314,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:24:49+00:00",
-      "updated_at": "2026-12-04T12:57:59.804510+00:00",
+      "updated_at": "2026-12-04T15:50:21.246940+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -327,6 +327,40 @@
           "title": "More than 100 killed after boat carrying migrants capsizes off Mauritania",
           "url": "https://www.aljazeera.com/news/2026/12/1/more-than-100-killed-after-boat-carrying-migrants-capsizes-off-mauritania?traffic_source=rss",
           "published_at": "2026-12-01T13:41:44+00:00"
+        }
+      ]
+    },
+    {
+      "id": "295b893c34ebe63e",
+      "signature": "295b893c34ebe63e",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Botswana Star diamond set for world tour before it is cut up and auctioned",
+      "source_count": 1,
+      "regions": [
+        "アフリカ"
+      ],
+      "countries": [
+        "Botswana"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-04T14:55:25+00:00",
+      "updated_at": "2026-12-04T15:50:21.246955+00:00",
+      "sources": [
+        {
+          "source": "BBC Africa",
+          "title": "Botswana Star diamond set for world tour before it is cut up and auctioned",
+          "url": "https://www.bbc.co.uk/news/articles/c6j4rlg0ln0jo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-04T14:55:25+00:00"
         }
       ]
     },
@@ -354,7 +388,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T10:02:00+00:00",
-      "updated_at": "2026-12-04T12:57:59.804525+00:00",
+      "updated_at": "2026-12-04T15:50:21.246971+00:00",
       "sources": [
         {
           "source": "The Philadelphia Inquirer",
@@ -388,7 +422,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T07:36:12+00:00",
-      "updated_at": "2026-12-04T12:57:59.804541+00:00",
+      "updated_at": "2026-12-04T15:50:21.246984+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -429,7 +463,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T19:10:57+00:00",
-      "updated_at": "2026-12-04T12:57:59.804554+00:00",
+      "updated_at": "2026-12-04T15:50:21.246998+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -468,7 +502,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T18:16:17+00:00",
-      "updated_at": "2026-12-04T12:57:59.804567+00:00",
+      "updated_at": "2026-12-04T15:50:21.247011+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -508,7 +542,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:46:35+00:00",
-      "updated_at": "2026-12-04T12:57:59.804580+00:00",
+      "updated_at": "2026-12-04T15:50:21.247024+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -548,7 +582,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:26:47+00:00",
-      "updated_at": "2026-12-04T12:57:59.804592+00:00",
+      "updated_at": "2026-12-04T15:50:21.247037+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -590,7 +624,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T13:56:25+00:00",
-      "updated_at": "2026-12-04T12:57:59.804604+00:00",
+      "updated_at": "2026-12-04T15:50:21.247049+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -632,7 +666,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:31:39+00:00",
-      "updated_at": "2026-12-04T12:57:59.804616+00:00",
+      "updated_at": "2026-12-04T15:50:21.247061+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -672,7 +706,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T20:42:41+00:00",
-      "updated_at": "2026-12-04T12:57:59.804628+00:00",
+      "updated_at": "2026-12-04T15:50:21.247073+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -712,7 +746,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T15:58:11+00:00",
-      "updated_at": "2026-12-04T12:57:59.804641+00:00",
+      "updated_at": "2026-12-04T15:50:21.247086+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -752,60 +786,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T15:18:20+00:00",
-      "updated_at": "2026-12-04T12:57:59.804653+00:00",
+      "updated_at": "2026-12-04T15:50:21.247098+00:00",
       "sources": [
         {
           "source": "BBC Africa",
           "title": "UN tells BBC it's ending support for third country migrants deported from US to Cameroon",
           "url": "https://www.bbc.co.uk/news/articles/crgqxz05zz1jo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-02T15:18:20+00:00"
-        }
-      ]
-    },
-    {
-      "id": "4528971ad3520db1",
-      "signature": "4528971ad3520db1",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "2026年CAFアワード：受賞者、反応、最新ニュースのライブ中継と事前情報",
-      "summary_ja": "ナイジェリアのラゴスで開催される2026年CAFアワード授賞式について報じている。Al Jazeera Englishによると、授賞式はグリニッジ標準時（GMT）の18:00に予定されている。男子部門ではアシュラフ・ハキミとサディオ・マネが有力候補とされ、女子部門ではカメルーンのモニーク・ンゴックがノミネートをリードしている。授賞式の模様や受賞者発表、最新ニュースについてライブブログなどで伝える内容となっている。",
-      "check": {
-        "agreed": [
-          "2026年のCAFアワードが開催されること",
-          "男子の有力候補としてアシュラフ・ハキミとサディオ・マネの名前が挙げられていること",
-          "女子部門のノミネートに関してカメルーンのモニーク・ンゴックが言及されていること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "実際にどの選手が受賞したのかという結果の詳細",
-          "授賞式における各関係者の実際の反応や発言の詳細"
-        ]
-      },
-      "title": "CAF Awards 2026 live: Winners, reactions and latest news",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Cameroon"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-02T15:05:19+00:00",
-      "updated_at": "2026-12-04T12:57:59.804670+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "CAF Awards 2026 live: Winners, reactions and latest news",
-          "url": "https://www.aljazeera.com/sports/liveblog/2026/12/2/caf-awards-2026-live-winners-reactions-and-latest-news?traffic_source=rss",
-          "published_at": "2026-12-02T15:05:19+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "When are the 2026 CAF Awards, who are the favourites and how to watch them?",
-          "url": "https://www.aljazeera.com/sports/2026/12/1/when-are-the-2026-caf-awards-who-are-the-favourites-and-how-to-watch-them?traffic_source=rss",
-          "published_at": "2026-12-01T15:36:17+00:00"
         }
       ]
     },
@@ -842,7 +829,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T14:11:00+00:00",
-      "updated_at": "2026-12-04T12:57:59.804683+00:00",
+      "updated_at": "2026-12-04T15:50:21.247111+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -876,7 +863,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T11:31:45+00:00",
-      "updated_at": "2026-12-04T12:57:59.804695+00:00",
+      "updated_at": "2026-12-04T15:50:21.247123+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -910,7 +897,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T03:09:44+00:00",
-      "updated_at": "2026-12-04T12:57:59.804706+00:00",
+      "updated_at": "2026-12-04T15:50:21.247134+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -944,7 +931,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T01:04:56+00:00",
-      "updated_at": "2026-12-04T12:57:59.804716+00:00",
+      "updated_at": "2026-12-04T15:50:21.247145+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -978,13 +965,47 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T00:03:10+00:00",
-      "updated_at": "2026-12-04T12:57:59.804727+00:00",
+      "updated_at": "2026-12-04T15:50:21.247156+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Can Germany’s skills programme offer Namibia’s young people a way forward?",
           "url": "https://www.aljazeera.com/news/2026/12/2/can-germanys-skills-programme-offer-namibias-young-people-a-way-forward?traffic_source=rss",
           "published_at": "2026-12-02T00:03:10+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3ff2c796a992f54e",
+      "signature": "3ff2c796a992f54e",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "When are the 2026 CAF Awards, who are the favourites and how to watch them?",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Cameroon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-01T15:36:17+00:00",
+      "updated_at": "2026-12-04T15:50:21.247167+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "When are the 2026 CAF Awards, who are the favourites and how to watch them?",
+          "url": "https://www.aljazeera.com/sports/2026/12/1/when-are-the-2026-caf-awards-who-are-the-favourites-and-how-to-watch-them?traffic_source=rss",
+          "published_at": "2026-12-01T15:36:17+00:00"
         }
       ]
     },
@@ -1012,7 +1033,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T12:40:28+00:00",
-      "updated_at": "2026-12-04T12:57:59.804738+00:00",
+      "updated_at": "2026-12-04T15:50:21.247178+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1046,7 +1067,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T11:33:37+00:00",
-      "updated_at": "2026-12-04T12:57:59.804753+00:00",
+      "updated_at": "2026-12-04T15:50:21.247189+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1080,7 +1101,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T22:03:24+00:00",
-      "updated_at": "2026-12-04T12:57:59.804765+00:00",
+      "updated_at": "2026-12-04T15:50:21.247201+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1114,7 +1135,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T14:51:15+00:00",
-      "updated_at": "2026-12-04T12:57:59.804776+00:00",
+      "updated_at": "2026-12-04T15:50:21.247212+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1148,7 +1169,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T11:35:34+00:00",
-      "updated_at": "2026-12-04T12:57:59.804787+00:00",
+      "updated_at": "2026-12-04T15:50:21.247223+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1182,13 +1203,109 @@
       ],
       "priority": true,
       "latest_at": "2026-11-25T14:03:18+00:00",
-      "updated_at": "2026-12-04T12:57:59.804798+00:00",
+      "updated_at": "2026-12-04T15:50:21.247235+00:00",
       "sources": [
         {
           "source": "The Guardian World",
           "title": "Swiss tourist killed and British and Americans injured by elephants in Cameroon",
           "url": "https://www.theguardian.com/environment/2026/nov/25/swiss-tourist-killed-british-americans-injured-elephants-cameroon",
           "published_at": "2026-11-25T14:03:18+00:00"
+        }
+      ]
+    },
+    {
+      "id": "e0796af7a7c427c2",
+      "signature": "e0796af7a7c427c2",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
+      "source_count": 3,
+      "regions": [
+        "世界",
+        "中南米"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-04T14:14:50+00:00",
+      "updated_at": "2026-12-04T15:50:21.247260+00:00",
+      "sources": [
+        {
+          "source": "The Guardian World",
+          "title": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
+          "url": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela",
+          "published_at": "2026-12-04T14:14:50+00:00"
+        },
+        {
+          "source": "BBC Latin America",
+          "title": "Exiled opposition leader Edmundo González returns to Venezuela",
+          "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-04T04:22:31+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Rapturous scenes as Venezuela opposition leader returns from exile",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/rapturous-scenes-as-venezuela-opposition-leader-returns-from-exile?traffic_source=rss",
+          "published_at": "2026-12-04T03:07:38+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Venezuelan opposition figure Edmundo Gonzalez returns from exile",
+          "url": "https://www.aljazeera.com/news/2026/12/3/venezuelan-opposition-figure-edmundo-gonzalez-returns-from-exile?traffic_source=rss",
+          "published_at": "2026-12-03T22:45:20+00:00"
+        }
+      ]
+    },
+    {
+      "id": "608a2bb62bf63ee8",
+      "signature": "608a2bb62bf63ee8",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "The Latest: Trump signs 63 pardons and commutations, outpacing his first-term clemencies",
+      "source_count": 3,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-04T13:45:25+00:00",
+      "updated_at": "2026-12-04T15:50:21.247283+00:00",
+      "sources": [
+        {
+          "source": "Bangor Daily News",
+          "title": "The Latest: Trump signs 63 pardons and commutations, outpacing his first-term clemencies",
+          "url": "https://www.bangordailynews.com/2026/12/04/nation/the-latest-trump-signs-63-pardons-and-commutations-outpacing-his-first-term-clemencies/",
+          "published_at": "2026-12-04T13:45:25+00:00"
+        },
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Trump signs 63 pardons and commutations, including for drug charges and Clean Air Act violations",
+          "url": "https://www.inquirer.com/politics/nation/trump-signs-pardons-commutations-20261204.html",
+          "published_at": "2026-12-04T11:54:06+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Trump issues 63 pardons and commutations, White House says",
+          "url": "https://www.aljazeera.com/news/2026/12/4/white-house-says-trump-has-issued-63-pardons-and-commutations?traffic_source=rss",
+          "published_at": "2026-12-04T01:22:39+00:00"
         }
       ]
     },
@@ -1216,7 +1333,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T12:41:08+00:00",
-      "updated_at": "2026-12-04T12:57:59.804831+00:00",
+      "updated_at": "2026-12-04T15:50:21.247317+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1279,7 +1396,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T08:20:17+00:00",
-      "updated_at": "2026-12-04T12:57:59.804854+00:00",
+      "updated_at": "2026-12-04T15:50:21.247339+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1298,6 +1415,50 @@
           "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
           "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-04T04:38:48+00:00"
+        }
+      ]
+    },
+    {
+      "id": "cde7eb72a5be87a0",
+      "signature": "cde7eb72a5be87a0",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Riots linked to Papua independence movement in Indonesia kill at least 64",
+      "source_count": 2,
+      "regions": [
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-04T14:46:45+00:00",
+      "updated_at": "2026-12-04T15:50:21.247360+00:00",
+      "sources": [
+        {
+          "source": "The Guardian World",
+          "title": "Riots linked to Papua independence movement in Indonesia kill at least 64",
+          "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia",
+          "published_at": "2026-12-04T14:46:45+00:00"
+        },
+        {
+          "source": "The Guardian World",
+          "title": "At least 38 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
+          "url": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary",
+          "published_at": "2026-12-03T13:55:56+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "17 killed in Indonesia’s Papua region in independence anniversary unrest",
+          "url": "https://www.aljazeera.com/news/2026/12/2/17-killed-in-indonesias-papua-region-in-independence-anniversary-unrest?traffic_source=rss",
+          "published_at": "2026-12-02T16:08:12+00:00"
         }
       ]
     },
@@ -1323,7 +1484,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T12:30:00+00:00",
-      "updated_at": "2026-12-04T12:57:59.804870+00:00",
+      "updated_at": "2026-12-04T15:50:21.247377+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1336,45 +1497,6 @@
           "title": "Senators grill Huang on Nvidia chips reaching China. Here are 6 takeaways from the hearing",
           "url": "https://buffalonews.com/news/nation-world/government-politics/article_d39d0aab-5c07-51fd-9554-3daca91b8241.html",
           "published_at": "2026-12-04T12:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "82d2be9e93b37405",
-      "signature": "82d2be9e93b37405",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Trump signs 63 pardons and commutations, including for drug charges and Clean Air Act violations",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-04T11:54:06+00:00",
-      "updated_at": "2026-12-04T12:57:59.804886+00:00",
-      "sources": [
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Trump signs 63 pardons and commutations, including for drug charges and Clean Air Act violations",
-          "url": "https://www.inquirer.com/politics/nation/trump-signs-pardons-commutations-20261204.html",
-          "published_at": "2026-12-04T11:54:06+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Trump issues 63 pardons and commutations, White House says",
-          "url": "https://www.aljazeera.com/news/2026/12/4/white-house-says-trump-has-issued-63-pardons-and-commutations?traffic_source=rss",
-          "published_at": "2026-12-04T01:22:39+00:00"
         }
       ]
     },
@@ -1400,7 +1522,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T11:43:17+00:00",
-      "updated_at": "2026-12-04T12:57:59.804903+00:00",
+      "updated_at": "2026-12-04T15:50:21.247393+00:00",
       "sources": [
         {
           "source": "The Philadelphia Inquirer",
@@ -1413,68 +1535,6 @@
           "title": "Second federal judge blocks Trump’s proposed arch, adding another barrier to the contentious project",
           "url": "https://www.bangordailynews.com/2026/12/04/nation/second-federal-judge-blocks-trumps-proposed-arch-adding-another-barrier-to-the-contentious-project/",
           "published_at": "2026-12-04T06:25:26+00:00"
-        }
-      ]
-    },
-    {
-      "id": "471e72063be88d8b",
-      "signature": "471e72063be88d8b",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Scoreboard – December 4, 2026",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-04T10:05:46+00:00",
-      "updated_at": "2026-12-04T12:57:59.804935+00:00",
-      "sources": [
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Scoreboard – December 4, 2026",
-          "url": "https://www.staradvertiser.com/2026/12/04/sports/scoreboard/scoreboard-december-4-2026/",
-          "published_at": "2026-12-04T10:05:46+00:00"
-        },
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Television and radio – December 4, 2026",
-          "url": "https://www.staradvertiser.com/2026/12/04/sports/tv-radio/television-and-radio-december-4-2026/",
-          "published_at": "2026-12-04T10:05:14+00:00"
-        },
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Editorial cartoon for Friday, December 4, 2026",
-          "url": "https://www.staradvertiser.com/2026/12/04/editorial/editorial-cartoons/editorial-cartoon-for-friday-december-4-2026/",
-          "published_at": "2026-12-04T10:05:00+00:00"
-        },
-        {
-          "source": "The Post and Courier",
-          "title": "Dear Abby for December 4, 2026",
-          "url": "https://www.postandcourier.com/features/dear-abby-for-december-4-2026/article_af9cb205-4b0f-46e6-889d-926d729fe5ea.html",
-          "published_at": "2026-12-04T05:00:00+00:00"
-        },
-        {
-          "source": "The Post and Courier",
-          "title": "Deaths and Funerals for Friday, December 4, 2026",
-          "url": "https://www.postandcourier.com/news/obituaries/deaths-and-funerals-for-friday-december-4-2026/article_5c16666e-a783-4d19-9f41-0c9d1e88b8be.html",
-          "published_at": "2026-12-04T05:00:00+00:00"
-        },
-        {
-          "source": "The Post and Courier",
-          "title": "Deaths Summary for Friday, December 4, 2026",
-          "url": "https://www.postandcourier.com/news/obituaries/deaths-summary-for-friday-december-4-2026/article_5fe08b83-eeb3-48ee-a7cb-4ac2d66104b6.html",
-          "published_at": "2026-12-04T05:00:00+00:00"
         }
       ]
     },
@@ -1501,7 +1561,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T09:35:40+00:00",
-      "updated_at": "2026-12-04T12:57:59.804952+00:00",
+      "updated_at": "2026-12-04T15:50:21.247409+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1539,7 +1599,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T08:30:00+00:00",
-      "updated_at": "2026-12-04T12:57:59.804967+00:00",
+      "updated_at": "2026-12-04T15:50:21.247424+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1577,7 +1637,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T08:30:00+00:00",
-      "updated_at": "2026-12-04T12:57:59.804981+00:00",
+      "updated_at": "2026-12-04T15:50:21.247439+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1615,7 +1675,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T08:30:00+00:00",
-      "updated_at": "2026-12-04T12:57:59.804995+00:00",
+      "updated_at": "2026-12-04T15:50:21.247454+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1653,7 +1713,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T08:07:12+00:00",
-      "updated_at": "2026-12-04T12:57:59.805011+00:00",
+      "updated_at": "2026-12-04T15:50:21.247470+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1666,50 +1726,6 @@
           "title": "The Rewind: December 4",
           "url": "https://buffalonews.com/newsletter-templates/paid/rewind/article_d9120bd8-41fe-508f-930c-2189b3011fa3.html",
           "published_at": "2026-12-04T08:00:53+00:00"
-        }
-      ]
-    },
-    {
-      "id": "cde7eb72a5be87a0",
-      "signature": "cde7eb72a5be87a0",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Riots linked to Papua independence movement kill at least 62 in Indonesia",
-      "source_count": 2,
-      "regions": [
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-04T07:38:20+00:00",
-      "updated_at": "2026-12-04T12:57:59.805031+00:00",
-      "sources": [
-        {
-          "source": "The Guardian World",
-          "title": "Riots linked to Papua independence movement kill at least 62 in Indonesia",
-          "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia",
-          "published_at": "2026-12-04T07:38:20+00:00"
-        },
-        {
-          "source": "The Guardian World",
-          "title": "At least 38 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
-          "url": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary",
-          "published_at": "2026-12-03T13:55:56+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "17 killed in Indonesia’s Papua region in independence anniversary unrest",
-          "url": "https://www.aljazeera.com/news/2026/12/2/17-killed-in-indonesias-papua-region-in-independence-anniversary-unrest?traffic_source=rss",
-          "published_at": "2026-12-02T16:08:12+00:00"
         }
       ]
     },
@@ -1735,7 +1751,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T05:24:32+00:00",
-      "updated_at": "2026-12-04T12:57:59.805047+00:00",
+      "updated_at": "2026-12-04T15:50:21.247485+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1748,45 +1764,6 @@
           "title": "Canada’s controversial bill to fast-track projects clears House of Commons",
           "url": "https://www.aljazeera.com/news/2026/12/4/canadas-controversial-bill-to-fast-track-projects-clears-house-of-commons?traffic_source=rss",
           "published_at": "2026-12-04T02:03:44+00:00"
-        }
-      ]
-    },
-    {
-      "id": "aa701c17ab0a78c6",
-      "signature": "aa701c17ab0a78c6",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Exiled opposition leader Edmundo González returns to Venezuela",
-      "source_count": 2,
-      "regions": [
-        "世界",
-        "中南米"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-04T04:22:31+00:00",
-      "updated_at": "2026-12-04T12:57:59.805066+00:00",
-      "sources": [
-        {
-          "source": "BBC Latin America",
-          "title": "Exiled opposition leader Edmundo González returns to Venezuela",
-          "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-04T04:22:31+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Rapturous scenes as Venezuela opposition leader returns from exile",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/rapturous-scenes-as-venezuela-opposition-leader-returns-from-exile?traffic_source=rss",
-          "published_at": "2026-12-04T03:07:38+00:00"
         }
       ]
     },
@@ -1812,7 +1789,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-03T21:09:36+00:00",
-      "updated_at": "2026-12-04T12:57:59.805082+00:00",
+      "updated_at": "2026-12-04T15:50:21.247499+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1851,7 +1828,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-03T19:04:01+00:00",
-      "updated_at": "2026-12-04T12:57:59.805099+00:00",
+      "updated_at": "2026-12-04T15:50:21.247515+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
