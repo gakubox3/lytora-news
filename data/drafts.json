@@ -1,74 +1,13 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-05T09:43:55.192233+00:00",
+  "generated_at": "2026-12-05T12:45:26.725148+00:00",
   "api_usage": {
     "date": "2026-12-05",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 42,
+  "count": 41,
   "drafts": [
-    {
-      "id": "1efb18b32c857b03",
-      "signature": "1efb18b32c857b03",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "ホルムズ海峡付近で米軍F-16戦闘機が墜落、パイロットは無事救助とトランプ米大統領が言及",
-      "summary_ja": "ホルムズ海峡付近（オマーン近海）で米空軍のF-16戦闘機が墜落した。トランプ米大統領によれば、パイロットは安全に救助され、体調も良好であるという。墜落の原因については敵の攻撃によるものか技術的な不具合によるものか調査中であり、無人艇が救助に関わったとも報じられている。",
-      "check": {
-        "agreed": [
-          "米軍のF-16戦闘機がホルムズ海峡付近（オマーン近海）で墜落したこと",
-          "パイロットが無事に救助されたこと",
-          "トランプ米大統領がこの件について言及したこと",
-          "墜落の原因について調査中であること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "機体が敵の火器によって撃墜されたのか、技術的な故障によるものなのか",
-          "救助の際に無人艇がどのように関与したのかの詳細は不明"
-        ]
-      },
-      "title": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [
-        "Oman"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-05T04:16:28+00:00",
-      "updated_at": "2026-12-05T09:43:55.191724+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-says-us-f-16-pilot-rescued-after-crash-near-strait-of-hormuz?traffic_source=rss",
-          "published_at": "2026-12-05T04:16:28+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-          "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-          "published_at": "2026-12-05T02:14:48+00:00"
-        },
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "F-16 goes down over Strait of Hormuz, drone boat helps rescue the pilot",
-          "url": "https://www.inquirer.com/wires/ap/f16-down-strait-hormuz-pilot-recue-drone-boat-trump-20261204.html",
-          "published_at": "2026-12-05T00:14:21+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Iran war live: US Air Force F-16 crashes near Strait of Hormuz",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
-          "published_at": "2026-12-05T00:00:00+00:00"
-        }
-      ]
-    },
     {
       "id": "8f76d88bf21884a9",
       "signature": "8f76d88bf21884a9",
@@ -104,7 +43,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T10:20:11+00:00",
-      "updated_at": "2026-12-05T09:43:55.191762+00:00",
+      "updated_at": "2026-12-05T12:45:26.724833+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -156,7 +95,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:36:27+00:00",
-      "updated_at": "2026-12-05T09:43:55.191787+00:00",
+      "updated_at": "2026-12-05T12:45:26.724858+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -212,7 +151,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T21:24:49+00:00",
-      "updated_at": "2026-12-05T09:43:55.191803+00:00",
+      "updated_at": "2026-12-05T12:45:26.724871+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -225,6 +164,92 @@
           "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
           "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-11-30T19:37:09+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c2f14700b326ae94",
+      "signature": "c2f14700b326ae94",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "US F-16 aircraft downed near Hormuz: What happened and how?",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Oman"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-05T11:29:30+00:00",
+      "updated_at": "2026-12-05T12:45:26.724888+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "US F-16 aircraft downed near Hormuz: What happened and how?",
+          "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how?traffic_source=rss",
+          "published_at": "2026-12-05T11:29:30+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-says-us-f-16-pilot-rescued-after-crash-near-strait-of-hormuz?traffic_source=rss",
+          "published_at": "2026-12-05T04:16:28+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
+          "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
+          "published_at": "2026-12-05T02:14:48+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Iran war live: US Air Force F-16 crashes near Strait of Hormuz",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
+          "published_at": "2026-12-05T00:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "46e2b0b3d832da38",
+      "signature": "46e2b0b3d832da38",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "What’s next for Lebanon; could Hezbollah clash with the government?",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Lebanon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-05T10:42:21+00:00",
+      "updated_at": "2026-12-05T12:45:26.724896+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "What’s next for Lebanon; could Hezbollah clash with the government?",
+          "url": "https://www.aljazeera.com/news/2026/12/5/whats-next-for-lebanon-could-hezbollah-clash-with-the-government?traffic_source=rss",
+          "published_at": "2026-12-05T10:42:21+00:00"
         }
       ]
     },
@@ -252,7 +277,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T08:57:59+00:00",
-      "updated_at": "2026-12-05T09:43:55.191816+00:00",
+      "updated_at": "2026-12-05T12:45:26.724902+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -286,88 +311,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T08:51:55+00:00",
-      "updated_at": "2026-12-05T09:43:55.191825+00:00",
+      "updated_at": "2026-12-05T12:45:26.724908+00:00",
       "sources": [
         {
           "source": "The Times-Picayune",
           "title": "SEC, Will Wade and recruiting",
           "url": "https://www.nola.com/sec-will-wade-and-recruiting/article_19b85bda-013b-11ec-9fd4-f38372f59f6c.html",
           "published_at": "2026-12-05T08:51:55+00:00"
-        }
-      ]
-    },
-    {
-      "id": "cda39e484985f85f",
-      "signature": "cda39e484985f85f",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "カレッジフットボール予想：SEC決勝戦は勝者ではなく合計点数に賭けよ",
-      "summary_ja": "テキサス・ロングホーンズとジョージア・ブルドッグスが土曜日に試合を行う。国内屈指の強力なディフェンス2チームが対戦する。これが少なくとも現時点では最後のSECチャンピオンシップゲームとなる。",
-      "check": {
-        "agreed": [
-          "テキサス・ロングホーンズとジョージア・ブルドッグスが対戦する",
-          "試合は土曜日に行われる",
-          "両チームは国内屈指の強力なディフェンスを持っている",
-          "今大会が少なくとも現時点では最後のSECチャンピオンシップゲームである"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "この記事の予想通りに試合の合計点数が勝敗よりも重要になるかどうか"
-        ]
-      },
-      "title": "College football predictions: Play total, not winner in SEC title game",
-      "source_count": 1,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [
-        "Georgia"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-04T23:11:38+00:00",
-      "updated_at": "2026-12-05T09:43:55.191834+00:00",
-      "sources": [
-        {
-          "source": "Las Vegas Review-Journal",
-          "title": "College football predictions: Play total, not winner in SEC title game",
-          "url": "https://www.reviewjournal.com/sports/betting/college-football-predictions-play-total-not-winner-in-sec-title-game-3923007/",
-          "published_at": "2026-12-04T23:11:38+00:00"
-        }
-      ]
-    },
-    {
-      "id": "661eec3b5ff77e5a",
-      "signature": "661eec3b5ff77e5a",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "SEC championship game: Winners, losers, MVPs and where LSU ranks in history of this game",
-      "source_count": 1,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [
-        "Georgia"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-04T23:00:00+00:00",
-      "updated_at": "2026-12-05T09:43:55.191847+00:00",
-      "sources": [
-        {
-          "source": "The Times-Picayune",
-          "title": "SEC championship game: Winners, losers, MVPs and where LSU ranks in history of this game",
-          "url": "https://www.nola.com/sports/lsu/football/sec-championship-game-lsu-joe-burrow-atlanta-georgia-texas-abc/article_13c8195f-8bc1-46b5-9d89-1b9280460d67.html",
-          "published_at": "2026-12-04T23:00:00+00:00"
         }
       ]
     },
@@ -400,7 +350,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T21:33:05+00:00",
-      "updated_at": "2026-12-05T09:43:55.191856+00:00",
+      "updated_at": "2026-12-05T12:45:26.724916+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -440,7 +390,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T21:04:24+00:00",
-      "updated_at": "2026-12-05T09:43:55.191865+00:00",
+      "updated_at": "2026-12-05T12:45:26.724923+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -482,7 +432,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T14:55:25+00:00",
-      "updated_at": "2026-12-05T09:43:55.191874+00:00",
+      "updated_at": "2026-12-05T12:45:26.724929+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -523,7 +473,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T07:36:12+00:00",
-      "updated_at": "2026-12-05T09:43:55.191883+00:00",
+      "updated_at": "2026-12-05T12:45:26.724934+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -564,7 +514,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T19:10:57+00:00",
-      "updated_at": "2026-12-05T09:43:55.191892+00:00",
+      "updated_at": "2026-12-05T12:45:26.724940+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -603,7 +553,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T18:16:17+00:00",
-      "updated_at": "2026-12-05T09:43:55.191900+00:00",
+      "updated_at": "2026-12-05T12:45:26.724945+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -643,7 +593,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:46:35+00:00",
-      "updated_at": "2026-12-05T09:43:55.191910+00:00",
+      "updated_at": "2026-12-05T12:45:26.724951+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -683,7 +633,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:26:47+00:00",
-      "updated_at": "2026-12-05T09:43:55.191919+00:00",
+      "updated_at": "2026-12-05T12:45:26.724956+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -725,7 +675,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T13:56:25+00:00",
-      "updated_at": "2026-12-05T09:43:55.191928+00:00",
+      "updated_at": "2026-12-05T12:45:26.724961+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -767,7 +717,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:31:39+00:00",
-      "updated_at": "2026-12-05T09:43:55.191941+00:00",
+      "updated_at": "2026-12-05T12:45:26.724966+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -807,7 +757,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T20:42:41+00:00",
-      "updated_at": "2026-12-05T09:43:55.191949+00:00",
+      "updated_at": "2026-12-05T12:45:26.724972+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -847,7 +797,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T15:58:11+00:00",
-      "updated_at": "2026-12-05T09:43:55.191958+00:00",
+      "updated_at": "2026-12-05T12:45:26.724978+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -887,7 +837,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T15:18:20+00:00",
-      "updated_at": "2026-12-05T09:43:55.191966+00:00",
+      "updated_at": "2026-12-05T12:45:26.724983+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -930,7 +880,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T14:11:00+00:00",
-      "updated_at": "2026-12-05T09:43:55.191974+00:00",
+      "updated_at": "2026-12-05T12:45:26.724988+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -971,7 +921,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T11:31:45+00:00",
-      "updated_at": "2026-12-05T09:43:55.191984+00:00",
+      "updated_at": "2026-12-05T12:45:26.724994+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1005,7 +955,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T04:11:43+00:00",
-      "updated_at": "2026-12-05T09:43:55.191992+00:00",
+      "updated_at": "2026-12-05T12:45:26.724999+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1045,7 +995,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:47:29+00:00",
-      "updated_at": "2026-12-05T09:43:55.192000+00:00",
+      "updated_at": "2026-12-05T12:45:26.725004+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1086,7 +1036,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:24:49+00:00",
-      "updated_at": "2026-12-05T09:43:55.192008+00:00",
+      "updated_at": "2026-12-05T12:45:26.725010+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1120,58 +1070,13 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T14:51:15+00:00",
-      "updated_at": "2026-12-05T09:43:55.192017+00:00",
+      "updated_at": "2026-12-05T12:45:26.725015+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
           "title": "Guatemala sacks 144 police officers over security concerns",
           "url": "https://www.bbc.co.uk/news/articles/cq4gnp537yrjo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-11-30T14:51:15+00:00"
-        }
-      ]
-    },
-    {
-      "id": "04491da353d0ae40",
-      "signature": "04491da353d0ae40",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Trump mocks California county, renames forest after John Wayne",
-      "source_count": 3,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-05T05:03:35+00:00",
-      "updated_at": "2026-12-05T09:43:55.192033+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Trump mocks California county, renames forest after John Wayne",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-mocks-california-county-renames-forest-after-john-wayne?traffic_source=rss",
-          "published_at": "2026-12-05T05:03:35+00:00"
-        },
-        {
-          "source": "Los Angeles Times",
-          "title": "President Trump renames San Bernardino National Forest after John Wayne",
-          "url": "https://www.latimes.com/california/story/2026-12-04/president-trump-renames-san-bernardino-national-forest-after-john-wayne",
-          "published_at": "2026-12-05T03:33:14+00:00"
-        },
-        {
-          "source": "Bangor Daily News",
-          "title": "Trump renames California national forest after John Wayne days after airport removal",
-          "url": "https://www.bangordailynews.com/2026/12/04/nation/trump-renames-california-national-forest-after-john-wayne-days-after-airport-removal/",
-          "published_at": "2026-12-05T01:15:49+00:00"
         }
       ]
     },
@@ -1198,7 +1103,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T14:14:50+00:00",
-      "updated_at": "2026-12-05T09:43:55.192052+00:00",
+      "updated_at": "2026-12-05T12:45:26.725028+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1249,7 +1154,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T08:20:17+00:00",
-      "updated_at": "2026-12-05T09:43:55.192068+00:00",
+      "updated_at": "2026-12-05T12:45:26.725039+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1268,6 +1173,83 @@
           "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
           "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-04T04:38:48+00:00"
+        }
+      ]
+    },
+    {
+      "id": "a530e8d48c8ac975",
+      "signature": "a530e8d48c8ac975",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "As ‘child predator hunters’ go viral, states grapple with the risks of civilian stings",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-05T12:30:00+00:00",
+      "updated_at": "2026-12-05T12:45:26.725047+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "As ‘child predator hunters’ go viral, states grapple with the risks of civilian stings",
+          "url": "https://www.stltoday.com/news/nation-world/crime-courts/article_048ce8ca-22bc-56fb-8fef-0e27586bf8dd.html",
+          "published_at": "2026-12-05T12:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "As ‘child predator hunters’ go viral, states grapple with the risks of civilian stings",
+          "url": "https://buffalonews.com/news/nation-world/crime-courts/article_a9788e22-1b9e-5593-9f74-d4513f7dd3fc.html",
+          "published_at": "2026-12-05T12:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c12c6a9abf918aa2",
+      "signature": "c12c6a9abf918aa2",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Canadian pilot and his dog fly over Havana dropping leaflets, land in Florida Keys",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-05T11:00:00+00:00",
+      "updated_at": "2026-12-05T12:45:26.725055+00:00",
+      "sources": [
+        {
+          "source": "Tampa Bay Times",
+          "title": "Canadian pilot and his dog fly over Havana dropping leaflets, land in Florida Keys",
+          "url": "https://www.tampabay.com/news/florida/2026/12/05/cuba-flyover-leaflet-drop-edwin-mylrea-florida-keys/",
+          "published_at": "2026-12-05T11:00:00+00:00"
+        },
+        {
+          "source": "The Guardian World",
+          "title": "Canadian pilot angers Cuba by dropping ‘freedom’ leaflets over Havana",
+          "url": "https://www.theguardian.com/world/2026/dec/05/cuba-freedom-leaflets-havana-canada-pilot",
+          "published_at": "2026-12-05T06:33:58+00:00"
         }
       ]
     },
@@ -1294,7 +1276,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-05T09:00:00+00:00",
-      "updated_at": "2026-12-05T09:43:55.192086+00:00",
+      "updated_at": "2026-12-05T12:45:26.725066+00:00",
       "sources": [
         {
           "source": "The Post and Courier",
@@ -1344,7 +1326,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-05T08:30:00+00:00",
-      "updated_at": "2026-12-05T09:43:55.192101+00:00",
+      "updated_at": "2026-12-05T12:45:26.725074+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1382,7 +1364,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-05T08:30:00+00:00",
-      "updated_at": "2026-12-05T09:43:55.192113+00:00",
+      "updated_at": "2026-12-05T12:45:26.725081+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1420,7 +1402,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-05T08:30:00+00:00",
-      "updated_at": "2026-12-05T09:43:55.192124+00:00",
+      "updated_at": "2026-12-05T12:45:26.725088+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1433,45 +1415,6 @@
           "title": "Seeing the Benefits of an Eye Exam",
           "url": "https://buffalonews.com/online_features/health_and_wellness/article_09909243-0f50-55f8-bfd3-d1ab69a19101.html",
           "published_at": "2026-12-05T08:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "00335a0458f239c1",
-      "signature": "00335a0458f239c1",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Massive fire engulfs St. Louis warehouse in US",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-05T07:31:48+00:00",
-      "updated_at": "2026-12-05T09:43:55.192135+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Massive fire engulfs St. Louis warehouse in US",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/massive-fire-engulfs-st-louis-warehouse-in-us?traffic_source=rss",
-          "published_at": "2026-12-05T07:31:48+00:00"
-        },
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Fire engulfs abandoned warehouse Friday night, just north of downtown St. Louis",
-          "url": "https://www.stltoday.com/news/local/metro/article_a7965f8b-cb83-4928-adfb-683c25830e9a.html",
-          "published_at": "2026-12-05T02:15:00+00:00"
         }
       ]
     },
@@ -1498,7 +1441,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-05T06:59:57+00:00",
-      "updated_at": "2026-12-05T09:43:55.192147+00:00",
+      "updated_at": "2026-12-05T12:45:26.725095+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1537,7 +1480,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-05T06:05:38+00:00",
-      "updated_at": "2026-12-05T09:43:55.192162+00:00",
+      "updated_at": "2026-12-05T12:45:26.725103+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1576,7 +1519,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T16:52:39+00:00",
-      "updated_at": "2026-12-05T09:43:55.192174+00:00",
+      "updated_at": "2026-12-05T12:45:26.725110+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1615,7 +1558,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T12:41:08+00:00",
-      "updated_at": "2026-12-05T09:43:55.192194+00:00",
+      "updated_at": "2026-12-05T12:45:26.725124+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1671,7 +1614,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T05:24:32+00:00",
-      "updated_at": "2026-12-05T09:43:55.192206+00:00",
+      "updated_at": "2026-12-05T12:45:26.725131+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1709,7 +1652,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-03T21:09:36+00:00",
-      "updated_at": "2026-12-05T09:43:55.192217+00:00",
+      "updated_at": "2026-12-05T12:45:26.725139+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1748,7 +1691,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-03T19:04:01+00:00",
-      "updated_at": "2026-12-05T09:43:55.192231+00:00",
+      "updated_at": "2026-12-05T12:45:26.725146+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
