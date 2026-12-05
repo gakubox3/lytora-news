@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-05T06:49:40.856682+00:00",
+  "generated_at": "2026-12-05T09:43:55.192233+00:00",
   "api_usage": {
     "date": "2026-12-05",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 36,
+  "count": 42,
   "drafts": [
     {
       "id": "1efb18b32c857b03",
@@ -41,7 +41,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T04:16:28+00:00",
-      "updated_at": "2026-12-05T06:49:33.984214+00:00",
+      "updated_at": "2026-12-05T09:43:55.191724+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -104,7 +104,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T10:20:11+00:00",
-      "updated_at": "2026-12-05T06:49:38.713511+00:00",
+      "updated_at": "2026-12-05T09:43:55.191762+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -156,7 +156,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:36:27+00:00",
-      "updated_at": "2026-12-05T06:49:38.713554+00:00",
+      "updated_at": "2026-12-05T09:43:55.191787+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -212,7 +212,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T21:24:49+00:00",
-      "updated_at": "2026-12-05T06:49:40.856235+00:00",
+      "updated_at": "2026-12-05T09:43:55.191803+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -229,50 +229,70 @@
       ]
     },
     {
-      "id": "d6cf02b8ff20f958",
-      "signature": "d6cf02b8ff20f958",
+      "id": "06677fb617794a2e",
+      "signature": "06677fb617794a2e",
       "labels": [
-        "複数社一致",
-        "食い違いあり"
+        "単独報道"
       ],
-      "check_status": "gemini",
-      "headline_ja": "パプアニューギニア、ブーゲンビルの独立要求を拒否",
-      "summary_ja": "パプアニューギニアの議会が、ブーゲンビルの独立を問う住民投票の結果を批准する動議を否決した。住民投票では圧倒的多数が独立を選択していたが、議員による投票により独立への試みが退けられた。この決定は同国にとって重要な局面となる。",
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
       "check": {
-        "agreed": [
-          "パプアニューギニアの議会がブーゲンビルの独立要求（住民投票の結果の批准）を拒否したこと",
-          "住民投票で住民が圧倒的多数で独立を選択していたこと"
-        ],
-        "discrepancies": [
-          "The Guardianが「81対25の票差で否決されたこと」「2019年の住民投票であること」「人口約30万人であること」「数十年におよぶ独立の追求であること」などの詳細な数値を報じている一方、Al Jazeeraはこれらを記載していない。"
-        ],
-        "unconfirmed": [
-          "否決に関する詳細な投票数や、過去の経緯などの背景情報（Al Jazeera側では未記載の点）"
-        ]
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
       },
-      "title": "Papua New Guinea rejects Bougainville’s bid for independence",
-      "source_count": 2,
+      "title": "In Yemen’s besieged Taiz, war forces children to learn from home",
+      "source_count": 1,
       "regions": [
         "世界"
       ],
       "countries": [
-        "Papua New Guinea"
+        "Yemen"
       ],
       "priority": true,
-      "latest_at": "2026-12-02T04:50:35+00:00",
-      "updated_at": "2026-12-05T06:49:40.856276+00:00",
+      "latest_at": "2026-12-05T08:57:59+00:00",
+      "updated_at": "2026-12-05T09:43:55.191816+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
-          "title": "Papua New Guinea rejects Bougainville’s bid for independence",
-          "url": "https://www.aljazeera.com/news/2026/12/2/papua-new-guinea-rejects-bougainvilles-bid-for-independence?traffic_source=rss",
-          "published_at": "2026-12-02T04:50:35+00:00"
-        },
+          "title": "In Yemen’s besieged Taiz, war forces children to learn from home",
+          "url": "https://www.aljazeera.com/features/2026/12/5/in-yemens-besieged-taiz-war-forces-children-to-learn-from-home?traffic_source=rss",
+          "published_at": "2026-12-05T08:57:59+00:00"
+        }
+      ]
+    },
+    {
+      "id": "30109e43c1c698db",
+      "signature": "30109e43c1c698db",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "SEC, Will Wade and recruiting",
+      "source_count": 1,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [
+        "Georgia"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-05T08:51:55+00:00",
+      "updated_at": "2026-12-05T09:43:55.191825+00:00",
+      "sources": [
         {
-          "source": "The Guardian World",
-          "title": "Papua New Guinea rejects Bougainville’s bid for independence in ‘defining moment’ for Pacific nation",
-          "url": "https://www.theguardian.com/world/2026/dec/02/png-rejects-bougainville-independence-bid-referendum-vote",
-          "published_at": "2026-12-02T04:11:43+00:00"
+          "source": "The Times-Picayune",
+          "title": "SEC, Will Wade and recruiting",
+          "url": "https://www.nola.com/sec-will-wade-and-recruiting/article_19b85bda-013b-11ec-9fd4-f38372f59f6c.html",
+          "published_at": "2026-12-05T08:51:55+00:00"
         }
       ]
     },
@@ -307,13 +327,47 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T23:11:38+00:00",
-      "updated_at": "2026-12-05T06:49:40.856293+00:00",
+      "updated_at": "2026-12-05T09:43:55.191834+00:00",
       "sources": [
         {
           "source": "Las Vegas Review-Journal",
           "title": "College football predictions: Play total, not winner in SEC title game",
           "url": "https://www.reviewjournal.com/sports/betting/college-football-predictions-play-total-not-winner-in-sec-title-game-3923007/",
           "published_at": "2026-12-04T23:11:38+00:00"
+        }
+      ]
+    },
+    {
+      "id": "661eec3b5ff77e5a",
+      "signature": "661eec3b5ff77e5a",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "SEC championship game: Winners, losers, MVPs and where LSU ranks in history of this game",
+      "source_count": 1,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [
+        "Georgia"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-04T23:00:00+00:00",
+      "updated_at": "2026-12-05T09:43:55.191847+00:00",
+      "sources": [
+        {
+          "source": "The Times-Picayune",
+          "title": "SEC championship game: Winners, losers, MVPs and where LSU ranks in history of this game",
+          "url": "https://www.nola.com/sports/lsu/football/sec-championship-game-lsu-joe-burrow-atlanta-georgia-texas-abc/article_13c8195f-8bc1-46b5-9d89-1b9280460d67.html",
+          "published_at": "2026-12-04T23:00:00+00:00"
         }
       ]
     },
@@ -346,7 +400,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T21:33:05+00:00",
-      "updated_at": "2026-12-05T06:49:40.856307+00:00",
+      "updated_at": "2026-12-05T09:43:55.191856+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -386,7 +440,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T21:04:24+00:00",
-      "updated_at": "2026-12-05T06:49:40.856322+00:00",
+      "updated_at": "2026-12-05T09:43:55.191865+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -428,7 +482,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T14:55:25+00:00",
-      "updated_at": "2026-12-05T06:49:40.856336+00:00",
+      "updated_at": "2026-12-05T09:43:55.191874+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -469,7 +523,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T07:36:12+00:00",
-      "updated_at": "2026-12-05T06:49:40.856349+00:00",
+      "updated_at": "2026-12-05T09:43:55.191883+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -510,7 +564,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T19:10:57+00:00",
-      "updated_at": "2026-12-05T06:49:40.856361+00:00",
+      "updated_at": "2026-12-05T09:43:55.191892+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -549,7 +603,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T18:16:17+00:00",
-      "updated_at": "2026-12-05T06:49:40.856373+00:00",
+      "updated_at": "2026-12-05T09:43:55.191900+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -589,7 +643,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:46:35+00:00",
-      "updated_at": "2026-12-05T06:49:40.856402+00:00",
+      "updated_at": "2026-12-05T09:43:55.191910+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -629,7 +683,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:26:47+00:00",
-      "updated_at": "2026-12-05T06:49:40.856414+00:00",
+      "updated_at": "2026-12-05T09:43:55.191919+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -671,7 +725,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T13:56:25+00:00",
-      "updated_at": "2026-12-05T06:49:40.856427+00:00",
+      "updated_at": "2026-12-05T09:43:55.191928+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -713,7 +767,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:31:39+00:00",
-      "updated_at": "2026-12-05T06:49:40.856439+00:00",
+      "updated_at": "2026-12-05T09:43:55.191941+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -753,7 +807,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T20:42:41+00:00",
-      "updated_at": "2026-12-05T06:49:40.856449+00:00",
+      "updated_at": "2026-12-05T09:43:55.191949+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -793,7 +847,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T15:58:11+00:00",
-      "updated_at": "2026-12-05T06:49:40.856462+00:00",
+      "updated_at": "2026-12-05T09:43:55.191958+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -833,7 +887,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T15:18:20+00:00",
-      "updated_at": "2026-12-05T06:49:40.856473+00:00",
+      "updated_at": "2026-12-05T09:43:55.191966+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -876,7 +930,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T14:11:00+00:00",
-      "updated_at": "2026-12-05T06:49:40.856488+00:00",
+      "updated_at": "2026-12-05T09:43:55.191974+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -917,13 +971,47 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T11:31:45+00:00",
-      "updated_at": "2026-12-05T06:49:40.856497+00:00",
+      "updated_at": "2026-12-05T09:43:55.191984+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Pressure on Hezbollah as Lebanon gov’t refers explosives case to court",
           "url": "https://www.aljazeera.com/features/2026/12/2/pressure-on-hezbollah-as-beirut-refers-explosives-case-to-judicial-council?traffic_source=rss",
           "published_at": "2026-12-02T11:31:45+00:00"
+        }
+      ]
+    },
+    {
+      "id": "f8d9b2cfc6c944d9",
+      "signature": "f8d9b2cfc6c944d9",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Papua New Guinea rejects Bougainville’s bid for independence in ‘defining moment’ for Pacific nation",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Papua New Guinea"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-02T04:11:43+00:00",
+      "updated_at": "2026-12-05T09:43:55.191992+00:00",
+      "sources": [
+        {
+          "source": "The Guardian World",
+          "title": "Papua New Guinea rejects Bougainville’s bid for independence in ‘defining moment’ for Pacific nation",
+          "url": "https://www.theguardian.com/world/2026/dec/02/png-rejects-bougainville-independence-bid-referendum-vote",
+          "published_at": "2026-12-02T04:11:43+00:00"
         }
       ]
     },
@@ -957,7 +1045,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:47:29+00:00",
-      "updated_at": "2026-12-05T06:49:40.856505+00:00",
+      "updated_at": "2026-12-05T09:43:55.192000+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -998,47 +1086,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:24:49+00:00",
-      "updated_at": "2026-12-05T06:49:40.856513+00:00",
+      "updated_at": "2026-12-05T09:43:55.192008+00:00",
       "sources": [
         {
           "source": "BBC Africa",
           "title": "More than 220 migrants die after boat capsizes off Mauritania, official says",
           "url": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-01T17:24:49+00:00"
-        }
-      ]
-    },
-    {
-      "id": "733d918f06c44704",
-      "signature": "733d918f06c44704",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Estonia's border shutdown with Russia poses dilemma for families",
-      "source_count": 1,
-      "regions": [
-        "ヨーロッパ"
-      ],
-      "countries": [
-        "Estonia"
-      ],
-      "priority": true,
-      "latest_at": "2026-11-30T22:03:24+00:00",
-      "updated_at": "2026-12-05T06:49:40.856520+00:00",
-      "sources": [
-        {
-          "source": "BBC Europe",
-          "title": "Estonia's border shutdown with Russia poses dilemma for families",
-          "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-11-30T22:03:24+00:00"
         }
       ]
     },
@@ -1066,7 +1120,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T14:51:15+00:00",
-      "updated_at": "2026-12-05T06:49:40.856527+00:00",
+      "updated_at": "2026-12-05T09:43:55.192017+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1099,7 +1153,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-05T05:03:35+00:00",
-      "updated_at": "2026-12-05T06:49:40.856543+00:00",
+      "updated_at": "2026-12-05T09:43:55.192033+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1144,7 +1198,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T14:14:50+00:00",
-      "updated_at": "2026-12-05T06:49:40.856562+00:00",
+      "updated_at": "2026-12-05T09:43:55.192052+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1195,7 +1249,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T08:20:17+00:00",
-      "updated_at": "2026-12-05T06:49:40.856579+00:00",
+      "updated_at": "2026-12-05T09:43:55.192068+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1214,6 +1268,249 @@
           "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
           "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-04T04:38:48+00:00"
+        }
+      ]
+    },
+    {
+      "id": "58e4a3ca0dd6c32c",
+      "signature": "58e4a3ca0dd6c32c",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Ex-Security Adviser Bolton gets 6 months in prison for classified info crime",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-05T09:00:00+00:00",
+      "updated_at": "2026-12-05T09:43:55.192086+00:00",
+      "sources": [
+        {
+          "source": "The Post and Courier",
+          "title": "Ex-Security Adviser Bolton gets 6 months in prison for classified info crime",
+          "url": "https://www.postandcourier.com/nation-world/news/ex-security-adviser-bolton-gets-6-months-in-prison-for-classified-info-crime/article_fce6d517-7792-4b0f-85cc-5e62b6a36211.html",
+          "published_at": "2026-12-05T09:00:00+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Ex-Trump adviser John Bolton sentenced to six months in prison",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
+          "published_at": "2026-12-04T21:35:44+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Trump ex-national security adviser Bolton sentenced to six months in prison",
+          "url": "https://www.aljazeera.com/news/2026/12/4/trump-ex-national-security-adviser-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
+          "published_at": "2026-12-04T18:31:20+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "John Bolton sentencing: Could Trump’s former adviser go to prison?",
+          "url": "https://www.aljazeera.com/news/2026/12/3/john-bolton-sentencing-could-trumps-former-adviser-go-to-prison?traffic_source=rss",
+          "published_at": "2026-12-03T22:19:21+00:00"
+        }
+      ]
+    },
+    {
+      "id": "88656e893fdc3dd8",
+      "signature": "88656e893fdc3dd8",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Winter Weather Readiness: 7 Questions to Ask Before Powering Up the Snow Thrower",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-05T08:30:00+00:00",
+      "updated_at": "2026-12-05T09:43:55.192101+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Winter Weather Readiness: 7 Questions to Ask Before Powering Up the Snow Thrower",
+          "url": "https://www.stltoday.com/online_features/green_living/article_cf9434e2-8d67-59b3-9838-6277d9ff2f61.html",
+          "published_at": "2026-12-05T08:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Winter Weather Readiness: 7 Questions to Ask Before Powering Up the Snow Thrower",
+          "url": "https://buffalonews.com/online_features/green_living/article_cb6c7c25-05ec-5dde-b162-a824384c7f6b.html",
+          "published_at": "2026-12-05T08:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "47314afd0baf1510",
+      "signature": "47314afd0baf1510",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Still Time For A Flu Shot: Pharmacists Answer Common Questions",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-05T08:30:00+00:00",
+      "updated_at": "2026-12-05T09:43:55.192113+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Still Time For A Flu Shot: Pharmacists Answer Common Questions",
+          "url": "https://www.stltoday.com/online_features/health_and_wellness/article_41dc2a06-3a14-5888-815f-c3b9b4220d9a.html",
+          "published_at": "2026-12-05T08:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Still Time For A Flu Shot: Pharmacists Answer Common Questions",
+          "url": "https://buffalonews.com/online_features/health_and_wellness/article_2dadbf86-59f3-58aa-a39e-2bd95ce29ddf.html",
+          "published_at": "2026-12-05T08:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "2f64763aa3125b4c",
+      "signature": "2f64763aa3125b4c",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Seeing the Benefits of an Eye Exam",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-05T08:30:00+00:00",
+      "updated_at": "2026-12-05T09:43:55.192124+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Seeing the Benefits of an Eye Exam",
+          "url": "https://www.stltoday.com/online_features/health_and_wellness/article_5df9a608-c80f-5925-b230-7c7071bf94d7.html",
+          "published_at": "2026-12-05T08:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Seeing the Benefits of an Eye Exam",
+          "url": "https://buffalonews.com/online_features/health_and_wellness/article_09909243-0f50-55f8-bfd3-d1ab69a19101.html",
+          "published_at": "2026-12-05T08:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "00335a0458f239c1",
+      "signature": "00335a0458f239c1",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Massive fire engulfs St. Louis warehouse in US",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-05T07:31:48+00:00",
+      "updated_at": "2026-12-05T09:43:55.192135+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Massive fire engulfs St. Louis warehouse in US",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/massive-fire-engulfs-st-louis-warehouse-in-us?traffic_source=rss",
+          "published_at": "2026-12-05T07:31:48+00:00"
+        },
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Fire engulfs abandoned warehouse Friday night, just north of downtown St. Louis",
+          "url": "https://www.stltoday.com/news/local/metro/article_a7965f8b-cb83-4928-adfb-683c25830e9a.html",
+          "published_at": "2026-12-05T02:15:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "21fb754910fac478",
+      "signature": "21fb754910fac478",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Trump names UN envoy Mike Waltz as White House press secretary",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-05T06:59:57+00:00",
+      "updated_at": "2026-12-05T09:43:55.192147+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Trump names UN envoy Mike Waltz as White House press secretary",
+          "url": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary?traffic_source=rss",
+          "published_at": "2026-12-05T06:59:57+00:00"
+        },
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Trump appoints Michael Waltz as White House press secretary",
+          "url": "https://www.staradvertiser.com/2026/12/04/breaking-news/trump-appoints-michael-waltz-as-white-house-press-secretary/",
+          "published_at": "2026-12-05T04:40:00+00:00"
         }
       ]
     },
@@ -1240,7 +1537,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-05T06:05:38+00:00",
-      "updated_at": "2026-12-05T06:49:40.856591+00:00",
+      "updated_at": "2026-12-05T09:43:55.192162+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1253,82 +1550,6 @@
           "title": "Fire breaks out in Chinese traffic tunnel, kills 26",
           "url": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26?traffic_source=rss",
           "published_at": "2026-12-05T04:42:38+00:00"
-        }
-      ]
-    },
-    {
-      "id": "262e69f130977ee4",
-      "signature": "262e69f130977ee4",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "SEC talked tough, then folded like a cheap suit. LSU is laughing",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-04T22:30:00+00:00",
-      "updated_at": "2026-12-05T06:49:40.856603+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "SEC talked tough, then folded like a cheap suit. LSU is laughing",
-          "url": "https://www.stltoday.com/sports/college/article_9de2d892-b713-5f07-9189-b4341381b061.html",
-          "published_at": "2026-12-04T22:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "SEC talked tough, then folded like a cheap suit. LSU is laughing",
-          "url": "https://buffalonews.com/sports/college/article_d334d5d1-7ea7-5e50-b855-2ad0e3fe9d6f.html",
-          "published_at": "2026-12-04T22:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "cc9e8bc061ec135a",
-      "signature": "cc9e8bc061ec135a",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Doctor connected to ‘plastic muscle’ scandal gets prison term. His bodybuilding ties run deep",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-04T21:30:00+00:00",
-      "updated_at": "2026-12-05T06:49:40.856614+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Doctor connected to ‘plastic muscle’ scandal gets prison term. His bodybuilding ties run deep",
-          "url": "https://www.stltoday.com/sports/professional/other/article_bff8fdd0-634e-5d7d-a376-4eaac3a0bbbf.html",
-          "published_at": "2026-12-04T21:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Doctor connected to ‘plastic muscle’ scandal gets prison term. His bodybuilding ties run deep",
-          "url": "https://buffalonews.com/sports/professional/other/article_44c83753-1686-5230-b28e-f3448089854e.html",
-          "published_at": "2026-12-04T21:30:00+00:00"
         }
       ]
     },
@@ -1355,7 +1576,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T16:52:39+00:00",
-      "updated_at": "2026-12-05T06:49:40.856625+00:00",
+      "updated_at": "2026-12-05T09:43:55.192174+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1394,7 +1615,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T12:41:08+00:00",
-      "updated_at": "2026-12-05T06:49:40.856645+00:00",
+      "updated_at": "2026-12-05T09:43:55.192194+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1450,7 +1671,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T05:24:32+00:00",
-      "updated_at": "2026-12-05T06:49:40.856658+00:00",
+      "updated_at": "2026-12-05T09:43:55.192206+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1488,7 +1709,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-03T21:09:36+00:00",
-      "updated_at": "2026-12-05T06:49:40.856668+00:00",
+      "updated_at": "2026-12-05T09:43:55.192217+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1527,7 +1748,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-03T19:04:01+00:00",
-      "updated_at": "2026-12-05T06:49:40.856679+00:00",
+      "updated_at": "2026-12-05T09:43:55.192231+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
