@@ -1,13 +1,74 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-05T03:51:11.031618+00:00",
+  "generated_at": "2026-12-05T06:49:40.856682+00:00",
   "api_usage": {
     "date": "2026-12-05",
-    "calls": 20,
+    "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 41,
+  "count": 36,
   "drafts": [
+    {
+      "id": "1efb18b32c857b03",
+      "signature": "1efb18b32c857b03",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "ホルムズ海峡付近で米軍F-16戦闘機が墜落、パイロットは無事救助とトランプ米大統領が言及",
+      "summary_ja": "ホルムズ海峡付近（オマーン近海）で米空軍のF-16戦闘機が墜落した。トランプ米大統領によれば、パイロットは安全に救助され、体調も良好であるという。墜落の原因については敵の攻撃によるものか技術的な不具合によるものか調査中であり、無人艇が救助に関わったとも報じられている。",
+      "check": {
+        "agreed": [
+          "米軍のF-16戦闘機がホルムズ海峡付近（オマーン近海）で墜落したこと",
+          "パイロットが無事に救助されたこと",
+          "トランプ米大統領がこの件について言及したこと",
+          "墜落の原因について調査中であること"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "機体が敵の火器によって撃墜されたのか、技術的な故障によるものなのか",
+          "救助の際に無人艇がどのように関与したのかの詳細は不明"
+        ]
+      },
+      "title": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [
+        "Oman"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-05T04:16:28+00:00",
+      "updated_at": "2026-12-05T06:49:33.984214+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-says-us-f-16-pilot-rescued-after-crash-near-strait-of-hormuz?traffic_source=rss",
+          "published_at": "2026-12-05T04:16:28+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
+          "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
+          "published_at": "2026-12-05T02:14:48+00:00"
+        },
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "F-16 goes down over Strait of Hormuz, drone boat helps rescue the pilot",
+          "url": "https://www.inquirer.com/wires/ap/f16-down-strait-hormuz-pilot-recue-drone-boat-trump-20261204.html",
+          "published_at": "2026-12-05T00:14:21+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Iran war live: US Air Force F-16 crashes near Strait of Hormuz",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
+          "published_at": "2026-12-05T00:00:00+00:00"
+        }
+      ]
+    },
     {
       "id": "8f76d88bf21884a9",
       "signature": "8f76d88bf21884a9",
@@ -43,7 +104,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T10:20:11+00:00",
-      "updated_at": "2026-12-05T03:50:33.656921+00:00",
+      "updated_at": "2026-12-05T06:49:38.713511+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -60,28 +121,28 @@
       ]
     },
     {
-      "id": "3c07ce130995ec25",
-      "signature": "3c07ce130995ec25",
+      "id": "5d65251b103ee232",
+      "signature": "5d65251b103ee232",
       "labels": [
         "複数社一致",
         "食い違いあり"
       ],
       "check_status": "gemini",
-      "headline_ja": "パラグアイの元大統領夫人がマネーロンダリング容疑で起訴・逮捕",
-      "summary_ja": "パラグアイのレティシア・オカンポス元大統領夫人が、マネーロンダリングなどの容疑で起訴および逮捕されたと報じられている。検察側は夫であるサンティャゴ・ペニャ前大統領と共に、別荘の家具購入に向けて不正な資金を向けたと主張している。一方、報道ではウエノ銀行の破綻や金融危機との関連についても言及されている。元夫人は容疑について否認しているとされる。",
+      "headline_ja": "パラグアイの元大統領夫人がマネーロンダリングなどの罪で起訴",
+      "summary_ja": "パラグアイの元大統領夫人であるレティシア・オカンポス氏が、マネーロンダリングの罪で起訴された。報道によれば、別荘の家具購入に関わる現金支払いや資金流用などの容疑がかけられている。夫であるサンティアゴ・ペニャ前大統領に関連する銀行の崩壊や金融危機との関係についても言及されている。オカンポス氏は共犯であることを否定しているとされる。",
       "check": {
         "agreed": [
-          "パラグアイの元ファーストレディであるレティシア・オカンポス氏がマネーロンダリング容疑に関連していること",
-          "夫であるサンティャゴ・ペニャ前大統領の名前が関連して挙げられていること",
-          "別荘の家具や資金の流れに関連した容疑が持たれていること"
+          "パラグアイの元大統領夫人（レティシア・オカンポス氏）がマネーロンダリングの罪で起訴されたこと",
+          "別荘（サマーホーム）の家具購入や資金に関連する疑惑が持たれていること",
+          "夫であるサンティアゴ・ペニャ前大統領の名前が関連して挙げられていること"
         ],
         "discrepancies": [
-          "逮捕されたとする報道（12月2日未明）と、起訴されたとする複数の報道で時系列や処分の段階に違いがある",
-          "資金の使途について、別荘の家具購入のための現金支払いとする報道と、ウエノ銀行の破綻に関連する金融危機との関連を報じるものがある"
+          "Al Jazeeraの概要では夫の名前がサンティアゴ・ペニャ、BBCでは「投獄された（jailed）」元大統領と表現されている点",
+          "BBCの報道ではUeno銀行の崩壊と金融危機に関連している点が強調されているのに対し、Al Jazeeraでは別荘への現金支払いや350,000ドルの資金使途が中心に報じられている点"
         ],
         "unconfirmed": [
-          "ウエノ銀行の破綻と元ファーストレディの資金洗浄容疑の具体的な因果関係の全容",
-          "ペニャ前大統領自身の法的な処分の詳細"
+          "資金流用の正確な総額や、Ueno銀行崩壊と個人の別荘購入資金との直接的な全容関係",
+          "裁判の今後の行方や司法当局による最終的な判断"
         ]
       },
       "title": "Paraguay’s former first lady charged with money laundering",
@@ -95,7 +156,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:36:27+00:00",
-      "updated_at": "2026-12-05T03:50:33.656974+00:00",
+      "updated_at": "2026-12-05T06:49:38.713554+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -114,12 +175,6 @@
           "title": "Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
           "url": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-02T17:17:36+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Paraguay arrests former first lady in Ueno bank collapse inquiry",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/paraguay-arrests-former-first-lady-in-ueno-bank-collapse-inquiry?traffic_source=rss",
-          "published_at": "2026-12-02T04:28:06+00:00"
         }
       ]
     },
@@ -157,7 +212,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T21:24:49+00:00",
-      "updated_at": "2026-12-05T03:50:40.789596+00:00",
+      "updated_at": "2026-12-05T06:49:40.856235+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -205,7 +260,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T04:50:35+00:00",
-      "updated_at": "2026-12-05T03:50:40.789635+00:00",
+      "updated_at": "2026-12-05T06:49:40.856276+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -252,7 +307,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T23:11:38+00:00",
-      "updated_at": "2026-12-05T03:50:40.789653+00:00",
+      "updated_at": "2026-12-05T06:49:40.856293+00:00",
       "sources": [
         {
           "source": "Las Vegas Review-Journal",
@@ -291,7 +346,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T21:33:05+00:00",
-      "updated_at": "2026-12-05T03:50:40.789670+00:00",
+      "updated_at": "2026-12-05T06:49:40.856307+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -331,7 +386,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T21:04:24+00:00",
-      "updated_at": "2026-12-05T03:50:40.789685+00:00",
+      "updated_at": "2026-12-05T06:49:40.856322+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -373,7 +428,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T14:55:25+00:00",
-      "updated_at": "2026-12-05T03:50:40.789702+00:00",
+      "updated_at": "2026-12-05T06:49:40.856336+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -414,7 +469,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T07:36:12+00:00",
-      "updated_at": "2026-12-05T03:50:40.789722+00:00",
+      "updated_at": "2026-12-05T06:49:40.856349+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -455,7 +510,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T19:10:57+00:00",
-      "updated_at": "2026-12-05T03:50:46.937968+00:00",
+      "updated_at": "2026-12-05T06:49:40.856361+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -494,7 +549,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T18:16:17+00:00",
-      "updated_at": "2026-12-05T03:50:46.938001+00:00",
+      "updated_at": "2026-12-05T06:49:40.856373+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -534,7 +589,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:46:35+00:00",
-      "updated_at": "2026-12-05T03:50:46.938018+00:00",
+      "updated_at": "2026-12-05T06:49:40.856402+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -574,7 +629,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:26:47+00:00",
-      "updated_at": "2026-12-05T03:50:46.938032+00:00",
+      "updated_at": "2026-12-05T06:49:40.856414+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -616,7 +671,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T13:56:25+00:00",
-      "updated_at": "2026-12-05T03:50:46.938045+00:00",
+      "updated_at": "2026-12-05T06:49:40.856427+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -658,7 +713,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:31:39+00:00",
-      "updated_at": "2026-12-05T03:50:46.938059+00:00",
+      "updated_at": "2026-12-05T06:49:40.856439+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -698,7 +753,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T20:42:41+00:00",
-      "updated_at": "2026-12-05T03:50:46.938071+00:00",
+      "updated_at": "2026-12-05T06:49:40.856449+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -738,7 +793,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T15:58:11+00:00",
-      "updated_at": "2026-12-05T03:50:46.938084+00:00",
+      "updated_at": "2026-12-05T06:49:40.856462+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -778,7 +833,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T15:18:20+00:00",
-      "updated_at": "2026-12-05T03:50:46.938097+00:00",
+      "updated_at": "2026-12-05T06:49:40.856473+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -821,7 +876,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T14:11:00+00:00",
-      "updated_at": "2026-12-05T03:50:46.938110+00:00",
+      "updated_at": "2026-12-05T06:49:40.856488+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -862,53 +917,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T11:31:45+00:00",
-      "updated_at": "2026-12-05T03:50:46.938123+00:00",
+      "updated_at": "2026-12-05T06:49:40.856497+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Pressure on Hezbollah as Lebanon gov’t refers explosives case to court",
           "url": "https://www.aljazeera.com/features/2026/12/2/pressure-on-hezbollah-as-beirut-refers-explosives-case-to-judicial-council?traffic_source=rss",
           "published_at": "2026-12-02T11:31:45+00:00"
-        }
-      ]
-    },
-    {
-      "id": "f21b995adf5cf4a8",
-      "signature": "f21b995adf5cf4a8",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "トランプ氏、自身の顔が織られたアゼルバイジャンの絨毯を絶賛",
-      "summary_ja": "ドナルド・トランプ氏が、アゼルバイジャンから贈られた自身の肖像画の絨毯を称賛した。トランプ氏はその絨毯を「見事な傑作」と呼んだと報じられている。",
-      "check": {
-        "agreed": [
-          "トランプ氏がアゼルバイジャンからの贈り物である自身の肖像画の絨毯を称賛したこと",
-          "トランプ氏がその絨毯を「見事な傑作」と呼んだこと"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "絨毯が贈られた具体的な経緯や背景",
-          "トランプ氏がその発言を行った正確な場所や状況"
-        ]
-      },
-      "title": "Trump praises Azerbaijani rug featuring his face",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Azerbaijan"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-02T03:09:44+00:00",
-      "updated_at": "2026-12-05T03:50:53.368428+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Trump praises Azerbaijani rug featuring his face",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/2-12-clip-trump-praises-portrait-rug-from-azerbaijan?traffic_source=rss",
-          "published_at": "2026-12-02T03:09:44+00:00"
         }
       ]
     },
@@ -942,7 +957,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:47:29+00:00",
-      "updated_at": "2026-12-05T03:50:59.868701+00:00",
+      "updated_at": "2026-12-05T06:49:40.856505+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -983,7 +998,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:24:49+00:00",
-      "updated_at": "2026-12-05T03:51:05.117905+00:00",
+      "updated_at": "2026-12-05T06:49:40.856513+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1017,7 +1032,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T22:03:24+00:00",
-      "updated_at": "2026-12-05T03:51:11.031238+00:00",
+      "updated_at": "2026-12-05T06:49:40.856520+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1051,7 +1066,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T14:51:15+00:00",
-      "updated_at": "2026-12-05T03:51:11.031290+00:00",
+      "updated_at": "2026-12-05T06:49:40.856527+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1062,10 +1077,10 @@
       ]
     },
     {
-      "id": "d0b6505d9c988894",
-      "signature": "d0b6505d9c988894",
+      "id": "04491da353d0ae40",
+      "signature": "04491da353d0ae40",
       "labels": [
-        "単独報道"
+        "複数社一致"
       ],
       "check_status": "rule",
       "headline_ja": "",
@@ -1075,57 +1090,34 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Why Senegal's president is threatening to dissolve parliament",
-      "source_count": 1,
+      "title": "Trump mocks California county, renames forest after John Wayne",
+      "source_count": 3,
       "regions": [
-        "アフリカ"
-      ],
-      "countries": [
-        "Senegal"
-      ],
-      "priority": true,
-      "latest_at": "2026-11-30T11:35:34+00:00",
-      "updated_at": "2026-12-05T03:51:11.031308+00:00",
-      "sources": [
-        {
-          "source": "BBC Africa",
-          "title": "Why Senegal's president is threatening to dissolve parliament",
-          "url": "https://www.bbc.co.uk/news/articles/ckge3rzjv0wvo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-11-30T11:35:34+00:00"
-        }
-      ]
-    },
-    {
-      "id": "bea9e31a911f458a",
-      "signature": "bea9e31a911f458a",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Swiss tourist killed and British and Americans injured by elephants in Cameroon",
-      "source_count": 1,
-      "regions": [
+        "アメリカ",
         "世界"
       ],
-      "countries": [
-        "Cameroon"
-      ],
-      "priority": true,
-      "latest_at": "2026-11-25T14:03:18+00:00",
-      "updated_at": "2026-12-05T03:51:11.031322+00:00",
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-05T05:03:35+00:00",
+      "updated_at": "2026-12-05T06:49:40.856543+00:00",
       "sources": [
         {
-          "source": "The Guardian World",
-          "title": "Swiss tourist killed and British and Americans injured by elephants in Cameroon",
-          "url": "https://www.theguardian.com/environment/2026/nov/25/swiss-tourist-killed-british-americans-injured-elephants-cameroon",
-          "published_at": "2026-11-25T14:03:18+00:00"
+          "source": "Al Jazeera English",
+          "title": "Trump mocks California county, renames forest after John Wayne",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-mocks-california-county-renames-forest-after-john-wayne?traffic_source=rss",
+          "published_at": "2026-12-05T05:03:35+00:00"
+        },
+        {
+          "source": "Los Angeles Times",
+          "title": "President Trump renames San Bernardino National Forest after John Wayne",
+          "url": "https://www.latimes.com/california/story/2026-12-04/president-trump-renames-san-bernardino-national-forest-after-john-wayne",
+          "published_at": "2026-12-05T03:33:14+00:00"
+        },
+        {
+          "source": "Bangor Daily News",
+          "title": "Trump renames California national forest after John Wayne days after airport removal",
+          "url": "https://www.bangordailynews.com/2026/12/04/nation/trump-renames-california-national-forest-after-john-wayne-days-after-airport-removal/",
+          "published_at": "2026-12-05T01:15:49+00:00"
         }
       ]
     },
@@ -1152,7 +1144,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T14:14:50+00:00",
-      "updated_at": "2026-12-05T03:51:11.031353+00:00",
+      "updated_at": "2026-12-05T06:49:40.856562+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1203,7 +1195,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T08:20:17+00:00",
-      "updated_at": "2026-12-05T03:51:11.031376+00:00",
+      "updated_at": "2026-12-05T06:49:40.856579+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1226,8 +1218,8 @@
       ]
     },
     {
-      "id": "d64d1bbadb95e70f",
-      "signature": "d64d1bbadb95e70f",
+      "id": "509edb593c19f6fa",
+      "signature": "509edb593c19f6fa",
       "labels": [
         "複数社一致"
       ],
@@ -1239,72 +1231,28 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "President Trump renames San Bernardino National Forest after John Wayne",
+      "title": "Highway tunnel fire in China kills 26, state media reports",
       "source_count": 2,
       "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-05T03:33:14+00:00",
-      "updated_at": "2026-12-05T03:51:11.031394+00:00",
-      "sources": [
-        {
-          "source": "Los Angeles Times",
-          "title": "President Trump renames San Bernardino National Forest after John Wayne",
-          "url": "https://www.latimes.com/california/story/2026-12-04/president-trump-renames-san-bernardino-national-forest-after-john-wayne",
-          "published_at": "2026-12-05T03:33:14+00:00"
-        },
-        {
-          "source": "Bangor Daily News",
-          "title": "Trump renames California national forest after John Wayne days after airport removal",
-          "url": "https://www.bangordailynews.com/2026/12/04/nation/trump-renames-california-national-forest-after-john-wayne-days-after-airport-removal/",
-          "published_at": "2026-12-05T01:15:49+00:00"
-        }
-      ]
-    },
-    {
-      "id": "698c2a2bf140aac0",
-      "signature": "698c2a2bf140aac0",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
+        "アジア",
         "世界"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-05T02:14:48+00:00",
-      "updated_at": "2026-12-05T03:51:11.031417+00:00",
+      "latest_at": "2026-12-05T06:05:38+00:00",
+      "updated_at": "2026-12-05T06:49:40.856591+00:00",
       "sources": [
         {
-          "source": "Al Jazeera English",
-          "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-          "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-          "published_at": "2026-12-05T02:14:48+00:00"
-        },
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "F-16 goes down over Strait of Hormuz, drone boat helps rescue the pilot",
-          "url": "https://www.inquirer.com/wires/ap/f16-down-strait-hormuz-pilot-recue-drone-boat-trump-20261204.html",
-          "published_at": "2026-12-05T00:14:21+00:00"
+          "source": "BBC Asia",
+          "title": "Highway tunnel fire in China kills 26, state media reports",
+          "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-05T06:05:38+00:00"
         },
         {
           "source": "Al Jazeera English",
-          "title": "Iran war live: US Air Force F-16 crashes near Strait of Hormuz",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
-          "published_at": "2026-12-05T00:00:00+00:00"
+          "title": "Fire breaks out in Chinese traffic tunnel, kills 26",
+          "url": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26?traffic_source=rss",
+          "published_at": "2026-12-05T04:42:38+00:00"
         }
       ]
     },
@@ -1330,7 +1278,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T22:30:00+00:00",
-      "updated_at": "2026-12-05T03:51:11.031436+00:00",
+      "updated_at": "2026-12-05T06:49:40.856603+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1343,57 +1291,6 @@
           "title": "SEC talked tough, then folded like a cheap suit. LSU is laughing",
           "url": "https://buffalonews.com/sports/college/article_d334d5d1-7ea7-5e50-b855-2ad0e3fe9d6f.html",
           "published_at": "2026-12-04T22:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "198e4996e04775f5",
-      "signature": "198e4996e04775f5",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Ex-Trump adviser John Bolton sentenced to six months in prison",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-04T21:35:44+00:00",
-      "updated_at": "2026-12-05T03:51:11.031465+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Ex-Trump adviser John Bolton sentenced to six months in prison",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
-          "published_at": "2026-12-04T21:35:44+00:00"
-        },
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Ex-Trump adviser sentenced to prison in classified documents case",
-          "url": "https://www.staradvertiser.com/2026/12/04/breaking-news/ex-trump-adviser-sentenced-to-prison-in-classified-documents-case/",
-          "published_at": "2026-12-04T20:30:00+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Trump ex-national security adviser Bolton sentenced to six months in prison",
-          "url": "https://www.aljazeera.com/news/2026/12/4/trump-ex-national-security-adviser-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
-          "published_at": "2026-12-04T18:31:20+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "John Bolton sentencing: Could Trump’s former adviser go to prison?",
-          "url": "https://www.aljazeera.com/news/2026/12/3/john-bolton-sentencing-could-trumps-former-adviser-go-to-prison?traffic_source=rss",
-          "published_at": "2026-12-03T22:19:21+00:00"
         }
       ]
     },
@@ -1419,7 +1316,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T21:30:00+00:00",
-      "updated_at": "2026-12-05T03:51:11.031483+00:00",
+      "updated_at": "2026-12-05T06:49:40.856614+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1432,83 +1329,6 @@
           "title": "Doctor connected to ‘plastic muscle’ scandal gets prison term. His bodybuilding ties run deep",
           "url": "https://buffalonews.com/sports/professional/other/article_44c83753-1686-5230-b28e-f3448089854e.html",
           "published_at": "2026-12-04T21:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "8f232fbf3036d913",
-      "signature": "8f232fbf3036d913",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "MLB belongs to its youngest stars. Paul Skenes says labor 'fight' is for future",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-04T20:30:00+00:00",
-      "updated_at": "2026-12-05T03:51:11.031499+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "MLB belongs to its youngest stars. Paul Skenes says labor 'fight' is for future",
-          "url": "https://www.stltoday.com/sports/professional/mlb/article_6bc46342-ae9e-5891-8327-fcaf8ee4ed79.html",
-          "published_at": "2026-12-04T20:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "MLB belongs to its youngest stars. Paul Skenes says labor 'fight' is for future",
-          "url": "https://buffalonews.com/sports/professional/mlb/article_ffaaac86-6102-5f5f-899f-eaee1522fbf4.html",
-          "published_at": "2026-12-04T20:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "da54c386c8baa621",
-      "signature": "da54c386c8baa621",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "U.S. unexpectedly loses 6,000 jobs in November as labor market stalls",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-04T20:19:06+00:00",
-      "updated_at": "2026-12-05T03:51:11.031516+00:00",
-      "sources": [
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "U.S. unexpectedly loses 6,000 jobs in November as labor market stalls",
-          "url": "https://www.inquirer.com/wires/wp/job-losses-6000-labor-market-unemployemnt-immigration-20261204.html",
-          "published_at": "2026-12-04T20:19:06+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "US job market shrinks as economy loses 6,000 jobs",
-          "url": "https://www.aljazeera.com/economy/2026/12/4/us-job-market-shrinks-as-economy-loses-6000-jobs?traffic_source=rss",
-          "published_at": "2026-12-04T15:30:01+00:00"
         }
       ]
     },
@@ -1535,7 +1355,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T16:52:39+00:00",
-      "updated_at": "2026-12-05T03:51:11.031533+00:00",
+      "updated_at": "2026-12-05T06:49:40.856625+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1574,7 +1394,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T12:41:08+00:00",
-      "updated_at": "2026-12-05T03:51:11.031562+00:00",
+      "updated_at": "2026-12-05T06:49:40.856645+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1630,7 +1450,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T05:24:32+00:00",
-      "updated_at": "2026-12-05T03:51:11.031580+00:00",
+      "updated_at": "2026-12-05T06:49:40.856658+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1668,7 +1488,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-03T21:09:36+00:00",
-      "updated_at": "2026-12-05T03:51:11.031597+00:00",
+      "updated_at": "2026-12-05T06:49:40.856668+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1707,7 +1527,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-03T19:04:01+00:00",
-      "updated_at": "2026-12-05T03:51:11.031614+00:00",
+      "updated_at": "2026-12-05T06:49:40.856679+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
