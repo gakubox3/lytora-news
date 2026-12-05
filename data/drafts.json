@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-04T21:41:35.536451+00:00",
+  "generated_at": "2026-12-05T00:51:09.434927+00:00",
   "api_usage": {
-    "date": "2026-12-04",
-    "calls": 24,
+    "date": "2026-12-05",
+    "calls": 8,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 45,
+  "count": 47,
   "drafts": [
     {
       "id": "8f76d88bf21884a9",
@@ -43,7 +43,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T10:20:11+00:00",
-      "updated_at": "2026-12-04T21:41:35.535929+00:00",
+      "updated_at": "2026-12-05T00:50:53.753978+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -60,29 +60,18 @@
       ]
     },
     {
-      "id": "76230c36a56d6a6b",
-      "signature": "76230c36a56d6a6b",
+      "id": "3c07ce130995ec25",
+      "signature": "3c07ce130995ec25",
       "labels": [
-        "複数社一致",
-        "食い違いあり"
+        "複数社一致"
       ],
-      "check_status": "gemini",
-      "headline_ja": "パラグアイの元大統領夫人、マネーロンダリングなどの容疑で起訴・逮捕",
-      "summary_ja": "パラグアイのレティシア・オカンポス元大統領夫人が、マネーロンダリングなどの容疑で起訴および逮捕されたと複数メディアが報じている。報道によると、夫であるサンティアゴ・ペニャ前大統領と共に、別荘の家具購入やウエノ銀行の経営破綻に関連して不正な資金操作に関与した疑いが持たれている。ウエノ銀行の破綻は金融危機を引き起こし、元大統領夫人は関与を否定しているという。本件をめぐっては、別荘向けの一連の現金支出や銀行破綻の捜査に関連して複数の逮捕者が出ている。",
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
       "check": {
-        "agreed": [
-          "パラグアイの元大統領夫人であるレティシア・オカンポス（Leticia Ocampos）氏がマネーロンダリングの容疑に関連していること",
-          "夫はサンティアゴ・ペニャ（Santiago Peña）前大統領であること",
-          "ウエノ銀行（Ueno bank）の破綻や別荘の家具購入に関連する捜査・疑惑であること"
-        ],
-        "discrepancies": [
-          "逮捕の日時や、起訴と逮捕の時系列の表現（12月1日〜3日にかけて複数の報道が出ている）",
-          "容疑の内容について、別荘への現金支出に焦点を当てるものと、ウエノ銀行の破綻や不正蓄財（illicit enrichment）を含むとするものがある"
-        ],
-        "unconfirmed": [
-          "容疑の法的な最終判断や裁判の行方",
-          "事件に関与したとされる全容疑者の正確な人数"
-        ]
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
       },
       "title": "Paraguay’s former first lady charged with money laundering",
       "source_count": 2,
@@ -95,7 +84,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:36:27+00:00",
-      "updated_at": "2026-12-04T21:41:35.535975+00:00",
+      "updated_at": "2026-12-05T00:50:53.754030+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -120,12 +109,6 @@
           "title": "Paraguay arrests former first lady in Ueno bank collapse inquiry",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/paraguay-arrests-former-first-lady-in-ueno-bank-collapse-inquiry?traffic_source=rss",
           "published_at": "2026-12-02T04:28:06+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Paraguay’s former first lady arrested over Ueno Bank scandal",
-          "url": "https://www.aljazeera.com/news/2026/12/1/paraguays-former-first-lady-arrested-over-ueno-bank-scandal?traffic_source=rss",
-          "published_at": "2026-12-01T20:54:35+00:00"
         }
       ]
     },
@@ -163,7 +146,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T21:24:49+00:00",
-      "updated_at": "2026-12-04T21:41:35.535995+00:00",
+      "updated_at": "2026-12-05T00:50:54.195525+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -211,7 +194,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T04:50:35+00:00",
-      "updated_at": "2026-12-04T21:41:35.536010+00:00",
+      "updated_at": "2026-12-05T00:50:54.195569+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -228,8 +211,8 @@
       ]
     },
     {
-      "id": "abd509573d198634",
-      "signature": "abd509573d198634",
+      "id": "dac2d111db53b720",
+      "signature": "dac2d111db53b720",
       "labels": [
         "単独報道"
       ],
@@ -241,6 +224,126 @@
         "discrepancies": [],
         "unconfirmed": []
       },
+      "title": "Iran war live: Yemen’s Houthis target Riyadh for third consecutive night",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Yemen"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-05T00:00:00+00:00",
+      "updated_at": "2026-12-05T00:50:54.195586+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Iran war live: Yemen’s Houthis target Riyadh for third consecutive night",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
+          "published_at": "2026-12-05T00:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "cda39e484985f85f",
+      "signature": "cda39e484985f85f",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "カレッジフットボール予想：SEC決勝戦は勝者ではなく合計点数に賭けよ",
+      "summary_ja": "テキサス・ロングホーンズとジョージア・ブルドッグスが土曜日に試合を行う。国内屈指の強力なディフェンス2チームが対戦する。これが少なくとも現時点では最後のSECチャンピオンシップゲームとなる。",
+      "check": {
+        "agreed": [
+          "テキサス・ロングホーンズとジョージア・ブルドッグスが対戦する",
+          "試合は土曜日に行われる",
+          "両チームは国内屈指の強力なディフェンスを持っている",
+          "今大会が少なくとも現時点では最後のSECチャンピオンシップゲームである"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "この記事の予想通りに試合の合計点数が勝敗よりも重要になるかどうか"
+        ]
+      },
+      "title": "College football predictions: Play total, not winner in SEC title game",
+      "source_count": 1,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [
+        "Georgia"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-04T23:11:38+00:00",
+      "updated_at": "2026-12-05T00:50:54.897918+00:00",
+      "sources": [
+        {
+          "source": "Las Vegas Review-Journal",
+          "title": "College football predictions: Play total, not winner in SEC title game",
+          "url": "https://www.reviewjournal.com/sports/betting/college-football-predictions-play-total-not-winner-in-sec-title-game-3923007/",
+          "published_at": "2026-12-04T23:11:38+00:00"
+        }
+      ]
+    },
+    {
+      "id": "756375e51c4353a0",
+      "signature": "756375e51c4353a0",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "ウズベキスタン大統領の娘が与党党首に選出",
+      "summary_ja": "ウズベキスタンのサイダ・ミルジヨエワ氏が与党の党首に選出された。党の発表によると、代議員によって全会一致で選ばれたとしている。一方で、他の候補者が存在したかどうかについては言及されていない。",
+      "check": {
+        "agreed": [
+          "サイダ・ミルジヨエワ氏が与党の党首に選出されたこと",
+          "党の代議員によって全会一致で選ばれたとされていること"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "他の候補者が存在していたかどうか"
+        ]
+      },
+      "title": "Daughter of Uzbekistan’s president elected governing party leader",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Uzbekistan"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-04T21:33:05+00:00",
+      "updated_at": "2026-12-05T00:50:59.759183+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Daughter of Uzbekistan’s president elected governing party leader",
+          "url": "https://www.aljazeera.com/news/2026/12/4/daughter-of-uzbekistans-president-elected-governing-party-leader?traffic_source=rss",
+          "published_at": "2026-12-04T21:33:05+00:00"
+        }
+      ]
+    },
+    {
+      "id": "abd509573d198634",
+      "signature": "abd509573d198634",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "レバノンにおいてヒズボラの意向を通す力は弱まっているのか",
+      "summary_ja": "レバノン政府の間でヒズボラに異議を唱える姿勢が強まりつつあると報じられている。一方で、政府が下した決定を実際に強制できるかどうかについては依然として課題が残されている。この記事では、レバノン国内におけるヒズボラの影響力や政府の対応の変化について伝えている。",
+      "check": {
+        "agreed": [
+          "レバノン政府においてヒズボラに挑戦する姿勢が強まっていること",
+          "政府による決定の執行には課題が残されていること"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "レバノン政府が具体的にどのような決定を執行しようとしているのか",
+          "ヒズボラ側の反応や現在の具体的な勢力状況"
+        ]
+      },
       "title": "Is Hezbollah losing its ability to get what it wants in Lebanon?",
       "source_count": 1,
       "regions": [
@@ -251,7 +354,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T21:04:24+00:00",
-      "updated_at": "2026-12-04T21:41:35.536022+00:00",
+      "updated_at": "2026-12-05T00:51:03.093227+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -267,13 +370,21 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "ボツワナのスター・ダイヤモンド、カットや競売の前に世界ツアーへ",
+      "summary_ja": "1,098カラットのボツワナ・スター・ダイヤモンドが、カットされてオークションにかけられる前に世界ツアーを行う予定と報じられています。このダイヤモンドは地球の表面から100マイル（約160キロメートル）以上深くで形成されたものです。また、世界最大級のダイヤモンドの一つであると伝えられています。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "ダイヤモンドの大きさが1,098カラットであること",
+          "地球の表面から100マイル以上下で形成されたこと",
+          "世界最大級のダイヤモンドの一つであること",
+          "カットされ競売にかける前に世界ツアーが予定されていること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "世界ツアーの具体的な日程や訪問都市",
+          "競売の予定時期や予想落札価格"
+        ]
       },
       "title": "Botswana Star diamond set for world tour before it is cut up and auctioned",
       "source_count": 1,
@@ -285,7 +396,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T14:55:25+00:00",
-      "updated_at": "2026-12-04T21:41:35.536031+00:00",
+      "updated_at": "2026-12-05T00:51:04.225282+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -319,7 +430,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T07:36:12+00:00",
-      "updated_at": "2026-12-04T21:41:35.536039+00:00",
+      "updated_at": "2026-12-05T00:51:09.434326+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -360,7 +471,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T19:10:57+00:00",
-      "updated_at": "2026-12-04T21:41:35.536050+00:00",
+      "updated_at": "2026-12-05T00:51:09.434361+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -399,7 +510,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T18:16:17+00:00",
-      "updated_at": "2026-12-04T21:41:35.536060+00:00",
+      "updated_at": "2026-12-05T00:51:09.434378+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -439,7 +550,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:46:35+00:00",
-      "updated_at": "2026-12-04T21:41:35.536069+00:00",
+      "updated_at": "2026-12-05T00:51:09.434393+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -479,7 +590,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:26:47+00:00",
-      "updated_at": "2026-12-04T21:41:35.536078+00:00",
+      "updated_at": "2026-12-05T00:51:09.434405+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -521,7 +632,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T13:56:25+00:00",
-      "updated_at": "2026-12-04T21:41:35.536088+00:00",
+      "updated_at": "2026-12-05T00:51:09.434417+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -563,7 +674,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:31:39+00:00",
-      "updated_at": "2026-12-04T21:41:35.536096+00:00",
+      "updated_at": "2026-12-05T00:51:09.434428+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -603,7 +714,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T20:42:41+00:00",
-      "updated_at": "2026-12-04T21:41:35.536105+00:00",
+      "updated_at": "2026-12-05T00:51:09.434440+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -643,7 +754,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T15:58:11+00:00",
-      "updated_at": "2026-12-04T21:41:35.536114+00:00",
+      "updated_at": "2026-12-05T00:51:09.434452+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -683,7 +794,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T15:18:20+00:00",
-      "updated_at": "2026-12-04T21:41:35.536122+00:00",
+      "updated_at": "2026-12-05T00:51:09.434463+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -726,7 +837,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T14:11:00+00:00",
-      "updated_at": "2026-12-04T21:41:35.536131+00:00",
+      "updated_at": "2026-12-05T00:51:09.434474+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -760,7 +871,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T11:31:45+00:00",
-      "updated_at": "2026-12-04T21:41:35.536139+00:00",
+      "updated_at": "2026-12-05T00:51:09.434485+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -794,7 +905,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T03:09:44+00:00",
-      "updated_at": "2026-12-04T21:41:35.536147+00:00",
+      "updated_at": "2026-12-05T00:51:09.434495+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -828,7 +939,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T01:04:56+00:00",
-      "updated_at": "2026-12-04T21:41:35.536155+00:00",
+      "updated_at": "2026-12-05T00:51:09.434505+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -862,7 +973,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T00:03:10+00:00",
-      "updated_at": "2026-12-04T21:41:35.536163+00:00",
+      "updated_at": "2026-12-05T00:51:09.434514+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -896,7 +1007,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:47:29+00:00",
-      "updated_at": "2026-12-04T21:41:35.536170+00:00",
+      "updated_at": "2026-12-05T00:51:09.434523+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -930,7 +1041,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:24:49+00:00",
-      "updated_at": "2026-12-04T21:41:35.536178+00:00",
+      "updated_at": "2026-12-05T00:51:09.434533+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -964,7 +1075,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T22:03:24+00:00",
-      "updated_at": "2026-12-04T21:41:35.536186+00:00",
+      "updated_at": "2026-12-05T00:51:09.434543+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -998,7 +1109,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T14:51:15+00:00",
-      "updated_at": "2026-12-04T21:41:35.536193+00:00",
+      "updated_at": "2026-12-05T00:51:09.434552+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1032,7 +1143,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T11:35:34+00:00",
-      "updated_at": "2026-12-04T21:41:35.536202+00:00",
+      "updated_at": "2026-12-05T00:51:09.434562+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1066,7 +1177,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-25T14:03:18+00:00",
-      "updated_at": "2026-12-04T21:41:35.536210+00:00",
+      "updated_at": "2026-12-05T00:51:09.434572+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1077,8 +1188,8 @@
       ]
     },
     {
-      "id": "faf0841557aea396",
-      "signature": "faf0841557aea396",
+      "id": "23bfbe7a9474582c",
+      "signature": "23bfbe7a9474582c",
       "labels": [
         "複数社一致"
       ],
@@ -1090,16 +1201,23 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Ex-Trump adviser sentenced to prison in classified documents case",
-      "source_count": 3,
+      "title": "Ex-Trump adviser John Bolton sentenced to six months in prison",
+      "source_count": 4,
       "regions": [
-        "アメリカ"
+        "アメリカ",
+        "世界"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-04T20:30:00+00:00",
-      "updated_at": "2026-12-04T21:41:35.536225+00:00",
+      "latest_at": "2026-12-04T21:35:44+00:00",
+      "updated_at": "2026-12-05T00:51:09.434609+00:00",
       "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Ex-Trump adviser John Bolton sentenced to six months in prison",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
+          "published_at": "2026-12-04T21:35:44+00:00"
+        },
         {
           "source": "Honolulu Star-Advertiser",
           "title": "Ex-Trump adviser sentenced to prison in classified documents case",
@@ -1117,95 +1235,18 @@
           "title": "Trump adviser-turned-critic Bolton gets 6 months in prison in classified documents case",
           "url": "https://buffalonews.com/news/nation-world/government-politics/article_655c6766-1160-5ad1-9841-a00fc07188e7.html",
           "published_at": "2026-12-04T19:03:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "8766347bd539ebfb",
-      "signature": "8766347bd539ebfb",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "U.S. unexpectedly loses 6,000 jobs in November as labor market stalls",
-      "source_count": 3,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-04T20:19:06+00:00",
-      "updated_at": "2026-12-04T21:41:35.536241+00:00",
-      "sources": [
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "U.S. unexpectedly loses 6,000 jobs in November as labor market stalls",
-          "url": "https://www.inquirer.com/wires/wp/job-losses-6000-labor-market-unemployemnt-immigration-20261204.html",
-          "published_at": "2026-12-04T20:19:06+00:00"
-        },
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "U.S. loses jobs in November as labor market loses momentum",
-          "url": "https://www.staradvertiser.com/2026/12/04/breaking-news/u-s-loses-jobs-in-november-as-labor-market-loses-momentum/",
-          "published_at": "2026-12-04T17:00:00+00:00"
         },
         {
           "source": "Al Jazeera English",
-          "title": "US job market shrinks as economy loses 6,000 jobs",
-          "url": "https://www.aljazeera.com/economy/2026/12/4/us-job-market-shrinks-as-economy-loses-6000-jobs?traffic_source=rss",
-          "published_at": "2026-12-04T15:30:01+00:00"
-        }
-      ]
-    },
-    {
-      "id": "5a4e97606165bd2f",
-      "signature": "5a4e97606165bd2f",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Judge lets Kennedy Center close for 2-year Trump remodel",
-      "source_count": 3,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-04T19:30:00+00:00",
-      "updated_at": "2026-12-04T21:41:35.536256+00:00",
-      "sources": [
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Judge lets Kennedy Center close for 2-year Trump remodel",
-          "url": "https://www.staradvertiser.com/2026/12/04/breaking-news/judge-lets-kennedy-center-close-for-2-year-trump-remodel/",
-          "published_at": "2026-12-04T19:30:00+00:00"
+          "title": "Trump ex-national security adviser Bolton sentenced to six months in prison",
+          "url": "https://www.aljazeera.com/news/2026/12/4/trump-ex-national-security-adviser-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
+          "published_at": "2026-12-04T18:31:20+00:00"
         },
         {
-          "source": "Anchorage Daily News",
-          "title": "Federal judge allows Kennedy Center to close for 2-year renovation in win for Trump-controlled board",
-          "url": "https://www.adn.com/nation-world/2026/12/04/federal-judge-allows-kennedy-center-to-close-for-2-year-renovation-in-win-for-trump-controlled-board/",
-          "published_at": "2026-12-04T18:11:17+00:00"
-        },
-        {
-          "source": "Bangor Daily News",
-          "title": "Federal judge allows Kennedy Center to close for 2-year renovation in win for Trump-controlled board",
-          "url": "https://www.bangordailynews.com/2026/12/04/nation/federal-judge-allows-kennedy-center-to-close-for-2-year-renovation-in-win-for-trump-controlled-board/",
-          "published_at": "2026-12-04T17:25:29+00:00"
+          "source": "Al Jazeera English",
+          "title": "John Bolton sentencing: Could Trump’s former adviser go to prison?",
+          "url": "https://www.aljazeera.com/news/2026/12/3/john-bolton-sentencing-could-trumps-former-adviser-go-to-prison?traffic_source=rss",
+          "published_at": "2026-12-03T22:19:21+00:00"
         }
       ]
     },
@@ -1232,7 +1273,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T14:14:50+00:00",
-      "updated_at": "2026-12-04T21:41:35.536274+00:00",
+      "updated_at": "2026-12-05T00:51:09.434636+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1283,7 +1324,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T08:20:17+00:00",
-      "updated_at": "2026-12-04T21:41:35.536289+00:00",
+      "updated_at": "2026-12-05T00:51:09.434657+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1302,6 +1343,44 @@
           "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
           "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-04T04:38:48+00:00"
+        }
+      ]
+    },
+    {
+      "id": "52e26a0747f5c918",
+      "signature": "52e26a0747f5c918",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Judge allows Trump to close — but not immediately demolish — Kennedy Center",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-04T22:07:08+00:00",
+      "updated_at": "2026-12-05T00:51:09.434673+00:00",
+      "sources": [
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Judge allows Trump to close — but not immediately demolish — Kennedy Center",
+          "url": "https://www.inquirer.com/news/nation-world/trump-kennedy-center-closure-judge-ruling-two-years-no-demolition-20261204.html",
+          "published_at": "2026-12-04T22:07:08+00:00"
+        },
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Judge lets Kennedy Center close for 2-year Trump remodel",
+          "url": "https://www.staradvertiser.com/2026/12/04/breaking-news/judge-lets-kennedy-center-close-for-2-year-trump-remodel/",
+          "published_at": "2026-12-04T19:30:00+00:00"
         }
       ]
     },
@@ -1327,7 +1406,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T21:30:00+00:00",
-      "updated_at": "2026-12-04T21:41:35.536301+00:00",
+      "updated_at": "2026-12-05T00:51:09.434689+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1365,7 +1444,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T20:30:43+00:00",
-      "updated_at": "2026-12-04T21:41:35.536312+00:00",
+      "updated_at": "2026-12-05T00:51:09.434706+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1403,7 +1482,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T20:30:00+00:00",
-      "updated_at": "2026-12-04T21:41:35.536323+00:00",
+      "updated_at": "2026-12-05T00:51:09.434722+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1416,6 +1495,45 @@
           "title": "MLB belongs to its youngest stars. Paul Skenes says labor 'fight' is for future",
           "url": "https://buffalonews.com/sports/professional/mlb/article_ffaaac86-6102-5f5f-899f-eaee1522fbf4.html",
           "published_at": "2026-12-04T20:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "da54c386c8baa621",
+      "signature": "da54c386c8baa621",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "U.S. unexpectedly loses 6,000 jobs in November as labor market stalls",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-04T20:19:06+00:00",
+      "updated_at": "2026-12-05T00:51:09.434738+00:00",
+      "sources": [
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "U.S. unexpectedly loses 6,000 jobs in November as labor market stalls",
+          "url": "https://www.inquirer.com/wires/wp/job-losses-6000-labor-market-unemployemnt-immigration-20261204.html",
+          "published_at": "2026-12-04T20:19:06+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "US job market shrinks as economy loses 6,000 jobs",
+          "url": "https://www.aljazeera.com/economy/2026/12/4/us-job-market-shrinks-as-economy-loses-6000-jobs?traffic_source=rss",
+          "published_at": "2026-12-04T15:30:01+00:00"
         }
       ]
     },
@@ -1441,7 +1559,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T20:00:00+00:00",
-      "updated_at": "2026-12-04T21:41:35.536335+00:00",
+      "updated_at": "2026-12-05T00:51:09.434767+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1480,7 +1598,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T19:00:00+00:00",
-      "updated_at": "2026-12-04T21:41:35.536347+00:00",
+      "updated_at": "2026-12-05T00:51:09.434785+00:00",
       "sources": [
         {
           "source": "Honolulu Star-Advertiser",
@@ -1518,7 +1636,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T18:45:00+00:00",
-      "updated_at": "2026-12-04T21:41:35.536358+00:00",
+      "updated_at": "2026-12-05T00:51:09.434801+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1556,7 +1674,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T18:30:00+00:00",
-      "updated_at": "2026-12-04T21:41:35.536369+00:00",
+      "updated_at": "2026-12-05T00:51:09.434816+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1569,44 +1687,6 @@
           "title": "If 'baseball is thriving' why is MLB blowing itself up? Fans lose in lockout",
           "url": "https://buffalonews.com/sports/professional/mlb/article_aae177c0-8cbe-5812-88bf-0f51c531c678.html",
           "published_at": "2026-12-04T18:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "249615f8af000216",
-      "signature": "249615f8af000216",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Your TV is now a holiday gift guide: Retail ads on streaming jumped 56% this season",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-04T18:00:11+00:00",
-      "updated_at": "2026-12-04T21:41:35.536380+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Your TV is now a holiday gift guide: Retail ads on streaming jumped 56% this season",
-          "url": "https://www.stltoday.com/life-entertainment/nation-world/movies-tv/article_b6d8bd9f-cb2f-5c34-85e1-148b91148a20.html",
-          "published_at": "2026-12-04T18:00:11+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Your TV is now a holiday gift guide: Retail ads on streaming jumped 56% this season",
-          "url": "https://buffalonews.com/life-entertainment/nation-world/movies-tv/article_345bc296-5a15-544f-9d4d-9230e075b0d6.html",
-          "published_at": "2026-12-04T18:00:11+00:00"
         }
       ]
     },
@@ -1633,7 +1713,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T16:52:39+00:00",
-      "updated_at": "2026-12-04T21:41:35.536392+00:00",
+      "updated_at": "2026-12-05T00:51:09.434833+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1672,7 +1752,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T12:41:08+00:00",
-      "updated_at": "2026-12-04T21:41:35.536414+00:00",
+      "updated_at": "2026-12-05T00:51:09.434876+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1728,7 +1808,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T05:24:32+00:00",
-      "updated_at": "2026-12-04T21:41:35.536426+00:00",
+      "updated_at": "2026-12-05T00:51:09.434893+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1766,7 +1846,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-03T21:09:36+00:00",
-      "updated_at": "2026-12-04T21:41:35.536437+00:00",
+      "updated_at": "2026-12-05T00:51:09.434909+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1805,7 +1885,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-03T19:04:01+00:00",
-      "updated_at": "2026-12-04T21:41:35.536449+00:00",
+      "updated_at": "2026-12-05T00:51:09.434924+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
