@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-05T00:51:09.434927+00:00",
+  "generated_at": "2026-12-05T03:51:11.031618+00:00",
   "api_usage": {
     "date": "2026-12-05",
-    "calls": 12,
+    "calls": 20,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 47,
+  "count": 41,
   "drafts": [
     {
       "id": "8f76d88bf21884a9",
@@ -43,7 +43,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T10:20:11+00:00",
-      "updated_at": "2026-12-05T00:50:53.753978+00:00",
+      "updated_at": "2026-12-05T03:50:33.656921+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -63,15 +63,26 @@
       "id": "3c07ce130995ec25",
       "signature": "3c07ce130995ec25",
       "labels": [
-        "複数社一致"
+        "複数社一致",
+        "食い違いあり"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "パラグアイの元大統領夫人がマネーロンダリング容疑で起訴・逮捕",
+      "summary_ja": "パラグアイのレティシア・オカンポス元大統領夫人が、マネーロンダリングなどの容疑で起訴および逮捕されたと報じられている。検察側は夫であるサンティャゴ・ペニャ前大統領と共に、別荘の家具購入に向けて不正な資金を向けたと主張している。一方、報道ではウエノ銀行の破綻や金融危機との関連についても言及されている。元夫人は容疑について否認しているとされる。",
       "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
+        "agreed": [
+          "パラグアイの元ファーストレディであるレティシア・オカンポス氏がマネーロンダリング容疑に関連していること",
+          "夫であるサンティャゴ・ペニャ前大統領の名前が関連して挙げられていること",
+          "別荘の家具や資金の流れに関連した容疑が持たれていること"
+        ],
+        "discrepancies": [
+          "逮捕されたとする報道（12月2日未明）と、起訴されたとする複数の報道で時系列や処分の段階に違いがある",
+          "資金の使途について、別荘の家具購入のための現金支払いとする報道と、ウエノ銀行の破綻に関連する金融危機との関連を報じるものがある"
+        ],
+        "unconfirmed": [
+          "ウエノ銀行の破綻と元ファーストレディの資金洗浄容疑の具体的な因果関係の全容",
+          "ペニャ前大統領自身の法的な処分の詳細"
+        ]
       },
       "title": "Paraguay’s former first lady charged with money laundering",
       "source_count": 2,
@@ -84,7 +95,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:36:27+00:00",
-      "updated_at": "2026-12-05T00:50:53.754030+00:00",
+      "updated_at": "2026-12-05T03:50:33.656974+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -146,7 +157,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T21:24:49+00:00",
-      "updated_at": "2026-12-05T00:50:54.195525+00:00",
+      "updated_at": "2026-12-05T03:50:40.789596+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -194,7 +205,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T04:50:35+00:00",
-      "updated_at": "2026-12-05T00:50:54.195569+00:00",
+      "updated_at": "2026-12-05T03:50:40.789635+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -207,40 +218,6 @@
           "title": "Papua New Guinea rejects Bougainville’s bid for independence in ‘defining moment’ for Pacific nation",
           "url": "https://www.theguardian.com/world/2026/dec/02/png-rejects-bougainville-independence-bid-referendum-vote",
           "published_at": "2026-12-02T04:11:43+00:00"
-        }
-      ]
-    },
-    {
-      "id": "dac2d111db53b720",
-      "signature": "dac2d111db53b720",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Iran war live: Yemen’s Houthis target Riyadh for third consecutive night",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Yemen"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-05T00:00:00+00:00",
-      "updated_at": "2026-12-05T00:50:54.195586+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Iran war live: Yemen’s Houthis target Riyadh for third consecutive night",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
-          "published_at": "2026-12-05T00:00:00+00:00"
         }
       ]
     },
@@ -275,7 +252,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T23:11:38+00:00",
-      "updated_at": "2026-12-05T00:50:54.897918+00:00",
+      "updated_at": "2026-12-05T03:50:40.789653+00:00",
       "sources": [
         {
           "source": "Las Vegas Review-Journal",
@@ -314,7 +291,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T21:33:05+00:00",
-      "updated_at": "2026-12-05T00:50:59.759183+00:00",
+      "updated_at": "2026-12-05T03:50:40.789670+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -354,7 +331,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T21:04:24+00:00",
-      "updated_at": "2026-12-05T00:51:03.093227+00:00",
+      "updated_at": "2026-12-05T03:50:40.789685+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -396,7 +373,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T14:55:25+00:00",
-      "updated_at": "2026-12-05T00:51:04.225282+00:00",
+      "updated_at": "2026-12-05T03:50:40.789702+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -412,13 +389,20 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "かつてソ連戦車が走った場所で、ウズベキスタンとアフガニスタンが新たな関係を構築",
+      "summary_ja": "ウズベキスタンとタリバンが貿易や外交を通じて実務的な関係を構築していると報じられている。しかし、水資源をめぐる紛争がその関係を台無しにする可能性があると指摘されている。両国間の新たな結びつきと今後の懸念事項について伝えられている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "ウズベキスタンとアフガニスタン（タリバン）が関係を構築している点",
+          "関係構築の手段として貿易や外交が挙げられている点",
+          "水資源に関する争いが関係を壊す可能性が指摘されている点"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "水資源をめぐる紛争が実際にどのように発展するか",
+          "両国間の今後の具体的な外交進展"
+        ]
       },
       "title": "Where Soviet tanks once rolled, Uzbekistan and Afghanistan forge new ties",
       "source_count": 1,
@@ -430,7 +414,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T07:36:12+00:00",
-      "updated_at": "2026-12-05T00:51:09.434326+00:00",
+      "updated_at": "2026-12-05T03:50:40.789722+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -471,7 +455,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T19:10:57+00:00",
-      "updated_at": "2026-12-05T00:51:09.434361+00:00",
+      "updated_at": "2026-12-05T03:50:46.937968+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -510,7 +494,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T18:16:17+00:00",
-      "updated_at": "2026-12-05T00:51:09.434378+00:00",
+      "updated_at": "2026-12-05T03:50:46.938001+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -550,7 +534,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:46:35+00:00",
-      "updated_at": "2026-12-05T00:51:09.434393+00:00",
+      "updated_at": "2026-12-05T03:50:46.938018+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -590,7 +574,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:26:47+00:00",
-      "updated_at": "2026-12-05T00:51:09.434405+00:00",
+      "updated_at": "2026-12-05T03:50:46.938032+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -632,7 +616,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T13:56:25+00:00",
-      "updated_at": "2026-12-05T00:51:09.434417+00:00",
+      "updated_at": "2026-12-05T03:50:46.938045+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -674,7 +658,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:31:39+00:00",
-      "updated_at": "2026-12-05T00:51:09.434428+00:00",
+      "updated_at": "2026-12-05T03:50:46.938059+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -714,7 +698,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T20:42:41+00:00",
-      "updated_at": "2026-12-05T00:51:09.434440+00:00",
+      "updated_at": "2026-12-05T03:50:46.938071+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -754,7 +738,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T15:58:11+00:00",
-      "updated_at": "2026-12-05T00:51:09.434452+00:00",
+      "updated_at": "2026-12-05T03:50:46.938084+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -794,7 +778,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T15:18:20+00:00",
-      "updated_at": "2026-12-05T00:51:09.434463+00:00",
+      "updated_at": "2026-12-05T03:50:46.938097+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -837,7 +821,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T14:11:00+00:00",
-      "updated_at": "2026-12-05T00:51:09.434474+00:00",
+      "updated_at": "2026-12-05T03:50:46.938110+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -853,13 +837,20 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "レバノン政府が爆発物事件を裁判所に送付、ヒズボラへの圧力が強まる",
+      "summary_ja": "レバノン政府が爆発物事件を裁判所に送付したと報じられている。これに伴い、ヒズボラはイスラエルおよびレバノン政府からの圧力に直面しているとされる。レバノン政府側により、ヒズボラの移動の自由が制限されているとのことである。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "レバノン政府が爆発物事件を裁判所に付託したこと",
+          "ヒズボラがイスラエルやレバノン政府からの圧力を受けていること",
+          "ヒズボラの移動の自由が制限されていること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "事件の詳細や裁判所での審理の行方",
+          "移動制限が具体的にどのように実施されているかの詳細"
+        ]
       },
       "title": "Pressure on Hezbollah as Lebanon gov’t refers explosives case to court",
       "source_count": 1,
@@ -871,7 +862,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T11:31:45+00:00",
-      "updated_at": "2026-12-05T00:51:09.434485+00:00",
+      "updated_at": "2026-12-05T03:50:46.938123+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -887,13 +878,19 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "トランプ氏、自身の顔が織られたアゼルバイジャンの絨毯を絶賛",
+      "summary_ja": "ドナルド・トランプ氏が、アゼルバイジャンから贈られた自身の肖像画の絨毯を称賛した。トランプ氏はその絨毯を「見事な傑作」と呼んだと報じられている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "トランプ氏がアゼルバイジャンからの贈り物である自身の肖像画の絨毯を称賛したこと",
+          "トランプ氏がその絨毯を「見事な傑作」と呼んだこと"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "絨毯が贈られた具体的な経緯や背景",
+          "トランプ氏がその発言を行った正確な場所や状況"
+        ]
       },
       "title": "Trump praises Azerbaijani rug featuring his face",
       "source_count": 1,
@@ -905,7 +902,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T03:09:44+00:00",
-      "updated_at": "2026-12-05T00:51:09.434495+00:00",
+      "updated_at": "2026-12-05T03:50:53.368428+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -916,86 +913,24 @@
       ]
     },
     {
-      "id": "6fcbaddc8878845a",
-      "signature": "6fcbaddc8878845a",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "UN migration agency ends support for US deportees sent to Cameroon",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Cameroon"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-02T01:04:56+00:00",
-      "updated_at": "2026-12-05T00:51:09.434505+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "UN migration agency ends support for US deportees sent to Cameroon",
-          "url": "https://www.aljazeera.com/news/2026/12/2/un-migration-agency-ends-support-for-us-deportees-sent-to-cameroon?traffic_source=rss",
-          "published_at": "2026-12-02T01:04:56+00:00"
-        }
-      ]
-    },
-    {
-      "id": "031953852f030405",
-      "signature": "031953852f030405",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Can Germany’s skills programme offer Namibia’s young people a way forward?",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Namibia"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-02T00:03:10+00:00",
-      "updated_at": "2026-12-05T00:51:09.434514+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Can Germany’s skills programme offer Namibia’s young people a way forward?",
-          "url": "https://www.aljazeera.com/news/2026/12/2/can-germanys-skills-programme-offer-namibias-young-people-a-way-forward?traffic_source=rss",
-          "published_at": "2026-12-02T00:03:10+00:00"
-        }
-      ]
-    },
-    {
       "id": "4323a6d0445657e5",
       "signature": "4323a6d0445657e5",
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "国連、レバノン紛争でイスラエルとヒズボラが戦争犯罪の可能性を指摘",
+      "summary_ja": "国連人権事務所の報告書によると、イスラエルとヒズボラがレバノン紛争において戦争犯罪を犯した可能性があるとされる。これに対し、イスラエルはこの報告書を偏向していると拒絶した。イスラエル側は、国連人権事務所からのメッセージは「テロリズムは報われる」というものだと主張している。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "国連がイスラエルとヒズボラによる戦争犯罪の可能性に言及したこと",
+          "イスラエル側がこの報告書に対して反発・拒絶を示していること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "戦争犯罪の具体的な内容や証拠の詳細は示されていない",
+          "ヒズボラ側の反応については本概要に含まれていない"
+        ]
       },
       "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
       "source_count": 1,
@@ -1007,7 +942,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:47:29+00:00",
-      "updated_at": "2026-12-05T00:51:09.434523+00:00",
+      "updated_at": "2026-12-05T03:50:59.868701+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1023,13 +958,20 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "モーリタニア沖で船が転覆し、220人以上の移民が死亡と当局が発表",
+      "summary_ja": "モーリタニア沖で船が転覆し、220人以上の移民が死亡したと当局が明らかにしました。これはスペインのカナリア諸島を目指す危険な移民ルート上で発生した、一連の悲劇の最新の事例であると報じられています。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "モーリタニア沖で船が転覆したこと",
+          "220人以上の移民が死亡したと当局が述べていること",
+          "スペインのカナリア諸島へ向かう移民ルート上で発生した悲劇であること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "事故が発生した正確な日時や船の詳細な状況",
+          "生存者の有無や救助活動の状況"
+        ]
       },
       "title": "More than 220 migrants die after boat capsizes off Mauritania, official says",
       "source_count": 1,
@@ -1041,7 +983,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:24:49+00:00",
-      "updated_at": "2026-12-05T00:51:09.434533+00:00",
+      "updated_at": "2026-12-05T03:51:05.117905+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1075,7 +1017,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T22:03:24+00:00",
-      "updated_at": "2026-12-05T00:51:09.434543+00:00",
+      "updated_at": "2026-12-05T03:51:11.031238+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1109,7 +1051,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T14:51:15+00:00",
-      "updated_at": "2026-12-05T00:51:09.434552+00:00",
+      "updated_at": "2026-12-05T03:51:11.031290+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1143,7 +1085,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T11:35:34+00:00",
-      "updated_at": "2026-12-05T00:51:09.434562+00:00",
+      "updated_at": "2026-12-05T03:51:11.031308+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1177,76 +1119,13 @@
       ],
       "priority": true,
       "latest_at": "2026-11-25T14:03:18+00:00",
-      "updated_at": "2026-12-05T00:51:09.434572+00:00",
+      "updated_at": "2026-12-05T03:51:11.031322+00:00",
       "sources": [
         {
           "source": "The Guardian World",
           "title": "Swiss tourist killed and British and Americans injured by elephants in Cameroon",
           "url": "https://www.theguardian.com/environment/2026/nov/25/swiss-tourist-killed-british-americans-injured-elephants-cameroon",
           "published_at": "2026-11-25T14:03:18+00:00"
-        }
-      ]
-    },
-    {
-      "id": "23bfbe7a9474582c",
-      "signature": "23bfbe7a9474582c",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Ex-Trump adviser John Bolton sentenced to six months in prison",
-      "source_count": 4,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-04T21:35:44+00:00",
-      "updated_at": "2026-12-05T00:51:09.434609+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Ex-Trump adviser John Bolton sentenced to six months in prison",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
-          "published_at": "2026-12-04T21:35:44+00:00"
-        },
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Ex-Trump adviser sentenced to prison in classified documents case",
-          "url": "https://www.staradvertiser.com/2026/12/04/breaking-news/ex-trump-adviser-sentenced-to-prison-in-classified-documents-case/",
-          "published_at": "2026-12-04T20:30:00+00:00"
-        },
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Trump adviser-turned-critic Bolton gets 6 months in prison in classified documents case",
-          "url": "https://www.stltoday.com/news/nation-world/government-politics/article_ee447430-b5db-54eb-ba77-7e861e5dc99f.html",
-          "published_at": "2026-12-04T19:03:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Trump adviser-turned-critic Bolton gets 6 months in prison in classified documents case",
-          "url": "https://buffalonews.com/news/nation-world/government-politics/article_655c6766-1160-5ad1-9841-a00fc07188e7.html",
-          "published_at": "2026-12-04T19:03:00+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Trump ex-national security adviser Bolton sentenced to six months in prison",
-          "url": "https://www.aljazeera.com/news/2026/12/4/trump-ex-national-security-adviser-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
-          "published_at": "2026-12-04T18:31:20+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "John Bolton sentencing: Could Trump’s former adviser go to prison?",
-          "url": "https://www.aljazeera.com/news/2026/12/3/john-bolton-sentencing-could-trumps-former-adviser-go-to-prison?traffic_source=rss",
-          "published_at": "2026-12-03T22:19:21+00:00"
         }
       ]
     },
@@ -1273,7 +1152,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T14:14:50+00:00",
-      "updated_at": "2026-12-05T00:51:09.434636+00:00",
+      "updated_at": "2026-12-05T03:51:11.031353+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1324,7 +1203,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T08:20:17+00:00",
-      "updated_at": "2026-12-05T00:51:09.434657+00:00",
+      "updated_at": "2026-12-05T03:51:11.031376+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1347,8 +1226,8 @@
       ]
     },
     {
-      "id": "52e26a0747f5c918",
-      "signature": "52e26a0747f5c918",
+      "id": "d64d1bbadb95e70f",
+      "signature": "d64d1bbadb95e70f",
       "labels": [
         "複数社一致"
       ],
@@ -1360,27 +1239,161 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Judge allows Trump to close — but not immediately demolish — Kennedy Center",
+      "title": "President Trump renames San Bernardino National Forest after John Wayne",
       "source_count": 2,
       "regions": [
         "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-04T22:07:08+00:00",
-      "updated_at": "2026-12-05T00:51:09.434673+00:00",
+      "latest_at": "2026-12-05T03:33:14+00:00",
+      "updated_at": "2026-12-05T03:51:11.031394+00:00",
       "sources": [
         {
+          "source": "Los Angeles Times",
+          "title": "President Trump renames San Bernardino National Forest after John Wayne",
+          "url": "https://www.latimes.com/california/story/2026-12-04/president-trump-renames-san-bernardino-national-forest-after-john-wayne",
+          "published_at": "2026-12-05T03:33:14+00:00"
+        },
+        {
+          "source": "Bangor Daily News",
+          "title": "Trump renames California national forest after John Wayne days after airport removal",
+          "url": "https://www.bangordailynews.com/2026/12/04/nation/trump-renames-california-national-forest-after-john-wayne-days-after-airport-removal/",
+          "published_at": "2026-12-05T01:15:49+00:00"
+        }
+      ]
+    },
+    {
+      "id": "698c2a2bf140aac0",
+      "signature": "698c2a2bf140aac0",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-05T02:14:48+00:00",
+      "updated_at": "2026-12-05T03:51:11.031417+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
+          "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
+          "published_at": "2026-12-05T02:14:48+00:00"
+        },
+        {
           "source": "The Philadelphia Inquirer",
-          "title": "Judge allows Trump to close — but not immediately demolish — Kennedy Center",
-          "url": "https://www.inquirer.com/news/nation-world/trump-kennedy-center-closure-judge-ruling-two-years-no-demolition-20261204.html",
-          "published_at": "2026-12-04T22:07:08+00:00"
+          "title": "F-16 goes down over Strait of Hormuz, drone boat helps rescue the pilot",
+          "url": "https://www.inquirer.com/wires/ap/f16-down-strait-hormuz-pilot-recue-drone-boat-trump-20261204.html",
+          "published_at": "2026-12-05T00:14:21+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Iran war live: US Air Force F-16 crashes near Strait of Hormuz",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
+          "published_at": "2026-12-05T00:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "262e69f130977ee4",
+      "signature": "262e69f130977ee4",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "SEC talked tough, then folded like a cheap suit. LSU is laughing",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-04T22:30:00+00:00",
+      "updated_at": "2026-12-05T03:51:11.031436+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "SEC talked tough, then folded like a cheap suit. LSU is laughing",
+          "url": "https://www.stltoday.com/sports/college/article_9de2d892-b713-5f07-9189-b4341381b061.html",
+          "published_at": "2026-12-04T22:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "SEC talked tough, then folded like a cheap suit. LSU is laughing",
+          "url": "https://buffalonews.com/sports/college/article_d334d5d1-7ea7-5e50-b855-2ad0e3fe9d6f.html",
+          "published_at": "2026-12-04T22:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "198e4996e04775f5",
+      "signature": "198e4996e04775f5",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Ex-Trump adviser John Bolton sentenced to six months in prison",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-04T21:35:44+00:00",
+      "updated_at": "2026-12-05T03:51:11.031465+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Ex-Trump adviser John Bolton sentenced to six months in prison",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
+          "published_at": "2026-12-04T21:35:44+00:00"
         },
         {
           "source": "Honolulu Star-Advertiser",
-          "title": "Judge lets Kennedy Center close for 2-year Trump remodel",
-          "url": "https://www.staradvertiser.com/2026/12/04/breaking-news/judge-lets-kennedy-center-close-for-2-year-trump-remodel/",
-          "published_at": "2026-12-04T19:30:00+00:00"
+          "title": "Ex-Trump adviser sentenced to prison in classified documents case",
+          "url": "https://www.staradvertiser.com/2026/12/04/breaking-news/ex-trump-adviser-sentenced-to-prison-in-classified-documents-case/",
+          "published_at": "2026-12-04T20:30:00+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Trump ex-national security adviser Bolton sentenced to six months in prison",
+          "url": "https://www.aljazeera.com/news/2026/12/4/trump-ex-national-security-adviser-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
+          "published_at": "2026-12-04T18:31:20+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "John Bolton sentencing: Could Trump’s former adviser go to prison?",
+          "url": "https://www.aljazeera.com/news/2026/12/3/john-bolton-sentencing-could-trumps-former-adviser-go-to-prison?traffic_source=rss",
+          "published_at": "2026-12-03T22:19:21+00:00"
         }
       ]
     },
@@ -1406,7 +1419,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T21:30:00+00:00",
-      "updated_at": "2026-12-05T00:51:09.434689+00:00",
+      "updated_at": "2026-12-05T03:51:11.031483+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1419,44 +1432,6 @@
           "title": "Doctor connected to ‘plastic muscle’ scandal gets prison term. His bodybuilding ties run deep",
           "url": "https://buffalonews.com/sports/professional/other/article_44c83753-1686-5230-b28e-f3448089854e.html",
           "published_at": "2026-12-04T21:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "496214e681120591",
-      "signature": "496214e681120591",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Supreme Court won’t halt firing squad execution of Nidal Hasan, who killed 13 people at Fort Hood",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-04T20:30:43+00:00",
-      "updated_at": "2026-12-05T00:51:09.434706+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "Supreme Court won’t halt firing squad execution of Nidal Hasan, who killed 13 people at Fort Hood",
-          "url": "https://www.adn.com/nation-world/2026/12/04/supreme-court-wont-halt-firing-squad-execution-of-nidal-hasan-who-killed-13-people-at-fort-hood/",
-          "published_at": "2026-12-04T20:30:43+00:00"
-        },
-        {
-          "source": "Bangor Daily News",
-          "title": "Supreme Court won’t halt firing squad execution of Nidal Hasan, who killed 13 people at Fort Hood",
-          "url": "https://www.bangordailynews.com/2026/12/04/nation/supreme-court-wont-halt-firing-squad-execution-of-nidal-hasan-who-killed-13-people-at-fort-hood/",
-          "published_at": "2026-12-04T19:20:39+00:00"
         }
       ]
     },
@@ -1482,7 +1457,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T20:30:00+00:00",
-      "updated_at": "2026-12-05T00:51:09.434722+00:00",
+      "updated_at": "2026-12-05T03:51:11.031499+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1521,7 +1496,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T20:19:06+00:00",
-      "updated_at": "2026-12-05T00:51:09.434738+00:00",
+      "updated_at": "2026-12-05T03:51:11.031516+00:00",
       "sources": [
         {
           "source": "The Philadelphia Inquirer",
@@ -1534,159 +1509,6 @@
           "title": "US job market shrinks as economy loses 6,000 jobs",
           "url": "https://www.aljazeera.com/economy/2026/12/4/us-job-market-shrinks-as-economy-loses-6000-jobs?traffic_source=rss",
           "published_at": "2026-12-04T15:30:01+00:00"
-        }
-      ]
-    },
-    {
-      "id": "219bca558710157c",
-      "signature": "219bca558710157c",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Between the Notes: The Wallflowers in concert — A little more heart, a lot more rock 'n' roll",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-04T20:00:00+00:00",
-      "updated_at": "2026-12-05T00:51:09.434767+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Between the Notes: The Wallflowers in concert — A little more heart, a lot more rock 'n' roll",
-          "url": "https://www.stltoday.com/life-entertainment/article_f6f64b81-e468-54e9-8fc1-2fa58fcded39.html",
-          "published_at": "2026-12-04T20:00:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Between the Notes: The Wallflowers in concert — A little more heart, a lot more rock 'n' roll",
-          "url": "https://buffalonews.com/life-entertainment/article_9548debc-8f63-5147-8045-3138fcd24948.html",
-          "published_at": "2026-12-04T20:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "bdc0ea932b75cb7c",
-      "signature": "bdc0ea932b75cb7c",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Trump backs Nvidia’s Jensen Huang despite bipartisan grilling",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-04T19:00:00+00:00",
-      "updated_at": "2026-12-05T00:51:09.434785+00:00",
-      "sources": [
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Trump backs Nvidia’s Jensen Huang despite bipartisan grilling",
-          "url": "https://www.staradvertiser.com/2026/12/04/breaking-news/trump-backs-nvidias-jensen-huang-despite-bipartisan-grilling/",
-          "published_at": "2026-12-04T19:00:00+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Trump defends Jensen Huang after Senate grilling",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/trump-defends-jensen-huang-after-senate-grilling?traffic_source=rss",
-          "published_at": "2026-12-04T15:44:36+00:00"
-        }
-      ]
-    },
-    {
-      "id": "e77d7d07e6ddb5ad",
-      "signature": "e77d7d07e6ddb5ad",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Flock Safety announces hundreds of layoffs amid 'most challenging' year",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-04T18:45:00+00:00",
-      "updated_at": "2026-12-05T00:51:09.434801+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Flock Safety announces hundreds of layoffs amid 'most challenging' year",
-          "url": "https://www.stltoday.com/news/nation-world/business/article_6ffde310-7b03-5273-96a1-399c4614b954.html",
-          "published_at": "2026-12-04T18:45:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Flock Safety announces hundreds of layoffs amid 'most challenging' year",
-          "url": "https://buffalonews.com/news/nation-world/business/article_c34218ad-9999-5416-8970-b4128a1ef707.html",
-          "published_at": "2026-12-04T18:45:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "92948176c394fa48",
-      "signature": "92948176c394fa48",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "If 'baseball is thriving' why is MLB blowing itself up? Fans lose in lockout",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-04T18:30:00+00:00",
-      "updated_at": "2026-12-05T00:51:09.434816+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "If 'baseball is thriving' why is MLB blowing itself up? Fans lose in lockout",
-          "url": "https://www.stltoday.com/sports/professional/mlb/article_f9b782ab-bcb8-519e-b193-907fcc1446d2.html",
-          "published_at": "2026-12-04T18:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "If 'baseball is thriving' why is MLB blowing itself up? Fans lose in lockout",
-          "url": "https://buffalonews.com/sports/professional/mlb/article_aae177c0-8cbe-5812-88bf-0f51c531c678.html",
-          "published_at": "2026-12-04T18:30:00+00:00"
         }
       ]
     },
@@ -1713,7 +1535,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T16:52:39+00:00",
-      "updated_at": "2026-12-05T00:51:09.434833+00:00",
+      "updated_at": "2026-12-05T03:51:11.031533+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1752,7 +1574,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T12:41:08+00:00",
-      "updated_at": "2026-12-05T00:51:09.434876+00:00",
+      "updated_at": "2026-12-05T03:51:11.031562+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1808,7 +1630,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T05:24:32+00:00",
-      "updated_at": "2026-12-05T00:51:09.434893+00:00",
+      "updated_at": "2026-12-05T03:51:11.031580+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1846,7 +1668,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-03T21:09:36+00:00",
-      "updated_at": "2026-12-05T00:51:09.434909+00:00",
+      "updated_at": "2026-12-05T03:51:11.031597+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1885,7 +1707,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-03T19:04:01+00:00",
-      "updated_at": "2026-12-05T00:51:09.434924+00:00",
+      "updated_at": "2026-12-05T03:51:11.031614+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
