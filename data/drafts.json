@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-05T15:33:56.269917+00:00",
+  "generated_at": "2026-12-05T18:35:29.533131+00:00",
   "api_usage": {
     "date": "2026-12-05",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 44,
+  "count": 40,
   "drafts": [
     {
       "id": "8f76d88bf21884a9",
@@ -43,7 +43,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T10:20:11+00:00",
-      "updated_at": "2026-12-05T15:33:56.269399+00:00",
+      "updated_at": "2026-12-05T18:35:29.532488+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -95,7 +95,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:36:27+00:00",
-      "updated_at": "2026-12-05T15:33:56.269440+00:00",
+      "updated_at": "2026-12-05T18:35:29.532530+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -151,7 +151,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T21:24:49+00:00",
-      "updated_at": "2026-12-05T15:33:56.269459+00:00",
+      "updated_at": "2026-12-05T18:35:29.532554+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -191,7 +191,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T14:15:48+00:00",
-      "updated_at": "2026-12-05T15:33:56.269474+00:00",
+      "updated_at": "2026-12-05T18:35:29.532573+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -225,7 +225,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T12:31:31+00:00",
-      "updated_at": "2026-12-05T15:33:56.269485+00:00",
+      "updated_at": "2026-12-05T18:35:29.532588+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -259,7 +259,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T11:29:30+00:00",
-      "updated_at": "2026-12-05T15:33:56.269505+00:00",
+      "updated_at": "2026-12-05T18:35:29.532615+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -311,7 +311,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T10:42:21+00:00",
-      "updated_at": "2026-12-05T15:33:56.269516+00:00",
+      "updated_at": "2026-12-05T18:35:29.532629+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -345,47 +345,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T08:57:59+00:00",
-      "updated_at": "2026-12-05T15:33:56.269526+00:00",
+      "updated_at": "2026-12-05T18:35:29.532644+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "In Yemen’s besieged Taiz, war forces children to learn from home",
           "url": "https://www.aljazeera.com/features/2026/12/5/in-yemens-besieged-taiz-war-forces-children-to-learn-from-home?traffic_source=rss",
           "published_at": "2026-12-05T08:57:59+00:00"
-        }
-      ]
-    },
-    {
-      "id": "30109e43c1c698db",
-      "signature": "30109e43c1c698db",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "SEC, Will Wade and recruiting",
-      "source_count": 1,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [
-        "Georgia"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-05T08:51:55+00:00",
-      "updated_at": "2026-12-05T15:33:56.269535+00:00",
-      "sources": [
-        {
-          "source": "The Times-Picayune",
-          "title": "SEC, Will Wade and recruiting",
-          "url": "https://www.nola.com/sec-will-wade-and-recruiting/article_19b85bda-013b-11ec-9fd4-f38372f59f6c.html",
-          "published_at": "2026-12-05T08:51:55+00:00"
         }
       ]
     },
@@ -418,7 +384,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T21:33:05+00:00",
-      "updated_at": "2026-12-05T15:33:56.269544+00:00",
+      "updated_at": "2026-12-05T18:35:29.532657+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -458,7 +424,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T21:04:24+00:00",
-      "updated_at": "2026-12-05T15:33:56.269553+00:00",
+      "updated_at": "2026-12-05T18:35:29.532686+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -500,7 +466,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T14:55:25+00:00",
-      "updated_at": "2026-12-05T15:33:56.269562+00:00",
+      "updated_at": "2026-12-05T18:35:29.532700+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -541,7 +507,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T07:36:12+00:00",
-      "updated_at": "2026-12-05T15:33:56.269571+00:00",
+      "updated_at": "2026-12-05T18:35:29.532713+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -582,7 +548,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T19:10:57+00:00",
-      "updated_at": "2026-12-05T15:33:56.269579+00:00",
+      "updated_at": "2026-12-05T18:35:29.532726+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -621,7 +587,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T18:16:17+00:00",
-      "updated_at": "2026-12-05T15:33:56.269588+00:00",
+      "updated_at": "2026-12-05T18:35:29.532737+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -661,7 +627,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:46:35+00:00",
-      "updated_at": "2026-12-05T15:33:56.269597+00:00",
+      "updated_at": "2026-12-05T18:35:29.532749+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -701,7 +667,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:26:47+00:00",
-      "updated_at": "2026-12-05T15:33:56.269606+00:00",
+      "updated_at": "2026-12-05T18:35:29.532761+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -743,7 +709,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T13:56:25+00:00",
-      "updated_at": "2026-12-05T15:33:56.269614+00:00",
+      "updated_at": "2026-12-05T18:35:29.532773+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -785,7 +751,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:31:39+00:00",
-      "updated_at": "2026-12-05T15:33:56.269623+00:00",
+      "updated_at": "2026-12-05T18:35:29.532785+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -825,53 +791,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T20:42:41+00:00",
-      "updated_at": "2026-12-05T15:33:56.269631+00:00",
+      "updated_at": "2026-12-05T18:35:29.532796+00:00",
       "sources": [
         {
           "source": "BBC Africa",
           "title": "Confusion as hundreds feared dead in boat incident off Mauritania",
           "url": "https://www.bbc.co.uk/news/videos/cqy80jm9497go?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-02T20:42:41+00:00"
-        }
-      ]
-    },
-    {
-      "id": "66d76b66f9ba064a",
-      "signature": "66d76b66f9ba064a",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "イエメン南部分離主義勢力、フーシ派の勢力拡大に乗じて再起の機会をうかがう",
-      "summary_ja": "イエメンの分離主義勢力である南部暫定評議会が、政府側の損失とフーシ派の勢力拡大を利用して勢力を立て直す機会を見出していることが報じられた。この動向は、同国の複雑な内戦状況における新たなパワーバランスの変化を示唆している。",
-      "check": {
-        "agreed": [
-          "イエメンの南部分離主義勢力（南部暫定評議会）が再起の機会を探っていること",
-          "フーシ派の利益や政府の損失が背景にあること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "南部暫定評議会による具体的な再起の行動や軍事衝突の有無",
-          "政府側が被った損失の具体的な規模"
-        ]
-      },
-      "title": "Yemen’s southern separatists see opening for resurgence after Houthi gains",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Yemen"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-02T15:58:11+00:00",
-      "updated_at": "2026-12-05T15:33:56.269640+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Yemen’s southern separatists see opening for resurgence after Houthi gains",
-          "url": "https://www.aljazeera.com/news-analysis/2026/12/2/yemens-southern-separatists-see-opening-for-resurgence-after-houthi-gains?traffic_source=rss",
-          "published_at": "2026-12-02T15:58:11+00:00"
         }
       ]
     },
@@ -905,56 +831,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T15:18:20+00:00",
-      "updated_at": "2026-12-05T15:33:56.269648+00:00",
+      "updated_at": "2026-12-05T18:35:29.532807+00:00",
       "sources": [
         {
           "source": "BBC Africa",
           "title": "UN tells BBC it's ending support for third country migrants deported from US to Cameroon",
           "url": "https://www.bbc.co.uk/news/articles/crgqxz05zz1jo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-02T15:18:20+00:00"
-        }
-      ]
-    },
-    {
-      "id": "366daf389f494eaa",
-      "signature": "366daf389f494eaa",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "アルバニア、抗議活動抑制にイスラエル製ドローンを使用",
-      "summary_ja": "週末に行われた大規模な反政府デモの際、アルバニア警察がイスラエル製のドローンを使用して人々に催涙ガスを投下したと報じられている。この出来事は週末に発生した抗議活動に関連しており、警察によるドローンの使用が確認されている。報道によれば、一連の対応はデモを抑制する目的で行われたという。",
-      "check": {
-        "agreed": [
-          "アルバニア警察が反政府デモで使用された",
-          "イスラエル製のドローンが使われた",
-          "催涙ガスが使用された",
-          "週末に大規模なデモが行われた"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "催涙ガスの被害を受けた正確な人数",
-          "使用されたドローンの具体的な型番や機数",
-          "デモ参加者側の具体的な要求や規模の全容"
-        ]
-      },
-      "title": "Albania uses Israeli drones to curb protests",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Albania"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-02T14:11:00+00:00",
-      "updated_at": "2026-12-05T15:33:56.269657+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Albania uses Israeli drones to curb protests",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/albania-uses-israeli-drones-to-curb-protests?traffic_source=rss",
-          "published_at": "2026-12-02T14:11:00+00:00"
         }
       ]
     },
@@ -982,7 +865,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T04:11:43+00:00",
-      "updated_at": "2026-12-05T15:33:56.269666+00:00",
+      "updated_at": "2026-12-05T18:35:29.532819+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1022,7 +905,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:47:29+00:00",
-      "updated_at": "2026-12-05T15:33:56.269674+00:00",
+      "updated_at": "2026-12-05T18:35:29.532830+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1063,7 +946,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:24:49+00:00",
-      "updated_at": "2026-12-05T15:33:56.269682+00:00",
+      "updated_at": "2026-12-05T18:35:29.532842+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1097,7 +980,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T14:51:15+00:00",
-      "updated_at": "2026-12-05T15:33:56.269691+00:00",
+      "updated_at": "2026-12-05T18:35:29.532853+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1130,7 +1013,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T14:14:50+00:00",
-      "updated_at": "2026-12-05T15:33:56.269709+00:00",
+      "updated_at": "2026-12-05T18:35:29.532879+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1181,7 +1064,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T08:20:17+00:00",
-      "updated_at": "2026-12-05T15:33:56.269724+00:00",
+      "updated_at": "2026-12-05T18:35:29.532901+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1204,8 +1087,8 @@
       ]
     },
     {
-      "id": "d8f0d44d391a0fe9",
-      "signature": "d8f0d44d391a0fe9",
+      "id": "ca49400fb2c04ef7",
+      "signature": "ca49400fb2c04ef7",
       "labels": [
         "複数社一致"
       ],
@@ -1217,28 +1100,142 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+      "title": "Trump renames SoCal landmarks after John Wayne in political battle with Orange County",
       "source_count": 2,
       "regions": [
-        "アジア",
+        "アメリカ",
         "世界"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-05T14:54:37+00:00",
-      "updated_at": "2026-12-05T15:33:56.269737+00:00",
+      "latest_at": "2026-12-05T17:30:44+00:00",
+      "updated_at": "2026-12-05T18:35:29.532917+00:00",
       "sources": [
         {
-          "source": "BBC Asia",
-          "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-05T14:54:37+00:00"
+          "source": "Los Angeles Times",
+          "title": "Trump renames SoCal landmarks after John Wayne in political battle with Orange County",
+          "url": "https://www.latimes.com/california/story/2026-12-05/la-me-john-wayne-airport-trump",
+          "published_at": "2026-12-05T17:30:44+00:00"
         },
         {
           "source": "Al Jazeera English",
-          "title": "Five killed, foreign nationals seized: Can Pakistan protect its mines?",
-          "url": "https://www.aljazeera.com/news-analysis/2026/12/5/reko-diq-attack-can-pakistan-protect-its-biggest-mining-bet?traffic_source=rss",
-          "published_at": "2026-12-05T11:55:42+00:00"
+          "title": "Trump mocks California county, renames forest after John Wayne",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-mocks-california-county-renames-forest-after-john-wayne?traffic_source=rss",
+          "published_at": "2026-12-05T05:03:35+00:00"
+        }
+      ]
+    },
+    {
+      "id": "a804b332ba9902d7",
+      "signature": "a804b332ba9902d7",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "REVIEW: It’s all relative with ‘Focker In-Law’",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-05T17:30:00+00:00",
+      "updated_at": "2026-12-05T18:35:29.532933+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "REVIEW: It’s all relative with ‘Focker In-Law’",
+          "url": "https://www.stltoday.com/life-entertainment/nation-world/movies-tv/article_c2aeae8c-9f28-585d-8e60-1de2ec567b05.html",
+          "published_at": "2026-12-05T17:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "REVIEW: It’s all relative with ‘Focker In-Law’",
+          "url": "https://buffalonews.com/life-entertainment/nation-world/movies-tv/article_d49ef380-740b-5f6a-a813-93c56eeb4ba5.html",
+          "published_at": "2026-12-05T17:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d64b3e431f52467a",
+      "signature": "d64b3e431f52467a",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "An Army firing squad is set to execute Nidal Hasan for fatally shooting 13 at Fort Hood",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-05T16:39:28+00:00",
+      "updated_at": "2026-12-05T18:35:29.532948+00:00",
+      "sources": [
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "An Army firing squad is set to execute Nidal Hasan for fatally shooting 13 at Fort Hood",
+          "url": "https://www.inquirer.com/wires/ap/firing-squad-execution-nidal-hasan-shooting-fort-hood-texas-appeals-20261205.html",
+          "published_at": "2026-12-05T16:39:28+00:00"
+        },
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "U.S. Army prepares to execute Fort Hood shooter Nidal Hasan",
+          "url": "https://www.staradvertiser.com/2026/12/05/breaking-news/u-s-army-prepares-to-execute-fort-hood-shooter-nidal-hasan/",
+          "published_at": "2026-12-05T15:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d50f905aea900a17",
+      "signature": "d50f905aea900a17",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "A stitch in time",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-05T16:30:00+00:00",
+      "updated_at": "2026-12-05T18:35:29.532964+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "A stitch in time",
+          "url": "https://www.stltoday.com/article_127813ea-9de2-5952-8b32-3f07db850a24.html",
+          "published_at": "2026-12-05T16:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "A stitch in time",
+          "url": "https://buffalonews.com/article_dbab5239-cfff-5e88-b375-dd83a7d057cd.html",
+          "published_at": "2026-12-05T16:30:00+00:00"
         }
       ]
     },
@@ -1264,7 +1261,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-05T14:30:00+00:00",
-      "updated_at": "2026-12-05T15:33:56.269749+00:00",
+      "updated_at": "2026-12-05T18:35:29.532978+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1302,7 +1299,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-05T13:30:00+00:00",
-      "updated_at": "2026-12-05T15:33:56.269762+00:00",
+      "updated_at": "2026-12-05T18:35:29.532993+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1340,7 +1337,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-05T12:30:00+00:00",
-      "updated_at": "2026-12-05T15:33:56.269773+00:00",
+      "updated_at": "2026-12-05T18:35:29.533008+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1379,7 +1376,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-05T11:00:00+00:00",
-      "updated_at": "2026-12-05T15:33:56.269786+00:00",
+      "updated_at": "2026-12-05T18:35:29.533024+00:00",
       "sources": [
         {
           "source": "Tampa Bay Times",
@@ -1392,171 +1389,6 @@
           "title": "Canadian pilot angers Cuba by dropping ‘freedom’ leaflets over Havana",
           "url": "https://www.theguardian.com/world/2026/dec/05/cuba-freedom-leaflets-havana-canada-pilot",
           "published_at": "2026-12-05T06:33:58+00:00"
-        }
-      ]
-    },
-    {
-      "id": "58e4a3ca0dd6c32c",
-      "signature": "58e4a3ca0dd6c32c",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Ex-Security Adviser Bolton gets 6 months in prison for classified info crime",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-05T09:00:00+00:00",
-      "updated_at": "2026-12-05T15:33:56.269803+00:00",
-      "sources": [
-        {
-          "source": "The Post and Courier",
-          "title": "Ex-Security Adviser Bolton gets 6 months in prison for classified info crime",
-          "url": "https://www.postandcourier.com/nation-world/news/ex-security-adviser-bolton-gets-6-months-in-prison-for-classified-info-crime/article_fce6d517-7792-4b0f-85cc-5e62b6a36211.html",
-          "published_at": "2026-12-05T09:00:00+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Ex-Trump adviser John Bolton sentenced to six months in prison",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
-          "published_at": "2026-12-04T21:35:44+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Trump ex-national security adviser Bolton sentenced to six months in prison",
-          "url": "https://www.aljazeera.com/news/2026/12/4/trump-ex-national-security-adviser-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
-          "published_at": "2026-12-04T18:31:20+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "John Bolton sentencing: Could Trump’s former adviser go to prison?",
-          "url": "https://www.aljazeera.com/news/2026/12/3/john-bolton-sentencing-could-trumps-former-adviser-go-to-prison?traffic_source=rss",
-          "published_at": "2026-12-03T22:19:21+00:00"
-        }
-      ]
-    },
-    {
-      "id": "88656e893fdc3dd8",
-      "signature": "88656e893fdc3dd8",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Winter Weather Readiness: 7 Questions to Ask Before Powering Up the Snow Thrower",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-05T08:30:00+00:00",
-      "updated_at": "2026-12-05T15:33:56.269816+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Winter Weather Readiness: 7 Questions to Ask Before Powering Up the Snow Thrower",
-          "url": "https://www.stltoday.com/online_features/green_living/article_cf9434e2-8d67-59b3-9838-6277d9ff2f61.html",
-          "published_at": "2026-12-05T08:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Winter Weather Readiness: 7 Questions to Ask Before Powering Up the Snow Thrower",
-          "url": "https://buffalonews.com/online_features/green_living/article_cb6c7c25-05ec-5dde-b162-a824384c7f6b.html",
-          "published_at": "2026-12-05T08:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "47314afd0baf1510",
-      "signature": "47314afd0baf1510",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Still Time For A Flu Shot: Pharmacists Answer Common Questions",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-05T08:30:00+00:00",
-      "updated_at": "2026-12-05T15:33:56.269826+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Still Time For A Flu Shot: Pharmacists Answer Common Questions",
-          "url": "https://www.stltoday.com/online_features/health_and_wellness/article_41dc2a06-3a14-5888-815f-c3b9b4220d9a.html",
-          "published_at": "2026-12-05T08:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Still Time For A Flu Shot: Pharmacists Answer Common Questions",
-          "url": "https://buffalonews.com/online_features/health_and_wellness/article_2dadbf86-59f3-58aa-a39e-2bd95ce29ddf.html",
-          "published_at": "2026-12-05T08:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "2f64763aa3125b4c",
-      "signature": "2f64763aa3125b4c",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Seeing the Benefits of an Eye Exam",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-05T08:30:00+00:00",
-      "updated_at": "2026-12-05T15:33:56.269837+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Seeing the Benefits of an Eye Exam",
-          "url": "https://www.stltoday.com/online_features/health_and_wellness/article_5df9a608-c80f-5925-b230-7c7071bf94d7.html",
-          "published_at": "2026-12-05T08:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Seeing the Benefits of an Eye Exam",
-          "url": "https://buffalonews.com/online_features/health_and_wellness/article_09909243-0f50-55f8-bfd3-d1ab69a19101.html",
-          "published_at": "2026-12-05T08:30:00+00:00"
         }
       ]
     },
@@ -1583,7 +1415,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-05T06:05:38+00:00",
-      "updated_at": "2026-12-05T15:33:56.269848+00:00",
+      "updated_at": "2026-12-05T18:35:29.533040+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1622,7 +1454,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T16:52:39+00:00",
-      "updated_at": "2026-12-05T15:33:56.269860+00:00",
+      "updated_at": "2026-12-05T18:35:29.533055+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1661,7 +1493,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T12:41:08+00:00",
-      "updated_at": "2026-12-05T15:33:56.269877+00:00",
+      "updated_at": "2026-12-05T18:35:29.533080+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1711,7 +1543,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T05:24:32+00:00",
-      "updated_at": "2026-12-05T15:33:56.269888+00:00",
+      "updated_at": "2026-12-05T18:35:29.533096+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1749,7 +1581,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-03T21:09:36+00:00",
-      "updated_at": "2026-12-05T15:33:56.269904+00:00",
+      "updated_at": "2026-12-05T18:35:29.533112+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1788,7 +1620,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-03T19:04:01+00:00",
-      "updated_at": "2026-12-05T15:33:56.269915+00:00",
+      "updated_at": "2026-12-05T18:35:29.533128+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
