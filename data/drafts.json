@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-05T12:45:26.725148+00:00",
+  "generated_at": "2026-12-05T15:33:56.269917+00:00",
   "api_usage": {
     "date": "2026-12-05",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 41,
+  "count": 44,
   "drafts": [
     {
       "id": "8f76d88bf21884a9",
@@ -43,7 +43,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T10:20:11+00:00",
-      "updated_at": "2026-12-05T12:45:26.724833+00:00",
+      "updated_at": "2026-12-05T15:33:56.269399+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -95,7 +95,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:36:27+00:00",
-      "updated_at": "2026-12-05T12:45:26.724858+00:00",
+      "updated_at": "2026-12-05T15:33:56.269440+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -151,7 +151,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T21:24:49+00:00",
-      "updated_at": "2026-12-05T12:45:26.724871+00:00",
+      "updated_at": "2026-12-05T15:33:56.269459+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -164,6 +164,74 @@
           "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
           "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-11-30T19:37:09+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ce6821f2645770cf",
+      "signature": "ce6821f2645770cf",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "How are ships getting through Bab al-Mandeb despite Houthi threat?",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Yemen"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-05T14:15:48+00:00",
+      "updated_at": "2026-12-05T15:33:56.269474+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "How are ships getting through Bab al-Mandeb despite Houthi threat?",
+          "url": "https://www.aljazeera.com/news/2026/12/5/how-are-ships-getting-through-bab-al-mandeb-despite-houthi-threat?traffic_source=rss",
+          "published_at": "2026-12-05T14:15:48+00:00"
+        }
+      ]
+    },
+    {
+      "id": "47dc228b8a5163ba",
+      "signature": "47dc228b8a5163ba",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Yemen’s Houthis attack Saudi Arabia’s Red Sea port as coalition bombs Sanaa",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Yemen"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-05T12:31:31+00:00",
+      "updated_at": "2026-12-05T15:33:56.269485+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Yemen’s Houthis attack Saudi Arabia’s Red Sea port as coalition bombs Sanaa",
+          "url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition?traffic_source=rss",
+          "published_at": "2026-12-05T12:31:31+00:00"
         }
       ]
     },
@@ -191,7 +259,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T11:29:30+00:00",
-      "updated_at": "2026-12-05T12:45:26.724888+00:00",
+      "updated_at": "2026-12-05T15:33:56.269505+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -243,7 +311,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T10:42:21+00:00",
-      "updated_at": "2026-12-05T12:45:26.724896+00:00",
+      "updated_at": "2026-12-05T15:33:56.269516+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -277,7 +345,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T08:57:59+00:00",
-      "updated_at": "2026-12-05T12:45:26.724902+00:00",
+      "updated_at": "2026-12-05T15:33:56.269526+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -311,7 +379,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T08:51:55+00:00",
-      "updated_at": "2026-12-05T12:45:26.724908+00:00",
+      "updated_at": "2026-12-05T15:33:56.269535+00:00",
       "sources": [
         {
           "source": "The Times-Picayune",
@@ -350,7 +418,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T21:33:05+00:00",
-      "updated_at": "2026-12-05T12:45:26.724916+00:00",
+      "updated_at": "2026-12-05T15:33:56.269544+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -390,7 +458,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T21:04:24+00:00",
-      "updated_at": "2026-12-05T12:45:26.724923+00:00",
+      "updated_at": "2026-12-05T15:33:56.269553+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -432,7 +500,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T14:55:25+00:00",
-      "updated_at": "2026-12-05T12:45:26.724929+00:00",
+      "updated_at": "2026-12-05T15:33:56.269562+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -473,7 +541,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T07:36:12+00:00",
-      "updated_at": "2026-12-05T12:45:26.724934+00:00",
+      "updated_at": "2026-12-05T15:33:56.269571+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -514,7 +582,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T19:10:57+00:00",
-      "updated_at": "2026-12-05T12:45:26.724940+00:00",
+      "updated_at": "2026-12-05T15:33:56.269579+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -553,7 +621,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T18:16:17+00:00",
-      "updated_at": "2026-12-05T12:45:26.724945+00:00",
+      "updated_at": "2026-12-05T15:33:56.269588+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -593,7 +661,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:46:35+00:00",
-      "updated_at": "2026-12-05T12:45:26.724951+00:00",
+      "updated_at": "2026-12-05T15:33:56.269597+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -633,7 +701,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:26:47+00:00",
-      "updated_at": "2026-12-05T12:45:26.724956+00:00",
+      "updated_at": "2026-12-05T15:33:56.269606+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -675,7 +743,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T13:56:25+00:00",
-      "updated_at": "2026-12-05T12:45:26.724961+00:00",
+      "updated_at": "2026-12-05T15:33:56.269614+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -717,7 +785,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:31:39+00:00",
-      "updated_at": "2026-12-05T12:45:26.724966+00:00",
+      "updated_at": "2026-12-05T15:33:56.269623+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -757,7 +825,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T20:42:41+00:00",
-      "updated_at": "2026-12-05T12:45:26.724972+00:00",
+      "updated_at": "2026-12-05T15:33:56.269631+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -797,7 +865,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T15:58:11+00:00",
-      "updated_at": "2026-12-05T12:45:26.724978+00:00",
+      "updated_at": "2026-12-05T15:33:56.269640+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -837,7 +905,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T15:18:20+00:00",
-      "updated_at": "2026-12-05T12:45:26.724983+00:00",
+      "updated_at": "2026-12-05T15:33:56.269648+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -880,54 +948,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T14:11:00+00:00",
-      "updated_at": "2026-12-05T12:45:26.724988+00:00",
+      "updated_at": "2026-12-05T15:33:56.269657+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Albania uses Israeli drones to curb protests",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/albania-uses-israeli-drones-to-curb-protests?traffic_source=rss",
           "published_at": "2026-12-02T14:11:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "d0a12b10d55811bd",
-      "signature": "d0a12b10d55811bd",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "レバノン政府が爆発物事件を裁判所に送付、ヒズボラへの圧力が強まる",
-      "summary_ja": "レバノン政府が爆発物事件を裁判所に送付したと報じられている。これに伴い、ヒズボラはイスラエルおよびレバノン政府からの圧力に直面しているとされる。レバノン政府側により、ヒズボラの移動の自由が制限されているとのことである。",
-      "check": {
-        "agreed": [
-          "レバノン政府が爆発物事件を裁判所に付託したこと",
-          "ヒズボラがイスラエルやレバノン政府からの圧力を受けていること",
-          "ヒズボラの移動の自由が制限されていること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "事件の詳細や裁判所での審理の行方",
-          "移動制限が具体的にどのように実施されているかの詳細"
-        ]
-      },
-      "title": "Pressure on Hezbollah as Lebanon gov’t refers explosives case to court",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Lebanon"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-02T11:31:45+00:00",
-      "updated_at": "2026-12-05T12:45:26.724994+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Pressure on Hezbollah as Lebanon gov’t refers explosives case to court",
-          "url": "https://www.aljazeera.com/features/2026/12/2/pressure-on-hezbollah-as-beirut-refers-explosives-case-to-judicial-council?traffic_source=rss",
-          "published_at": "2026-12-02T11:31:45+00:00"
         }
       ]
     },
@@ -955,7 +982,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T04:11:43+00:00",
-      "updated_at": "2026-12-05T12:45:26.724999+00:00",
+      "updated_at": "2026-12-05T15:33:56.269666+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -995,7 +1022,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:47:29+00:00",
-      "updated_at": "2026-12-05T12:45:26.725004+00:00",
+      "updated_at": "2026-12-05T15:33:56.269674+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1036,7 +1063,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:24:49+00:00",
-      "updated_at": "2026-12-05T12:45:26.725010+00:00",
+      "updated_at": "2026-12-05T15:33:56.269682+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1070,7 +1097,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T14:51:15+00:00",
-      "updated_at": "2026-12-05T12:45:26.725015+00:00",
+      "updated_at": "2026-12-05T15:33:56.269691+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1103,7 +1130,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T14:14:50+00:00",
-      "updated_at": "2026-12-05T12:45:26.725028+00:00",
+      "updated_at": "2026-12-05T15:33:56.269709+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1154,7 +1181,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T08:20:17+00:00",
-      "updated_at": "2026-12-05T12:45:26.725039+00:00",
+      "updated_at": "2026-12-05T15:33:56.269724+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1173,6 +1200,121 @@
           "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
           "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-04T04:38:48+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d8f0d44d391a0fe9",
+      "signature": "d8f0d44d391a0fe9",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+      "source_count": 2,
+      "regions": [
+        "アジア",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-05T14:54:37+00:00",
+      "updated_at": "2026-12-05T15:33:56.269737+00:00",
+      "sources": [
+        {
+          "source": "BBC Asia",
+          "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-05T14:54:37+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Five killed, foreign nationals seized: Can Pakistan protect its mines?",
+          "url": "https://www.aljazeera.com/news-analysis/2026/12/5/reko-diq-attack-can-pakistan-protect-its-biggest-mining-bet?traffic_source=rss",
+          "published_at": "2026-12-05T11:55:42+00:00"
+        }
+      ]
+    },
+    {
+      "id": "11c15fdbbf69f441",
+      "signature": "11c15fdbbf69f441",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Oversized holiday item availability might be scarce",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-05T14:30:00+00:00",
+      "updated_at": "2026-12-05T15:33:56.269749+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Oversized holiday item availability might be scarce",
+          "url": "https://www.stltoday.com/news/nation-world/business/article_eb3833b7-6def-506d-96c0-eeeb60218e52.html",
+          "published_at": "2026-12-05T14:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Oversized holiday item availability might be scarce",
+          "url": "https://buffalonews.com/news/nation-world/business/article_f1d53d9f-c674-587f-a4c0-8a0c1026a9b3.html",
+          "published_at": "2026-12-05T14:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "817689e9921df5b8",
+      "signature": "817689e9921df5b8",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "US paid $235 million to Energy Department staff to stay home",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-05T13:30:00+00:00",
+      "updated_at": "2026-12-05T15:33:56.269762+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "US paid $235 million to Energy Department staff to stay home",
+          "url": "https://www.stltoday.com/news/nation-world/government-politics/article_7f00977b-f696-5371-bb35-397068d907bd.html",
+          "published_at": "2026-12-05T13:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "US paid $235 million to Energy Department staff to stay home",
+          "url": "https://buffalonews.com/news/nation-world/government-politics/article_51dc6a8c-ebf6-5d0f-aa55-f42255a64980.html",
+          "published_at": "2026-12-05T13:30:00+00:00"
         }
       ]
     },
@@ -1198,7 +1340,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-05T12:30:00+00:00",
-      "updated_at": "2026-12-05T12:45:26.725047+00:00",
+      "updated_at": "2026-12-05T15:33:56.269773+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1237,7 +1379,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-05T11:00:00+00:00",
-      "updated_at": "2026-12-05T12:45:26.725055+00:00",
+      "updated_at": "2026-12-05T15:33:56.269786+00:00",
       "sources": [
         {
           "source": "Tampa Bay Times",
@@ -1276,7 +1418,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-05T09:00:00+00:00",
-      "updated_at": "2026-12-05T12:45:26.725066+00:00",
+      "updated_at": "2026-12-05T15:33:56.269803+00:00",
       "sources": [
         {
           "source": "The Post and Courier",
@@ -1326,7 +1468,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-05T08:30:00+00:00",
-      "updated_at": "2026-12-05T12:45:26.725074+00:00",
+      "updated_at": "2026-12-05T15:33:56.269816+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1364,7 +1506,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-05T08:30:00+00:00",
-      "updated_at": "2026-12-05T12:45:26.725081+00:00",
+      "updated_at": "2026-12-05T15:33:56.269826+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1402,7 +1544,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-05T08:30:00+00:00",
-      "updated_at": "2026-12-05T12:45:26.725088+00:00",
+      "updated_at": "2026-12-05T15:33:56.269837+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1415,45 +1557,6 @@
           "title": "Seeing the Benefits of an Eye Exam",
           "url": "https://buffalonews.com/online_features/health_and_wellness/article_09909243-0f50-55f8-bfd3-d1ab69a19101.html",
           "published_at": "2026-12-05T08:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "21fb754910fac478",
-      "signature": "21fb754910fac478",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Trump names UN envoy Mike Waltz as White House press secretary",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-05T06:59:57+00:00",
-      "updated_at": "2026-12-05T12:45:26.725095+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Trump names UN envoy Mike Waltz as White House press secretary",
-          "url": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary?traffic_source=rss",
-          "published_at": "2026-12-05T06:59:57+00:00"
-        },
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Trump appoints Michael Waltz as White House press secretary",
-          "url": "https://www.staradvertiser.com/2026/12/04/breaking-news/trump-appoints-michael-waltz-as-white-house-press-secretary/",
-          "published_at": "2026-12-05T04:40:00+00:00"
         }
       ]
     },
@@ -1480,7 +1583,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-05T06:05:38+00:00",
-      "updated_at": "2026-12-05T12:45:26.725103+00:00",
+      "updated_at": "2026-12-05T15:33:56.269848+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1519,7 +1622,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T16:52:39+00:00",
-      "updated_at": "2026-12-05T12:45:26.725110+00:00",
+      "updated_at": "2026-12-05T15:33:56.269860+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1536,8 +1639,8 @@
       ]
     },
     {
-      "id": "e21bbf9a2560b311",
-      "signature": "e21bbf9a2560b311",
+      "id": "05acce4304652dd7",
+      "signature": "05acce4304652dd7",
       "labels": [
         "複数社一致"
       ],
@@ -1558,7 +1661,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T12:41:08+00:00",
-      "updated_at": "2026-12-05T12:45:26.725124+00:00",
+      "updated_at": "2026-12-05T15:33:56.269877+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1583,12 +1686,6 @@
           "title": "Live: Nvidia CEO Jensen Huang to face US Senate hearing over China ties",
           "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/live-nvidia-ceo-jensen-huang-faces-us-senate-hearing-over-china-ties?traffic_source=rss",
           "published_at": "2026-12-03T12:00:00+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Nvidia’s Jensen Huang to face the US Senate: What to know, what’s at stake",
-          "url": "https://www.aljazeera.com/news/2026/12/3/nvidias-jensen-huang-to-face-the-us-senate-what-to-know-whats-at-stake?traffic_source=rss",
-          "published_at": "2026-12-03T08:49:53+00:00"
         }
       ]
     },
@@ -1614,7 +1711,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T05:24:32+00:00",
-      "updated_at": "2026-12-05T12:45:26.725131+00:00",
+      "updated_at": "2026-12-05T15:33:56.269888+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1652,7 +1749,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-03T21:09:36+00:00",
-      "updated_at": "2026-12-05T12:45:26.725139+00:00",
+      "updated_at": "2026-12-05T15:33:56.269904+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1691,7 +1788,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-03T19:04:01+00:00",
-      "updated_at": "2026-12-05T12:45:26.725146+00:00",
+      "updated_at": "2026-12-05T15:33:56.269915+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
