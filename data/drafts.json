@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-05T18:35:29.533131+00:00",
+  "generated_at": "2026-12-05T21:36:23.980583+00:00",
   "api_usage": {
     "date": "2026-12-05",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 40,
+  "count": 44,
   "drafts": [
     {
       "id": "8f76d88bf21884a9",
@@ -43,7 +43,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T10:20:11+00:00",
-      "updated_at": "2026-12-05T18:35:29.532488+00:00",
+      "updated_at": "2026-12-05T21:36:23.980223+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -60,29 +60,18 @@
       ]
     },
     {
-      "id": "5d65251b103ee232",
-      "signature": "5d65251b103ee232",
+      "id": "35840522ea92a6f8",
+      "signature": "35840522ea92a6f8",
       "labels": [
-        "複数社一致",
-        "食い違いあり"
+        "複数社一致"
       ],
-      "check_status": "gemini",
-      "headline_ja": "パラグアイの元大統領夫人がマネーロンダリングなどの罪で起訴",
-      "summary_ja": "パラグアイの元大統領夫人であるレティシア・オカンポス氏が、マネーロンダリングの罪で起訴された。報道によれば、別荘の家具購入に関わる現金支払いや資金流用などの容疑がかけられている。夫であるサンティアゴ・ペニャ前大統領に関連する銀行の崩壊や金融危機との関係についても言及されている。オカンポス氏は共犯であることを否定しているとされる。",
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
       "check": {
-        "agreed": [
-          "パラグアイの元大統領夫人（レティシア・オカンポス氏）がマネーロンダリングの罪で起訴されたこと",
-          "別荘（サマーホーム）の家具購入や資金に関連する疑惑が持たれていること",
-          "夫であるサンティアゴ・ペニャ前大統領の名前が関連して挙げられていること"
-        ],
-        "discrepancies": [
-          "Al Jazeeraの概要では夫の名前がサンティアゴ・ペニャ、BBCでは「投獄された（jailed）」元大統領と表現されている点",
-          "BBCの報道ではUeno銀行の崩壊と金融危機に関連している点が強調されているのに対し、Al Jazeeraでは別荘への現金支払いや350,000ドルの資金使途が中心に報じられている点"
-        ],
-        "unconfirmed": [
-          "資金流用の正確な総額や、Ueno銀行崩壊と個人の別荘購入資金との直接的な全容関係",
-          "裁判の今後の行方や司法当局による最終的な判断"
-        ]
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
       },
       "title": "Paraguay’s former first lady charged with money laundering",
       "source_count": 2,
@@ -95,19 +84,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:36:27+00:00",
-      "updated_at": "2026-12-05T18:35:29.532530+00:00",
+      "updated_at": "2026-12-05T21:36:23.980247+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Paraguay’s former first lady charged with money laundering",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/paraguays-former-first-lady-charged-with-money-laundering?traffic_source=rss",
           "published_at": "2026-12-03T00:36:27+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Ex-first lady of Paraguay charged over alleged money laundering scheme",
-          "url": "https://www.aljazeera.com/news/2026/12/2/ex-first-lady-of-paraguay-charged-over-alleged-money-laundering-scheme?traffic_source=rss",
-          "published_at": "2026-12-02T19:10:02+00:00"
         },
         {
           "source": "BBC Latin America",
@@ -151,7 +134,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T21:24:49+00:00",
-      "updated_at": "2026-12-05T18:35:29.532554+00:00",
+      "updated_at": "2026-12-05T21:36:23.980258+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -164,6 +147,40 @@
           "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
           "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-11-30T19:37:09+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b861dd337e1589b6",
+      "signature": "b861dd337e1589b6",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Man shot by ICE in San Antonio in critical but stable condition, Hispanic civil rights group says",
+      "source_count": 1,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [
+        "Honduras"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-05T19:42:07+00:00",
+      "updated_at": "2026-12-05T21:36:23.980275+00:00",
+      "sources": [
+        {
+          "source": "Bangor Daily News",
+          "title": "Man shot by ICE in San Antonio in critical but stable condition, Hispanic civil rights group says",
+          "url": "https://www.bangordailynews.com/2026/12/05/nation/man-shot-by-ice-in-san-antonio-in-critical-but-stable-condition-hispanic-civil-rights-group-says/",
+          "published_at": "2026-12-05T19:42:07+00:00"
         }
       ]
     },
@@ -191,7 +208,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T14:15:48+00:00",
-      "updated_at": "2026-12-05T18:35:29.532573+00:00",
+      "updated_at": "2026-12-05T21:36:23.980284+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -225,7 +242,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T12:31:31+00:00",
-      "updated_at": "2026-12-05T18:35:29.532588+00:00",
+      "updated_at": "2026-12-05T21:36:23.980291+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -259,7 +276,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T11:29:30+00:00",
-      "updated_at": "2026-12-05T18:35:29.532615+00:00",
+      "updated_at": "2026-12-05T21:36:23.980305+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -311,7 +328,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T10:42:21+00:00",
-      "updated_at": "2026-12-05T18:35:29.532629+00:00",
+      "updated_at": "2026-12-05T21:36:23.980314+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -345,7 +362,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T08:57:59+00:00",
-      "updated_at": "2026-12-05T18:35:29.532644+00:00",
+      "updated_at": "2026-12-05T21:36:23.980320+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -384,7 +401,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T21:33:05+00:00",
-      "updated_at": "2026-12-05T18:35:29.532657+00:00",
+      "updated_at": "2026-12-05T21:36:23.980326+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -424,7 +441,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T21:04:24+00:00",
-      "updated_at": "2026-12-05T18:35:29.532686+00:00",
+      "updated_at": "2026-12-05T21:36:23.980332+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -466,7 +483,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T14:55:25+00:00",
-      "updated_at": "2026-12-05T18:35:29.532700+00:00",
+      "updated_at": "2026-12-05T21:36:23.980337+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -507,7 +524,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T07:36:12+00:00",
-      "updated_at": "2026-12-05T18:35:29.532713+00:00",
+      "updated_at": "2026-12-05T21:36:23.980343+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -548,7 +565,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T19:10:57+00:00",
-      "updated_at": "2026-12-05T18:35:29.532726+00:00",
+      "updated_at": "2026-12-05T21:36:23.980349+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -587,7 +604,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T18:16:17+00:00",
-      "updated_at": "2026-12-05T18:35:29.532737+00:00",
+      "updated_at": "2026-12-05T21:36:23.980354+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -627,7 +644,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:46:35+00:00",
-      "updated_at": "2026-12-05T18:35:29.532749+00:00",
+      "updated_at": "2026-12-05T21:36:23.980360+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -667,7 +684,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:26:47+00:00",
-      "updated_at": "2026-12-05T18:35:29.532761+00:00",
+      "updated_at": "2026-12-05T21:36:23.980365+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -709,7 +726,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T13:56:25+00:00",
-      "updated_at": "2026-12-05T18:35:29.532773+00:00",
+      "updated_at": "2026-12-05T21:36:23.980371+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -751,7 +768,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:31:39+00:00",
-      "updated_at": "2026-12-05T18:35:29.532785+00:00",
+      "updated_at": "2026-12-05T21:36:23.980376+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -791,53 +808,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T20:42:41+00:00",
-      "updated_at": "2026-12-05T18:35:29.532796+00:00",
+      "updated_at": "2026-12-05T21:36:23.980381+00:00",
       "sources": [
         {
           "source": "BBC Africa",
           "title": "Confusion as hundreds feared dead in boat incident off Mauritania",
           "url": "https://www.bbc.co.uk/news/videos/cqy80jm9497go?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-02T20:42:41+00:00"
-        }
-      ]
-    },
-    {
-      "id": "c2cf7608fe40ae01",
-      "signature": "c2cf7608fe40ae01",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "国連、アメリカからカメルーンへ強制送還された第三国移民への支援を打ち切りへ",
-      "summary_ja": "国際移住機関（IOM）がBBCに対して明らかにしたところによると、カメルーンが同国へ送還された移民の生活環境の改善を拒否したことを受け、国連による支援が終了するという。この措置は、米国からカメルーンに送還された第三国からの移民を対象としている。詳細については、カメルーン側の対応が理由であると報じられている。",
-      "check": {
-        "agreed": [
-          "国連（国際移住機関）が、米国からカメルーンへ強制送還された第三国移民への支援を終了する意向であること",
-          "支援終了の背景に、カメルーン側が移民の環境改善を拒否したという事情があること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "支援打ち切りが実際にいつ発効するのか、あるいはすでに完了しているのかの詳細",
-          "支援対象となった第三国移民の正確な人数や国籍"
-        ]
-      },
-      "title": "UN tells BBC it's ending support for third country migrants deported from US to Cameroon",
-      "source_count": 1,
-      "regions": [
-        "アフリカ"
-      ],
-      "countries": [
-        "Cameroon"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-02T15:18:20+00:00",
-      "updated_at": "2026-12-05T18:35:29.532807+00:00",
-      "sources": [
-        {
-          "source": "BBC Africa",
-          "title": "UN tells BBC it's ending support for third country migrants deported from US to Cameroon",
-          "url": "https://www.bbc.co.uk/news/articles/crgqxz05zz1jo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-02T15:18:20+00:00"
         }
       ]
     },
@@ -865,7 +842,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T04:11:43+00:00",
-      "updated_at": "2026-12-05T18:35:29.532819+00:00",
+      "updated_at": "2026-12-05T21:36:23.980387+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -905,54 +882,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:47:29+00:00",
-      "updated_at": "2026-12-05T18:35:29.532830+00:00",
+      "updated_at": "2026-12-05T21:36:23.980392+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
           "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
           "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-01T17:47:29+00:00"
-        }
-      ]
-    },
-    {
-      "id": "84095e1e9d1f7c49",
-      "signature": "84095e1e9d1f7c49",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "モーリタニア沖で船が転覆し、220人以上の移民が死亡と当局が発表",
-      "summary_ja": "モーリタニア沖で船が転覆し、220人以上の移民が死亡したと当局が明らかにしました。これはスペインのカナリア諸島を目指す危険な移民ルート上で発生した、一連の悲劇の最新の事例であると報じられています。",
-      "check": {
-        "agreed": [
-          "モーリタニア沖で船が転覆したこと",
-          "220人以上の移民が死亡したと当局が述べていること",
-          "スペインのカナリア諸島へ向かう移民ルート上で発生した悲劇であること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "事故が発生した正確な日時や船の詳細な状況",
-          "生存者の有無や救助活動の状況"
-        ]
-      },
-      "title": "More than 220 migrants die after boat capsizes off Mauritania, official says",
-      "source_count": 1,
-      "regions": [
-        "アフリカ"
-      ],
-      "countries": [
-        "Mauritania"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-01T17:24:49+00:00",
-      "updated_at": "2026-12-05T18:35:29.532842+00:00",
-      "sources": [
-        {
-          "source": "BBC Africa",
-          "title": "More than 220 migrants die after boat capsizes off Mauritania, official says",
-          "url": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-01T17:24:49+00:00"
         }
       ]
     },
@@ -980,13 +916,115 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T14:51:15+00:00",
-      "updated_at": "2026-12-05T18:35:29.532853+00:00",
+      "updated_at": "2026-12-05T21:36:23.980398+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
           "title": "Guatemala sacks 144 police officers over security concerns",
           "url": "https://www.bbc.co.uk/news/articles/cq4gnp537yrjo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-11-30T14:51:15+00:00"
+        }
+      ]
+    },
+    {
+      "id": "052514b97f10e7a8",
+      "signature": "052514b97f10e7a8",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "US Army executes Nidal Hasan by firing squad at Fort Hood",
+      "source_count": 4,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-05T20:34:40+00:00",
+      "updated_at": "2026-12-05T21:36:23.980413+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "US Army executes Nidal Hasan by firing squad at Fort Hood",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/us-army-executes-nidal-hasan-by-firing-squad-at-fort-hood?traffic_source=rss",
+          "published_at": "2026-12-05T20:34:40+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "US Army executes Fort Hood gunman Nidal Hasan by firing squad",
+          "url": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad?traffic_source=rss",
+          "published_at": "2026-12-05T19:24:53+00:00"
+        },
+        {
+          "source": "Anchorage Daily News",
+          "title": "Firing squad executes former Army Maj. Nidal Hasan at Fort Hood, where he killed 13 people",
+          "url": "https://www.adn.com/nation-world/2026/12/05/an-army-firing-squad-is-set-to-execute-nidal-hasan-for-fatally-shooting-13-at-fort-hood/",
+          "published_at": "2026-12-05T18:59:21+00:00"
+        },
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Firing squad executes former Army Maj. Nidal Hasan at Fort Hood, where he killed 13 people",
+          "url": "https://www.inquirer.com/wires/ap/firing-squad-execution-nidal-hasan-shooting-fort-hood-texas-appeals-20261205.html",
+          "published_at": "2026-12-05T16:39:28+00:00"
+        },
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Army executes Fort Hood shooter Nidal Hasan by firing squad",
+          "url": "https://www.staradvertiser.com/2026/12/05/breaking-news/u-s-army-prepares-to-execute-fort-hood-shooter-nidal-hasan/",
+          "published_at": "2026-12-05T15:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "69c9bd0e3fe21d60",
+      "signature": "69c9bd0e3fe21d60",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Trump renames California national forest after John Wayne days after airport removal",
+      "source_count": 3,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-05T19:06:59+00:00",
+      "updated_at": "2026-12-05T21:36:23.980426+00:00",
+      "sources": [
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Trump renames California national forest after John Wayne days after airport removal",
+          "url": "https://www.inquirer.com/news/nation-world/trump-john-wayne-rename-san-bernadino-nationl-forest-remove-airport-orange-county-racism-homophobia-playboy-20261205.html",
+          "published_at": "2026-12-05T19:06:59+00:00"
+        },
+        {
+          "source": "Los Angeles Times",
+          "title": "Trump renames SoCal landmarks after John Wayne in political battle with Orange County",
+          "url": "https://www.latimes.com/california/story/2026-12-05/la-me-john-wayne-airport-trump",
+          "published_at": "2026-12-05T17:30:44+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Trump mocks California county, renames forest after John Wayne",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-mocks-california-county-renames-forest-after-john-wayne?traffic_source=rss",
+          "published_at": "2026-12-05T05:03:35+00:00"
         }
       ]
     },
@@ -1013,7 +1051,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T14:14:50+00:00",
-      "updated_at": "2026-12-05T18:35:29.532879+00:00",
+      "updated_at": "2026-12-05T21:36:23.980439+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1064,7 +1102,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T08:20:17+00:00",
-      "updated_at": "2026-12-05T18:35:29.532901+00:00",
+      "updated_at": "2026-12-05T21:36:23.980449+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1087,8 +1125,8 @@
       ]
     },
     {
-      "id": "ca49400fb2c04ef7",
-      "signature": "ca49400fb2c04ef7",
+      "id": "61ce2c55374346b6",
+      "signature": "61ce2c55374346b6",
       "labels": [
         "複数社一致"
       ],
@@ -1100,28 +1138,217 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Trump renames SoCal landmarks after John Wayne in political battle with Orange County",
+      "title": "Alyssa and Gisele Thompson share a World Cup dream. Now comes the hard part",
       "source_count": 2,
       "regions": [
-        "アメリカ",
-        "世界"
+        "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-05T17:30:44+00:00",
-      "updated_at": "2026-12-05T18:35:29.532917+00:00",
+      "latest_at": "2026-12-05T20:30:00+00:00",
+      "updated_at": "2026-12-05T21:36:23.980457+00:00",
       "sources": [
         {
-          "source": "Los Angeles Times",
-          "title": "Trump renames SoCal landmarks after John Wayne in political battle with Orange County",
-          "url": "https://www.latimes.com/california/story/2026-12-05/la-me-john-wayne-airport-trump",
-          "published_at": "2026-12-05T17:30:44+00:00"
+          "source": "St. Louis Post-Dispatch",
+          "title": "Alyssa and Gisele Thompson share a World Cup dream. Now comes the hard part",
+          "url": "https://www.stltoday.com/sports/professional/fifa/article_31aaae3b-5a71-5fee-b9ae-00f7488ca70b.html",
+          "published_at": "2026-12-05T20:30:00+00:00"
         },
         {
-          "source": "Al Jazeera English",
-          "title": "Trump mocks California county, renames forest after John Wayne",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-mocks-california-county-renames-forest-after-john-wayne?traffic_source=rss",
-          "published_at": "2026-12-05T05:03:35+00:00"
+          "source": "The Buffalo News",
+          "title": "Alyssa and Gisele Thompson share a World Cup dream. Now comes the hard part",
+          "url": "https://buffalonews.com/sports/professional/fifa/article_27d7dd7a-f94f-56bc-bc66-0de959bbe910.html",
+          "published_at": "2026-12-05T20:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "4f9bfaebb4939d4b",
+      "signature": "4f9bfaebb4939d4b",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Luigi Mangione says he’s ‘not a hero,’ apologizes for killing UnitedHealthcare CEO",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-05T20:11:44+00:00",
+      "updated_at": "2026-12-05T21:36:23.980465+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "Luigi Mangione says he’s ‘not a hero,’ apologizes for killing UnitedHealthcare CEO",
+          "url": "https://www.adn.com/nation-world/2026/12/05/luigi-mangione-says-hes-not-a-hero-apologizes-for-killing-unitedhealthcare-ceo/",
+          "published_at": "2026-12-05T20:11:44+00:00"
+        },
+        {
+          "source": "Bangor Daily News",
+          "title": "Luigi Mangione says he’s ‘not a hero,’ apologizes for killing UnitedHealthcare CEO",
+          "url": "https://www.bangordailynews.com/2026/12/05/nation/luigi-mangione-says-hes-not-a-hero-apologizes-for-killing-unitedhealthcare-ceo/",
+          "published_at": "2026-12-05T17:13:04+00:00"
+        }
+      ]
+    },
+    {
+      "id": "af965ac5bf159aa0",
+      "signature": "af965ac5bf159aa0",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Over 600,000 Russian troops killed in Ukraine since Moscow invaded, UK spy agency chief says",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-05T20:08:29+00:00",
+      "updated_at": "2026-12-05T21:36:23.980473+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "Over 600,000 Russian troops killed in Ukraine since Moscow invaded, UK spy agency chief says",
+          "url": "https://www.adn.com/nation-world/2026/12/05/over-600000-russian-troops-killed-in-ukraine-since-moscow-invaded-uk-spy-agency-chief-says/",
+          "published_at": "2026-12-05T20:08:29+00:00"
+        },
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Over 600,000 Russian troops killed in Ukraine since Moscow invaded, U.K. spy agency chief says",
+          "url": "https://www.inquirer.com/wires/ap/russia-ukraine-troops-killed-zelensky-metreweli-20261205.html",
+          "published_at": "2026-12-05T18:57:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d4ac423f33116d4f",
+      "signature": "d4ac423f33116d4f",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Iran says war with US remains volatile as leaders at Doha Forum voice frustration",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-05T19:57:15+00:00",
+      "updated_at": "2026-12-05T21:36:23.980480+00:00",
+      "sources": [
+        {
+          "source": "Las Vegas Review-Journal",
+          "title": "Iran says war with US remains volatile as leaders at Doha Forum voice frustration",
+          "url": "https://www.reviewjournal.com/news/nation-and-world/iran-says-war-with-us-remains-volatile-as-leaders-at-doha-forum-voice-frustration-3923231/",
+          "published_at": "2026-12-05T19:57:15+00:00"
+        },
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Iran says war with U.S. remains volatile as leaders at Doha Forum voice frustration",
+          "url": "https://www.inquirer.com/wires/ap/us-iran-war-doha-forum-qatar-uae-vance-araghchi-mereweli-20261205.html",
+          "published_at": "2026-12-05T18:43:28+00:00"
+        }
+      ]
+    },
+    {
+      "id": "a0f0d88ad09a8f98",
+      "signature": "a0f0d88ad09a8f98",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "The dire wolves are multiplying. Meet Baer and Ghost",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-05T19:30:00+00:00",
+      "updated_at": "2026-12-05T21:36:23.980487+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "The dire wolves are multiplying. Meet Baer and Ghost",
+          "url": "https://www.stltoday.com/news/nation-world/science/article_e988a5ae-0030-5691-a2fd-e3711a7d6eb2.html",
+          "published_at": "2026-12-05T19:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "The dire wolves are multiplying. Meet Baer and Ghost",
+          "url": "https://buffalonews.com/news/nation-world/science/article_0d90499e-68bd-5786-ad2e-ad0abd66444d.html",
+          "published_at": "2026-12-05T19:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ddacb0c32a303a82",
+      "signature": "ddacb0c32a303a82",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Evidence of deepest explosive volcanic eruption found in Pacific trench",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-05T18:30:00+00:00",
+      "updated_at": "2026-12-05T21:36:23.980494+00:00",
+      "sources": [
+        {
+          "source": "The Buffalo News",
+          "title": "Evidence of deepest explosive volcanic eruption found in Pacific trench",
+          "url": "https://buffalonews.com/news/nation-world/science/article_63d6d9d9-0763-5318-99c6-ac43ff9c1a4f.html",
+          "published_at": "2026-12-05T18:30:00+00:00"
+        },
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Evidence of deepest explosive volcanic eruption found in Pacific trench",
+          "url": "https://www.stltoday.com/news/nation-world/science/article_77a05e55-0527-5d79-a24d-61af69c89876.html",
+          "published_at": "2026-12-05T18:30:00+00:00"
         }
       ]
     },
@@ -1147,7 +1374,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-05T17:30:00+00:00",
-      "updated_at": "2026-12-05T18:35:29.532933+00:00",
+      "updated_at": "2026-12-05T21:36:23.980502+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1160,44 +1387,6 @@
           "title": "REVIEW: It’s all relative with ‘Focker In-Law’",
           "url": "https://buffalonews.com/life-entertainment/nation-world/movies-tv/article_d49ef380-740b-5f6a-a813-93c56eeb4ba5.html",
           "published_at": "2026-12-05T17:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "d64b3e431f52467a",
-      "signature": "d64b3e431f52467a",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "An Army firing squad is set to execute Nidal Hasan for fatally shooting 13 at Fort Hood",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-05T16:39:28+00:00",
-      "updated_at": "2026-12-05T18:35:29.532948+00:00",
-      "sources": [
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "An Army firing squad is set to execute Nidal Hasan for fatally shooting 13 at Fort Hood",
-          "url": "https://www.inquirer.com/wires/ap/firing-squad-execution-nidal-hasan-shooting-fort-hood-texas-appeals-20261205.html",
-          "published_at": "2026-12-05T16:39:28+00:00"
-        },
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "U.S. Army prepares to execute Fort Hood shooter Nidal Hasan",
-          "url": "https://www.staradvertiser.com/2026/12/05/breaking-news/u-s-army-prepares-to-execute-fort-hood-shooter-nidal-hasan/",
-          "published_at": "2026-12-05T15:00:00+00:00"
         }
       ]
     },
@@ -1223,7 +1412,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-05T16:30:00+00:00",
-      "updated_at": "2026-12-05T18:35:29.532964+00:00",
+      "updated_at": "2026-12-05T21:36:23.980511+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1261,7 +1450,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-05T14:30:00+00:00",
-      "updated_at": "2026-12-05T18:35:29.532978+00:00",
+      "updated_at": "2026-12-05T21:36:23.980519+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1299,7 +1488,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-05T13:30:00+00:00",
-      "updated_at": "2026-12-05T18:35:29.532993+00:00",
+      "updated_at": "2026-12-05T21:36:23.980527+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1337,7 +1526,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-05T12:30:00+00:00",
-      "updated_at": "2026-12-05T18:35:29.533008+00:00",
+      "updated_at": "2026-12-05T21:36:23.980534+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1350,45 +1539,6 @@
           "title": "As ‘child predator hunters’ go viral, states grapple with the risks of civilian stings",
           "url": "https://buffalonews.com/news/nation-world/crime-courts/article_a9788e22-1b9e-5593-9f74-d4513f7dd3fc.html",
           "published_at": "2026-12-05T12:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "c12c6a9abf918aa2",
-      "signature": "c12c6a9abf918aa2",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Canadian pilot and his dog fly over Havana dropping leaflets, land in Florida Keys",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-05T11:00:00+00:00",
-      "updated_at": "2026-12-05T18:35:29.533024+00:00",
-      "sources": [
-        {
-          "source": "Tampa Bay Times",
-          "title": "Canadian pilot and his dog fly over Havana dropping leaflets, land in Florida Keys",
-          "url": "https://www.tampabay.com/news/florida/2026/12/05/cuba-flyover-leaflet-drop-edwin-mylrea-florida-keys/",
-          "published_at": "2026-12-05T11:00:00+00:00"
-        },
-        {
-          "source": "The Guardian World",
-          "title": "Canadian pilot angers Cuba by dropping ‘freedom’ leaflets over Havana",
-          "url": "https://www.theguardian.com/world/2026/dec/05/cuba-freedom-leaflets-havana-canada-pilot",
-          "published_at": "2026-12-05T06:33:58+00:00"
         }
       ]
     },
@@ -1415,7 +1565,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-05T06:05:38+00:00",
-      "updated_at": "2026-12-05T18:35:29.533040+00:00",
+      "updated_at": "2026-12-05T21:36:23.980542+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1454,7 +1604,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T16:52:39+00:00",
-      "updated_at": "2026-12-05T18:35:29.533055+00:00",
+      "updated_at": "2026-12-05T21:36:23.980550+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1467,57 +1617,6 @@
           "title": "UNESCO approval of Algeria’s zellige mosaic art reignites Morocco row",
           "url": "https://www.aljazeera.com/news/2026/12/3/unesco-approval-of-algerias-zellige-mosaic-art-reignites-morocco-row?traffic_source=rss",
           "published_at": "2026-12-03T23:06:42+00:00"
-        }
-      ]
-    },
-    {
-      "id": "05acce4304652dd7",
-      "signature": "05acce4304652dd7",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-      "source_count": 2,
-      "regions": [
-        "アジア",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-04T12:41:08+00:00",
-      "updated_at": "2026-12-05T18:35:29.533080+00:00",
-      "sources": [
-        {
-          "source": "BBC Asia",
-          "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-          "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-04T12:41:08+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Nvidia CEO Jensen Huang testifies before US Senate: Key takeaways",
-          "url": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways?traffic_source=rss",
-          "published_at": "2026-12-03T20:45:35+00:00"
-        },
-        {
-          "source": "BBC Asia",
-          "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
-          "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-03T17:17:29+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Live: Nvidia CEO Jensen Huang to face US Senate hearing over China ties",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/live-nvidia-ceo-jensen-huang-faces-us-senate-hearing-over-china-ties?traffic_source=rss",
-          "published_at": "2026-12-03T12:00:00+00:00"
         }
       ]
     },
@@ -1543,7 +1642,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T05:24:32+00:00",
-      "updated_at": "2026-12-05T18:35:29.533096+00:00",
+      "updated_at": "2026-12-05T21:36:23.980558+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1581,7 +1680,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-03T21:09:36+00:00",
-      "updated_at": "2026-12-05T18:35:29.533112+00:00",
+      "updated_at": "2026-12-05T21:36:23.980566+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1594,6 +1693,45 @@
           "title": "Criminal drug groups strengthening hold on Brazilian Amazon, report finds",
           "url": "https://www.theguardian.com/world/2026/dec/03/criminal-drug-groups-strengthening-hold-on-brazilian-amazon-report-finds",
           "published_at": "2026-12-03T17:27:47+00:00"
+        }
+      ]
+    },
+    {
+      "id": "75a8fb5a27cfdab7",
+      "signature": "75a8fb5a27cfdab7",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Nvidia CEO Jensen Huang testifies before US Senate: Key takeaways",
+      "source_count": 2,
+      "regions": [
+        "アジア",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-03T20:45:35+00:00",
+      "updated_at": "2026-12-05T21:36:23.980574+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Nvidia CEO Jensen Huang testifies before US Senate: Key takeaways",
+          "url": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways?traffic_source=rss",
+          "published_at": "2026-12-03T20:45:35+00:00"
+        },
+        {
+          "source": "BBC Asia",
+          "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
+          "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-03T17:17:29+00:00"
         }
       ]
     },
@@ -1620,7 +1758,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-03T19:04:01+00:00",
-      "updated_at": "2026-12-05T18:35:29.533128+00:00",
+      "updated_at": "2026-12-05T21:36:23.980582+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
