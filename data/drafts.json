@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-05T21:36:23.980583+00:00",
+  "generated_at": "2026-12-06T00:35:38.617768+00:00",
   "api_usage": {
-    "date": "2026-12-05",
-    "calls": 24,
+    "date": "2026-12-06",
+    "calls": 8,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 44,
+  "count": 45,
   "drafts": [
     {
       "id": "8f76d88bf21884a9",
@@ -43,7 +43,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T10:20:11+00:00",
-      "updated_at": "2026-12-05T21:36:23.980223+00:00",
+      "updated_at": "2026-12-06T00:35:30.832094+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -63,15 +63,25 @@
       "id": "35840522ea92a6f8",
       "signature": "35840522ea92a6f8",
       "labels": [
-        "複数社一致"
+        "複数社一致",
+        "食い違いあり"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "パラグアイの元ファーストレディがマネーロンダリングで起訴される",
+      "summary_ja": "パラグアイの元ファーストレディであるレティシア・オカンポス氏が、マネーロンダリングの罪で起訴されたと報じられている。Al Jazeera Englishによれば、容疑は別荘の家具購入における不審な現金支払いに関連しているとされる。一方、BBC Latin Americaによれば、同氏は金融危機を引き起こしたウエノ銀行の破綻における共同正犯であることを否定しているという。夫であるサンティアゴ・ペニャ前大統領はすでに収監されていると伝えられている。",
       "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
+        "agreed": [
+          "パラグアイの元ファーストレディがマネーロンダリングの罪で起訴されたこと",
+          "夫であるサンティアゴ・ペニャ前大統領が収監されていること"
+        ],
+        "discrepancies": [
+          "起訴の具体的な理由や背景について、Al Jazeeraは別荘の家具購入のための現金支払いを挙げているのに対し、BBCはウエノ銀行の破綻およびそれに伴う金融危機に関連する共同正犯容疑としている点",
+          "BBCの報道には元ファーストレディの氏名（レティシア・オカンポス）や容疑の否認に関する言及があるが、Al Jazeeraの概要には含まれていない点"
+        ],
+        "unconfirmed": [
+          "ウエノ銀行の破綻と別荘の家具購入のための現金支払いの間の具体的な関連性",
+          "裁判の今後の行方や司法当局による正式な発表の詳細"
+        ]
       },
       "title": "Paraguay’s former first lady charged with money laundering",
       "source_count": 2,
@@ -84,7 +94,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:36:27+00:00",
-      "updated_at": "2026-12-05T21:36:23.980247+00:00",
+      "updated_at": "2026-12-06T00:35:30.832150+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -101,172 +111,27 @@
       ]
     },
     {
-      "id": "a8e96fe84e2b2264",
-      "signature": "a8e96fe84e2b2264",
+      "id": "194570ab954043fe",
+      "signature": "194570ab954043fe",
       "labels": [
-        "複数社一致",
-        "食い違いあり"
+        "単独報道"
       ],
       "check_status": "gemini",
-      "headline_ja": "レバノン、2013年の化学兵器攻撃をめぐりシリアの元将軍をフランスへ引き渡し",
-      "summary_ja": "レバノン当局が、2013年8月に発生し1400人が死亡したサリン攻撃に関与した疑いのあるバッサム・アル・ハッサン元将軍を逮捕・拘束したと報じられている。アル・ハッサン氏はシリアの化学兵器計画を監督し、失脚したバッシャール・アル・アサド前大統領の高級顧問を務めていたとされる。Al Jazeeraの報道によれば、同氏はその後フランスへ引き渡された。BBCの報道では逮捕の時点に焦点が当てられている。",
+      "headline_ja": "ホルムズ海峡付近で米軍のF-16戦闘機が墜落、パイロットは救出",
+      "summary_ja": "ホルムズ海峡付近（オマーン近海含む）で米軍のF-16戦闘機が墜落した。トランプ米大統領は、パイロットが無事に救出され「良好な状態」であると確認した。墜落の原因については、敵の攻撃によるものか技術的な不具合によるものか、調査が進められている。また、2月の米・イスラエルによるイランとの戦争開始以降、主に無人機を含めて少なくとも82機の米航空機が失われたか損害を受けたと報じられている。",
       "check": {
         "agreed": [
-          "バッサム・アル・ハッサン（Bassam al-Hassan）氏が対象であること",
-          "同氏がシリアの化学兵器（プログラム・攻撃）に関連していること",
-          "レバノンが関与していること"
+          "米軍のF-16戦闘機がホルムズ海峡付近で墜落したこと",
+          "パイロットが救出されたこと",
+          "墜落の原因について調査中であること"
         ],
-        "discrepancies": [
-          "Al Jazeeraは2026年12月2日にレバノンが同氏をフランスへ引き渡したと報じているが、BBCは2026年11月30日の時点で同氏がレバノンで逮捕されたと報じている"
-        ],
+        "discrepancies": [],
         "unconfirmed": [
-          "フランスへの引き渡しに至った法的・外交的経緯の詳細は確認されていない"
+          "敵の攻撃によって墜落したのか、技術的な不具合によるものなのかという原因の詳細",
+          "イランとの戦争開始以降に損失・損害を受けた米航空機の正確な総数（少なくとも82機と報じられているが確認中）"
         ]
       },
-      "title": "Lebanon extradites Syrian general to France over 2013 chemical attacks",
-      "source_count": 2,
-      "regions": [
-        "世界",
-        "中東"
-      ],
-      "countries": [
-        "Lebanon"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-02T21:24:49+00:00",
-      "updated_at": "2026-12-05T21:36:23.980258+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Lebanon extradites Syrian general to France over 2013 chemical attacks",
-          "url": "https://www.aljazeera.com/news/2026/12/2/lebanon-extradites-syrian-general-to-france-over-2013-chemical-attacks?traffic_source=rss",
-          "published_at": "2026-12-02T21:24:49+00:00"
-        },
-        {
-          "source": "BBC Middle East",
-          "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
-          "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-11-30T19:37:09+00:00"
-        }
-      ]
-    },
-    {
-      "id": "b861dd337e1589b6",
-      "signature": "b861dd337e1589b6",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Man shot by ICE in San Antonio in critical but stable condition, Hispanic civil rights group says",
-      "source_count": 1,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [
-        "Honduras"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-05T19:42:07+00:00",
-      "updated_at": "2026-12-05T21:36:23.980275+00:00",
-      "sources": [
-        {
-          "source": "Bangor Daily News",
-          "title": "Man shot by ICE in San Antonio in critical but stable condition, Hispanic civil rights group says",
-          "url": "https://www.bangordailynews.com/2026/12/05/nation/man-shot-by-ice-in-san-antonio-in-critical-but-stable-condition-hispanic-civil-rights-group-says/",
-          "published_at": "2026-12-05T19:42:07+00:00"
-        }
-      ]
-    },
-    {
-      "id": "ce6821f2645770cf",
-      "signature": "ce6821f2645770cf",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "How are ships getting through Bab al-Mandeb despite Houthi threat?",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Yemen"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-05T14:15:48+00:00",
-      "updated_at": "2026-12-05T21:36:23.980284+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "How are ships getting through Bab al-Mandeb despite Houthi threat?",
-          "url": "https://www.aljazeera.com/news/2026/12/5/how-are-ships-getting-through-bab-al-mandeb-despite-houthi-threat?traffic_source=rss",
-          "published_at": "2026-12-05T14:15:48+00:00"
-        }
-      ]
-    },
-    {
-      "id": "47dc228b8a5163ba",
-      "signature": "47dc228b8a5163ba",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Yemen’s Houthis attack Saudi Arabia’s Red Sea port as coalition bombs Sanaa",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Yemen"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-05T12:31:31+00:00",
-      "updated_at": "2026-12-05T21:36:23.980291+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Yemen’s Houthis attack Saudi Arabia’s Red Sea port as coalition bombs Sanaa",
-          "url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition?traffic_source=rss",
-          "published_at": "2026-12-05T12:31:31+00:00"
-        }
-      ]
-    },
-    {
-      "id": "c2f14700b326ae94",
-      "signature": "c2f14700b326ae94",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "US F-16 aircraft downed near Hormuz: What happened and how?",
+      "title": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
       "source_count": 1,
       "regions": [
         "世界"
@@ -275,9 +140,15 @@
         "Oman"
       ],
       "priority": true,
-      "latest_at": "2026-12-05T11:29:30+00:00",
-      "updated_at": "2026-12-05T21:36:23.980305+00:00",
+      "latest_at": "2026-12-05T22:16:18+00:00",
+      "updated_at": "2026-12-06T00:35:32.398163+00:00",
       "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
+          "url": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war?traffic_source=rss",
+          "published_at": "2026-12-05T22:16:18+00:00"
+        },
         {
           "source": "Al Jazeera English",
           "title": "US F-16 aircraft downed near Hormuz: What happened and how?",
@@ -305,18 +176,149 @@
       ]
     },
     {
+      "id": "b861dd337e1589b6",
+      "signature": "b861dd337e1589b6",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "サンアントニオでのICEによる発砲事件で負傷した男性、容体は重体だが安定と人権団体が発表",
+      "summary_ja": "テキサス州サンアントニオで、移民・関税局（ICE）の職員による交通検問の際に銃撃されたホンジュラス出身の男性が、重体ながらも安定した状態にあるとヒスパニック系民権団体が土曜日に発表した。LULAC（ラテンアメリカ系住民米国人連盟）の最高経営責任者であるフアン・プロアーノ氏によると、男性は今週初めに銃撃を受けたという。",
+      "check": {
+        "agreed": [
+          "ICE（移民・関税局）の職員が男性を銃撃したこと",
+          "事件現場がテキサス州サンアントニオであること",
+          "被害者の男性の出身国がホンジュラスであること",
+          "ヒスパニック系の民権団体（LULAC）のCEOであるフアン・プロアーノ氏が状態について言及したこと",
+          "男性の現在の容体が「重体だが安定している」とされていること"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "交通検問から銃撃に至るまでの詳細な経緯や正当性",
+          "負傷した男性の具体的な身元や年齢"
+        ]
+      },
+      "title": "Man shot by ICE in San Antonio in critical but stable condition, Hispanic civil rights group says",
+      "source_count": 1,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [
+        "Honduras"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-05T19:42:07+00:00",
+      "updated_at": "2026-12-06T00:35:33.752564+00:00",
+      "sources": [
+        {
+          "source": "Bangor Daily News",
+          "title": "Man shot by ICE in San Antonio in critical but stable condition, Hispanic civil rights group says",
+          "url": "https://www.bangordailynews.com/2026/12/05/nation/man-shot-by-ice-in-san-antonio-in-critical-but-stable-condition-hispanic-civil-rights-group-says/",
+          "published_at": "2026-12-05T19:42:07+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ce6821f2645770cf",
+      "signature": "ce6821f2645770cf",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "フーシー派の脅威にもかかわらず、船舶はどのようにバブル・マンデブ海峡を通過しているのか",
+      "summary_ja": "イエメンでの継続的な紛争にもかかわらず、バブル・マンデブ海峡を通じた海運は2023年12月以降で最高水準に達していると報じられている。本記事では、その海峡通過の状況について伝えている。",
+      "check": {
+        "agreed": [
+          "バブル・マンデブ海峡を通じた海運が行われている点",
+          "フーシー派による脅威やイエメンでの紛争が存在する点",
+          "2023年12月以降で海運が最高潮に達している点"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "船舶が具体的にどのような方法や対策を用いて通過しているのかの詳細"
+        ]
+      },
+      "title": "How are ships getting through Bab al-Mandeb despite Houthi threat?",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Yemen"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-05T14:15:48+00:00",
+      "updated_at": "2026-12-06T00:35:35.344324+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "How are ships getting through Bab al-Mandeb despite Houthi threat?",
+          "url": "https://www.aljazeera.com/news/2026/12/5/how-are-ships-getting-through-bab-al-mandeb-despite-houthi-threat?traffic_source=rss",
+          "published_at": "2026-12-05T14:15:48+00:00"
+        }
+      ]
+    },
+    {
+      "id": "47dc228b8a5163ba",
+      "signature": "47dc228b8a5163ba",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "イエメンのフーシ派がサウジアラビアの紅海沿岸の港を攻撃、連合軍はサナアを爆撃",
+      "summary_ja": "サウジアラビア主導の連合軍は、フーシ派によって同国に向けて発射された複数のドローンを迎撃し破壊したと発表した。この事象は、フーシ派によるサウジアラビアの紅海沿岸の港への攻撃と、連合軍によるサナアへの爆撃に関連して報じられている。戦闘が継続する中で、ドローンの発射および迎撃が行われた。",
+      "check": {
+        "agreed": [
+          "フーシ派がサウジアラビア側を対象に攻撃を行ったこと",
+          "サウジアラビア主導の連合軍が関与していること"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "攻撃による具体的な被害の規模や詳細",
+          "迎撃されたドローンの正確な数や被害の有無"
+        ]
+      },
+      "title": "Yemen’s Houthis attack Saudi Arabia’s Red Sea port as coalition bombs Sanaa",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Yemen"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-05T12:31:31+00:00",
+      "updated_at": "2026-12-06T00:35:36.436577+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Yemen’s Houthis attack Saudi Arabia’s Red Sea port as coalition bombs Sanaa",
+          "url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition?traffic_source=rss",
+          "published_at": "2026-12-05T12:31:31+00:00"
+        }
+      ]
+    },
+    {
       "id": "46e2b0b3d832da38",
       "signature": "46e2b0b3d832da38",
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "レバノンの今後はどうなるのか、ヒズボラと政府が衝突する可能性はあるのか",
+      "summary_ja": "政府がイランの支援を受けるヒズボラの武装解除を目指す中、抗議活動が激化し続けている。この動きがさらなる紛争につながる可能性があるかどうかが報じられている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "政府がイラン支援グループの武装解除を目指している点",
+          "抗議活動が激化している点",
+          "政府とヒズボラの衝突や紛争の可能性が懸念されている点"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "抗議活動の具体的な規模や参加者数",
+          "政府による武装解除の具体的な手法や期限",
+          "ヒズボラ側の具体的な反応や今後の対応"
+        ]
       },
       "title": "What’s next for Lebanon; could Hezbollah clash with the government?",
       "source_count": 1,
@@ -328,7 +330,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T10:42:21+00:00",
-      "updated_at": "2026-12-05T21:36:23.980314+00:00",
+      "updated_at": "2026-12-06T00:35:37.555584+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -362,7 +364,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T08:57:59+00:00",
-      "updated_at": "2026-12-05T21:36:23.980320+00:00",
+      "updated_at": "2026-12-06T00:35:38.617092+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -401,7 +403,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T21:33:05+00:00",
-      "updated_at": "2026-12-05T21:36:23.980326+00:00",
+      "updated_at": "2026-12-06T00:35:38.617146+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -441,7 +443,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T21:04:24+00:00",
-      "updated_at": "2026-12-05T21:36:23.980332+00:00",
+      "updated_at": "2026-12-06T00:35:38.617164+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -483,7 +485,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T14:55:25+00:00",
-      "updated_at": "2026-12-05T21:36:23.980337+00:00",
+      "updated_at": "2026-12-06T00:35:38.617179+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -524,7 +526,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T07:36:12+00:00",
-      "updated_at": "2026-12-05T21:36:23.980343+00:00",
+      "updated_at": "2026-12-06T00:35:38.617195+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -565,7 +567,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T19:10:57+00:00",
-      "updated_at": "2026-12-05T21:36:23.980349+00:00",
+      "updated_at": "2026-12-06T00:35:38.617212+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -604,7 +606,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T18:16:17+00:00",
-      "updated_at": "2026-12-05T21:36:23.980354+00:00",
+      "updated_at": "2026-12-06T00:35:38.617226+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -644,7 +646,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:46:35+00:00",
-      "updated_at": "2026-12-05T21:36:23.980360+00:00",
+      "updated_at": "2026-12-06T00:35:38.617238+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -684,7 +686,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:26:47+00:00",
-      "updated_at": "2026-12-05T21:36:23.980365+00:00",
+      "updated_at": "2026-12-06T00:35:38.617250+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -726,7 +728,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T13:56:25+00:00",
-      "updated_at": "2026-12-05T21:36:23.980371+00:00",
+      "updated_at": "2026-12-06T00:35:38.617263+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -768,7 +770,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:31:39+00:00",
-      "updated_at": "2026-12-05T21:36:23.980376+00:00",
+      "updated_at": "2026-12-06T00:35:38.617276+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -808,7 +810,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T20:42:41+00:00",
-      "updated_at": "2026-12-05T21:36:23.980381+00:00",
+      "updated_at": "2026-12-06T00:35:38.617289+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -842,7 +844,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T04:11:43+00:00",
-      "updated_at": "2026-12-05T21:36:23.980387+00:00",
+      "updated_at": "2026-12-06T00:35:38.617303+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -882,13 +884,47 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:47:29+00:00",
-      "updated_at": "2026-12-05T21:36:23.980392+00:00",
+      "updated_at": "2026-12-06T00:35:38.617315+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
           "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
           "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-01T17:47:29+00:00"
+        }
+      ]
+    },
+    {
+      "id": "5be495a738e44873",
+      "signature": "5be495a738e44873",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
+      "source_count": 1,
+      "regions": [
+        "中東"
+      ],
+      "countries": [
+        "Lebanon"
+      ],
+      "priority": true,
+      "latest_at": "2026-11-30T19:37:09+00:00",
+      "updated_at": "2026-12-06T00:35:38.617328+00:00",
+      "sources": [
+        {
+          "source": "BBC Middle East",
+          "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
+          "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-11-30T19:37:09+00:00"
         }
       ]
     },
@@ -916,7 +952,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T14:51:15+00:00",
-      "updated_at": "2026-12-05T21:36:23.980398+00:00",
+      "updated_at": "2026-12-06T00:35:38.617340+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -927,8 +963,8 @@
       ]
     },
     {
-      "id": "052514b97f10e7a8",
-      "signature": "052514b97f10e7a8",
+      "id": "889fb6e80aaac757",
+      "signature": "889fb6e80aaac757",
       "labels": [
         "複数社一致"
       ],
@@ -940,17 +976,23 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "US Army executes Nidal Hasan by firing squad at Fort Hood",
-      "source_count": 4,
+      "title": "Fort Hood shooter is executed by Army firing squad",
+      "source_count": 5,
       "regions": [
         "アメリカ",
         "世界"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-05T20:34:40+00:00",
-      "updated_at": "2026-12-05T21:36:23.980413+00:00",
+      "latest_at": "2026-12-06T00:13:27+00:00",
+      "updated_at": "2026-12-06T00:35:38.617379+00:00",
       "sources": [
+        {
+          "source": "The Salt Lake Tribune",
+          "title": "Fort Hood shooter is executed by Army firing squad",
+          "url": "https://www.sltrib.com/news/2026/12/05/fort-hood-shooter-is-executed-by/",
+          "published_at": "2026-12-06T00:13:27+00:00"
+        },
         {
           "source": "Al Jazeera English",
           "title": "US Army executes Nidal Hasan by firing squad at Fort Hood",
@@ -1006,7 +1048,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-05T19:06:59+00:00",
-      "updated_at": "2026-12-05T21:36:23.980426+00:00",
+      "updated_at": "2026-12-06T00:35:38.617404+00:00",
       "sources": [
         {
           "source": "The Philadelphia Inquirer",
@@ -1051,7 +1093,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T14:14:50+00:00",
-      "updated_at": "2026-12-05T21:36:23.980439+00:00",
+      "updated_at": "2026-12-06T00:35:38.617432+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1102,7 +1144,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T08:20:17+00:00",
-      "updated_at": "2026-12-05T21:36:23.980449+00:00",
+      "updated_at": "2026-12-06T00:35:38.617456+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1121,6 +1163,127 @@
           "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
           "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-04T04:38:48+00:00"
+        }
+      ]
+    },
+    {
+      "id": "261ba1f6467e3abb",
+      "signature": "261ba1f6467e3abb",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "CDC issues long-awaited measles alert as outbreaks widen",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-05T22:16:10+00:00",
+      "updated_at": "2026-12-06T00:35:38.617473+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "CDC issues long-awaited measles alert as outbreaks widen",
+          "url": "https://www.adn.com/nation-world/2026/12/05/cdc-issues-long-awaited-measles-alert-as-outbreaks-widen/",
+          "published_at": "2026-12-05T22:16:10+00:00"
+        },
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "CDC issues long-awaited measles alert as outbreaks widen",
+          "url": "https://www.inquirer.com/wires/wp/cdc-measles-health-alert-late-pregnancy-newborns-political-language-20261205.html",
+          "published_at": "2026-12-05T16:31:35+00:00"
+        }
+      ]
+    },
+    {
+      "id": "f2106cfab1a66ad1",
+      "signature": "f2106cfab1a66ad1",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Who is Mike Waltz, Donald Trump’s new White House press secretary?",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-05T21:46:35+00:00",
+      "updated_at": "2026-12-06T00:35:38.617495+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Who is Mike Waltz, Donald Trump’s new White House press secretary?",
+          "url": "https://www.aljazeera.com/news/2026/12/5/who-is-mike-waltz-donald-trumps-new-white-house-press-secretary?traffic_source=rss",
+          "published_at": "2026-12-05T21:46:35+00:00"
+        },
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Trump picks U.N. Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
+          "url": "https://www.inquirer.com/news/nation-world/trump-press-secr4etary-mike-waltz-un-ambassador-signal-chat-national-security-adviser-florida-20261205.html",
+          "published_at": "2026-12-05T18:16:34+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Trump names UN envoy Mike Waltz as White House press secretary",
+          "url": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary?traffic_source=rss",
+          "published_at": "2026-12-05T06:59:57+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8d570a37714d84d4",
+      "signature": "8d570a37714d84d4",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "THC gummies and drinks are days away from a federal ban",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-05T21:30:00+00:00",
+      "updated_at": "2026-12-06T00:35:38.617512+00:00",
+      "sources": [
+        {
+          "source": "The Buffalo News",
+          "title": "THC gummies and drinks are days away from a federal ban",
+          "url": "https://buffalonews.com/news/nation-world/government-politics/article_7dc6d579-2a63-5089-bc74-7b6750bde7c9.html",
+          "published_at": "2026-12-05T21:30:00+00:00"
+        },
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "THC gummies and drinks are days away from a federal ban",
+          "url": "https://www.stltoday.com/news/nation-world/government-politics/article_40474da2-aa62-5581-8955-364762281927.html",
+          "published_at": "2026-12-05T21:30:00+00:00"
         }
       ]
     },
@@ -1146,7 +1309,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-05T20:30:00+00:00",
-      "updated_at": "2026-12-05T21:36:23.980457+00:00",
+      "updated_at": "2026-12-06T00:35:38.617529+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1184,7 +1347,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-05T20:11:44+00:00",
-      "updated_at": "2026-12-05T21:36:23.980465+00:00",
+      "updated_at": "2026-12-06T00:35:38.617545+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1222,7 +1385,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-05T20:08:29+00:00",
-      "updated_at": "2026-12-05T21:36:23.980473+00:00",
+      "updated_at": "2026-12-06T00:35:38.617562+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1260,7 +1423,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-05T19:57:15+00:00",
-      "updated_at": "2026-12-05T21:36:23.980480+00:00",
+      "updated_at": "2026-12-06T00:35:38.617580+00:00",
       "sources": [
         {
           "source": "Las Vegas Review-Journal",
@@ -1298,7 +1461,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-05T19:30:00+00:00",
-      "updated_at": "2026-12-05T21:36:23.980487+00:00",
+      "updated_at": "2026-12-06T00:35:38.617598+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1336,7 +1499,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-05T18:30:00+00:00",
-      "updated_at": "2026-12-05T21:36:23.980494+00:00",
+      "updated_at": "2026-12-06T00:35:38.617615+00:00",
       "sources": [
         {
           "source": "The Buffalo News",
@@ -1374,7 +1537,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-05T17:30:00+00:00",
-      "updated_at": "2026-12-05T21:36:23.980502+00:00",
+      "updated_at": "2026-12-06T00:35:38.617632+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1412,7 +1575,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-05T16:30:00+00:00",
-      "updated_at": "2026-12-05T21:36:23.980511+00:00",
+      "updated_at": "2026-12-06T00:35:38.617648+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1450,7 +1613,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-05T14:30:00+00:00",
-      "updated_at": "2026-12-05T21:36:23.980519+00:00",
+      "updated_at": "2026-12-06T00:35:38.617664+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1463,82 +1626,6 @@
           "title": "Oversized holiday item availability might be scarce",
           "url": "https://buffalonews.com/news/nation-world/business/article_f1d53d9f-c674-587f-a4c0-8a0c1026a9b3.html",
           "published_at": "2026-12-05T14:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "817689e9921df5b8",
-      "signature": "817689e9921df5b8",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "US paid $235 million to Energy Department staff to stay home",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-05T13:30:00+00:00",
-      "updated_at": "2026-12-05T21:36:23.980527+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "US paid $235 million to Energy Department staff to stay home",
-          "url": "https://www.stltoday.com/news/nation-world/government-politics/article_7f00977b-f696-5371-bb35-397068d907bd.html",
-          "published_at": "2026-12-05T13:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "US paid $235 million to Energy Department staff to stay home",
-          "url": "https://buffalonews.com/news/nation-world/government-politics/article_51dc6a8c-ebf6-5d0f-aa55-f42255a64980.html",
-          "published_at": "2026-12-05T13:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "a530e8d48c8ac975",
-      "signature": "a530e8d48c8ac975",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "As ‘child predator hunters’ go viral, states grapple with the risks of civilian stings",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-05T12:30:00+00:00",
-      "updated_at": "2026-12-05T21:36:23.980534+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "As ‘child predator hunters’ go viral, states grapple with the risks of civilian stings",
-          "url": "https://www.stltoday.com/news/nation-world/crime-courts/article_048ce8ca-22bc-56fb-8fef-0e27586bf8dd.html",
-          "published_at": "2026-12-05T12:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "As ‘child predator hunters’ go viral, states grapple with the risks of civilian stings",
-          "url": "https://buffalonews.com/news/nation-world/crime-courts/article_a9788e22-1b9e-5593-9f74-d4513f7dd3fc.html",
-          "published_at": "2026-12-05T12:30:00+00:00"
         }
       ]
     },
@@ -1565,7 +1652,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-05T06:05:38+00:00",
-      "updated_at": "2026-12-05T21:36:23.980542+00:00",
+      "updated_at": "2026-12-06T00:35:38.617682+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1604,7 +1691,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T16:52:39+00:00",
-      "updated_at": "2026-12-05T21:36:23.980550+00:00",
+      "updated_at": "2026-12-06T00:35:38.617698+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1642,7 +1729,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T05:24:32+00:00",
-      "updated_at": "2026-12-05T21:36:23.980558+00:00",
+      "updated_at": "2026-12-06T00:35:38.617715+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1680,7 +1767,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-03T21:09:36+00:00",
-      "updated_at": "2026-12-05T21:36:23.980566+00:00",
+      "updated_at": "2026-12-06T00:35:38.617732+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1719,7 +1806,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-03T20:45:35+00:00",
-      "updated_at": "2026-12-05T21:36:23.980574+00:00",
+      "updated_at": "2026-12-06T00:35:38.617748+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1758,7 +1845,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-03T19:04:01+00:00",
-      "updated_at": "2026-12-05T21:36:23.980582+00:00",
+      "updated_at": "2026-12-06T00:35:38.617765+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
