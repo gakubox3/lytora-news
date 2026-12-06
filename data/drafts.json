@@ -1,13 +1,115 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-06T12:42:11.404252+00:00",
+  "generated_at": "2026-12-06T15:34:04.669434+00:00",
   "api_usage": {
     "date": "2026-12-06",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 33,
+  "count": 36,
   "drafts": [
+    {
+      "id": "08a95c71163cf0dd",
+      "signature": "08a95c71163cf0dd",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Former envoy to Yemen says US should be more involved",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Yemen"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-06T14:03:59+00:00",
+      "updated_at": "2026-12-06T15:34:04.669150+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Former envoy to Yemen says US should be more involved",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/former-envoy-to-yemen-says-us-should-be-more-involved?traffic_source=rss",
+          "published_at": "2026-12-06T14:03:59+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3440f3ab7acd68a1",
+      "signature": "3440f3ab7acd68a1",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Lebanon on edge as Hezbollah continues ‘existential’ protests",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Lebanon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-06T13:08:52+00:00",
+      "updated_at": "2026-12-06T15:34:04.669165+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Lebanon on edge as Hezbollah continues ‘existential’ protests",
+          "url": "https://www.aljazeera.com/features/2026/12/6/existential-protests-continue-in-beirut-over-hezbollah-explosives-case?traffic_source=rss",
+          "published_at": "2026-12-06T13:08:52+00:00"
+        }
+      ]
+    },
+    {
+      "id": "46aff573cc6e7070",
+      "signature": "46aff573cc6e7070",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "A bike, a broken leg and an unbelievable accomplishment: Utah woman sets record on Mount Kilimanjaro",
+      "source_count": 1,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [
+        "Jordan"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-06T13:00:00+00:00",
+      "updated_at": "2026-12-06T15:34:04.669175+00:00",
+      "sources": [
+        {
+          "source": "The Salt Lake Tribune",
+          "title": "A bike, a broken leg and an unbelievable accomplishment: Utah woman sets record on Mount Kilimanjaro",
+          "url": "https://www.sltrib.com/news/environment/2026/12/06/utah-cyclist-was-2-miles/",
+          "published_at": "2026-12-06T13:00:00+00:00"
+        }
+      ]
+    },
     {
       "id": "7f36a5a90d0f9e1d",
       "signature": "7f36a5a90d0f9e1d",
@@ -32,7 +134,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T12:19:57+00:00",
-      "updated_at": "2026-12-06T12:42:11.403852+00:00",
+      "updated_at": "2026-12-06T15:34:04.669183+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -66,7 +168,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T10:25:33+00:00",
-      "updated_at": "2026-12-06T12:42:11.403883+00:00",
+      "updated_at": "2026-12-06T15:34:04.669190+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -100,7 +202,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T07:15:07+00:00",
-      "updated_at": "2026-12-06T12:42:11.403894+00:00",
+      "updated_at": "2026-12-06T15:34:04.669197+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -140,7 +242,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T05:45:29+00:00",
-      "updated_at": "2026-12-06T12:42:11.403903+00:00",
+      "updated_at": "2026-12-06T15:34:04.669203+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -181,7 +283,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T22:16:18+00:00",
-      "updated_at": "2026-12-06T12:42:11.403936+00:00",
+      "updated_at": "2026-12-06T15:34:04.669225+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -245,7 +347,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T14:15:48+00:00",
-      "updated_at": "2026-12-06T12:42:11.403949+00:00",
+      "updated_at": "2026-12-06T15:34:04.669233+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -285,7 +387,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T12:31:31+00:00",
-      "updated_at": "2026-12-06T12:42:11.403959+00:00",
+      "updated_at": "2026-12-06T15:34:04.669239+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -327,7 +429,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T10:42:21+00:00",
-      "updated_at": "2026-12-06T12:42:11.403970+00:00",
+      "updated_at": "2026-12-06T15:34:04.669245+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -368,7 +470,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T08:57:59+00:00",
-      "updated_at": "2026-12-06T12:42:11.403979+00:00",
+      "updated_at": "2026-12-06T15:34:04.669251+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -407,7 +509,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T21:33:05+00:00",
-      "updated_at": "2026-12-06T12:42:11.403988+00:00",
+      "updated_at": "2026-12-06T15:34:04.669256+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -447,7 +549,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T21:04:24+00:00",
-      "updated_at": "2026-12-06T12:42:11.403999+00:00",
+      "updated_at": "2026-12-06T15:34:04.669262+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -489,7 +591,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T14:55:25+00:00",
-      "updated_at": "2026-12-06T12:42:11.404009+00:00",
+      "updated_at": "2026-12-06T15:34:04.669268+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -530,7 +632,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T07:36:12+00:00",
-      "updated_at": "2026-12-06T12:42:11.404017+00:00",
+      "updated_at": "2026-12-06T15:34:04.669273+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -571,7 +673,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T19:10:57+00:00",
-      "updated_at": "2026-12-06T12:42:11.404025+00:00",
+      "updated_at": "2026-12-06T15:34:04.669279+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -610,7 +712,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T18:16:17+00:00",
-      "updated_at": "2026-12-06T12:42:11.404032+00:00",
+      "updated_at": "2026-12-06T15:34:04.669286+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -650,7 +752,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:46:35+00:00",
-      "updated_at": "2026-12-06T12:42:11.404040+00:00",
+      "updated_at": "2026-12-06T15:34:04.669291+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -690,7 +792,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:26:47+00:00",
-      "updated_at": "2026-12-06T12:42:11.404048+00:00",
+      "updated_at": "2026-12-06T15:34:04.669297+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -732,7 +834,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T13:56:25+00:00",
-      "updated_at": "2026-12-06T12:42:11.404055+00:00",
+      "updated_at": "2026-12-06T15:34:04.669302+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -766,7 +868,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T09:28:18+00:00",
-      "updated_at": "2026-12-06T12:42:11.404063+00:00",
+      "updated_at": "2026-12-06T15:34:04.669308+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -808,53 +910,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:31:39+00:00",
-      "updated_at": "2026-12-06T12:42:11.404086+00:00",
+      "updated_at": "2026-12-06T15:34:04.669315+00:00",
       "sources": [
         {
           "source": "BBC Africa",
           "title": "Malawi motorists spend days in queues as shortages drive up prices",
           "url": "https://www.bbc.co.uk/news/articles/cqdr1nnjmde7o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-03T00:31:39+00:00"
-        }
-      ]
-    },
-    {
-      "id": "3cc7739bd7d1e5c4",
-      "signature": "3cc7739bd7d1e5c4",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "モーリタニア沖での船の事故で数百人が行方不明の恐れがあり混乱が広がる",
-      "summary_ja": "報道によると、約300人を乗せた船がセネガルの小さな漁村バルニーを出発したという。モーリタニア沖で発生したこの船の事故により、数百人が死亡した恐れがあり混乱が生じている。現時点ではこの報道に基づく情報のみが伝えられている。",
-      "check": {
-        "agreed": [
-          "約300人を乗せた船がセネガルの漁村バルニーを出発したこと",
-          "モーリタニア沖で船に関する事故が発生し、数百人が死亡した恐れがあること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "事故の正確な詳細や原因",
-          "行方不明者や生存者の正確な人数"
-        ]
-      },
-      "title": "Confusion as hundreds feared dead in boat incident off Mauritania",
-      "source_count": 1,
-      "regions": [
-        "アフリカ"
-      ],
-      "countries": [
-        "Senegal"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-02T20:42:41+00:00",
-      "updated_at": "2026-12-06T12:42:11.404100+00:00",
-      "sources": [
-        {
-          "source": "BBC Africa",
-          "title": "Confusion as hundreds feared dead in boat incident off Mauritania",
-          "url": "https://www.bbc.co.uk/news/videos/cqy80jm9497go?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-02T20:42:41+00:00"
         }
       ]
     },
@@ -882,7 +944,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T17:17:36+00:00",
-      "updated_at": "2026-12-06T12:42:11.404108+00:00",
+      "updated_at": "2026-12-06T15:34:04.669321+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -922,7 +984,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:47:29+00:00",
-      "updated_at": "2026-12-06T12:42:11.404116+00:00",
+      "updated_at": "2026-12-06T15:34:04.669326+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -963,7 +1025,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T19:37:09+00:00",
-      "updated_at": "2026-12-06T12:42:11.404125+00:00",
+      "updated_at": "2026-12-06T15:34:04.669332+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -974,25 +1036,18 @@
       ]
     },
     {
-      "id": "e0796af7a7c427c2",
-      "signature": "e0796af7a7c427c2",
+      "id": "ece1970bb6c1ff0b",
+      "signature": "ece1970bb6c1ff0b",
       "labels": [
         "複数社一致"
       ],
-      "check_status": "gemini",
-      "headline_ja": "ベネズエラの野党指導者エドムンド・ゴンサレス氏が亡命先から帰国",
-      "summary_ja": "ベネズエラの野党指導者であり、2024年の大統領選でニコラス・マドゥロ氏の対立候補として広く正当な勝者とみなされていたエドムンド・ゴンサレス氏が、スペインでの2年以上の亡命生活を経てベネズエラへ帰国した。各メディアの報道によれば、ゴンサレス氏は2024年の選挙後にマドゥロ政権による弾圧や逮捕を逃れるため出国していた。帰国時には現地で歓迎の様子が見られたことが伝えられている。",
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
       "check": {
-        "agreed": [
-          "エドムンド・ゴンサレス氏がベネズエラに帰国したこと",
-          "ゴンサレス氏が約2年間にわたり亡命生活を送っていたこと",
-          "同氏が2024年のベネズエラ大統領選でニコラス・マドゥロ氏と争い、広く正当な勝者と信じられていること"
-        ],
+        "agreed": [],
         "discrepancies": [],
-        "unconfirmed": [
-          "帰国に至った詳細な経緯や政権側の対応に関する合意",
-          "国内における今後の政治的影響の詳細"
-        ]
+        "unconfirmed": []
       },
       "title": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
       "source_count": 3,
@@ -1003,7 +1058,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T14:14:50+00:00",
-      "updated_at": "2026-12-06T12:42:11.404145+00:00",
+      "updated_at": "2026-12-06T15:34:04.669344+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1022,12 +1077,6 @@
           "title": "Rapturous scenes as Venezuela opposition leader returns from exile",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/rapturous-scenes-as-venezuela-opposition-leader-returns-from-exile?traffic_source=rss",
           "published_at": "2026-12-04T03:07:38+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Venezuelan opposition figure Edmundo Gonzalez returns from exile",
-          "url": "https://www.aljazeera.com/news/2026/12/3/venezuelan-opposition-figure-edmundo-gonzalez-returns-from-exile?traffic_source=rss",
-          "published_at": "2026-12-03T22:45:20+00:00"
         }
       ]
     },
@@ -1054,7 +1103,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T08:20:17+00:00",
-      "updated_at": "2026-12-06T12:42:11.404162+00:00",
+      "updated_at": "2026-12-06T15:34:04.669354+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1073,6 +1122,82 @@
           "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
           "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-04T04:38:48+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d8a8e93da6997579",
+      "signature": "d8a8e93da6997579",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Phone ban has students more engaged",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-06T15:30:00+00:00",
+      "updated_at": "2026-12-06T15:34:04.669363+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Phone ban has students more engaged",
+          "url": "https://www.stltoday.com/article_4baa78d4-3ee2-5ddb-83b3-9dba18efe0ef.html",
+          "published_at": "2026-12-06T15:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Phone ban has students more engaged",
+          "url": "https://buffalonews.com/article_93ca7710-cbf2-5d87-b34b-68be7d2f40f6.html",
+          "published_at": "2026-12-06T15:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "daa66cdc99f28d7e",
+      "signature": "daa66cdc99f28d7e",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Week in review: Test your knowledge of notable news",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-06T14:30:00+00:00",
+      "updated_at": "2026-12-06T15:34:04.669370+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Week in review: Test your knowledge of notable news",
+          "url": "https://www.stltoday.com/news/nation-world/article_c708713e-421d-5aa3-a946-ec257ec24bab.html",
+          "published_at": "2026-12-06T14:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Week in review: Test your knowledge of notable news",
+          "url": "https://buffalonews.com/news/nation-world/article_bd4b3cb0-aec8-51d0-b650-0ffa0cbb6292.html",
+          "published_at": "2026-12-06T14:30:00+00:00"
         }
       ]
     },
@@ -1098,7 +1223,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-06T12:30:00+00:00",
-      "updated_at": "2026-12-06T12:42:11.404174+00:00",
+      "updated_at": "2026-12-06T15:34:04.669378+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1136,7 +1261,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-06T11:15:12+00:00",
-      "updated_at": "2026-12-06T12:42:11.404185+00:00",
+      "updated_at": "2026-12-06T15:34:04.669386+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1174,7 +1299,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-06T10:05:49+00:00",
-      "updated_at": "2026-12-06T12:42:11.404199+00:00",
+      "updated_at": "2026-12-06T15:34:04.669398+00:00",
       "sources": [
         {
           "source": "Honolulu Star-Advertiser",
@@ -1219,7 +1344,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-06T09:00:00+00:00",
-      "updated_at": "2026-12-06T12:42:11.404213+00:00",
+      "updated_at": "2026-12-06T15:34:04.669408+00:00",
       "sources": [
         {
           "source": "The Post and Courier",
@@ -1264,7 +1389,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-05T06:05:38+00:00",
-      "updated_at": "2026-12-06T12:42:11.404227+00:00",
+      "updated_at": "2026-12-06T15:34:04.669416+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1277,45 +1402,6 @@
           "title": "Fire breaks out in Chinese traffic tunnel, kills 26",
           "url": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26?traffic_source=rss",
           "published_at": "2026-12-05T04:42:38+00:00"
-        }
-      ]
-    },
-    {
-      "id": "f3bd1c75d860ee3e",
-      "signature": "f3bd1c75d860ee3e",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
-      "source_count": 2,
-      "regions": [
-        "アフリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-04T16:52:39+00:00",
-      "updated_at": "2026-12-06T12:42:11.404239+00:00",
-      "sources": [
-        {
-          "source": "BBC Africa",
-          "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
-          "url": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-04T16:52:39+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "UNESCO approval of Algeria’s zellige mosaic art reignites Morocco row",
-          "url": "https://www.aljazeera.com/news/2026/12/3/unesco-approval-of-algerias-zellige-mosaic-art-reignites-morocco-row?traffic_source=rss",
-          "published_at": "2026-12-03T23:06:42+00:00"
         }
       ]
     },
@@ -1341,7 +1427,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T05:24:32+00:00",
-      "updated_at": "2026-12-06T12:42:11.404250+00:00",
+      "updated_at": "2026-12-06T15:34:04.669424+00:00",
       "sources": [
         {
           "source": "The Guardian World",
