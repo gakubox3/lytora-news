@@ -1,13 +1,121 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-06T18:32:20.910139+00:00",
+  "generated_at": "2026-12-06T21:36:29.062804+00:00",
   "api_usage": {
     "date": "2026-12-06",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 38,
+  "count": 39,
   "drafts": [
+    {
+      "id": "ca5773aaa0655e84",
+      "signature": "ca5773aaa0655e84",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "CFP bracket winners and losers: Wake Forest gets bye, Indiana told to hit the road",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [
+        "Georgia"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-06T19:45:00+00:00",
+      "updated_at": "2026-12-06T21:36:29.062388+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "CFP bracket winners and losers: Wake Forest gets bye, Indiana told to hit the road",
+          "url": "https://www.stltoday.com/sports/college/football/article_570b7255-9baf-5c4f-874c-fc8aca46d2da.html",
+          "published_at": "2026-12-06T19:45:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "CFP bracket winners and losers: Wake Forest gets bye, Indiana told to hit the road",
+          "url": "https://buffalonews.com/sports/college/football/article_5d7cd952-e6f4-512a-84b3-edf81f9170b4.html",
+          "published_at": "2026-12-06T19:45:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "5ac924e78fa98c5e",
+      "signature": "5ac924e78fa98c5e",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Five children killed as landslide buries family home in Ecuador",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Ecuador"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-06T21:17:08+00:00",
+      "updated_at": "2026-12-06T21:36:29.062415+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Five children killed as landslide buries family home in Ecuador",
+          "url": "https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador?traffic_source=rss",
+          "published_at": "2026-12-06T21:17:08+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9b4a9d0115c46555",
+      "signature": "9b4a9d0115c46555",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Who are the 12 teams in College Football Playoffs? Team-by-team capsules",
+      "source_count": 1,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [
+        "Georgia"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-06T20:18:42+00:00",
+      "updated_at": "2026-12-06T21:36:29.062428+00:00",
+      "sources": [
+        {
+          "source": "Las Vegas Review-Journal",
+          "title": "Who are the 12 teams in College Football Playoffs? Team-by-team capsules",
+          "url": "https://www.reviewjournal.com/sports/football/who-are-the-12-teams-in-college-football-playoffs-team-by-team-capsules-3923513/",
+          "published_at": "2026-12-06T20:18:42+00:00"
+        }
+      ]
+    },
     {
       "id": "dd6678d9dea1226f",
       "signature": "dd6678d9dea1226f",
@@ -32,7 +140,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T18:00:48+00:00",
-      "updated_at": "2026-12-06T18:32:20.909688+00:00",
+      "updated_at": "2026-12-06T21:36:29.062439+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -66,7 +174,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T17:42:02+00:00",
-      "updated_at": "2026-12-06T18:32:20.909719+00:00",
+      "updated_at": "2026-12-06T21:36:29.062449+00:00",
       "sources": [
         {
           "source": "Las Vegas Review-Journal",
@@ -100,7 +208,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T14:03:59+00:00",
-      "updated_at": "2026-12-06T18:32:20.909734+00:00",
+      "updated_at": "2026-12-06T21:36:29.062459+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -134,7 +242,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T13:08:52+00:00",
-      "updated_at": "2026-12-06T18:32:20.909745+00:00",
+      "updated_at": "2026-12-06T21:36:29.062469+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -168,7 +276,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T13:00:00+00:00",
-      "updated_at": "2026-12-06T18:32:20.909755+00:00",
+      "updated_at": "2026-12-06T21:36:29.062481+00:00",
       "sources": [
         {
           "source": "The Salt Lake Tribune",
@@ -202,7 +310,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T12:19:57+00:00",
-      "updated_at": "2026-12-06T18:32:20.909764+00:00",
+      "updated_at": "2026-12-06T21:36:29.062490+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -236,7 +344,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T10:25:33+00:00",
-      "updated_at": "2026-12-06T18:32:20.909774+00:00",
+      "updated_at": "2026-12-06T21:36:29.062499+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -270,7 +378,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T07:15:07+00:00",
-      "updated_at": "2026-12-06T18:32:20.909787+00:00",
+      "updated_at": "2026-12-06T21:36:29.062507+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -310,7 +418,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T05:45:29+00:00",
-      "updated_at": "2026-12-06T18:32:20.909796+00:00",
+      "updated_at": "2026-12-06T21:36:29.062515+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -351,7 +459,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T22:16:18+00:00",
-      "updated_at": "2026-12-06T18:32:20.909820+00:00",
+      "updated_at": "2026-12-06T21:36:29.062538+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -415,7 +523,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T14:15:48+00:00",
-      "updated_at": "2026-12-06T18:32:20.909832+00:00",
+      "updated_at": "2026-12-06T21:36:29.062549+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -455,7 +563,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T12:31:31+00:00",
-      "updated_at": "2026-12-06T18:32:20.909842+00:00",
+      "updated_at": "2026-12-06T21:36:29.062557+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -497,7 +605,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T10:42:21+00:00",
-      "updated_at": "2026-12-06T18:32:20.909850+00:00",
+      "updated_at": "2026-12-06T21:36:29.062566+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -538,7 +646,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T08:57:59+00:00",
-      "updated_at": "2026-12-06T18:32:20.909859+00:00",
+      "updated_at": "2026-12-06T21:36:29.062574+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -577,7 +685,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T21:33:05+00:00",
-      "updated_at": "2026-12-06T18:32:20.909868+00:00",
+      "updated_at": "2026-12-06T21:36:29.062582+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -617,7 +725,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T21:04:24+00:00",
-      "updated_at": "2026-12-06T18:32:20.909877+00:00",
+      "updated_at": "2026-12-06T21:36:29.062590+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -659,7 +767,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T14:55:25+00:00",
-      "updated_at": "2026-12-06T18:32:20.909887+00:00",
+      "updated_at": "2026-12-06T21:36:29.062599+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -700,7 +808,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T07:36:12+00:00",
-      "updated_at": "2026-12-06T18:32:20.909895+00:00",
+      "updated_at": "2026-12-06T21:36:29.062607+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -741,52 +849,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T19:10:57+00:00",
-      "updated_at": "2026-12-06T18:32:20.909904+00:00",
+      "updated_at": "2026-12-06T21:36:29.062615+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
           "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
           "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-03T19:10:57+00:00"
-        }
-      ]
-    },
-    {
-      "id": "54d294f35ce87d17",
-      "signature": "54d294f35ce87d17",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "レバノンは不安定化に向かっているのか",
-      "summary_ja": "アルジャジーラ・イングリッシュの報道によると、レバノンにおいてヒズボラの支持者らが密輸事件の司法評議会への送致に抗議してデモを行ったと伝えられている。この記事では、レバノンが不安定な状態に陥りつつあるかどうかが議論されている。他メディアとの比較データがないため、一致点や食い違い、未確認の点については現時点での判断ができない。",
-      "check": {
-        "agreed": [
-          "ヒズボラの支持者が密輸事件の司法評議会への送致に対して抗議活動を行ったこと"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "他メディアによる同件の報道内容との詳細な比較",
-          "抗議活動の規模やその後の影響"
-        ]
-      },
-      "title": "Is Lebanon descending into instability?",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Lebanon"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-03T18:16:17+00:00",
-      "updated_at": "2026-12-06T18:32:20.909913+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Is Lebanon descending into instability?",
-          "url": "https://www.aljazeera.com/video/inside-story/2026/12/3/is-lebanon-descending-into-instability?traffic_source=rss",
-          "published_at": "2026-12-03T18:16:17+00:00"
         }
       ]
     },
@@ -820,7 +889,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:46:35+00:00",
-      "updated_at": "2026-12-06T18:32:20.909922+00:00",
+      "updated_at": "2026-12-06T21:36:29.062623+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -860,7 +929,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:26:47+00:00",
-      "updated_at": "2026-12-06T18:32:20.909931+00:00",
+      "updated_at": "2026-12-06T21:36:29.062636+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -902,7 +971,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T13:56:25+00:00",
-      "updated_at": "2026-12-06T18:32:20.909939+00:00",
+      "updated_at": "2026-12-06T21:36:29.062645+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -936,7 +1005,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T09:28:18+00:00",
-      "updated_at": "2026-12-06T18:32:20.909948+00:00",
+      "updated_at": "2026-12-06T21:36:29.062653+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -978,7 +1047,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:31:39+00:00",
-      "updated_at": "2026-12-06T18:32:20.909960+00:00",
+      "updated_at": "2026-12-06T21:36:29.062661+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1012,7 +1081,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T17:17:36+00:00",
-      "updated_at": "2026-12-06T18:32:20.909968+00:00",
+      "updated_at": "2026-12-06T21:36:29.062670+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1052,7 +1121,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:47:29+00:00",
-      "updated_at": "2026-12-06T18:32:20.909976+00:00",
+      "updated_at": "2026-12-06T21:36:29.062677+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1093,7 +1162,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T19:37:09+00:00",
-      "updated_at": "2026-12-06T18:32:20.909984+00:00",
+      "updated_at": "2026-12-06T21:36:29.062689+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1104,8 +1173,8 @@
       ]
     },
     {
-      "id": "4248857e99ff6f1d",
-      "signature": "4248857e99ff6f1d",
+      "id": "b0e6c6aeda991f37",
+      "signature": "b0e6c6aeda991f37",
       "labels": [
         "複数社一致"
       ],
@@ -1117,17 +1186,29 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "US Senator Chuck Schumer announces his retirement after 2028 election",
-      "source_count": 3,
+      "title": "U.S. Senate Democratic leader Chuck Schumer to retire in 2028",
+      "source_count": 5,
       "regions": [
         "アメリカ",
         "世界"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-06T16:49:47+00:00",
-      "updated_at": "2026-12-06T18:32:20.910002+00:00",
+      "latest_at": "2026-12-06T21:10:00+00:00",
+      "updated_at": "2026-12-06T21:36:29.062711+00:00",
       "sources": [
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "U.S. Senate Democratic leader Chuck Schumer to retire in 2028",
+          "url": "https://www.staradvertiser.com/2026/12/06/breaking-news/u-s-senate-democratic-leader-chuck-schumer-to-retire-in-2028/",
+          "published_at": "2026-12-06T21:10:00+00:00"
+        },
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Schumer will retire in 2028, ending a nearly half-century run",
+          "url": "https://www.inquirer.com/wires/nyt/chuck-schumer-senate-leader-retire-2028-new-york-trump-20261206.html",
+          "published_at": "2026-12-06T20:04:37+00:00"
+        },
         {
           "source": "Al Jazeera English",
           "title": "US Senator Chuck Schumer announces his retirement after 2028 election",
@@ -1149,8 +1230,8 @@
       ]
     },
     {
-      "id": "ece1970bb6c1ff0b",
-      "signature": "ece1970bb6c1ff0b",
+      "id": "b6fc61417e8da480",
+      "signature": "b6fc61417e8da480",
       "labels": [
         "複数社一致"
       ],
@@ -1162,117 +1243,103 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
-      "source_count": 3,
-      "regions": [
-        "世界",
-        "中南米"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-04T14:14:50+00:00",
-      "updated_at": "2026-12-06T18:32:20.910019+00:00",
-      "sources": [
-        {
-          "source": "The Guardian World",
-          "title": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
-          "url": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela",
-          "published_at": "2026-12-04T14:14:50+00:00"
-        },
-        {
-          "source": "BBC Latin America",
-          "title": "Exiled opposition leader Edmundo González returns to Venezuela",
-          "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-04T04:22:31+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Rapturous scenes as Venezuela opposition leader returns from exile",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/rapturous-scenes-as-venezuela-opposition-leader-returns-from-exile?traffic_source=rss",
-          "published_at": "2026-12-04T03:07:38+00:00"
-        }
-      ]
-    },
-    {
-      "id": "aa38728c96ce16ff",
-      "signature": "aa38728c96ce16ff",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Hong Kong court convicts ex-husband, in-laws of Abby Choi’s gruesome murder",
-      "source_count": 3,
-      "regions": [
-        "アジア",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-04T08:20:17+00:00",
-      "updated_at": "2026-12-06T18:32:20.910033+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Hong Kong court convicts ex-husband, in-laws of Abby Choi’s gruesome murder",
-          "url": "https://www.aljazeera.com/news/2026/12/4/hong-kong-court-convicts-ex-husband-in-laws-of-abby-chois-gruesome-murder?traffic_source=rss",
-          "published_at": "2026-12-04T08:20:17+00:00"
-        },
-        {
-          "source": "The Guardian World",
-          "title": "Hong Kong court finds ex-husband and in-laws guilty of influencer Abby Choi’s murder",
-          "url": "https://www.theguardian.com/world/2026/dec/04/hong-kong-court-finds-ex-husband-and-in-laws-guilty-of-influencer-abby-chois",
-          "published_at": "2026-12-04T05:24:48+00:00"
-        },
-        {
-          "source": "BBC Asia",
-          "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
-          "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-04T04:38:48+00:00"
-        }
-      ]
-    },
-    {
-      "id": "57a7fdf9dcc8b61b",
-      "signature": "57a7fdf9dcc8b61b",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Mainers learn to cope with seasonal affective disorder in tough times",
+      "title": "Vatican panel faults Catholic Church for 'gaslighting' abuse victims",
       "source_count": 2,
       "regions": [
         "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-06T18:13:02+00:00",
-      "updated_at": "2026-12-06T18:32:20.910047+00:00",
+      "latest_at": "2026-12-06T20:30:00+00:00",
+      "updated_at": "2026-12-06T21:36:29.062724+00:00",
       "sources": [
         {
-          "source": "Bangor Daily News",
-          "title": "Mainers learn to cope with seasonal affective disorder in tough times",
-          "url": "https://www.bangordailynews.com/2026/12/06/state/state-health/maine-seasonal-affective-disorder/",
-          "published_at": "2026-12-06T18:13:02+00:00"
+          "source": "St. Louis Post-Dispatch",
+          "title": "Vatican panel faults Catholic Church for 'gaslighting' abuse victims",
+          "url": "https://www.stltoday.com/life-entertainment/nation-world/faith-values/article_81bc6fea-8fa7-5f34-bfb2-c9a8f4a8e7cf.html",
+          "published_at": "2026-12-06T20:30:00+00:00"
         },
         {
-          "source": "Portland Press Herald",
-          "title": "Mainers learn to cope with seasonal affective disorder in tough times",
-          "url": "https://www.pressherald.com/2026/12/06/how-to-cope-with-seasonal-affective-disorder-in-maine/",
-          "published_at": "2026-12-06T09:00:00+00:00"
+          "source": "The Buffalo News",
+          "title": "Vatican panel faults Catholic Church for 'gaslighting' abuse victims",
+          "url": "https://buffalonews.com/life-entertainment/nation-world/faith-values/article_5a769e4e-eda8-5f97-9f0b-79e85b910283.html",
+          "published_at": "2026-12-06T20:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "792efbbe779de427",
+      "signature": "792efbbe779de427",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "The search for Vietnam's stolen pets at wet markets and slaughterhouses",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-06T19:30:00+00:00",
+      "updated_at": "2026-12-06T21:36:29.062736+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "The search for Vietnam's stolen pets at wet markets and slaughterhouses",
+          "url": "https://www.stltoday.com/news/nation-world/article_cde0c740-b405-5977-871a-3e07eaba023d.html",
+          "published_at": "2026-12-06T19:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "The search for Vietnam's stolen pets at wet markets and slaughterhouses",
+          "url": "https://buffalonews.com/news/nation-world/article_5d02df83-89f0-5158-b3dc-82ef84c9135c.html",
+          "published_at": "2026-12-06T19:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "497848c51f74e22f",
+      "signature": "497848c51f74e22f",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Killing more sea lions and seals won’t help salmon, new study says",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-06T18:30:00+00:00",
+      "updated_at": "2026-12-06T21:36:29.062748+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Killing more sea lions and seals won’t help salmon, new study says",
+          "url": "https://www.stltoday.com/news/nation-world/science/article_4a2a0591-33c1-5ffd-b4a6-5289914b16f1.html",
+          "published_at": "2026-12-06T18:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Killing more sea lions and seals won’t help salmon, new study says",
+          "url": "https://buffalonews.com/news/nation-world/science/article_dcad2d76-a2d1-5401-93b6-ed5de88174d4.html",
+          "published_at": "2026-12-06T18:30:00+00:00"
         }
       ]
     },
@@ -1298,7 +1365,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-06T15:30:00+00:00",
-      "updated_at": "2026-12-06T18:32:20.910059+00:00",
+      "updated_at": "2026-12-06T21:36:29.062758+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1336,7 +1403,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-06T14:30:00+00:00",
-      "updated_at": "2026-12-06T18:32:20.910071+00:00",
+      "updated_at": "2026-12-06T21:36:29.062769+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1374,7 +1441,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-06T12:30:00+00:00",
-      "updated_at": "2026-12-06T18:32:20.910083+00:00",
+      "updated_at": "2026-12-06T21:36:29.062779+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1387,51 +1454,6 @@
           "title": "As measles surges, doctors in 'new territory' with newborn infections",
           "url": "https://buffalonews.com/news/nation-world/article_2696173a-113b-5a88-abfc-8ca5ac5db2a7.html",
           "published_at": "2026-12-06T12:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "90c410be64daac8e",
-      "signature": "90c410be64daac8e",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Army executes Fort Hood shooter by firing squad, last used in WWII",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-06T09:00:00+00:00",
-      "updated_at": "2026-12-06T18:32:20.910098+00:00",
-      "sources": [
-        {
-          "source": "The Post and Courier",
-          "title": "Army executes Fort Hood shooter by firing squad, last used in WWII",
-          "url": "https://www.postandcourier.com/nation-world/news/army-executes-fort-hood-shooter-by-firing-squad-last-used-in-wwii/article_028dbaa2-ebf5-4a7a-bf6d-9bc44a0f373e.html",
-          "published_at": "2026-12-06T09:00:00+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "US Army executes Nidal Hasan by firing squad at Fort Hood",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/us-army-executes-nidal-hasan-by-firing-squad-at-fort-hood?traffic_source=rss",
-          "published_at": "2026-12-05T20:34:40+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "US Army executes Fort Hood gunman Nidal Hasan by firing squad",
-          "url": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad?traffic_source=rss",
-          "published_at": "2026-12-05T19:24:53+00:00"
         }
       ]
     },
@@ -1458,7 +1480,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-05T06:05:38+00:00",
-      "updated_at": "2026-12-06T18:32:20.910110+00:00",
+      "updated_at": "2026-12-06T21:36:29.062790+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1475,8 +1497,8 @@
       ]
     },
     {
-      "id": "66bd0feeb3999794",
-      "signature": "66bd0feeb3999794",
+      "id": "d75485a6a8498d7e",
+      "signature": "d75485a6a8498d7e",
       "labels": [
         "複数社一致"
       ],
@@ -1488,27 +1510,27 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure projects",
+      "title": "Hong Kong court convicts ex-husband, in-laws of Abby Choi’s gruesome murder",
       "source_count": 2,
       "regions": [
         "世界"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-04T05:24:32+00:00",
-      "updated_at": "2026-12-06T18:32:20.910136+00:00",
+      "latest_at": "2026-12-04T08:20:17+00:00",
+      "updated_at": "2026-12-06T21:36:29.062802+00:00",
       "sources": [
         {
-          "source": "The Guardian World",
-          "title": "Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure projects",
-          "url": "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics",
-          "published_at": "2026-12-04T05:24:32+00:00"
+          "source": "Al Jazeera English",
+          "title": "Hong Kong court convicts ex-husband, in-laws of Abby Choi’s gruesome murder",
+          "url": "https://www.aljazeera.com/news/2026/12/4/hong-kong-court-convicts-ex-husband-in-laws-of-abby-chois-gruesome-murder?traffic_source=rss",
+          "published_at": "2026-12-04T08:20:17+00:00"
         },
         {
-          "source": "Al Jazeera English",
-          "title": "Canada’s controversial bill to fast-track projects clears House of Commons",
-          "url": "https://www.aljazeera.com/news/2026/12/4/canadas-controversial-bill-to-fast-track-projects-clears-house-of-commons?traffic_source=rss",
-          "published_at": "2026-12-04T02:03:44+00:00"
+          "source": "The Guardian World",
+          "title": "Hong Kong court finds ex-husband and in-laws guilty of influencer Abby Choi’s murder",
+          "url": "https://www.theguardian.com/world/2026/dec/04/hong-kong-court-finds-ex-husband-and-in-laws-guilty-of-influencer-abby-chois",
+          "published_at": "2026-12-04T05:24:48+00:00"
         }
       ]
     }
