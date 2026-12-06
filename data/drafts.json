@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-06T03:48:13.715172+00:00",
+  "generated_at": "2026-12-06T06:49:34.025723+00:00",
   "api_usage": {
     "date": "2026-12-06",
-    "calls": 20,
+    "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 41,
+  "count": 35,
   "drafts": [
     {
       "id": "8f76d88bf21884a9",
@@ -43,7 +43,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T10:20:11+00:00",
-      "updated_at": "2026-12-06T03:48:05.915212+00:00",
+      "updated_at": "2026-12-06T06:49:31.098692+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -60,53 +60,42 @@
       ]
     },
     {
-      "id": "35840522ea92a6f8",
-      "signature": "35840522ea92a6f8",
+      "id": "5fbf7d5c1eb94f0c",
+      "signature": "5fbf7d5c1eb94f0c",
       "labels": [
-        "複数社一致",
-        "食い違いあり"
+        "単独報道"
       ],
       "check_status": "gemini",
-      "headline_ja": "パラグアイの元ファーストレディがマネーロンダリングで起訴される",
-      "summary_ja": "パラグアイの元ファーストレディであるレティシア・オカンポス氏が、マネーロンダリングの罪で起訴されたと報じられている。Al Jazeera Englishによれば、容疑は別荘の家具購入における不審な現金支払いに関連しているとされる。一方、BBC Latin Americaによれば、同氏は金融危機を引き起こしたウエノ銀行の破綻における共同正犯であることを否定しているという。夫であるサンティアゴ・ペニャ前大統領はすでに収監されていると伝えられている。",
+      "headline_ja": "エルニーニョ現象の激化に伴い、エクアドルで大雨が洪水と土石流を引き起こす",
+      "summary_ja": "エクアドルにおいて激しい雨が降り、洪水や土石流が発生したと報じられている。国家緊急事態サービスによると、少なくとも1人が死亡し、他の3人が行方不明になっているという。この事態はエルニーニョ現象の激化に関連して引き起こされたと伝えられている。",
       "check": {
         "agreed": [
-          "パラグアイの元ファーストレディがマネーロンダリングの罪で起訴されたこと",
-          "夫であるサンティアゴ・ペニャ前大統領が収監されていること"
+          "エクアドルで大雨により洪水と土石流が発生した点",
+          "国家緊急事態サービスの情報によると、少なくとも1人が死亡し、3人が行方不明である点",
+          "エルニーニョ現象の激化が背景にある点"
         ],
-        "discrepancies": [
-          "起訴の具体的な理由や背景について、Al Jazeeraは別荘の家具購入のための現金支払いを挙げているのに対し、BBCはウエノ銀行の破綻およびそれに伴う金融危機に関連する共同正犯容疑としている点",
-          "BBCの報道には元ファーストレディの氏名（レティシア・オカンポス）や容疑の否認に関する言及があるが、Al Jazeeraの概要には含まれていない点"
-        ],
+        "discrepancies": [],
         "unconfirmed": [
-          "ウエノ銀行の破綻と別荘の家具購入のための現金支払いの間の具体的な関連性",
-          "裁判の今後の行方や司法当局による正式な発表の詳細"
+          "被害の全容や今後の気象見通しの詳細"
         ]
       },
-      "title": "Paraguay’s former first lady charged with money laundering",
-      "source_count": 2,
+      "title": "Heavy rains trigger floods and landslides in Ecuador as El Nino intensifies",
+      "source_count": 1,
       "regions": [
-        "世界",
-        "中南米"
+        "世界"
       ],
       "countries": [
-        "Paraguay"
+        "Ecuador"
       ],
       "priority": true,
-      "latest_at": "2026-12-03T00:36:27+00:00",
-      "updated_at": "2026-12-06T03:48:05.915247+00:00",
+      "latest_at": "2026-12-06T05:45:29+00:00",
+      "updated_at": "2026-12-06T06:49:31.098732+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
-          "title": "Paraguay’s former first lady charged with money laundering",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/paraguays-former-first-lady-charged-with-money-laundering?traffic_source=rss",
-          "published_at": "2026-12-03T00:36:27+00:00"
-        },
-        {
-          "source": "BBC Latin America",
-          "title": "Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
-          "url": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-02T17:17:36+00:00"
+          "title": "Heavy rains trigger floods and landslides in Ecuador as El Nino intensifies",
+          "url": "https://www.aljazeera.com/news/2026/12/6/heavy-rains-trigger-floods-and-landslides-in-ecuador-as-el-nino-intensifies?traffic_source=rss",
+          "published_at": "2026-12-06T05:45:29+00:00"
         }
       ]
     },
@@ -141,7 +130,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T22:16:18+00:00",
-      "updated_at": "2026-12-06T03:48:05.915273+00:00",
+      "updated_at": "2026-12-06T06:49:32.456466+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -208,7 +197,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T19:42:07+00:00",
-      "updated_at": "2026-12-06T03:48:05.915285+00:00",
+      "updated_at": "2026-12-06T06:49:32.456503+00:00",
       "sources": [
         {
           "source": "Bangor Daily News",
@@ -248,7 +237,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T14:15:48+00:00",
-      "updated_at": "2026-12-06T03:48:05.915294+00:00",
+      "updated_at": "2026-12-06T06:49:32.456521+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -288,7 +277,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T12:31:31+00:00",
-      "updated_at": "2026-12-06T03:48:05.915302+00:00",
+      "updated_at": "2026-12-06T06:49:32.456536+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -330,7 +319,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T10:42:21+00:00",
-      "updated_at": "2026-12-06T03:48:05.915309+00:00",
+      "updated_at": "2026-12-06T06:49:32.456550+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -371,7 +360,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T08:57:59+00:00",
-      "updated_at": "2026-12-06T03:48:05.915319+00:00",
+      "updated_at": "2026-12-06T06:49:32.456567+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -410,7 +399,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T21:33:05+00:00",
-      "updated_at": "2026-12-06T03:48:06.989586+00:00",
+      "updated_at": "2026-12-06T06:49:32.456581+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -450,7 +439,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T21:04:24+00:00",
-      "updated_at": "2026-12-06T03:48:06.989617+00:00",
+      "updated_at": "2026-12-06T06:49:32.456595+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -492,7 +481,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T14:55:25+00:00",
-      "updated_at": "2026-12-06T03:48:06.989648+00:00",
+      "updated_at": "2026-12-06T06:49:32.456609+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -533,7 +522,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T07:36:12+00:00",
-      "updated_at": "2026-12-06T03:48:06.989657+00:00",
+      "updated_at": "2026-12-06T06:49:32.456623+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -574,7 +563,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T19:10:57+00:00",
-      "updated_at": "2026-12-06T03:48:06.989665+00:00",
+      "updated_at": "2026-12-06T06:49:32.456636+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -613,7 +602,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T18:16:17+00:00",
-      "updated_at": "2026-12-06T03:48:06.989673+00:00",
+      "updated_at": "2026-12-06T06:49:32.456649+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -653,7 +642,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:46:35+00:00",
-      "updated_at": "2026-12-06T03:48:06.989680+00:00",
+      "updated_at": "2026-12-06T06:49:32.456662+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -693,7 +682,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:26:47+00:00",
-      "updated_at": "2026-12-06T03:48:06.989688+00:00",
+      "updated_at": "2026-12-06T06:49:32.456675+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -735,7 +724,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T13:56:25+00:00",
-      "updated_at": "2026-12-06T03:48:06.989697+00:00",
+      "updated_at": "2026-12-06T06:49:32.456688+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -777,7 +766,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:31:39+00:00",
-      "updated_at": "2026-12-06T03:48:06.989704+00:00",
+      "updated_at": "2026-12-06T06:49:32.456702+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -817,13 +806,47 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T20:42:41+00:00",
-      "updated_at": "2026-12-06T03:48:06.989712+00:00",
+      "updated_at": "2026-12-06T06:49:32.456715+00:00",
       "sources": [
         {
           "source": "BBC Africa",
           "title": "Confusion as hundreds feared dead in boat incident off Mauritania",
           "url": "https://www.bbc.co.uk/news/videos/cqy80jm9497go?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-02T20:42:41+00:00"
+        }
+      ]
+    },
+    {
+      "id": "097070fb6f151bf7",
+      "signature": "097070fb6f151bf7",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
+      "source_count": 1,
+      "regions": [
+        "中南米"
+      ],
+      "countries": [
+        "Paraguay"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-02T17:17:36+00:00",
+      "updated_at": "2026-12-06T06:49:32.456728+00:00",
+      "sources": [
+        {
+          "source": "BBC Latin America",
+          "title": "Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
+          "url": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-02T17:17:36+00:00"
         }
       ]
     },
@@ -857,7 +880,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:47:29+00:00",
-      "updated_at": "2026-12-06T03:48:06.989721+00:00",
+      "updated_at": "2026-12-06T06:49:34.025416+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -898,7 +921,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T19:37:09+00:00",
-      "updated_at": "2026-12-06T03:48:06.989728+00:00",
+      "updated_at": "2026-12-06T06:49:34.025452+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -939,134 +962,13 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T14:51:15+00:00",
-      "updated_at": "2026-12-06T03:48:08.114642+00:00",
+      "updated_at": "2026-12-06T06:49:34.025468+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
           "title": "Guatemala sacks 144 police officers over security concerns",
           "url": "https://www.bbc.co.uk/news/articles/cq4gnp537yrjo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-11-30T14:51:15+00:00"
-        }
-      ]
-    },
-    {
-      "id": "9b49fb1f4b2c9cd0",
-      "signature": "9b49fb1f4b2c9cd0",
-      "labels": [
-        "複数社一致",
-        "食い違いあり"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "米軍、フォート・フード銃乱撃犯ニダル・ハサン元少佐を銃殺刑に処す",
-      "summary_ja": "2009年にテキサス州フォート・フードで13人を殺害し多数負傷させたニダル・ハサン元陸軍士官が、銃殺刑に処されたことが複数のメディアによって報じられた。報道によれば、この軍による死刑執行は第二次世界大戦後または1961年以来初めてとされる。また、ピート・ヘグセス米国防長官はこの執行について「正義」であると述べたと伝えられている。執行の日時や詳細については各社の報道に含まれている。",
-      "check": {
-        "agreed": [
-          "ニダル・ハサン元少佐（Fort Hood gunman）がフォート・フードで銃殺刑に処された点",
-          "ハサン元少佐が2009年にフォート・フードで13人を殺害した点",
-          "米軍による銃殺刑の執行である点"
-        ],
-        "discrepancies": [
-          "軍による最後の死刑執行（または銃殺刑）の時期について、Al Jazeeraは1945年以来、Anchorage Daily Newsは1961年以来とする記述の違いがある"
-        ],
-        "unconfirmed": [
-          "裁判の具体的な法的プロセスや最終的な命令系統の詳細",
-          "この執行にともなう国内外の反応の広がり"
-        ]
-      },
-      "title": "Hegseth calls Fort Hood execution by firing squad ‘justice’",
-      "source_count": 3,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-06T02:51:02+00:00",
-      "updated_at": "2026-12-06T03:48:09.259997+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Hegseth calls Fort Hood execution by firing squad ‘justice’",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/hegseth-calls-fort-hood-execution-by-firing-squad?traffic_source=rss",
-          "published_at": "2026-12-06T02:51:02+00:00"
-        },
-        {
-          "source": "The Salt Lake Tribune",
-          "title": "Fort Hood shooter is executed by Army firing squad",
-          "url": "https://www.sltrib.com/news/2026/12/05/fort-hood-shooter-is-executed-by/",
-          "published_at": "2026-12-06T00:13:27+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "US Army executes Nidal Hasan by firing squad at Fort Hood",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/us-army-executes-nidal-hasan-by-firing-squad-at-fort-hood?traffic_source=rss",
-          "published_at": "2026-12-05T20:34:40+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "US Army executes Fort Hood gunman Nidal Hasan by firing squad",
-          "url": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad?traffic_source=rss",
-          "published_at": "2026-12-05T19:24:53+00:00"
-        },
-        {
-          "source": "Anchorage Daily News",
-          "title": "Firing squad executes former Army Maj. Nidal Hasan at Fort Hood, where he killed 13 people",
-          "url": "https://www.adn.com/nation-world/2026/12/05/an-army-firing-squad-is-set-to-execute-nidal-hasan-for-fatally-shooting-13-at-fort-hood/",
-          "published_at": "2026-12-05T18:59:21+00:00"
-        }
-      ]
-    },
-    {
-      "id": "69c9bd0e3fe21d60",
-      "signature": "69c9bd0e3fe21d60",
-      "labels": [
-        "複数社一致",
-        "食い違いあり"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "トランプ氏、オレンジ郡の空港名変更への対抗措置としてカリフォルニア州の国有林等をジョン・ウェインに改名",
-      "summary_ja": "オレンジ郡が空港からジョン・ウェインの名前を外したことへの政治的対立から、ドナルド・トランプ大統領がカリフォルニア州のサンバーナーディーノ国有林やサンティアゴ峰などを同氏の名前に改名したと報じられている。この改名をめぐっては、コミュニティメンバーの間で1971年のプレイボーイ誌における同俳優の人種差別的・反LGBTQ+的な発言が指摘されている。トランプ大統領は大統領令に署名し、郡を揶揄する形で改名を行ったとされる。",
-      "check": {
-        "agreed": [
-          "トランプ大統領がカリフォルニア州のランドマーク（国有林など）をジョン・ウェインの名前へと改名したこと",
-          "オレンジ郡が空港からジョン・ウェインの名前を削除した動きに関連していること"
-        ],
-        "discrepancies": [
-          "改名された対象の範囲（サンバーナーディーノ国有林のみ、あるいはサンティアゴ峰等を含むか）",
-          "トランプ大統領の行動の表現（政治的バトル、オレンジ郡を冷やかした、大統領令に署名した、など報道ごとのニュアンスの差）"
-        ],
-        "unconfirmed": [
-          "改名に伴う法的な効力の詳細や今後の地元自治体との具体的な係争の行方"
-        ]
-      },
-      "title": "Trump renames California national forest after John Wayne days after airport removal",
-      "source_count": 3,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-05T19:06:59+00:00",
-      "updated_at": "2026-12-06T03:48:10.922280+00:00",
-      "sources": [
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Trump renames California national forest after John Wayne days after airport removal",
-          "url": "https://www.inquirer.com/news/nation-world/trump-john-wayne-rename-san-bernadino-nationl-forest-remove-airport-orange-county-racism-homophobia-playboy-20261205.html",
-          "published_at": "2026-12-05T19:06:59+00:00"
-        },
-        {
-          "source": "Los Angeles Times",
-          "title": "Trump renames SoCal landmarks after John Wayne in political battle with Orange County",
-          "url": "https://www.latimes.com/california/story/2026-12-05/la-me-john-wayne-airport-trump",
-          "published_at": "2026-12-05T17:30:44+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Trump mocks California county, renames forest after John Wayne",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-mocks-california-county-renames-forest-after-john-wayne?traffic_source=rss",
-          "published_at": "2026-12-05T05:03:35+00:00"
         }
       ]
     },
@@ -1100,7 +1002,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T14:14:50+00:00",
-      "updated_at": "2026-12-06T03:48:12.303288+00:00",
+      "updated_at": "2026-12-06T06:49:34.025503+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1151,7 +1053,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T08:20:17+00:00",
-      "updated_at": "2026-12-06T03:48:13.714984+00:00",
+      "updated_at": "2026-12-06T06:49:34.025530+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1170,6 +1072,57 @@
           "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
           "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-04T04:38:48+00:00"
+        }
+      ]
+    },
+    {
+      "id": "752d95a6005b6396",
+      "signature": "752d95a6005b6396",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Hegseth calls Fort Hood execution by firing squad ‘justice’",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-06T02:51:02+00:00",
+      "updated_at": "2026-12-06T06:49:34.025560+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Hegseth calls Fort Hood execution by firing squad ‘justice’",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/hegseth-calls-fort-hood-execution-by-firing-squad?traffic_source=rss",
+          "published_at": "2026-12-06T02:51:02+00:00"
+        },
+        {
+          "source": "The Salt Lake Tribune",
+          "title": "Fort Hood shooter is executed by Army firing squad",
+          "url": "https://www.sltrib.com/news/2026/12/05/fort-hood-shooter-is-executed-by/",
+          "published_at": "2026-12-06T00:13:27+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "US Army executes Nidal Hasan by firing squad at Fort Hood",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/us-army-executes-nidal-hasan-by-firing-squad-at-fort-hood?traffic_source=rss",
+          "published_at": "2026-12-05T20:34:40+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "US Army executes Fort Hood gunman Nidal Hasan by firing squad",
+          "url": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad?traffic_source=rss",
+          "published_at": "2026-12-05T19:24:53+00:00"
         }
       ]
     },
@@ -1196,7 +1149,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-06T01:04:55+00:00",
-      "updated_at": "2026-12-06T03:48:13.715017+00:00",
+      "updated_at": "2026-12-06T06:49:34.025579+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1209,51 +1162,6 @@
           "title": "New Yorkers march across Brooklyn Bridge to honor Chinese chef killed on subway",
           "url": "https://www.bangordailynews.com/2026/12/05/nation/new-yorkers-march-across-brooklyn-bridge-to-honor-chinese-chef-killed-on-subway/",
           "published_at": "2026-12-05T21:52:29+00:00"
-        }
-      ]
-    },
-    {
-      "id": "f2106cfab1a66ad1",
-      "signature": "f2106cfab1a66ad1",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Who is Mike Waltz, Donald Trump’s new White House press secretary?",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-05T21:46:35+00:00",
-      "updated_at": "2026-12-06T03:48:13.715033+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Who is Mike Waltz, Donald Trump’s new White House press secretary?",
-          "url": "https://www.aljazeera.com/news/2026/12/5/who-is-mike-waltz-donald-trumps-new-white-house-press-secretary?traffic_source=rss",
-          "published_at": "2026-12-05T21:46:35+00:00"
-        },
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Trump picks U.N. Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
-          "url": "https://www.inquirer.com/news/nation-world/trump-press-secr4etary-mike-waltz-un-ambassador-signal-chat-national-security-adviser-florida-20261205.html",
-          "published_at": "2026-12-05T18:16:34+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Trump names UN envoy Mike Waltz as White House press secretary",
-          "url": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary?traffic_source=rss",
-          "published_at": "2026-12-05T06:59:57+00:00"
         }
       ]
     },
@@ -1279,7 +1187,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-05T21:30:00+00:00",
-      "updated_at": "2026-12-06T03:48:13.715044+00:00",
+      "updated_at": "2026-12-06T06:49:34.025599+00:00",
       "sources": [
         {
           "source": "The Buffalo News",
@@ -1317,7 +1225,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-05T20:30:00+00:00",
-      "updated_at": "2026-12-06T03:48:13.715056+00:00",
+      "updated_at": "2026-12-06T06:49:34.025616+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1330,196 +1238,6 @@
           "title": "Alyssa and Gisele Thompson share a World Cup dream. Now comes the hard part",
           "url": "https://buffalonews.com/sports/professional/fifa/article_27d7dd7a-f94f-56bc-bc66-0de959bbe910.html",
           "published_at": "2026-12-05T20:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "af965ac5bf159aa0",
-      "signature": "af965ac5bf159aa0",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Over 600,000 Russian troops killed in Ukraine since Moscow invaded, UK spy agency chief says",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-05T20:08:29+00:00",
-      "updated_at": "2026-12-06T03:48:13.715067+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "Over 600,000 Russian troops killed in Ukraine since Moscow invaded, UK spy agency chief says",
-          "url": "https://www.adn.com/nation-world/2026/12/05/over-600000-russian-troops-killed-in-ukraine-since-moscow-invaded-uk-spy-agency-chief-says/",
-          "published_at": "2026-12-05T20:08:29+00:00"
-        },
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Over 600,000 Russian troops killed in Ukraine since Moscow invaded, U.K. spy agency chief says",
-          "url": "https://www.inquirer.com/wires/ap/russia-ukraine-troops-killed-zelensky-metreweli-20261205.html",
-          "published_at": "2026-12-05T18:57:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "d4ac423f33116d4f",
-      "signature": "d4ac423f33116d4f",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Iran says war with US remains volatile as leaders at Doha Forum voice frustration",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-05T19:57:15+00:00",
-      "updated_at": "2026-12-06T03:48:13.715078+00:00",
-      "sources": [
-        {
-          "source": "Las Vegas Review-Journal",
-          "title": "Iran says war with US remains volatile as leaders at Doha Forum voice frustration",
-          "url": "https://www.reviewjournal.com/news/nation-and-world/iran-says-war-with-us-remains-volatile-as-leaders-at-doha-forum-voice-frustration-3923231/",
-          "published_at": "2026-12-05T19:57:15+00:00"
-        },
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Iran says war with U.S. remains volatile as leaders at Doha Forum voice frustration",
-          "url": "https://www.inquirer.com/wires/ap/us-iran-war-doha-forum-qatar-uae-vance-araghchi-mereweli-20261205.html",
-          "published_at": "2026-12-05T18:43:28+00:00"
-        }
-      ]
-    },
-    {
-      "id": "a0f0d88ad09a8f98",
-      "signature": "a0f0d88ad09a8f98",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "The dire wolves are multiplying. Meet Baer and Ghost",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-05T19:30:00+00:00",
-      "updated_at": "2026-12-06T03:48:13.715088+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "The dire wolves are multiplying. Meet Baer and Ghost",
-          "url": "https://www.stltoday.com/news/nation-world/science/article_e988a5ae-0030-5691-a2fd-e3711a7d6eb2.html",
-          "published_at": "2026-12-05T19:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "The dire wolves are multiplying. Meet Baer and Ghost",
-          "url": "https://buffalonews.com/news/nation-world/science/article_0d90499e-68bd-5786-ad2e-ad0abd66444d.html",
-          "published_at": "2026-12-05T19:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "ddacb0c32a303a82",
-      "signature": "ddacb0c32a303a82",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Evidence of deepest explosive volcanic eruption found in Pacific trench",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-05T18:30:00+00:00",
-      "updated_at": "2026-12-06T03:48:13.715097+00:00",
-      "sources": [
-        {
-          "source": "The Buffalo News",
-          "title": "Evidence of deepest explosive volcanic eruption found in Pacific trench",
-          "url": "https://buffalonews.com/news/nation-world/science/article_63d6d9d9-0763-5318-99c6-ac43ff9c1a4f.html",
-          "published_at": "2026-12-05T18:30:00+00:00"
-        },
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Evidence of deepest explosive volcanic eruption found in Pacific trench",
-          "url": "https://www.stltoday.com/news/nation-world/science/article_77a05e55-0527-5d79-a24d-61af69c89876.html",
-          "published_at": "2026-12-05T18:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "a804b332ba9902d7",
-      "signature": "a804b332ba9902d7",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "REVIEW: It’s all relative with ‘Focker In-Law’",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-05T17:30:00+00:00",
-      "updated_at": "2026-12-06T03:48:13.715108+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "REVIEW: It’s all relative with ‘Focker In-Law’",
-          "url": "https://www.stltoday.com/life-entertainment/nation-world/movies-tv/article_c2aeae8c-9f28-585d-8e60-1de2ec567b05.html",
-          "published_at": "2026-12-05T17:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "REVIEW: It’s all relative with ‘Focker In-Law’",
-          "url": "https://buffalonews.com/life-entertainment/nation-world/movies-tv/article_d49ef380-740b-5f6a-a813-93c56eeb4ba5.html",
-          "published_at": "2026-12-05T17:30:00+00:00"
         }
       ]
     },
@@ -1546,7 +1264,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-05T06:05:38+00:00",
-      "updated_at": "2026-12-06T03:48:13.715118+00:00",
+      "updated_at": "2026-12-06T06:49:34.025634+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1585,7 +1303,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T16:52:39+00:00",
-      "updated_at": "2026-12-06T03:48:13.715129+00:00",
+      "updated_at": "2026-12-06T06:49:34.025651+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1623,7 +1341,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T05:24:32+00:00",
-      "updated_at": "2026-12-06T03:48:13.715139+00:00",
+      "updated_at": "2026-12-06T06:49:34.025668+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1661,7 +1379,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-03T21:09:36+00:00",
-      "updated_at": "2026-12-06T03:48:13.715149+00:00",
+      "updated_at": "2026-12-06T06:49:34.025685+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1700,7 +1418,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-03T20:45:35+00:00",
-      "updated_at": "2026-12-06T03:48:13.715159+00:00",
+      "updated_at": "2026-12-06T06:49:34.025703+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1739,7 +1457,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-03T19:04:01+00:00",
-      "updated_at": "2026-12-06T03:48:13.715169+00:00",
+      "updated_at": "2026-12-06T06:49:34.025719+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
