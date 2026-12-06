@@ -1,61 +1,78 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-06T09:43:19.747366+00:00",
+  "generated_at": "2026-12-06T12:42:11.404252+00:00",
   "api_usage": {
     "date": "2026-12-06",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 31,
+  "count": 33,
   "drafts": [
     {
-      "id": "8f76d88bf21884a9",
-      "signature": "8f76d88bf21884a9",
+      "id": "7f36a5a90d0f9e1d",
+      "signature": "7f36a5a90d0f9e1d",
       "labels": [
-        "複数社一致",
-        "食い違いあり"
+        "単独報道"
       ],
-      "check_status": "gemini",
-      "headline_ja": "ネパール、8月の洪水で行方不明となっていた数千人を死亡と認定",
-      "summary_ja": "ネパールにおいて、8月の洪水で行方不明となっていた数千人が死亡として宣言・確認された。これに伴い、行方不明者としてリストアップされていた遺族らが法的な不確実な状態から解放されることになった。正確な死亡認定の数については、メディアの報道や発表で表現に若干の違いがみられる。正確な人数や今後の対応の詳細についてはまだ明らかになっていない点もある。",
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
       "check": {
-        "agreed": [
-          "ネパールで8月に発生した洪水に関連する内容であること",
-          "これまで行方不明とされていた数千人が死亡として宣言または確認されたこと",
-          "行方不明者として扱われていた人々やその家族の状況に変化があったこと"
-        ],
-        "discrepancies": [
-          "行方不明者または死亡者数に関して、Al Jazeeraは正確な数が依然として不透明としつつ過去に5,500人以上がリストされていたとしており、BBC Asiaは約4,000人としている"
-        ],
-        "unconfirmed": [
-          "今回の発表による最終的な正確な死亡者の総数",
-          "発表後の政府の具体的な救済や法的措置の詳細"
-        ]
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
       },
-      "title": "Nepal declares dead thousands of people missing after August floods",
-      "source_count": 2,
+      "title": "Is Iran using Oman cove smugglers as cover for attacks on Hormuz ships?",
+      "source_count": 1,
       "regions": [
-        "アジア",
         "世界"
       ],
       "countries": [
-        "Nepal"
+        "Oman"
       ],
       "priority": true,
-      "latest_at": "2026-12-03T10:20:11+00:00",
-      "updated_at": "2026-12-06T09:43:19.746873+00:00",
+      "latest_at": "2026-12-06T12:19:57+00:00",
+      "updated_at": "2026-12-06T12:42:11.403852+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
-          "title": "Nepal declares dead thousands of people missing after August floods",
-          "url": "https://www.aljazeera.com/news/2026/12/3/nepal-declares-dead-thousands-of-people-missing-after-august-floods?traffic_source=rss",
-          "published_at": "2026-12-03T10:20:11+00:00"
-        },
+          "title": "Is Iran using Oman cove smugglers as cover for attacks on Hormuz ships?",
+          "url": "https://www.aljazeera.com/news/2026/12/6/is-iran-using-oman-cove-smugglers-as-cover-for-attacks-on-hormuz-ships?traffic_source=rss",
+          "published_at": "2026-12-06T12:19:57+00:00"
+        }
+      ]
+    },
+    {
+      "id": "40cf6b8b9f9da4bc",
+      "signature": "40cf6b8b9f9da4bc",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Lebanon’s Aoun urges calm after days of pro-Hezbollah protests",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Lebanon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-06T10:25:33+00:00",
+      "updated_at": "2026-12-06T12:42:11.403883+00:00",
+      "sources": [
         {
-          "source": "BBC Asia",
-          "title": "Nepal confirms thousands more deaths from August floods",
-          "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-03T09:28:18+00:00"
+          "source": "Al Jazeera English",
+          "title": "Lebanon’s Aoun urges calm after days of pro-Hezbollah protests",
+          "url": "https://www.aljazeera.com/news/2026/12/6/lebanons-aoun-urges-calm-after-days-of-pro-hezbollah-protests?traffic_source=rss",
+          "published_at": "2026-12-06T10:25:33+00:00"
         }
       ]
     },
@@ -83,7 +100,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T07:15:07+00:00",
-      "updated_at": "2026-12-06T09:43:19.746908+00:00",
+      "updated_at": "2026-12-06T12:42:11.403894+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -123,7 +140,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T05:45:29+00:00",
-      "updated_at": "2026-12-06T09:43:19.746925+00:00",
+      "updated_at": "2026-12-06T12:42:11.403903+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -164,7 +181,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T22:16:18+00:00",
-      "updated_at": "2026-12-06T09:43:19.746963+00:00",
+      "updated_at": "2026-12-06T12:42:11.403936+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -228,7 +245,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T14:15:48+00:00",
-      "updated_at": "2026-12-06T09:43:19.746980+00:00",
+      "updated_at": "2026-12-06T12:42:11.403949+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -268,7 +285,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T12:31:31+00:00",
-      "updated_at": "2026-12-06T09:43:19.746994+00:00",
+      "updated_at": "2026-12-06T12:42:11.403959+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -310,7 +327,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T10:42:21+00:00",
-      "updated_at": "2026-12-06T09:43:19.747007+00:00",
+      "updated_at": "2026-12-06T12:42:11.403970+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -351,7 +368,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T08:57:59+00:00",
-      "updated_at": "2026-12-06T09:43:19.747022+00:00",
+      "updated_at": "2026-12-06T12:42:11.403979+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -390,7 +407,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T21:33:05+00:00",
-      "updated_at": "2026-12-06T09:43:19.747034+00:00",
+      "updated_at": "2026-12-06T12:42:11.403988+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -430,7 +447,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T21:04:24+00:00",
-      "updated_at": "2026-12-06T09:43:19.747047+00:00",
+      "updated_at": "2026-12-06T12:42:11.403999+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -472,7 +489,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T14:55:25+00:00",
-      "updated_at": "2026-12-06T09:43:19.747060+00:00",
+      "updated_at": "2026-12-06T12:42:11.404009+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -513,7 +530,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T07:36:12+00:00",
-      "updated_at": "2026-12-06T09:43:19.747072+00:00",
+      "updated_at": "2026-12-06T12:42:11.404017+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -554,7 +571,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T19:10:57+00:00",
-      "updated_at": "2026-12-06T09:43:19.747084+00:00",
+      "updated_at": "2026-12-06T12:42:11.404025+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -593,7 +610,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T18:16:17+00:00",
-      "updated_at": "2026-12-06T09:43:19.747096+00:00",
+      "updated_at": "2026-12-06T12:42:11.404032+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -633,7 +650,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:46:35+00:00",
-      "updated_at": "2026-12-06T09:43:19.747108+00:00",
+      "updated_at": "2026-12-06T12:42:11.404040+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -673,7 +690,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:26:47+00:00",
-      "updated_at": "2026-12-06T09:43:19.747119+00:00",
+      "updated_at": "2026-12-06T12:42:11.404048+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -715,13 +732,47 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T13:56:25+00:00",
-      "updated_at": "2026-12-06T09:43:19.747130+00:00",
+      "updated_at": "2026-12-06T12:42:11.404055+00:00",
       "sources": [
         {
           "source": "BBC Africa",
           "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
           "url": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-03T13:56:25+00:00"
+        }
+      ]
+    },
+    {
+      "id": "f8cccb7667ee91b3",
+      "signature": "f8cccb7667ee91b3",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Nepal confirms thousands more deaths from August floods",
+      "source_count": 1,
+      "regions": [
+        "アジア"
+      ],
+      "countries": [
+        "Nepal"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-03T09:28:18+00:00",
+      "updated_at": "2026-12-06T12:42:11.404063+00:00",
+      "sources": [
+        {
+          "source": "BBC Asia",
+          "title": "Nepal confirms thousands more deaths from August floods",
+          "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-03T09:28:18+00:00"
         }
       ]
     },
@@ -757,7 +808,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:31:39+00:00",
-      "updated_at": "2026-12-06T09:43:19.747142+00:00",
+      "updated_at": "2026-12-06T12:42:11.404086+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -797,7 +848,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T20:42:41+00:00",
-      "updated_at": "2026-12-06T09:43:19.747159+00:00",
+      "updated_at": "2026-12-06T12:42:11.404100+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -831,7 +882,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T17:17:36+00:00",
-      "updated_at": "2026-12-06T09:43:19.747171+00:00",
+      "updated_at": "2026-12-06T12:42:11.404108+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -871,7 +922,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:47:29+00:00",
-      "updated_at": "2026-12-06T09:43:19.747182+00:00",
+      "updated_at": "2026-12-06T12:42:11.404116+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -912,111 +963,13 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T19:37:09+00:00",
-      "updated_at": "2026-12-06T09:43:19.747193+00:00",
+      "updated_at": "2026-12-06T12:42:11.404125+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
           "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
           "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-11-30T19:37:09+00:00"
-        }
-      ]
-    },
-    {
-      "id": "898aa88c74130d4c",
-      "signature": "898aa88c74130d4c",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "グアテマラ、治安上の懸念から警察官144人を解任",
-      "summary_ja": "グアテマラにおいて、治安上の懸念を理由に警察官144人が解任されたと報じられている。この警察組織の再編は、元反汚職検察官の殺害事件を受けて行われているという。報道された日時などの詳細については、2026年11月30日時点の情報として伝えられている。",
-      "check": {
-        "agreed": [
-          "グアテマラで警察官144人が解任されたこと",
-          "解任の理由が治安上の懸念に関連していること",
-          "元反汚職検察官の殺害事件が背景にあること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "解任された警察官の具体的な処分内容や今後の影響",
-          "元反汚職検察官の殺害事件に関する詳細な経緯"
-        ]
-      },
-      "title": "Guatemala sacks 144 police officers over security concerns",
-      "source_count": 1,
-      "regions": [
-        "中南米"
-      ],
-      "countries": [
-        "Guatemala"
-      ],
-      "priority": true,
-      "latest_at": "2026-11-30T14:51:15+00:00",
-      "updated_at": "2026-12-06T09:43:19.747204+00:00",
-      "sources": [
-        {
-          "source": "BBC Latin America",
-          "title": "Guatemala sacks 144 police officers over security concerns",
-          "url": "https://www.bbc.co.uk/news/articles/cq4gnp537yrjo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-11-30T14:51:15+00:00"
-        }
-      ]
-    },
-    {
-      "id": "4509e11ae8dce248",
-      "signature": "4509e11ae8dce248",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Army executes Fort Hood shooter by firing squad, last used in WWII",
-      "source_count": 3,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-06T09:00:00+00:00",
-      "updated_at": "2026-12-06T09:43:19.747234+00:00",
-      "sources": [
-        {
-          "source": "The Post and Courier",
-          "title": "Army executes Fort Hood shooter by firing squad, last used in WWII",
-          "url": "https://www.postandcourier.com/nation-world/news/army-executes-fort-hood-shooter-by-firing-squad-last-used-in-wwii/article_028dbaa2-ebf5-4a7a-bf6d-9bc44a0f373e.html",
-          "published_at": "2026-12-06T09:00:00+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Hegseth calls Fort Hood execution by firing squad ‘justice’",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/hegseth-calls-fort-hood-execution-by-firing-squad?traffic_source=rss",
-          "published_at": "2026-12-06T02:51:02+00:00"
-        },
-        {
-          "source": "The Salt Lake Tribune",
-          "title": "Fort Hood shooter is executed by Army firing squad",
-          "url": "https://www.sltrib.com/news/2026/12/05/fort-hood-shooter-is-executed-by/",
-          "published_at": "2026-12-06T00:13:27+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "US Army executes Nidal Hasan by firing squad at Fort Hood",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/us-army-executes-nidal-hasan-by-firing-squad-at-fort-hood?traffic_source=rss",
-          "published_at": "2026-12-05T20:34:40+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "US Army executes Fort Hood gunman Nidal Hasan by firing squad",
-          "url": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad?traffic_source=rss",
-          "published_at": "2026-12-05T19:24:53+00:00"
         }
       ]
     },
@@ -1050,7 +1003,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T14:14:50+00:00",
-      "updated_at": "2026-12-06T09:43:19.747261+00:00",
+      "updated_at": "2026-12-06T12:42:11.404145+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1101,7 +1054,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T08:20:17+00:00",
-      "updated_at": "2026-12-06T09:43:19.747283+00:00",
+      "updated_at": "2026-12-06T12:42:11.404162+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1124,8 +1077,8 @@
       ]
     },
     {
-      "id": "bdbc81a0fcf88b6b",
-      "signature": "bdbc81a0fcf88b6b",
+      "id": "d93cb75c83dc08c0",
+      "signature": "d93cb75c83dc08c0",
       "labels": [
         "複数社一致"
       ],
@@ -1137,7 +1090,127 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "New Yorkers march to honour Chinese chef killed in subway attack",
+      "title": "As measles surges, doctors in 'new territory' with newborn infections",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-06T12:30:00+00:00",
+      "updated_at": "2026-12-06T12:42:11.404174+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "As measles surges, doctors in 'new territory' with newborn infections",
+          "url": "https://www.stltoday.com/news/nation-world/article_49b41d3b-5589-581e-a41f-8632903cc08d.html",
+          "published_at": "2026-12-06T12:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "As measles surges, doctors in 'new territory' with newborn infections",
+          "url": "https://buffalonews.com/news/nation-world/article_2696173a-113b-5a88-abfc-8ca5ac5db2a7.html",
+          "published_at": "2026-12-06T12:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1fde00a66892ce52",
+      "signature": "1fde00a66892ce52",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Chuck Schumer will not seek reelection in 2028 after bid to oust him as Senate Democratic leader",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-06T11:15:12+00:00",
+      "updated_at": "2026-12-06T12:42:11.404185+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "Chuck Schumer will not seek reelection in 2028 after bid to oust him as Senate Democratic leader",
+          "url": "https://www.adn.com/nation-world/2026/12/06/chuck-schumer-will-not-seek-reelection-in-2028-after-bid-to-oust-him-as-senate-democratic-leader/",
+          "published_at": "2026-12-06T11:15:12+00:00"
+        },
+        {
+          "source": "Bangor Daily News",
+          "title": "Chuck Schumer will not seek reelection in 2028",
+          "url": "https://www.bangordailynews.com/2026/12/06/nation/chuck-schumer-will-not-seek-reelection-in-2028-after-bid-to-oust-him-as-senate-democratic-leader/",
+          "published_at": "2026-12-06T10:45:23+00:00"
+        }
+      ]
+    },
+    {
+      "id": "807fc08dcb18e860",
+      "signature": "807fc08dcb18e860",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Television and radio – Dec. 6, 2026",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-06T10:05:49+00:00",
+      "updated_at": "2026-12-06T12:42:11.404199+00:00",
+      "sources": [
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Television and radio – Dec. 6, 2026",
+          "url": "https://www.staradvertiser.com/2026/12/06/sports/television-and-radio-dec-6-2026/",
+          "published_at": "2026-12-06T10:05:49+00:00"
+        },
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Scoreboard – Dec. 6, 2026",
+          "url": "https://www.staradvertiser.com/2026/12/06/sports/scoreboard-dec-6-2026/",
+          "published_at": "2026-12-06T10:05:16+00:00"
+        },
+        {
+          "source": "Anchorage Daily News",
+          "title": "Alaska Sports Scoreboard: Dec. 5, 2026",
+          "url": "https://www.adn.com/sports/2026/12/06/alaska-sports-scoreboard-dec-5-2026/",
+          "published_at": "2026-12-06T05:43:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "90c410be64daac8e",
+      "signature": "90c410be64daac8e",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Army executes Fort Hood shooter by firing squad, last used in WWII",
       "source_count": 2,
       "regions": [
         "アメリカ",
@@ -1145,58 +1218,26 @@
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-06T01:04:55+00:00",
-      "updated_at": "2026-12-06T09:43:19.747300+00:00",
+      "latest_at": "2026-12-06T09:00:00+00:00",
+      "updated_at": "2026-12-06T12:42:11.404213+00:00",
       "sources": [
+        {
+          "source": "The Post and Courier",
+          "title": "Army executes Fort Hood shooter by firing squad, last used in WWII",
+          "url": "https://www.postandcourier.com/nation-world/news/army-executes-fort-hood-shooter-by-firing-squad-last-used-in-wwii/article_028dbaa2-ebf5-4a7a-bf6d-9bc44a0f373e.html",
+          "published_at": "2026-12-06T09:00:00+00:00"
+        },
         {
           "source": "Al Jazeera English",
-          "title": "New Yorkers march to honour Chinese chef killed in subway attack",
-          "url": "https://www.aljazeera.com/news/2026/12/6/new-yorkers-march-to-honour-chinese-chef-killed-in-subway-attack?traffic_source=rss",
-          "published_at": "2026-12-06T01:04:55+00:00"
+          "title": "US Army executes Nidal Hasan by firing squad at Fort Hood",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/us-army-executes-nidal-hasan-by-firing-squad-at-fort-hood?traffic_source=rss",
+          "published_at": "2026-12-05T20:34:40+00:00"
         },
         {
-          "source": "Bangor Daily News",
-          "title": "New Yorkers march across Brooklyn Bridge to honor Chinese chef killed on subway",
-          "url": "https://www.bangordailynews.com/2026/12/05/nation/new-yorkers-march-across-brooklyn-bridge-to-honor-chinese-chef-killed-on-subway/",
-          "published_at": "2026-12-05T21:52:29+00:00"
-        }
-      ]
-    },
-    {
-      "id": "8d570a37714d84d4",
-      "signature": "8d570a37714d84d4",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "THC gummies and drinks are days away from a federal ban",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-05T21:30:00+00:00",
-      "updated_at": "2026-12-06T09:43:19.747316+00:00",
-      "sources": [
-        {
-          "source": "The Buffalo News",
-          "title": "THC gummies and drinks are days away from a federal ban",
-          "url": "https://buffalonews.com/news/nation-world/government-politics/article_7dc6d579-2a63-5089-bc74-7b6750bde7c9.html",
-          "published_at": "2026-12-05T21:30:00+00:00"
-        },
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "THC gummies and drinks are days away from a federal ban",
-          "url": "https://www.stltoday.com/news/nation-world/government-politics/article_40474da2-aa62-5581-8955-364762281927.html",
-          "published_at": "2026-12-05T21:30:00+00:00"
+          "source": "Al Jazeera English",
+          "title": "US Army executes Fort Hood gunman Nidal Hasan by firing squad",
+          "url": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad?traffic_source=rss",
+          "published_at": "2026-12-05T19:24:53+00:00"
         }
       ]
     },
@@ -1223,7 +1264,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-05T06:05:38+00:00",
-      "updated_at": "2026-12-06T09:43:19.747331+00:00",
+      "updated_at": "2026-12-06T12:42:11.404227+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1262,7 +1303,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T16:52:39+00:00",
-      "updated_at": "2026-12-06T09:43:19.747347+00:00",
+      "updated_at": "2026-12-06T12:42:11.404239+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1300,7 +1341,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T05:24:32+00:00",
-      "updated_at": "2026-12-06T09:43:19.747362+00:00",
+      "updated_at": "2026-12-06T12:42:11.404250+00:00",
       "sources": [
         {
           "source": "The Guardian World",
