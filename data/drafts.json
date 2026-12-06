@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-06T00:35:38.617768+00:00",
+  "generated_at": "2026-12-06T03:48:13.715172+00:00",
   "api_usage": {
     "date": "2026-12-06",
-    "calls": 12,
+    "calls": 20,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 45,
+  "count": 41,
   "drafts": [
     {
       "id": "8f76d88bf21884a9",
@@ -43,7 +43,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T10:20:11+00:00",
-      "updated_at": "2026-12-06T00:35:30.832094+00:00",
+      "updated_at": "2026-12-06T03:48:05.915212+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -94,7 +94,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:36:27+00:00",
-      "updated_at": "2026-12-06T00:35:30.832150+00:00",
+      "updated_at": "2026-12-06T03:48:05.915247+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -141,7 +141,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T22:16:18+00:00",
-      "updated_at": "2026-12-06T00:35:32.398163+00:00",
+      "updated_at": "2026-12-06T03:48:05.915273+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -208,7 +208,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T19:42:07+00:00",
-      "updated_at": "2026-12-06T00:35:33.752564+00:00",
+      "updated_at": "2026-12-06T03:48:05.915285+00:00",
       "sources": [
         {
           "source": "Bangor Daily News",
@@ -248,7 +248,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T14:15:48+00:00",
-      "updated_at": "2026-12-06T00:35:35.344324+00:00",
+      "updated_at": "2026-12-06T03:48:05.915294+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -288,7 +288,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T12:31:31+00:00",
-      "updated_at": "2026-12-06T00:35:36.436577+00:00",
+      "updated_at": "2026-12-06T03:48:05.915302+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -330,7 +330,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T10:42:21+00:00",
-      "updated_at": "2026-12-06T00:35:37.555584+00:00",
+      "updated_at": "2026-12-06T03:48:05.915309+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -346,13 +346,20 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "イエメンの包囲されたタイズで、戦争により子どもたちが自宅学習を余儀なくされる",
+      "summary_ja": "イエメンのタイズにおいて、戦争により学校が閉鎖に追い込まれている。これにより、50万人以上の学生が教育への影響に直面している。子どもたちは自宅での学習を強いられている状況にある。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "イエメンのタイズで戦争により学校が閉鎖されている点",
+          "50万人以上の学生の教育が中断・影響を受けている点",
+          "子どもたちが自宅学習を余儀なくされている点"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "包囲や学校閉鎖が長期化した場合の具体的な救済措置について",
+          "影響を受けている正確な生徒数"
+        ]
       },
       "title": "In Yemen’s besieged Taiz, war forces children to learn from home",
       "source_count": 1,
@@ -364,7 +371,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T08:57:59+00:00",
-      "updated_at": "2026-12-06T00:35:38.617092+00:00",
+      "updated_at": "2026-12-06T03:48:05.915319+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -403,7 +410,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T21:33:05+00:00",
-      "updated_at": "2026-12-06T00:35:38.617146+00:00",
+      "updated_at": "2026-12-06T03:48:06.989586+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -443,7 +450,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T21:04:24+00:00",
-      "updated_at": "2026-12-06T00:35:38.617164+00:00",
+      "updated_at": "2026-12-06T03:48:06.989617+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -485,7 +492,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T14:55:25+00:00",
-      "updated_at": "2026-12-06T00:35:38.617179+00:00",
+      "updated_at": "2026-12-06T03:48:06.989648+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -526,7 +533,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T07:36:12+00:00",
-      "updated_at": "2026-12-06T00:35:38.617195+00:00",
+      "updated_at": "2026-12-06T03:48:06.989657+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -567,7 +574,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T19:10:57+00:00",
-      "updated_at": "2026-12-06T00:35:38.617212+00:00",
+      "updated_at": "2026-12-06T03:48:06.989665+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -606,7 +613,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T18:16:17+00:00",
-      "updated_at": "2026-12-06T00:35:38.617226+00:00",
+      "updated_at": "2026-12-06T03:48:06.989673+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -646,7 +653,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:46:35+00:00",
-      "updated_at": "2026-12-06T00:35:38.617238+00:00",
+      "updated_at": "2026-12-06T03:48:06.989680+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -686,7 +693,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:26:47+00:00",
-      "updated_at": "2026-12-06T00:35:38.617250+00:00",
+      "updated_at": "2026-12-06T03:48:06.989688+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -728,7 +735,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T13:56:25+00:00",
-      "updated_at": "2026-12-06T00:35:38.617263+00:00",
+      "updated_at": "2026-12-06T03:48:06.989697+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -770,7 +777,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:31:39+00:00",
-      "updated_at": "2026-12-06T00:35:38.617276+00:00",
+      "updated_at": "2026-12-06T03:48:06.989704+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -810,47 +817,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T20:42:41+00:00",
-      "updated_at": "2026-12-06T00:35:38.617289+00:00",
+      "updated_at": "2026-12-06T03:48:06.989712+00:00",
       "sources": [
         {
           "source": "BBC Africa",
           "title": "Confusion as hundreds feared dead in boat incident off Mauritania",
           "url": "https://www.bbc.co.uk/news/videos/cqy80jm9497go?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-02T20:42:41+00:00"
-        }
-      ]
-    },
-    {
-      "id": "f8d9b2cfc6c944d9",
-      "signature": "f8d9b2cfc6c944d9",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Papua New Guinea rejects Bougainville’s bid for independence in ‘defining moment’ for Pacific nation",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Papua New Guinea"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-02T04:11:43+00:00",
-      "updated_at": "2026-12-06T00:35:38.617303+00:00",
-      "sources": [
-        {
-          "source": "The Guardian World",
-          "title": "Papua New Guinea rejects Bougainville’s bid for independence in ‘defining moment’ for Pacific nation",
-          "url": "https://www.theguardian.com/world/2026/dec/02/png-rejects-bougainville-independence-bid-referendum-vote",
-          "published_at": "2026-12-02T04:11:43+00:00"
         }
       ]
     },
@@ -884,7 +857,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:47:29+00:00",
-      "updated_at": "2026-12-06T00:35:38.617315+00:00",
+      "updated_at": "2026-12-06T03:48:06.989721+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -900,13 +873,20 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "レバノン、化学兵器攻撃に関連して指名手配されていたシリアの元将軍を拘束",
+      "summary_ja": "レバノン当局が、シリアの化学兵器計画を監督し、失脚したバッシャール・アサド前大統領の高級顧問を務めていたバッサム・アル・ハッサン元将軍を拘束したと報じられている。同氏は化学兵器攻撃に関連して指名手配されていた。今回の報道は2026年11月30日に公開された。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "バッサム・アル・ハッサン元将軍がレバノンで拘束された",
+          "同氏はシリアの化学兵器計画を監督し、アサド前大統領の高級顧問であった",
+          "同氏は化学兵器攻撃に関連して指名手配されていた"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "拘束された具体的な日時や場所の詳細",
+          "今後の身柄の引き渡しや法的手続きに関する方針"
+        ]
       },
       "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
       "source_count": 1,
@@ -918,7 +898,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T19:37:09+00:00",
-      "updated_at": "2026-12-06T00:35:38.617328+00:00",
+      "updated_at": "2026-12-06T03:48:06.989728+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -934,13 +914,20 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "グアテマラ、治安上の懸念から警察官144人を解任",
+      "summary_ja": "グアテマラにおいて、治安上の懸念を理由に警察官144人が解任されたと報じられている。この警察組織の再編は、元反汚職検察官の殺害事件を受けて行われているという。報道された日時などの詳細については、2026年11月30日時点の情報として伝えられている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "グアテマラで警察官144人が解任されたこと",
+          "解任の理由が治安上の懸念に関連していること",
+          "元反汚職検察官の殺害事件が背景にあること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "解任された警察官の具体的な処分内容や今後の影響",
+          "元反汚職検察官の殺害事件に関する詳細な経緯"
+        ]
       },
       "title": "Guatemala sacks 144 police officers over security concerns",
       "source_count": 1,
@@ -952,7 +939,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T14:51:15+00:00",
-      "updated_at": "2026-12-06T00:35:38.617340+00:00",
+      "updated_at": "2026-12-06T03:48:08.114642+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -963,30 +950,46 @@
       ]
     },
     {
-      "id": "889fb6e80aaac757",
-      "signature": "889fb6e80aaac757",
+      "id": "9b49fb1f4b2c9cd0",
+      "signature": "9b49fb1f4b2c9cd0",
       "labels": [
-        "複数社一致"
+        "複数社一致",
+        "食い違いあり"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "米軍、フォート・フード銃乱撃犯ニダル・ハサン元少佐を銃殺刑に処す",
+      "summary_ja": "2009年にテキサス州フォート・フードで13人を殺害し多数負傷させたニダル・ハサン元陸軍士官が、銃殺刑に処されたことが複数のメディアによって報じられた。報道によれば、この軍による死刑執行は第二次世界大戦後または1961年以来初めてとされる。また、ピート・ヘグセス米国防長官はこの執行について「正義」であると述べたと伝えられている。執行の日時や詳細については各社の報道に含まれている。",
       "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
+        "agreed": [
+          "ニダル・ハサン元少佐（Fort Hood gunman）がフォート・フードで銃殺刑に処された点",
+          "ハサン元少佐が2009年にフォート・フードで13人を殺害した点",
+          "米軍による銃殺刑の執行である点"
+        ],
+        "discrepancies": [
+          "軍による最後の死刑執行（または銃殺刑）の時期について、Al Jazeeraは1945年以来、Anchorage Daily Newsは1961年以来とする記述の違いがある"
+        ],
+        "unconfirmed": [
+          "裁判の具体的な法的プロセスや最終的な命令系統の詳細",
+          "この執行にともなう国内外の反応の広がり"
+        ]
       },
-      "title": "Fort Hood shooter is executed by Army firing squad",
-      "source_count": 5,
+      "title": "Hegseth calls Fort Hood execution by firing squad ‘justice’",
+      "source_count": 3,
       "regions": [
         "アメリカ",
         "世界"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-06T00:13:27+00:00",
-      "updated_at": "2026-12-06T00:35:38.617379+00:00",
+      "latest_at": "2026-12-06T02:51:02+00:00",
+      "updated_at": "2026-12-06T03:48:09.259997+00:00",
       "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Hegseth calls Fort Hood execution by firing squad ‘justice’",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/hegseth-calls-fort-hood-execution-by-firing-squad?traffic_source=rss",
+          "published_at": "2026-12-06T02:51:02+00:00"
+        },
         {
           "source": "The Salt Lake Tribune",
           "title": "Fort Hood shooter is executed by Army firing squad",
@@ -1010,18 +1013,6 @@
           "title": "Firing squad executes former Army Maj. Nidal Hasan at Fort Hood, where he killed 13 people",
           "url": "https://www.adn.com/nation-world/2026/12/05/an-army-firing-squad-is-set-to-execute-nidal-hasan-for-fatally-shooting-13-at-fort-hood/",
           "published_at": "2026-12-05T18:59:21+00:00"
-        },
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Firing squad executes former Army Maj. Nidal Hasan at Fort Hood, where he killed 13 people",
-          "url": "https://www.inquirer.com/wires/ap/firing-squad-execution-nidal-hasan-shooting-fort-hood-texas-appeals-20261205.html",
-          "published_at": "2026-12-05T16:39:28+00:00"
-        },
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Army executes Fort Hood shooter Nidal Hasan by firing squad",
-          "url": "https://www.staradvertiser.com/2026/12/05/breaking-news/u-s-army-prepares-to-execute-fort-hood-shooter-nidal-hasan/",
-          "published_at": "2026-12-05T15:00:00+00:00"
         }
       ]
     },
@@ -1029,15 +1020,24 @@
       "id": "69c9bd0e3fe21d60",
       "signature": "69c9bd0e3fe21d60",
       "labels": [
-        "複数社一致"
+        "複数社一致",
+        "食い違いあり"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "トランプ氏、オレンジ郡の空港名変更への対抗措置としてカリフォルニア州の国有林等をジョン・ウェインに改名",
+      "summary_ja": "オレンジ郡が空港からジョン・ウェインの名前を外したことへの政治的対立から、ドナルド・トランプ大統領がカリフォルニア州のサンバーナーディーノ国有林やサンティアゴ峰などを同氏の名前に改名したと報じられている。この改名をめぐっては、コミュニティメンバーの間で1971年のプレイボーイ誌における同俳優の人種差別的・反LGBTQ+的な発言が指摘されている。トランプ大統領は大統領令に署名し、郡を揶揄する形で改名を行ったとされる。",
       "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
+        "agreed": [
+          "トランプ大統領がカリフォルニア州のランドマーク（国有林など）をジョン・ウェインの名前へと改名したこと",
+          "オレンジ郡が空港からジョン・ウェインの名前を削除した動きに関連していること"
+        ],
+        "discrepancies": [
+          "改名された対象の範囲（サンバーナーディーノ国有林のみ、あるいはサンティアゴ峰等を含むか）",
+          "トランプ大統領の行動の表現（政治的バトル、オレンジ郡を冷やかした、大統領令に署名した、など報道ごとのニュアンスの差）"
+        ],
+        "unconfirmed": [
+          "改名に伴う法的な効力の詳細や今後の地元自治体との具体的な係争の行方"
+        ]
       },
       "title": "Trump renames California national forest after John Wayne days after airport removal",
       "source_count": 3,
@@ -1048,7 +1048,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-05T19:06:59+00:00",
-      "updated_at": "2026-12-06T00:35:38.617404+00:00",
+      "updated_at": "2026-12-06T03:48:10.922280+00:00",
       "sources": [
         {
           "source": "The Philadelphia Inquirer",
@@ -1076,13 +1076,20 @@
       "labels": [
         "複数社一致"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "ベネズエラの野党指導者エドムンド・ゴンサレス氏が亡命先から帰国",
+      "summary_ja": "ベネズエラの野党指導者であり、2024年の大統領選でニコラス・マドゥロ氏の対立候補として広く正当な勝者とみなされていたエドムンド・ゴンサレス氏が、スペインでの2年以上の亡命生活を経てベネズエラへ帰国した。各メディアの報道によれば、ゴンサレス氏は2024年の選挙後にマドゥロ政権による弾圧や逮捕を逃れるため出国していた。帰国時には現地で歓迎の様子が見られたことが伝えられている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "エドムンド・ゴンサレス氏がベネズエラに帰国したこと",
+          "ゴンサレス氏が約2年間にわたり亡命生活を送っていたこと",
+          "同氏が2024年のベネズエラ大統領選でニコラス・マドゥロ氏と争い、広く正当な勝者と信じられていること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "帰国に至った詳細な経緯や政権側の対応に関する合意",
+          "国内における今後の政治的影響の詳細"
+        ]
       },
       "title": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
       "source_count": 3,
@@ -1093,7 +1100,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T14:14:50+00:00",
-      "updated_at": "2026-12-06T00:35:38.617432+00:00",
+      "updated_at": "2026-12-06T03:48:12.303288+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1144,7 +1151,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T08:20:17+00:00",
-      "updated_at": "2026-12-06T00:35:38.617456+00:00",
+      "updated_at": "2026-12-06T03:48:13.714984+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1167,8 +1174,8 @@
       ]
     },
     {
-      "id": "261ba1f6467e3abb",
-      "signature": "261ba1f6467e3abb",
+      "id": "bdbc81a0fcf88b6b",
+      "signature": "bdbc81a0fcf88b6b",
       "labels": [
         "複数社一致"
       ],
@@ -1180,27 +1187,28 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "CDC issues long-awaited measles alert as outbreaks widen",
+      "title": "New Yorkers march to honour Chinese chef killed in subway attack",
       "source_count": 2,
       "regions": [
-        "アメリカ"
+        "アメリカ",
+        "世界"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-05T22:16:10+00:00",
-      "updated_at": "2026-12-06T00:35:38.617473+00:00",
+      "latest_at": "2026-12-06T01:04:55+00:00",
+      "updated_at": "2026-12-06T03:48:13.715017+00:00",
       "sources": [
         {
-          "source": "Anchorage Daily News",
-          "title": "CDC issues long-awaited measles alert as outbreaks widen",
-          "url": "https://www.adn.com/nation-world/2026/12/05/cdc-issues-long-awaited-measles-alert-as-outbreaks-widen/",
-          "published_at": "2026-12-05T22:16:10+00:00"
+          "source": "Al Jazeera English",
+          "title": "New Yorkers march to honour Chinese chef killed in subway attack",
+          "url": "https://www.aljazeera.com/news/2026/12/6/new-yorkers-march-to-honour-chinese-chef-killed-in-subway-attack?traffic_source=rss",
+          "published_at": "2026-12-06T01:04:55+00:00"
         },
         {
-          "source": "The Philadelphia Inquirer",
-          "title": "CDC issues long-awaited measles alert as outbreaks widen",
-          "url": "https://www.inquirer.com/wires/wp/cdc-measles-health-alert-late-pregnancy-newborns-political-language-20261205.html",
-          "published_at": "2026-12-05T16:31:35+00:00"
+          "source": "Bangor Daily News",
+          "title": "New Yorkers march across Brooklyn Bridge to honor Chinese chef killed on subway",
+          "url": "https://www.bangordailynews.com/2026/12/05/nation/new-yorkers-march-across-brooklyn-bridge-to-honor-chinese-chef-killed-on-subway/",
+          "published_at": "2026-12-05T21:52:29+00:00"
         }
       ]
     },
@@ -1227,7 +1235,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-05T21:46:35+00:00",
-      "updated_at": "2026-12-06T00:35:38.617495+00:00",
+      "updated_at": "2026-12-06T03:48:13.715033+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1271,7 +1279,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-05T21:30:00+00:00",
-      "updated_at": "2026-12-06T00:35:38.617512+00:00",
+      "updated_at": "2026-12-06T03:48:13.715044+00:00",
       "sources": [
         {
           "source": "The Buffalo News",
@@ -1309,7 +1317,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-05T20:30:00+00:00",
-      "updated_at": "2026-12-06T00:35:38.617529+00:00",
+      "updated_at": "2026-12-06T03:48:13.715056+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1322,44 +1330,6 @@
           "title": "Alyssa and Gisele Thompson share a World Cup dream. Now comes the hard part",
           "url": "https://buffalonews.com/sports/professional/fifa/article_27d7dd7a-f94f-56bc-bc66-0de959bbe910.html",
           "published_at": "2026-12-05T20:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "4f9bfaebb4939d4b",
-      "signature": "4f9bfaebb4939d4b",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Luigi Mangione says he’s ‘not a hero,’ apologizes for killing UnitedHealthcare CEO",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-05T20:11:44+00:00",
-      "updated_at": "2026-12-06T00:35:38.617545+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "Luigi Mangione says he’s ‘not a hero,’ apologizes for killing UnitedHealthcare CEO",
-          "url": "https://www.adn.com/nation-world/2026/12/05/luigi-mangione-says-hes-not-a-hero-apologizes-for-killing-unitedhealthcare-ceo/",
-          "published_at": "2026-12-05T20:11:44+00:00"
-        },
-        {
-          "source": "Bangor Daily News",
-          "title": "Luigi Mangione says he’s ‘not a hero,’ apologizes for killing UnitedHealthcare CEO",
-          "url": "https://www.bangordailynews.com/2026/12/05/nation/luigi-mangione-says-hes-not-a-hero-apologizes-for-killing-unitedhealthcare-ceo/",
-          "published_at": "2026-12-05T17:13:04+00:00"
         }
       ]
     },
@@ -1385,7 +1355,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-05T20:08:29+00:00",
-      "updated_at": "2026-12-06T00:35:38.617562+00:00",
+      "updated_at": "2026-12-06T03:48:13.715067+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1423,7 +1393,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-05T19:57:15+00:00",
-      "updated_at": "2026-12-06T00:35:38.617580+00:00",
+      "updated_at": "2026-12-06T03:48:13.715078+00:00",
       "sources": [
         {
           "source": "Las Vegas Review-Journal",
@@ -1461,7 +1431,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-05T19:30:00+00:00",
-      "updated_at": "2026-12-06T00:35:38.617598+00:00",
+      "updated_at": "2026-12-06T03:48:13.715088+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1499,7 +1469,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-05T18:30:00+00:00",
-      "updated_at": "2026-12-06T00:35:38.617615+00:00",
+      "updated_at": "2026-12-06T03:48:13.715097+00:00",
       "sources": [
         {
           "source": "The Buffalo News",
@@ -1537,7 +1507,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-05T17:30:00+00:00",
-      "updated_at": "2026-12-06T00:35:38.617632+00:00",
+      "updated_at": "2026-12-06T03:48:13.715108+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1550,82 +1520,6 @@
           "title": "REVIEW: It’s all relative with ‘Focker In-Law’",
           "url": "https://buffalonews.com/life-entertainment/nation-world/movies-tv/article_d49ef380-740b-5f6a-a813-93c56eeb4ba5.html",
           "published_at": "2026-12-05T17:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "d50f905aea900a17",
-      "signature": "d50f905aea900a17",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "A stitch in time",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-05T16:30:00+00:00",
-      "updated_at": "2026-12-06T00:35:38.617648+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "A stitch in time",
-          "url": "https://www.stltoday.com/article_127813ea-9de2-5952-8b32-3f07db850a24.html",
-          "published_at": "2026-12-05T16:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "A stitch in time",
-          "url": "https://buffalonews.com/article_dbab5239-cfff-5e88-b375-dd83a7d057cd.html",
-          "published_at": "2026-12-05T16:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "11c15fdbbf69f441",
-      "signature": "11c15fdbbf69f441",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Oversized holiday item availability might be scarce",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-05T14:30:00+00:00",
-      "updated_at": "2026-12-06T00:35:38.617664+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Oversized holiday item availability might be scarce",
-          "url": "https://www.stltoday.com/news/nation-world/business/article_eb3833b7-6def-506d-96c0-eeeb60218e52.html",
-          "published_at": "2026-12-05T14:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Oversized holiday item availability might be scarce",
-          "url": "https://buffalonews.com/news/nation-world/business/article_f1d53d9f-c674-587f-a4c0-8a0c1026a9b3.html",
-          "published_at": "2026-12-05T14:30:00+00:00"
         }
       ]
     },
@@ -1652,7 +1546,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-05T06:05:38+00:00",
-      "updated_at": "2026-12-06T00:35:38.617682+00:00",
+      "updated_at": "2026-12-06T03:48:13.715118+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1691,7 +1585,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T16:52:39+00:00",
-      "updated_at": "2026-12-06T00:35:38.617698+00:00",
+      "updated_at": "2026-12-06T03:48:13.715129+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1729,7 +1623,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T05:24:32+00:00",
-      "updated_at": "2026-12-06T00:35:38.617715+00:00",
+      "updated_at": "2026-12-06T03:48:13.715139+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1767,7 +1661,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-03T21:09:36+00:00",
-      "updated_at": "2026-12-06T00:35:38.617732+00:00",
+      "updated_at": "2026-12-06T03:48:13.715149+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1806,7 +1700,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-03T20:45:35+00:00",
-      "updated_at": "2026-12-06T00:35:38.617748+00:00",
+      "updated_at": "2026-12-06T03:48:13.715159+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1845,7 +1739,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-03T19:04:01+00:00",
-      "updated_at": "2026-12-06T00:35:38.617765+00:00",
+      "updated_at": "2026-12-06T03:48:13.715169+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
