@@ -6,6 +6,10 @@ name: LYTORA 記事の下書き生成
 # data/article-drafts.json をコミットする。
 # 保険として3時間ごとの定期実行も入れてある（作るものが無ければ何もしない）。
 # 公開はしない。下書きまで。
+#
+# 2026-12-06 修正: コミット時に他のワークフローと保存がぶつかって
+# push が rejected になる競合対策。push の前に最新を取り込み直し、
+# 最大で再試行するようにした（Commit article drafts の中だけの変更）。
 
 on:
   workflow_run:
@@ -41,4 +45,9 @@ jobs:
           git config user.email "github-actions@github.com"
           git add data/
           git diff --cached --quiet || git commit -m "記事の下書きを更新"
+          for i in 1 2 3; do
+            if git push; then exit 0; fi
+            git pull --rebase origin main
+            sleep 5
+          done
           git push
