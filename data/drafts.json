@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-07T18:51:51.089187+00:00",
+  "generated_at": "2026-12-07T21:46:59.506956+00:00",
   "api_usage": {
     "date": "2026-12-07",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 40,
+  "count": 44,
   "drafts": [
     {
       "id": "a12b2a1cbcbd8d21",
@@ -33,7 +33,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T18:55:01+00:00",
-      "updated_at": "2026-12-07T18:51:51.088772+00:00",
+      "updated_at": "2026-12-07T21:46:59.506317+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -46,6 +46,114 @@
           "title": "Hezbollah chief vows political campaign to defend group’s ‘existence’",
           "url": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss",
           "published_at": "2026-12-05T17:15:37+00:00"
+        }
+      ]
+    },
+    {
+      "id": "584ee52ff36a5aa6",
+      "signature": "584ee52ff36a5aa6",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Hezbollah supporters block roads, burn tyres as protests in Lebanon persist",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Lebanon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-07T21:11:38+00:00",
+      "updated_at": "2026-12-07T21:46:59.506354+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Hezbollah supporters block roads, burn tyres as protests in Lebanon persist",
+          "url": "https://www.aljazeera.com/news/2026/12/7/hezbollah-supporters-block-roads-burn-tyres-as-protests-in-lebanon-persist?traffic_source=rss",
+          "published_at": "2026-12-07T21:11:38+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Hezbollah supporters block roads in protest over disarmament",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/hezbollah-supporters-block-roads-in-protest-over-disarmament?traffic_source=rss",
+          "published_at": "2026-12-05T20:31:14+00:00"
+        }
+      ]
+    },
+    {
+      "id": "17aa76fc1f9cb46f",
+      "signature": "17aa76fc1f9cb46f",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Judge lets Maine’s biggest lottery winner drop lawsuit against his ex-girlfriend",
+      "source_count": 1,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [
+        "Lebanon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-07T20:40:49+00:00",
+      "updated_at": "2026-12-07T21:46:59.506372+00:00",
+      "sources": [
+        {
+          "source": "Portland Press Herald",
+          "title": "Judge lets Maine’s biggest lottery winner drop lawsuit against his ex-girlfriend",
+          "url": "https://www.pressherald.com/2026/12/07/judge-lets-maines-biggest-lottery-winner-drop-lawsuit-against-his-ex-girlfriend/",
+          "published_at": "2026-12-07T20:40:49+00:00"
+        }
+      ]
+    },
+    {
+      "id": "af6198110535ff8b",
+      "signature": "af6198110535ff8b",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Swaths of the South picking up the pieces after violent storms destroy homes and businesses",
+      "source_count": 1,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [
+        "Georgia"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-07T20:28:39+00:00",
+      "updated_at": "2026-12-07T21:46:59.506387+00:00",
+      "sources": [
+        {
+          "source": "Bangor Daily News",
+          "title": "Swaths of the South picking up the pieces after violent storms destroy homes and businesses",
+          "url": "https://www.bangordailynews.com/2026/12/07/nation/swaths-of-the-south-picking-up-the-pieces-after-violent-storms-destroy-homes-and-businesses/",
+          "published_at": "2026-12-07T20:28:39+00:00"
         }
       ]
     },
@@ -73,7 +181,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T17:50:13+00:00",
-      "updated_at": "2026-12-07T18:51:51.088804+00:00",
+      "updated_at": "2026-12-07T21:46:59.506399+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -107,7 +215,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T11:16:18+00:00",
-      "updated_at": "2026-12-07T18:51:51.088815+00:00",
+      "updated_at": "2026-12-07T21:46:59.506413+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -141,7 +249,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T09:12:26+00:00",
-      "updated_at": "2026-12-07T18:51:51.088825+00:00",
+      "updated_at": "2026-12-07T21:46:59.506425+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -175,7 +283,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T08:07:35+00:00",
-      "updated_at": "2026-12-07T18:51:51.088834+00:00",
+      "updated_at": "2026-12-07T21:46:59.506439+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -209,7 +317,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T07:11:13+00:00",
-      "updated_at": "2026-12-07T18:51:51.088842+00:00",
+      "updated_at": "2026-12-07T21:46:59.506450+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -251,7 +359,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T04:02:28+00:00",
-      "updated_at": "2026-12-07T18:51:51.088853+00:00",
+      "updated_at": "2026-12-07T21:46:59.506461+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -291,7 +399,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T00:04:59+00:00",
-      "updated_at": "2026-12-07T18:51:51.088866+00:00",
+      "updated_at": "2026-12-07T21:46:59.506474+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -334,7 +442,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T21:17:08+00:00",
-      "updated_at": "2026-12-07T18:51:51.088875+00:00",
+      "updated_at": "2026-12-07T21:46:59.506486+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -372,7 +480,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T14:03:59+00:00",
-      "updated_at": "2026-12-07T18:51:51.088883+00:00",
+      "updated_at": "2026-12-07T21:46:59.506497+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -413,7 +521,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T13:08:52+00:00",
-      "updated_at": "2026-12-07T18:51:51.088892+00:00",
+      "updated_at": "2026-12-07T21:46:59.506509+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -454,7 +562,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T12:19:57+00:00",
-      "updated_at": "2026-12-07T18:51:51.088900+00:00",
+      "updated_at": "2026-12-07T21:46:59.506519+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -488,7 +596,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T10:25:33+00:00",
-      "updated_at": "2026-12-07T18:51:51.088909+00:00",
+      "updated_at": "2026-12-07T21:46:59.506529+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -522,7 +630,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T07:15:07+00:00",
-      "updated_at": "2026-12-07T18:51:51.088917+00:00",
+      "updated_at": "2026-12-07T21:46:59.506540+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -562,7 +670,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T05:45:29+00:00",
-      "updated_at": "2026-12-07T18:51:51.088924+00:00",
+      "updated_at": "2026-12-07T21:46:59.506576+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -602,7 +710,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T14:15:48+00:00",
-      "updated_at": "2026-12-07T18:51:51.088932+00:00",
+      "updated_at": "2026-12-07T21:46:59.506588+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -642,7 +750,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T12:31:31+00:00",
-      "updated_at": "2026-12-07T18:51:51.088940+00:00",
+      "updated_at": "2026-12-07T21:46:59.506599+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -684,7 +792,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T10:42:21+00:00",
-      "updated_at": "2026-12-07T18:51:51.088949+00:00",
+      "updated_at": "2026-12-07T21:46:59.506609+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -725,7 +833,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T08:57:59+00:00",
-      "updated_at": "2026-12-07T18:51:51.088961+00:00",
+      "updated_at": "2026-12-07T21:46:59.506619+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -759,7 +867,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T04:16:28+00:00",
-      "updated_at": "2026-12-07T18:51:51.088970+00:00",
+      "updated_at": "2026-12-07T21:46:59.506629+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -798,53 +906,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T21:33:05+00:00",
-      "updated_at": "2026-12-07T18:51:51.088978+00:00",
+      "updated_at": "2026-12-07T21:46:59.506640+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Daughter of Uzbekistan’s president elected governing party leader",
           "url": "https://www.aljazeera.com/news/2026/12/4/daughter-of-uzbekistans-president-elected-governing-party-leader?traffic_source=rss",
           "published_at": "2026-12-04T21:33:05+00:00"
-        }
-      ]
-    },
-    {
-      "id": "abd509573d198634",
-      "signature": "abd509573d198634",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "レバノンにおいてヒズボラの意向を通す力は弱まっているのか",
-      "summary_ja": "レバノン政府の間でヒズボラに異議を唱える姿勢が強まりつつあると報じられている。一方で、政府が下した決定を実際に強制できるかどうかについては依然として課題が残されている。この記事では、レバノン国内におけるヒズボラの影響力や政府の対応の変化について伝えている。",
-      "check": {
-        "agreed": [
-          "レバノン政府においてヒズボラに挑戦する姿勢が強まっていること",
-          "政府による決定の執行には課題が残されていること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "レバノン政府が具体的にどのような決定を執行しようとしているのか",
-          "ヒズボラ側の反応や現在の具体的な勢力状況"
-        ]
-      },
-      "title": "Is Hezbollah losing its ability to get what it wants in Lebanon?",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Lebanon"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-04T21:04:24+00:00",
-      "updated_at": "2026-12-07T18:51:51.088985+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Is Hezbollah losing its ability to get what it wants in Lebanon?",
-          "url": "https://www.aljazeera.com/news/2026/12/4/is-hezbollah-losing-its-ability-to-get-what-it-wants-in-lebanon?traffic_source=rss",
-          "published_at": "2026-12-04T21:04:24+00:00"
         }
       ]
     },
@@ -880,7 +948,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T14:55:25+00:00",
-      "updated_at": "2026-12-07T18:51:51.088994+00:00",
+      "updated_at": "2026-12-07T21:46:59.506660+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -921,7 +989,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T19:10:57+00:00",
-      "updated_at": "2026-12-07T18:51:51.089002+00:00",
+      "updated_at": "2026-12-07T21:46:59.506671+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -961,7 +1029,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:46:35+00:00",
-      "updated_at": "2026-12-07T18:51:51.089011+00:00",
+      "updated_at": "2026-12-07T21:46:59.506682+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1003,7 +1071,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T13:56:25+00:00",
-      "updated_at": "2026-12-07T18:51:51.089019+00:00",
+      "updated_at": "2026-12-07T21:46:59.506692+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1037,7 +1105,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T09:28:18+00:00",
-      "updated_at": "2026-12-07T18:51:51.089027+00:00",
+      "updated_at": "2026-12-07T21:46:59.506702+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1079,7 +1147,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:31:39+00:00",
-      "updated_at": "2026-12-07T18:51:51.089034+00:00",
+      "updated_at": "2026-12-07T21:46:59.506712+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1113,7 +1181,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T17:17:36+00:00",
-      "updated_at": "2026-12-07T18:51:51.089041+00:00",
+      "updated_at": "2026-12-07T21:46:59.506722+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1153,7 +1221,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:47:29+00:00",
-      "updated_at": "2026-12-07T18:51:51.089049+00:00",
+      "updated_at": "2026-12-07T21:46:59.506732+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1194,7 +1262,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T19:37:09+00:00",
-      "updated_at": "2026-12-07T18:51:51.089056+00:00",
+      "updated_at": "2026-12-07T21:46:59.506742+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1205,8 +1273,8 @@
       ]
     },
     {
-      "id": "764157c74f6bc6e8",
-      "signature": "764157c74f6bc6e8",
+      "id": "d0e37f67b35a9755",
+      "signature": "d0e37f67b35a9755",
       "labels": [
         "複数社一致"
       ],
@@ -1218,7 +1286,7 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Trump renames Southern California national forest after John Wayne days after airport removal",
+      "title": "Maine lawmakers decry use of TikTok settlement for Trump’s projects",
       "source_count": 3,
       "regions": [
         "アメリカ",
@@ -1226,26 +1294,265 @@
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-07T15:50:21+00:00",
-      "updated_at": "2026-12-07T18:51:51.089072+00:00",
+      "latest_at": "2026-12-07T21:39:47+00:00",
+      "updated_at": "2026-12-07T21:46:59.506767+00:00",
       "sources": [
         {
-          "source": "Las Vegas Review-Journal",
-          "title": "Trump renames Southern California national forest after John Wayne days after airport removal",
-          "url": "https://www.reviewjournal.com/news/nation-and-world/trump-renames-southern-california-national-forest-after-john-wayne-days-after-airport-removal-3923763/",
-          "published_at": "2026-12-07T15:50:21+00:00"
-        },
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Trump renames SoCal landmarks for John Wayne in airport clash",
-          "url": "https://www.staradvertiser.com/2026/12/07/breaking-news/trump-renames-socal-landmarks-for-john-wayne-in-airport-clash/",
-          "published_at": "2026-12-07T15:00:00+00:00"
+          "source": "Bangor Daily News",
+          "title": "Maine lawmakers decry use of TikTok settlement for Trump’s projects",
+          "url": "https://www.bangordailynews.com/2026/12/07/politics/washington/maine-lawmakers-tiktok-settlement-for-trump-projects/",
+          "published_at": "2026-12-07T21:39:47+00:00"
         },
         {
           "source": "Al Jazeera English",
-          "title": "Trump mocks California county, renames forest after John Wayne",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-mocks-california-county-renames-forest-after-john-wayne?traffic_source=rss",
-          "published_at": "2026-12-05T05:03:35+00:00"
+          "title": "Trump administration diverts $300m TikTok settlement to DC projects",
+          "url": "https://www.aljazeera.com/news/2026/12/7/trump-administration-diverts-300m-tiktok-settlement-to-dc-projects?traffic_source=rss",
+          "published_at": "2026-12-07T20:37:28+00:00"
+        },
+        {
+          "source": "Bangor Daily News",
+          "title": "White House taps $300M from TikTok settlement to pay for Trump’s construction projects in Washington",
+          "url": "https://www.bangordailynews.com/2026/12/07/nation/white-house-taps-300m-from-tiktok-settlement-to-pay-for-trumps-construction-projects-in-washington/",
+          "published_at": "2026-12-07T19:52:21+00:00"
+        },
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "$300 million TikTok settlement went to Trump’s D.C. projects",
+          "url": "https://www.staradvertiser.com/2026/12/07/breaking-news/300-million-tiktok-settlement-went-to-trumps-d-c-projects/",
+          "published_at": "2026-12-07T17:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b3b5c0a467100b3e",
+      "signature": "b3b5c0a467100b3e",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Thomas H. Begay, one of the last WWII Navajo Code Talkers, dies at 101",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-07T21:30:00+00:00",
+      "updated_at": "2026-12-07T21:46:59.506783+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Thomas H. Begay, one of the last WWII Navajo Code Talkers, dies at 101",
+          "url": "https://www.stltoday.com/news/nation-world/article_1e90703f-37ff-56a4-b0a6-5aaf7c4fddd6.html",
+          "published_at": "2026-12-07T21:30:00+00:00"
+        },
+        {
+          "source": "Anchorage Daily News",
+          "title": "Thomas Begay, one of the last surviving Navajo Code Talkers from World War II, has died",
+          "url": "https://www.adn.com/nation-world/2026/12/07/thomas-begay-one-of-the-last-surviving-navajo-code-talkers-from-world-war-ii-has-died/",
+          "published_at": "2026-12-07T15:51:48+00:00"
+        }
+      ]
+    },
+    {
+      "id": "15a05020e2f58b83",
+      "signature": "15a05020e2f58b83",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Bangor father asks to withdraw guilty plea in death of 10-year-old boy",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-07T21:08:58+00:00",
+      "updated_at": "2026-12-07T21:46:59.506797+00:00",
+      "sources": [
+        {
+          "source": "Portland Press Herald",
+          "title": "Bangor father asks to withdraw guilty plea in death of 10-year-old boy",
+          "url": "https://www.pressherald.com/2026/12/07/bangor-father-asks-to-withdraw-guilty-plea-in-death-of-10-year-old-boy/",
+          "published_at": "2026-12-07T21:08:58+00:00"
+        },
+        {
+          "source": "Bangor Daily News",
+          "title": "Bangor man asks to take back guilty plea in killing of his 10-year-old son",
+          "url": "https://www.bangordailynews.com/2026/12/07/bangor/bangor-police-courts/bangor-maine-braxtyn-smith-homicide-joshua-smith-plea-change-request/",
+          "published_at": "2026-12-07T18:53:44+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8169ce944d5f302e",
+      "signature": "8169ce944d5f302e",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "University of Maine at Presque Isle president dies unexpectedly",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-07T21:04:09+00:00",
+      "updated_at": "2026-12-07T21:46:59.506812+00:00",
+      "sources": [
+        {
+          "source": "Bangor Daily News",
+          "title": "University of Maine at Presque Isle president dies unexpectedly",
+          "url": "https://www.bangordailynews.com/2026/12/07/aroostook/umaine-presque-isle-president-ray-rice-dies-unexpectedly/",
+          "published_at": "2026-12-07T21:04:09+00:00"
+        },
+        {
+          "source": "Portland Press Herald",
+          "title": "UMaine Presque Isle President Ray Rice dies unexpectedly at 59",
+          "url": "https://www.pressherald.com/2026/12/07/umaine-presque-isle-president-ray-rice-dies-unexpectedly-at-59/",
+          "published_at": "2026-12-07T20:51:19+00:00"
+        }
+      ]
+    },
+    {
+      "id": "a69bfa69e4bfbb49",
+      "signature": "a69bfa69e4bfbb49",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Search on for Canadian pilot who crash-landed in Florida after Cuba stunt",
+      "source_count": 2,
+      "regions": [
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-07T20:47:43+00:00",
+      "updated_at": "2026-12-07T21:46:59.506825+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Search on for Canadian pilot who crash-landed in Florida after Cuba stunt",
+          "url": "https://www.aljazeera.com/news/2026/12/7/search-on-for-canadian-pilot-who-crash-landed-in-florida-after-cuba-stunt?traffic_source=rss",
+          "published_at": "2026-12-07T20:47:43+00:00"
+        },
+        {
+          "source": "The Guardian World",
+          "title": "Pilot who dropped leaflets over Cuba reportedly missing after crash in Florida",
+          "url": "https://www.theguardian.com/us-news/2026/dec/07/pilot-leaflets-cuba-missing-florida",
+          "published_at": "2026-12-07T17:22:04+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d987486c6d988d3d",
+      "signature": "d987486c6d988d3d",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Another American aircraft brought down F-16",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-07T19:30:00+00:00",
+      "updated_at": "2026-12-07T21:46:59.506867+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Another American aircraft brought down F-16",
+          "url": "https://www.stltoday.com/news/nation-world/article_d3444dc2-4e9c-51ed-a008-5ce0b3ca6e5c.html",
+          "published_at": "2026-12-07T19:30:00+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "US admits F-16 shot down by ‘friendly fire’",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-admits-f-16-shot-down-by-friendly-3?traffic_source=rss",
+          "published_at": "2026-12-07T06:14:58+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "US admits F-16 shot down by ‘friendly fire’",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-admits-f-16-shot-down-by-friendly-2?traffic_source=rss",
+          "published_at": "2026-12-07T03:38:10+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Iran war live: US says F-16 downed near Hormuz hit by another US aircraft",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft?traffic_source=rss",
+          "published_at": "2026-12-07T00:00:00+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "US says F-16 likely downed by ‘incorrect targeting’ near Iran",
+          "url": "https://www.aljazeera.com/news/2026/12/6/us-says-f-16-likely-downed-by-incorrect-targeting-near-iran?traffic_source=rss",
+          "published_at": "2026-12-06T23:36:49+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "What brought down the US F-16 over Hormuz: Iran or friendly fire?",
+          "url": "https://www.aljazeera.com/news/2026/12/6/what-brought-down-the-us-f-16-over-hormuz-iran-or-friendly-fire?traffic_source=rss",
+          "published_at": "2026-12-06T13:40:49+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Iran says it seized US sea drone that rescued downed F-16 pilot",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/iran-says-it-seized-us-sea-drone-that-rescued-downed-f-16-pilot?traffic_source=rss",
+          "published_at": "2026-12-06T10:23:58+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
+          "url": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war?traffic_source=rss",
+          "published_at": "2026-12-05T22:16:18+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "US F-16 aircraft downed near Hormuz: What happened and how?",
+          "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how?traffic_source=rss",
+          "published_at": "2026-12-05T11:29:30+00:00"
         }
       ]
     },
@@ -1271,7 +1578,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T18:04:27+00:00",
-      "updated_at": "2026-12-07T18:51:51.089084+00:00",
+      "updated_at": "2026-12-07T21:46:59.506884+00:00",
       "sources": [
         {
           "source": "Las Vegas Review-Journal",
@@ -1284,44 +1591,6 @@
           "title": "Cleveland Guardians pitchers Emmanuel Clase and Luis Ortiz convicted in gambling conspiracy",
           "url": "https://www.bangordailynews.com/2026/12/07/nation/cleveland-guardians-pitchers-emmanuel-clase-and-luis-ortiz-convicted-in-gambling-conspiracy/",
           "published_at": "2026-12-07T17:39:42+00:00"
-        }
-      ]
-    },
-    {
-      "id": "3f9eab14b78c07cd",
-      "signature": "3f9eab14b78c07cd",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "$300 million TikTok settlement went to Trump’s D.C. projects",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-07T17:30:00+00:00",
-      "updated_at": "2026-12-07T18:51:51.089094+00:00",
-      "sources": [
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "$300 million TikTok settlement went to Trump’s D.C. projects",
-          "url": "https://www.staradvertiser.com/2026/12/07/breaking-news/300-million-tiktok-settlement-went-to-trumps-d-c-projects/",
-          "published_at": "2026-12-07T17:30:00+00:00"
-        },
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Trump administration used $300 million TikTok settlement to fund D.C. makeover",
-          "url": "https://www.inquirer.com/politics/nation/trump-administration-tiktok-settlement-20261207.html",
-          "published_at": "2026-12-07T13:22:16+00:00"
         }
       ]
     },
@@ -1348,7 +1617,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T16:22:49+00:00",
-      "updated_at": "2026-12-07T18:51:51.089104+00:00",
+      "updated_at": "2026-12-07T21:46:59.506898+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1361,44 +1630,6 @@
           "title": "Nigeria declared free of Ebola after 42-day monitoring period",
           "url": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-07T11:52:50+00:00"
-        }
-      ]
-    },
-    {
-      "id": "120755da63a1b973",
-      "signature": "120755da63a1b973",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Cyberattacks hit global companies from factory floors to IPO",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-07T12:30:00+00:00",
-      "updated_at": "2026-12-07T18:51:51.089114+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Cyberattacks hit global companies from factory floors to IPO",
-          "url": "https://www.stltoday.com/news/nation-world/business/article_3aaa039e-7788-5427-beef-3b0f88b1ef9b.html",
-          "published_at": "2026-12-07T12:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Cyberattacks hit global companies from factory floors to IPO",
-          "url": "https://buffalonews.com/news/nation-world/business/article_993b39cd-48ad-5088-b461-4d5d7a100741.html",
-          "published_at": "2026-12-07T12:30:00+00:00"
         }
       ]
     },
@@ -1424,7 +1655,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T11:53:24+00:00",
-      "updated_at": "2026-12-07T18:51:51.089125+00:00",
+      "updated_at": "2026-12-07T21:46:59.506912+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1463,7 +1694,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T09:34:52+00:00",
-      "updated_at": "2026-12-07T18:51:51.089161+00:00",
+      "updated_at": "2026-12-07T21:46:59.506938+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1520,7 +1751,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T01:14:39+00:00",
-      "updated_at": "2026-12-07T18:51:51.089174+00:00",
+      "updated_at": "2026-12-07T21:46:59.506952+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1533,45 +1764,6 @@
           "title": "Watch: What hurdles remain before a new Israeli government forms?",
           "url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-06T22:51:59+00:00"
-        }
-      ]
-    },
-    {
-      "id": "509edb593c19f6fa",
-      "signature": "509edb593c19f6fa",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Highway tunnel fire in China kills 26, state media reports",
-      "source_count": 2,
-      "regions": [
-        "アジア",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-05T06:05:38+00:00",
-      "updated_at": "2026-12-07T18:51:51.089184+00:00",
-      "sources": [
-        {
-          "source": "BBC Asia",
-          "title": "Highway tunnel fire in China kills 26, state media reports",
-          "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-05T06:05:38+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Fire breaks out in Chinese traffic tunnel, kills 26",
-          "url": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26?traffic_source=rss",
-          "published_at": "2026-12-05T04:42:38+00:00"
         }
       ]
     }
