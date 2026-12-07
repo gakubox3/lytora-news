@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-07T15:54:47.936373+00:00",
+  "generated_at": "2026-12-07T18:51:51.089187+00:00",
   "api_usage": {
     "date": "2026-12-07",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 36,
+  "count": 40,
   "drafts": [
     {
       "id": "a12b2a1cbcbd8d21",
@@ -33,7 +33,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T18:55:01+00:00",
-      "updated_at": "2026-12-07T15:54:47.935874+00:00",
+      "updated_at": "2026-12-07T18:51:51.088772+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -46,6 +46,40 @@
           "title": "Hezbollah chief vows political campaign to defend group’s ‘existence’",
           "url": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss",
           "published_at": "2026-12-05T17:15:37+00:00"
+        }
+      ]
+    },
+    {
+      "id": "899657dff0d288cc",
+      "signature": "899657dff0d288cc",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Rwanda’s foreign minister tells Al Jazeera that the US sided with the DRC",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Rwanda"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-07T17:50:13+00:00",
+      "updated_at": "2026-12-07T18:51:51.088804+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Rwanda’s foreign minister tells Al Jazeera that the US sided with the DRC",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/rwandas-foreign-minister-tells-al-jazeera-that-the-us-sided-with-the-drc?traffic_source=rss",
+          "published_at": "2026-12-07T17:50:13+00:00"
         }
       ]
     },
@@ -73,7 +107,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T11:16:18+00:00",
-      "updated_at": "2026-12-07T15:54:47.935912+00:00",
+      "updated_at": "2026-12-07T18:51:51.088815+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -107,7 +141,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T09:12:26+00:00",
-      "updated_at": "2026-12-07T15:54:47.935929+00:00",
+      "updated_at": "2026-12-07T18:51:51.088825+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -141,7 +175,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T08:07:35+00:00",
-      "updated_at": "2026-12-07T15:54:47.935941+00:00",
+      "updated_at": "2026-12-07T18:51:51.088834+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -175,7 +209,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T07:11:13+00:00",
-      "updated_at": "2026-12-07T15:54:47.935954+00:00",
+      "updated_at": "2026-12-07T18:51:51.088842+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -217,7 +251,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T04:02:28+00:00",
-      "updated_at": "2026-12-07T15:54:47.935965+00:00",
+      "updated_at": "2026-12-07T18:51:51.088853+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -257,89 +291,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T00:04:59+00:00",
-      "updated_at": "2026-12-07T15:54:47.935980+00:00",
+      "updated_at": "2026-12-07T18:51:51.088866+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Justice on wheels: Inside Harare’s new mobile courtroom",
           "url": "https://www.aljazeera.com/news/2026/12/7/justice-on-wheels-inside-harares-new-mobile-courtroom?traffic_source=rss",
           "published_at": "2026-12-07T00:04:59+00:00"
-        }
-      ]
-    },
-    {
-      "id": "0990020d41e0d70d",
-      "signature": "0990020d41e0d70d",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Iran war live: US says F-16 downed near Hormuz hit by another US aircraft",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Oman"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-07T00:00:00+00:00",
-      "updated_at": "2026-12-07T15:54:47.936024+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Iran war live: US says F-16 downed near Hormuz hit by another US aircraft",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft?traffic_source=rss",
-          "published_at": "2026-12-07T00:00:00+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "US says F-16 likely downed by ‘incorrect targeting’ near Iran",
-          "url": "https://www.aljazeera.com/news/2026/12/6/us-says-f-16-likely-downed-by-incorrect-targeting-near-iran?traffic_source=rss",
-          "published_at": "2026-12-06T23:36:49+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Iran says it seized US sea drone that rescued downed F-16 pilot",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/iran-says-it-seized-us-sea-drone-that-rescued-downed-f-16-pilot?traffic_source=rss",
-          "published_at": "2026-12-06T10:23:58+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
-          "url": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war?traffic_source=rss",
-          "published_at": "2026-12-05T22:16:18+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "US F-16 aircraft downed near Hormuz: What happened and how?",
-          "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how?traffic_source=rss",
-          "published_at": "2026-12-05T11:29:30+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-says-us-f-16-pilot-rescued-after-crash-near-strait-of-hormuz?traffic_source=rss",
-          "published_at": "2026-12-05T04:16:28+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-          "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-          "published_at": "2026-12-05T02:14:48+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Iran war live: US Air Force F-16 crashes near Strait of Hormuz",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
-          "published_at": "2026-12-05T00:00:00+00:00"
         }
       ]
     },
@@ -376,7 +334,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T21:17:08+00:00",
-      "updated_at": "2026-12-07T15:54:47.936039+00:00",
+      "updated_at": "2026-12-07T18:51:51.088875+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -414,7 +372,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T14:03:59+00:00",
-      "updated_at": "2026-12-07T15:54:47.936051+00:00",
+      "updated_at": "2026-12-07T18:51:51.088883+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -455,7 +413,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T13:08:52+00:00",
-      "updated_at": "2026-12-07T15:54:47.936063+00:00",
+      "updated_at": "2026-12-07T18:51:51.088892+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -496,7 +454,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T12:19:57+00:00",
-      "updated_at": "2026-12-07T15:54:47.936074+00:00",
+      "updated_at": "2026-12-07T18:51:51.088900+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -530,7 +488,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T10:25:33+00:00",
-      "updated_at": "2026-12-07T15:54:47.936085+00:00",
+      "updated_at": "2026-12-07T18:51:51.088909+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -564,7 +522,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T07:15:07+00:00",
-      "updated_at": "2026-12-07T15:54:47.936095+00:00",
+      "updated_at": "2026-12-07T18:51:51.088917+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -604,7 +562,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T05:45:29+00:00",
-      "updated_at": "2026-12-07T15:54:47.936105+00:00",
+      "updated_at": "2026-12-07T18:51:51.088924+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -644,7 +602,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T14:15:48+00:00",
-      "updated_at": "2026-12-07T15:54:47.936115+00:00",
+      "updated_at": "2026-12-07T18:51:51.088932+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -684,7 +642,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T12:31:31+00:00",
-      "updated_at": "2026-12-07T15:54:47.936125+00:00",
+      "updated_at": "2026-12-07T18:51:51.088940+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -726,7 +684,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T10:42:21+00:00",
-      "updated_at": "2026-12-07T15:54:47.936135+00:00",
+      "updated_at": "2026-12-07T18:51:51.088949+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -767,13 +725,47 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T08:57:59+00:00",
-      "updated_at": "2026-12-07T15:54:47.936147+00:00",
+      "updated_at": "2026-12-07T18:51:51.088961+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "In Yemen’s besieged Taiz, war forces children to learn from home",
           "url": "https://www.aljazeera.com/features/2026/12/5/in-yemens-besieged-taiz-war-forces-children-to-learn-from-home?traffic_source=rss",
           "published_at": "2026-12-05T08:57:59+00:00"
+        }
+      ]
+    },
+    {
+      "id": "f26ea7f67f2195cc",
+      "signature": "f26ea7f67f2195cc",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Oman"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-05T04:16:28+00:00",
+      "updated_at": "2026-12-07T18:51:51.088970+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-says-us-f-16-pilot-rescued-after-crash-near-strait-of-hormuz?traffic_source=rss",
+          "published_at": "2026-12-05T04:16:28+00:00"
         }
       ]
     },
@@ -806,7 +798,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T21:33:05+00:00",
-      "updated_at": "2026-12-07T15:54:47.936157+00:00",
+      "updated_at": "2026-12-07T18:51:51.088978+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -846,7 +838,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T21:04:24+00:00",
-      "updated_at": "2026-12-07T15:54:47.936168+00:00",
+      "updated_at": "2026-12-07T18:51:51.088985+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -888,7 +880,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T14:55:25+00:00",
-      "updated_at": "2026-12-07T15:54:47.936179+00:00",
+      "updated_at": "2026-12-07T18:51:51.088994+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -929,7 +921,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T19:10:57+00:00",
-      "updated_at": "2026-12-07T15:54:47.936195+00:00",
+      "updated_at": "2026-12-07T18:51:51.089002+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -969,7 +961,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:46:35+00:00",
-      "updated_at": "2026-12-07T15:54:47.936205+00:00",
+      "updated_at": "2026-12-07T18:51:51.089011+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1011,7 +1003,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T13:56:25+00:00",
-      "updated_at": "2026-12-07T15:54:47.936215+00:00",
+      "updated_at": "2026-12-07T18:51:51.089019+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1045,7 +1037,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T09:28:18+00:00",
-      "updated_at": "2026-12-07T15:54:47.936225+00:00",
+      "updated_at": "2026-12-07T18:51:51.089027+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1087,7 +1079,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:31:39+00:00",
-      "updated_at": "2026-12-07T15:54:47.936235+00:00",
+      "updated_at": "2026-12-07T18:51:51.089034+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1121,7 +1113,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T17:17:36+00:00",
-      "updated_at": "2026-12-07T15:54:47.936246+00:00",
+      "updated_at": "2026-12-07T18:51:51.089041+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1161,7 +1153,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:47:29+00:00",
-      "updated_at": "2026-12-07T15:54:47.936255+00:00",
+      "updated_at": "2026-12-07T18:51:51.089049+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1202,7 +1194,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T19:37:09+00:00",
-      "updated_at": "2026-12-07T15:54:47.936264+00:00",
+      "updated_at": "2026-12-07T18:51:51.089056+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1213,8 +1205,8 @@
       ]
     },
     {
-      "id": "f91c79ff503c2418",
-      "signature": "f91c79ff503c2418",
+      "id": "764157c74f6bc6e8",
+      "signature": "764157c74f6bc6e8",
       "labels": [
         "複数社一致"
       ],
@@ -1226,59 +1218,40 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
+      "title": "Trump renames Southern California national forest after John Wayne days after airport removal",
       "source_count": 3,
       "regions": [
         "アメリカ",
-        "世界",
-        "中東"
+        "世界"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-07T09:34:52+00:00",
-      "updated_at": "2026-12-07T15:54:47.936296+00:00",
+      "latest_at": "2026-12-07T15:50:21+00:00",
+      "updated_at": "2026-12-07T18:51:51.089072+00:00",
       "sources": [
         {
-          "source": "BBC Middle East",
-          "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
-          "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-07T09:34:52+00:00"
+          "source": "Las Vegas Review-Journal",
+          "title": "Trump renames Southern California national forest after John Wayne days after airport removal",
+          "url": "https://www.reviewjournal.com/news/nation-and-world/trump-renames-southern-california-national-forest-after-john-wayne-days-after-airport-removal-3923763/",
+          "published_at": "2026-12-07T15:50:21+00:00"
         },
         {
-          "source": "The Post and Courier",
-          "title": "Israel's Eisenkot announces new government in bid to unseat Netanyahu",
-          "url": "https://www.postandcourier.com/nation-world/news/israels-eisenkot-announces-new-government-in-bid-to-unseat-netanyahu/article_e3623f30-7e3b-4d8b-a2a3-28bc659fd9da.html",
-          "published_at": "2026-12-07T09:00:00+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Context as Eisenkot says he has formed a new government in Israel",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/context-as-eisenkot-says-he-has-formed-a-new-government-in-israel?traffic_source=rss",
-          "published_at": "2026-12-07T01:22:26+00:00"
+          "source": "Honolulu Star-Advertiser",
+          "title": "Trump renames SoCal landmarks for John Wayne in airport clash",
+          "url": "https://www.staradvertiser.com/2026/12/07/breaking-news/trump-renames-socal-landmarks-for-john-wayne-in-airport-clash/",
+          "published_at": "2026-12-07T15:00:00+00:00"
         },
         {
           "source": "Al Jazeera English",
-          "title": "Eisenkot announces new government in Israel",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/eisenkot-announces-new-government-in-israel?traffic_source=rss",
-          "published_at": "2026-12-06T21:05:56+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Israel coalition live: Eisenkot reaches agreement to form new government",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/israel-coalition-live-eisenkot-reaches-agreement-to-form-new-government?traffic_source=rss",
-          "published_at": "2026-12-06T19:37:35+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Eisenkot says Israel emergency government clinched, ousting Netanyahu",
-          "url": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel?traffic_source=rss",
-          "published_at": "2026-12-06T19:28:45+00:00"
+          "title": "Trump mocks California county, renames forest after John Wayne",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-mocks-california-county-renames-forest-after-john-wayne?traffic_source=rss",
+          "published_at": "2026-12-05T05:03:35+00:00"
         }
       ]
     },
     {
-      "id": "e5b28465be4ae939",
-      "signature": "e5b28465be4ae939",
+      "id": "6314a394c0b92cef",
+      "signature": "6314a394c0b92cef",
       "labels": [
         "複数社一致"
       ],
@@ -1290,27 +1263,104 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Chuck Schumer to retire in 2028, ending nearly 50 years in Congress",
+      "title": "2 Cleveland Guardians pitchers convicted in gambling conspiracy",
       "source_count": 2,
       "regions": [
         "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-07T14:30:00+00:00",
-      "updated_at": "2026-12-07T15:54:47.936314+00:00",
+      "latest_at": "2026-12-07T18:04:27+00:00",
+      "updated_at": "2026-12-07T18:51:51.089084+00:00",
       "sources": [
         {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Chuck Schumer to retire in 2028, ending nearly 50 years in Congress",
-          "url": "https://www.stltoday.com/news/nation-world/government-politics/article_c4e5f93c-48f7-51a1-9609-2e0b8ef99fe0.html",
-          "published_at": "2026-12-07T14:30:00+00:00"
+          "source": "Las Vegas Review-Journal",
+          "title": "2 Cleveland Guardians pitchers convicted in gambling conspiracy",
+          "url": "https://www.reviewjournal.com/crime/courts/2-cleveland-guardians-pitchers-convicted-in-gambling-conspiracy-3923805/",
+          "published_at": "2026-12-07T18:04:27+00:00"
         },
         {
-          "source": "The Post and Courier",
-          "title": "Schumer announces he won’t run in ‘28 after nearly 50 decades in Congress",
-          "url": "https://www.postandcourier.com/nation-world/news/schumer-announces-he-won-t-run-in-28-after-nearly-50-decades-in-congress/article_5b96d9af-d807-434f-8685-1b0c432dc1f5.html",
-          "published_at": "2026-12-07T09:00:00+00:00"
+          "source": "Bangor Daily News",
+          "title": "Cleveland Guardians pitchers Emmanuel Clase and Luis Ortiz convicted in gambling conspiracy",
+          "url": "https://www.bangordailynews.com/2026/12/07/nation/cleveland-guardians-pitchers-emmanuel-clase-and-luis-ortiz-convicted-in-gambling-conspiracy/",
+          "published_at": "2026-12-07T17:39:42+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3f9eab14b78c07cd",
+      "signature": "3f9eab14b78c07cd",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "$300 million TikTok settlement went to Trump’s D.C. projects",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-07T17:30:00+00:00",
+      "updated_at": "2026-12-07T18:51:51.089094+00:00",
+      "sources": [
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "$300 million TikTok settlement went to Trump’s D.C. projects",
+          "url": "https://www.staradvertiser.com/2026/12/07/breaking-news/300-million-tiktok-settlement-went-to-trumps-d-c-projects/",
+          "published_at": "2026-12-07T17:30:00+00:00"
+        },
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Trump administration used $300 million TikTok settlement to fund D.C. makeover",
+          "url": "https://www.inquirer.com/politics/nation/trump-administration-tiktok-settlement-20261207.html",
+          "published_at": "2026-12-07T13:22:16+00:00"
+        }
+      ]
+    },
+    {
+      "id": "22a0ae65f03af876",
+      "signature": "22a0ae65f03af876",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Government declares Nigeria Ebola-free after 42 days without infection",
+      "source_count": 2,
+      "regions": [
+        "アフリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-07T16:22:49+00:00",
+      "updated_at": "2026-12-07T18:51:51.089104+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Government declares Nigeria Ebola-free after 42 days without infection",
+          "url": "https://www.aljazeera.com/news/2026/12/7/government-declares-nigeria-ebola-free-after-42-days-without-infection?traffic_source=rss",
+          "published_at": "2026-12-07T16:22:49+00:00"
+        },
+        {
+          "source": "BBC Africa",
+          "title": "Nigeria declared free of Ebola after 42-day monitoring period",
+          "url": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-07T11:52:50+00:00"
         }
       ]
     },
@@ -1336,7 +1386,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T12:30:00+00:00",
-      "updated_at": "2026-12-07T15:54:47.936328+00:00",
+      "updated_at": "2026-12-07T18:51:51.089114+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1374,7 +1424,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T11:53:24+00:00",
-      "updated_at": "2026-12-07T15:54:47.936343+00:00",
+      "updated_at": "2026-12-07T18:51:51.089125+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1387,6 +1437,63 @@
           "title": "North Korea calls on its citizens to crowdfund warship construction",
           "url": "https://www.theguardian.com/world/2026/dec/07/north-korea-crowdfunding-warship-construction-smartphone-app-kim-jong-un",
           "published_at": "2026-12-07T05:58:28+00:00"
+        }
+      ]
+    },
+    {
+      "id": "562d2579db4ad8c5",
+      "signature": "562d2579db4ad8c5",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
+      "source_count": 2,
+      "regions": [
+        "世界",
+        "中東"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-07T09:34:52+00:00",
+      "updated_at": "2026-12-07T18:51:51.089161+00:00",
+      "sources": [
+        {
+          "source": "BBC Middle East",
+          "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
+          "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-07T09:34:52+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Context as Eisenkot says he has formed a new government in Israel",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/context-as-eisenkot-says-he-has-formed-a-new-government-in-israel?traffic_source=rss",
+          "published_at": "2026-12-07T01:22:26+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Eisenkot announces new government in Israel",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/eisenkot-announces-new-government-in-israel?traffic_source=rss",
+          "published_at": "2026-12-06T21:05:56+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Israel coalition live: Eisenkot reaches agreement to form new government",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/israel-coalition-live-eisenkot-reaches-agreement-to-form-new-government?traffic_source=rss",
+          "published_at": "2026-12-06T19:37:35+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Eisenkot says Israel emergency government clinched, ousting Netanyahu",
+          "url": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel?traffic_source=rss",
+          "published_at": "2026-12-06T19:28:45+00:00"
         }
       ]
     },
@@ -1413,7 +1520,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T01:14:39+00:00",
-      "updated_at": "2026-12-07T15:54:47.936356+00:00",
+      "updated_at": "2026-12-07T18:51:51.089174+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1452,7 +1559,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-05T06:05:38+00:00",
-      "updated_at": "2026-12-07T15:54:47.936370+00:00",
+      "updated_at": "2026-12-07T18:51:51.089184+00:00",
       "sources": [
         {
           "source": "BBC Asia",
