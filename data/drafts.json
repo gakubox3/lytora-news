@@ -1,26 +1,140 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-06T21:36:29.062804+00:00",
+  "generated_at": "2026-12-07T00:35:32.149867+00:00",
   "api_usage": {
-    "date": "2026-12-06",
-    "calls": 24,
+    "date": "2026-12-07",
+    "calls": 8,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 39,
+  "count": 43,
   "drafts": [
+    {
+      "id": "80ab86479f0e968e",
+      "signature": "80ab86479f0e968e",
+      "labels": [
+        "複数社一致",
+        "食い違いあり"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "米軍、中東で墜落したF-16戦闘機について別の米軍機による「不正確なターゲティング」が原因と発表",
+      "summary_ja": "ホルムズ海峡付近やイラン近海において、米軍のF-16戦闘機が墜落した。初期の米軍の評価や発表によると、別の米国の航空機による「不正確なターゲティング」が原因とされている。パイロットは緊急脱出し、無事に救助されたことが確認されている。ペンタゴンは今後は「友軍誤撃（フレンドリー・ファイヤー）」という用語を使用しない方針を示している。また、イラン側は墜落したパイロットの救助に使われたとされる無人艇を拿捕したと主張している。",
+      "check": {
+        "agreed": [
+          "米軍のF-16戦闘機が中東（ホルムズ海峡付近／イラン近海）で墜落したこと",
+          "別の米国の航空機による「不正確なターゲティング」が原因であると米軍が発表したこと",
+          "パイロットが無事に救助され、状態が良好であること"
+        ],
+        "discrepancies": [
+          "当初の報道では敵の火砲や技術的不具合が調査対象とされていたが、その後の発表で別の米軍機による誤認（不正確なターゲティング）に特定された点",
+          "イラン側がF-16パイロットを救助したとされる米国製シードローン（無人艇）を拿捕したと主張している点"
+        ],
+        "unconfirmed": [
+          "墜落した航空機の正確な損失数や、紛争全体における米軍機の被害に関する詳細な全容",
+          "誤認を引き起こした詳細な経緯や、当該のもう1機の米軍機の具体的な特定"
+        ]
+      },
+      "title": "Iran war live: US says F-16 downed near Hormuz hit by another US aircraft",
+      "source_count": 4,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [
+        "Oman"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-07T00:00:00+00:00",
+      "updated_at": "2026-12-07T00:35:24.715346+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Iran war live: US says F-16 downed near Hormuz hit by another US aircraft",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft?traffic_source=rss",
+          "published_at": "2026-12-07T00:00:00+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "US says F-16 likely downed by ‘incorrect targeting’ near Iran",
+          "url": "https://www.aljazeera.com/news/2026/12/6/us-says-f-16-likely-downed-by-incorrect-targeting-near-iran?traffic_source=rss",
+          "published_at": "2026-12-06T23:36:49+00:00"
+        },
+        {
+          "source": "Anchorage Daily News",
+          "title": "F-16 crashed in the Mideast after ‘incorrect targeting’ by another U.S. aircraft, military says",
+          "url": "https://www.adn.com/nation-world/2026/12/06/f-16-crashed-in-the-mideast-after-incorrect-targeting-by-another-us-aircraft-military-says/",
+          "published_at": "2026-12-06T22:40:15+00:00"
+        },
+        {
+          "source": "Las Vegas Review-Journal",
+          "title": "F-16 crashed in the Mideast after ‘incorrect targeting’ by another US aircraft, military says",
+          "url": "https://www.reviewjournal.com/news/nation-and-world/f-16-crashed-in-the-mideast-after-incorrect-targeting-by-another-us-aircraft-military-says-3923534/",
+          "published_at": "2026-12-06T21:59:58+00:00"
+        },
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "U.S. military says F-16 went down in the Mideast after ‘incorrect targeting’ by another U.S. aircraft",
+          "url": "https://www.inquirer.com/news/nation-world/f16-down-strait-hormuz-friendly-fire-incorrect-targeting-pilot-safe-20261206.html",
+          "published_at": "2026-12-06T21:22:21+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Iran says it seized US sea drone that rescued downed F-16 pilot",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/iran-says-it-seized-us-sea-drone-that-rescued-downed-f-16-pilot?traffic_source=rss",
+          "published_at": "2026-12-06T10:23:58+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
+          "url": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war?traffic_source=rss",
+          "published_at": "2026-12-05T22:16:18+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "US F-16 aircraft downed near Hormuz: What happened and how?",
+          "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how?traffic_source=rss",
+          "published_at": "2026-12-05T11:29:30+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-says-us-f-16-pilot-rescued-after-crash-near-strait-of-hormuz?traffic_source=rss",
+          "published_at": "2026-12-05T04:16:28+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
+          "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
+          "published_at": "2026-12-05T02:14:48+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Iran war live: US Air Force F-16 crashes near Strait of Hormuz",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
+          "published_at": "2026-12-05T00:00:00+00:00"
+        }
+      ]
+    },
     {
       "id": "ca5773aaa0655e84",
       "signature": "ca5773aaa0655e84",
       "labels": [
         "複数社一致"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "CFPトーナメント表の勝者と敗者：ウェイクフォレスト大学がシード権を獲得、インディアナ大学はアウェーへ",
+      "summary_ja": "12チームによる大学フットボール・プレーオフ（CFP）のトーナメント表が発表された。ジョージア大学、ユタ大学、ノートルダム大学、ウェイクフォレスト大学がトップ4を占めた。今回の発表では、目立った論争や議論、不満は生じなかったと報じられている。ウェイクフォレスト大学がシード（バイ）を獲得した一方、インディアナ大学はアウェーでの戦いを言い渡された。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "12チームによる大学フットボール・プレーオフ（CFP）のトーナメント表が発表されたこと",
+          "ジョージア大学、ユタ大学、ノートルダム大学、ウェイクフォレスト大学がトップ4であること",
+          "発表に際して目立った論争や議論、不満がなかったこと",
+          "ウェイクフォレスト大学がバイ（シード）を獲得し、インディアナ大学がアウェーに向かうこと"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "トップ4以外のチームの具体的な対戦カードや順位の詳細",
+          "インディアナ大学の対戦相手や試合開催地"
+        ]
       },
       "title": "CFP bracket winners and losers: Wake Forest gets bye, Indiana told to hit the road",
       "source_count": 2,
@@ -32,7 +146,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T19:45:00+00:00",
-      "updated_at": "2026-12-06T21:36:29.062388+00:00",
+      "updated_at": "2026-12-07T00:35:26.521866+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -54,13 +168,22 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "エクアドルで地すべりが発生し、家族の家が埋もれて子供5人が死亡",
+      "summary_ja": "エクアドルにおいて、エルニーニョに関連するとみられる大雨により地すべりが発生し、ある家族の家が埋もれて子供5人が死亡した。さらに、同国の沿岸部では洪水も発生し、少なくとも3人が死亡したと報じられている。これらの被害はいずれも大雨に関連していると伝えられている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "エクアドルで大雨に関連する災害が発生したこと",
+          "地すべりにより家族の家が埋まり、子供5人が死亡したこと",
+          "沿岸部での洪水等により、少なくとも計3人が死亡したこと",
+          "一連の災害がエルニーニョに関連していること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "被災した家族の具体的な身元や状況",
+          "死傷者の最終的な総数",
+          "被害を受けた地域の詳細な範囲"
+        ]
       },
       "title": "Five children killed as landslide buries family home in Ecuador",
       "source_count": 1,
@@ -72,7 +195,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T21:17:08+00:00",
-      "updated_at": "2026-12-06T21:36:29.062415+00:00",
+      "updated_at": "2026-12-07T00:35:27.821328+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -88,13 +211,20 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "カレッジフットボールプレーオフの12チーム：チーム別概要",
+      "summary_ja": "ラスベガス・レビュー・ジャーナル紙は、カレッジフットボールプレーオフに出場する12チームのチーム別概要を報じている。ジョージア大学は委員会により第1シードとしてポストシーズンに臨むとされている。同チームはクォーターバックのガナー・ストックトンが率いており、1試合平均42.4得点を記録するオフェンスの中心となっている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "ジョージア大学が委員会選出の第1チーム（第1シード）としてポストシーズンに向かうこと",
+          "オフェンスの司令塔がクォーターバックのガナー・ストックトンであること",
+          "オフェンスの平均得点が1試合あたり42.4点であること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "他の11チームの具体的な名称や詳細な成績",
+          "プレーオフの全般的なトーナメント表や今後の対戦スケジュール"
+        ]
       },
       "title": "Who are the 12 teams in College Football Playoffs? Team-by-team capsules",
       "source_count": 1,
@@ -106,7 +236,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T20:18:42+00:00",
-      "updated_at": "2026-12-06T21:36:29.062428+00:00",
+      "updated_at": "2026-12-07T00:35:29.136501+00:00",
       "sources": [
         {
           "source": "Las Vegas Review-Journal",
@@ -122,11 +252,17 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "ジョージア、ユタ、ノートルダム、ウェイクフォレストが大学フットボール・プレーオフのブラケット上位に立ち、USCやタイドは選外となる",
+      "summary_ja": "ジョージアがアトランタでのピーチボウルを選択すると予想されている。1回戦は12月18日から19日にかけて開催される予定である。決勝戦は1月25日にラスベガスで行われる予定である。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "ジョージア、ユタ、ノートルダム、ウェイクフォレストが大学フットボール・プレーオフのブラケット上位に入ったこと",
+          "USCやタイドが選外となったこと",
+          "ジョージアがアトランタのピーチボウルを選択すると予想されていること",
+          "1回戦が12月18日〜19日に開催されること",
+          "決勝戦が1月25日にラスベガスで行われること"
+        ],
         "discrepancies": [],
         "unconfirmed": []
       },
@@ -140,7 +276,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T18:00:48+00:00",
-      "updated_at": "2026-12-06T21:36:29.062439+00:00",
+      "updated_at": "2026-12-07T00:35:30.247021+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -156,13 +292,20 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "最終CFPランキングが発表され、ジョージアが首位に",
+      "summary_ja": "大学フットボール・プレーオフ（CFP）の最終ランキングおよび12チームによるトーナメント表が日曜日付で発表された。首位にはジョージア・ブルドッグスが選出されている。なお、CFPの決勝戦は1月25日にアレジアント・スタジアムで開催される予定である。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "最終CFPランキングおよび12チームのブラケット（トーナメント表）が日曜日に発表されたこと",
+          "ジョージアが首位（トップ）であること",
+          "CFP決勝戦が1月25日にアレジアント・スタジアムで行われること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "ジョージア以外の具体的な出場チームや順位の詳細",
+          "ランキング発表や試合開催に関するその他の詳細な背景情報"
+        ]
       },
       "title": "It’s Georgia and everyone else as final CFP rankings released",
       "source_count": 1,
@@ -174,7 +317,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T17:42:02+00:00",
-      "updated_at": "2026-12-06T21:36:29.062449+00:00",
+      "updated_at": "2026-12-07T00:35:31.195623+00:00",
       "sources": [
         {
           "source": "Las Vegas Review-Journal",
@@ -208,7 +351,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T14:03:59+00:00",
-      "updated_at": "2026-12-06T21:36:29.062459+00:00",
+      "updated_at": "2026-12-07T00:35:32.149285+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -242,7 +385,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T13:08:52+00:00",
-      "updated_at": "2026-12-06T21:36:29.062469+00:00",
+      "updated_at": "2026-12-07T00:35:32.149320+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -276,7 +419,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T13:00:00+00:00",
-      "updated_at": "2026-12-06T21:36:29.062481+00:00",
+      "updated_at": "2026-12-07T00:35:32.149337+00:00",
       "sources": [
         {
           "source": "The Salt Lake Tribune",
@@ -310,7 +453,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T12:19:57+00:00",
-      "updated_at": "2026-12-06T21:36:29.062490+00:00",
+      "updated_at": "2026-12-07T00:35:32.149351+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -344,7 +487,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T10:25:33+00:00",
-      "updated_at": "2026-12-06T21:36:29.062499+00:00",
+      "updated_at": "2026-12-07T00:35:32.149364+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -378,7 +521,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T07:15:07+00:00",
-      "updated_at": "2026-12-06T21:36:29.062507+00:00",
+      "updated_at": "2026-12-07T00:35:32.149377+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -418,78 +561,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T05:45:29+00:00",
-      "updated_at": "2026-12-06T21:36:29.062515+00:00",
+      "updated_at": "2026-12-07T00:35:32.149390+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Heavy rains trigger floods and landslides in Ecuador as El Nino intensifies",
           "url": "https://www.aljazeera.com/news/2026/12/6/heavy-rains-trigger-floods-and-landslides-in-ecuador-as-el-nino-intensifies?traffic_source=rss",
           "published_at": "2026-12-06T05:45:29+00:00"
-        }
-      ]
-    },
-    {
-      "id": "194570ab954043fe",
-      "signature": "194570ab954043fe",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "ホルムズ海峡付近で米軍のF-16戦闘機が墜落、パイロットは救出",
-      "summary_ja": "ホルムズ海峡付近（オマーン近海含む）で米軍のF-16戦闘機が墜落した。トランプ米大統領は、パイロットが無事に救出され「良好な状態」であると確認した。墜落の原因については、敵の攻撃によるものか技術的な不具合によるものか、調査が進められている。また、2月の米・イスラエルによるイランとの戦争開始以降、主に無人機を含めて少なくとも82機の米航空機が失われたか損害を受けたと報じられている。",
-      "check": {
-        "agreed": [
-          "米軍のF-16戦闘機がホルムズ海峡付近で墜落したこと",
-          "パイロットが救出されたこと",
-          "墜落の原因について調査中であること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "敵の攻撃によって墜落したのか、技術的な不具合によるものなのかという原因の詳細",
-          "イランとの戦争開始以降に損失・損害を受けた米航空機の正確な総数（少なくとも82機と報じられているが確認中）"
-        ]
-      },
-      "title": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Oman"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-05T22:16:18+00:00",
-      "updated_at": "2026-12-06T21:36:29.062538+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
-          "url": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war?traffic_source=rss",
-          "published_at": "2026-12-05T22:16:18+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "US F-16 aircraft downed near Hormuz: What happened and how?",
-          "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how?traffic_source=rss",
-          "published_at": "2026-12-05T11:29:30+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-says-us-f-16-pilot-rescued-after-crash-near-strait-of-hormuz?traffic_source=rss",
-          "published_at": "2026-12-05T04:16:28+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-          "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-          "published_at": "2026-12-05T02:14:48+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Iran war live: US Air Force F-16 crashes near Strait of Hormuz",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
-          "published_at": "2026-12-05T00:00:00+00:00"
         }
       ]
     },
@@ -523,7 +601,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T14:15:48+00:00",
-      "updated_at": "2026-12-06T21:36:29.062549+00:00",
+      "updated_at": "2026-12-07T00:35:32.149406+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -563,7 +641,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T12:31:31+00:00",
-      "updated_at": "2026-12-06T21:36:29.062557+00:00",
+      "updated_at": "2026-12-07T00:35:32.149420+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -605,7 +683,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T10:42:21+00:00",
-      "updated_at": "2026-12-06T21:36:29.062566+00:00",
+      "updated_at": "2026-12-07T00:35:32.149433+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -646,7 +724,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T08:57:59+00:00",
-      "updated_at": "2026-12-06T21:36:29.062574+00:00",
+      "updated_at": "2026-12-07T00:35:32.149445+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -685,7 +763,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T21:33:05+00:00",
-      "updated_at": "2026-12-06T21:36:29.062582+00:00",
+      "updated_at": "2026-12-07T00:35:32.149458+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -725,7 +803,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T21:04:24+00:00",
-      "updated_at": "2026-12-06T21:36:29.062590+00:00",
+      "updated_at": "2026-12-07T00:35:32.149472+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -767,7 +845,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T14:55:25+00:00",
-      "updated_at": "2026-12-06T21:36:29.062599+00:00",
+      "updated_at": "2026-12-07T00:35:32.149485+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -808,7 +886,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T07:36:12+00:00",
-      "updated_at": "2026-12-06T21:36:29.062607+00:00",
+      "updated_at": "2026-12-07T00:35:32.149498+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -849,7 +927,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T19:10:57+00:00",
-      "updated_at": "2026-12-06T21:36:29.062615+00:00",
+      "updated_at": "2026-12-07T00:35:32.149511+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -889,7 +967,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:46:35+00:00",
-      "updated_at": "2026-12-06T21:36:29.062623+00:00",
+      "updated_at": "2026-12-07T00:35:32.149524+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -929,7 +1007,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:26:47+00:00",
-      "updated_at": "2026-12-06T21:36:29.062636+00:00",
+      "updated_at": "2026-12-07T00:35:32.149538+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -971,7 +1049,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T13:56:25+00:00",
-      "updated_at": "2026-12-06T21:36:29.062645+00:00",
+      "updated_at": "2026-12-07T00:35:32.149551+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1005,7 +1083,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T09:28:18+00:00",
-      "updated_at": "2026-12-06T21:36:29.062653+00:00",
+      "updated_at": "2026-12-07T00:35:32.149565+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1047,7 +1125,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:31:39+00:00",
-      "updated_at": "2026-12-06T21:36:29.062661+00:00",
+      "updated_at": "2026-12-07T00:35:32.149578+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1081,7 +1159,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T17:17:36+00:00",
-      "updated_at": "2026-12-06T21:36:29.062670+00:00",
+      "updated_at": "2026-12-07T00:35:32.149591+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1121,7 +1199,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:47:29+00:00",
-      "updated_at": "2026-12-06T21:36:29.062677+00:00",
+      "updated_at": "2026-12-07T00:35:32.149603+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1162,7 +1240,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T19:37:09+00:00",
-      "updated_at": "2026-12-06T21:36:29.062689+00:00",
+      "updated_at": "2026-12-07T00:35:32.149616+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1173,8 +1251,8 @@
       ]
     },
     {
-      "id": "b0e6c6aeda991f37",
-      "signature": "b0e6c6aeda991f37",
+      "id": "675770202146235a",
+      "signature": "675770202146235a",
       "labels": [
         "複数社一致"
       ],
@@ -1195,7 +1273,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-06T21:10:00+00:00",
-      "updated_at": "2026-12-06T21:36:29.062711+00:00",
+      "updated_at": "2026-12-07T00:35:32.149654+00:00",
       "sources": [
         {
           "source": "Honolulu Star-Advertiser",
@@ -1210,6 +1288,12 @@
           "published_at": "2026-12-06T20:04:37+00:00"
         },
         {
+          "source": "The Post and Courier",
+          "title": "U.S. Senate Democratic leader Chuck Schumer to retire in 2028",
+          "url": "https://www.postandcourier.com/aikenstandard/zz_print_only/u-s-senate-democratic-leader-chuck-schumer-to-retire-in-2028/article_78bdeb24-b4d2-47ae-8ec1-caa517ed9a1b.html",
+          "published_at": "2026-12-06T18:42:00+00:00"
+        },
+        {
           "source": "Al Jazeera English",
           "title": "US Senator Chuck Schumer announces his retirement after 2028 election",
           "url": "https://www.aljazeera.com/news/2026/12/6/us-senator-chuck-schumer-announces-his-retirement-in-2029?traffic_source=rss",
@@ -1220,12 +1304,121 @@
           "title": "Chuck Schumer will not seek reelection in 2028 after bid to oust him as Senate Democratic leader",
           "url": "https://www.adn.com/nation-world/2026/12/06/chuck-schumer-will-not-seek-reelection-in-2028-after-bid-to-oust-him-as-senate-democratic-leader/",
           "published_at": "2026-12-06T11:15:12+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9fd29928e9e6f128",
+      "signature": "9fd29928e9e6f128",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Israeli military kills chief of Hamas’ armed wing in Gaza strike",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
+        "中東"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-07T00:22:00+00:00",
+      "updated_at": "2026-12-07T00:35:32.149674+00:00",
+      "sources": [
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Israeli military kills chief of Hamas’ armed wing in Gaza strike",
+          "url": "https://www.staradvertiser.com/2026/12/06/breaking-news/israeli-military-kills-chief-of-hamas-armed-wing-in-gaza-strike/",
+          "published_at": "2026-12-07T00:22:00+00:00"
         },
         {
-          "source": "Bangor Daily News",
-          "title": "Chuck Schumer will not seek reelection in 2028",
-          "url": "https://www.bangordailynews.com/2026/12/06/nation/chuck-schumer-will-not-seek-reelection-in-2028-after-bid-to-oust-him-as-senate-democratic-leader/",
-          "published_at": "2026-12-06T10:45:23+00:00"
+          "source": "BBC Middle East",
+          "title": "Hamas military chief killed in overnight Gaza strike",
+          "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-06T12:17:02+00:00"
+        }
+      ]
+    },
+    {
+      "id": "f124e585529cf567",
+      "signature": "f124e585529cf567",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "How to make beef pot pie, and other easy one-dish meals",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-06T23:15:00+00:00",
+      "updated_at": "2026-12-07T00:35:32.149693+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "How to make beef pot pie, and other easy one-dish meals",
+          "url": "https://www.stltoday.com/life-entertainment/nation-world/food-drink/article_0d7cc874-f149-5dca-be44-11f37853e210.html",
+          "published_at": "2026-12-06T23:15:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "How to make beef pot pie, and other easy one-dish meals",
+          "url": "https://buffalonews.com/life-entertainment/nation-world/food-drink/article_f3b829bb-ab3b-5edd-b96e-49112cad6e0f.html",
+          "published_at": "2026-12-06T23:15:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "7f10c9cfb97da279",
+      "signature": "7f10c9cfb97da279",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Scientists break the code of a bird eggshell's biomechanics",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-06T22:30:00+00:00",
+      "updated_at": "2026-12-07T00:35:32.149710+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Scientists break the code of a bird eggshell's biomechanics",
+          "url": "https://www.stltoday.com/news/nation-world/science/article_858da617-e18b-5ca2-8eff-4e8ba89c2b3f.html",
+          "published_at": "2026-12-06T22:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Scientists break the code of a bird eggshell's biomechanics",
+          "url": "https://buffalonews.com/news/nation-world/science/article_c3f50843-94e9-51dd-b97a-43d20daaabd3.html",
+          "published_at": "2026-12-06T22:30:00+00:00"
         }
       ]
     },
@@ -1251,7 +1444,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-06T20:30:00+00:00",
-      "updated_at": "2026-12-06T21:36:29.062724+00:00",
+      "updated_at": "2026-12-07T00:35:32.149728+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1264,6 +1457,44 @@
           "title": "Vatican panel faults Catholic Church for 'gaslighting' abuse victims",
           "url": "https://buffalonews.com/life-entertainment/nation-world/faith-values/article_5a769e4e-eda8-5f97-9f0b-79e85b910283.html",
           "published_at": "2026-12-06T20:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "df1f1288b0799cc1",
+      "signature": "df1f1288b0799cc1",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Mizzou football headed to Texas Bowl, will face Baylor",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-06T20:00:00+00:00",
+      "updated_at": "2026-12-07T00:35:32.149745+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Mizzou football headed to Texas Bowl, will face Baylor",
+          "url": "https://www.stltoday.com/sports/college/mizzou/article_ab63b108-a9bc-4d6b-a5e1-ff2c1557107f.html",
+          "published_at": "2026-12-06T20:00:00+00:00"
+        },
+        {
+          "source": "Wisconsin State Journal",
+          "title": "Wisconsin football headed to Citrus Bowl, will face SEC opponent",
+          "url": "https://madison.com/sports/college/football/article_9ebd2e11-7479-536e-a203-1da88350024a.html",
+          "published_at": "2026-12-06T19:35:00+00:00"
         }
       ]
     },
@@ -1289,7 +1520,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-06T19:30:00+00:00",
-      "updated_at": "2026-12-06T21:36:29.062736+00:00",
+      "updated_at": "2026-12-07T00:35:32.149761+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1327,7 +1558,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-06T18:30:00+00:00",
-      "updated_at": "2026-12-06T21:36:29.062748+00:00",
+      "updated_at": "2026-12-07T00:35:32.149777+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1365,7 +1596,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-06T15:30:00+00:00",
-      "updated_at": "2026-12-06T21:36:29.062758+00:00",
+      "updated_at": "2026-12-07T00:35:32.149795+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1403,7 +1634,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-06T14:30:00+00:00",
-      "updated_at": "2026-12-06T21:36:29.062769+00:00",
+      "updated_at": "2026-12-07T00:35:32.149812+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1441,7 +1672,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-06T12:30:00+00:00",
-      "updated_at": "2026-12-06T21:36:29.062779+00:00",
+      "updated_at": "2026-12-07T00:35:32.149828+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1480,7 +1711,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-05T06:05:38+00:00",
-      "updated_at": "2026-12-06T21:36:29.062790+00:00",
+      "updated_at": "2026-12-07T00:35:32.149846+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1518,7 +1749,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-04T08:20:17+00:00",
-      "updated_at": "2026-12-06T21:36:29.062802+00:00",
+      "updated_at": "2026-12-07T00:35:32.149863+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
