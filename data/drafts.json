@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-07T00:35:32.149867+00:00",
+  "generated_at": "2026-12-07T03:55:01.375541+00:00",
   "api_usage": {
     "date": "2026-12-07",
-    "calls": 13,
+    "calls": 21,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 43,
+  "count": 45,
   "drafts": [
     {
       "id": "80ab86479f0e968e",
@@ -44,7 +44,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T00:00:00+00:00",
-      "updated_at": "2026-12-07T00:35:24.715346+00:00",
+      "updated_at": "2026-12-07T03:54:54.520084+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -115,29 +115,28 @@
       ]
     },
     {
-      "id": "ca5773aaa0655e84",
-      "signature": "ca5773aaa0655e84",
+      "id": "6751da00e07d5ddc",
+      "signature": "6751da00e07d5ddc",
       "labels": [
         "複数社一致"
       ],
       "check_status": "gemini",
-      "headline_ja": "CFPトーナメント表の勝者と敗者：ウェイクフォレスト大学がシード権を獲得、インディアナ大学はアウェーへ",
-      "summary_ja": "12チームによる大学フットボール・プレーオフ（CFP）のトーナメント表が発表された。ジョージア大学、ユタ大学、ノートルダム大学、ウェイクフォレスト大学がトップ4を占めた。今回の発表では、目立った論争や議論、不満は生じなかったと報じられている。ウェイクフォレスト大学がシード（バイ）を獲得した一方、インディアナ大学はアウェーでの戦いを言い渡された。",
+      "headline_ja": "12チームによるカレッジフットボール・プレーオフのトーナメント表が発表され、ジョージア、ユタ、ノートルダム、ウェイクフォレストが上位4チームとなった",
+      "summary_ja": "12チームによるカレッジフットボール・プレーオフのトーナメント表が発表された。ジョージア、ユタ、ノートルダム、ウェイクフォレストがトップ4に入っている。今回のトーナメント表発表には、特筆すべき論争や議論、不満は生じなかったと報じられている。各媒体の記事では、ウェイクフォレストがバイ（シード権など）を獲得し、インディアナがアウェーでの戦いになると伝えられている。",
       "check": {
         "agreed": [
-          "12チームによる大学フットボール・プレーオフ（CFP）のトーナメント表が発表されたこと",
-          "ジョージア大学、ユタ大学、ノートルダム大学、ウェイクフォレスト大学がトップ4であること",
-          "発表に際して目立った論争や議論、不満がなかったこと",
-          "ウェイクフォレスト大学がバイ（シード）を獲得し、インディアナ大学がアウェーに向かうこと"
+          "ジョージア、ユタ、ノートルダム、ウェイクフォレストが12チームのプレーオフのトップ4であること",
+          "トーナメント表の発表に際して目立った論争や議論、不満がなかったこと",
+          "ウェイクフォレストがバイを獲得し、インディアナに関する移動や対戦の言及があること"
         ],
         "discrepancies": [],
         "unconfirmed": [
-          "トップ4以外のチームの具体的な対戦カードや順位の詳細",
-          "インディアナ大学の対戦相手や試合開催地"
+          "インディアナの具体的な対戦相手や詳細な移動先",
+          "トップ4以外のチームの具体的な順位や対戦カード"
         ]
       },
-      "title": "CFP bracket winners and losers: Wake Forest gets bye, Indiana told to hit the road",
-      "source_count": 2,
+      "title": "Wake Forest gets bye, Indiana hits the road",
+      "source_count": 3,
       "regions": [
         "アメリカ"
       ],
@@ -145,9 +144,15 @@
         "Georgia"
       ],
       "priority": true,
-      "latest_at": "2026-12-06T19:45:00+00:00",
-      "updated_at": "2026-12-07T00:35:26.521866+00:00",
+      "latest_at": "2026-12-06T22:04:00+00:00",
+      "updated_at": "2026-12-07T03:54:54.520137+00:00",
       "sources": [
+        {
+          "source": "The Post and Courier",
+          "title": "Wake Forest gets bye, Indiana hits the road",
+          "url": "https://www.postandcourier.com/nation-world/sports/wake-forest-gets-bye-indiana-hits-the-road/article_21bf6f2a-1c45-4ef8-8835-b4857ca4971e.html",
+          "published_at": "2026-12-06T22:04:00+00:00"
+        },
         {
           "source": "St. Louis Post-Dispatch",
           "title": "CFP bracket winners and losers: Wake Forest gets bye, Indiana told to hit the road",
@@ -159,6 +164,87 @@
           "title": "CFP bracket winners and losers: Wake Forest gets bye, Indiana told to hit the road",
           "url": "https://buffalonews.com/sports/college/football/article_5d7cd952-e6f4-512a-84b3-edf81f9170b4.html",
           "published_at": "2026-12-06T19:45:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b4b87ff6d5ba4ec2",
+      "signature": "b4b87ff6d5ba4ec2",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "車輪の上の正義：ハラレの新移動式法廷の内部",
+      "summary_ja": "ジンバブエのハラレにおいて、移動式法廷が導入されたと報じられている。この移動式法廷は、司法アクセスが不足しているコミュニティに司法を近づけることを目的としている。報道では、車輪上の正義としてその内部の様子が伝えられている。",
+      "check": {
+        "agreed": [
+          "ジンバブエのハラレに新しい移動式法廷が導入されたこと",
+          "移動式法廷が司法の届きにくいコミュニティに貢献していること"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "移動式法廷の具体的な稼働状況や今後の展開について",
+          "利用者の具体的な反応について"
+        ]
+      },
+      "title": "Justice on wheels: Inside Harare’s new mobile courtroom",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Zimbabwe"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-07T00:04:59+00:00",
+      "updated_at": "2026-12-07T03:54:55.907024+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Justice on wheels: Inside Harare’s new mobile courtroom",
+          "url": "https://www.aljazeera.com/news/2026/12/7/justice-on-wheels-inside-harares-new-mobile-courtroom?traffic_source=rss",
+          "published_at": "2026-12-07T00:04:59+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1e16d5d1a455c7b1",
+      "signature": "1e16d5d1a455c7b1",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "パッカーズがセインツ戦のアウェーゲームで勝利、5つのポイント",
+      "summary_ja": "グリーンベイのディフェンス陣が2つのターンオーバーを奪い、クォーターバックのジョーダン・ラブ選手が3つのタッチダウンパスを投げた。これにより、ニューオーリンズでの試合で余裕のある勝利を収めたと報じられている。この記事では、その試合に関する5つの主なポイントが挙げられている。",
+      "check": {
+        "agreed": [
+          "パッカーズがセインツとのアウェー戦で勝利したこと",
+          "パッカーズのディフェンスが2つのターンオーバーを奪ったこと",
+          "QBジョーダン・ラブが3つのタッチダウンパスを投げたこと"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "勝利の「快適さ（comfortable victory）」の度合いに関する詳細",
+          "挙げられた5つのテイクアウト（主要なポイント）の具体的な内容"
+        ]
+      },
+      "title": "5 takeaways from Packers’ road win over Saints",
+      "source_count": 1,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [
+        "Jordan"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-06T21:42:00+00:00",
+      "updated_at": "2026-12-07T03:54:56.935035+00:00",
+      "sources": [
+        {
+          "source": "Wisconsin State Journal",
+          "title": "5 takeaways from Packers’ road win over Saints",
+          "url": "https://madison.com/sports/professional/nfl/packers/article_dec7588b-7f55-43a4-98f0-ffde10d82a31.html",
+          "published_at": "2026-12-06T21:42:00+00:00"
         }
       ]
     },
@@ -195,7 +281,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T21:17:08+00:00",
-      "updated_at": "2026-12-07T00:35:27.821328+00:00",
+      "updated_at": "2026-12-07T03:54:58.041933+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -236,7 +322,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T20:18:42+00:00",
-      "updated_at": "2026-12-07T00:35:29.136501+00:00",
+      "updated_at": "2026-12-07T03:54:58.042002+00:00",
       "sources": [
         {
           "source": "Las Vegas Review-Journal",
@@ -276,7 +362,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T18:00:48+00:00",
-      "updated_at": "2026-12-07T00:35:30.247021+00:00",
+      "updated_at": "2026-12-07T03:54:58.042022+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -317,7 +403,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T17:42:02+00:00",
-      "updated_at": "2026-12-07T00:35:31.195623+00:00",
+      "updated_at": "2026-12-07T03:54:58.042042+00:00",
       "sources": [
         {
           "source": "Las Vegas Review-Journal",
@@ -333,13 +419,17 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "イエメン担当の元米国特使が米国によるさらなる関与を主張",
+      "summary_ja": "アル・ジャジーラの報道によると、元米国イエメン特使が、イエメンの危機解決において米国がより積極的な役割を果たすべきであるとの見解を示したという。この発言は、同氏への取材や動画ニュース等を通じて伝えられている。報道では、米国の今後の関与のあり方についての議論が報じられている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "元米国イエメン特使が米国のより積極的な関与を求めている点"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "米政府が実際にどのように対応を検討しているかについての詳細は確認されていない"
+        ]
       },
       "title": "Former envoy to Yemen says US should be more involved",
       "source_count": 1,
@@ -351,7 +441,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T14:03:59+00:00",
-      "updated_at": "2026-12-07T00:35:32.149285+00:00",
+      "updated_at": "2026-12-07T03:54:58.042058+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -367,13 +457,20 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "ヒズボラによる「存亡にかかわる」抗議活動が続く中、レバノンは緊迫状態",
+      "summary_ja": "レバノンではヒズボラに関連する抗議活動が続けられている。アナリストらによれば、ヒズボラはこの抗議活動を存亡にかかわるものと捉えているという。一方で、現時点の治安状況については、制御不能な状態には陥っていないと伝えられている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "レバノンにおいてヒズボラに関する抗議活動が継続していること",
+          "アナリストがこの抗議活動を「存亡にかかわる」ものと見なしていること",
+          "治安状況はまだ制御不能には陥っていないとされていること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "抗議活動が激化した場合の具体的な治安の行方",
+          "ヒズボラや当局による今後の具体的な対応策"
+        ]
       },
       "title": "Lebanon on edge as Hezbollah continues ‘existential’ protests",
       "source_count": 1,
@@ -385,7 +482,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T13:08:52+00:00",
-      "updated_at": "2026-12-07T00:35:32.149320+00:00",
+      "updated_at": "2026-12-07T03:54:59.086308+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -396,52 +493,25 @@
       ]
     },
     {
-      "id": "46aff573cc6e7070",
-      "signature": "46aff573cc6e7070",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "A bike, a broken leg and an unbelievable accomplishment: Utah woman sets record on Mount Kilimanjaro",
-      "source_count": 1,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [
-        "Jordan"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-06T13:00:00+00:00",
-      "updated_at": "2026-12-07T00:35:32.149337+00:00",
-      "sources": [
-        {
-          "source": "The Salt Lake Tribune",
-          "title": "A bike, a broken leg and an unbelievable accomplishment: Utah woman sets record on Mount Kilimanjaro",
-          "url": "https://www.sltrib.com/news/environment/2026/12/06/utah-cyclist-was-2-miles/",
-          "published_at": "2026-12-06T13:00:00+00:00"
-        }
-      ]
-    },
-    {
       "id": "7f36a5a90d0f9e1d",
       "signature": "7f36a5a90d0f9e1d",
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "イランはホルムズ海峡の船舶攻撃の隠れ蓑としてオマーンの密輸業者を利用しているのか",
+      "summary_ja": "10月以降、オマーンのハサブ周辺で攻撃が急増していると報じられている。報道によると、イランの船舶が密輸業者のスピードボートの間に身を隠しているという。ホルムズ海峡の船舶に対する攻撃への関与が疑われている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "10月以降、オマーンのハサブ周辺で攻撃が急増している",
+          "イランの船舶が密輸業者のスピードボートに紛れて隠れていると報じられている",
+          "ホルムズ海峡の船舶に対する攻撃に関連している"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "イランが実際に密輸業者を攻撃の隠れ蓑として利用しているかどうか",
+          "攻撃の正確な被害状況や詳細な実行主体"
+        ]
       },
       "title": "Is Iran using Oman cove smugglers as cover for attacks on Hormuz ships?",
       "source_count": 1,
@@ -453,7 +523,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T12:19:57+00:00",
-      "updated_at": "2026-12-07T00:35:32.149351+00:00",
+      "updated_at": "2026-12-07T03:55:00.352190+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -487,7 +557,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T10:25:33+00:00",
-      "updated_at": "2026-12-07T00:35:32.149364+00:00",
+      "updated_at": "2026-12-07T03:55:01.375027+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -521,7 +591,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T07:15:07+00:00",
-      "updated_at": "2026-12-07T00:35:32.149377+00:00",
+      "updated_at": "2026-12-07T03:55:01.375062+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -561,7 +631,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T05:45:29+00:00",
-      "updated_at": "2026-12-07T00:35:32.149390+00:00",
+      "updated_at": "2026-12-07T03:55:01.375075+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -601,7 +671,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T14:15:48+00:00",
-      "updated_at": "2026-12-07T00:35:32.149406+00:00",
+      "updated_at": "2026-12-07T03:55:01.375089+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -641,7 +711,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T12:31:31+00:00",
-      "updated_at": "2026-12-07T00:35:32.149420+00:00",
+      "updated_at": "2026-12-07T03:55:01.375101+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -683,7 +753,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T10:42:21+00:00",
-      "updated_at": "2026-12-07T00:35:32.149433+00:00",
+      "updated_at": "2026-12-07T03:55:01.375112+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -724,7 +794,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T08:57:59+00:00",
-      "updated_at": "2026-12-07T00:35:32.149445+00:00",
+      "updated_at": "2026-12-07T03:55:01.375124+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -763,7 +833,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T21:33:05+00:00",
-      "updated_at": "2026-12-07T00:35:32.149458+00:00",
+      "updated_at": "2026-12-07T03:55:01.375135+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -803,7 +873,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T21:04:24+00:00",
-      "updated_at": "2026-12-07T00:35:32.149472+00:00",
+      "updated_at": "2026-12-07T03:55:01.375146+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -845,7 +915,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T14:55:25+00:00",
-      "updated_at": "2026-12-07T00:35:32.149485+00:00",
+      "updated_at": "2026-12-07T03:55:01.375159+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -886,7 +956,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T07:36:12+00:00",
-      "updated_at": "2026-12-07T00:35:32.149498+00:00",
+      "updated_at": "2026-12-07T03:55:01.375171+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -927,7 +997,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T19:10:57+00:00",
-      "updated_at": "2026-12-07T00:35:32.149511+00:00",
+      "updated_at": "2026-12-07T03:55:01.375183+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -967,7 +1037,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:46:35+00:00",
-      "updated_at": "2026-12-07T00:35:32.149524+00:00",
+      "updated_at": "2026-12-07T03:55:01.375194+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1007,7 +1077,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:26:47+00:00",
-      "updated_at": "2026-12-07T00:35:32.149538+00:00",
+      "updated_at": "2026-12-07T03:55:01.375205+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1049,7 +1119,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T13:56:25+00:00",
-      "updated_at": "2026-12-07T00:35:32.149551+00:00",
+      "updated_at": "2026-12-07T03:55:01.375218+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1083,7 +1153,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T09:28:18+00:00",
-      "updated_at": "2026-12-07T00:35:32.149565+00:00",
+      "updated_at": "2026-12-07T03:55:01.375230+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1125,7 +1195,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:31:39+00:00",
-      "updated_at": "2026-12-07T00:35:32.149578+00:00",
+      "updated_at": "2026-12-07T03:55:01.375241+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1159,7 +1229,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T17:17:36+00:00",
-      "updated_at": "2026-12-07T00:35:32.149591+00:00",
+      "updated_at": "2026-12-07T03:55:01.375253+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1199,7 +1269,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:47:29+00:00",
-      "updated_at": "2026-12-07T00:35:32.149603+00:00",
+      "updated_at": "2026-12-07T03:55:01.375264+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1240,7 +1310,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T19:37:09+00:00",
-      "updated_at": "2026-12-07T00:35:32.149616+00:00",
+      "updated_at": "2026-12-07T03:55:01.375275+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1251,8 +1321,83 @@
       ]
     },
     {
-      "id": "675770202146235a",
-      "signature": "675770202146235a",
+      "id": "f2e3f052654e35fd",
+      "signature": "f2e3f052654e35fd",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Israel’s Eisenkot says he has formed a new government for parliament approval",
+      "source_count": 4,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-07T01:28:05+00:00",
+      "updated_at": "2026-12-07T03:55:01.375323+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "Israel’s Eisenkot says he has formed a new government for parliament approval",
+          "url": "https://www.adn.com/nation-world/2026/12/06/israels-eisenkot-says-he-has-formed-a-new-government-for-parliament-approval/",
+          "published_at": "2026-12-07T01:28:05+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Context as Eisenkot says he has formed a new government in Israel",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/context-as-eisenkot-says-he-has-formed-a-new-government-in-israel?traffic_source=rss",
+          "published_at": "2026-12-07T01:22:26+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Israeli opposition leader Eisenkot forms a government. What’s next?",
+          "url": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next?traffic_source=rss",
+          "published_at": "2026-12-07T01:14:39+00:00"
+        },
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Israel’s Eisenkot announces new government, set to unseat Netanyahu",
+          "url": "https://www.staradvertiser.com/2026/12/06/breaking-news/israels-eisenkot-announces-new-government-set-to-unseat-netanyahu/",
+          "published_at": "2026-12-07T00:47:00+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Eisenkot announces new government in Israel",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/eisenkot-announces-new-government-in-israel?traffic_source=rss",
+          "published_at": "2026-12-06T21:05:56+00:00"
+        },
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Israeli opposition leader Gadi Eisenkot says he has formed a new government for parliament approval",
+          "url": "https://www.inquirer.com/news/nation-world/eisenkot-new-government-israel-netanyahu-herzog-arabs-ultra-orthodox-20261206.html",
+          "published_at": "2026-12-06T20:42:57+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Israel coalition live: Eisenkot reaches agreement to form new government",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/israel-coalition-live-eisenkot-reaches-agreement-to-form-new-government?traffic_source=rss",
+          "published_at": "2026-12-06T19:37:35+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Eisenkot says Israel emergency government clinched, ousting Netanyahu",
+          "url": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel?traffic_source=rss",
+          "published_at": "2026-12-06T19:28:45+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1bd40063ffc18a93",
+      "signature": "1bd40063ffc18a93",
       "labels": [
         "複数社一致"
       ],
@@ -1265,7 +1410,7 @@
         "unconfirmed": []
       },
       "title": "U.S. Senate Democratic leader Chuck Schumer to retire in 2028",
-      "source_count": 5,
+      "source_count": 4,
       "regions": [
         "アメリカ",
         "世界"
@@ -1273,7 +1418,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-06T21:10:00+00:00",
-      "updated_at": "2026-12-07T00:35:32.149654+00:00",
+      "updated_at": "2026-12-07T03:55:01.375351+00:00",
       "sources": [
         {
           "source": "Honolulu Star-Advertiser",
@@ -1298,12 +1443,83 @@
           "title": "US Senator Chuck Schumer announces his retirement after 2028 election",
           "url": "https://www.aljazeera.com/news/2026/12/6/us-senator-chuck-schumer-announces-his-retirement-in-2029?traffic_source=rss",
           "published_at": "2026-12-06T16:49:47+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c1dbe5c2abeb012b",
+      "signature": "c1dbe5c2abeb012b",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Pakistan says huge car bomb used in mine attack, blames India",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-07T02:28:46+00:00",
+      "updated_at": "2026-12-07T03:55:01.375369+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Pakistan says huge car bomb used in mine attack, blames India",
+          "url": "https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india?traffic_source=rss",
+          "published_at": "2026-12-07T02:28:46+00:00"
         },
         {
+          "source": "The Post and Courier",
+          "title": "Huge car bomb was used in Pakistan gold mine attack, regional minister says",
+          "url": "https://www.postandcourier.com/aikenstandard/zz_print_only/huge-car-bomb-was-used-in-pakistan-gold-mine-attack-regional-minister-says/article_555252f5-c09b-47eb-8347-72a5baad9030.html",
+          "published_at": "2026-12-06T18:44:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "e8566e6c53b5ee82",
+      "signature": "e8566e6c53b5ee82",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Officials plan to tap $300M TikTok settlement to pay for Trump’s arch",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-07T00:27:04+00:00",
+      "updated_at": "2026-12-07T03:55:01.375385+00:00",
+      "sources": [
+        {
           "source": "Anchorage Daily News",
-          "title": "Chuck Schumer will not seek reelection in 2028 after bid to oust him as Senate Democratic leader",
-          "url": "https://www.adn.com/nation-world/2026/12/06/chuck-schumer-will-not-seek-reelection-in-2028-after-bid-to-oust-him-as-senate-democratic-leader/",
-          "published_at": "2026-12-06T11:15:12+00:00"
+          "title": "Officials plan to tap $300M TikTok settlement to pay for Trump’s arch",
+          "url": "https://www.adn.com/nation-world/2026/12/06/officials-plan-to-tap-300m-tiktok-settlement-to-pay-for-trumps-arch/",
+          "published_at": "2026-12-07T00:27:04+00:00"
+        },
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Officials plan to tap $300M TikTok settlement to pay for Trump’s arch",
+          "url": "https://www.inquirer.com/news/nation-world/trump-arch-funds-tiktok-lawsuit-childrens-privacy-settlement-doj-donations-ballroom-20261206.html",
+          "published_at": "2026-12-06T23:52:04+00:00"
         }
       ]
     },
@@ -1330,7 +1546,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T00:22:00+00:00",
-      "updated_at": "2026-12-07T00:35:32.149674+00:00",
+      "updated_at": "2026-12-07T03:55:01.375401+00:00",
       "sources": [
         {
           "source": "Honolulu Star-Advertiser",
@@ -1368,7 +1584,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-06T23:15:00+00:00",
-      "updated_at": "2026-12-07T00:35:32.149693+00:00",
+      "updated_at": "2026-12-07T03:55:01.375416+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1406,7 +1622,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-06T22:30:00+00:00",
-      "updated_at": "2026-12-07T00:35:32.149710+00:00",
+      "updated_at": "2026-12-07T03:55:01.375430+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1444,7 +1660,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-06T20:30:00+00:00",
-      "updated_at": "2026-12-07T00:35:32.149728+00:00",
+      "updated_at": "2026-12-07T03:55:01.375444+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1482,7 +1698,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-06T20:00:00+00:00",
-      "updated_at": "2026-12-07T00:35:32.149745+00:00",
+      "updated_at": "2026-12-07T03:55:01.375459+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1520,7 +1736,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-06T19:30:00+00:00",
-      "updated_at": "2026-12-07T00:35:32.149761+00:00",
+      "updated_at": "2026-12-07T03:55:01.375473+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1558,7 +1774,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-06T18:30:00+00:00",
-      "updated_at": "2026-12-07T00:35:32.149777+00:00",
+      "updated_at": "2026-12-07T03:55:01.375489+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1596,7 +1812,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-06T15:30:00+00:00",
-      "updated_at": "2026-12-07T00:35:32.149795+00:00",
+      "updated_at": "2026-12-07T03:55:01.375505+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1634,7 +1850,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-06T14:30:00+00:00",
-      "updated_at": "2026-12-07T00:35:32.149812+00:00",
+      "updated_at": "2026-12-07T03:55:01.375520+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1647,44 +1863,6 @@
           "title": "Week in review: Test your knowledge of notable news",
           "url": "https://buffalonews.com/news/nation-world/article_bd4b3cb0-aec8-51d0-b650-0ffa0cbb6292.html",
           "published_at": "2026-12-06T14:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "d93cb75c83dc08c0",
-      "signature": "d93cb75c83dc08c0",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "As measles surges, doctors in 'new territory' with newborn infections",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-06T12:30:00+00:00",
-      "updated_at": "2026-12-07T00:35:32.149828+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "As measles surges, doctors in 'new territory' with newborn infections",
-          "url": "https://www.stltoday.com/news/nation-world/article_49b41d3b-5589-581e-a41f-8632903cc08d.html",
-          "published_at": "2026-12-06T12:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "As measles surges, doctors in 'new territory' with newborn infections",
-          "url": "https://buffalonews.com/news/nation-world/article_2696173a-113b-5a88-abfc-8ca5ac5db2a7.html",
-          "published_at": "2026-12-06T12:30:00+00:00"
         }
       ]
     },
@@ -1711,7 +1889,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-05T06:05:38+00:00",
-      "updated_at": "2026-12-07T00:35:32.149846+00:00",
+      "updated_at": "2026-12-07T03:55:01.375537+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1724,44 +1902,6 @@
           "title": "Fire breaks out in Chinese traffic tunnel, kills 26",
           "url": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26?traffic_source=rss",
           "published_at": "2026-12-05T04:42:38+00:00"
-        }
-      ]
-    },
-    {
-      "id": "d75485a6a8498d7e",
-      "signature": "d75485a6a8498d7e",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Hong Kong court convicts ex-husband, in-laws of Abby Choi’s gruesome murder",
-      "source_count": 2,
-      "regions": [
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-04T08:20:17+00:00",
-      "updated_at": "2026-12-07T00:35:32.149863+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Hong Kong court convicts ex-husband, in-laws of Abby Choi’s gruesome murder",
-          "url": "https://www.aljazeera.com/news/2026/12/4/hong-kong-court-convicts-ex-husband-in-laws-of-abby-chois-gruesome-murder?traffic_source=rss",
-          "published_at": "2026-12-04T08:20:17+00:00"
-        },
-        {
-          "source": "The Guardian World",
-          "title": "Hong Kong court finds ex-husband and in-laws guilty of influencer Abby Choi’s murder",
-          "url": "https://www.theguardian.com/world/2026/dec/04/hong-kong-court-finds-ex-husband-and-in-laws-guilty-of-influencer-abby-chois",
-          "published_at": "2026-12-04T05:24:48+00:00"
         }
       ]
     }
