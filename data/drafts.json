@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-07T03:55:01.375541+00:00",
+  "generated_at": "2026-12-07T07:06:35.202589+00:00",
   "api_usage": {
     "date": "2026-12-07",
-    "calls": 21,
+    "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 45,
+  "count": 44,
   "drafts": [
     {
       "id": "80ab86479f0e968e",
@@ -44,7 +44,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T00:00:00+00:00",
-      "updated_at": "2026-12-07T03:54:54.520084+00:00",
+      "updated_at": "2026-12-07T07:06:33.926431+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -145,7 +145,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T22:04:00+00:00",
-      "updated_at": "2026-12-07T03:54:54.520137+00:00",
+      "updated_at": "2026-12-07T07:06:33.926477+00:00",
       "sources": [
         {
           "source": "The Post and Courier",
@@ -164,6 +164,48 @@
           "title": "CFP bracket winners and losers: Wake Forest gets bye, Indiana told to hit the road",
           "url": "https://buffalonews.com/sports/college/football/article_5d7cd952-e6f4-512a-84b3-edf81f9170b4.html",
           "published_at": "2026-12-06T19:45:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "4ac846754b3e08f3",
+      "signature": "4ac846754b3e08f3",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "エクアドル警察、独裁政権時代の殺人に関与した元チリ警察少佐を逮捕",
+      "summary_ja": "エクアドルの内相によると、53年前に発生した殺人事件に関連して指名手配されていた元チリ警察官がエクアドルで逮捕された。この事件は独裁政権時代のものであると報じられている。公開された情報はこれらの一連の事実にとどまっている。",
+      "check": {
+        "agreed": [
+          "エクアドルで元チリ警察官が逮捕されたこと",
+          "逮捕の理由は独裁政権時代の殺人に関するものであること",
+          "容疑となった事件は約53年前のものであること",
+          "エクアドルの内相がこの件について言及していること"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "元警察官のその後の身柄の引き渡しに関する詳細",
+          "被害者の具体的な身元や事件の詳細な経緯"
+        ]
+      },
+      "title": "Ecuador arrests former Chilean police major over dictatorship-era murders",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Ecuador"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-07T04:02:28+00:00",
+      "updated_at": "2026-12-07T07:06:33.926492+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Ecuador arrests former Chilean police major over dictatorship-era murders",
+          "url": "https://www.aljazeera.com/news/2026/12/7/ecuador-arrests-former-chilean-police-major-over-dictatorship-era-murders?traffic_source=rss",
+          "published_at": "2026-12-07T04:02:28+00:00"
         }
       ]
     },
@@ -197,7 +239,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T00:04:59+00:00",
-      "updated_at": "2026-12-07T03:54:55.907024+00:00",
+      "updated_at": "2026-12-07T07:06:35.202076+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -238,7 +280,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T21:42:00+00:00",
-      "updated_at": "2026-12-07T03:54:56.935035+00:00",
+      "updated_at": "2026-12-07T07:06:35.202106+00:00",
       "sources": [
         {
           "source": "Wisconsin State Journal",
@@ -281,7 +323,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T21:17:08+00:00",
-      "updated_at": "2026-12-07T03:54:58.041933+00:00",
+      "updated_at": "2026-12-07T07:06:35.202119+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -322,7 +364,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T20:18:42+00:00",
-      "updated_at": "2026-12-07T03:54:58.042002+00:00",
+      "updated_at": "2026-12-07T07:06:35.202130+00:00",
       "sources": [
         {
           "source": "Las Vegas Review-Journal",
@@ -362,54 +404,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T18:00:48+00:00",
-      "updated_at": "2026-12-07T03:54:58.042022+00:00",
+      "updated_at": "2026-12-07T07:06:35.202144+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
           "title": "Georgia, Utah, Notre Dame and Wake Forest top College Football Playoff bracket; USC, Tide left out",
           "url": "https://www.adn.com/sports/national-sports/2026/12/06/georgia-utah-notre-dame-and-wake-forest-top-college-football-playoff-bracket-usc-tide-left-out/",
           "published_at": "2026-12-06T18:00:48+00:00"
-        }
-      ]
-    },
-    {
-      "id": "8e5ac564f143478c",
-      "signature": "8e5ac564f143478c",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "最終CFPランキングが発表され、ジョージアが首位に",
-      "summary_ja": "大学フットボール・プレーオフ（CFP）の最終ランキングおよび12チームによるトーナメント表が日曜日付で発表された。首位にはジョージア・ブルドッグスが選出されている。なお、CFPの決勝戦は1月25日にアレジアント・スタジアムで開催される予定である。",
-      "check": {
-        "agreed": [
-          "最終CFPランキングおよび12チームのブラケット（トーナメント表）が日曜日に発表されたこと",
-          "ジョージアが首位（トップ）であること",
-          "CFP決勝戦が1月25日にアレジアント・スタジアムで行われること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "ジョージア以外の具体的な出場チームや順位の詳細",
-          "ランキング発表や試合開催に関するその他の詳細な背景情報"
-        ]
-      },
-      "title": "It’s Georgia and everyone else as final CFP rankings released",
-      "source_count": 1,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [
-        "Georgia"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-06T17:42:02+00:00",
-      "updated_at": "2026-12-07T03:54:58.042042+00:00",
-      "sources": [
-        {
-          "source": "Las Vegas Review-Journal",
-          "title": "It’s Georgia and everyone else as final CFP rankings released",
-          "url": "https://www.reviewjournal.com/sports/football/its-georgia-and-everyone-else-as-final-cfp-rankings-released-3923496/",
-          "published_at": "2026-12-06T17:42:02+00:00"
         }
       ]
     },
@@ -441,7 +442,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T14:03:59+00:00",
-      "updated_at": "2026-12-07T03:54:58.042058+00:00",
+      "updated_at": "2026-12-07T07:06:35.202155+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -482,7 +483,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T13:08:52+00:00",
-      "updated_at": "2026-12-07T03:54:59.086308+00:00",
+      "updated_at": "2026-12-07T07:06:35.202165+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -523,7 +524,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T12:19:57+00:00",
-      "updated_at": "2026-12-07T03:55:00.352190+00:00",
+      "updated_at": "2026-12-07T07:06:35.202175+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -557,7 +558,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T10:25:33+00:00",
-      "updated_at": "2026-12-07T03:55:01.375027+00:00",
+      "updated_at": "2026-12-07T07:06:35.202184+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -591,7 +592,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T07:15:07+00:00",
-      "updated_at": "2026-12-07T03:55:01.375062+00:00",
+      "updated_at": "2026-12-07T07:06:35.202194+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -631,7 +632,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T05:45:29+00:00",
-      "updated_at": "2026-12-07T03:55:01.375075+00:00",
+      "updated_at": "2026-12-07T07:06:35.202204+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -671,7 +672,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T14:15:48+00:00",
-      "updated_at": "2026-12-07T03:55:01.375089+00:00",
+      "updated_at": "2026-12-07T07:06:35.202215+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -711,7 +712,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T12:31:31+00:00",
-      "updated_at": "2026-12-07T03:55:01.375101+00:00",
+      "updated_at": "2026-12-07T07:06:35.202225+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -753,7 +754,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T10:42:21+00:00",
-      "updated_at": "2026-12-07T03:55:01.375112+00:00",
+      "updated_at": "2026-12-07T07:06:35.202235+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -794,7 +795,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T08:57:59+00:00",
-      "updated_at": "2026-12-07T03:55:01.375124+00:00",
+      "updated_at": "2026-12-07T07:06:35.202245+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -833,7 +834,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T21:33:05+00:00",
-      "updated_at": "2026-12-07T03:55:01.375135+00:00",
+      "updated_at": "2026-12-07T07:06:35.202255+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -873,7 +874,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T21:04:24+00:00",
-      "updated_at": "2026-12-07T03:55:01.375146+00:00",
+      "updated_at": "2026-12-07T07:06:35.202265+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -915,7 +916,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T14:55:25+00:00",
-      "updated_at": "2026-12-07T03:55:01.375159+00:00",
+      "updated_at": "2026-12-07T07:06:35.202275+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -956,7 +957,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T07:36:12+00:00",
-      "updated_at": "2026-12-07T03:55:01.375171+00:00",
+      "updated_at": "2026-12-07T07:06:35.202284+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -997,7 +998,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T19:10:57+00:00",
-      "updated_at": "2026-12-07T03:55:01.375183+00:00",
+      "updated_at": "2026-12-07T07:06:35.202295+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1037,7 +1038,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:46:35+00:00",
-      "updated_at": "2026-12-07T03:55:01.375194+00:00",
+      "updated_at": "2026-12-07T07:06:35.202304+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1077,7 +1078,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:26:47+00:00",
-      "updated_at": "2026-12-07T03:55:01.375205+00:00",
+      "updated_at": "2026-12-07T07:06:35.202314+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1119,7 +1120,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T13:56:25+00:00",
-      "updated_at": "2026-12-07T03:55:01.375218+00:00",
+      "updated_at": "2026-12-07T07:06:35.202324+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1153,7 +1154,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T09:28:18+00:00",
-      "updated_at": "2026-12-07T03:55:01.375230+00:00",
+      "updated_at": "2026-12-07T07:06:35.202333+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1195,7 +1196,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:31:39+00:00",
-      "updated_at": "2026-12-07T03:55:01.375241+00:00",
+      "updated_at": "2026-12-07T07:06:35.202342+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1229,7 +1230,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T17:17:36+00:00",
-      "updated_at": "2026-12-07T03:55:01.375253+00:00",
+      "updated_at": "2026-12-07T07:06:35.202351+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1269,7 +1270,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:47:29+00:00",
-      "updated_at": "2026-12-07T03:55:01.375264+00:00",
+      "updated_at": "2026-12-07T07:06:35.202359+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1310,7 +1311,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T19:37:09+00:00",
-      "updated_at": "2026-12-07T03:55:01.375275+00:00",
+      "updated_at": "2026-12-07T07:06:35.202368+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1321,8 +1322,8 @@
       ]
     },
     {
-      "id": "f2e3f052654e35fd",
-      "signature": "f2e3f052654e35fd",
+      "id": "bbbd12525f221c3c",
+      "signature": "bbbd12525f221c3c",
       "labels": [
         "複数社一致"
       ],
@@ -1335,15 +1336,16 @@
         "unconfirmed": []
       },
       "title": "Israel’s Eisenkot says he has formed a new government for parliament approval",
-      "source_count": 4,
+      "source_count": 5,
       "regions": [
         "アメリカ",
-        "世界"
+        "世界",
+        "中東"
       ],
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T01:28:05+00:00",
-      "updated_at": "2026-12-07T03:55:01.375323+00:00",
+      "updated_at": "2026-12-07T07:06:35.202414+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1368,6 +1370,12 @@
           "title": "Israel’s Eisenkot announces new government, set to unseat Netanyahu",
           "url": "https://www.staradvertiser.com/2026/12/06/breaking-news/israels-eisenkot-announces-new-government-set-to-unseat-netanyahu/",
           "published_at": "2026-12-07T00:47:00+00:00"
+        },
+        {
+          "source": "BBC Middle East",
+          "title": "Watch: What hurdles remain before a new Israeli government forms?",
+          "url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-06T22:51:59+00:00"
         },
         {
           "source": "Al Jazeera English",
@@ -1418,7 +1426,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-06T21:10:00+00:00",
-      "updated_at": "2026-12-07T03:55:01.375351+00:00",
+      "updated_at": "2026-12-07T07:06:35.202440+00:00",
       "sources": [
         {
           "source": "Honolulu Star-Advertiser",
@@ -1447,6 +1455,44 @@
       ]
     },
     {
+      "id": "f7a83238d1758a37",
+      "signature": "f7a83238d1758a37",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Hometown Showdown: Vote for the best local pizza",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-07T06:00:00+00:00",
+      "updated_at": "2026-12-07T07:06:35.202455+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Hometown Showdown: Vote for the best local pizza",
+          "url": "https://www.stltoday.com/life-entertainment/local/food-drink/article_04a982b7-8849-5acb-8b65-c083c4139370.html",
+          "published_at": "2026-12-07T06:00:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Hometown Showdown: Vote for the best local pizza",
+          "url": "https://buffalonews.com/life-entertainment/local/food-drink/article_19e81a30-8a9b-5d34-9cba-a6d326feb2fa.html",
+          "published_at": "2026-12-07T06:00:00+00:00"
+        }
+      ]
+    },
+    {
       "id": "c1dbe5c2abeb012b",
       "signature": "c1dbe5c2abeb012b",
       "labels": [
@@ -1469,7 +1515,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T02:28:46+00:00",
-      "updated_at": "2026-12-07T03:55:01.375369+00:00",
+      "updated_at": "2026-12-07T07:06:35.202469+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1507,7 +1553,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T00:27:04+00:00",
-      "updated_at": "2026-12-07T03:55:01.375385+00:00",
+      "updated_at": "2026-12-07T07:06:35.202483+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1546,7 +1592,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T00:22:00+00:00",
-      "updated_at": "2026-12-07T03:55:01.375401+00:00",
+      "updated_at": "2026-12-07T07:06:35.202496+00:00",
       "sources": [
         {
           "source": "Honolulu Star-Advertiser",
@@ -1584,7 +1630,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-06T23:15:00+00:00",
-      "updated_at": "2026-12-07T03:55:01.375416+00:00",
+      "updated_at": "2026-12-07T07:06:35.202509+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1622,7 +1668,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-06T22:30:00+00:00",
-      "updated_at": "2026-12-07T03:55:01.375430+00:00",
+      "updated_at": "2026-12-07T07:06:35.202522+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1660,7 +1706,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-06T20:30:00+00:00",
-      "updated_at": "2026-12-07T03:55:01.375444+00:00",
+      "updated_at": "2026-12-07T07:06:35.202534+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1698,7 +1744,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-06T20:00:00+00:00",
-      "updated_at": "2026-12-07T03:55:01.375459+00:00",
+      "updated_at": "2026-12-07T07:06:35.202546+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1736,7 +1782,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-06T19:30:00+00:00",
-      "updated_at": "2026-12-07T03:55:01.375473+00:00",
+      "updated_at": "2026-12-07T07:06:35.202559+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1774,7 +1820,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-06T18:30:00+00:00",
-      "updated_at": "2026-12-07T03:55:01.375489+00:00",
+      "updated_at": "2026-12-07T07:06:35.202572+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1787,82 +1833,6 @@
           "title": "Killing more sea lions and seals won’t help salmon, new study says",
           "url": "https://buffalonews.com/news/nation-world/science/article_dcad2d76-a2d1-5401-93b6-ed5de88174d4.html",
           "published_at": "2026-12-06T18:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "d8a8e93da6997579",
-      "signature": "d8a8e93da6997579",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Phone ban has students more engaged",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-06T15:30:00+00:00",
-      "updated_at": "2026-12-07T03:55:01.375505+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Phone ban has students more engaged",
-          "url": "https://www.stltoday.com/article_4baa78d4-3ee2-5ddb-83b3-9dba18efe0ef.html",
-          "published_at": "2026-12-06T15:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Phone ban has students more engaged",
-          "url": "https://buffalonews.com/article_93ca7710-cbf2-5d87-b34b-68be7d2f40f6.html",
-          "published_at": "2026-12-06T15:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "daa66cdc99f28d7e",
-      "signature": "daa66cdc99f28d7e",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Week in review: Test your knowledge of notable news",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-06T14:30:00+00:00",
-      "updated_at": "2026-12-07T03:55:01.375520+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Week in review: Test your knowledge of notable news",
-          "url": "https://www.stltoday.com/news/nation-world/article_c708713e-421d-5aa3-a946-ec257ec24bab.html",
-          "published_at": "2026-12-06T14:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Week in review: Test your knowledge of notable news",
-          "url": "https://buffalonews.com/news/nation-world/article_bd4b3cb0-aec8-51d0-b650-0ffa0cbb6292.html",
-          "published_at": "2026-12-06T14:30:00+00:00"
         }
       ]
     },
@@ -1889,7 +1859,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-05T06:05:38+00:00",
-      "updated_at": "2026-12-07T03:55:01.375537+00:00",
+      "updated_at": "2026-12-07T07:06:35.202586+00:00",
       "sources": [
         {
           "source": "BBC Asia",
