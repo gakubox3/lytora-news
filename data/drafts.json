@@ -1,119 +1,13 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-07T10:02:11.192905+00:00",
+  "generated_at": "2026-12-07T12:50:05.866066+00:00",
   "api_usage": {
     "date": "2026-12-07",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 43,
+  "count": 40,
   "drafts": [
-    {
-      "id": "80ab86479f0e968e",
-      "signature": "80ab86479f0e968e",
-      "labels": [
-        "複数社一致",
-        "食い違いあり"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "米軍、中東で墜落したF-16戦闘機について別の米軍機による「不正確なターゲティング」が原因と発表",
-      "summary_ja": "ホルムズ海峡付近やイラン近海において、米軍のF-16戦闘機が墜落した。初期の米軍の評価や発表によると、別の米国の航空機による「不正確なターゲティング」が原因とされている。パイロットは緊急脱出し、無事に救助されたことが確認されている。ペンタゴンは今後は「友軍誤撃（フレンドリー・ファイヤー）」という用語を使用しない方針を示している。また、イラン側は墜落したパイロットの救助に使われたとされる無人艇を拿捕したと主張している。",
-      "check": {
-        "agreed": [
-          "米軍のF-16戦闘機が中東（ホルムズ海峡付近／イラン近海）で墜落したこと",
-          "別の米国の航空機による「不正確なターゲティング」が原因であると米軍が発表したこと",
-          "パイロットが無事に救助され、状態が良好であること"
-        ],
-        "discrepancies": [
-          "当初の報道では敵の火砲や技術的不具合が調査対象とされていたが、その後の発表で別の米軍機による誤認（不正確なターゲティング）に特定された点",
-          "イラン側がF-16パイロットを救助したとされる米国製シードローン（無人艇）を拿捕したと主張している点"
-        ],
-        "unconfirmed": [
-          "墜落した航空機の正確な損失数や、紛争全体における米軍機の被害に関する詳細な全容",
-          "誤認を引き起こした詳細な経緯や、当該のもう1機の米軍機の具体的な特定"
-        ]
-      },
-      "title": "Iran war live: US says F-16 downed near Hormuz hit by another US aircraft",
-      "source_count": 4,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [
-        "Oman"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-07T00:00:00+00:00",
-      "updated_at": "2026-12-07T10:02:11.192215+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Iran war live: US says F-16 downed near Hormuz hit by another US aircraft",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft?traffic_source=rss",
-          "published_at": "2026-12-07T00:00:00+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "US says F-16 likely downed by ‘incorrect targeting’ near Iran",
-          "url": "https://www.aljazeera.com/news/2026/12/6/us-says-f-16-likely-downed-by-incorrect-targeting-near-iran?traffic_source=rss",
-          "published_at": "2026-12-06T23:36:49+00:00"
-        },
-        {
-          "source": "Anchorage Daily News",
-          "title": "F-16 crashed in the Mideast after ‘incorrect targeting’ by another U.S. aircraft, military says",
-          "url": "https://www.adn.com/nation-world/2026/12/06/f-16-crashed-in-the-mideast-after-incorrect-targeting-by-another-us-aircraft-military-says/",
-          "published_at": "2026-12-06T22:40:15+00:00"
-        },
-        {
-          "source": "Las Vegas Review-Journal",
-          "title": "F-16 crashed in the Mideast after ‘incorrect targeting’ by another US aircraft, military says",
-          "url": "https://www.reviewjournal.com/news/nation-and-world/f-16-crashed-in-the-mideast-after-incorrect-targeting-by-another-us-aircraft-military-says-3923534/",
-          "published_at": "2026-12-06T21:59:58+00:00"
-        },
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "U.S. military says F-16 went down in the Mideast after ‘incorrect targeting’ by another U.S. aircraft",
-          "url": "https://www.inquirer.com/news/nation-world/f16-down-strait-hormuz-friendly-fire-incorrect-targeting-pilot-safe-20261206.html",
-          "published_at": "2026-12-06T21:22:21+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Iran says it seized US sea drone that rescued downed F-16 pilot",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/iran-says-it-seized-us-sea-drone-that-rescued-downed-f-16-pilot?traffic_source=rss",
-          "published_at": "2026-12-06T10:23:58+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
-          "url": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war?traffic_source=rss",
-          "published_at": "2026-12-05T22:16:18+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "US F-16 aircraft downed near Hormuz: What happened and how?",
-          "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how?traffic_source=rss",
-          "published_at": "2026-12-05T11:29:30+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-says-us-f-16-pilot-rescued-after-crash-near-strait-of-hormuz?traffic_source=rss",
-          "published_at": "2026-12-05T04:16:28+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-          "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-          "published_at": "2026-12-05T02:14:48+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Iran war live: US Air Force F-16 crashes near Strait of Hormuz",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
-          "published_at": "2026-12-05T00:00:00+00:00"
-        }
-      ]
-    },
     {
       "id": "a12b2a1cbcbd8d21",
       "signature": "a12b2a1cbcbd8d21",
@@ -139,7 +33,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T18:55:01+00:00",
-      "updated_at": "2026-12-07T10:02:11.192280+00:00",
+      "updated_at": "2026-12-07T12:50:05.865412+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -152,6 +46,40 @@
           "title": "Hezbollah chief vows political campaign to defend group’s ‘existence’",
           "url": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss",
           "published_at": "2026-12-05T17:15:37+00:00"
+        }
+      ]
+    },
+    {
+      "id": "35c4d66939b241ec",
+      "signature": "35c4d66939b241ec",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "The England World Cup winner helping Cameroon's 'hidden' conflict zone",
+      "source_count": 1,
+      "regions": [
+        "アフリカ"
+      ],
+      "countries": [
+        "Cameroon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-07T11:16:18+00:00",
+      "updated_at": "2026-12-07T12:50:05.865451+00:00",
+      "sources": [
+        {
+          "source": "BBC Africa",
+          "title": "The England World Cup winner helping Cameroon's 'hidden' conflict zone",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmx2rg9dgw6wo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-07T11:16:18+00:00"
         }
       ]
     },
@@ -179,7 +107,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T09:12:26+00:00",
-      "updated_at": "2026-12-07T10:02:11.192299+00:00",
+      "updated_at": "2026-12-07T12:50:05.865469+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -213,7 +141,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T08:07:35+00:00",
-      "updated_at": "2026-12-07T10:02:11.192315+00:00",
+      "updated_at": "2026-12-07T12:50:05.865485+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -247,7 +175,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T07:11:13+00:00",
-      "updated_at": "2026-12-07T10:02:11.192329+00:00",
+      "updated_at": "2026-12-07T12:50:05.865499+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -289,7 +217,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T04:02:28+00:00",
-      "updated_at": "2026-12-07T10:02:11.192343+00:00",
+      "updated_at": "2026-12-07T12:50:05.865513+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -329,7 +257,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T00:04:59+00:00",
-      "updated_at": "2026-12-07T10:02:11.192357+00:00",
+      "updated_at": "2026-12-07T12:50:05.865531+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -340,8 +268,8 @@
       ]
     },
     {
-      "id": "e70ed5eaccd0dab0",
-      "signature": "e70ed5eaccd0dab0",
+      "id": "0990020d41e0d70d",
+      "signature": "0990020d41e0d70d",
       "labels": [
         "単独報道"
       ],
@@ -353,64 +281,65 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Wake Forest gets bye, Indiana hits the road",
+      "title": "Iran war live: US says F-16 downed near Hormuz hit by another US aircraft",
       "source_count": 1,
       "regions": [
-        "アメリカ"
+        "世界"
       ],
       "countries": [
-        "Georgia"
+        "Oman"
       ],
       "priority": true,
-      "latest_at": "2026-12-06T22:04:00+00:00",
-      "updated_at": "2026-12-07T10:02:11.192374+00:00",
+      "latest_at": "2026-12-07T00:00:00+00:00",
+      "updated_at": "2026-12-07T12:50:05.865579+00:00",
       "sources": [
         {
-          "source": "The Post and Courier",
-          "title": "Wake Forest gets bye, Indiana hits the road",
-          "url": "https://www.postandcourier.com/nation-world/sports/wake-forest-gets-bye-indiana-hits-the-road/article_21bf6f2a-1c45-4ef8-8835-b4857ca4971e.html",
-          "published_at": "2026-12-06T22:04:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "1e16d5d1a455c7b1",
-      "signature": "1e16d5d1a455c7b1",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "パッカーズがセインツ戦のアウェーゲームで勝利、5つのポイント",
-      "summary_ja": "グリーンベイのディフェンス陣が2つのターンオーバーを奪い、クォーターバックのジョーダン・ラブ選手が3つのタッチダウンパスを投げた。これにより、ニューオーリンズでの試合で余裕のある勝利を収めたと報じられている。この記事では、その試合に関する5つの主なポイントが挙げられている。",
-      "check": {
-        "agreed": [
-          "パッカーズがセインツとのアウェー戦で勝利したこと",
-          "パッカーズのディフェンスが2つのターンオーバーを奪ったこと",
-          "QBジョーダン・ラブが3つのタッチダウンパスを投げたこと"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "勝利の「快適さ（comfortable victory）」の度合いに関する詳細",
-          "挙げられた5つのテイクアウト（主要なポイント）の具体的な内容"
-        ]
-      },
-      "title": "5 takeaways from Packers’ road win over Saints",
-      "source_count": 1,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [
-        "Jordan"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-06T21:42:00+00:00",
-      "updated_at": "2026-12-07T10:02:11.192387+00:00",
-      "sources": [
+          "source": "Al Jazeera English",
+          "title": "Iran war live: US says F-16 downed near Hormuz hit by another US aircraft",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft?traffic_source=rss",
+          "published_at": "2026-12-07T00:00:00+00:00"
+        },
         {
-          "source": "Wisconsin State Journal",
-          "title": "5 takeaways from Packers’ road win over Saints",
-          "url": "https://madison.com/sports/professional/nfl/packers/article_dec7588b-7f55-43a4-98f0-ffde10d82a31.html",
-          "published_at": "2026-12-06T21:42:00+00:00"
+          "source": "Al Jazeera English",
+          "title": "US says F-16 likely downed by ‘incorrect targeting’ near Iran",
+          "url": "https://www.aljazeera.com/news/2026/12/6/us-says-f-16-likely-downed-by-incorrect-targeting-near-iran?traffic_source=rss",
+          "published_at": "2026-12-06T23:36:49+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Iran says it seized US sea drone that rescued downed F-16 pilot",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/iran-says-it-seized-us-sea-drone-that-rescued-downed-f-16-pilot?traffic_source=rss",
+          "published_at": "2026-12-06T10:23:58+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
+          "url": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war?traffic_source=rss",
+          "published_at": "2026-12-05T22:16:18+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "US F-16 aircraft downed near Hormuz: What happened and how?",
+          "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how?traffic_source=rss",
+          "published_at": "2026-12-05T11:29:30+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-says-us-f-16-pilot-rescued-after-crash-near-strait-of-hormuz?traffic_source=rss",
+          "published_at": "2026-12-05T04:16:28+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
+          "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
+          "published_at": "2026-12-05T02:14:48+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Iran war live: US Air Force F-16 crashes near Strait of Hormuz",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
+          "published_at": "2026-12-05T00:00:00+00:00"
         }
       ]
     },
@@ -447,54 +376,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T21:17:08+00:00",
-      "updated_at": "2026-12-07T10:02:11.192401+00:00",
+      "updated_at": "2026-12-07T12:50:05.865597+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Five children killed as landslide buries family home in Ecuador",
           "url": "https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador?traffic_source=rss",
           "published_at": "2026-12-06T21:17:08+00:00"
-        }
-      ]
-    },
-    {
-      "id": "9b4a9d0115c46555",
-      "signature": "9b4a9d0115c46555",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "カレッジフットボールプレーオフの12チーム：チーム別概要",
-      "summary_ja": "ラスベガス・レビュー・ジャーナル紙は、カレッジフットボールプレーオフに出場する12チームのチーム別概要を報じている。ジョージア大学は委員会により第1シードとしてポストシーズンに臨むとされている。同チームはクォーターバックのガナー・ストックトンが率いており、1試合平均42.4得点を記録するオフェンスの中心となっている。",
-      "check": {
-        "agreed": [
-          "ジョージア大学が委員会選出の第1チーム（第1シード）としてポストシーズンに向かうこと",
-          "オフェンスの司令塔がクォーターバックのガナー・ストックトンであること",
-          "オフェンスの平均得点が1試合あたり42.4点であること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "他の11チームの具体的な名称や詳細な成績",
-          "プレーオフの全般的なトーナメント表や今後の対戦スケジュール"
-        ]
-      },
-      "title": "Who are the 12 teams in College Football Playoffs? Team-by-team capsules",
-      "source_count": 1,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [
-        "Georgia"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-06T20:18:42+00:00",
-      "updated_at": "2026-12-07T10:02:11.192414+00:00",
-      "sources": [
-        {
-          "source": "Las Vegas Review-Journal",
-          "title": "Who are the 12 teams in College Football Playoffs? Team-by-team capsules",
-          "url": "https://www.reviewjournal.com/sports/football/who-are-the-12-teams-in-college-football-playoffs-team-by-team-capsules-3923513/",
-          "published_at": "2026-12-06T20:18:42+00:00"
         }
       ]
     },
@@ -526,7 +414,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T14:03:59+00:00",
-      "updated_at": "2026-12-07T10:02:11.192426+00:00",
+      "updated_at": "2026-12-07T12:50:05.865611+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -567,7 +455,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T13:08:52+00:00",
-      "updated_at": "2026-12-07T10:02:11.192439+00:00",
+      "updated_at": "2026-12-07T12:50:05.865625+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -608,7 +496,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T12:19:57+00:00",
-      "updated_at": "2026-12-07T10:02:11.192451+00:00",
+      "updated_at": "2026-12-07T12:50:05.865637+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -642,7 +530,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T10:25:33+00:00",
-      "updated_at": "2026-12-07T10:02:11.192463+00:00",
+      "updated_at": "2026-12-07T12:50:05.865650+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -676,7 +564,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T07:15:07+00:00",
-      "updated_at": "2026-12-07T10:02:11.192476+00:00",
+      "updated_at": "2026-12-07T12:50:05.865662+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -716,7 +604,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T05:45:29+00:00",
-      "updated_at": "2026-12-07T10:02:11.192487+00:00",
+      "updated_at": "2026-12-07T12:50:05.865673+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -756,7 +644,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T14:15:48+00:00",
-      "updated_at": "2026-12-07T10:02:11.192500+00:00",
+      "updated_at": "2026-12-07T12:50:05.865684+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -796,7 +684,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T12:31:31+00:00",
-      "updated_at": "2026-12-07T10:02:11.192511+00:00",
+      "updated_at": "2026-12-07T12:50:05.865697+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -838,7 +726,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T10:42:21+00:00",
-      "updated_at": "2026-12-07T10:02:11.192524+00:00",
+      "updated_at": "2026-12-07T12:50:05.865709+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -879,7 +767,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T08:57:59+00:00",
-      "updated_at": "2026-12-07T10:02:11.192536+00:00",
+      "updated_at": "2026-12-07T12:50:05.865721+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -918,7 +806,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T21:33:05+00:00",
-      "updated_at": "2026-12-07T10:02:11.192548+00:00",
+      "updated_at": "2026-12-07T12:50:05.865733+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -958,7 +846,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T21:04:24+00:00",
-      "updated_at": "2026-12-07T10:02:11.192561+00:00",
+      "updated_at": "2026-12-07T12:50:05.865745+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1000,7 +888,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T14:55:25+00:00",
-      "updated_at": "2026-12-07T10:02:11.192573+00:00",
+      "updated_at": "2026-12-07T12:50:05.865758+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1041,7 +929,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T19:10:57+00:00",
-      "updated_at": "2026-12-07T10:02:11.192586+00:00",
+      "updated_at": "2026-12-07T12:50:05.865770+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1081,7 +969,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:46:35+00:00",
-      "updated_at": "2026-12-07T10:02:11.192598+00:00",
+      "updated_at": "2026-12-07T12:50:05.865783+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1121,7 +1009,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:26:47+00:00",
-      "updated_at": "2026-12-07T10:02:11.192611+00:00",
+      "updated_at": "2026-12-07T12:50:05.865795+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1163,7 +1051,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T13:56:25+00:00",
-      "updated_at": "2026-12-07T10:02:11.192622+00:00",
+      "updated_at": "2026-12-07T12:50:05.865807+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1197,7 +1085,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T09:28:18+00:00",
-      "updated_at": "2026-12-07T10:02:11.192634+00:00",
+      "updated_at": "2026-12-07T12:50:05.865819+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1239,7 +1127,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:31:39+00:00",
-      "updated_at": "2026-12-07T10:02:11.192645+00:00",
+      "updated_at": "2026-12-07T12:50:05.865831+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1273,7 +1161,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T17:17:36+00:00",
-      "updated_at": "2026-12-07T10:02:11.192657+00:00",
+      "updated_at": "2026-12-07T12:50:05.865843+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1313,7 +1201,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:47:29+00:00",
-      "updated_at": "2026-12-07T10:02:11.192669+00:00",
+      "updated_at": "2026-12-07T12:50:05.865855+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1354,7 +1242,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T19:37:09+00:00",
-      "updated_at": "2026-12-07T10:02:11.192680+00:00",
+      "updated_at": "2026-12-07T12:50:05.865867+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1365,8 +1253,8 @@
       ]
     },
     {
-      "id": "f5ac655b7c32a82a",
-      "signature": "f5ac655b7c32a82a",
+      "id": "e811d8f7dba18d6b",
+      "signature": "e811d8f7dba18d6b",
       "labels": [
         "複数社一致"
       ],
@@ -1379,7 +1267,7 @@
         "unconfirmed": []
       },
       "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
-      "source_count": 6,
+      "source_count": 4,
       "regions": [
         "アメリカ",
         "世界",
@@ -1388,7 +1276,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T09:34:52+00:00",
-      "updated_at": "2026-12-07T10:02:11.192738+00:00",
+      "updated_at": "2026-12-07T12:50:05.865907+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1416,33 +1304,9 @@
         },
         {
           "source": "Al Jazeera English",
-          "title": "Israeli opposition leader Eisenkot forms a government. What’s next?",
-          "url": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next?traffic_source=rss",
-          "published_at": "2026-12-07T01:14:39+00:00"
-        },
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Israel’s Eisenkot announces new government, set to unseat Netanyahu",
-          "url": "https://www.staradvertiser.com/2026/12/06/breaking-news/israels-eisenkot-announces-new-government-set-to-unseat-netanyahu/",
-          "published_at": "2026-12-07T00:47:00+00:00"
-        },
-        {
-          "source": "BBC Middle East",
-          "title": "Watch: What hurdles remain before a new Israeli government forms?",
-          "url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-06T22:51:59+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
           "title": "Eisenkot announces new government in Israel",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/eisenkot-announces-new-government-in-israel?traffic_source=rss",
           "published_at": "2026-12-06T21:05:56+00:00"
-        },
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Israeli opposition leader Gadi Eisenkot says he has formed a new government for parliament approval",
-          "url": "https://www.inquirer.com/news/nation-world/eisenkot-new-government-israel-netanyahu-herzog-arabs-ultra-orthodox-20261206.html",
-          "published_at": "2026-12-06T20:42:57+00:00"
         },
         {
           "source": "Al Jazeera English",
@@ -1459,8 +1323,8 @@
       ]
     },
     {
-      "id": "e17f9fc2063c5cb3",
-      "signature": "e17f9fc2063c5cb3",
+      "id": "120755da63a1b973",
+      "signature": "120755da63a1b973",
       "labels": [
         "複数社一致"
       ],
@@ -1472,34 +1336,159 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "U.S. Senate Democratic leader Chuck Schumer to retire in 2028",
-      "source_count": 3,
+      "title": "Cyberattacks hit global companies from factory floors to IPO",
+      "source_count": 2,
       "regions": [
-        "アメリカ",
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-07T12:30:00+00:00",
+      "updated_at": "2026-12-07T12:50:05.865926+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Cyberattacks hit global companies from factory floors to IPO",
+          "url": "https://www.stltoday.com/news/nation-world/business/article_3aaa039e-7788-5427-beef-3b0f88b1ef9b.html",
+          "published_at": "2026-12-07T12:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Cyberattacks hit global companies from factory floors to IPO",
+          "url": "https://buffalonews.com/news/nation-world/business/article_993b39cd-48ad-5088-b461-4d5d7a100741.html",
+          "published_at": "2026-12-07T12:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "79b9271c3b8b3a40",
+      "signature": "79b9271c3b8b3a40",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Americans observe the 85th anniversary of Pearl Harbor attack that thrust the US into WWII",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-07T11:55:08+00:00",
+      "updated_at": "2026-12-07T12:50:05.865943+00:00",
+      "sources": [
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Americans observe the 85th anniversary of Pearl Harbor attack that thrust the US into WWII",
+          "url": "https://www.inquirer.com/news/nation-world/pearl-harbor-85th-anniversary-20261207.html",
+          "published_at": "2026-12-07T11:55:08+00:00"
+        },
+        {
+          "source": "Anchorage Daily News",
+          "title": "Americans observe the 85th anniversary of Pearl Harbor attack that thrust the US into WWII",
+          "url": "https://www.adn.com/nation-world/2026/12/06/americans-observe-the-85th-anniversary-of-pearl-harbor-attack-that-thrust-the-us-into-wwii/",
+          "published_at": "2026-12-07T05:26:17+00:00"
+        }
+      ]
+    },
+    {
+      "id": "e5325c8d57eac917",
+      "signature": "e5325c8d57eac917",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "North Korea turns to crowdfunding to finance warship construction",
+      "source_count": 2,
+      "regions": [
         "世界"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-06T21:10:00+00:00",
-      "updated_at": "2026-12-07T10:02:11.192764+00:00",
+      "latest_at": "2026-12-07T11:53:24+00:00",
+      "updated_at": "2026-12-07T12:50:05.865959+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "North Korea turns to crowdfunding to finance warship construction",
+          "url": "https://www.aljazeera.com/news/2026/12/7/north-korea-turns-to-crowdfunding-to-finance-warship-construction?traffic_source=rss",
+          "published_at": "2026-12-07T11:53:24+00:00"
+        },
+        {
+          "source": "The Guardian World",
+          "title": "North Korea calls on its citizens to crowdfund warship construction",
+          "url": "https://www.theguardian.com/world/2026/dec/07/north-korea-crowdfunding-warship-construction-smartphone-app-kim-jong-un",
+          "published_at": "2026-12-07T05:58:28+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8f906cc6f541f705",
+      "signature": "8f906cc6f541f705",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Television and radio – December 7, 2026",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-07T10:05:25+00:00",
+      "updated_at": "2026-12-07T12:50:05.865989+00:00",
       "sources": [
         {
           "source": "Honolulu Star-Advertiser",
-          "title": "U.S. Senate Democratic leader Chuck Schumer to retire in 2028",
-          "url": "https://www.staradvertiser.com/2026/12/06/breaking-news/u-s-senate-democratic-leader-chuck-schumer-to-retire-in-2028/",
-          "published_at": "2026-12-06T21:10:00+00:00"
+          "title": "Television and radio – December 7, 2026",
+          "url": "https://www.staradvertiser.com/2026/12/07/sports/television-and-radio-december-7-2026/",
+          "published_at": "2026-12-07T10:05:25+00:00"
         },
         {
-          "source": "The Philadelphia Inquirer",
-          "title": "Schumer will retire in 2028, ending a nearly half-century run",
-          "url": "https://www.inquirer.com/wires/nyt/chuck-schumer-senate-leader-retire-2028-new-york-trump-20261206.html",
-          "published_at": "2026-12-06T20:04:37+00:00"
+          "source": "Honolulu Star-Advertiser",
+          "title": "Scoreboard – December 7, 2026",
+          "url": "https://www.staradvertiser.com/2026/12/07/sports/scoreboard-december-7-2026/",
+          "published_at": "2026-12-07T10:05:11+00:00"
         },
         {
-          "source": "Al Jazeera English",
-          "title": "US Senator Chuck Schumer announces his retirement after 2028 election",
-          "url": "https://www.aljazeera.com/news/2026/12/6/us-senator-chuck-schumer-announces-his-retirement-in-2029?traffic_source=rss",
-          "published_at": "2026-12-06T16:49:47+00:00"
+          "source": "The Post and Courier",
+          "title": "Dear Abby for December 7, 2026",
+          "url": "https://www.postandcourier.com/features/dear-abby-for-december-7-2026/article_db58b855-1c6c-4bab-aee0-8bf5dc2c35de.html",
+          "published_at": "2026-12-07T05:00:00+00:00"
+        },
+        {
+          "source": "The Post and Courier",
+          "title": "Deaths and Funerals for Monday, December 7, 2026",
+          "url": "https://www.postandcourier.com/news/obituaries/deaths-and-funerals-for-monday-december-7-2026/article_1279f95c-7481-40d6-bc8a-cab0466af18e.html",
+          "published_at": "2026-12-07T05:00:00+00:00"
+        },
+        {
+          "source": "The Post and Courier",
+          "title": "Deaths Summary for Monday, December 7, 2026",
+          "url": "https://www.postandcourier.com/news/obituaries/deaths-summary-for-monday-december-7-2026/article_361c169a-fd4e-4636-90cd-a4b024fbe049.html",
+          "published_at": "2026-12-07T05:00:00+00:00"
         }
       ]
     },
@@ -1526,7 +1515,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T09:00:00+00:00",
-      "updated_at": "2026-12-07T10:02:11.192781+00:00",
+      "updated_at": "2026-12-07T12:50:05.866007+00:00",
       "sources": [
         {
           "source": "The Post and Courier",
@@ -1564,7 +1553,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T06:00:00+00:00",
-      "updated_at": "2026-12-07T10:02:11.192798+00:00",
+      "updated_at": "2026-12-07T12:50:05.866023+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1581,8 +1570,8 @@
       ]
     },
     {
-      "id": "e8566e6c53b5ee82",
-      "signature": "e8566e6c53b5ee82",
+      "id": "df17f8d67d0ee77c",
+      "signature": "df17f8d67d0ee77c",
       "labels": [
         "複数社一致"
       ],
@@ -1594,180 +1583,28 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Officials plan to tap $300M TikTok settlement to pay for Trump’s arch",
+      "title": "Israeli opposition leader Eisenkot forms a government. What’s next?",
       "source_count": 2,
       "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-07T00:27:04+00:00",
-      "updated_at": "2026-12-07T10:02:11.192815+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "Officials plan to tap $300M TikTok settlement to pay for Trump’s arch",
-          "url": "https://www.adn.com/nation-world/2026/12/06/officials-plan-to-tap-300m-tiktok-settlement-to-pay-for-trumps-arch/",
-          "published_at": "2026-12-07T00:27:04+00:00"
-        },
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Officials plan to tap $300M TikTok settlement to pay for Trump’s arch",
-          "url": "https://www.inquirer.com/news/nation-world/trump-arch-funds-tiktok-lawsuit-childrens-privacy-settlement-doj-donations-ballroom-20261206.html",
-          "published_at": "2026-12-06T23:52:04+00:00"
-        }
-      ]
-    },
-    {
-      "id": "9fd29928e9e6f128",
-      "signature": "9fd29928e9e6f128",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Israeli military kills chief of Hamas’ armed wing in Gaza strike",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
+        "世界",
         "中東"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-07T00:22:00+00:00",
-      "updated_at": "2026-12-07T10:02:11.192837+00:00",
+      "latest_at": "2026-12-07T01:14:39+00:00",
+      "updated_at": "2026-12-07T12:50:05.866040+00:00",
       "sources": [
         {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Israeli military kills chief of Hamas’ armed wing in Gaza strike",
-          "url": "https://www.staradvertiser.com/2026/12/06/breaking-news/israeli-military-kills-chief-of-hamas-armed-wing-in-gaza-strike/",
-          "published_at": "2026-12-07T00:22:00+00:00"
+          "source": "Al Jazeera English",
+          "title": "Israeli opposition leader Eisenkot forms a government. What’s next?",
+          "url": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next?traffic_source=rss",
+          "published_at": "2026-12-07T01:14:39+00:00"
         },
         {
           "source": "BBC Middle East",
-          "title": "Hamas military chief killed in overnight Gaza strike",
-          "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-06T12:17:02+00:00"
-        }
-      ]
-    },
-    {
-      "id": "f124e585529cf567",
-      "signature": "f124e585529cf567",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "How to make beef pot pie, and other easy one-dish meals",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-06T23:15:00+00:00",
-      "updated_at": "2026-12-07T10:02:11.192853+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "How to make beef pot pie, and other easy one-dish meals",
-          "url": "https://www.stltoday.com/life-entertainment/nation-world/food-drink/article_0d7cc874-f149-5dca-be44-11f37853e210.html",
-          "published_at": "2026-12-06T23:15:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "How to make beef pot pie, and other easy one-dish meals",
-          "url": "https://buffalonews.com/life-entertainment/nation-world/food-drink/article_f3b829bb-ab3b-5edd-b96e-49112cad6e0f.html",
-          "published_at": "2026-12-06T23:15:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "7f10c9cfb97da279",
-      "signature": "7f10c9cfb97da279",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Scientists break the code of a bird eggshell's biomechanics",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-06T22:30:00+00:00",
-      "updated_at": "2026-12-07T10:02:11.192869+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Scientists break the code of a bird eggshell's biomechanics",
-          "url": "https://www.stltoday.com/news/nation-world/science/article_858da617-e18b-5ca2-8eff-4e8ba89c2b3f.html",
-          "published_at": "2026-12-06T22:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Scientists break the code of a bird eggshell's biomechanics",
-          "url": "https://buffalonews.com/news/nation-world/science/article_c3f50843-94e9-51dd-b97a-43d20daaabd3.html",
-          "published_at": "2026-12-06T22:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "b6fc61417e8da480",
-      "signature": "b6fc61417e8da480",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Vatican panel faults Catholic Church for 'gaslighting' abuse victims",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-06T20:30:00+00:00",
-      "updated_at": "2026-12-07T10:02:11.192884+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Vatican panel faults Catholic Church for 'gaslighting' abuse victims",
-          "url": "https://www.stltoday.com/life-entertainment/nation-world/faith-values/article_81bc6fea-8fa7-5f34-bfb2-c9a8f4a8e7cf.html",
-          "published_at": "2026-12-06T20:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Vatican panel faults Catholic Church for 'gaslighting' abuse victims",
-          "url": "https://buffalonews.com/life-entertainment/nation-world/faith-values/article_5a769e4e-eda8-5f97-9f0b-79e85b910283.html",
-          "published_at": "2026-12-06T20:30:00+00:00"
+          "title": "Watch: What hurdles remain before a new Israeli government forms?",
+          "url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-06T22:51:59+00:00"
         }
       ]
     },
@@ -1794,7 +1631,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-05T06:05:38+00:00",
-      "updated_at": "2026-12-07T10:02:11.192901+00:00",
+      "updated_at": "2026-12-07T12:50:05.866062+00:00",
       "sources": [
         {
           "source": "BBC Asia",
