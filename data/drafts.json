@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-07T07:06:35.202589+00:00",
+  "generated_at": "2026-12-07T10:02:11.192905+00:00",
   "api_usage": {
     "date": "2026-12-07",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 44,
+  "count": 43,
   "drafts": [
     {
       "id": "80ab86479f0e968e",
@@ -44,7 +44,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T00:00:00+00:00",
-      "updated_at": "2026-12-07T07:06:33.926431+00:00",
+      "updated_at": "2026-12-07T10:02:11.192215+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -115,55 +115,145 @@
       ]
     },
     {
-      "id": "6751da00e07d5ddc",
-      "signature": "6751da00e07d5ddc",
+      "id": "a12b2a1cbcbd8d21",
+      "signature": "a12b2a1cbcbd8d21",
       "labels": [
         "複数社一致"
       ],
-      "check_status": "gemini",
-      "headline_ja": "12チームによるカレッジフットボール・プレーオフのトーナメント表が発表され、ジョージア、ユタ、ノートルダム、ウェイクフォレストが上位4チームとなった",
-      "summary_ja": "12チームによるカレッジフットボール・プレーオフのトーナメント表が発表された。ジョージア、ユタ、ノートルダム、ウェイクフォレストがトップ4に入っている。今回のトーナメント表発表には、特筆すべき論争や議論、不満は生じなかったと報じられている。各媒体の記事では、ウェイクフォレストがバイ（シード権など）を獲得し、インディアナがアウェーでの戦いになると伝えられている。",
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
       "check": {
-        "agreed": [
-          "ジョージア、ユタ、ノートルダム、ウェイクフォレストが12チームのプレーオフのトップ4であること",
-          "トーナメント表の発表に際して目立った論争や議論、不満がなかったこと",
-          "ウェイクフォレストがバイを獲得し、インディアナに関する移動や対戦の言及があること"
-        ],
+        "agreed": [],
         "discrepancies": [],
-        "unconfirmed": [
-          "インディアナの具体的な対戦相手や詳細な移動先",
-          "トップ4以外のチームの具体的な順位や対戦カード"
-        ]
+        "unconfirmed": []
       },
-      "title": "Wake Forest gets bye, Indiana hits the road",
-      "source_count": 3,
+      "title": "Hezbollah says it is launching political campaign to defend its existence",
+      "source_count": 2,
       "regions": [
-        "アメリカ"
+        "世界",
+        "中東"
       ],
       "countries": [
-        "Georgia"
+        "Lebanon"
       ],
       "priority": true,
-      "latest_at": "2026-12-06T22:04:00+00:00",
-      "updated_at": "2026-12-07T07:06:33.926477+00:00",
+      "latest_at": "2026-12-05T18:55:01+00:00",
+      "updated_at": "2026-12-07T10:02:11.192280+00:00",
       "sources": [
         {
-          "source": "The Post and Courier",
-          "title": "Wake Forest gets bye, Indiana hits the road",
-          "url": "https://www.postandcourier.com/nation-world/sports/wake-forest-gets-bye-indiana-hits-the-road/article_21bf6f2a-1c45-4ef8-8835-b4857ca4971e.html",
-          "published_at": "2026-12-06T22:04:00+00:00"
+          "source": "BBC Middle East",
+          "title": "Hezbollah says it is launching political campaign to defend its existence",
+          "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-05T18:55:01+00:00"
         },
         {
-          "source": "St. Louis Post-Dispatch",
-          "title": "CFP bracket winners and losers: Wake Forest gets bye, Indiana told to hit the road",
-          "url": "https://www.stltoday.com/sports/college/football/article_570b7255-9baf-5c4f-874c-fc8aca46d2da.html",
-          "published_at": "2026-12-06T19:45:00+00:00"
-        },
+          "source": "Al Jazeera English",
+          "title": "Hezbollah chief vows political campaign to defend group’s ‘existence’",
+          "url": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss",
+          "published_at": "2026-12-05T17:15:37+00:00"
+        }
+      ]
+    },
+    {
+      "id": "edb0f07def15f21b",
+      "signature": "edb0f07def15f21b",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Nepal flood survivors wait for aid as winter sets in",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Nepal"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-07T09:12:26+00:00",
+      "updated_at": "2026-12-07T10:02:11.192299+00:00",
+      "sources": [
         {
-          "source": "The Buffalo News",
-          "title": "CFP bracket winners and losers: Wake Forest gets bye, Indiana told to hit the road",
-          "url": "https://buffalonews.com/sports/college/football/article_5d7cd952-e6f4-512a-84b3-edf81f9170b4.html",
-          "published_at": "2026-12-06T19:45:00+00:00"
+          "source": "Al Jazeera English",
+          "title": "Nepal flood survivors wait for aid as winter sets in",
+          "url": "https://www.aljazeera.com/news/2026/12/7/nepal-flood-survivors-wait-for-aid-as-winter-sets-in?traffic_source=rss",
+          "published_at": "2026-12-07T09:12:26+00:00"
+        }
+      ]
+    },
+    {
+      "id": "529207861578f808",
+      "signature": "529207861578f808",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "US military attacks LPG tanker in Gulf of Oman",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Oman"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-07T08:07:35+00:00",
+      "updated_at": "2026-12-07T10:02:11.192315+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "US military attacks LPG tanker in Gulf of Oman",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-military-attacks-lpg-tanker-in-gulf-of-oman?traffic_source=rss",
+          "published_at": "2026-12-07T08:07:35+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1dd7ac5f4db0894a",
+      "signature": "1dd7ac5f4db0894a",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Senegal protesters demand easier access to EU visas after migrant boat tragedy",
+      "source_count": 1,
+      "regions": [
+        "アフリカ"
+      ],
+      "countries": [
+        "Senegal"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-07T07:11:13+00:00",
+      "updated_at": "2026-12-07T10:02:11.192329+00:00",
+      "sources": [
+        {
+          "source": "BBC Africa",
+          "title": "Senegal protesters demand easier access to EU visas after migrant boat tragedy",
+          "url": "https://www.bbc.co.uk/news/articles/crly59jz31y0o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-07T07:11:13+00:00"
         }
       ]
     },
@@ -199,7 +289,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T04:02:28+00:00",
-      "updated_at": "2026-12-07T07:06:33.926492+00:00",
+      "updated_at": "2026-12-07T10:02:11.192343+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -239,13 +329,47 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T00:04:59+00:00",
-      "updated_at": "2026-12-07T07:06:35.202076+00:00",
+      "updated_at": "2026-12-07T10:02:11.192357+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Justice on wheels: Inside Harare’s new mobile courtroom",
           "url": "https://www.aljazeera.com/news/2026/12/7/justice-on-wheels-inside-harares-new-mobile-courtroom?traffic_source=rss",
           "published_at": "2026-12-07T00:04:59+00:00"
+        }
+      ]
+    },
+    {
+      "id": "e70ed5eaccd0dab0",
+      "signature": "e70ed5eaccd0dab0",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Wake Forest gets bye, Indiana hits the road",
+      "source_count": 1,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [
+        "Georgia"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-06T22:04:00+00:00",
+      "updated_at": "2026-12-07T10:02:11.192374+00:00",
+      "sources": [
+        {
+          "source": "The Post and Courier",
+          "title": "Wake Forest gets bye, Indiana hits the road",
+          "url": "https://www.postandcourier.com/nation-world/sports/wake-forest-gets-bye-indiana-hits-the-road/article_21bf6f2a-1c45-4ef8-8835-b4857ca4971e.html",
+          "published_at": "2026-12-06T22:04:00+00:00"
         }
       ]
     },
@@ -280,7 +404,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T21:42:00+00:00",
-      "updated_at": "2026-12-07T07:06:35.202106+00:00",
+      "updated_at": "2026-12-07T10:02:11.192387+00:00",
       "sources": [
         {
           "source": "Wisconsin State Journal",
@@ -323,7 +447,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T21:17:08+00:00",
-      "updated_at": "2026-12-07T07:06:35.202119+00:00",
+      "updated_at": "2026-12-07T10:02:11.192401+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -364,53 +488,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T20:18:42+00:00",
-      "updated_at": "2026-12-07T07:06:35.202130+00:00",
+      "updated_at": "2026-12-07T10:02:11.192414+00:00",
       "sources": [
         {
           "source": "Las Vegas Review-Journal",
           "title": "Who are the 12 teams in College Football Playoffs? Team-by-team capsules",
           "url": "https://www.reviewjournal.com/sports/football/who-are-the-12-teams-in-college-football-playoffs-team-by-team-capsules-3923513/",
           "published_at": "2026-12-06T20:18:42+00:00"
-        }
-      ]
-    },
-    {
-      "id": "dd6678d9dea1226f",
-      "signature": "dd6678d9dea1226f",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "ジョージア、ユタ、ノートルダム、ウェイクフォレストが大学フットボール・プレーオフのブラケット上位に立ち、USCやタイドは選外となる",
-      "summary_ja": "ジョージアがアトランタでのピーチボウルを選択すると予想されている。1回戦は12月18日から19日にかけて開催される予定である。決勝戦は1月25日にラスベガスで行われる予定である。",
-      "check": {
-        "agreed": [
-          "ジョージア、ユタ、ノートルダム、ウェイクフォレストが大学フットボール・プレーオフのブラケット上位に入ったこと",
-          "USCやタイドが選外となったこと",
-          "ジョージアがアトランタのピーチボウルを選択すると予想されていること",
-          "1回戦が12月18日〜19日に開催されること",
-          "決勝戦が1月25日にラスベガスで行われること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Georgia, Utah, Notre Dame and Wake Forest top College Football Playoff bracket; USC, Tide left out",
-      "source_count": 1,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [
-        "Georgia"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-06T18:00:48+00:00",
-      "updated_at": "2026-12-07T07:06:35.202144+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "Georgia, Utah, Notre Dame and Wake Forest top College Football Playoff bracket; USC, Tide left out",
-          "url": "https://www.adn.com/sports/national-sports/2026/12/06/georgia-utah-notre-dame-and-wake-forest-top-college-football-playoff-bracket-usc-tide-left-out/",
-          "published_at": "2026-12-06T18:00:48+00:00"
         }
       ]
     },
@@ -442,7 +526,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T14:03:59+00:00",
-      "updated_at": "2026-12-07T07:06:35.202155+00:00",
+      "updated_at": "2026-12-07T10:02:11.192426+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -483,7 +567,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T13:08:52+00:00",
-      "updated_at": "2026-12-07T07:06:35.202165+00:00",
+      "updated_at": "2026-12-07T10:02:11.192439+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -524,7 +608,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T12:19:57+00:00",
-      "updated_at": "2026-12-07T07:06:35.202175+00:00",
+      "updated_at": "2026-12-07T10:02:11.192451+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -558,7 +642,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T10:25:33+00:00",
-      "updated_at": "2026-12-07T07:06:35.202184+00:00",
+      "updated_at": "2026-12-07T10:02:11.192463+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -592,7 +676,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T07:15:07+00:00",
-      "updated_at": "2026-12-07T07:06:35.202194+00:00",
+      "updated_at": "2026-12-07T10:02:11.192476+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -632,7 +716,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T05:45:29+00:00",
-      "updated_at": "2026-12-07T07:06:35.202204+00:00",
+      "updated_at": "2026-12-07T10:02:11.192487+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -672,7 +756,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T14:15:48+00:00",
-      "updated_at": "2026-12-07T07:06:35.202215+00:00",
+      "updated_at": "2026-12-07T10:02:11.192500+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -712,7 +796,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T12:31:31+00:00",
-      "updated_at": "2026-12-07T07:06:35.202225+00:00",
+      "updated_at": "2026-12-07T10:02:11.192511+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -754,7 +838,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T10:42:21+00:00",
-      "updated_at": "2026-12-07T07:06:35.202235+00:00",
+      "updated_at": "2026-12-07T10:02:11.192524+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -795,7 +879,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T08:57:59+00:00",
-      "updated_at": "2026-12-07T07:06:35.202245+00:00",
+      "updated_at": "2026-12-07T10:02:11.192536+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -834,7 +918,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T21:33:05+00:00",
-      "updated_at": "2026-12-07T07:06:35.202255+00:00",
+      "updated_at": "2026-12-07T10:02:11.192548+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -874,7 +958,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T21:04:24+00:00",
-      "updated_at": "2026-12-07T07:06:35.202265+00:00",
+      "updated_at": "2026-12-07T10:02:11.192561+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -916,54 +1000,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T14:55:25+00:00",
-      "updated_at": "2026-12-07T07:06:35.202275+00:00",
+      "updated_at": "2026-12-07T10:02:11.192573+00:00",
       "sources": [
         {
           "source": "BBC Africa",
           "title": "Botswana Star diamond set for world tour before it is cut up and auctioned",
           "url": "https://www.bbc.co.uk/news/articles/c6j4rlg0ln0jo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-04T14:55:25+00:00"
-        }
-      ]
-    },
-    {
-      "id": "1cb09c5e33906400",
-      "signature": "1cb09c5e33906400",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "かつてソ連戦車が走った場所で、ウズベキスタンとアフガニスタンが新たな関係を構築",
-      "summary_ja": "ウズベキスタンとタリバンが貿易や外交を通じて実務的な関係を構築していると報じられている。しかし、水資源をめぐる紛争がその関係を台無しにする可能性があると指摘されている。両国間の新たな結びつきと今後の懸念事項について伝えられている。",
-      "check": {
-        "agreed": [
-          "ウズベキスタンとアフガニスタン（タリバン）が関係を構築している点",
-          "関係構築の手段として貿易や外交が挙げられている点",
-          "水資源に関する争いが関係を壊す可能性が指摘されている点"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "水資源をめぐる紛争が実際にどのように発展するか",
-          "両国間の今後の具体的な外交進展"
-        ]
-      },
-      "title": "Where Soviet tanks once rolled, Uzbekistan and Afghanistan forge new ties",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Uzbekistan"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-04T07:36:12+00:00",
-      "updated_at": "2026-12-07T07:06:35.202284+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Where Soviet tanks once rolled, Uzbekistan and Afghanistan forge new ties",
-          "url": "https://www.aljazeera.com/news/2026/12/4/where-soviet-tanks-once-rolled-uzbekistan-and-afghanistan-forge-new-ties?traffic_source=rss",
-          "published_at": "2026-12-04T07:36:12+00:00"
         }
       ]
     },
@@ -998,7 +1041,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T19:10:57+00:00",
-      "updated_at": "2026-12-07T07:06:35.202295+00:00",
+      "updated_at": "2026-12-07T10:02:11.192586+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1038,7 +1081,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:46:35+00:00",
-      "updated_at": "2026-12-07T07:06:35.202304+00:00",
+      "updated_at": "2026-12-07T10:02:11.192598+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1078,7 +1121,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:26:47+00:00",
-      "updated_at": "2026-12-07T07:06:35.202314+00:00",
+      "updated_at": "2026-12-07T10:02:11.192611+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1120,7 +1163,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T13:56:25+00:00",
-      "updated_at": "2026-12-07T07:06:35.202324+00:00",
+      "updated_at": "2026-12-07T10:02:11.192622+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1154,7 +1197,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T09:28:18+00:00",
-      "updated_at": "2026-12-07T07:06:35.202333+00:00",
+      "updated_at": "2026-12-07T10:02:11.192634+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1196,7 +1239,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:31:39+00:00",
-      "updated_at": "2026-12-07T07:06:35.202342+00:00",
+      "updated_at": "2026-12-07T10:02:11.192645+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1230,7 +1273,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T17:17:36+00:00",
-      "updated_at": "2026-12-07T07:06:35.202351+00:00",
+      "updated_at": "2026-12-07T10:02:11.192657+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1270,7 +1313,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:47:29+00:00",
-      "updated_at": "2026-12-07T07:06:35.202359+00:00",
+      "updated_at": "2026-12-07T10:02:11.192669+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1311,7 +1354,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T19:37:09+00:00",
-      "updated_at": "2026-12-07T07:06:35.202368+00:00",
+      "updated_at": "2026-12-07T10:02:11.192680+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1322,8 +1365,8 @@
       ]
     },
     {
-      "id": "bbbd12525f221c3c",
-      "signature": "bbbd12525f221c3c",
+      "id": "f5ac655b7c32a82a",
+      "signature": "f5ac655b7c32a82a",
       "labels": [
         "複数社一致"
       ],
@@ -1335,8 +1378,8 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Israel’s Eisenkot says he has formed a new government for parliament approval",
-      "source_count": 5,
+      "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
+      "source_count": 6,
       "regions": [
         "アメリカ",
         "世界",
@@ -1344,9 +1387,21 @@
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-07T01:28:05+00:00",
-      "updated_at": "2026-12-07T07:06:35.202414+00:00",
+      "latest_at": "2026-12-07T09:34:52+00:00",
+      "updated_at": "2026-12-07T10:02:11.192738+00:00",
       "sources": [
+        {
+          "source": "BBC Middle East",
+          "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
+          "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-07T09:34:52+00:00"
+        },
+        {
+          "source": "The Post and Courier",
+          "title": "Israel's Eisenkot announces new government in bid to unseat Netanyahu",
+          "url": "https://www.postandcourier.com/nation-world/news/israels-eisenkot-announces-new-government-in-bid-to-unseat-netanyahu/article_e3623f30-7e3b-4d8b-a2a3-28bc659fd9da.html",
+          "published_at": "2026-12-07T09:00:00+00:00"
+        },
         {
           "source": "Anchorage Daily News",
           "title": "Israel’s Eisenkot says he has formed a new government for parliament approval",
@@ -1404,8 +1459,8 @@
       ]
     },
     {
-      "id": "1bd40063ffc18a93",
-      "signature": "1bd40063ffc18a93",
+      "id": "e17f9fc2063c5cb3",
+      "signature": "e17f9fc2063c5cb3",
       "labels": [
         "複数社一致"
       ],
@@ -1418,7 +1473,7 @@
         "unconfirmed": []
       },
       "title": "U.S. Senate Democratic leader Chuck Schumer to retire in 2028",
-      "source_count": 4,
+      "source_count": 3,
       "regions": [
         "アメリカ",
         "世界"
@@ -1426,7 +1481,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-06T21:10:00+00:00",
-      "updated_at": "2026-12-07T07:06:35.202440+00:00",
+      "updated_at": "2026-12-07T10:02:11.192764+00:00",
       "sources": [
         {
           "source": "Honolulu Star-Advertiser",
@@ -1441,16 +1496,49 @@
           "published_at": "2026-12-06T20:04:37+00:00"
         },
         {
-          "source": "The Post and Courier",
-          "title": "U.S. Senate Democratic leader Chuck Schumer to retire in 2028",
-          "url": "https://www.postandcourier.com/aikenstandard/zz_print_only/u-s-senate-democratic-leader-chuck-schumer-to-retire-in-2028/article_78bdeb24-b4d2-47ae-8ec1-caa517ed9a1b.html",
-          "published_at": "2026-12-06T18:42:00+00:00"
-        },
-        {
           "source": "Al Jazeera English",
           "title": "US Senator Chuck Schumer announces his retirement after 2028 election",
           "url": "https://www.aljazeera.com/news/2026/12/6/us-senator-chuck-schumer-announces-his-retirement-in-2029?traffic_source=rss",
           "published_at": "2026-12-06T16:49:47+00:00"
+        }
+      ]
+    },
+    {
+      "id": "6c5191447d319117",
+      "signature": "6c5191447d319117",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Nearly 30 million Americans were uninsured in first half of 2026, preliminary data shows",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-07T09:00:00+00:00",
+      "updated_at": "2026-12-07T10:02:11.192781+00:00",
+      "sources": [
+        {
+          "source": "The Post and Courier",
+          "title": "Nearly 30 million Americans were uninsured in first half of 2026, preliminary data shows",
+          "url": "https://www.postandcourier.com/nearly-30-million-americans-were-uninsured-in-first-half-of-2026-preliminary-data-shows/article_dc08f868-b7e4-4eb1-aa8c-52338a11c939.html",
+          "published_at": "2026-12-07T09:00:00+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Nearly 30 million Americans are without health insurance in 2026: CDC",
+          "url": "https://www.aljazeera.com/news/2026/12/4/nearly-30-million-americans-are-without-health-insurance-in-2026-cdc?traffic_source=rss",
+          "published_at": "2026-12-04T21:27:47+00:00"
         }
       ]
     },
@@ -1476,7 +1564,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T06:00:00+00:00",
-      "updated_at": "2026-12-07T07:06:35.202455+00:00",
+      "updated_at": "2026-12-07T10:02:11.192798+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1489,45 +1577,6 @@
           "title": "Hometown Showdown: Vote for the best local pizza",
           "url": "https://buffalonews.com/life-entertainment/local/food-drink/article_19e81a30-8a9b-5d34-9cba-a6d326feb2fa.html",
           "published_at": "2026-12-07T06:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "c1dbe5c2abeb012b",
-      "signature": "c1dbe5c2abeb012b",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Pakistan says huge car bomb used in mine attack, blames India",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-07T02:28:46+00:00",
-      "updated_at": "2026-12-07T07:06:35.202469+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Pakistan says huge car bomb used in mine attack, blames India",
-          "url": "https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india?traffic_source=rss",
-          "published_at": "2026-12-07T02:28:46+00:00"
-        },
-        {
-          "source": "The Post and Courier",
-          "title": "Huge car bomb was used in Pakistan gold mine attack, regional minister says",
-          "url": "https://www.postandcourier.com/aikenstandard/zz_print_only/huge-car-bomb-was-used-in-pakistan-gold-mine-attack-regional-minister-says/article_555252f5-c09b-47eb-8347-72a5baad9030.html",
-          "published_at": "2026-12-06T18:44:00+00:00"
         }
       ]
     },
@@ -1553,7 +1602,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T00:27:04+00:00",
-      "updated_at": "2026-12-07T07:06:35.202483+00:00",
+      "updated_at": "2026-12-07T10:02:11.192815+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1592,7 +1641,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T00:22:00+00:00",
-      "updated_at": "2026-12-07T07:06:35.202496+00:00",
+      "updated_at": "2026-12-07T10:02:11.192837+00:00",
       "sources": [
         {
           "source": "Honolulu Star-Advertiser",
@@ -1630,7 +1679,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-06T23:15:00+00:00",
-      "updated_at": "2026-12-07T07:06:35.202509+00:00",
+      "updated_at": "2026-12-07T10:02:11.192853+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1668,7 +1717,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-06T22:30:00+00:00",
-      "updated_at": "2026-12-07T07:06:35.202522+00:00",
+      "updated_at": "2026-12-07T10:02:11.192869+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1706,7 +1755,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-06T20:30:00+00:00",
-      "updated_at": "2026-12-07T07:06:35.202534+00:00",
+      "updated_at": "2026-12-07T10:02:11.192884+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1719,120 +1768,6 @@
           "title": "Vatican panel faults Catholic Church for 'gaslighting' abuse victims",
           "url": "https://buffalonews.com/life-entertainment/nation-world/faith-values/article_5a769e4e-eda8-5f97-9f0b-79e85b910283.html",
           "published_at": "2026-12-06T20:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "df1f1288b0799cc1",
-      "signature": "df1f1288b0799cc1",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Mizzou football headed to Texas Bowl, will face Baylor",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-06T20:00:00+00:00",
-      "updated_at": "2026-12-07T07:06:35.202546+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Mizzou football headed to Texas Bowl, will face Baylor",
-          "url": "https://www.stltoday.com/sports/college/mizzou/article_ab63b108-a9bc-4d6b-a5e1-ff2c1557107f.html",
-          "published_at": "2026-12-06T20:00:00+00:00"
-        },
-        {
-          "source": "Wisconsin State Journal",
-          "title": "Wisconsin football headed to Citrus Bowl, will face SEC opponent",
-          "url": "https://madison.com/sports/college/football/article_9ebd2e11-7479-536e-a203-1da88350024a.html",
-          "published_at": "2026-12-06T19:35:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "792efbbe779de427",
-      "signature": "792efbbe779de427",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "The search for Vietnam's stolen pets at wet markets and slaughterhouses",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-06T19:30:00+00:00",
-      "updated_at": "2026-12-07T07:06:35.202559+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "The search for Vietnam's stolen pets at wet markets and slaughterhouses",
-          "url": "https://www.stltoday.com/news/nation-world/article_cde0c740-b405-5977-871a-3e07eaba023d.html",
-          "published_at": "2026-12-06T19:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "The search for Vietnam's stolen pets at wet markets and slaughterhouses",
-          "url": "https://buffalonews.com/news/nation-world/article_5d02df83-89f0-5158-b3dc-82ef84c9135c.html",
-          "published_at": "2026-12-06T19:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "497848c51f74e22f",
-      "signature": "497848c51f74e22f",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Killing more sea lions and seals won’t help salmon, new study says",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-06T18:30:00+00:00",
-      "updated_at": "2026-12-07T07:06:35.202572+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Killing more sea lions and seals won’t help salmon, new study says",
-          "url": "https://www.stltoday.com/news/nation-world/science/article_4a2a0591-33c1-5ffd-b4a6-5289914b16f1.html",
-          "published_at": "2026-12-06T18:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Killing more sea lions and seals won’t help salmon, new study says",
-          "url": "https://buffalonews.com/news/nation-world/science/article_dcad2d76-a2d1-5401-93b6-ed5de88174d4.html",
-          "published_at": "2026-12-06T18:30:00+00:00"
         }
       ]
     },
@@ -1859,7 +1794,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-05T06:05:38+00:00",
-      "updated_at": "2026-12-07T07:06:35.202586+00:00",
+      "updated_at": "2026-12-07T10:02:11.192901+00:00",
       "sources": [
         {
           "source": "BBC Asia",
