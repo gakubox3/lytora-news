@@ -1,13 +1,81 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-08T15:50:01.191924+00:00",
+  "generated_at": "2026-12-08T18:43:39.031507+00:00",
   "api_usage": {
     "date": "2026-12-08",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 45,
+  "count": 46,
   "drafts": [
+    {
+      "id": "1c99c9f3d303df37",
+      "signature": "1c99c9f3d303df37",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Rwanda Bean relocates to Washington Avenue in Portland",
+      "source_count": 1,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [
+        "Rwanda"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-08T17:54:54+00:00",
+      "updated_at": "2026-12-08T18:43:39.030820+00:00",
+      "sources": [
+        {
+          "source": "Portland Press Herald",
+          "title": "Rwanda Bean relocates to Washington Avenue in Portland",
+          "url": "https://www.pressherald.com/2026/12/08/rwanda-bean-relocates-to-washington-avenue-in-portland/",
+          "published_at": "2026-12-08T17:54:54+00:00"
+        }
+      ]
+    },
+    {
+      "id": "5828c8647ca942c9",
+      "signature": "5828c8647ca942c9",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "How much will Lebanon pay for Hezbollah’s gamble?",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Lebanon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-08T16:31:53+00:00",
+      "updated_at": "2026-12-08T18:43:39.030847+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "How much will Lebanon pay for Hezbollah’s gamble?",
+          "url": "https://www.aljazeera.com/opinions/2026/12/8/how-much-will-lebanon-pay-for-hezbollahs-gamble?traffic_source=rss",
+          "published_at": "2026-12-08T16:31:53+00:00"
+        }
+      ]
+    },
     {
       "id": "29190326dde1251f",
       "signature": "29190326dde1251f",
@@ -32,7 +100,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T08:09:19+00:00",
-      "updated_at": "2026-12-08T15:50:01.191405+00:00",
+      "updated_at": "2026-12-08T18:43:39.030865+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -74,7 +142,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T05:00:51+00:00",
-      "updated_at": "2026-12-08T15:50:01.191436+00:00",
+      "updated_at": "2026-12-08T18:43:39.030880+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -115,7 +183,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T23:28:56+00:00",
-      "updated_at": "2026-12-08T15:50:01.191452+00:00",
+      "updated_at": "2026-12-08T18:43:39.030897+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -149,7 +217,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T21:11:38+00:00",
-      "updated_at": "2026-12-08T15:50:01.191465+00:00",
+      "updated_at": "2026-12-08T18:43:39.030912+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -188,7 +256,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T17:50:13+00:00",
-      "updated_at": "2026-12-08T15:50:01.191475+00:00",
+      "updated_at": "2026-12-08T18:43:39.030925+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -229,7 +297,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T11:16:18+00:00",
-      "updated_at": "2026-12-08T15:50:01.191486+00:00",
+      "updated_at": "2026-12-08T18:43:39.030943+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -271,7 +339,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T09:12:26+00:00",
-      "updated_at": "2026-12-08T15:50:01.191496+00:00",
+      "updated_at": "2026-12-08T18:43:39.030957+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -312,7 +380,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T08:07:35+00:00",
-      "updated_at": "2026-12-08T15:50:01.191510+00:00",
+      "updated_at": "2026-12-08T18:43:39.030970+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -346,7 +414,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T07:11:13+00:00",
-      "updated_at": "2026-12-08T15:50:01.191520+00:00",
+      "updated_at": "2026-12-08T18:43:39.030983+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -388,7 +456,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T04:02:28+00:00",
-      "updated_at": "2026-12-08T15:50:01.191530+00:00",
+      "updated_at": "2026-12-08T18:43:39.030995+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -428,7 +496,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T00:04:59+00:00",
-      "updated_at": "2026-12-08T15:50:01.191538+00:00",
+      "updated_at": "2026-12-08T18:43:39.031007+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -471,7 +539,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T21:17:08+00:00",
-      "updated_at": "2026-12-08T15:50:01.191547+00:00",
+      "updated_at": "2026-12-08T18:43:39.031019+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -509,7 +577,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T14:03:59+00:00",
-      "updated_at": "2026-12-08T15:50:01.191557+00:00",
+      "updated_at": "2026-12-08T18:43:39.031030+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -550,7 +618,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T13:08:52+00:00",
-      "updated_at": "2026-12-08T15:50:01.191566+00:00",
+      "updated_at": "2026-12-08T18:43:39.031041+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -591,7 +659,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T12:19:57+00:00",
-      "updated_at": "2026-12-08T15:50:01.191575+00:00",
+      "updated_at": "2026-12-08T18:43:39.031053+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -625,7 +693,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T10:25:33+00:00",
-      "updated_at": "2026-12-08T15:50:01.191583+00:00",
+      "updated_at": "2026-12-08T18:43:39.031064+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -659,7 +727,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T07:15:07+00:00",
-      "updated_at": "2026-12-08T15:50:01.191592+00:00",
+      "updated_at": "2026-12-08T18:43:39.031075+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -699,7 +767,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T05:45:29+00:00",
-      "updated_at": "2026-12-08T15:50:01.191599+00:00",
+      "updated_at": "2026-12-08T18:43:39.031085+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -733,53 +801,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T18:55:01+00:00",
-      "updated_at": "2026-12-08T15:50:01.191608+00:00",
+      "updated_at": "2026-12-08T18:43:39.031097+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
           "title": "Hezbollah says it is launching political campaign to defend its existence",
           "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-05T18:55:01+00:00"
-        }
-      ]
-    },
-    {
-      "id": "ce6821f2645770cf",
-      "signature": "ce6821f2645770cf",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "フーシー派の脅威にもかかわらず、船舶はどのようにバブル・マンデブ海峡を通過しているのか",
-      "summary_ja": "イエメンでの継続的な紛争にもかかわらず、バブル・マンデブ海峡を通じた海運は2023年12月以降で最高水準に達していると報じられている。本記事では、その海峡通過の状況について伝えている。",
-      "check": {
-        "agreed": [
-          "バブル・マンデブ海峡を通じた海運が行われている点",
-          "フーシー派による脅威やイエメンでの紛争が存在する点",
-          "2023年12月以降で海運が最高潮に達している点"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "船舶が具体的にどのような方法や対策を用いて通過しているのかの詳細"
-        ]
-      },
-      "title": "How are ships getting through Bab al-Mandeb despite Houthi threat?",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Yemen"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-05T14:15:48+00:00",
-      "updated_at": "2026-12-08T15:50:01.191616+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "How are ships getting through Bab al-Mandeb despite Houthi threat?",
-          "url": "https://www.aljazeera.com/news/2026/12/5/how-are-ships-getting-through-bab-al-mandeb-despite-houthi-threat?traffic_source=rss",
-          "published_at": "2026-12-05T14:15:48+00:00"
         }
       ]
     },
@@ -815,7 +843,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T14:55:25+00:00",
-      "updated_at": "2026-12-08T15:50:01.191624+00:00",
+      "updated_at": "2026-12-08T18:43:39.031108+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -856,7 +884,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T19:10:57+00:00",
-      "updated_at": "2026-12-08T15:50:01.191644+00:00",
+      "updated_at": "2026-12-08T18:43:39.031120+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -896,7 +924,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:46:35+00:00",
-      "updated_at": "2026-12-08T15:50:01.191654+00:00",
+      "updated_at": "2026-12-08T18:43:39.031131+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -930,7 +958,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T09:28:18+00:00",
-      "updated_at": "2026-12-08T15:50:01.191662+00:00",
+      "updated_at": "2026-12-08T18:43:39.031142+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -972,7 +1000,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:31:39+00:00",
-      "updated_at": "2026-12-08T15:50:01.191670+00:00",
+      "updated_at": "2026-12-08T18:43:39.031153+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1006,7 +1034,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T17:17:36+00:00",
-      "updated_at": "2026-12-08T15:50:01.191678+00:00",
+      "updated_at": "2026-12-08T18:43:39.031164+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1046,7 +1074,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:47:29+00:00",
-      "updated_at": "2026-12-08T15:50:01.191686+00:00",
+      "updated_at": "2026-12-08T18:43:39.031175+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1087,7 +1115,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T19:37:09+00:00",
-      "updated_at": "2026-12-08T15:50:01.191694+00:00",
+      "updated_at": "2026-12-08T18:43:39.031186+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1098,8 +1126,8 @@
       ]
     },
     {
-      "id": "2895aeedffe1856f",
-      "signature": "2895aeedffe1856f",
+      "id": "660f0d0952f5f37b",
+      "signature": "660f0d0952f5f37b",
       "labels": [
         "複数社一致"
       ],
@@ -1111,7 +1139,57 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Trump officials dismiss criticism of TikTok settlement paying for pet projects",
+      "title": "Ocasio-Cortez to run for US Senate, reshaping Democrats' 2028 presidential field",
+      "source_count": 4,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-08T17:10:00+00:00",
+      "updated_at": "2026-12-08T18:43:39.031212+00:00",
+      "sources": [
+        {
+          "source": "The Buffalo News",
+          "title": "Ocasio-Cortez to run for US Senate, reshaping Democrats' 2028 presidential field",
+          "url": "https://buffalonews.com/news/local/government-politics/article_ad663562-3d40-409c-a768-770b6dfabd23.html",
+          "published_at": "2026-12-08T17:10:00+00:00"
+        },
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Ocasio-Cortez announces 2028 Senate campaign to replace Schumer, passing on a presidential run",
+          "url": "https://www.inquirer.com/politics/nation/alexandria-ocasio-cortez-senate-campaign-20261208.html",
+          "published_at": "2026-12-08T16:27:59+00:00"
+        },
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+          "url": "https://www.staradvertiser.com/2026/12/08/breaking-news/alexandria-ocasio-cortez-to-run-for-senate-in-2028/",
+          "published_at": "2026-12-08T16:15:00+00:00"
+        },
+        {
+          "source": "Anchorage Daily News",
+          "title": "Ocasio-Cortez announces 2028 Senate campaign to replace Schumer, passing on a presidential run",
+          "url": "https://www.adn.com/nation-world/2026/12/08/ocasio-cortez-announces-2028-senate-campaign-to-replace-schumer-passing-on-a-presidential-run/",
+          "published_at": "2026-12-08T15:09:28+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d4a16196b5e42645",
+      "signature": "d4a16196b5e42645",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Trump threatens to halt Ukraine aid and withdraw troops in event of shutdown",
       "source_count": 3,
       "regions": [
         "アメリカ",
@@ -1119,26 +1197,224 @@
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-08T13:30:00+00:00",
-      "updated_at": "2026-12-08T15:50:01.191712+00:00",
+      "latest_at": "2026-12-08T16:17:56+00:00",
+      "updated_at": "2026-12-08T18:43:39.031234+00:00",
       "sources": [
         {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Trump officials dismiss criticism of TikTok settlement paying for pet projects",
-          "url": "https://www.stltoday.com/news/nation-world/government-politics/article_6f6b5e1f-c04e-5a0b-8517-7210543e21d8.html",
-          "published_at": "2026-12-08T13:30:00+00:00"
+          "source": "Anchorage Daily News",
+          "title": "Trump threatens to halt Ukraine aid and withdraw troops in event of shutdown",
+          "url": "https://www.adn.com/nation-world/2026/12/08/trump-threatens-to-halt-ukraine-aid-and-withdraw-troops-in-event-of-shutdown/",
+          "published_at": "2026-12-08T16:17:56+00:00"
         },
         {
-          "source": "The Post and Courier",
-          "title": "TikTok settlement pays for Trump’s DC projects, a move defended by officials",
-          "url": "https://www.postandcourier.com/nation-world/news/tiktok-settlement-pays-for-trump-s-dc-projects-a-move-defended-by-officials/article_8e44e7bc-1f12-4ceb-b408-72866ebf7636.html",
-          "published_at": "2026-12-08T09:00:00+00:00"
+          "source": "The Philadelphia Inquirer",
+          "title": "Trump threatens to halt Ukraine aid, withdraw troops, in case of shutdown",
+          "url": "https://www.inquirer.com/politics/nation/trump-ukraine-aid-troops-government-shutdown-20261208.html",
+          "published_at": "2026-12-08T11:54:29+00:00"
         },
         {
           "source": "Al Jazeera English",
-          "title": "Trump administration diverts $300m TikTok settlement to DC projects",
-          "url": "https://www.aljazeera.com/news/2026/12/7/trump-administration-diverts-300m-tiktok-settlement-to-dc-projects?traffic_source=rss",
-          "published_at": "2026-12-07T20:37:28+00:00"
+          "title": "US shutdown threat: Can Trump pull troops globally, cut Ukraine aid?",
+          "url": "https://www.aljazeera.com/news/2026/12/8/us-shutdown-threat-can-trump-pull-troops-globally-cut-ukraine-aid?traffic_source=rss",
+          "published_at": "2026-12-08T11:38:49+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8742383ba04c1558",
+      "signature": "8742383ba04c1558",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Aaron Rodgers got crushed. Mike McCarthy is getting a free pass",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-08T18:30:00+00:00",
+      "updated_at": "2026-12-08T18:43:39.031250+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Aaron Rodgers got crushed. Mike McCarthy is getting a free pass",
+          "url": "https://www.stltoday.com/sports/professional/nfl/article_16b68ebf-065f-5a36-aa43-30e4d0b111de.html",
+          "published_at": "2026-12-08T18:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Aaron Rodgers got crushed. Mike McCarthy is getting a free pass",
+          "url": "https://buffalonews.com/sports/professional/nfl/article_216296ab-84b3-56f1-ab0d-967fe6fe61cb.html",
+          "published_at": "2026-12-08T18:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "12506b4a3e843e55",
+      "signature": "12506b4a3e843e55",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Convicted murderer escapes Belgian prison dressed as her daughter",
+      "source_count": 2,
+      "regions": [
+        "ヨーロッパ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-08T17:41:26+00:00",
+      "updated_at": "2026-12-08T18:43:39.031271+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Convicted murderer escapes Belgian prison dressed as her daughter",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/convicted-murderer-escapes-belgian-prison-dressed-as-her-daughter?traffic_source=rss",
+          "published_at": "2026-12-08T17:41:26+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Murderer swaps places with daughter to escape Belgian prison",
+          "url": "https://www.aljazeera.com/news/2026/12/7/murderer-swaps-places-with-daughter-to-escape-belgian-prison?traffic_source=rss",
+          "published_at": "2026-12-07T19:55:59+00:00"
+        },
+        {
+          "source": "BBC Europe",
+          "title": "Belgian murderer swaps clothes with daughter to escape prison",
+          "url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-07T17:08:23+00:00"
+        }
+      ]
+    },
+    {
+      "id": "2cb7afea4e90a924",
+      "signature": "2cb7afea4e90a924",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "How rideshare insurance rules vary across some states, and the coverage gaps that could cost you",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-08T17:35:04+00:00",
+      "updated_at": "2026-12-08T18:43:39.031287+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "How rideshare insurance rules vary across some states, and the coverage gaps that could cost you",
+          "url": "https://www.stltoday.com/news/nation-world/article_d2fb2527-7a8a-55f8-b9ba-3f7ae526d423.html",
+          "published_at": "2026-12-08T17:35:04+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "How rideshare insurance rules vary across some states, and the coverage gaps that could cost you",
+          "url": "https://buffalonews.com/news/nation-world/article_cca40375-510c-5358-a5d3-83c99f05c634.html",
+          "published_at": "2026-12-08T17:35:04+00:00"
+        }
+      ]
+    },
+    {
+      "id": "decff0f947ba1def",
+      "signature": "decff0f947ba1def",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Andrew Scott makes ‘Elsinore’ as legendary as its star",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-08T17:30:00+00:00",
+      "updated_at": "2026-12-08T18:43:39.031301+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Andrew Scott makes ‘Elsinore’ as legendary as its star",
+          "url": "https://www.stltoday.com/life-entertainment/nation-world/movies-tv/article_59a3fedc-e843-5b45-8c9a-5fdcf51fadc2.html",
+          "published_at": "2026-12-08T17:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Andrew Scott makes ‘Elsinore’ as legendary as its star",
+          "url": "https://buffalonews.com/life-entertainment/nation-world/movies-tv/article_80d83614-38c8-5409-b98d-66a728657b99.html",
+          "published_at": "2026-12-08T17:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1b873ade818548a7",
+      "signature": "1b873ade818548a7",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Far right takes power in German state for first time since World War Two",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
+        "ヨーロッパ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-08T16:56:50+00:00",
+      "updated_at": "2026-12-08T18:43:39.031317+00:00",
+      "sources": [
+        {
+          "source": "BBC Europe",
+          "title": "Far right takes power in German state for first time since World War Two",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-08T16:56:50+00:00"
+        },
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "A far-right party will lead a German state for the first time since the Nazi era",
+          "url": "https://www.inquirer.com/news/nation-world/germany-far-right-party-candidate-win-20261208.html",
+          "published_at": "2026-12-08T11:57:28+00:00"
         }
       ]
     },
@@ -1165,7 +1441,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-08T15:30:00+00:00",
-      "updated_at": "2026-12-08T15:50:01.191725+00:00",
+      "updated_at": "2026-12-08T18:43:39.031332+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1203,7 +1479,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-08T15:18:10+00:00",
-      "updated_at": "2026-12-08T15:50:01.191737+00:00",
+      "updated_at": "2026-12-08T18:43:39.031347+00:00",
       "sources": [
         {
           "source": "Bangor Daily News",
@@ -1216,83 +1492,6 @@
           "title": "Dolphin euthanized after washing ashore in Kittery",
           "url": "https://www.pressherald.com/2026/12/08/dolphin-euthanized-after-washing-ashore-in-kittery/",
           "published_at": "2026-12-08T13:42:02+00:00"
-        }
-      ]
-    },
-    {
-      "id": "8177ac621da5ed05",
-      "signature": "8177ac621da5ed05",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Ocasio-Cortez announces 2028 Senate campaign to replace Schumer, passing on a presidential run",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-08T15:10:13+00:00",
-      "updated_at": "2026-12-08T15:50:01.191748+00:00",
-      "sources": [
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Ocasio-Cortez announces 2028 Senate campaign to replace Schumer, passing on a presidential run",
-          "url": "https://www.inquirer.com/politics/nation/alexandria-ocasio-cortez-senate-campaign-20261208.html",
-          "published_at": "2026-12-08T15:10:13+00:00"
-        },
-        {
-          "source": "Anchorage Daily News",
-          "title": "Ocasio-Cortez announces 2028 Senate campaign to replace Schumer, passing on a presidential run",
-          "url": "https://www.adn.com/nation-world/2026/12/08/ocasio-cortez-announces-2028-senate-campaign-to-replace-schumer-passing-on-a-presidential-run/",
-          "published_at": "2026-12-08T15:09:28+00:00"
-        }
-      ]
-    },
-    {
-      "id": "1b873ade818548a7",
-      "signature": "1b873ade818548a7",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Far right takes power in German state for first time since World War Two",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "ヨーロッパ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-08T15:00:06+00:00",
-      "updated_at": "2026-12-08T15:50:01.191760+00:00",
-      "sources": [
-        {
-          "source": "BBC Europe",
-          "title": "Far right takes power in German state for first time since World War Two",
-          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-08T15:00:06+00:00"
-        },
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "A far-right party will lead a German state for the first time since the Nazi era",
-          "url": "https://www.inquirer.com/news/nation-world/germany-far-right-party-candidate-win-20261208.html",
-          "published_at": "2026-12-08T11:57:28+00:00"
         }
       ]
     },
@@ -1318,7 +1517,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-08T12:30:00+00:00",
-      "updated_at": "2026-12-08T15:50:01.191772+00:00",
+      "updated_at": "2026-12-08T18:43:39.031362+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1331,133 +1530,6 @@
           "title": "As government shutdown approaches, Congress is split over how to keep federal agencies afloat",
           "url": "https://buffalonews.com/news/nation-world/government-politics/article_ef2ad607-f1e0-5fb5-bcc5-27b6c5d3604f.html",
           "published_at": "2026-12-08T12:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "8aa418872d43c3bd",
-      "signature": "8aa418872d43c3bd",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Trump threatens to halt Ukraine aid, withdraw troops, in case of shutdown",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-08T11:54:29+00:00",
-      "updated_at": "2026-12-08T15:50:01.191784+00:00",
-      "sources": [
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Trump threatens to halt Ukraine aid, withdraw troops, in case of shutdown",
-          "url": "https://www.inquirer.com/politics/nation/trump-ukraine-aid-troops-government-shutdown-20261208.html",
-          "published_at": "2026-12-08T11:54:29+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "US shutdown threat: Can Trump pull troops globally, cut Ukraine aid?",
-          "url": "https://www.aljazeera.com/news/2026/12/8/us-shutdown-threat-can-trump-pull-troops-globally-cut-ukraine-aid?traffic_source=rss",
-          "published_at": "2026-12-08T11:38:49+00:00"
-        }
-      ]
-    },
-    {
-      "id": "5f10120104a3a929",
-      "signature": "5f10120104a3a929",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Florida already had its earliest December sunset in 2026",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-08T11:00:00+00:00",
-      "updated_at": "2026-12-08T15:50:01.191805+00:00",
-      "sources": [
-        {
-          "source": "Tampa Bay Times",
-          "title": "Florida already had its earliest December sunset in 2026",
-          "url": "https://www.tampabay.com/news/environment/2026/12/08/florida-earliest-sunset-december-getting-later/",
-          "published_at": "2026-12-08T11:00:00+00:00"
-        },
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Television and radio – December 8, 2026",
-          "url": "https://www.staradvertiser.com/2026/12/08/sports/television-and-radio-december-8-2026/",
-          "published_at": "2026-12-08T10:05:58+00:00"
-        },
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Scoreboard – December 8, 2026",
-          "url": "https://www.staradvertiser.com/2026/12/08/sports/scoreboard-december-8-2026/",
-          "published_at": "2026-12-08T10:05:27+00:00"
-        },
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Editorial cartoon for Tuesday, December 8, 2026",
-          "url": "https://www.staradvertiser.com/2026/12/08/editorial/editorial-cartoons/editorial-cartoon-for-tuesday-december-8-2026/",
-          "published_at": "2026-12-08T10:05:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "3d1277a2394ee442",
-      "signature": "3d1277a2394ee442",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Today in history: December 8 (copy)",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-08T10:00:00+00:00",
-      "updated_at": "2026-12-08T15:50:01.191818+00:00",
-      "sources": [
-        {
-          "source": "The Post and Courier",
-          "title": "Today in history: December 8 (copy)",
-          "url": "https://www.postandcourier.com/to-edit/today-in-history-december-8-copy/article_a562dc94-9ac1-4783-9662-d4fa2359cc0f.html",
-          "published_at": "2026-12-08T10:00:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "TODAY IN HISTORY",
-          "url": "https://buffalonews.com/article_61367591-538b-5a42-9e01-cb65ddf081d0.html",
-          "published_at": "2026-12-08T08:33:06+00:00"
         }
       ]
     },
@@ -1484,7 +1556,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-08T05:53:01+00:00",
-      "updated_at": "2026-12-08T15:50:01.191829+00:00",
+      "updated_at": "2026-12-08T18:43:39.031377+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1523,7 +1595,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-08T05:13:16+00:00",
-      "updated_at": "2026-12-08T15:50:01.191841+00:00",
+      "updated_at": "2026-12-08T18:43:39.031393+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1561,7 +1633,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T20:47:43+00:00",
-      "updated_at": "2026-12-08T15:50:01.191853+00:00",
+      "updated_at": "2026-12-08T18:43:39.031409+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1574,45 +1646,6 @@
           "title": "Pilot who dropped leaflets over Cuba reportedly missing after crash in Florida",
           "url": "https://www.theguardian.com/us-news/2026/dec/07/pilot-leaflets-cuba-missing-florida",
           "published_at": "2026-12-07T17:22:04+00:00"
-        }
-      ]
-    },
-    {
-      "id": "247c54128a737276",
-      "signature": "247c54128a737276",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Murderer swaps places with daughter to escape Belgian prison",
-      "source_count": 2,
-      "regions": [
-        "ヨーロッパ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-07T19:55:59+00:00",
-      "updated_at": "2026-12-08T15:50:01.191865+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Murderer swaps places with daughter to escape Belgian prison",
-          "url": "https://www.aljazeera.com/news/2026/12/7/murderer-swaps-places-with-daughter-to-escape-belgian-prison?traffic_source=rss",
-          "published_at": "2026-12-07T19:55:59+00:00"
-        },
-        {
-          "source": "BBC Europe",
-          "title": "Belgian murderer swaps clothes with daughter to escape prison",
-          "url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-07T17:08:23+00:00"
         }
       ]
     },
@@ -1639,7 +1672,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T16:22:49+00:00",
-      "updated_at": "2026-12-08T15:50:01.191877+00:00",
+      "updated_at": "2026-12-08T18:43:39.031441+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1677,7 +1710,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T11:53:24+00:00",
-      "updated_at": "2026-12-08T15:50:01.191888+00:00",
+      "updated_at": "2026-12-08T18:43:39.031458+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1716,7 +1749,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T09:34:52+00:00",
-      "updated_at": "2026-12-08T15:50:01.191910+00:00",
+      "updated_at": "2026-12-08T18:43:39.031487+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1773,7 +1806,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T01:14:39+00:00",
-      "updated_at": "2026-12-08T15:50:01.191922+00:00",
+      "updated_at": "2026-12-08T18:43:39.031503+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
