@@ -1,26 +1,37 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-07T21:46:59.506956+00:00",
+  "generated_at": "2026-12-08T00:46:15.266270+00:00",
   "api_usage": {
-    "date": "2026-12-07",
-    "calls": 24,
+    "date": "2026-12-08",
+    "calls": 8,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 44,
+  "count": 48,
   "drafts": [
     {
       "id": "a12b2a1cbcbd8d21",
       "signature": "a12b2a1cbcbd8d21",
       "labels": [
-        "複数社一致"
+        "複数社一致",
+        "食い違いあり"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "ヒズボラ、自らの存在を守るための政治キャンペーンを表明",
+      "summary_ja": "レバノンのヒズボラが、自らの存在を守るための政治キャンペーンを立ち上げると報じられている。この動きは、ヒズボラ支持者による数日間の抗議活動の後に生じたものである。アルジャジーラの報道によると、指導者のナイム・カッセム氏が政府を批判し、抗議活動の継続を表明しているとされる。これらの報道は、レバノン国内における政治的緊張の著しい高まりを示している。",
       "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
+        "agreed": [
+          "ヒズボラが自らの「存在」を守るために政治キャンペーンを立ち上げる（あるいは表明した）こと",
+          "ヒズボラ支持者による数日間の抗議活動に関連していること",
+          "レバノン国内での政治的緊張が高まっていること"
+        ],
+        "discrepancies": [
+          "BBCが「ヒズボラがキャンペーンを立ち上げている」と報じているのに対し、アルジャジーラは指導者（ナイム・カッセム氏）がその実施を誓約したと報じている点",
+          "アルジャジーラ側には爆発物事件が司法評議会に付託されたことや政府への批判についての言及があるが、BBCの概要にはその詳細がない点"
+        ],
+        "unconfirmed": [
+          "政治キャンペーンの具体的な活動内容やスケジュール",
+          "爆発物事件と司法評議会を巡る政府側の詳細な対応"
+        ]
       },
       "title": "Hezbollah says it is launching political campaign to defend its existence",
       "source_count": 2,
@@ -33,7 +44,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T18:55:01+00:00",
-      "updated_at": "2026-12-07T21:46:59.506317+00:00",
+      "updated_at": "2026-12-08T00:46:07.569346+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -50,18 +61,68 @@
       ]
     },
     {
-      "id": "584ee52ff36a5aa6",
-      "signature": "584ee52ff36a5aa6",
+      "id": "af426966bef02366",
+      "signature": "af426966bef02366",
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "ヨルダンでの会議で100か国以上が戦争ルールの遵守を誓約",
+      "summary_ja": "ヨルダンで開催された会議において、100か国以上が戦争のルールを遵守することを誓約した。署名国は133か国にのぼる一方で、ミャンマーとイスラエルはこの宣言の署名国には含まれていない。本件は公開された情報に基づいて報じられている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "ヨルダンでの会議が開催されたこと",
+          "100か国以上（133か国）が戦争のルール遵守を誓約したこと",
+          "ミャンマーとイスラエルが署名国に含まれていないこと"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "会議に参加した全国家の詳細なリスト",
+          "署名しなかった他の国家の有無"
+        ]
+      },
+      "title": "More than 100 states pledge to uphold rules of war at Jordan conference",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Jordan"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-07T23:28:56+00:00",
+      "updated_at": "2026-12-08T00:46:08.983471+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "More than 100 states pledge to uphold rules of war at Jordan conference",
+          "url": "https://www.aljazeera.com/news/2026/12/7/more-than-100-states-pledge-to-uphold-rules-of-war-at-jordan-conference?traffic_source=rss",
+          "published_at": "2026-12-07T23:28:56+00:00"
+        }
+      ]
+    },
+    {
+      "id": "584ee52ff36a5aa6",
+      "signature": "584ee52ff36a5aa6",
+      "labels": [
+        "単独報道",
+        "食い違いあり"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "レバノンでヒズボラ支持者が道路封鎖やタイヤ焼却、抗議活動が継続",
+      "summary_ja": "レバノンにおいて、ヒズボラの武装解除をめぐる動きや影響力を排除しようとする動きへの反発として、ヒズボラ支持者による抗議活動が発生した。支持者らは道路を封鎖し、タイヤを燃やすなどの行動に出ている。首都ベイルートの路上では、政治的および法的な争いが展開されていると報じられている。これらの抗議や道路封鎖は複数日にわたって継続している。",
+      "check": {
+        "agreed": [
+          "ヒズボラ支持者が道路を封鎖したこと",
+          "レバノンで抗議活動が行われていること"
+        ],
+        "discrepancies": [
+          "12月5日時点の報道では武装解除への抗議とされているが、12月7日時点の報道ではレバノンがヒズボラのの影響力を排除しようとする中での政治的・法的な争いと表現されている"
+        ],
+        "unconfirmed": [
+          "抗議活動の正確な規模や参加者数",
+          "治安部隊の対応や具体的な被害の状況"
+        ]
       },
       "title": "Hezbollah supporters block roads, burn tyres as protests in Lebanon persist",
       "source_count": 1,
@@ -73,7 +134,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T21:11:38+00:00",
-      "updated_at": "2026-12-07T21:46:59.506354+00:00",
+      "updated_at": "2026-12-08T00:46:10.281249+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -95,13 +156,20 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "裁判官がメイン州最大の宝くじ当選者による元恋人への訴訟取り下げを許可",
+      "summary_ja": "メイン州レバノンのホータウン・ガス＆グリルで販売されたメガ・ミリオンズのチケットが、推定13億5千万ドルのジャックポットの当選番号と一致した。このメイン州最大の宝くじ当選者が、元恋人に対する訴訟を取り下げることを裁判官が許可した。報道では、当選したチケットの購入場所や金額に関する情報が伝えられている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "メイン州レバノンで販売されたメガ・ミリオンズのチケットが推定13億5千万ドルの大賞に当選したこと",
+          "チケットがホータウン・ガス＆グリルで購入されたこと",
+          "メイン州最大の宝くじ当選者に関する話題であること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "訴訟取り下げに至った詳細な経緯や理由",
+          "元恋人との間の法的紛争の最終的な合意内容"
+        ]
       },
       "title": "Judge lets Maine’s biggest lottery winner drop lawsuit against his ex-girlfriend",
       "source_count": 1,
@@ -113,7 +181,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T20:40:49+00:00",
-      "updated_at": "2026-12-07T21:46:59.506372+00:00",
+      "updated_at": "2026-12-08T00:46:11.654812+00:00",
       "sources": [
         {
           "source": "Portland Press Herald",
@@ -129,13 +197,20 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "南部で暴風雨が発生し、家屋や事業所に被害をもたらす",
+      "summary_ja": "アメリカ南部で暴風雨が猛威を振るい、地域住民が被害の対応に追われている。アーカンソー州北西部では竜巻により200棟以上の建物が破壊または損壊した。また、ジョージア州北部の小さな都市では教会の屋根が吹き飛ばされるなどの被害が出ている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "南部で暴風雨が発生したこと",
+          "アーカンソー州北西部で竜巻により多数の建物が破壊・損壊したこと",
+          "ジョージア州北部の都市で教会の屋根が吹き飛ばされたこと"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "被害の全容や具体的な人的被害の有無",
+          "今後の天候の行方"
+        ]
       },
       "title": "Swaths of the South picking up the pieces after violent storms destroy homes and businesses",
       "source_count": 1,
@@ -147,7 +222,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T20:28:39+00:00",
-      "updated_at": "2026-12-07T21:46:59.506387+00:00",
+      "updated_at": "2026-12-08T00:46:12.910986+00:00",
       "sources": [
         {
           "source": "Bangor Daily News",
@@ -163,13 +238,18 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "ルワンダ外相、アメリカはDRC側に付いたとアルジャジーラに語る",
+      "summary_ja": "ルワンダの外相がアルジャジーラの独占インタビューに応じた。外相はその中で、アメリカがコンゴ民主共和国（DRC）側に付いたと主張している。このインタビュー内容について同メディアが報じている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "ルワンダの外相がアルジャジーラの独占インタビューを受けたこと",
+          "外相がアメリカはDRC側（コンゴ民主共和国）に付いたと述べたこと"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "アメリカが実際にDRC側へ付いたかどうか"
+        ]
       },
       "title": "Rwanda’s foreign minister tells Al Jazeera that the US sided with the DRC",
       "source_count": 1,
@@ -181,7 +261,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T17:50:13+00:00",
-      "updated_at": "2026-12-07T21:46:59.506399+00:00",
+      "updated_at": "2026-12-08T00:46:13.904213+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -215,7 +295,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T11:16:18+00:00",
-      "updated_at": "2026-12-07T21:46:59.506413+00:00",
+      "updated_at": "2026-12-08T00:46:15.265908+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -249,7 +329,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T09:12:26+00:00",
-      "updated_at": "2026-12-07T21:46:59.506425+00:00",
+      "updated_at": "2026-12-08T00:46:15.265925+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -283,7 +363,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T08:07:35+00:00",
-      "updated_at": "2026-12-07T21:46:59.506439+00:00",
+      "updated_at": "2026-12-08T00:46:15.265933+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -317,7 +397,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T07:11:13+00:00",
-      "updated_at": "2026-12-07T21:46:59.506450+00:00",
+      "updated_at": "2026-12-08T00:46:15.265941+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -359,7 +439,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T04:02:28+00:00",
-      "updated_at": "2026-12-07T21:46:59.506461+00:00",
+      "updated_at": "2026-12-08T00:46:15.265947+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -399,7 +479,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T00:04:59+00:00",
-      "updated_at": "2026-12-07T21:46:59.506474+00:00",
+      "updated_at": "2026-12-08T00:46:15.265955+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -442,7 +522,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T21:17:08+00:00",
-      "updated_at": "2026-12-07T21:46:59.506486+00:00",
+      "updated_at": "2026-12-08T00:46:15.265962+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -480,7 +560,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T14:03:59+00:00",
-      "updated_at": "2026-12-07T21:46:59.506497+00:00",
+      "updated_at": "2026-12-08T00:46:15.265969+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -521,7 +601,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T13:08:52+00:00",
-      "updated_at": "2026-12-07T21:46:59.506509+00:00",
+      "updated_at": "2026-12-08T00:46:15.265976+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -562,7 +642,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T12:19:57+00:00",
-      "updated_at": "2026-12-07T21:46:59.506519+00:00",
+      "updated_at": "2026-12-08T00:46:15.265983+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -596,7 +676,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T10:25:33+00:00",
-      "updated_at": "2026-12-07T21:46:59.506529+00:00",
+      "updated_at": "2026-12-08T00:46:15.265989+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -630,7 +710,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T07:15:07+00:00",
-      "updated_at": "2026-12-07T21:46:59.506540+00:00",
+      "updated_at": "2026-12-08T00:46:15.265995+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -670,7 +750,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T05:45:29+00:00",
-      "updated_at": "2026-12-07T21:46:59.506576+00:00",
+      "updated_at": "2026-12-08T00:46:15.266001+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -710,7 +790,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T14:15:48+00:00",
-      "updated_at": "2026-12-07T21:46:59.506588+00:00",
+      "updated_at": "2026-12-08T00:46:15.266007+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -750,7 +830,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T12:31:31+00:00",
-      "updated_at": "2026-12-07T21:46:59.506599+00:00",
+      "updated_at": "2026-12-08T00:46:15.266013+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -792,7 +872,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T10:42:21+00:00",
-      "updated_at": "2026-12-07T21:46:59.506609+00:00",
+      "updated_at": "2026-12-08T00:46:15.266020+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -833,7 +913,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T08:57:59+00:00",
-      "updated_at": "2026-12-07T21:46:59.506619+00:00",
+      "updated_at": "2026-12-08T00:46:15.266027+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -867,7 +947,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T04:16:28+00:00",
-      "updated_at": "2026-12-07T21:46:59.506629+00:00",
+      "updated_at": "2026-12-08T00:46:15.266033+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -906,7 +986,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T21:33:05+00:00",
-      "updated_at": "2026-12-07T21:46:59.506640+00:00",
+      "updated_at": "2026-12-08T00:46:15.266039+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -948,7 +1028,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T14:55:25+00:00",
-      "updated_at": "2026-12-07T21:46:59.506660+00:00",
+      "updated_at": "2026-12-08T00:46:15.266046+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -989,7 +1069,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T19:10:57+00:00",
-      "updated_at": "2026-12-07T21:46:59.506671+00:00",
+      "updated_at": "2026-12-08T00:46:15.266053+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1029,7 +1109,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:46:35+00:00",
-      "updated_at": "2026-12-07T21:46:59.506682+00:00",
+      "updated_at": "2026-12-08T00:46:15.266060+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1071,7 +1151,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T13:56:25+00:00",
-      "updated_at": "2026-12-07T21:46:59.506692+00:00",
+      "updated_at": "2026-12-08T00:46:15.266066+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1105,7 +1185,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T09:28:18+00:00",
-      "updated_at": "2026-12-07T21:46:59.506702+00:00",
+      "updated_at": "2026-12-08T00:46:15.266073+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1147,7 +1227,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:31:39+00:00",
-      "updated_at": "2026-12-07T21:46:59.506712+00:00",
+      "updated_at": "2026-12-08T00:46:15.266078+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1181,7 +1261,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T17:17:36+00:00",
-      "updated_at": "2026-12-07T21:46:59.506722+00:00",
+      "updated_at": "2026-12-08T00:46:15.266085+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1221,7 +1301,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:47:29+00:00",
-      "updated_at": "2026-12-07T21:46:59.506732+00:00",
+      "updated_at": "2026-12-08T00:46:15.266090+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1262,7 +1342,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T19:37:09+00:00",
-      "updated_at": "2026-12-07T21:46:59.506742+00:00",
+      "updated_at": "2026-12-08T00:46:15.266097+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1273,8 +1353,91 @@
       ]
     },
     {
-      "id": "d0e37f67b35a9755",
-      "signature": "d0e37f67b35a9755",
+      "id": "b9bf339526980fdc",
+      "signature": "b9bf339526980fdc",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Thomas Begay, one of the last Navajo Code Talkers, dies at 101",
+      "source_count": 3,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-07T23:50:48+00:00",
+      "updated_at": "2026-12-08T00:46:15.266111+00:00",
+      "sources": [
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Thomas Begay, one of the last Navajo Code Talkers, dies at 101",
+          "url": "https://www.inquirer.com/obituaries/obit-thomas-begay-code-talker-20261207.html",
+          "published_at": "2026-12-07T23:50:48+00:00"
+        },
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Thomas H. Begay, one of the last WWII Navajo Code Talkers, dies at 101",
+          "url": "https://www.stltoday.com/news/nation-world/article_1e90703f-37ff-56a4-b0a6-5aaf7c4fddd6.html",
+          "published_at": "2026-12-07T21:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Thomas H. Begay, one of the last WWII Navajo Code Talkers, dies at 101",
+          "url": "https://buffalonews.com/news/nation-world/article_1ebc6f04-8e08-583e-bc55-15d20626bb48.html",
+          "published_at": "2026-12-07T21:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "426ed16ba415faed",
+      "signature": "426ed16ba415faed",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Iran says 3 oil tankers struck mines in the Strait of Hormuz",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-07T21:49:28+00:00",
+      "updated_at": "2026-12-08T00:46:15.266122+00:00",
+      "sources": [
+        {
+          "source": "Las Vegas Review-Journal",
+          "title": "Iran says 3 oil tankers struck mines in the Strait of Hormuz",
+          "url": "https://www.reviewjournal.com/news/politics-and-government/iran-says-3-oil-tankers-struck-mines-in-the-strait-of-hormuz-3923897/",
+          "published_at": "2026-12-07T21:49:28+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
+          "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
+          "published_at": "2026-12-05T23:34:18+00:00"
+        }
+      ]
+    },
+    {
+      "id": "0bb1afc0704a3b72",
+      "signature": "0bb1afc0704a3b72",
       "labels": [
         "複数社一致"
       ],
@@ -1287,7 +1450,7 @@
         "unconfirmed": []
       },
       "title": "Maine lawmakers decry use of TikTok settlement for Trump’s projects",
-      "source_count": 3,
+      "source_count": 2,
       "regions": [
         "アメリカ",
         "世界"
@@ -1295,7 +1458,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T21:39:47+00:00",
-      "updated_at": "2026-12-07T21:46:59.506767+00:00",
+      "updated_at": "2026-12-08T00:46:15.266136+00:00",
       "sources": [
         {
           "source": "Bangor Daily News",
@@ -1314,18 +1477,12 @@
           "title": "White House taps $300M from TikTok settlement to pay for Trump’s construction projects in Washington",
           "url": "https://www.bangordailynews.com/2026/12/07/nation/white-house-taps-300m-from-tiktok-settlement-to-pay-for-trumps-construction-projects-in-washington/",
           "published_at": "2026-12-07T19:52:21+00:00"
-        },
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "$300 million TikTok settlement went to Trump’s D.C. projects",
-          "url": "https://www.staradvertiser.com/2026/12/07/breaking-news/300-million-tiktok-settlement-went-to-trumps-d-c-projects/",
-          "published_at": "2026-12-07T17:30:00+00:00"
         }
       ]
     },
     {
-      "id": "b3b5c0a467100b3e",
-      "signature": "b3b5c0a467100b3e",
+      "id": "623b57f5037f671c",
+      "signature": "623b57f5037f671c",
       "labels": [
         "複数社一致"
       ],
@@ -1337,27 +1494,27 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Thomas H. Begay, one of the last WWII Navajo Code Talkers, dies at 101",
+      "title": "What a 'super' El Niño could change about winter driving this year",
       "source_count": 2,
       "regions": [
         "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-07T21:30:00+00:00",
-      "updated_at": "2026-12-07T21:46:59.506783+00:00",
+      "latest_at": "2026-12-07T21:30:10+00:00",
+      "updated_at": "2026-12-08T00:46:15.266145+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
-          "title": "Thomas H. Begay, one of the last WWII Navajo Code Talkers, dies at 101",
-          "url": "https://www.stltoday.com/news/nation-world/article_1e90703f-37ff-56a4-b0a6-5aaf7c4fddd6.html",
-          "published_at": "2026-12-07T21:30:00+00:00"
+          "title": "What a 'super' El Niño could change about winter driving this year",
+          "url": "https://www.stltoday.com/news/nation-world/article_d45f9dfd-bc4d-5836-b12e-220c4ea33244.html",
+          "published_at": "2026-12-07T21:30:10+00:00"
         },
         {
-          "source": "Anchorage Daily News",
-          "title": "Thomas Begay, one of the last surviving Navajo Code Talkers from World War II, has died",
-          "url": "https://www.adn.com/nation-world/2026/12/07/thomas-begay-one-of-the-last-surviving-navajo-code-talkers-from-world-war-ii-has-died/",
-          "published_at": "2026-12-07T15:51:48+00:00"
+          "source": "The Buffalo News",
+          "title": "What a 'super' El Niño could change about winter driving this year",
+          "url": "https://buffalonews.com/news/nation-world/article_57b0b52a-4bfc-53be-95fd-f6f895268234.html",
+          "published_at": "2026-12-07T21:30:10+00:00"
         }
       ]
     },
@@ -1383,7 +1540,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T21:08:58+00:00",
-      "updated_at": "2026-12-07T21:46:59.506797+00:00",
+      "updated_at": "2026-12-08T00:46:15.266155+00:00",
       "sources": [
         {
           "source": "Portland Press Herald",
@@ -1421,7 +1578,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T21:04:09+00:00",
-      "updated_at": "2026-12-07T21:46:59.506812+00:00",
+      "updated_at": "2026-12-08T00:46:15.266164+00:00",
       "sources": [
         {
           "source": "Bangor Daily News",
@@ -1434,6 +1591,44 @@
           "title": "UMaine Presque Isle President Ray Rice dies unexpectedly at 59",
           "url": "https://www.pressherald.com/2026/12/07/umaine-presque-isle-president-ray-rice-dies-unexpectedly-at-59/",
           "published_at": "2026-12-07T20:51:19+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3fe2e0c47fc32561",
+      "signature": "3fe2e0c47fc32561",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Crohn's vs. ulcerative colitis: How to tell the 2 main types of IBD apart",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-07T21:00:09+00:00",
+      "updated_at": "2026-12-08T00:46:15.266176+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Crohn's vs. ulcerative colitis: How to tell the 2 main types of IBD apart",
+          "url": "https://www.stltoday.com/life-entertainment/nation-world/wellness/article_75e4163a-ba54-5f40-9b25-e0cda2d3eeb8.html",
+          "published_at": "2026-12-07T21:00:09+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Crohn's vs. ulcerative colitis: How to tell the 2 main types of IBD apart",
+          "url": "https://buffalonews.com/life-entertainment/nation-world/wellness/article_70a1357d-1523-5d0a-a202-d568acb23841.html",
+          "published_at": "2026-12-07T21:00:09+00:00"
         }
       ]
     },
@@ -1459,7 +1654,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T20:47:43+00:00",
-      "updated_at": "2026-12-07T21:46:59.506825+00:00",
+      "updated_at": "2026-12-08T00:46:15.266185+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1472,6 +1667,44 @@
           "title": "Pilot who dropped leaflets over Cuba reportedly missing after crash in Florida",
           "url": "https://www.theguardian.com/us-news/2026/dec/07/pilot-leaflets-cuba-missing-florida",
           "published_at": "2026-12-07T17:22:04+00:00"
+        }
+      ]
+    },
+    {
+      "id": "2ab446853b4b5d6c",
+      "signature": "2ab446853b4b5d6c",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Baseball Hall of Fame snubs: Lou Piniella and Joe Maddon miss out",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-07T20:30:00+00:00",
+      "updated_at": "2026-12-08T00:46:15.266194+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Baseball Hall of Fame snubs: Lou Piniella and Joe Maddon miss out",
+          "url": "https://www.stltoday.com/sports/professional/mlb/article_2bb3e00f-fab3-5c88-b4d0-36d6a256cd34.html",
+          "published_at": "2026-12-07T20:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Baseball Hall of Fame snubs: Lou Piniella and Joe Maddon miss out",
+          "url": "https://buffalonews.com/sports/professional/mlb/article_77988b13-a79c-514b-bfc4-e220c1580d76.html",
+          "published_at": "2026-12-07T20:30:00+00:00"
         }
       ]
     },
@@ -1498,7 +1731,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T19:30:00+00:00",
-      "updated_at": "2026-12-07T21:46:59.506867+00:00",
+      "updated_at": "2026-12-08T00:46:15.266221+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1557,44 +1790,6 @@
       ]
     },
     {
-      "id": "6314a394c0b92cef",
-      "signature": "6314a394c0b92cef",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "2 Cleveland Guardians pitchers convicted in gambling conspiracy",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-07T18:04:27+00:00",
-      "updated_at": "2026-12-07T21:46:59.506884+00:00",
-      "sources": [
-        {
-          "source": "Las Vegas Review-Journal",
-          "title": "2 Cleveland Guardians pitchers convicted in gambling conspiracy",
-          "url": "https://www.reviewjournal.com/crime/courts/2-cleveland-guardians-pitchers-convicted-in-gambling-conspiracy-3923805/",
-          "published_at": "2026-12-07T18:04:27+00:00"
-        },
-        {
-          "source": "Bangor Daily News",
-          "title": "Cleveland Guardians pitchers Emmanuel Clase and Luis Ortiz convicted in gambling conspiracy",
-          "url": "https://www.bangordailynews.com/2026/12/07/nation/cleveland-guardians-pitchers-emmanuel-clase-and-luis-ortiz-convicted-in-gambling-conspiracy/",
-          "published_at": "2026-12-07T17:39:42+00:00"
-        }
-      ]
-    },
-    {
       "id": "22a0ae65f03af876",
       "signature": "22a0ae65f03af876",
       "labels": [
@@ -1617,7 +1812,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T16:22:49+00:00",
-      "updated_at": "2026-12-07T21:46:59.506898+00:00",
+      "updated_at": "2026-12-08T00:46:15.266232+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1655,7 +1850,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T11:53:24+00:00",
-      "updated_at": "2026-12-07T21:46:59.506912+00:00",
+      "updated_at": "2026-12-08T00:46:15.266242+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1694,7 +1889,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T09:34:52+00:00",
-      "updated_at": "2026-12-07T21:46:59.506938+00:00",
+      "updated_at": "2026-12-08T00:46:15.266259+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1751,7 +1946,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T01:14:39+00:00",
-      "updated_at": "2026-12-07T21:46:59.506952+00:00",
+      "updated_at": "2026-12-08T00:46:15.266268+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
