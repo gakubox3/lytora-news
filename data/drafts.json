@@ -1,39 +1,28 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-08T06:54:07.507075+00:00",
+  "generated_at": "2026-12-08T09:57:17.359182+00:00",
   "api_usage": {
     "date": "2026-12-08",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 46,
+  "count": 45,
   "drafts": [
     {
-      "id": "a12b2a1cbcbd8d21",
-      "signature": "a12b2a1cbcbd8d21",
+      "id": "aa4cc4eb8065d42e",
+      "signature": "aa4cc4eb8065d42e",
       "labels": [
-        "複数社一致",
-        "食い違いあり"
+        "複数社一致"
       ],
-      "check_status": "gemini",
-      "headline_ja": "ヒズボラ、自らの存在を守るための政治キャンペーンを表明",
-      "summary_ja": "レバノンのヒズボラが、自らの存在を守るための政治キャンペーンを立ち上げると報じられている。この動きは、ヒズボラ支持者による数日間の抗議活動の後に生じたものである。アルジャジーラの報道によると、指導者のナイム・カッセム氏が政府を批判し、抗議活動の継続を表明しているとされる。これらの報道は、レバノン国内における政治的緊張の著しい高まりを示している。",
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
       "check": {
-        "agreed": [
-          "ヒズボラが自らの「存在」を守るために政治キャンペーンを立ち上げる（あるいは表明した）こと",
-          "ヒズボラ支持者による数日間の抗議活動に関連していること",
-          "レバノン国内での政治的緊張が高まっていること"
-        ],
-        "discrepancies": [
-          "BBCが「ヒズボラがキャンペーンを立ち上げている」と報じているのに対し、アルジャジーラは指導者（ナイム・カッセム氏）がその実施を誓約したと報じている点",
-          "アルジャジーラ側には爆発物事件が司法評議会に付託されたことや政府への批判についての言及があるが、BBCの概要にはその詳細がない点"
-        ],
-        "unconfirmed": [
-          "政治キャンペーンの具体的な活動内容やスケジュール",
-          "爆発物事件と司法評議会を巡る政府側の詳細な対応"
-        ]
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
       },
-      "title": "Hezbollah says it is launching political campaign to defend its existence",
+      "title": "Israel is on the verge of a new government. What next?",
       "source_count": 2,
       "regions": [
         "世界",
@@ -43,20 +32,54 @@
         "Lebanon"
       ],
       "priority": true,
-      "latest_at": "2026-12-05T18:55:01+00:00",
-      "updated_at": "2026-12-08T06:53:48.548497+00:00",
+      "latest_at": "2026-12-07T19:41:02+00:00",
+      "updated_at": "2026-12-08T09:57:17.358630+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
-          "title": "Hezbollah says it is launching political campaign to defend its existence",
-          "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-05T18:55:01+00:00"
+          "title": "Israel is on the verge of a new government. What next?",
+          "url": "https://www.bbc.co.uk/news/articles/cmkgv00kdye3o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-07T19:41:02+00:00"
         },
         {
           "source": "Al Jazeera English",
-          "title": "Hezbollah chief vows political campaign to defend group’s ‘existence’",
-          "url": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss",
-          "published_at": "2026-12-05T17:15:37+00:00"
+          "title": "What’s next for Lebanon; could Hezbollah clash with the government?",
+          "url": "https://www.aljazeera.com/news/2026/12/5/whats-next-for-lebanon-could-hezbollah-clash-with-the-government?traffic_source=rss",
+          "published_at": "2026-12-05T10:42:21+00:00"
+        }
+      ]
+    },
+    {
+      "id": "29190326dde1251f",
+      "signature": "29190326dde1251f",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Zimbabwe brings home remains of 12 ancestors from UK",
+      "source_count": 1,
+      "regions": [
+        "アフリカ"
+      ],
+      "countries": [
+        "Zimbabwe"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-08T08:09:19+00:00",
+      "updated_at": "2026-12-08T09:57:17.358661+00:00",
+      "sources": [
+        {
+          "source": "BBC Africa",
+          "title": "Zimbabwe brings home remains of 12 ancestors from UK",
+          "url": "https://www.bbc.co.uk/news/articles/cv4gn0zj4zelo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-08T08:09:19+00:00"
         }
       ]
     },
@@ -92,7 +115,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T05:00:51+00:00",
-      "updated_at": "2026-12-08T06:53:48.548528+00:00",
+      "updated_at": "2026-12-08T09:57:17.358674+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -134,7 +157,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T00:37:00+00:00",
-      "updated_at": "2026-12-08T06:54:01.200658+00:00",
+      "updated_at": "2026-12-08T09:57:17.358689+00:00",
       "sources": [
         {
           "source": "Wisconsin State Journal",
@@ -175,7 +198,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T23:28:56+00:00",
-      "updated_at": "2026-12-08T06:54:01.200690+00:00",
+      "updated_at": "2026-12-08T09:57:17.358722+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -186,27 +209,18 @@
       ]
     },
     {
-      "id": "584ee52ff36a5aa6",
-      "signature": "584ee52ff36a5aa6",
+      "id": "fab89a14a023dc49",
+      "signature": "fab89a14a023dc49",
       "labels": [
-        "単独報道",
-        "食い違いあり"
+        "単独報道"
       ],
-      "check_status": "gemini",
-      "headline_ja": "レバノンでヒズボラ支持者が道路封鎖やタイヤ焼却、抗議活動が継続",
-      "summary_ja": "レバノンにおいて、ヒズボラの武装解除をめぐる動きや影響力を排除しようとする動きへの反発として、ヒズボラ支持者による抗議活動が発生した。支持者らは道路を封鎖し、タイヤを燃やすなどの行動に出ている。首都ベイルートの路上では、政治的および法的な争いが展開されていると報じられている。これらの抗議や道路封鎖は複数日にわたって継続している。",
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
       "check": {
-        "agreed": [
-          "ヒズボラ支持者が道路を封鎖したこと",
-          "レバノンで抗議活動が行われていること"
-        ],
-        "discrepancies": [
-          "12月5日時点の報道では武装解除への抗議とされているが、12月7日時点の報道ではレバノンがヒズボラのの影響力を排除しようとする中での政治的・法的な争いと表現されている"
-        ],
-        "unconfirmed": [
-          "抗議活動の正確な規模や参加者数",
-          "治安部隊の対応や具体的な被害の状況"
-        ]
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
       },
       "title": "Hezbollah supporters block roads, burn tyres as protests in Lebanon persist",
       "source_count": 1,
@@ -218,19 +232,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T21:11:38+00:00",
-      "updated_at": "2026-12-08T06:54:01.200707+00:00",
+      "updated_at": "2026-12-08T09:57:17.358737+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Hezbollah supporters block roads, burn tyres as protests in Lebanon persist",
           "url": "https://www.aljazeera.com/news/2026/12/7/hezbollah-supporters-block-roads-burn-tyres-as-protests-in-lebanon-persist?traffic_source=rss",
           "published_at": "2026-12-07T21:11:38+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Hezbollah supporters block roads in protest over disarmament",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/hezbollah-supporters-block-roads-in-protest-over-disarmament?traffic_source=rss",
-          "published_at": "2026-12-05T20:31:14+00:00"
         }
       ]
     },
@@ -263,7 +271,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T17:50:13+00:00",
-      "updated_at": "2026-12-08T06:54:01.200744+00:00",
+      "updated_at": "2026-12-08T09:57:17.358750+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -304,7 +312,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T11:16:18+00:00",
-      "updated_at": "2026-12-08T06:54:01.200756+00:00",
+      "updated_at": "2026-12-08T09:57:17.358765+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -346,7 +354,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T09:12:26+00:00",
-      "updated_at": "2026-12-08T06:54:07.506671+00:00",
+      "updated_at": "2026-12-08T09:57:17.358775+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -387,7 +395,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T08:07:35+00:00",
-      "updated_at": "2026-12-08T06:54:07.506703+00:00",
+      "updated_at": "2026-12-08T09:57:17.358786+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -421,7 +429,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T07:11:13+00:00",
-      "updated_at": "2026-12-08T06:54:07.506731+00:00",
+      "updated_at": "2026-12-08T09:57:17.358796+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -463,7 +471,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T04:02:28+00:00",
-      "updated_at": "2026-12-08T06:54:07.506740+00:00",
+      "updated_at": "2026-12-08T09:57:17.358806+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -503,7 +511,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T00:04:59+00:00",
-      "updated_at": "2026-12-08T06:54:07.506748+00:00",
+      "updated_at": "2026-12-08T09:57:17.358816+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -546,7 +554,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T21:17:08+00:00",
-      "updated_at": "2026-12-08T06:54:07.506757+00:00",
+      "updated_at": "2026-12-08T09:57:17.358826+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -584,7 +592,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T14:03:59+00:00",
-      "updated_at": "2026-12-08T06:54:07.506764+00:00",
+      "updated_at": "2026-12-08T09:57:17.358836+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -625,7 +633,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T13:08:52+00:00",
-      "updated_at": "2026-12-08T06:54:07.506773+00:00",
+      "updated_at": "2026-12-08T09:57:17.358847+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -666,7 +674,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T12:19:57+00:00",
-      "updated_at": "2026-12-08T06:54:07.506779+00:00",
+      "updated_at": "2026-12-08T09:57:17.358856+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -700,7 +708,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T10:25:33+00:00",
-      "updated_at": "2026-12-08T06:54:07.506787+00:00",
+      "updated_at": "2026-12-08T09:57:17.358866+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -734,7 +742,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T07:15:07+00:00",
-      "updated_at": "2026-12-08T06:54:07.506794+00:00",
+      "updated_at": "2026-12-08T09:57:17.358875+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -774,13 +782,47 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T05:45:29+00:00",
-      "updated_at": "2026-12-08T06:54:07.506800+00:00",
+      "updated_at": "2026-12-08T09:57:17.358884+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Heavy rains trigger floods and landslides in Ecuador as El Nino intensifies",
           "url": "https://www.aljazeera.com/news/2026/12/6/heavy-rains-trigger-floods-and-landslides-in-ecuador-as-el-nino-intensifies?traffic_source=rss",
           "published_at": "2026-12-06T05:45:29+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d28ad86fc0d9a4fc",
+      "signature": "d28ad86fc0d9a4fc",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Hezbollah says it is launching political campaign to defend its existence",
+      "source_count": 1,
+      "regions": [
+        "中東"
+      ],
+      "countries": [
+        "Lebanon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-05T18:55:01+00:00",
+      "updated_at": "2026-12-08T09:57:17.358893+00:00",
+      "sources": [
+        {
+          "source": "BBC Middle East",
+          "title": "Hezbollah says it is launching political campaign to defend its existence",
+          "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-05T18:55:01+00:00"
         }
       ]
     },
@@ -814,7 +856,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T14:15:48+00:00",
-      "updated_at": "2026-12-08T06:54:07.506808+00:00",
+      "updated_at": "2026-12-08T09:57:17.358902+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -854,96 +896,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T12:31:31+00:00",
-      "updated_at": "2026-12-08T06:54:07.506816+00:00",
+      "updated_at": "2026-12-08T09:57:17.358911+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Yemen’s Houthis attack Saudi Arabia’s Red Sea port as coalition bombs Sanaa",
           "url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition?traffic_source=rss",
           "published_at": "2026-12-05T12:31:31+00:00"
-        }
-      ]
-    },
-    {
-      "id": "46e2b0b3d832da38",
-      "signature": "46e2b0b3d832da38",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "レバノンの今後はどうなるのか、ヒズボラと政府が衝突する可能性はあるのか",
-      "summary_ja": "政府がイランの支援を受けるヒズボラの武装解除を目指す中、抗議活動が激化し続けている。この動きがさらなる紛争につながる可能性があるかどうかが報じられている。",
-      "check": {
-        "agreed": [
-          "政府がイラン支援グループの武装解除を目指している点",
-          "抗議活動が激化している点",
-          "政府とヒズボラの衝突や紛争の可能性が懸念されている点"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "抗議活動の具体的な規模や参加者数",
-          "政府による武装解除の具体的な手法や期限",
-          "ヒズボラ側の具体的な反応や今後の対応"
-        ]
-      },
-      "title": "What’s next for Lebanon; could Hezbollah clash with the government?",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Lebanon"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-05T10:42:21+00:00",
-      "updated_at": "2026-12-08T06:54:07.506824+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "What’s next for Lebanon; could Hezbollah clash with the government?",
-          "url": "https://www.aljazeera.com/news/2026/12/5/whats-next-for-lebanon-could-hezbollah-clash-with-the-government?traffic_source=rss",
-          "published_at": "2026-12-05T10:42:21+00:00"
-        }
-      ]
-    },
-    {
-      "id": "06677fb617794a2e",
-      "signature": "06677fb617794a2e",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "イエメンの包囲されたタイズで、戦争により子どもたちが自宅学習を余儀なくされる",
-      "summary_ja": "イエメンのタイズにおいて、戦争により学校が閉鎖に追い込まれている。これにより、50万人以上の学生が教育への影響に直面している。子どもたちは自宅での学習を強いられている状況にある。",
-      "check": {
-        "agreed": [
-          "イエメンのタイズで戦争により学校が閉鎖されている点",
-          "50万人以上の学生の教育が中断・影響を受けている点",
-          "子どもたちが自宅学習を余儀なくされている点"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "包囲や学校閉鎖が長期化した場合の具体的な救済措置について",
-          "影響を受けている正確な生徒数"
-        ]
-      },
-      "title": "In Yemen’s besieged Taiz, war forces children to learn from home",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Yemen"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-05T08:57:59+00:00",
-      "updated_at": "2026-12-08T06:54:07.506831+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "In Yemen’s besieged Taiz, war forces children to learn from home",
-          "url": "https://www.aljazeera.com/features/2026/12/5/in-yemens-besieged-taiz-war-forces-children-to-learn-from-home?traffic_source=rss",
-          "published_at": "2026-12-05T08:57:59+00:00"
         }
       ]
     },
@@ -979,7 +938,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T14:55:25+00:00",
-      "updated_at": "2026-12-08T06:54:07.506839+00:00",
+      "updated_at": "2026-12-08T09:57:17.358920+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1020,7 +979,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T19:10:57+00:00",
-      "updated_at": "2026-12-08T06:54:07.506847+00:00",
+      "updated_at": "2026-12-08T09:57:17.358930+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1060,7 +1019,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:46:35+00:00",
-      "updated_at": "2026-12-08T06:54:07.506854+00:00",
+      "updated_at": "2026-12-08T09:57:17.358939+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1094,7 +1053,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T09:28:18+00:00",
-      "updated_at": "2026-12-08T06:54:07.506862+00:00",
+      "updated_at": "2026-12-08T09:57:17.358949+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1136,7 +1095,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:31:39+00:00",
-      "updated_at": "2026-12-08T06:54:07.506869+00:00",
+      "updated_at": "2026-12-08T09:57:17.358958+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1170,7 +1129,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T17:17:36+00:00",
-      "updated_at": "2026-12-08T06:54:07.506877+00:00",
+      "updated_at": "2026-12-08T09:57:17.358967+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1210,7 +1169,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:47:29+00:00",
-      "updated_at": "2026-12-08T06:54:07.506883+00:00",
+      "updated_at": "2026-12-08T09:57:17.358976+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1251,7 +1210,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T19:37:09+00:00",
-      "updated_at": "2026-12-08T06:54:07.506891+00:00",
+      "updated_at": "2026-12-08T09:57:17.358985+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1262,8 +1221,8 @@
       ]
     },
     {
-      "id": "b9bf339526980fdc",
-      "signature": "b9bf339526980fdc",
+      "id": "f98d6ba594bc65bb",
+      "signature": "f98d6ba594bc65bb",
       "labels": [
         "複数社一致"
       ],
@@ -1275,33 +1234,67 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Thomas Begay, one of the last Navajo Code Talkers, dies at 101",
-      "source_count": 3,
+      "title": "German far-right AfD close to power as eastern state MPs hold pivotal vote",
+      "source_count": 2,
       "regions": [
-        "アメリカ"
+        "ヨーロッパ",
+        "世界"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-07T23:50:48+00:00",
-      "updated_at": "2026-12-08T06:54:07.506908+00:00",
+      "latest_at": "2026-12-08T09:33:08+00:00",
+      "updated_at": "2026-12-08T09:57:17.358999+00:00",
       "sources": [
         {
-          "source": "The Philadelphia Inquirer",
-          "title": "Thomas Begay, one of the last Navajo Code Talkers, dies at 101",
-          "url": "https://www.inquirer.com/obituaries/obit-thomas-begay-code-talker-20261207.html",
-          "published_at": "2026-12-07T23:50:48+00:00"
+          "source": "BBC Europe",
+          "title": "German far-right AfD close to power as eastern state MPs hold pivotal vote",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-08T09:33:08+00:00"
         },
         {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Thomas H. Begay, one of the last WWII Navajo Code Talkers, dies at 101",
-          "url": "https://www.stltoday.com/news/nation-world/article_1e90703f-37ff-56a4-b0a6-5aaf7c4fddd6.html",
-          "published_at": "2026-12-07T21:30:00+00:00"
+          "source": "Al Jazeera English",
+          "title": "German parties back unified candidate in state vote to block far-right AfD",
+          "url": "https://www.aljazeera.com/news/2026/12/8/german-parties-back-unified-candidate-in-state-vote-to-block-far-right-afd?traffic_source=rss",
+          "published_at": "2026-12-08T01:27:35+00:00"
+        }
+      ]
+    },
+    {
+      "id": "a67f82d59e8e49a9",
+      "signature": "a67f82d59e8e49a9",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "TikTok settlement pays for Trump’s DC projects, a move defended by officials",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-08T09:00:00+00:00",
+      "updated_at": "2026-12-08T09:57:17.359013+00:00",
+      "sources": [
+        {
+          "source": "The Post and Courier",
+          "title": "TikTok settlement pays for Trump’s DC projects, a move defended by officials",
+          "url": "https://www.postandcourier.com/nation-world/news/tiktok-settlement-pays-for-trump-s-dc-projects-a-move-defended-by-officials/article_8e44e7bc-1f12-4ceb-b408-72866ebf7636.html",
+          "published_at": "2026-12-08T09:00:00+00:00"
         },
         {
-          "source": "The Buffalo News",
-          "title": "Thomas H. Begay, one of the last WWII Navajo Code Talkers, dies at 101",
-          "url": "https://buffalonews.com/news/nation-world/article_1ebc6f04-8e08-583e-bc55-15d20626bb48.html",
-          "published_at": "2026-12-07T21:30:00+00:00"
+          "source": "Al Jazeera English",
+          "title": "Trump administration diverts $300m TikTok settlement to DC projects",
+          "url": "https://www.aljazeera.com/news/2026/12/7/trump-administration-diverts-300m-tiktok-settlement-to-dc-projects?traffic_source=rss",
+          "published_at": "2026-12-07T20:37:28+00:00"
         }
       ]
     },
@@ -1328,7 +1321,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-08T05:53:01+00:00",
-      "updated_at": "2026-12-08T06:54:07.506921+00:00",
+      "updated_at": "2026-12-08T09:57:17.359027+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1341,6 +1334,45 @@
           "title": "Australian police arrest citizen accused of spying for China",
           "url": "https://www.aljazeera.com/news/2026/12/8/australian-police-arrest-citizen-accused-of-spying-for-china?traffic_source=rss",
           "published_at": "2026-12-08T02:29:42+00:00"
+        }
+      ]
+    },
+    {
+      "id": "76f58e57c6b284a2",
+      "signature": "76f58e57c6b284a2",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "French billionaire slapped in the face as he arrives at court",
+      "source_count": 2,
+      "regions": [
+        "ヨーロッパ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-08T05:13:16+00:00",
+      "updated_at": "2026-12-08T09:57:17.359040+00:00",
+      "sources": [
+        {
+          "source": "BBC Europe",
+          "title": "French billionaire slapped in the face as he arrives at court",
+          "url": "https://www.bbc.co.uk/news/videos/cklyldl3vz6do?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-08T05:13:16+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "French billionaire Bollore slapped as he arrives at court for trial",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/french-billionaire-bollore-slapped-as-he-arrives-at-court-for-trial?traffic_source=rss",
+          "published_at": "2026-12-07T14:50:04+00:00"
         }
       ]
     },
@@ -1366,7 +1398,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-08T05:00:00+00:00",
-      "updated_at": "2026-12-08T06:54:07.506934+00:00",
+      "updated_at": "2026-12-08T09:57:17.359053+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1404,7 +1436,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-08T05:00:00+00:00",
-      "updated_at": "2026-12-08T06:54:07.506944+00:00",
+      "updated_at": "2026-12-08T09:57:17.359066+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1443,7 +1475,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-08T04:08:12+00:00",
-      "updated_at": "2026-12-08T06:54:07.506956+00:00",
+      "updated_at": "2026-12-08T09:57:17.359079+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1481,7 +1513,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-08T03:15:00+00:00",
-      "updated_at": "2026-12-08T06:54:07.506966+00:00",
+      "updated_at": "2026-12-08T09:57:17.359092+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1494,160 +1526,6 @@
           "title": "America’s toughest questions deserve better arguments | Lauren Woodman",
           "url": "https://buffalonews.com/opinion/column/article_96009ad4-d2ff-5bcd-9459-897eef8c9b88.html",
           "published_at": "2026-12-08T03:15:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "3491c91c8a38d704",
-      "signature": "3491c91c8a38d704",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Troy Jackson, Susan Collins have ‘constructive’ talk on constituent casework",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-07T22:17:31+00:00",
-      "updated_at": "2026-12-08T06:54:07.506977+00:00",
-      "sources": [
-        {
-          "source": "Bangor Daily News",
-          "title": "Troy Jackson, Susan Collins have ‘constructive’ talk on constituent casework",
-          "url": "https://www.bangordailynews.com/2026/12/07/politics/washington/troy-jackson-susan-collins-talk-constituent-casework/",
-          "published_at": "2026-12-07T22:17:31+00:00"
-        },
-        {
-          "source": "Portland Press Herald",
-          "title": "Susan Collins, Troy Jackson teams meet to talk transition",
-          "url": "https://www.pressherald.com/2026/12/07/susan-collins-troy-jackson-teams-meet-to-talk-transition/",
-          "published_at": "2026-12-07T22:00:09+00:00"
-        }
-      ]
-    },
-    {
-      "id": "426ed16ba415faed",
-      "signature": "426ed16ba415faed",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Iran says 3 oil tankers struck mines in the Strait of Hormuz",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-07T21:49:28+00:00",
-      "updated_at": "2026-12-08T06:54:07.506988+00:00",
-      "sources": [
-        {
-          "source": "Las Vegas Review-Journal",
-          "title": "Iran says 3 oil tankers struck mines in the Strait of Hormuz",
-          "url": "https://www.reviewjournal.com/news/politics-and-government/iran-says-3-oil-tankers-struck-mines-in-the-strait-of-hormuz-3923897/",
-          "published_at": "2026-12-07T21:49:28+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
-          "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
-          "published_at": "2026-12-05T23:34:18+00:00"
-        }
-      ]
-    },
-    {
-      "id": "943aa4dcc99e8e48",
-      "signature": "943aa4dcc99e8e48",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Maine lawmakers decry use of TikTok settlement for Trump’s projects",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-07T21:39:47+00:00",
-      "updated_at": "2026-12-08T06:54:07.506998+00:00",
-      "sources": [
-        {
-          "source": "Bangor Daily News",
-          "title": "Maine lawmakers decry use of TikTok settlement for Trump’s projects",
-          "url": "https://www.bangordailynews.com/2026/12/07/politics/washington/maine-lawmakers-tiktok-settlement-for-trump-projects/",
-          "published_at": "2026-12-07T21:39:47+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Trump administration diverts $300m TikTok settlement to DC projects",
-          "url": "https://www.aljazeera.com/news/2026/12/7/trump-administration-diverts-300m-tiktok-settlement-to-dc-projects?traffic_source=rss",
-          "published_at": "2026-12-07T20:37:28+00:00"
-        }
-      ]
-    },
-    {
-      "id": "623b57f5037f671c",
-      "signature": "623b57f5037f671c",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "What a 'super' El Niño could change about winter driving this year",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-07T21:30:10+00:00",
-      "updated_at": "2026-12-08T06:54:07.507008+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "What a 'super' El Niño could change about winter driving this year",
-          "url": "https://www.stltoday.com/news/nation-world/article_d45f9dfd-bc4d-5836-b12e-220c4ea33244.html",
-          "published_at": "2026-12-07T21:30:10+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "What a 'super' El Niño could change about winter driving this year",
-          "url": "https://buffalonews.com/news/nation-world/article_57b0b52a-4bfc-53be-95fd-f6f895268234.html",
-          "published_at": "2026-12-07T21:30:10+00:00"
         }
       ]
     },
@@ -1673,7 +1551,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T20:47:43+00:00",
-      "updated_at": "2026-12-08T06:54:07.507019+00:00",
+      "updated_at": "2026-12-08T09:57:17.359104+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1686,6 +1564,45 @@
           "title": "Pilot who dropped leaflets over Cuba reportedly missing after crash in Florida",
           "url": "https://www.theguardian.com/us-news/2026/dec/07/pilot-leaflets-cuba-missing-florida",
           "published_at": "2026-12-07T17:22:04+00:00"
+        }
+      ]
+    },
+    {
+      "id": "247c54128a737276",
+      "signature": "247c54128a737276",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Murderer swaps places with daughter to escape Belgian prison",
+      "source_count": 2,
+      "regions": [
+        "ヨーロッパ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-07T19:55:59+00:00",
+      "updated_at": "2026-12-08T09:57:17.359117+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Murderer swaps places with daughter to escape Belgian prison",
+          "url": "https://www.aljazeera.com/news/2026/12/7/murderer-swaps-places-with-daughter-to-escape-belgian-prison?traffic_source=rss",
+          "published_at": "2026-12-07T19:55:59+00:00"
+        },
+        {
+          "source": "BBC Europe",
+          "title": "Belgian murderer swaps clothes with daughter to escape prison",
+          "url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-07T17:08:23+00:00"
         }
       ]
     },
@@ -1712,7 +1629,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T16:22:49+00:00",
-      "updated_at": "2026-12-08T06:54:07.507030+00:00",
+      "updated_at": "2026-12-08T09:57:17.359130+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1750,7 +1667,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T11:53:24+00:00",
-      "updated_at": "2026-12-08T06:54:07.507040+00:00",
+      "updated_at": "2026-12-08T09:57:17.359143+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1789,7 +1706,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T09:34:52+00:00",
-      "updated_at": "2026-12-08T06:54:07.507061+00:00",
+      "updated_at": "2026-12-08T09:57:17.359166+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1846,7 +1763,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T01:14:39+00:00",
-      "updated_at": "2026-12-08T06:54:07.507072+00:00",
+      "updated_at": "2026-12-08T09:57:17.359179+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
