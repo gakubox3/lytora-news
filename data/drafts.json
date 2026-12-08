@@ -1,6 +1,6 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-08T18:43:39.031507+00:00",
+  "generated_at": "2026-12-08T21:42:43.230714+00:00",
   "api_usage": {
     "date": "2026-12-08",
     "calls": 24,
@@ -8,6 +8,40 @@
   },
   "count": 46,
   "drafts": [
+    {
+      "id": "73da31de7e00ee44",
+      "signature": "73da31de7e00ee44",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Hezbollah urges nationwide strike in Lebanon over explosives case",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Lebanon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-08T20:29:18+00:00",
+      "updated_at": "2026-12-08T21:42:43.230212+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Hezbollah urges nationwide strike in Lebanon over explosives case",
+          "url": "https://www.aljazeera.com/news/2026/12/8/hezbollah-urges-nationwide-strike-in-lebanon-over-explosives-case?traffic_source=rss",
+          "published_at": "2026-12-08T20:29:18+00:00"
+        }
+      ]
+    },
     {
       "id": "1c99c9f3d303df37",
       "signature": "1c99c9f3d303df37",
@@ -32,7 +66,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T17:54:54+00:00",
-      "updated_at": "2026-12-08T18:43:39.030820+00:00",
+      "updated_at": "2026-12-08T21:42:43.230237+00:00",
       "sources": [
         {
           "source": "Portland Press Herald",
@@ -66,7 +100,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T16:31:53+00:00",
-      "updated_at": "2026-12-08T18:43:39.030847+00:00",
+      "updated_at": "2026-12-08T21:42:43.230250+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -100,7 +134,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T08:09:19+00:00",
-      "updated_at": "2026-12-08T18:43:39.030865+00:00",
+      "updated_at": "2026-12-08T21:42:43.230262+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -142,7 +176,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T05:00:51+00:00",
-      "updated_at": "2026-12-08T18:43:39.030880+00:00",
+      "updated_at": "2026-12-08T21:42:43.230272+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -183,7 +217,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T23:28:56+00:00",
-      "updated_at": "2026-12-08T18:43:39.030897+00:00",
+      "updated_at": "2026-12-08T21:42:43.230284+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -217,7 +251,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T21:11:38+00:00",
-      "updated_at": "2026-12-08T18:43:39.030912+00:00",
+      "updated_at": "2026-12-08T21:42:43.230294+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -256,7 +290,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T17:50:13+00:00",
-      "updated_at": "2026-12-08T18:43:39.030925+00:00",
+      "updated_at": "2026-12-08T21:42:43.230306+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -297,7 +331,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T11:16:18+00:00",
-      "updated_at": "2026-12-08T18:43:39.030943+00:00",
+      "updated_at": "2026-12-08T21:42:43.230317+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -339,7 +373,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T09:12:26+00:00",
-      "updated_at": "2026-12-08T18:43:39.030957+00:00",
+      "updated_at": "2026-12-08T21:42:43.230326+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -380,7 +414,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T08:07:35+00:00",
-      "updated_at": "2026-12-08T18:43:39.030970+00:00",
+      "updated_at": "2026-12-08T21:42:43.230352+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -414,7 +448,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T07:11:13+00:00",
-      "updated_at": "2026-12-08T18:43:39.030983+00:00",
+      "updated_at": "2026-12-08T21:42:43.230367+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -456,7 +490,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T04:02:28+00:00",
-      "updated_at": "2026-12-08T18:43:39.030995+00:00",
+      "updated_at": "2026-12-08T21:42:43.230375+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -496,7 +530,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T00:04:59+00:00",
-      "updated_at": "2026-12-08T18:43:39.031007+00:00",
+      "updated_at": "2026-12-08T21:42:43.230384+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -539,7 +573,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T21:17:08+00:00",
-      "updated_at": "2026-12-08T18:43:39.031019+00:00",
+      "updated_at": "2026-12-08T21:42:43.230392+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -577,7 +611,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T14:03:59+00:00",
-      "updated_at": "2026-12-08T18:43:39.031030+00:00",
+      "updated_at": "2026-12-08T21:42:43.230400+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -618,7 +652,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T13:08:52+00:00",
-      "updated_at": "2026-12-08T18:43:39.031041+00:00",
+      "updated_at": "2026-12-08T21:42:43.230408+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -659,7 +693,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T12:19:57+00:00",
-      "updated_at": "2026-12-08T18:43:39.031053+00:00",
+      "updated_at": "2026-12-08T21:42:43.230417+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -693,7 +727,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T10:25:33+00:00",
-      "updated_at": "2026-12-08T18:43:39.031064+00:00",
+      "updated_at": "2026-12-08T21:42:43.230424+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -727,7 +761,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T07:15:07+00:00",
-      "updated_at": "2026-12-08T18:43:39.031075+00:00",
+      "updated_at": "2026-12-08T21:42:43.230432+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -767,7 +801,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T05:45:29+00:00",
-      "updated_at": "2026-12-08T18:43:39.031085+00:00",
+      "updated_at": "2026-12-08T21:42:43.230440+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -801,7 +835,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T18:55:01+00:00",
-      "updated_at": "2026-12-08T18:43:39.031097+00:00",
+      "updated_at": "2026-12-08T21:42:43.230448+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -843,7 +877,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T14:55:25+00:00",
-      "updated_at": "2026-12-08T18:43:39.031108+00:00",
+      "updated_at": "2026-12-08T21:42:43.230456+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -884,7 +918,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T19:10:57+00:00",
-      "updated_at": "2026-12-08T18:43:39.031120+00:00",
+      "updated_at": "2026-12-08T21:42:43.230464+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -924,7 +958,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:46:35+00:00",
-      "updated_at": "2026-12-08T18:43:39.031131+00:00",
+      "updated_at": "2026-12-08T21:42:43.230472+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -958,7 +992,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T09:28:18+00:00",
-      "updated_at": "2026-12-08T18:43:39.031142+00:00",
+      "updated_at": "2026-12-08T21:42:43.230481+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1000,7 +1034,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:31:39+00:00",
-      "updated_at": "2026-12-08T18:43:39.031153+00:00",
+      "updated_at": "2026-12-08T21:42:43.230488+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1034,7 +1068,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T17:17:36+00:00",
-      "updated_at": "2026-12-08T18:43:39.031164+00:00",
+      "updated_at": "2026-12-08T21:42:43.230496+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1074,7 +1108,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:47:29+00:00",
-      "updated_at": "2026-12-08T18:43:39.031175+00:00",
+      "updated_at": "2026-12-08T21:42:43.230503+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1115,7 +1149,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T19:37:09+00:00",
-      "updated_at": "2026-12-08T18:43:39.031186+00:00",
+      "updated_at": "2026-12-08T21:42:43.230511+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1126,8 +1160,8 @@
       ]
     },
     {
-      "id": "660f0d0952f5f37b",
-      "signature": "660f0d0952f5f37b",
+      "id": "30e3450a0f686b21",
+      "signature": "30e3450a0f686b21",
       "labels": [
         "複数社一致"
       ],
@@ -1139,16 +1173,22 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Ocasio-Cortez to run for US Senate, reshaping Democrats' 2028 presidential field",
+      "title": "Ocasio-Cortez to run for Senate",
       "source_count": 4,
       "regions": [
         "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-08T17:10:00+00:00",
-      "updated_at": "2026-12-08T18:43:39.031212+00:00",
+      "latest_at": "2026-12-08T20:15:00+00:00",
+      "updated_at": "2026-12-08T21:42:43.230530+00:00",
       "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Ocasio-Cortez to run for Senate",
+          "url": "https://www.stltoday.com/news/nation-world/article_a48095ba-8aa0-5f1d-81fa-5d4d344769ff.html",
+          "published_at": "2026-12-08T20:15:00+00:00"
+        },
         {
           "source": "The Buffalo News",
           "title": "Ocasio-Cortez to run for US Senate, reshaping Democrats' 2028 presidential field",
@@ -1166,18 +1206,12 @@
           "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
           "url": "https://www.staradvertiser.com/2026/12/08/breaking-news/alexandria-ocasio-cortez-to-run-for-senate-in-2028/",
           "published_at": "2026-12-08T16:15:00+00:00"
-        },
-        {
-          "source": "Anchorage Daily News",
-          "title": "Ocasio-Cortez announces 2028 Senate campaign to replace Schumer, passing on a presidential run",
-          "url": "https://www.adn.com/nation-world/2026/12/08/ocasio-cortez-announces-2028-senate-campaign-to-replace-schumer-passing-on-a-presidential-run/",
-          "published_at": "2026-12-08T15:09:28+00:00"
         }
       ]
     },
     {
-      "id": "d4a16196b5e42645",
-      "signature": "d4a16196b5e42645",
+      "id": "61089b4bb4abccf5",
+      "signature": "61089b4bb4abccf5",
       "labels": [
         "複数社一致"
       ],
@@ -1189,7 +1223,7 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Trump threatens to halt Ukraine aid and withdraw troops in event of shutdown",
+      "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges",
       "source_count": 3,
       "regions": [
         "アメリカ",
@@ -1197,26 +1231,103 @@
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-08T16:17:56+00:00",
-      "updated_at": "2026-12-08T18:43:39.031234+00:00",
+      "latest_at": "2026-12-08T20:36:27+00:00",
+      "updated_at": "2026-12-08T21:42:43.230546+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
-          "title": "Trump threatens to halt Ukraine aid and withdraw troops in event of shutdown",
-          "url": "https://www.adn.com/nation-world/2026/12/08/trump-threatens-to-halt-ukraine-aid-and-withdraw-troops-in-event-of-shutdown/",
-          "published_at": "2026-12-08T16:17:56+00:00"
+          "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges",
+          "url": "https://www.adn.com/business-economy/2026/12/08/chinese-ceo-working-on-behalf-of-megaspeed-diverted-nvidia-ai-chips-to-china-us-indictment-alleges/",
+          "published_at": "2026-12-08T20:36:27+00:00"
         },
         {
-          "source": "The Philadelphia Inquirer",
-          "title": "Trump threatens to halt Ukraine aid, withdraw troops, in case of shutdown",
-          "url": "https://www.inquirer.com/politics/nation/trump-ukraine-aid-troops-government-shutdown-20261208.html",
-          "published_at": "2026-12-08T11:54:29+00:00"
+          "source": "The Guardian World",
+          "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
+          "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
+          "published_at": "2026-12-08T20:05:39+00:00"
+        },
+        {
+          "source": "Las Vegas Review-Journal",
+          "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges",
+          "url": "https://www.reviewjournal.com/news/politics-and-government/chinese-ceo-working-on-behalf-of-megaspeed-diverted-nvidia-ai-chips-to-china-us-indictment-alleges-3924215/",
+          "published_at": "2026-12-08T19:40:05+00:00"
+        }
+      ]
+    },
+    {
+      "id": "842de8d70202da8e",
+      "signature": "842de8d70202da8e",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "ChatGPT helped Canada school shooter avoid detection as she plotted mass killing, lawsuit says",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-08T20:17:57+00:00",
+      "updated_at": "2026-12-08T21:42:43.230558+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "ChatGPT helped Canada school shooter avoid detection as she plotted mass killing, lawsuit says",
+          "url": "https://www.adn.com/nation-world/2026/12/08/chatgpt-helped-canada-school-shooter-avoid-detection-as-she-plotted-mass-killing-lawsuit-says/",
+          "published_at": "2026-12-08T20:17:57+00:00"
+        },
+        {
+          "source": "Bangor Daily News",
+          "title": "ChatGPT helped Canada school shooter avoid detection as she plotted mass killing, lawsuit says",
+          "url": "https://www.bangordailynews.com/2026/12/08/nation/chatgpt-helped-canada-school-shooter-avoid-detection-as-she-plotted-mass-killing-lawsuit-says/",
+          "published_at": "2026-12-08T18:56:04+00:00"
+        }
+      ]
+    },
+    {
+      "id": "0677880a2edd50c0",
+      "signature": "0677880a2edd50c0",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Man who set massive fire in Northern California sentenced to 34 years to life in prison",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-08T19:49:19+00:00",
+      "updated_at": "2026-12-08T21:42:43.230570+00:00",
+      "sources": [
+        {
+          "source": "Bangor Daily News",
+          "title": "Man who set massive fire in Northern California sentenced to 34 years to life in prison",
+          "url": "https://www.bangordailynews.com/2026/12/08/nation/man-who-set-massive-fire-in-northern-california-sentenced-to-34-years-to-life-in-prison/",
+          "published_at": "2026-12-08T19:49:19+00:00"
         },
         {
           "source": "Al Jazeera English",
-          "title": "US shutdown threat: Can Trump pull troops globally, cut Ukraine aid?",
-          "url": "https://www.aljazeera.com/news/2026/12/8/us-shutdown-threat-can-trump-pull-troops-globally-cut-ukraine-aid?traffic_source=rss",
-          "published_at": "2026-12-08T11:38:49+00:00"
+          "title": "California sentences Park Fire arsonist to 34 years to life in prison",
+          "url": "https://www.aljazeera.com/news/2026/12/8/california-sentences-park-fire-arsonist-to-34-years-to-life-in-prison?traffic_source=rss",
+          "published_at": "2026-12-08T06:38:08+00:00"
         }
       ]
     },
@@ -1242,7 +1353,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-08T18:30:00+00:00",
-      "updated_at": "2026-12-08T18:43:39.031250+00:00",
+      "updated_at": "2026-12-08T21:42:43.230580+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1281,7 +1392,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-08T17:41:26+00:00",
-      "updated_at": "2026-12-08T18:43:39.031271+00:00",
+      "updated_at": "2026-12-08T21:42:43.230595+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1325,7 +1436,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-08T17:35:04+00:00",
-      "updated_at": "2026-12-08T18:43:39.031287+00:00",
+      "updated_at": "2026-12-08T21:42:43.230605+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1363,7 +1474,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-08T17:30:00+00:00",
-      "updated_at": "2026-12-08T18:43:39.031301+00:00",
+      "updated_at": "2026-12-08T21:42:43.230616+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1380,8 +1491,8 @@
       ]
     },
     {
-      "id": "1b873ade818548a7",
-      "signature": "1b873ade818548a7",
+      "id": "34182d05a8a173be",
+      "signature": "34182d05a8a173be",
       "labels": [
         "複数社一致"
       ],
@@ -1393,46 +1504,7 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Far right takes power in German state for first time since World War Two",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "ヨーロッパ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-08T16:56:50+00:00",
-      "updated_at": "2026-12-08T18:43:39.031317+00:00",
-      "sources": [
-        {
-          "source": "BBC Europe",
-          "title": "Far right takes power in German state for first time since World War Two",
-          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-08T16:56:50+00:00"
-        },
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "A far-right party will lead a German state for the first time since the Nazi era",
-          "url": "https://www.inquirer.com/news/nation-world/germany-far-right-party-candidate-win-20261208.html",
-          "published_at": "2026-12-08T11:57:28+00:00"
-        }
-      ]
-    },
-    {
-      "id": "75b95b8ec01e0175",
-      "signature": "75b95b8ec01e0175",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "NASA unveils Nancy Grace Roman Space Telescope's first images",
+      "title": "Trump threatens to halt Ukraine aid and withdraw troops in event of shutdown",
       "source_count": 2,
       "regions": [
         "アメリカ",
@@ -1440,96 +1512,20 @@
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-08T15:30:00+00:00",
-      "updated_at": "2026-12-08T18:43:39.031332+00:00",
+      "latest_at": "2026-12-08T16:17:56+00:00",
+      "updated_at": "2026-12-08T21:42:43.230627+00:00",
       "sources": [
         {
-          "source": "St. Louis Post-Dispatch",
-          "title": "NASA unveils Nancy Grace Roman Space Telescope's first images",
-          "url": "https://www.stltoday.com/news/nation-world/science/article_35ea944c-4265-5aa7-b923-1eb8dd2db030.html",
-          "published_at": "2026-12-08T15:30:00+00:00"
+          "source": "Anchorage Daily News",
+          "title": "Trump threatens to halt Ukraine aid and withdraw troops in event of shutdown",
+          "url": "https://www.adn.com/nation-world/2026/12/08/trump-threatens-to-halt-ukraine-aid-and-withdraw-troops-in-event-of-shutdown/",
+          "published_at": "2026-12-08T16:17:56+00:00"
         },
         {
           "source": "Al Jazeera English",
-          "title": "NASA reveals breathtaking first images from Roman Space Telescope",
-          "url": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope?traffic_source=rss",
-          "published_at": "2026-12-08T00:26:24+00:00"
-        }
-      ]
-    },
-    {
-      "id": "a60749f04cf97048",
-      "signature": "a60749f04cf97048",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Dolphin euthanized after washing ashore in Maine",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-08T15:18:10+00:00",
-      "updated_at": "2026-12-08T18:43:39.031347+00:00",
-      "sources": [
-        {
-          "source": "Bangor Daily News",
-          "title": "Dolphin euthanized after washing ashore in Maine",
-          "url": "https://www.bangordailynews.com/2026/12/08/york/york-environment/kittery-maine-crescent-beach-dolphin/",
-          "published_at": "2026-12-08T15:18:10+00:00"
-        },
-        {
-          "source": "Portland Press Herald",
-          "title": "Dolphin euthanized after washing ashore in Kittery",
-          "url": "https://www.pressherald.com/2026/12/08/dolphin-euthanized-after-washing-ashore-in-kittery/",
-          "published_at": "2026-12-08T13:42:02+00:00"
-        }
-      ]
-    },
-    {
-      "id": "76a6a328b6198283",
-      "signature": "76a6a328b6198283",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "As government shutdown approaches, Congress is split over how to keep federal agencies afloat",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-08T12:30:00+00:00",
-      "updated_at": "2026-12-08T18:43:39.031362+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "As government shutdown approaches, Congress is split over how to keep federal agencies afloat",
-          "url": "https://www.stltoday.com/news/nation-world/government-politics/article_093b1850-7f18-5d40-93ce-8f227cebf8ad.html",
-          "published_at": "2026-12-08T12:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "As government shutdown approaches, Congress is split over how to keep federal agencies afloat",
-          "url": "https://buffalonews.com/news/nation-world/government-politics/article_ef2ad607-f1e0-5fb5-bcc5-27b6c5d3604f.html",
-          "published_at": "2026-12-08T12:30:00+00:00"
+          "title": "US shutdown threat: Can Trump pull troops globally, cut Ukraine aid?",
+          "url": "https://www.aljazeera.com/news/2026/12/8/us-shutdown-threat-can-trump-pull-troops-globally-cut-ukraine-aid?traffic_source=rss",
+          "published_at": "2026-12-08T11:38:49+00:00"
         }
       ]
     },
@@ -1556,7 +1552,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-08T05:53:01+00:00",
-      "updated_at": "2026-12-08T18:43:39.031377+00:00",
+      "updated_at": "2026-12-08T21:42:43.230638+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1595,7 +1591,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-08T05:13:16+00:00",
-      "updated_at": "2026-12-08T18:43:39.031393+00:00",
+      "updated_at": "2026-12-08T21:42:43.230649+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1633,7 +1629,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T20:47:43+00:00",
-      "updated_at": "2026-12-08T18:43:39.031409+00:00",
+      "updated_at": "2026-12-08T21:42:43.230659+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1672,7 +1668,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T16:22:49+00:00",
-      "updated_at": "2026-12-08T18:43:39.031441+00:00",
+      "updated_at": "2026-12-08T21:42:43.230670+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1710,7 +1706,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T11:53:24+00:00",
-      "updated_at": "2026-12-08T18:43:39.031458+00:00",
+      "updated_at": "2026-12-08T21:42:43.230681+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1749,7 +1745,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T09:34:52+00:00",
-      "updated_at": "2026-12-08T18:43:39.031487+00:00",
+      "updated_at": "2026-12-08T21:42:43.230701+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1806,7 +1802,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T01:14:39+00:00",
-      "updated_at": "2026-12-08T18:43:39.031503+00:00",
+      "updated_at": "2026-12-08T21:42:43.230712+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
