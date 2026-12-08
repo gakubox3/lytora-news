@@ -1,54 +1,13 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-08T09:57:17.359182+00:00",
+  "generated_at": "2026-12-08T12:56:48.708451+00:00",
   "api_usage": {
     "date": "2026-12-08",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 45,
+  "count": 44,
   "drafts": [
-    {
-      "id": "aa4cc4eb8065d42e",
-      "signature": "aa4cc4eb8065d42e",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Israel is on the verge of a new government. What next?",
-      "source_count": 2,
-      "regions": [
-        "世界",
-        "中東"
-      ],
-      "countries": [
-        "Lebanon"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-07T19:41:02+00:00",
-      "updated_at": "2026-12-08T09:57:17.358630+00:00",
-      "sources": [
-        {
-          "source": "BBC Middle East",
-          "title": "Israel is on the verge of a new government. What next?",
-          "url": "https://www.bbc.co.uk/news/articles/cmkgv00kdye3o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-07T19:41:02+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "What’s next for Lebanon; could Hezbollah clash with the government?",
-          "url": "https://www.aljazeera.com/news/2026/12/5/whats-next-for-lebanon-could-hezbollah-clash-with-the-government?traffic_source=rss",
-          "published_at": "2026-12-05T10:42:21+00:00"
-        }
-      ]
-    },
     {
       "id": "29190326dde1251f",
       "signature": "29190326dde1251f",
@@ -73,7 +32,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T08:09:19+00:00",
-      "updated_at": "2026-12-08T09:57:17.358661+00:00",
+      "updated_at": "2026-12-08T12:56:48.707746+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -115,55 +74,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T05:00:51+00:00",
-      "updated_at": "2026-12-08T09:57:17.358674+00:00",
+      "updated_at": "2026-12-08T12:56:48.707782+00:00",
       "sources": [
         {
           "source": "The Guardian World",
           "title": "‘My goal is to get to Saudi Arabia’: the east Africans trapped in Yemen",
           "url": "https://www.theguardian.com/world/2026/dec/08/my-goal-is-to-get-to-saudi-arabia-the-east-africans-trapped-in-yemen",
           "published_at": "2026-12-08T05:00:51+00:00"
-        }
-      ]
-    },
-    {
-      "id": "95e85a273cc143d4",
-      "signature": "95e85a273cc143d4",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "セインツ戦の終盤、ジョーダン・ラヴへのヒットにつながった不要なリスクについてマット・ラフルアHCが説明",
-      "summary_ja": "パッカーズが13点リードして残り36秒となった場面で、マット・ラフルアHCが第4ダウンでのパスプレーをコールした。そのプレーの結果、ジョーダン・ラヴがサックを受けることになった。セインツ戦の勝利の終盤におけるこの采配について、ラフルアHCが説明を行ったと報じられている。",
-      "check": {
-        "agreed": [
-          "パッカーズがセインツ戦に勝利したこと",
-          "試合終盤の残り36秒の時点でパッカーズが13点リードしていたこと",
-          "マット・ラフルアHCが第4ダウンでパスプレーをコールしたこと",
-          "その結果としてジョーダン・ラヴがサックを受けたこと"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "マット・ラフルアHCが具体的にどのような説明を行ったかについての詳細",
-          "サックを受けたことによるジョーダン・ラヴの負傷の有無"
-        ]
-      },
-      "title": "Matt LaFleur explains unnecessary risk that led to hit on Jordan Love late in win over Saints",
-      "source_count": 1,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [
-        "Jordan"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-08T00:37:00+00:00",
-      "updated_at": "2026-12-08T09:57:17.358689+00:00",
-      "sources": [
-        {
-          "source": "Wisconsin State Journal",
-          "title": "Matt LaFleur explains unnecessary risk that led to hit on Jordan Love late in win over Saints",
-          "url": "https://madison.com/sports/professional/nfl/packers/article_0b5d6ea4-c628-417d-b3a4-cee55638df47.html",
-          "published_at": "2026-12-08T00:37:00+00:00"
         }
       ]
     },
@@ -198,7 +115,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T23:28:56+00:00",
-      "updated_at": "2026-12-08T09:57:17.358722+00:00",
+      "updated_at": "2026-12-08T12:56:48.707802+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -232,7 +149,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T21:11:38+00:00",
-      "updated_at": "2026-12-08T09:57:17.358737+00:00",
+      "updated_at": "2026-12-08T12:56:48.707819+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -271,7 +188,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T17:50:13+00:00",
-      "updated_at": "2026-12-08T09:57:17.358750+00:00",
+      "updated_at": "2026-12-08T12:56:48.707850+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -312,7 +229,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T11:16:18+00:00",
-      "updated_at": "2026-12-08T09:57:17.358765+00:00",
+      "updated_at": "2026-12-08T12:56:48.707867+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -354,7 +271,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T09:12:26+00:00",
-      "updated_at": "2026-12-08T09:57:17.358775+00:00",
+      "updated_at": "2026-12-08T12:56:48.707882+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -395,7 +312,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T08:07:35+00:00",
-      "updated_at": "2026-12-08T09:57:17.358786+00:00",
+      "updated_at": "2026-12-08T12:56:48.707901+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -429,7 +346,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T07:11:13+00:00",
-      "updated_at": "2026-12-08T09:57:17.358796+00:00",
+      "updated_at": "2026-12-08T12:56:48.707916+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -471,7 +388,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T04:02:28+00:00",
-      "updated_at": "2026-12-08T09:57:17.358806+00:00",
+      "updated_at": "2026-12-08T12:56:48.707929+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -511,7 +428,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T00:04:59+00:00",
-      "updated_at": "2026-12-08T09:57:17.358816+00:00",
+      "updated_at": "2026-12-08T12:56:48.707942+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -554,7 +471,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T21:17:08+00:00",
-      "updated_at": "2026-12-08T09:57:17.358826+00:00",
+      "updated_at": "2026-12-08T12:56:48.707955+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -592,7 +509,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T14:03:59+00:00",
-      "updated_at": "2026-12-08T09:57:17.358836+00:00",
+      "updated_at": "2026-12-08T12:56:48.707968+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -633,7 +550,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T13:08:52+00:00",
-      "updated_at": "2026-12-08T09:57:17.358847+00:00",
+      "updated_at": "2026-12-08T12:56:48.707985+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -674,7 +591,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T12:19:57+00:00",
-      "updated_at": "2026-12-08T09:57:17.358856+00:00",
+      "updated_at": "2026-12-08T12:56:48.707997+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -708,7 +625,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T10:25:33+00:00",
-      "updated_at": "2026-12-08T09:57:17.358866+00:00",
+      "updated_at": "2026-12-08T12:56:48.708009+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -742,7 +659,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T07:15:07+00:00",
-      "updated_at": "2026-12-08T09:57:17.358875+00:00",
+      "updated_at": "2026-12-08T12:56:48.708020+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -782,7 +699,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T05:45:29+00:00",
-      "updated_at": "2026-12-08T09:57:17.358884+00:00",
+      "updated_at": "2026-12-08T12:56:48.708031+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -816,7 +733,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T18:55:01+00:00",
-      "updated_at": "2026-12-08T09:57:17.358893+00:00",
+      "updated_at": "2026-12-08T12:56:48.708044+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -856,7 +773,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T14:15:48+00:00",
-      "updated_at": "2026-12-08T09:57:17.358902+00:00",
+      "updated_at": "2026-12-08T12:56:48.708056+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -896,7 +813,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T12:31:31+00:00",
-      "updated_at": "2026-12-08T09:57:17.358911+00:00",
+      "updated_at": "2026-12-08T12:56:48.708068+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -938,7 +855,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T14:55:25+00:00",
-      "updated_at": "2026-12-08T09:57:17.358920+00:00",
+      "updated_at": "2026-12-08T12:56:48.708081+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -979,7 +896,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T19:10:57+00:00",
-      "updated_at": "2026-12-08T09:57:17.358930+00:00",
+      "updated_at": "2026-12-08T12:56:48.708094+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1019,7 +936,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:46:35+00:00",
-      "updated_at": "2026-12-08T09:57:17.358939+00:00",
+      "updated_at": "2026-12-08T12:56:48.708107+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1053,7 +970,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T09:28:18+00:00",
-      "updated_at": "2026-12-08T09:57:17.358949+00:00",
+      "updated_at": "2026-12-08T12:56:48.708119+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1095,7 +1012,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:31:39+00:00",
-      "updated_at": "2026-12-08T09:57:17.358958+00:00",
+      "updated_at": "2026-12-08T12:56:48.708131+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1129,7 +1046,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T17:17:36+00:00",
-      "updated_at": "2026-12-08T09:57:17.358967+00:00",
+      "updated_at": "2026-12-08T12:56:48.708142+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1169,7 +1086,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:47:29+00:00",
-      "updated_at": "2026-12-08T09:57:17.358976+00:00",
+      "updated_at": "2026-12-08T12:56:48.708153+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1210,7 +1127,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T19:37:09+00:00",
-      "updated_at": "2026-12-08T09:57:17.358985+00:00",
+      "updated_at": "2026-12-08T12:56:48.708165+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1221,8 +1138,8 @@
       ]
     },
     {
-      "id": "f98d6ba594bc65bb",
-      "signature": "f98d6ba594bc65bb",
+      "id": "1238c7eda34967cb",
+      "signature": "1238c7eda34967cb",
       "labels": [
         "複数社一致"
       ],
@@ -1234,28 +1151,172 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "German far-right AfD close to power as eastern state MPs hold pivotal vote",
+      "title": "Florida already had its earliest December sunset in 2026",
+      "source_count": 3,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-08T11:00:00+00:00",
+      "updated_at": "2026-12-08T12:56:48.708205+00:00",
+      "sources": [
+        {
+          "source": "Tampa Bay Times",
+          "title": "Florida already had its earliest December sunset in 2026",
+          "url": "https://www.tampabay.com/news/environment/2026/12/08/florida-earliest-sunset-december-getting-later/",
+          "published_at": "2026-12-08T11:00:00+00:00"
+        },
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Television and radio – December 8, 2026",
+          "url": "https://www.staradvertiser.com/2026/12/08/sports/television-and-radio-december-8-2026/",
+          "published_at": "2026-12-08T10:05:58+00:00"
+        },
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Scoreboard – December 8, 2026",
+          "url": "https://www.staradvertiser.com/2026/12/08/sports/scoreboard-december-8-2026/",
+          "published_at": "2026-12-08T10:05:27+00:00"
+        },
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Editorial cartoon for Tuesday, December 8, 2026",
+          "url": "https://www.staradvertiser.com/2026/12/08/editorial/editorial-cartoons/editorial-cartoon-for-tuesday-december-8-2026/",
+          "published_at": "2026-12-08T10:05:00+00:00"
+        },
+        {
+          "source": "The Post and Courier",
+          "title": "Dear Abby for December 8, 2026",
+          "url": "https://www.postandcourier.com/features/dear-abby-for-december-8-2026/article_6a680752-4be5-4270-972b-6787aa70a978.html",
+          "published_at": "2026-12-08T05:00:00+00:00"
+        },
+        {
+          "source": "The Post and Courier",
+          "title": "Deaths and Funerals for Tuesday, December 8, 2026",
+          "url": "https://www.postandcourier.com/news/obituaries/deaths-and-funerals-for-tuesday-december-8-2026/article_ecf4d0f9-9b5c-453e-86ec-e6b1a36246b7.html",
+          "published_at": "2026-12-08T05:00:00+00:00"
+        },
+        {
+          "source": "The Post and Courier",
+          "title": "Deaths Summary for Tuesday, December 8, 2026",
+          "url": "https://www.postandcourier.com/news/obituaries/deaths-summary-for-tuesday-december-8-2026/article_484dd1f2-d82c-4726-93d9-2f618b553676.html",
+          "published_at": "2026-12-08T05:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "76a6a328b6198283",
+      "signature": "76a6a328b6198283",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "As government shutdown approaches, Congress is split over how to keep federal agencies afloat",
       "source_count": 2,
       "regions": [
-        "ヨーロッパ",
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-08T12:30:00+00:00",
+      "updated_at": "2026-12-08T12:56:48.708223+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "As government shutdown approaches, Congress is split over how to keep federal agencies afloat",
+          "url": "https://www.stltoday.com/news/nation-world/government-politics/article_093b1850-7f18-5d40-93ce-8f227cebf8ad.html",
+          "published_at": "2026-12-08T12:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "As government shutdown approaches, Congress is split over how to keep federal agencies afloat",
+          "url": "https://buffalonews.com/news/nation-world/government-politics/article_ef2ad607-f1e0-5fb5-bcc5-27b6c5d3604f.html",
+          "published_at": "2026-12-08T12:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8aa418872d43c3bd",
+      "signature": "8aa418872d43c3bd",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Trump threatens to halt Ukraine aid, withdraw troops, in case of shutdown",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
         "世界"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-08T09:33:08+00:00",
-      "updated_at": "2026-12-08T09:57:17.358999+00:00",
+      "latest_at": "2026-12-08T11:54:29+00:00",
+      "updated_at": "2026-12-08T12:56:48.708240+00:00",
       "sources": [
         {
-          "source": "BBC Europe",
-          "title": "German far-right AfD close to power as eastern state MPs hold pivotal vote",
-          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-08T09:33:08+00:00"
+          "source": "The Philadelphia Inquirer",
+          "title": "Trump threatens to halt Ukraine aid, withdraw troops, in case of shutdown",
+          "url": "https://www.inquirer.com/politics/nation/trump-ukraine-aid-troops-government-shutdown-20261208.html",
+          "published_at": "2026-12-08T11:54:29+00:00"
         },
         {
           "source": "Al Jazeera English",
-          "title": "German parties back unified candidate in state vote to block far-right AfD",
-          "url": "https://www.aljazeera.com/news/2026/12/8/german-parties-back-unified-candidate-in-state-vote-to-block-far-right-afd?traffic_source=rss",
-          "published_at": "2026-12-08T01:27:35+00:00"
+          "title": "US shutdown threat: Can Trump pull troops globally, cut Ukraine aid?",
+          "url": "https://www.aljazeera.com/news/2026/12/8/us-shutdown-threat-can-trump-pull-troops-globally-cut-ukraine-aid?traffic_source=rss",
+          "published_at": "2026-12-08T11:38:49+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3d1277a2394ee442",
+      "signature": "3d1277a2394ee442",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Today in history: December 8 (copy)",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-08T10:00:00+00:00",
+      "updated_at": "2026-12-08T12:56:48.708256+00:00",
+      "sources": [
+        {
+          "source": "The Post and Courier",
+          "title": "Today in history: December 8 (copy)",
+          "url": "https://www.postandcourier.com/to-edit/today-in-history-december-8-copy/article_a562dc94-9ac1-4783-9662-d4fa2359cc0f.html",
+          "published_at": "2026-12-08T10:00:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "TODAY IN HISTORY",
+          "url": "https://buffalonews.com/article_61367591-538b-5a42-9e01-cb65ddf081d0.html",
+          "published_at": "2026-12-08T08:33:06+00:00"
         }
       ]
     },
@@ -1282,7 +1343,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-08T09:00:00+00:00",
-      "updated_at": "2026-12-08T09:57:17.359013+00:00",
+      "updated_at": "2026-12-08T12:56:48.708272+00:00",
       "sources": [
         {
           "source": "The Post and Courier",
@@ -1321,7 +1382,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-08T05:53:01+00:00",
-      "updated_at": "2026-12-08T09:57:17.359027+00:00",
+      "updated_at": "2026-12-08T12:56:48.708288+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1360,7 +1421,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-08T05:13:16+00:00",
-      "updated_at": "2026-12-08T09:57:17.359040+00:00",
+      "updated_at": "2026-12-08T12:56:48.708304+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1398,7 +1459,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-08T05:00:00+00:00",
-      "updated_at": "2026-12-08T09:57:17.359053+00:00",
+      "updated_at": "2026-12-08T12:56:48.708320+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1436,7 +1497,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-08T05:00:00+00:00",
-      "updated_at": "2026-12-08T09:57:17.359066+00:00",
+      "updated_at": "2026-12-08T12:56:48.708336+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1449,83 +1510,6 @@
           "title": "Rick Steves’ Europe: Celebrating a Happy Christmas in England",
           "url": "https://buffalonews.com/life-entertainment/nation-world/travel/article_fd2e1ef9-400c-5e65-be53-56bb8eff98d7.html",
           "published_at": "2026-12-08T05:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "b8f330e41f706818",
-      "signature": "b8f330e41f706818",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "New York subway teens face murder over Chinese immigrant death",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-08T04:08:12+00:00",
-      "updated_at": "2026-12-08T09:57:17.359079+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "New York subway teens face murder over Chinese immigrant death",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/new-york-subway-teens-face-murder-over-chinese-immigrant-death?traffic_source=rss",
-          "published_at": "2026-12-08T04:08:12+00:00"
-        },
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Two teens face murder charges in death of Brooklyn chef",
-          "url": "https://www.staradvertiser.com/2026/12/07/breaking-news/17-year-old-indicted-in-fatal-beating-of-man-on-brooklyn-subway/",
-          "published_at": "2026-12-07T22:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "6e366f3cc7533daf",
-      "signature": "6e366f3cc7533daf",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "America’s toughest questions deserve better arguments | Lauren Woodman",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-08T03:15:00+00:00",
-      "updated_at": "2026-12-08T09:57:17.359092+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "America’s toughest questions deserve better arguments | Lauren Woodman",
-          "url": "https://www.stltoday.com/opinion/column/article_eb932f50-2c0a-50b6-957a-975f2ba07511.html",
-          "published_at": "2026-12-08T03:15:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "America’s toughest questions deserve better arguments | Lauren Woodman",
-          "url": "https://buffalonews.com/opinion/column/article_96009ad4-d2ff-5bcd-9459-897eef8c9b88.html",
-          "published_at": "2026-12-08T03:15:00+00:00"
         }
       ]
     },
@@ -1551,7 +1535,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T20:47:43+00:00",
-      "updated_at": "2026-12-08T09:57:17.359104+00:00",
+      "updated_at": "2026-12-08T12:56:48.708352+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1590,7 +1574,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T19:55:59+00:00",
-      "updated_at": "2026-12-08T09:57:17.359117+00:00",
+      "updated_at": "2026-12-08T12:56:48.708369+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1629,7 +1613,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T16:22:49+00:00",
-      "updated_at": "2026-12-08T09:57:17.359130+00:00",
+      "updated_at": "2026-12-08T12:56:48.708385+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1667,7 +1651,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T11:53:24+00:00",
-      "updated_at": "2026-12-08T09:57:17.359143+00:00",
+      "updated_at": "2026-12-08T12:56:48.708401+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1706,7 +1690,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T09:34:52+00:00",
-      "updated_at": "2026-12-08T09:57:17.359166+00:00",
+      "updated_at": "2026-12-08T12:56:48.708430+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1763,7 +1747,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T01:14:39+00:00",
-      "updated_at": "2026-12-08T09:57:17.359179+00:00",
+      "updated_at": "2026-12-08T12:56:48.708447+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
