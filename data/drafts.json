@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-08T03:51:38.375026+00:00",
+  "generated_at": "2026-12-08T06:54:07.507075+00:00",
   "api_usage": {
     "date": "2026-12-08",
-    "calls": 20,
+    "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 49,
+  "count": 46,
   "drafts": [
     {
       "id": "a12b2a1cbcbd8d21",
@@ -44,7 +44,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T18:55:01+00:00",
-      "updated_at": "2026-12-08T03:51:33.392710+00:00",
+      "updated_at": "2026-12-08T06:53:48.548497+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -57,6 +57,48 @@
           "title": "Hezbollah chief vows political campaign to defend group’s ‘existence’",
           "url": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss",
           "published_at": "2026-12-05T17:15:37+00:00"
+        }
+      ]
+    },
+    {
+      "id": "322642aee97bed1a",
+      "signature": "322642aee97bed1a",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "「サウジアラビアに行くのが目標だ」：イエメンに取り残された東アフリカの人々",
+      "summary_ja": "戦闘の再開により、脆弱な難民が危険にさらされ、移動や密入国のルートが変化している。8月中旬、ダニエルさんと3人の親族がエチオピアの自宅を出発し、ソマリアでボートを待つ密入国業者と合流した。密入国業者は彼らをシャブワ県に連れて行き、そこからは歩くよう指示した。",
+      "check": {
+        "agreed": [
+          "ダニエルさんと親族が8月中旬にエチオピアを出発したこと",
+          "ソマリアで密入国業者のボートを利用したこと",
+          "シャブワ県に到着し、そこから徒歩での移動を強いられたこと",
+          "戦闘の再開が難民を危険にさらしていること"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "ダニエルさん以外の具体的な被災者や密入国者の詳細な人数",
+          "徒歩での移動の具体的な全行程やその後の経過"
+        ]
+      },
+      "title": "‘My goal is to get to Saudi Arabia’: the east Africans trapped in Yemen",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Yemen"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-08T05:00:51+00:00",
+      "updated_at": "2026-12-08T06:53:48.548528+00:00",
+      "sources": [
+        {
+          "source": "The Guardian World",
+          "title": "‘My goal is to get to Saudi Arabia’: the east Africans trapped in Yemen",
+          "url": "https://www.theguardian.com/world/2026/dec/08/my-goal-is-to-get-to-saudi-arabia-the-east-africans-trapped-in-yemen",
+          "published_at": "2026-12-08T05:00:51+00:00"
         }
       ]
     },
@@ -92,7 +134,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T00:37:00+00:00",
-      "updated_at": "2026-12-08T03:51:33.392746+00:00",
+      "updated_at": "2026-12-08T06:54:01.200658+00:00",
       "sources": [
         {
           "source": "Wisconsin State Journal",
@@ -133,7 +175,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T23:28:56+00:00",
-      "updated_at": "2026-12-08T03:51:34.647579+00:00",
+      "updated_at": "2026-12-08T06:54:01.200690+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -176,7 +218,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T21:11:38+00:00",
-      "updated_at": "2026-12-08T03:51:34.647621+00:00",
+      "updated_at": "2026-12-08T06:54:01.200707+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -189,88 +231,6 @@
           "title": "Hezbollah supporters block roads in protest over disarmament",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/hezbollah-supporters-block-roads-in-protest-over-disarmament?traffic_source=rss",
           "published_at": "2026-12-05T20:31:14+00:00"
-        }
-      ]
-    },
-    {
-      "id": "17aa76fc1f9cb46f",
-      "signature": "17aa76fc1f9cb46f",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "裁判官がメイン州最大の宝くじ当選者による元恋人への訴訟取り下げを許可",
-      "summary_ja": "メイン州レバノンのホータウン・ガス＆グリルで販売されたメガ・ミリオンズのチケットが、推定13億5千万ドルのジャックポットの当選番号と一致した。このメイン州最大の宝くじ当選者が、元恋人に対する訴訟を取り下げることを裁判官が許可した。報道では、当選したチケットの購入場所や金額に関する情報が伝えられている。",
-      "check": {
-        "agreed": [
-          "メイン州レバノンで販売されたメガ・ミリオンズのチケットが推定13億5千万ドルの大賞に当選したこと",
-          "チケットがホータウン・ガス＆グリルで購入されたこと",
-          "メイン州最大の宝くじ当選者に関する話題であること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "訴訟取り下げに至った詳細な経緯や理由",
-          "元恋人との間の法的紛争の最終的な合意内容"
-        ]
-      },
-      "title": "Judge lets Maine’s biggest lottery winner drop lawsuit against his ex-girlfriend",
-      "source_count": 1,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [
-        "Lebanon"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-07T20:40:49+00:00",
-      "updated_at": "2026-12-08T03:51:34.647642+00:00",
-      "sources": [
-        {
-          "source": "Portland Press Herald",
-          "title": "Judge lets Maine’s biggest lottery winner drop lawsuit against his ex-girlfriend",
-          "url": "https://www.pressherald.com/2026/12/07/judge-lets-maines-biggest-lottery-winner-drop-lawsuit-against-his-ex-girlfriend/",
-          "published_at": "2026-12-07T20:40:49+00:00"
-        }
-      ]
-    },
-    {
-      "id": "af6198110535ff8b",
-      "signature": "af6198110535ff8b",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "南部で暴風雨が発生し、家屋や事業所に被害をもたらす",
-      "summary_ja": "アメリカ南部で暴風雨が猛威を振るい、地域住民が被害の対応に追われている。アーカンソー州北西部では竜巻により200棟以上の建物が破壊または損壊した。また、ジョージア州北部の小さな都市では教会の屋根が吹き飛ばされるなどの被害が出ている。",
-      "check": {
-        "agreed": [
-          "南部で暴風雨が発生したこと",
-          "アーカンソー州北西部で竜巻により多数の建物が破壊・損壊したこと",
-          "ジョージア州北部の都市で教会の屋根が吹き飛ばされたこと"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "被害の全容や具体的な人的被害の有無",
-          "今後の天候の行方"
-        ]
-      },
-      "title": "Swaths of the South picking up the pieces after violent storms destroy homes and businesses",
-      "source_count": 1,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [
-        "Georgia"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-07T20:28:39+00:00",
-      "updated_at": "2026-12-08T03:51:34.647661+00:00",
-      "sources": [
-        {
-          "source": "Bangor Daily News",
-          "title": "Swaths of the South picking up the pieces after violent storms destroy homes and businesses",
-          "url": "https://www.bangordailynews.com/2026/12/07/nation/swaths-of-the-south-picking-up-the-pieces-after-violent-storms-destroy-homes-and-businesses/",
-          "published_at": "2026-12-07T20:28:39+00:00"
         }
       ]
     },
@@ -303,7 +263,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T17:50:13+00:00",
-      "updated_at": "2026-12-08T03:51:34.647677+00:00",
+      "updated_at": "2026-12-08T06:54:01.200744+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -319,13 +279,20 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "元U-17イングランド代表のワールドカップ王者ダニー・ナマソがカメルーンの紛争地域で若手サッカーを支援",
+      "summary_ja": "U-17ワールドカップをイングランド代表として制したダニー・ナマソが、現在はカメルーンでプレーしている。同選手は自身の知名度を利用して、紛争に見舞われている同国内の一地域の若手サッカーの振興を図っている。この活動を通じて、困難な状況にある地域社会へ貢献しようとしている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "ダニー・ナマソがU-17ワールドカップでイングランド代表として優勝したこと",
+          "現在カメルーンでプレーしていること",
+          "紛争の影響を受けるカメルーンの地域で、自身の知名度を活かしてユースサッカーを支援していること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "支援活動の具体的な成果や今後の展開",
+          "対象となっている「隠された」紛争地域の具体的な状況や名称"
+        ]
       },
       "title": "The England World Cup winner helping Cameroon's 'hidden' conflict zone",
       "source_count": 1,
@@ -337,7 +304,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T11:16:18+00:00",
-      "updated_at": "2026-12-08T03:51:34.647693+00:00",
+      "updated_at": "2026-12-08T06:54:01.200756+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -379,7 +346,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T09:12:26+00:00",
-      "updated_at": "2026-12-08T03:51:35.145798+00:00",
+      "updated_at": "2026-12-08T06:54:07.506671+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -420,7 +387,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T08:07:35+00:00",
-      "updated_at": "2026-12-08T03:51:36.273019+00:00",
+      "updated_at": "2026-12-08T06:54:07.506703+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -454,7 +421,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T07:11:13+00:00",
-      "updated_at": "2026-12-08T03:51:37.314649+00:00",
+      "updated_at": "2026-12-08T06:54:07.506731+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -496,7 +463,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T04:02:28+00:00",
-      "updated_at": "2026-12-08T03:51:37.871434+00:00",
+      "updated_at": "2026-12-08T06:54:07.506740+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -536,7 +503,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T00:04:59+00:00",
-      "updated_at": "2026-12-08T03:51:37.871467+00:00",
+      "updated_at": "2026-12-08T06:54:07.506748+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -579,7 +546,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T21:17:08+00:00",
-      "updated_at": "2026-12-08T03:51:37.871483+00:00",
+      "updated_at": "2026-12-08T06:54:07.506757+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -617,7 +584,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T14:03:59+00:00",
-      "updated_at": "2026-12-08T03:51:37.871497+00:00",
+      "updated_at": "2026-12-08T06:54:07.506764+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -658,7 +625,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T13:08:52+00:00",
-      "updated_at": "2026-12-08T03:51:37.871511+00:00",
+      "updated_at": "2026-12-08T06:54:07.506773+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -699,7 +666,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T12:19:57+00:00",
-      "updated_at": "2026-12-08T03:51:37.871525+00:00",
+      "updated_at": "2026-12-08T06:54:07.506779+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -733,7 +700,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T10:25:33+00:00",
-      "updated_at": "2026-12-08T03:51:37.871538+00:00",
+      "updated_at": "2026-12-08T06:54:07.506787+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -767,7 +734,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T07:15:07+00:00",
-      "updated_at": "2026-12-08T03:51:38.374487+00:00",
+      "updated_at": "2026-12-08T06:54:07.506794+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -807,7 +774,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T05:45:29+00:00",
-      "updated_at": "2026-12-08T03:51:38.374518+00:00",
+      "updated_at": "2026-12-08T06:54:07.506800+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -847,7 +814,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T14:15:48+00:00",
-      "updated_at": "2026-12-08T03:51:38.374536+00:00",
+      "updated_at": "2026-12-08T06:54:07.506808+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -887,7 +854,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T12:31:31+00:00",
-      "updated_at": "2026-12-08T03:51:38.374551+00:00",
+      "updated_at": "2026-12-08T06:54:07.506816+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -929,7 +896,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T10:42:21+00:00",
-      "updated_at": "2026-12-08T03:51:38.374564+00:00",
+      "updated_at": "2026-12-08T06:54:07.506824+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -970,47 +937,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T08:57:59+00:00",
-      "updated_at": "2026-12-08T03:51:38.374578+00:00",
+      "updated_at": "2026-12-08T06:54:07.506831+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "In Yemen’s besieged Taiz, war forces children to learn from home",
           "url": "https://www.aljazeera.com/features/2026/12/5/in-yemens-besieged-taiz-war-forces-children-to-learn-from-home?traffic_source=rss",
           "published_at": "2026-12-05T08:57:59+00:00"
-        }
-      ]
-    },
-    {
-      "id": "f26ea7f67f2195cc",
-      "signature": "f26ea7f67f2195cc",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Oman"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-05T04:16:28+00:00",
-      "updated_at": "2026-12-08T03:51:38.374590+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-says-us-f-16-pilot-rescued-after-crash-near-strait-of-hormuz?traffic_source=rss",
-          "published_at": "2026-12-05T04:16:28+00:00"
         }
       ]
     },
@@ -1046,7 +979,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T14:55:25+00:00",
-      "updated_at": "2026-12-08T03:51:38.374604+00:00",
+      "updated_at": "2026-12-08T06:54:07.506839+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1087,7 +1020,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T19:10:57+00:00",
-      "updated_at": "2026-12-08T03:51:38.374618+00:00",
+      "updated_at": "2026-12-08T06:54:07.506847+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1127,55 +1060,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:46:35+00:00",
-      "updated_at": "2026-12-08T03:51:38.374633+00:00",
+      "updated_at": "2026-12-08T06:54:07.506854+00:00",
       "sources": [
         {
           "source": "BBC Africa",
           "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
           "url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-03T16:46:35+00:00"
-        }
-      ]
-    },
-    {
-      "id": "560da2460fbc8afd",
-      "signature": "560da2460fbc8afd",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "ボツワナ、ウォーターポンプの故障による40頭以上のゾウの死亡を調査",
-      "summary_ja": "ボツワナにおいてウォーターポンプの故障が原因とされる40頭を超えるゾウの死亡について調査が行われている。同国には世界最多の生息数を誇る13万頭以上のゾウが存在している。今回の出来事は、そのボツワナ国内での野生動物に関する事象として報じられている。",
-      "check": {
-        "agreed": [
-          "ボツワナで40頭を超えるゾウが死亡したこと",
-          "死亡の原因に関連してウォーターポンプの故障が挙げられていること",
-          "ボツワナには世界最大規模のゾウの生息数（13万頭以上）があること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "ウォーターポンプが故障した具体的な経緯や期間",
-          "死亡したゾウが発見された正確な場所や状況",
-          "調査による最終的な公式見解"
-        ]
-      },
-      "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
-      "source_count": 1,
-      "regions": [
-        "アフリカ"
-      ],
-      "countries": [
-        "Botswana"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-03T13:56:25+00:00",
-      "updated_at": "2026-12-08T03:51:38.374646+00:00",
-      "sources": [
-        {
-          "source": "BBC Africa",
-          "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
-          "url": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-03T13:56:25+00:00"
         }
       ]
     },
@@ -1203,7 +1094,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T09:28:18+00:00",
-      "updated_at": "2026-12-08T03:51:38.374659+00:00",
+      "updated_at": "2026-12-08T06:54:07.506862+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1245,7 +1136,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:31:39+00:00",
-      "updated_at": "2026-12-08T03:51:38.374671+00:00",
+      "updated_at": "2026-12-08T06:54:07.506869+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1279,7 +1170,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T17:17:36+00:00",
-      "updated_at": "2026-12-08T03:51:38.374683+00:00",
+      "updated_at": "2026-12-08T06:54:07.506877+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1319,7 +1210,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:47:29+00:00",
-      "updated_at": "2026-12-08T03:51:38.374695+00:00",
+      "updated_at": "2026-12-08T06:54:07.506883+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1360,7 +1251,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T19:37:09+00:00",
-      "updated_at": "2026-12-08T03:51:38.374708+00:00",
+      "updated_at": "2026-12-08T06:54:07.506891+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1392,7 +1283,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T23:50:48+00:00",
-      "updated_at": "2026-12-08T03:51:38.374732+00:00",
+      "updated_at": "2026-12-08T06:54:07.506908+00:00",
       "sources": [
         {
           "source": "The Philadelphia Inquirer",
@@ -1411,44 +1302,6 @@
           "title": "Thomas H. Begay, one of the last WWII Navajo Code Talkers, dies at 101",
           "url": "https://buffalonews.com/news/nation-world/article_1ebc6f04-8e08-583e-bc55-15d20626bb48.html",
           "published_at": "2026-12-07T21:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "6e366f3cc7533daf",
-      "signature": "6e366f3cc7533daf",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "America’s toughest questions deserve better arguments | Lauren Woodman",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-08T03:15:00+00:00",
-      "updated_at": "2026-12-08T03:51:38.374751+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "America’s toughest questions deserve better arguments | Lauren Woodman",
-          "url": "https://www.stltoday.com/opinion/column/article_eb932f50-2c0a-50b6-957a-975f2ba07511.html",
-          "published_at": "2026-12-08T03:15:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "America’s toughest questions deserve better arguments | Lauren Woodman",
-          "url": "https://buffalonews.com/opinion/column/article_96009ad4-d2ff-5bcd-9459-897eef8c9b88.html",
-          "published_at": "2026-12-08T03:15:00+00:00"
         }
       ]
     },
@@ -1474,20 +1327,173 @@
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-08T02:43:26+00:00",
-      "updated_at": "2026-12-08T03:51:38.374769+00:00",
+      "latest_at": "2026-12-08T05:53:01+00:00",
+      "updated_at": "2026-12-08T06:54:07.506921+00:00",
       "sources": [
         {
           "source": "BBC Asia",
           "title": "Australia police arrest accountant accused of spying for China",
           "url": "https://www.bbc.co.uk/news/articles/c6qx5ln2prvno?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-08T02:43:26+00:00"
+          "published_at": "2026-12-08T05:53:01+00:00"
         },
         {
           "source": "Al Jazeera English",
           "title": "Australian police arrest citizen accused of spying for China",
           "url": "https://www.aljazeera.com/news/2026/12/8/australian-police-arrest-citizen-accused-of-spying-for-china?traffic_source=rss",
           "published_at": "2026-12-08T02:29:42+00:00"
+        }
+      ]
+    },
+    {
+      "id": "2e3e6cfed4d91ab8",
+      "signature": "2e3e6cfed4d91ab8",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Go away with ... Maggie Nicole Robertson",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-08T05:00:00+00:00",
+      "updated_at": "2026-12-08T06:54:07.506934+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Go away with ... Maggie Nicole Robertson",
+          "url": "https://www.stltoday.com/life-entertainment/nation-world/travel/article_7d9dde47-5d34-58e5-8130-daee5e1c2809.html",
+          "published_at": "2026-12-08T05:00:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Go away with ... Maggie Nicole Robertson",
+          "url": "https://buffalonews.com/life-entertainment/nation-world/travel/article_b209c092-5f4a-52ba-85b8-9c08aefce3a6.html",
+          "published_at": "2026-12-08T05:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "5c0930686022f6db",
+      "signature": "5c0930686022f6db",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Rick Steves’ Europe: Celebrating a Happy Christmas in England",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-08T05:00:00+00:00",
+      "updated_at": "2026-12-08T06:54:07.506944+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Rick Steves’ Europe: Celebrating a Happy Christmas in England",
+          "url": "https://www.stltoday.com/life-entertainment/nation-world/travel/article_c9cccf4f-cf1f-56c4-93c2-b848ac1d6ece.html",
+          "published_at": "2026-12-08T05:00:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Rick Steves’ Europe: Celebrating a Happy Christmas in England",
+          "url": "https://buffalonews.com/life-entertainment/nation-world/travel/article_fd2e1ef9-400c-5e65-be53-56bb8eff98d7.html",
+          "published_at": "2026-12-08T05:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b8f330e41f706818",
+      "signature": "b8f330e41f706818",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "New York subway teens face murder over Chinese immigrant death",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-08T04:08:12+00:00",
+      "updated_at": "2026-12-08T06:54:07.506956+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "New York subway teens face murder over Chinese immigrant death",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/new-york-subway-teens-face-murder-over-chinese-immigrant-death?traffic_source=rss",
+          "published_at": "2026-12-08T04:08:12+00:00"
+        },
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Two teens face murder charges in death of Brooklyn chef",
+          "url": "https://www.staradvertiser.com/2026/12/07/breaking-news/17-year-old-indicted-in-fatal-beating-of-man-on-brooklyn-subway/",
+          "published_at": "2026-12-07T22:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "6e366f3cc7533daf",
+      "signature": "6e366f3cc7533daf",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "America’s toughest questions deserve better arguments | Lauren Woodman",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-08T03:15:00+00:00",
+      "updated_at": "2026-12-08T06:54:07.506966+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "America’s toughest questions deserve better arguments | Lauren Woodman",
+          "url": "https://www.stltoday.com/opinion/column/article_eb932f50-2c0a-50b6-957a-975f2ba07511.html",
+          "published_at": "2026-12-08T03:15:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "America’s toughest questions deserve better arguments | Lauren Woodman",
+          "url": "https://buffalonews.com/opinion/column/article_96009ad4-d2ff-5bcd-9459-897eef8c9b88.html",
+          "published_at": "2026-12-08T03:15:00+00:00"
         }
       ]
     },
@@ -1513,7 +1519,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T22:17:31+00:00",
-      "updated_at": "2026-12-08T03:51:38.374787+00:00",
+      "updated_at": "2026-12-08T06:54:07.506977+00:00",
       "sources": [
         {
           "source": "Bangor Daily News",
@@ -1552,7 +1558,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T21:49:28+00:00",
-      "updated_at": "2026-12-08T03:51:38.374804+00:00",
+      "updated_at": "2026-12-08T06:54:07.506988+00:00",
       "sources": [
         {
           "source": "Las Vegas Review-Journal",
@@ -1569,8 +1575,8 @@
       ]
     },
     {
-      "id": "0bb1afc0704a3b72",
-      "signature": "0bb1afc0704a3b72",
+      "id": "943aa4dcc99e8e48",
+      "signature": "943aa4dcc99e8e48",
       "labels": [
         "複数社一致"
       ],
@@ -1591,7 +1597,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T21:39:47+00:00",
-      "updated_at": "2026-12-08T03:51:38.374825+00:00",
+      "updated_at": "2026-12-08T06:54:07.506998+00:00",
       "sources": [
         {
           "source": "Bangor Daily News",
@@ -1604,12 +1610,6 @@
           "title": "Trump administration diverts $300m TikTok settlement to DC projects",
           "url": "https://www.aljazeera.com/news/2026/12/7/trump-administration-diverts-300m-tiktok-settlement-to-dc-projects?traffic_source=rss",
           "published_at": "2026-12-07T20:37:28+00:00"
-        },
-        {
-          "source": "Bangor Daily News",
-          "title": "White House taps $300M from TikTok settlement to pay for Trump’s construction projects in Washington",
-          "url": "https://www.bangordailynews.com/2026/12/07/nation/white-house-taps-300m-from-tiktok-settlement-to-pay-for-trumps-construction-projects-in-washington/",
-          "published_at": "2026-12-07T19:52:21+00:00"
         }
       ]
     },
@@ -1635,7 +1635,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T21:30:10+00:00",
-      "updated_at": "2026-12-08T03:51:38.374841+00:00",
+      "updated_at": "2026-12-08T06:54:07.507008+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1648,82 +1648,6 @@
           "title": "What a 'super' El Niño could change about winter driving this year",
           "url": "https://buffalonews.com/news/nation-world/article_57b0b52a-4bfc-53be-95fd-f6f895268234.html",
           "published_at": "2026-12-07T21:30:10+00:00"
-        }
-      ]
-    },
-    {
-      "id": "8169ce944d5f302e",
-      "signature": "8169ce944d5f302e",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "University of Maine at Presque Isle president dies unexpectedly",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-07T21:04:09+00:00",
-      "updated_at": "2026-12-08T03:51:38.374858+00:00",
-      "sources": [
-        {
-          "source": "Bangor Daily News",
-          "title": "University of Maine at Presque Isle president dies unexpectedly",
-          "url": "https://www.bangordailynews.com/2026/12/07/aroostook/umaine-presque-isle-president-ray-rice-dies-unexpectedly/",
-          "published_at": "2026-12-07T21:04:09+00:00"
-        },
-        {
-          "source": "Portland Press Herald",
-          "title": "UMaine Presque Isle President Ray Rice dies unexpectedly at 59",
-          "url": "https://www.pressherald.com/2026/12/07/umaine-presque-isle-president-ray-rice-dies-unexpectedly-at-59/",
-          "published_at": "2026-12-07T20:51:19+00:00"
-        }
-      ]
-    },
-    {
-      "id": "3fe2e0c47fc32561",
-      "signature": "3fe2e0c47fc32561",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Crohn's vs. ulcerative colitis: How to tell the 2 main types of IBD apart",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-07T21:00:09+00:00",
-      "updated_at": "2026-12-08T03:51:38.374874+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Crohn's vs. ulcerative colitis: How to tell the 2 main types of IBD apart",
-          "url": "https://www.stltoday.com/life-entertainment/nation-world/wellness/article_75e4163a-ba54-5f40-9b25-e0cda2d3eeb8.html",
-          "published_at": "2026-12-07T21:00:09+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Crohn's vs. ulcerative colitis: How to tell the 2 main types of IBD apart",
-          "url": "https://buffalonews.com/life-entertainment/nation-world/wellness/article_70a1357d-1523-5d0a-a202-d568acb23841.html",
-          "published_at": "2026-12-07T21:00:09+00:00"
         }
       ]
     },
@@ -1749,7 +1673,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T20:47:43+00:00",
-      "updated_at": "2026-12-08T03:51:38.374891+00:00",
+      "updated_at": "2026-12-08T06:54:07.507019+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1762,44 +1686,6 @@
           "title": "Pilot who dropped leaflets over Cuba reportedly missing after crash in Florida",
           "url": "https://www.theguardian.com/us-news/2026/dec/07/pilot-leaflets-cuba-missing-florida",
           "published_at": "2026-12-07T17:22:04+00:00"
-        }
-      ]
-    },
-    {
-      "id": "2ab446853b4b5d6c",
-      "signature": "2ab446853b4b5d6c",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Baseball Hall of Fame snubs: Lou Piniella and Joe Maddon miss out",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-07T20:30:00+00:00",
-      "updated_at": "2026-12-08T03:51:38.374906+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Baseball Hall of Fame snubs: Lou Piniella and Joe Maddon miss out",
-          "url": "https://www.stltoday.com/sports/professional/mlb/article_2bb3e00f-fab3-5c88-b4d0-36d6a256cd34.html",
-          "published_at": "2026-12-07T20:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Baseball Hall of Fame snubs: Lou Piniella and Joe Maddon miss out",
-          "url": "https://buffalonews.com/sports/professional/mlb/article_77988b13-a79c-514b-bfc4-e220c1580d76.html",
-          "published_at": "2026-12-07T20:30:00+00:00"
         }
       ]
     },
@@ -1826,7 +1712,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T16:22:49+00:00",
-      "updated_at": "2026-12-08T03:51:38.374948+00:00",
+      "updated_at": "2026-12-08T06:54:07.507030+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1864,7 +1750,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T11:53:24+00:00",
-      "updated_at": "2026-12-08T03:51:38.374972+00:00",
+      "updated_at": "2026-12-08T06:54:07.507040+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1903,7 +1789,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T09:34:52+00:00",
-      "updated_at": "2026-12-08T03:51:38.375004+00:00",
+      "updated_at": "2026-12-08T06:54:07.507061+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1960,7 +1846,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T01:14:39+00:00",
-      "updated_at": "2026-12-08T03:51:38.375022+00:00",
+      "updated_at": "2026-12-08T06:54:07.507072+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
