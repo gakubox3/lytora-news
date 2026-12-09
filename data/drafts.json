@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-09T10:32:47.438629+00:00",
+  "generated_at": "2026-12-09T13:12:07.668650+00:00",
   "api_usage": {
     "date": "2026-12-09",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 42,
+  "count": 41,
   "drafts": [
     {
       "id": "11ad9b15afc29d3e",
@@ -32,20 +32,122 @@
         "Yemen"
       ],
       "priority": true,
-      "latest_at": "2026-12-09T08:23:34+00:00",
-      "updated_at": "2026-12-09T10:32:47.438197+00:00",
+      "latest_at": "2026-12-09T10:33:42+00:00",
+      "updated_at": "2026-12-09T13:12:07.668252+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
           "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
           "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-09T08:23:34+00:00"
+          "published_at": "2026-12-09T10:33:42+00:00"
         },
         {
           "source": "Al Jazeera English",
           "title": "Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13",
           "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
           "published_at": "2026-12-09T02:02:32+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d4f0227355682c69",
+      "signature": "d4f0227355682c69",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Hezbollah v the Lebanese state: Key flashpoints since 2008",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Lebanon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-09T12:29:22+00:00",
+      "updated_at": "2026-12-09T13:12:07.668275+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Hezbollah v the Lebanese state: Key flashpoints since 2008",
+          "url": "https://www.aljazeera.com/news/2026/12/9/hezbollah-v-the-lebanese-state-key-flashpoints-since-2008?traffic_source=rss",
+          "published_at": "2026-12-09T12:29:22+00:00"
+        }
+      ]
+    },
+    {
+      "id": "293166d6b6876bb9",
+      "signature": "293166d6b6876bb9",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Nepal: Rebuilding After Disaster",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Nepal"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-09T11:36:42+00:00",
+      "updated_at": "2026-12-09T13:12:07.668288+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Nepal: Rebuilding After Disaster",
+          "url": "https://www.aljazeera.com/video/featured-documentaries/2026/12/9/nepal-rebuilding-after-disaster?traffic_source=rss",
+          "published_at": "2026-12-09T11:36:42+00:00"
+        }
+      ]
+    },
+    {
+      "id": "f7051aeb1d80bba8",
+      "signature": "f7051aeb1d80bba8",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Harvard says manager accused of producing ‘propaganda’ for rebel group no longer at university",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Rwanda"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-09T11:00:38+00:00",
+      "updated_at": "2026-12-09T13:12:07.668299+00:00",
+      "sources": [
+        {
+          "source": "The Guardian World",
+          "title": "Harvard says manager accused of producing ‘propaganda’ for rebel group no longer at university",
+          "url": "https://www.theguardian.com/education/2026/dec/09/harvard-administrator-propaganda-rebel-group-m23",
+          "published_at": "2026-12-09T11:00:38+00:00"
         }
       ]
     },
@@ -73,7 +175,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T09:23:10+00:00",
-      "updated_at": "2026-12-09T10:32:47.438225+00:00",
+      "updated_at": "2026-12-09T13:12:07.668309+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -113,7 +215,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T06:20:25+00:00",
-      "updated_at": "2026-12-09T10:32:47.438240+00:00",
+      "updated_at": "2026-12-09T13:12:07.668324+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -160,47 +262,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T01:55:43+00:00",
-      "updated_at": "2026-12-09T10:32:47.438252+00:00",
+      "updated_at": "2026-12-09T13:12:07.668335+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Brazilian crime boss expelled by Bolivia after hospital shootout",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/brazilian-crime-boss-expelled-by-bolivia-after-hospital-shootout?traffic_source=rss",
           "published_at": "2026-12-09T01:55:43+00:00"
-        }
-      ]
-    },
-    {
-      "id": "10891616ea613ca7",
-      "signature": "10891616ea613ca7",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Jordan Love surprised with Payton Man of Year nom on 'ManningCast'",
-      "source_count": 1,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [
-        "Jordan"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-09T01:33:00+00:00",
-      "updated_at": "2026-12-09T10:32:47.438263+00:00",
-      "sources": [
-        {
-          "source": "Wisconsin State Journal",
-          "title": "Jordan Love surprised with Payton Man of Year nom on 'ManningCast'",
-          "url": "https://madison.com/sports/professional/nfl/packers/article_32779c33-211b-5c16-b566-03bd2ac5204f.html",
-          "published_at": "2026-12-09T01:33:00+00:00"
         }
       ]
     },
@@ -235,7 +303,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T01:16:30+00:00",
-      "updated_at": "2026-12-09T10:32:47.438274+00:00",
+      "updated_at": "2026-12-09T13:12:07.668346+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -276,7 +344,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T20:29:18+00:00",
-      "updated_at": "2026-12-09T10:32:47.438284+00:00",
+      "updated_at": "2026-12-09T13:12:07.668355+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -310,7 +378,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T17:18:43+00:00",
-      "updated_at": "2026-12-09T10:32:47.438296+00:00",
+      "updated_at": "2026-12-09T13:12:07.668365+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -351,7 +419,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T16:31:53+00:00",
-      "updated_at": "2026-12-09T10:32:47.438304+00:00",
+      "updated_at": "2026-12-09T13:12:07.668373+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -391,7 +459,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T08:09:19+00:00",
-      "updated_at": "2026-12-09T10:32:47.438314+00:00",
+      "updated_at": "2026-12-09T13:12:07.668381+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -433,7 +501,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T05:00:51+00:00",
-      "updated_at": "2026-12-09T10:32:47.438323+00:00",
+      "updated_at": "2026-12-09T13:12:07.668390+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -474,7 +542,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T23:28:56+00:00",
-      "updated_at": "2026-12-09T10:32:47.438338+00:00",
+      "updated_at": "2026-12-09T13:12:07.668398+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -513,7 +581,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T17:50:13+00:00",
-      "updated_at": "2026-12-09T10:32:47.438348+00:00",
+      "updated_at": "2026-12-09T13:12:07.668405+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -554,7 +622,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T11:16:18+00:00",
-      "updated_at": "2026-12-09T10:32:47.438359+00:00",
+      "updated_at": "2026-12-09T13:12:07.668413+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -596,7 +664,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T09:12:26+00:00",
-      "updated_at": "2026-12-09T10:32:47.438368+00:00",
+      "updated_at": "2026-12-09T13:12:07.668421+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -637,7 +705,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T08:07:35+00:00",
-      "updated_at": "2026-12-09T10:32:47.438376+00:00",
+      "updated_at": "2026-12-09T13:12:07.668429+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -679,7 +747,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T07:11:13+00:00",
-      "updated_at": "2026-12-09T10:32:47.438384+00:00",
+      "updated_at": "2026-12-09T13:12:07.668437+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -721,7 +789,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T04:02:28+00:00",
-      "updated_at": "2026-12-09T10:32:47.438392+00:00",
+      "updated_at": "2026-12-09T13:12:07.668445+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -761,7 +829,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T00:04:59+00:00",
-      "updated_at": "2026-12-09T10:32:47.438400+00:00",
+      "updated_at": "2026-12-09T13:12:07.668453+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -804,7 +872,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T21:17:08+00:00",
-      "updated_at": "2026-12-09T10:32:47.438408+00:00",
+      "updated_at": "2026-12-09T13:12:07.668462+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -842,7 +910,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T14:03:59+00:00",
-      "updated_at": "2026-12-09T10:32:47.438416+00:00",
+      "updated_at": "2026-12-09T13:12:07.668470+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -883,95 +951,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T13:08:52+00:00",
-      "updated_at": "2026-12-09T10:32:47.438424+00:00",
+      "updated_at": "2026-12-09T13:12:07.668482+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Lebanon on edge as Hezbollah continues ‘existential’ protests",
           "url": "https://www.aljazeera.com/features/2026/12/6/existential-protests-continue-in-beirut-over-hezbollah-explosives-case?traffic_source=rss",
           "published_at": "2026-12-06T13:08:52+00:00"
-        }
-      ]
-    },
-    {
-      "id": "7f36a5a90d0f9e1d",
-      "signature": "7f36a5a90d0f9e1d",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "イランはホルムズ海峡の船舶攻撃の隠れ蓑としてオマーンの密輸業者を利用しているのか",
-      "summary_ja": "10月以降、オマーンのハサブ周辺で攻撃が急増していると報じられている。報道によると、イランの船舶が密輸業者のスピードボートの間に身を隠しているという。ホルムズ海峡の船舶に対する攻撃への関与が疑われている。",
-      "check": {
-        "agreed": [
-          "10月以降、オマーンのハサブ周辺で攻撃が急増している",
-          "イランの船舶が密輸業者のスピードボートに紛れて隠れていると報じられている",
-          "ホルムズ海峡の船舶に対する攻撃に関連している"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "イランが実際に密輸業者を攻撃の隠れ蓑として利用しているかどうか",
-          "攻撃の正確な被害状況や詳細な実行主体"
-        ]
-      },
-      "title": "Is Iran using Oman cove smugglers as cover for attacks on Hormuz ships?",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Oman"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-06T12:19:57+00:00",
-      "updated_at": "2026-12-09T10:32:47.438432+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Is Iran using Oman cove smugglers as cover for attacks on Hormuz ships?",
-          "url": "https://www.aljazeera.com/news/2026/12/6/is-iran-using-oman-cove-smugglers-as-cover-for-attacks-on-hormuz-ships?traffic_source=rss",
-          "published_at": "2026-12-06T12:19:57+00:00"
-        }
-      ]
-    },
-    {
-      "id": "40cf6b8b9f9da4bc",
-      "signature": "40cf6b8b9f9da4bc",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "レバノンのアウン大統領、ヒズボラ支持派による抗議デモを受けて冷静さを呼びかけ",
-      "summary_ja": "レバノンのアウン大統領は、ヒズボラが無期限のデモを呼びかけたことを受け、数日間に及ぶプロ・ヒズボラ（ヒズボラ支持派）の抗議デモに対して自制を示すよう求めた。大統領は抗議者らに対し、冷静さを保つよう促している。",
-      "check": {
-        "agreed": [
-          "レバノンのアウン大統領が冷静さや自制を呼びかけたこと",
-          "ヒズボラ支持派による抗議デモが数日間続いていること",
-          "ヒズボラが無期限のデモを呼びかけていること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "デモの具体的な規模や参加人数",
-          "アウン大統領の呼びかけに対するヒズボラ側や抗議者の具体的な反応"
-        ]
-      },
-      "title": "Lebanon’s Aoun urges calm after days of pro-Hezbollah protests",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Lebanon"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-06T10:25:33+00:00",
-      "updated_at": "2026-12-09T10:32:47.438440+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Lebanon’s Aoun urges calm after days of pro-Hezbollah protests",
-          "url": "https://www.aljazeera.com/news/2026/12/6/lebanons-aoun-urges-calm-after-days-of-pro-hezbollah-protests?traffic_source=rss",
-          "published_at": "2026-12-06T10:25:33+00:00"
         }
       ]
     },
@@ -1006,7 +992,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T18:55:01+00:00",
-      "updated_at": "2026-12-09T10:32:47.438449+00:00",
+      "updated_at": "2026-12-09T13:12:07.668490+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1048,7 +1034,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T14:55:25+00:00",
-      "updated_at": "2026-12-09T10:32:47.438459+00:00",
+      "updated_at": "2026-12-09T13:12:07.668497+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1089,7 +1075,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T19:10:57+00:00",
-      "updated_at": "2026-12-09T10:32:47.438467+00:00",
+      "updated_at": "2026-12-09T13:12:07.668505+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1129,7 +1115,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:46:35+00:00",
-      "updated_at": "2026-12-09T10:32:47.438475+00:00",
+      "updated_at": "2026-12-09T13:12:07.668512+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1170,7 +1156,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T09:28:18+00:00",
-      "updated_at": "2026-12-09T10:32:47.438483+00:00",
+      "updated_at": "2026-12-09T13:12:07.668520+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1212,7 +1198,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:31:39+00:00",
-      "updated_at": "2026-12-09T10:32:47.438490+00:00",
+      "updated_at": "2026-12-09T13:12:07.668528+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1253,7 +1239,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T17:17:36+00:00",
-      "updated_at": "2026-12-09T10:32:47.438498+00:00",
+      "updated_at": "2026-12-09T13:12:07.668535+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1293,7 +1279,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:47:29+00:00",
-      "updated_at": "2026-12-09T10:32:47.438505+00:00",
+      "updated_at": "2026-12-09T13:12:07.668543+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1334,7 +1320,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T19:37:09+00:00",
-      "updated_at": "2026-12-09T10:32:47.438513+00:00",
+      "updated_at": "2026-12-09T13:12:07.668551+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1345,8 +1331,8 @@
       ]
     },
     {
-      "id": "f32660939e21e4ba",
-      "signature": "f32660939e21e4ba",
+      "id": "9b552cabadbae764",
+      "signature": "9b552cabadbae764",
       "labels": [
         "複数社一致"
       ],
@@ -1358,45 +1344,27 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Television and radio – December 9, 2026",
+      "title": "Without Ocasio-Cortez, progressives scramble to find a 2028 presidential candidate",
       "source_count": 2,
       "regions": [
         "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-09T10:05:35+00:00",
-      "updated_at": "2026-12-09T10:32:47.438534+00:00",
+      "latest_at": "2026-12-09T12:30:00+00:00",
+      "updated_at": "2026-12-09T13:12:07.668563+00:00",
       "sources": [
         {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Television and radio – December 9, 2026",
-          "url": "https://www.staradvertiser.com/2026/12/09/sports/television-and-radio-december-9-2026/",
-          "published_at": "2026-12-09T10:05:35+00:00"
+          "source": "St. Louis Post-Dispatch",
+          "title": "Without Ocasio-Cortez, progressives scramble to find a 2028 presidential candidate",
+          "url": "https://www.stltoday.com/news/nation-world/government-politics/article_f5c5a0f4-cf7a-538e-b56f-58e336c7d226.html",
+          "published_at": "2026-12-09T12:30:00+00:00"
         },
         {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Scoreboard – December 9, 2026",
-          "url": "https://www.staradvertiser.com/2026/12/09/sports/scoreboard/scoreboard-december-9-2026/",
-          "published_at": "2026-12-09T10:05:12+00:00"
-        },
-        {
-          "source": "The Post and Courier",
-          "title": "Dear Abby for December 9, 2026",
-          "url": "https://www.postandcourier.com/features/dear-abby-for-december-9-2026/article_850f155d-e023-4ce9-9a8a-63fb371948db.html",
-          "published_at": "2026-12-09T05:00:00+00:00"
-        },
-        {
-          "source": "The Post and Courier",
-          "title": "Deaths and Funerals for Wednesday, December 9, 2026",
-          "url": "https://www.postandcourier.com/news/obituaries/deaths-and-funerals-for-wednesday-december-9-2026/article_09f11aec-ebc9-4d2f-8c2c-cbf20f3f441a.html",
-          "published_at": "2026-12-09T05:00:00+00:00"
-        },
-        {
-          "source": "The Post and Courier",
-          "title": "Deaths Summary for Wednesday, December 9, 2026",
-          "url": "https://www.postandcourier.com/news/obituaries/deaths-summary-for-wednesday-december-9-2026/article_75817eb2-7c7a-492c-af6d-40ac19dafc9a.html",
-          "published_at": "2026-12-09T05:00:00+00:00"
+          "source": "The Buffalo News",
+          "title": "Without Ocasio-Cortez, progressives scramble to find a 2028 presidential candidate",
+          "url": "https://buffalonews.com/news/nation-world/government-politics/article_f230f3b2-1dbe-537d-a9d2-df33f7a23c75.html",
+          "published_at": "2026-12-09T12:30:00+00:00"
         }
       ]
     },
@@ -1423,7 +1391,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-09T07:05:19+00:00",
-      "updated_at": "2026-12-09T10:32:47.438548+00:00",
+      "updated_at": "2026-12-09T13:12:07.668577+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1462,7 +1430,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-09T07:05:19+00:00",
-      "updated_at": "2026-12-09T10:32:47.438558+00:00",
+      "updated_at": "2026-12-09T13:12:07.668588+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1475,45 +1443,6 @@
           "title": "Who’s the CEO allegedly working to divert Nvidia AI chips to China?",
           "url": "https://www.aljazeera.com/news/2026/12/8/whos-the-ceo-allegedly-working-to-divert-nvidia-ai-chips-to-china?traffic_source=rss",
           "published_at": "2026-12-08T22:18:21+00:00"
-        }
-      ]
-    },
-    {
-      "id": "aa3818ae2cc7ad83",
-      "signature": "aa3818ae2cc7ad83",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Far-right party takes power in a German state for first time since World War II",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "ヨーロッパ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-08T23:37:32+00:00",
-      "updated_at": "2026-12-09T10:32:47.438569+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "Far-right party takes power in a German state for first time since World War II",
-          "url": "https://www.adn.com/nation-world/2026/12/08/far-right-party-takes-power-in-a-german-state-for-first-time-since-world-war-ii/",
-          "published_at": "2026-12-08T23:37:32+00:00"
-        },
-        {
-          "source": "BBC Europe",
-          "title": "Far right takes power in German state for first time since World War Two",
-          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-08T16:56:50+00:00"
         }
       ]
     },
@@ -1540,7 +1469,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-08T17:41:26+00:00",
-      "updated_at": "2026-12-09T10:32:47.438583+00:00",
+      "updated_at": "2026-12-09T13:12:07.668602+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1585,7 +1514,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-08T05:53:01+00:00",
-      "updated_at": "2026-12-09T10:32:47.438593+00:00",
+      "updated_at": "2026-12-09T13:12:07.668614+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1624,7 +1553,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-08T05:13:16+00:00",
-      "updated_at": "2026-12-09T10:32:47.438604+00:00",
+      "updated_at": "2026-12-09T13:12:07.668626+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1662,7 +1591,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T20:47:43+00:00",
-      "updated_at": "2026-12-09T10:32:47.438616+00:00",
+      "updated_at": "2026-12-09T13:12:07.668637+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1701,7 +1630,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T16:22:49+00:00",
-      "updated_at": "2026-12-09T10:32:47.438627+00:00",
+      "updated_at": "2026-12-09T13:12:07.668648+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
