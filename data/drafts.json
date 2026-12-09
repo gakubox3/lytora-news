@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-08T21:42:43.230714+00:00",
+  "generated_at": "2026-12-09T00:50:54.194349+00:00",
   "api_usage": {
-    "date": "2026-12-08",
-    "calls": 24,
+    "date": "2026-12-09",
+    "calls": 8,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 46,
+  "count": 44,
   "drafts": [
     {
       "id": "73da31de7e00ee44",
@@ -14,13 +14,20 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "ヒズボラ、爆発物事件を巡りレバノン全土でのストライキを呼びかけ",
+      "summary_ja": "ヒズボラは、裁判所の決定について「引き返しはない」とジョセフ・アウン大統領が述べたことを受け、水曜日に抗議活動を行うよう呼びかけた。この動きは、爆発物事件に関連する司法判断をめぐる対立を受けたものである。同グループはレバノン全国でのストライキ実施を求めている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "ヒズボラがレバノン全土でのストライキおよび水曜日の抗議活動を呼びかけたこと",
+          "ジョセフ・アウン大統領が裁判所の決定に関して引き返しはないと述べたこと",
+          "事案が爆発物に関する事件に関連していること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "実際にストライキや抗議活動が予定通り実施されるかどうか",
+          "裁判所の決定や爆発物事件の具体的な背景と詳細"
+        ]
       },
       "title": "Hezbollah urges nationwide strike in Lebanon over explosives case",
       "source_count": 1,
@@ -32,7 +39,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T20:29:18+00:00",
-      "updated_at": "2026-12-08T21:42:43.230212+00:00",
+      "updated_at": "2026-12-09T00:50:46.662464+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -43,52 +50,25 @@
       ]
     },
     {
-      "id": "1c99c9f3d303df37",
-      "signature": "1c99c9f3d303df37",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Rwanda Bean relocates to Washington Avenue in Portland",
-      "source_count": 1,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [
-        "Rwanda"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-08T17:54:54+00:00",
-      "updated_at": "2026-12-08T21:42:43.230237+00:00",
-      "sources": [
-        {
-          "source": "Portland Press Herald",
-          "title": "Rwanda Bean relocates to Washington Avenue in Portland",
-          "url": "https://www.pressherald.com/2026/12/08/rwanda-bean-relocates-to-washington-avenue-in-portland/",
-          "published_at": "2026-12-08T17:54:54+00:00"
-        }
-      ]
-    },
-    {
       "id": "5828c8647ca942c9",
       "signature": "5828c8647ca942c9",
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "レバノンはヒズボラの賭けに対してどれだけの代償を支払うのか",
+      "summary_ja": "イランは影響力を求め、ワシントンはヒズボラの排除を望んでいる。どちらもレバノンよりも長く待つことができる状態にある。レバノンがヒズボラの動向により大きな代償を支払う可能性について報じられている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "イランが影響力を求めていること",
+          "ワシントンがヒズボラの排除を望んでいること",
+          "イランとワシントンの双方がレバノンよりも長く待つ余裕を持っていること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "レバノンが実際に支払う具体的な代償の規模",
+          "イランおよびワシントンの今後の具体的な政策や対応"
+        ]
       },
       "title": "How much will Lebanon pay for Hezbollah’s gamble?",
       "source_count": 1,
@@ -100,7 +80,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T16:31:53+00:00",
-      "updated_at": "2026-12-08T21:42:43.230250+00:00",
+      "updated_at": "2026-12-09T00:50:48.011262+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -116,13 +96,19 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "ジンバブエ、英国から祖先12人の遺骨を帰国させる",
+      "summary_ja": "ジンバブエ当局が英国から帰国した12人の祖先の遺骨を受け入れた。現在、当局は歴史的記録の調査を行っている。同時に、遺骨の身元を特定するために伝統的指導者らとの協議が進められている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "ジンバブエが英国から12人の祖先の遺骨を持ち帰ったこと",
+          "当局が歴史的記録の調査や伝統的指導者との協議を行っていること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "遺骨の身元の特定が完了しているかどうか",
+          "返還された経緯や背景の詳細"
+        ]
       },
       "title": "Zimbabwe brings home remains of 12 ancestors from UK",
       "source_count": 1,
@@ -134,7 +120,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T08:09:19+00:00",
-      "updated_at": "2026-12-08T21:42:43.230262+00:00",
+      "updated_at": "2026-12-09T00:50:49.200088+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -176,7 +162,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T05:00:51+00:00",
-      "updated_at": "2026-12-08T21:42:43.230272+00:00",
+      "updated_at": "2026-12-09T00:50:50.224234+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -217,7 +203,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T23:28:56+00:00",
-      "updated_at": "2026-12-08T21:42:43.230284+00:00",
+      "updated_at": "2026-12-09T00:50:50.224272+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -233,13 +219,21 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "レバノンで抗議活動が継続、ヒズボラ支持者が道路封鎖やタイヤ燃やす",
+      "summary_ja": "レバノンにおいてヒズボラの政治的影響力を終わらせようとする動きが続く中、ベイルートの路上で政治的および法的な争いが展開されている。これに伴い、ヒズボラ支持者らが道路を封鎖し、タイヤを燃やすなどの抗議活動が行われている。こうした混乱は、同国内での対立が激化している中で発生している。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "レバノンで抗議活動が継続していること",
+          "ヒズボラ支持者が道路を封鎖しタイヤを燃やしていること",
+          "ベイルートの路上で政治的・法的な争いが起きていること",
+          "レバノンがヒズボラの影響力を終わらせようとしていること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "抗議活動の具体的な参加者数",
+          "治安当局の対応や負傷者の有無"
+        ]
       },
       "title": "Hezbollah supporters block roads, burn tyres as protests in Lebanon persist",
       "source_count": 1,
@@ -251,7 +245,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T21:11:38+00:00",
-      "updated_at": "2026-12-08T21:42:43.230294+00:00",
+      "updated_at": "2026-12-09T00:50:50.224297+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -290,7 +284,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T17:50:13+00:00",
-      "updated_at": "2026-12-08T21:42:43.230306+00:00",
+      "updated_at": "2026-12-09T00:50:51.616928+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -331,7 +325,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T11:16:18+00:00",
-      "updated_at": "2026-12-08T21:42:43.230317+00:00",
+      "updated_at": "2026-12-09T00:50:51.616971+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -373,7 +367,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T09:12:26+00:00",
-      "updated_at": "2026-12-08T21:42:43.230326+00:00",
+      "updated_at": "2026-12-09T00:50:51.616992+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -414,7 +408,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T08:07:35+00:00",
-      "updated_at": "2026-12-08T21:42:43.230352+00:00",
+      "updated_at": "2026-12-09T00:50:51.617012+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -430,13 +424,21 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "セネガルのデモ隊、移民船の悲劇を受けEUビザの取得手続き緩和を要求",
+      "summary_ja": "セネガルで移民船に関する悲劇が発生した後、抗議デモが起きた。デモ参加者らはセネガル政府に対し、欧州連合（EU）に対して圧力をかけるよう求めた。その目的は、EUのビザ取得手続きを透明かつアクセスしやすいものにさせることである。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "セネガルで移民船に関連する悲劇が起きたこと",
+          "抗議デモが発生したこと",
+          "デモ参加者がセネガル政府に対しEUのビザ手続きの透明化やアクセス改善を求めるよう要求したこと"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "移民船の悲劇の具体的な日時や被害者数",
+          "デモの規模や参加者数",
+          "セネガル政府の具体的な対応"
+        ]
       },
       "title": "Senegal protesters demand easier access to EU visas after migrant boat tragedy",
       "source_count": 1,
@@ -448,7 +450,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T07:11:13+00:00",
-      "updated_at": "2026-12-08T21:42:43.230367+00:00",
+      "updated_at": "2026-12-09T00:50:51.617031+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -490,7 +492,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T04:02:28+00:00",
-      "updated_at": "2026-12-08T21:42:43.230375+00:00",
+      "updated_at": "2026-12-09T00:50:53.142650+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -530,7 +532,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T00:04:59+00:00",
-      "updated_at": "2026-12-08T21:42:43.230384+00:00",
+      "updated_at": "2026-12-09T00:50:53.142686+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -573,7 +575,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T21:17:08+00:00",
-      "updated_at": "2026-12-08T21:42:43.230392+00:00",
+      "updated_at": "2026-12-09T00:50:53.142703+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -611,7 +613,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T14:03:59+00:00",
-      "updated_at": "2026-12-08T21:42:43.230400+00:00",
+      "updated_at": "2026-12-09T00:50:53.142719+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -652,7 +654,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T13:08:52+00:00",
-      "updated_at": "2026-12-08T21:42:43.230408+00:00",
+      "updated_at": "2026-12-09T00:50:53.142735+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -693,7 +695,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T12:19:57+00:00",
-      "updated_at": "2026-12-08T21:42:43.230417+00:00",
+      "updated_at": "2026-12-09T00:50:53.142750+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -709,13 +711,20 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "レバノンのアウン大統領、ヒズボラ支持派による抗議デモを受けて冷静さを呼びかけ",
+      "summary_ja": "レバノンのアウン大統領は、ヒズボラが無期限のデモを呼びかけたことを受け、数日間に及ぶプロ・ヒズボラ（ヒズボラ支持派）の抗議デモに対して自制を示すよう求めた。大統領は抗議者らに対し、冷静さを保つよう促している。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "レバノンのアウン大統領が冷静さや自制を呼びかけたこと",
+          "ヒズボラ支持派による抗議デモが数日間続いていること",
+          "ヒズボラが無期限のデモを呼びかけていること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "デモの具体的な規模や参加人数",
+          "アウン大統領の呼びかけに対するヒズボラ側や抗議者の具体的な反応"
+        ]
       },
       "title": "Lebanon’s Aoun urges calm after days of pro-Hezbollah protests",
       "source_count": 1,
@@ -727,7 +736,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T10:25:33+00:00",
-      "updated_at": "2026-12-08T21:42:43.230424+00:00",
+      "updated_at": "2026-12-09T00:50:53.142765+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -761,7 +770,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T07:15:07+00:00",
-      "updated_at": "2026-12-08T21:42:43.230432+00:00",
+      "updated_at": "2026-12-09T00:50:54.193816+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -801,7 +810,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T05:45:29+00:00",
-      "updated_at": "2026-12-08T21:42:43.230440+00:00",
+      "updated_at": "2026-12-09T00:50:54.193850+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -835,7 +844,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T18:55:01+00:00",
-      "updated_at": "2026-12-08T21:42:43.230448+00:00",
+      "updated_at": "2026-12-09T00:50:54.193869+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -877,7 +886,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T14:55:25+00:00",
-      "updated_at": "2026-12-08T21:42:43.230456+00:00",
+      "updated_at": "2026-12-09T00:50:54.193885+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -918,7 +927,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T19:10:57+00:00",
-      "updated_at": "2026-12-08T21:42:43.230464+00:00",
+      "updated_at": "2026-12-09T00:50:54.193901+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -958,7 +967,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:46:35+00:00",
-      "updated_at": "2026-12-08T21:42:43.230472+00:00",
+      "updated_at": "2026-12-09T00:50:54.193916+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -992,7 +1001,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T09:28:18+00:00",
-      "updated_at": "2026-12-08T21:42:43.230481+00:00",
+      "updated_at": "2026-12-09T00:50:54.193931+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1034,7 +1043,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:31:39+00:00",
-      "updated_at": "2026-12-08T21:42:43.230488+00:00",
+      "updated_at": "2026-12-09T00:50:54.193945+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1068,7 +1077,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T17:17:36+00:00",
-      "updated_at": "2026-12-08T21:42:43.230496+00:00",
+      "updated_at": "2026-12-09T00:50:54.193960+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1108,7 +1117,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:47:29+00:00",
-      "updated_at": "2026-12-08T21:42:43.230503+00:00",
+      "updated_at": "2026-12-09T00:50:54.193973+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1149,7 +1158,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T19:37:09+00:00",
-      "updated_at": "2026-12-08T21:42:43.230511+00:00",
+      "updated_at": "2026-12-09T00:50:54.193987+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1160,8 +1169,8 @@
       ]
     },
     {
-      "id": "30e3450a0f686b21",
-      "signature": "30e3450a0f686b21",
+      "id": "6155571454bfadbd",
+      "signature": "6155571454bfadbd",
       "labels": [
         "複数社一致"
       ],
@@ -1173,67 +1182,23 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Ocasio-Cortez to run for Senate",
-      "source_count": 4,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-08T20:15:00+00:00",
-      "updated_at": "2026-12-08T21:42:43.230530+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Ocasio-Cortez to run for Senate",
-          "url": "https://www.stltoday.com/news/nation-world/article_a48095ba-8aa0-5f1d-81fa-5d4d344769ff.html",
-          "published_at": "2026-12-08T20:15:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Ocasio-Cortez to run for US Senate, reshaping Democrats' 2028 presidential field",
-          "url": "https://buffalonews.com/news/local/government-politics/article_ad663562-3d40-409c-a768-770b6dfabd23.html",
-          "published_at": "2026-12-08T17:10:00+00:00"
-        },
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Ocasio-Cortez announces 2028 Senate campaign to replace Schumer, passing on a presidential run",
-          "url": "https://www.inquirer.com/politics/nation/alexandria-ocasio-cortez-senate-campaign-20261208.html",
-          "published_at": "2026-12-08T16:27:59+00:00"
-        },
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
-          "url": "https://www.staradvertiser.com/2026/12/08/breaking-news/alexandria-ocasio-cortez-to-run-for-senate-in-2028/",
-          "published_at": "2026-12-08T16:15:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "61089b4bb4abccf5",
-      "signature": "61089b4bb4abccf5",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges",
-      "source_count": 3,
+      "title": "Who’s the CEO allegedly working to divert Nvidia AI chips to China?",
+      "source_count": 5,
       "regions": [
         "アメリカ",
         "世界"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-08T20:36:27+00:00",
-      "updated_at": "2026-12-08T21:42:43.230546+00:00",
+      "latest_at": "2026-12-08T22:18:21+00:00",
+      "updated_at": "2026-12-09T00:50:54.194027+00:00",
       "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Who’s the CEO allegedly working to divert Nvidia AI chips to China?",
+          "url": "https://www.aljazeera.com/news/2026/12/8/whos-the-ceo-allegedly-working-to-divert-nvidia-ai-chips-to-china?traffic_source=rss",
+          "published_at": "2026-12-08T22:18:21+00:00"
+        },
         {
           "source": "Anchorage Daily News",
           "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges",
@@ -1251,6 +1216,133 @@
           "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges",
           "url": "https://www.reviewjournal.com/news/politics-and-government/chinese-ceo-working-on-behalf-of-megaspeed-diverted-nvidia-ai-chips-to-china-us-indictment-alleges-3924215/",
           "published_at": "2026-12-08T19:40:05+00:00"
+        },
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "U.S. charges executive in scheme to divert Nvidia chips to China",
+          "url": "https://www.staradvertiser.com/2026/12/08/breaking-news/u-s-charges-executive-in-scheme-to-divert-nvidia-chips-to-china/",
+          "published_at": "2026-12-08T19:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3e838e5bd79c8173",
+      "signature": "3e838e5bd79c8173",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Trump’s sharp-tongued defender Steven Cheung to leave White House",
+      "source_count": 3,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-08T23:30:00+00:00",
+      "updated_at": "2026-12-09T00:50:54.194053+00:00",
+      "sources": [
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Trump’s sharp-tongued defender Steven Cheung to leave White House",
+          "url": "https://www.staradvertiser.com/2026/12/08/breaking-news/trumps-sharp-tongued-defender-steven-cheung-to-leave-white-house/",
+          "published_at": "2026-12-08T23:30:00+00:00"
+        },
+        {
+          "source": "The Post and Courier",
+          "title": "Steven Cheung, Trump's communications director, to leave White House",
+          "url": "https://www.postandcourier.com/nation-world/steven-cheung-trumps-communications-director-to-leave-white-house/article_15bc9023-ea64-416f-aa38-961d4da908cc.html",
+          "published_at": "2026-12-08T23:14:00+00:00"
+        },
+        {
+          "source": "Los Angeles Times",
+          "title": "Steven Cheung to exit as White House communications director",
+          "url": "https://www.latimes.com/politics/story/2026-12-08/steven-cheung-to-exit-as-white-house-communications-director",
+          "published_at": "2026-12-08T22:00:31+00:00"
+        }
+      ]
+    },
+    {
+      "id": "aa3818ae2cc7ad83",
+      "signature": "aa3818ae2cc7ad83",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Far-right party takes power in a German state for first time since World War II",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
+        "ヨーロッパ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-08T23:37:32+00:00",
+      "updated_at": "2026-12-09T00:50:54.194074+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "Far-right party takes power in a German state for first time since World War II",
+          "url": "https://www.adn.com/nation-world/2026/12/08/far-right-party-takes-power-in-a-german-state-for-first-time-since-world-war-ii/",
+          "published_at": "2026-12-08T23:37:32+00:00"
+        },
+        {
+          "source": "BBC Europe",
+          "title": "Far right takes power in German state for first time since World War Two",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-08T16:56:50+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9b336bfb14d6b64f",
+      "signature": "9b336bfb14d6b64f",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "'Batman' and 'Sin City' comic book writer Frank Miller dies at 69",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-08T23:00:00+00:00",
+      "updated_at": "2026-12-09T00:50:54.194093+00:00",
+      "sources": [
+        {
+          "source": "The Post and Courier",
+          "title": "'Batman' and 'Sin City' comic book writer Frank Miller dies at 69",
+          "url": "https://www.postandcourier.com/nation-world/batman-and-sin-city-comic-book-writer-frank-miller-dies-at-69/article_fe5c6f52-61bd-4564-90c4-8c89548e7153.html",
+          "published_at": "2026-12-08T23:00:00+00:00"
+        },
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Frank Miller, comic book icon and creator of ‘Sin City’ and ’300,′ dies at 69",
+          "url": "https://www.inquirer.com/obituaries/obit-frank-miller-20261208.html",
+          "published_at": "2026-12-08T21:13:18+00:00"
         }
       ]
     },
@@ -1276,7 +1368,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-08T20:17:57+00:00",
-      "updated_at": "2026-12-08T21:42:43.230558+00:00",
+      "updated_at": "2026-12-09T00:50:54.194113+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1315,7 +1407,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-08T19:49:19+00:00",
-      "updated_at": "2026-12-08T21:42:43.230570+00:00",
+      "updated_at": "2026-12-09T00:50:54.194132+00:00",
       "sources": [
         {
           "source": "Bangor Daily News",
@@ -1353,7 +1445,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-08T18:30:00+00:00",
-      "updated_at": "2026-12-08T21:42:43.230580+00:00",
+      "updated_at": "2026-12-09T00:50:54.194151+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1392,7 +1484,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-08T17:41:26+00:00",
-      "updated_at": "2026-12-08T21:42:43.230595+00:00",
+      "updated_at": "2026-12-09T00:50:54.194192+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1411,121 +1503,6 @@
           "title": "Belgian murderer swaps clothes with daughter to escape prison",
           "url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-07T17:08:23+00:00"
-        }
-      ]
-    },
-    {
-      "id": "2cb7afea4e90a924",
-      "signature": "2cb7afea4e90a924",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "How rideshare insurance rules vary across some states, and the coverage gaps that could cost you",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-08T17:35:04+00:00",
-      "updated_at": "2026-12-08T21:42:43.230605+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "How rideshare insurance rules vary across some states, and the coverage gaps that could cost you",
-          "url": "https://www.stltoday.com/news/nation-world/article_d2fb2527-7a8a-55f8-b9ba-3f7ae526d423.html",
-          "published_at": "2026-12-08T17:35:04+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "How rideshare insurance rules vary across some states, and the coverage gaps that could cost you",
-          "url": "https://buffalonews.com/news/nation-world/article_cca40375-510c-5358-a5d3-83c99f05c634.html",
-          "published_at": "2026-12-08T17:35:04+00:00"
-        }
-      ]
-    },
-    {
-      "id": "decff0f947ba1def",
-      "signature": "decff0f947ba1def",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Andrew Scott makes ‘Elsinore’ as legendary as its star",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-08T17:30:00+00:00",
-      "updated_at": "2026-12-08T21:42:43.230616+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Andrew Scott makes ‘Elsinore’ as legendary as its star",
-          "url": "https://www.stltoday.com/life-entertainment/nation-world/movies-tv/article_59a3fedc-e843-5b45-8c9a-5fdcf51fadc2.html",
-          "published_at": "2026-12-08T17:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Andrew Scott makes ‘Elsinore’ as legendary as its star",
-          "url": "https://buffalonews.com/life-entertainment/nation-world/movies-tv/article_80d83614-38c8-5409-b98d-66a728657b99.html",
-          "published_at": "2026-12-08T17:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "34182d05a8a173be",
-      "signature": "34182d05a8a173be",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Trump threatens to halt Ukraine aid and withdraw troops in event of shutdown",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-08T16:17:56+00:00",
-      "updated_at": "2026-12-08T21:42:43.230627+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "Trump threatens to halt Ukraine aid and withdraw troops in event of shutdown",
-          "url": "https://www.adn.com/nation-world/2026/12/08/trump-threatens-to-halt-ukraine-aid-and-withdraw-troops-in-event-of-shutdown/",
-          "published_at": "2026-12-08T16:17:56+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "US shutdown threat: Can Trump pull troops globally, cut Ukraine aid?",
-          "url": "https://www.aljazeera.com/news/2026/12/8/us-shutdown-threat-can-trump-pull-troops-globally-cut-ukraine-aid?traffic_source=rss",
-          "published_at": "2026-12-08T11:38:49+00:00"
         }
       ]
     },
@@ -1552,7 +1529,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-08T05:53:01+00:00",
-      "updated_at": "2026-12-08T21:42:43.230638+00:00",
+      "updated_at": "2026-12-09T00:50:54.194213+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1591,7 +1568,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-08T05:13:16+00:00",
-      "updated_at": "2026-12-08T21:42:43.230649+00:00",
+      "updated_at": "2026-12-09T00:50:54.194233+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1629,7 +1606,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T20:47:43+00:00",
-      "updated_at": "2026-12-08T21:42:43.230659+00:00",
+      "updated_at": "2026-12-09T00:50:54.194251+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1668,7 +1645,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T16:22:49+00:00",
-      "updated_at": "2026-12-08T21:42:43.230670+00:00",
+      "updated_at": "2026-12-09T00:50:54.194274+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1706,7 +1683,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T11:53:24+00:00",
-      "updated_at": "2026-12-08T21:42:43.230681+00:00",
+      "updated_at": "2026-12-09T00:50:54.194292+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1745,7 +1722,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T09:34:52+00:00",
-      "updated_at": "2026-12-08T21:42:43.230701+00:00",
+      "updated_at": "2026-12-09T00:50:54.194325+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1802,7 +1779,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T01:14:39+00:00",
-      "updated_at": "2026-12-08T21:42:43.230712+00:00",
+      "updated_at": "2026-12-09T00:50:54.194345+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
