@@ -1,13 +1,88 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-09T07:26:29.121911+00:00",
+  "generated_at": "2026-12-09T10:32:47.438629+00:00",
   "api_usage": {
     "date": "2026-12-09",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 41,
+  "count": 42,
   "drafts": [
+    {
+      "id": "11ad9b15afc29d3e",
+      "signature": "11ad9b15afc29d3e",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+      "source_count": 2,
+      "regions": [
+        "世界",
+        "中東"
+      ],
+      "countries": [
+        "Yemen"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-09T08:23:34+00:00",
+      "updated_at": "2026-12-09T10:32:47.438197+00:00",
+      "sources": [
+        {
+          "source": "BBC Middle East",
+          "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+          "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-09T08:23:34+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13",
+          "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
+          "published_at": "2026-12-09T02:02:32+00:00"
+        }
+      ]
+    },
+    {
+      "id": "03dbe343f0cc7f19",
+      "signature": "03dbe343f0cc7f19",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Lebanon in crisis: Do escalating protests mark a point of no return?",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Lebanon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-09T09:23:10+00:00",
+      "updated_at": "2026-12-09T10:32:47.438225+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Lebanon in crisis: Do escalating protests mark a point of no return?",
+          "url": "https://www.aljazeera.com/features/2026/12/9/lebanon-in-crisis-do-escalating-protests-mark-a-point-of-no-return?traffic_source=rss",
+          "published_at": "2026-12-09T09:23:10+00:00"
+        }
+      ]
+    },
     {
       "id": "ac2522aee0f56716",
       "signature": "ac2522aee0f56716",
@@ -38,7 +113,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T06:20:25+00:00",
-      "updated_at": "2026-12-09T07:26:10.362338+00:00",
+      "updated_at": "2026-12-09T10:32:47.438240+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -85,13 +160,47 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T01:55:43+00:00",
-      "updated_at": "2026-12-09T07:26:29.121479+00:00",
+      "updated_at": "2026-12-09T10:32:47.438252+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Brazilian crime boss expelled by Bolivia after hospital shootout",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/brazilian-crime-boss-expelled-by-bolivia-after-hospital-shootout?traffic_source=rss",
           "published_at": "2026-12-09T01:55:43+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10891616ea613ca7",
+      "signature": "10891616ea613ca7",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Jordan Love surprised with Payton Man of Year nom on 'ManningCast'",
+      "source_count": 1,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [
+        "Jordan"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-09T01:33:00+00:00",
+      "updated_at": "2026-12-09T10:32:47.438263+00:00",
+      "sources": [
+        {
+          "source": "Wisconsin State Journal",
+          "title": "Jordan Love surprised with Payton Man of Year nom on 'ManningCast'",
+          "url": "https://madison.com/sports/professional/nfl/packers/article_32779c33-211b-5c16-b566-03bd2ac5204f.html",
+          "published_at": "2026-12-09T01:33:00+00:00"
         }
       ]
     },
@@ -126,7 +235,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T01:16:30+00:00",
-      "updated_at": "2026-12-09T07:26:29.121514+00:00",
+      "updated_at": "2026-12-09T10:32:47.438274+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -167,13 +276,47 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T20:29:18+00:00",
-      "updated_at": "2026-12-09T07:26:29.121528+00:00",
+      "updated_at": "2026-12-09T10:32:47.438284+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Hezbollah urges nationwide strike in Lebanon over explosives case",
           "url": "https://www.aljazeera.com/news/2026/12/8/hezbollah-urges-nationwide-strike-in-lebanon-over-explosives-case?traffic_source=rss",
           "published_at": "2026-12-08T20:29:18+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d1acd52c6005d529",
+      "signature": "d1acd52c6005d529",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
+      "source_count": 1,
+      "regions": [
+        "ヨーロッパ"
+      ],
+      "countries": [
+        "Estonia"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-08T17:18:43+00:00",
+      "updated_at": "2026-12-09T10:32:47.438296+00:00",
+      "sources": [
+        {
+          "source": "BBC Europe",
+          "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
+          "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-08T17:18:43+00:00"
         }
       ]
     },
@@ -208,7 +351,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T16:31:53+00:00",
-      "updated_at": "2026-12-09T07:26:29.121539+00:00",
+      "updated_at": "2026-12-09T10:32:47.438304+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -248,7 +391,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T08:09:19+00:00",
-      "updated_at": "2026-12-09T07:26:29.121550+00:00",
+      "updated_at": "2026-12-09T10:32:47.438314+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -290,7 +433,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T05:00:51+00:00",
-      "updated_at": "2026-12-09T07:26:29.121563+00:00",
+      "updated_at": "2026-12-09T10:32:47.438323+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -331,7 +474,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T23:28:56+00:00",
-      "updated_at": "2026-12-09T07:26:29.121576+00:00",
+      "updated_at": "2026-12-09T10:32:47.438338+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -370,7 +513,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T17:50:13+00:00",
-      "updated_at": "2026-12-09T07:26:29.121586+00:00",
+      "updated_at": "2026-12-09T10:32:47.438348+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -411,7 +554,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T11:16:18+00:00",
-      "updated_at": "2026-12-09T07:26:29.121596+00:00",
+      "updated_at": "2026-12-09T10:32:47.438359+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -453,7 +596,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T09:12:26+00:00",
-      "updated_at": "2026-12-09T07:26:29.121605+00:00",
+      "updated_at": "2026-12-09T10:32:47.438368+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -494,7 +637,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T08:07:35+00:00",
-      "updated_at": "2026-12-09T07:26:29.121614+00:00",
+      "updated_at": "2026-12-09T10:32:47.438376+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -536,7 +679,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T07:11:13+00:00",
-      "updated_at": "2026-12-09T07:26:29.121623+00:00",
+      "updated_at": "2026-12-09T10:32:47.438384+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -578,7 +721,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T04:02:28+00:00",
-      "updated_at": "2026-12-09T07:26:29.121631+00:00",
+      "updated_at": "2026-12-09T10:32:47.438392+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -618,7 +761,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T00:04:59+00:00",
-      "updated_at": "2026-12-09T07:26:29.121638+00:00",
+      "updated_at": "2026-12-09T10:32:47.438400+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -661,7 +804,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T21:17:08+00:00",
-      "updated_at": "2026-12-09T07:26:29.121646+00:00",
+      "updated_at": "2026-12-09T10:32:47.438408+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -699,7 +842,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T14:03:59+00:00",
-      "updated_at": "2026-12-09T07:26:29.121656+00:00",
+      "updated_at": "2026-12-09T10:32:47.438416+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -740,7 +883,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T13:08:52+00:00",
-      "updated_at": "2026-12-09T07:26:29.121664+00:00",
+      "updated_at": "2026-12-09T10:32:47.438424+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -781,7 +924,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T12:19:57+00:00",
-      "updated_at": "2026-12-09T07:26:29.121672+00:00",
+      "updated_at": "2026-12-09T10:32:47.438432+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -822,53 +965,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T10:25:33+00:00",
-      "updated_at": "2026-12-09T07:26:29.121681+00:00",
+      "updated_at": "2026-12-09T10:32:47.438440+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Lebanon’s Aoun urges calm after days of pro-Hezbollah protests",
           "url": "https://www.aljazeera.com/news/2026/12/6/lebanons-aoun-urges-calm-after-days-of-pro-hezbollah-protests?traffic_source=rss",
           "published_at": "2026-12-06T10:25:33+00:00"
-        }
-      ]
-    },
-    {
-      "id": "f7f1a982e4f70151",
-      "signature": "f7f1a982e4f70151",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "女子ワールドカップ：欧州予選でイングランドが首位、アイスランドが初出場を決める",
-      "summary_ja": "欧州王者のイングランドがウクライナを3-0で破った。アイルランドもポーランドを破り、大勢のホームファンの前で出場権を獲得した。アイスランドも本大会への初出場を決めた。",
-      "check": {
-        "agreed": [
-          "イングランドがウクライナに勝利したこと",
-          "アイルランドがポーランドに勝利したこと",
-          "アイスランドが初出場を決めたこと"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "アイルランド対ポーランド戦の正確なスコア"
-        ]
-      },
-      "title": "Women’s World Cup: England lead European qualifiers as Iceland seal debut",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Iceland"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-06T07:15:07+00:00",
-      "updated_at": "2026-12-09T07:26:29.121690+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Women’s World Cup: England lead European qualifiers as Iceland seal debut",
-          "url": "https://www.aljazeera.com/sports/2026/12/6/womens-world-cup-england-lead-european-qualifiers-as-iceland-seal-debut?traffic_source=rss",
-          "published_at": "2026-12-06T07:15:07+00:00"
         }
       ]
     },
@@ -903,7 +1006,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T18:55:01+00:00",
-      "updated_at": "2026-12-09T07:26:29.121699+00:00",
+      "updated_at": "2026-12-09T10:32:47.438449+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -945,7 +1048,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T14:55:25+00:00",
-      "updated_at": "2026-12-09T07:26:29.121707+00:00",
+      "updated_at": "2026-12-09T10:32:47.438459+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -986,7 +1089,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T19:10:57+00:00",
-      "updated_at": "2026-12-09T07:26:29.121715+00:00",
+      "updated_at": "2026-12-09T10:32:47.438467+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1026,7 +1129,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:46:35+00:00",
-      "updated_at": "2026-12-09T07:26:29.121723+00:00",
+      "updated_at": "2026-12-09T10:32:47.438475+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1067,7 +1170,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T09:28:18+00:00",
-      "updated_at": "2026-12-09T07:26:29.121731+00:00",
+      "updated_at": "2026-12-09T10:32:47.438483+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1109,7 +1212,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:31:39+00:00",
-      "updated_at": "2026-12-09T07:26:29.121738+00:00",
+      "updated_at": "2026-12-09T10:32:47.438490+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1150,7 +1253,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T17:17:36+00:00",
-      "updated_at": "2026-12-09T07:26:29.121746+00:00",
+      "updated_at": "2026-12-09T10:32:47.438498+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1190,7 +1293,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:47:29+00:00",
-      "updated_at": "2026-12-09T07:26:29.121753+00:00",
+      "updated_at": "2026-12-09T10:32:47.438505+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1231,7 +1334,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T19:37:09+00:00",
-      "updated_at": "2026-12-09T07:26:29.121762+00:00",
+      "updated_at": "2026-12-09T10:32:47.438513+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1242,8 +1345,8 @@
       ]
     },
     {
-      "id": "3e838e5bd79c8173",
-      "signature": "3e838e5bd79c8173",
+      "id": "f32660939e21e4ba",
+      "signature": "f32660939e21e4ba",
       "labels": [
         "複数社一致"
       ],
@@ -1255,33 +1358,45 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Trump’s sharp-tongued defender Steven Cheung to leave White House",
-      "source_count": 3,
+      "title": "Television and radio – December 9, 2026",
+      "source_count": 2,
       "regions": [
         "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-08T23:30:00+00:00",
-      "updated_at": "2026-12-09T07:26:29.121780+00:00",
+      "latest_at": "2026-12-09T10:05:35+00:00",
+      "updated_at": "2026-12-09T10:32:47.438534+00:00",
       "sources": [
         {
           "source": "Honolulu Star-Advertiser",
-          "title": "Trump’s sharp-tongued defender Steven Cheung to leave White House",
-          "url": "https://www.staradvertiser.com/2026/12/08/breaking-news/trumps-sharp-tongued-defender-steven-cheung-to-leave-white-house/",
-          "published_at": "2026-12-08T23:30:00+00:00"
+          "title": "Television and radio – December 9, 2026",
+          "url": "https://www.staradvertiser.com/2026/12/09/sports/television-and-radio-december-9-2026/",
+          "published_at": "2026-12-09T10:05:35+00:00"
+        },
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Scoreboard – December 9, 2026",
+          "url": "https://www.staradvertiser.com/2026/12/09/sports/scoreboard/scoreboard-december-9-2026/",
+          "published_at": "2026-12-09T10:05:12+00:00"
         },
         {
           "source": "The Post and Courier",
-          "title": "Steven Cheung, Trump's communications director, to leave White House",
-          "url": "https://www.postandcourier.com/nation-world/steven-cheung-trumps-communications-director-to-leave-white-house/article_15bc9023-ea64-416f-aa38-961d4da908cc.html",
-          "published_at": "2026-12-08T23:14:00+00:00"
+          "title": "Dear Abby for December 9, 2026",
+          "url": "https://www.postandcourier.com/features/dear-abby-for-december-9-2026/article_850f155d-e023-4ce9-9a8a-63fb371948db.html",
+          "published_at": "2026-12-09T05:00:00+00:00"
         },
         {
-          "source": "Los Angeles Times",
-          "title": "Steven Cheung to exit as White House communications director",
-          "url": "https://www.latimes.com/politics/story/2026-12-08/steven-cheung-to-exit-as-white-house-communications-director",
-          "published_at": "2026-12-08T22:00:31+00:00"
+          "source": "The Post and Courier",
+          "title": "Deaths and Funerals for Wednesday, December 9, 2026",
+          "url": "https://www.postandcourier.com/news/obituaries/deaths-and-funerals-for-wednesday-december-9-2026/article_09f11aec-ebc9-4d2f-8c2c-cbf20f3f441a.html",
+          "published_at": "2026-12-09T05:00:00+00:00"
+        },
+        {
+          "source": "The Post and Courier",
+          "title": "Deaths Summary for Wednesday, December 9, 2026",
+          "url": "https://www.postandcourier.com/news/obituaries/deaths-summary-for-wednesday-december-9-2026/article_75817eb2-7c7a-492c-af6d-40ac19dafc9a.html",
+          "published_at": "2026-12-09T05:00:00+00:00"
         }
       ]
     },
@@ -1308,7 +1423,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-09T07:05:19+00:00",
-      "updated_at": "2026-12-09T07:26:29.121794+00:00",
+      "updated_at": "2026-12-09T10:32:47.438548+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1347,7 +1462,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-09T07:05:19+00:00",
-      "updated_at": "2026-12-09T07:26:29.121805+00:00",
+      "updated_at": "2026-12-09T10:32:47.438558+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1360,45 +1475,6 @@
           "title": "Who’s the CEO allegedly working to divert Nvidia AI chips to China?",
           "url": "https://www.aljazeera.com/news/2026/12/8/whos-the-ceo-allegedly-working-to-divert-nvidia-ai-chips-to-china?traffic_source=rss",
           "published_at": "2026-12-08T22:18:21+00:00"
-        }
-      ]
-    },
-    {
-      "id": "909181de01133745",
-      "signature": "909181de01133745",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Batman and Sin City comic book writer Frank Miller dies at 69",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-09T00:54:28+00:00",
-      "updated_at": "2026-12-09T07:26:29.121818+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Batman and Sin City comic book writer Frank Miller dies at 69",
-          "url": "https://www.aljazeera.com/news/2026/12/9/batman-and-sin-city-comic-book-writer-frank-miller-dies-at-69?traffic_source=rss",
-          "published_at": "2026-12-09T00:54:28+00:00"
-        },
-        {
-          "source": "The Post and Courier",
-          "title": "'Batman' and 'Sin City' comic book writer Frank Miller dies at 69",
-          "url": "https://www.postandcourier.com/nation-world/batman-and-sin-city-comic-book-writer-frank-miller-dies-at-69/article_fe5c6f52-61bd-4564-90c4-8c89548e7153.html",
-          "published_at": "2026-12-08T23:00:00+00:00"
         }
       ]
     },
@@ -1425,7 +1501,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-08T23:37:32+00:00",
-      "updated_at": "2026-12-09T07:26:29.121830+00:00",
+      "updated_at": "2026-12-09T10:32:47.438569+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1464,7 +1540,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-08T17:41:26+00:00",
-      "updated_at": "2026-12-09T07:26:29.121846+00:00",
+      "updated_at": "2026-12-09T10:32:47.438583+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1509,7 +1585,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-08T05:53:01+00:00",
-      "updated_at": "2026-12-09T07:26:29.121859+00:00",
+      "updated_at": "2026-12-09T10:32:47.438593+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1548,7 +1624,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-08T05:13:16+00:00",
-      "updated_at": "2026-12-09T07:26:29.121872+00:00",
+      "updated_at": "2026-12-09T10:32:47.438604+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1586,7 +1662,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T20:47:43+00:00",
-      "updated_at": "2026-12-09T07:26:29.121884+00:00",
+      "updated_at": "2026-12-09T10:32:47.438616+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1625,7 +1701,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T16:22:49+00:00",
-      "updated_at": "2026-12-09T07:26:29.121897+00:00",
+      "updated_at": "2026-12-09T10:32:47.438627+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1638,44 +1714,6 @@
           "title": "Nigeria declared free of Ebola after 42-day monitoring period",
           "url": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-07T11:52:50+00:00"
-        }
-      ]
-    },
-    {
-      "id": "e5325c8d57eac917",
-      "signature": "e5325c8d57eac917",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "North Korea turns to crowdfunding to finance warship construction",
-      "source_count": 2,
-      "regions": [
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-07T11:53:24+00:00",
-      "updated_at": "2026-12-09T07:26:29.121908+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "North Korea turns to crowdfunding to finance warship construction",
-          "url": "https://www.aljazeera.com/news/2026/12/7/north-korea-turns-to-crowdfunding-to-finance-warship-construction?traffic_source=rss",
-          "published_at": "2026-12-07T11:53:24+00:00"
-        },
-        {
-          "source": "The Guardian World",
-          "title": "North Korea calls on its citizens to crowdfund warship construction",
-          "url": "https://www.theguardian.com/world/2026/dec/07/north-korea-crowdfunding-warship-construction-smartphone-app-kim-jong-un",
-          "published_at": "2026-12-07T05:58:28+00:00"
         }
       ]
     }
