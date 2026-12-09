@@ -1,13 +1,95 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-09T00:50:54.194349+00:00",
+  "generated_at": "2026-12-09T04:09:50.518785+00:00",
   "api_usage": {
     "date": "2026-12-09",
-    "calls": 13,
+    "calls": 21,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 44,
+  "count": 43,
   "drafts": [
+    {
+      "id": "88916b4c63067ce3",
+      "signature": "88916b4c63067ce3",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "ボリビア、病院での銃撃戦の翌日にブラジルの犯罪組織ボスを追放",
+      "summary_ja": "ボリビアは、病院での大胆な銃撃戦が発生した翌日、ブラジルの犯罪組織のボスとされるエンギル・ジュニア・デ・アルメイダ・マイアを国外追放したと報じられている。この事件は、病院での銃撃戦をきっかけに展開された。報道によれば、同人物は銃撃戦の1日後にボリビアから追放処分を受けたという。",
+      "check": {
+        "agreed": [
+          "ボリビアがブラジルの犯罪組織のボスとされる人物を追放したこと",
+          "病院で銃撃戦が発生したこと",
+          "銃撃戦の翌日に追放が行われたこと"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "銃撃戦の詳細な経緯や負傷者の有無",
+          "追放された人物のその後の行方"
+        ]
+      },
+      "title": "Brazilian crime boss expelled by Bolivia after hospital shootout",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Bolivia"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-09T01:55:43+00:00",
+      "updated_at": "2026-12-09T04:09:43.458291+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Brazilian crime boss expelled by Bolivia after hospital shootout",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/brazilian-crime-boss-expelled-by-bolivia-after-hospital-shootout?traffic_source=rss",
+          "published_at": "2026-12-09T01:55:43+00:00"
+        }
+      ]
+    },
+    {
+      "id": "042a076b34344c34",
+      "signature": "042a076b34344c34",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "サウジアラビアがフーシ派のミサイルを迎撃、リヤドで爆発音",
+      "summary_ja": "サウジアラビア率いる連合軍が、イエメンから発射された2発のミサイルを迎撃したと発表した。これに伴い、リヤドの上空には煙が立ち上るなど爆発音が響いた。報道によると、今回の事象はフーシ派によるミサイル発射に関連している。",
+      "check": {
+        "agreed": [
+          "サウジアラビアのリヤドで爆発が発生したこと",
+          "サウジアラビア主導の連合軍がイエメンから発射されたフーシ派のミサイルを迎撃したこと",
+          "リヤドの上空に煙が立ち上ったこと"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "ミサイルの正確な着弾点や被害の全容",
+          "迎撃されたミサイルの残骸による具体的な人的・物的被害の有無"
+        ]
+      },
+      "title": "Blast rocks Riyadh as Saudi Arabia intercepts Houthi missiles",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Yemen"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-09T01:16:30+00:00",
+      "updated_at": "2026-12-09T04:09:44.773473+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Blast rocks Riyadh as Saudi Arabia intercepts Houthi missiles",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/blast-rocks-riyadh-as-saudi-arabia-intercepts-houthi-missiles?traffic_source=rss",
+          "published_at": "2026-12-09T01:16:30+00:00"
+        }
+      ]
+    },
     {
       "id": "73da31de7e00ee44",
       "signature": "73da31de7e00ee44",
@@ -39,7 +121,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T20:29:18+00:00",
-      "updated_at": "2026-12-09T00:50:46.662464+00:00",
+      "updated_at": "2026-12-09T04:09:45.961391+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -80,7 +162,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T16:31:53+00:00",
-      "updated_at": "2026-12-09T00:50:48.011262+00:00",
+      "updated_at": "2026-12-09T04:09:45.961408+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -120,7 +202,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T08:09:19+00:00",
-      "updated_at": "2026-12-09T00:50:49.200088+00:00",
+      "updated_at": "2026-12-09T04:09:45.961418+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -162,7 +244,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T05:00:51+00:00",
-      "updated_at": "2026-12-09T00:50:50.224234+00:00",
+      "updated_at": "2026-12-09T04:09:45.961427+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -203,7 +285,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T23:28:56+00:00",
-      "updated_at": "2026-12-09T00:50:50.224272+00:00",
+      "updated_at": "2026-12-09T04:09:45.961434+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -245,7 +327,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T21:11:38+00:00",
-      "updated_at": "2026-12-09T00:50:50.224297+00:00",
+      "updated_at": "2026-12-09T04:09:45.961446+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -284,7 +366,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T17:50:13+00:00",
-      "updated_at": "2026-12-09T00:50:51.616928+00:00",
+      "updated_at": "2026-12-09T04:09:45.961453+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -325,7 +407,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T11:16:18+00:00",
-      "updated_at": "2026-12-09T00:50:51.616971+00:00",
+      "updated_at": "2026-12-09T04:09:45.961460+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -367,7 +449,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T09:12:26+00:00",
-      "updated_at": "2026-12-09T00:50:51.616992+00:00",
+      "updated_at": "2026-12-09T04:09:45.961467+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -408,7 +490,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T08:07:35+00:00",
-      "updated_at": "2026-12-09T00:50:51.617012+00:00",
+      "updated_at": "2026-12-09T04:09:45.961474+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -450,7 +532,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T07:11:13+00:00",
-      "updated_at": "2026-12-09T00:50:51.617031+00:00",
+      "updated_at": "2026-12-09T04:09:45.961481+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -492,7 +574,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T04:02:28+00:00",
-      "updated_at": "2026-12-09T00:50:53.142650+00:00",
+      "updated_at": "2026-12-09T04:09:45.961488+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -532,7 +614,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T00:04:59+00:00",
-      "updated_at": "2026-12-09T00:50:53.142686+00:00",
+      "updated_at": "2026-12-09T04:09:45.961494+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -575,7 +657,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T21:17:08+00:00",
-      "updated_at": "2026-12-09T00:50:53.142703+00:00",
+      "updated_at": "2026-12-09T04:09:45.961501+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -613,7 +695,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T14:03:59+00:00",
-      "updated_at": "2026-12-09T00:50:53.142719+00:00",
+      "updated_at": "2026-12-09T04:09:45.961507+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -654,7 +736,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T13:08:52+00:00",
-      "updated_at": "2026-12-09T00:50:53.142735+00:00",
+      "updated_at": "2026-12-09T04:09:45.961514+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -695,7 +777,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T12:19:57+00:00",
-      "updated_at": "2026-12-09T00:50:53.142750+00:00",
+      "updated_at": "2026-12-09T04:09:45.961520+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -736,7 +818,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T10:25:33+00:00",
-      "updated_at": "2026-12-09T00:50:53.142765+00:00",
+      "updated_at": "2026-12-09T04:09:45.961526+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -752,13 +834,19 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "女子ワールドカップ：欧州予選でイングランドが首位、アイスランドが初出場を決める",
+      "summary_ja": "欧州王者のイングランドがウクライナを3-0で破った。アイルランドもポーランドを破り、大勢のホームファンの前で出場権を獲得した。アイスランドも本大会への初出場を決めた。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "イングランドがウクライナに勝利したこと",
+          "アイルランドがポーランドに勝利したこと",
+          "アイスランドが初出場を決めたこと"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "アイルランド対ポーランド戦の正確なスコア"
+        ]
       },
       "title": "Women’s World Cup: England lead European qualifiers as Iceland seal debut",
       "source_count": 1,
@@ -770,7 +858,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T07:15:07+00:00",
-      "updated_at": "2026-12-09T00:50:54.193816+00:00",
+      "updated_at": "2026-12-09T04:09:45.961532+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -810,7 +898,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T05:45:29+00:00",
-      "updated_at": "2026-12-09T00:50:54.193850+00:00",
+      "updated_at": "2026-12-09T04:09:47.003368+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -826,13 +914,20 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "ヒズボラ、存続を賭けた政治キャンペーンの開始を表明",
+      "summary_ja": "ヒズボラは、自らの存続を守るための政治キャンペーンを立ち上げると発表した。この動きは、ヒズボラ支持者による数日間の抗議活動の後に起きたものである。今回の展開は、レバノン国内における政治的緊張の著しい激化を示している。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "ヒズボラが存続を守るための政治キャンペーンを立ち上げると述べている点",
+          "ヒズボラ支持者による数日間の抗議活動があった点",
+          "レバノン国内での政治的緊張が著しく激化している点"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "政治キャンペーンの具体的な活動内容や手法",
+          "抗議活動の正確な規模や期間"
+        ]
       },
       "title": "Hezbollah says it is launching political campaign to defend its existence",
       "source_count": 1,
@@ -844,7 +939,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T18:55:01+00:00",
-      "updated_at": "2026-12-09T00:50:54.193869+00:00",
+      "updated_at": "2026-12-09T04:09:47.003383+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -886,7 +981,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T14:55:25+00:00",
-      "updated_at": "2026-12-09T00:50:54.193885+00:00",
+      "updated_at": "2026-12-09T04:09:48.165061+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -927,7 +1022,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T19:10:57+00:00",
-      "updated_at": "2026-12-09T00:50:54.193901+00:00",
+      "updated_at": "2026-12-09T04:09:48.165077+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -967,7 +1062,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:46:35+00:00",
-      "updated_at": "2026-12-09T00:50:54.193916+00:00",
+      "updated_at": "2026-12-09T04:09:48.165086+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -983,13 +1078,20 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "ネパール、8月の洪水による死者数が数千人増加したことを確認",
+      "summary_ja": "ネパールにおいて、8月の洪水により行方不明としてリストアップされていた約4,000人の犠牲者の遺族らが、法的な不安定な状態から解放されることになった。BBC Asiaの報道によると、政府側が死者の増加を確認したとされている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "ネパールで発生した8月の洪水に関連する話題である点",
+          "約4,000人の犠牲者や行方不明者に関する法的な状態について報じている点",
+          "死者数の増加が確認されたとしている点"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "他メディアとの比較データがないため、他の情報源における数値や状況の確認",
+          "法律上の「法的な不安定な状態」が具体的にどのような手続きや影響を指すのかの詳細"
+        ]
       },
       "title": "Nepal confirms thousands more deaths from August floods",
       "source_count": 1,
@@ -1001,7 +1103,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T09:28:18+00:00",
-      "updated_at": "2026-12-09T00:50:54.193931+00:00",
+      "updated_at": "2026-12-09T04:09:48.165093+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1043,7 +1145,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:31:39+00:00",
-      "updated_at": "2026-12-09T00:50:54.193945+00:00",
+      "updated_at": "2026-12-09T04:09:49.401240+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1059,13 +1161,20 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "パラグアイのウエノ銀行破綻を受け、元大統領夫人が資金洗浄の罪で起訴",
+      "summary_ja": "パラグアイの金融危機を引き起こしたウエノ銀行の破綻に関連し、収監中のサンティアゴ・ペニャ前大統領の妻であるレティシア・オカンポスが資金洗浄の共犯として起訴された。彼女は共同正犯であるとの容疑を否認している。この破綻により同国では金融危機が発生していた。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "ウエノ銀行が破綻し金融危機を引き起こしたこと",
+          "サンティアゴ・ペニャ前大統領の妻であるレティシア・オカンポスが資金洗浄の罪で起訴されたこと",
+          "オカンポス氏が容疑を否認していること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "起訴の具体的な法的根拠や証拠の詳細",
+          "今後の裁判のスケジュールや司法手続きの行方"
+        ]
       },
       "title": "Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
       "source_count": 1,
@@ -1077,7 +1186,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T17:17:36+00:00",
-      "updated_at": "2026-12-09T00:50:54.193960+00:00",
+      "updated_at": "2026-12-09T04:09:49.401256+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1117,7 +1226,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:47:29+00:00",
-      "updated_at": "2026-12-09T00:50:54.193973+00:00",
+      "updated_at": "2026-12-09T04:09:50.518625+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1158,7 +1267,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T19:37:09+00:00",
-      "updated_at": "2026-12-09T00:50:54.193987+00:00",
+      "updated_at": "2026-12-09T04:09:50.518640+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1169,8 +1278,8 @@
       ]
     },
     {
-      "id": "6155571454bfadbd",
-      "signature": "6155571454bfadbd",
+      "id": "aa5fda96055a6f33",
+      "signature": "aa5fda96055a6f33",
       "labels": [
         "複数社一致"
       ],
@@ -1182,46 +1291,34 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Who’s the CEO allegedly working to divert Nvidia AI chips to China?",
-      "source_count": 5,
+      "title": "Batman and Sin City comic book writer Frank Miller dies at 69",
+      "source_count": 3,
       "regions": [
         "アメリカ",
         "世界"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-08T22:18:21+00:00",
-      "updated_at": "2026-12-09T00:50:54.194027+00:00",
+      "latest_at": "2026-12-09T00:54:28+00:00",
+      "updated_at": "2026-12-09T04:09:50.518659+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
-          "title": "Who’s the CEO allegedly working to divert Nvidia AI chips to China?",
-          "url": "https://www.aljazeera.com/news/2026/12/8/whos-the-ceo-allegedly-working-to-divert-nvidia-ai-chips-to-china?traffic_source=rss",
-          "published_at": "2026-12-08T22:18:21+00:00"
+          "title": "Batman and Sin City comic book writer Frank Miller dies at 69",
+          "url": "https://www.aljazeera.com/news/2026/12/9/batman-and-sin-city-comic-book-writer-frank-miller-dies-at-69?traffic_source=rss",
+          "published_at": "2026-12-09T00:54:28+00:00"
         },
         {
-          "source": "Anchorage Daily News",
-          "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges",
-          "url": "https://www.adn.com/business-economy/2026/12/08/chinese-ceo-working-on-behalf-of-megaspeed-diverted-nvidia-ai-chips-to-china-us-indictment-alleges/",
-          "published_at": "2026-12-08T20:36:27+00:00"
+          "source": "The Post and Courier",
+          "title": "'Batman' and 'Sin City' comic book writer Frank Miller dies at 69",
+          "url": "https://www.postandcourier.com/nation-world/batman-and-sin-city-comic-book-writer-frank-miller-dies-at-69/article_fe5c6f52-61bd-4564-90c4-8c89548e7153.html",
+          "published_at": "2026-12-08T23:00:00+00:00"
         },
         {
-          "source": "The Guardian World",
-          "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
-          "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
-          "published_at": "2026-12-08T20:05:39+00:00"
-        },
-        {
-          "source": "Las Vegas Review-Journal",
-          "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges",
-          "url": "https://www.reviewjournal.com/news/politics-and-government/chinese-ceo-working-on-behalf-of-megaspeed-diverted-nvidia-ai-chips-to-china-us-indictment-alleges-3924215/",
-          "published_at": "2026-12-08T19:40:05+00:00"
-        },
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "U.S. charges executive in scheme to divert Nvidia chips to China",
-          "url": "https://www.staradvertiser.com/2026/12/08/breaking-news/u-s-charges-executive-in-scheme-to-divert-nvidia-chips-to-china/",
-          "published_at": "2026-12-08T19:00:00+00:00"
+          "source": "The Philadelphia Inquirer",
+          "title": "Frank Miller, comic book icon and creator of ‘Sin City’ and ’300,′ dies at 69",
+          "url": "https://www.inquirer.com/obituaries/obit-frank-miller-20261208.html",
+          "published_at": "2026-12-08T21:13:18+00:00"
         }
       ]
     },
@@ -1247,7 +1344,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-08T23:30:00+00:00",
-      "updated_at": "2026-12-09T00:50:54.194053+00:00",
+      "updated_at": "2026-12-09T04:09:50.518674+00:00",
       "sources": [
         {
           "source": "Honolulu Star-Advertiser",
@@ -1266,6 +1363,51 @@
           "title": "Steven Cheung to exit as White House communications director",
           "url": "https://www.latimes.com/politics/story/2026-12-08/steven-cheung-to-exit-as-white-house-communications-director",
           "published_at": "2026-12-08T22:00:31+00:00"
+        }
+      ]
+    },
+    {
+      "id": "791d3e7d3d429e12",
+      "signature": "791d3e7d3d429e12",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Who’s the CEO allegedly working to divert Nvidia AI chips to China?",
+      "source_count": 3,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-08T22:18:21+00:00",
+      "updated_at": "2026-12-09T04:09:50.518688+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Who’s the CEO allegedly working to divert Nvidia AI chips to China?",
+          "url": "https://www.aljazeera.com/news/2026/12/8/whos-the-ceo-allegedly-working-to-divert-nvidia-ai-chips-to-china?traffic_source=rss",
+          "published_at": "2026-12-08T22:18:21+00:00"
+        },
+        {
+          "source": "Anchorage Daily News",
+          "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges",
+          "url": "https://www.adn.com/business-economy/2026/12/08/chinese-ceo-working-on-behalf-of-megaspeed-diverted-nvidia-ai-chips-to-china-us-indictment-alleges/",
+          "published_at": "2026-12-08T20:36:27+00:00"
+        },
+        {
+          "source": "The Guardian World",
+          "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
+          "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
+          "published_at": "2026-12-08T20:05:39+00:00"
         }
       ]
     },
@@ -1292,7 +1434,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-08T23:37:32+00:00",
-      "updated_at": "2026-12-09T00:50:54.194074+00:00",
+      "updated_at": "2026-12-09T04:09:50.518699+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1305,159 +1447,6 @@
           "title": "Far right takes power in German state for first time since World War Two",
           "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-08T16:56:50+00:00"
-        }
-      ]
-    },
-    {
-      "id": "9b336bfb14d6b64f",
-      "signature": "9b336bfb14d6b64f",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "'Batman' and 'Sin City' comic book writer Frank Miller dies at 69",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-08T23:00:00+00:00",
-      "updated_at": "2026-12-09T00:50:54.194093+00:00",
-      "sources": [
-        {
-          "source": "The Post and Courier",
-          "title": "'Batman' and 'Sin City' comic book writer Frank Miller dies at 69",
-          "url": "https://www.postandcourier.com/nation-world/batman-and-sin-city-comic-book-writer-frank-miller-dies-at-69/article_fe5c6f52-61bd-4564-90c4-8c89548e7153.html",
-          "published_at": "2026-12-08T23:00:00+00:00"
-        },
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Frank Miller, comic book icon and creator of ‘Sin City’ and ’300,′ dies at 69",
-          "url": "https://www.inquirer.com/obituaries/obit-frank-miller-20261208.html",
-          "published_at": "2026-12-08T21:13:18+00:00"
-        }
-      ]
-    },
-    {
-      "id": "842de8d70202da8e",
-      "signature": "842de8d70202da8e",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "ChatGPT helped Canada school shooter avoid detection as she plotted mass killing, lawsuit says",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-08T20:17:57+00:00",
-      "updated_at": "2026-12-09T00:50:54.194113+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "ChatGPT helped Canada school shooter avoid detection as she plotted mass killing, lawsuit says",
-          "url": "https://www.adn.com/nation-world/2026/12/08/chatgpt-helped-canada-school-shooter-avoid-detection-as-she-plotted-mass-killing-lawsuit-says/",
-          "published_at": "2026-12-08T20:17:57+00:00"
-        },
-        {
-          "source": "Bangor Daily News",
-          "title": "ChatGPT helped Canada school shooter avoid detection as she plotted mass killing, lawsuit says",
-          "url": "https://www.bangordailynews.com/2026/12/08/nation/chatgpt-helped-canada-school-shooter-avoid-detection-as-she-plotted-mass-killing-lawsuit-says/",
-          "published_at": "2026-12-08T18:56:04+00:00"
-        }
-      ]
-    },
-    {
-      "id": "0677880a2edd50c0",
-      "signature": "0677880a2edd50c0",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Man who set massive fire in Northern California sentenced to 34 years to life in prison",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-08T19:49:19+00:00",
-      "updated_at": "2026-12-09T00:50:54.194132+00:00",
-      "sources": [
-        {
-          "source": "Bangor Daily News",
-          "title": "Man who set massive fire in Northern California sentenced to 34 years to life in prison",
-          "url": "https://www.bangordailynews.com/2026/12/08/nation/man-who-set-massive-fire-in-northern-california-sentenced-to-34-years-to-life-in-prison/",
-          "published_at": "2026-12-08T19:49:19+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "California sentences Park Fire arsonist to 34 years to life in prison",
-          "url": "https://www.aljazeera.com/news/2026/12/8/california-sentences-park-fire-arsonist-to-34-years-to-life-in-prison?traffic_source=rss",
-          "published_at": "2026-12-08T06:38:08+00:00"
-        }
-      ]
-    },
-    {
-      "id": "8742383ba04c1558",
-      "signature": "8742383ba04c1558",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Aaron Rodgers got crushed. Mike McCarthy is getting a free pass",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-08T18:30:00+00:00",
-      "updated_at": "2026-12-09T00:50:54.194151+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Aaron Rodgers got crushed. Mike McCarthy is getting a free pass",
-          "url": "https://www.stltoday.com/sports/professional/nfl/article_16b68ebf-065f-5a36-aa43-30e4d0b111de.html",
-          "published_at": "2026-12-08T18:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Aaron Rodgers got crushed. Mike McCarthy is getting a free pass",
-          "url": "https://buffalonews.com/sports/professional/nfl/article_216296ab-84b3-56f1-ab0d-967fe6fe61cb.html",
-          "published_at": "2026-12-08T18:30:00+00:00"
         }
       ]
     },
@@ -1484,7 +1473,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-08T17:41:26+00:00",
-      "updated_at": "2026-12-09T00:50:54.194192+00:00",
+      "updated_at": "2026-12-09T04:09:50.518713+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1529,7 +1518,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-08T05:53:01+00:00",
-      "updated_at": "2026-12-09T00:50:54.194213+00:00",
+      "updated_at": "2026-12-09T04:09:50.518723+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1568,7 +1557,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-08T05:13:16+00:00",
-      "updated_at": "2026-12-09T00:50:54.194233+00:00",
+      "updated_at": "2026-12-09T04:09:50.518733+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1606,7 +1595,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T20:47:43+00:00",
-      "updated_at": "2026-12-09T00:50:54.194251+00:00",
+      "updated_at": "2026-12-09T04:09:50.518742+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1645,7 +1634,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T16:22:49+00:00",
-      "updated_at": "2026-12-09T00:50:54.194274+00:00",
+      "updated_at": "2026-12-09T04:09:50.518752+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1683,7 +1672,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T11:53:24+00:00",
-      "updated_at": "2026-12-09T00:50:54.194292+00:00",
+      "updated_at": "2026-12-09T04:09:50.518761+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1700,8 +1689,8 @@
       ]
     },
     {
-      "id": "562d2579db4ad8c5",
-      "signature": "562d2579db4ad8c5",
+      "id": "ef63d1f4f7b0e68c",
+      "signature": "ef63d1f4f7b0e68c",
       "labels": [
         "複数社一致"
       ],
@@ -1722,7 +1711,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T09:34:52+00:00",
-      "updated_at": "2026-12-09T00:50:54.194325+00:00",
+      "updated_at": "2026-12-09T04:09:50.518771+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1735,24 +1724,6 @@
           "title": "Context as Eisenkot says he has formed a new government in Israel",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/context-as-eisenkot-says-he-has-formed-a-new-government-in-israel?traffic_source=rss",
           "published_at": "2026-12-07T01:22:26+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Eisenkot announces new government in Israel",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/eisenkot-announces-new-government-in-israel?traffic_source=rss",
-          "published_at": "2026-12-06T21:05:56+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Israel coalition live: Eisenkot reaches agreement to form new government",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/israel-coalition-live-eisenkot-reaches-agreement-to-form-new-government?traffic_source=rss",
-          "published_at": "2026-12-06T19:37:35+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Eisenkot says Israel emergency government clinched, ousting Netanyahu",
-          "url": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel?traffic_source=rss",
-          "published_at": "2026-12-06T19:28:45+00:00"
         }
       ]
     },
@@ -1779,7 +1750,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T01:14:39+00:00",
-      "updated_at": "2026-12-09T00:50:54.194345+00:00",
+      "updated_at": "2026-12-09T04:09:50.518782+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
