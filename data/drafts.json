@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-09T16:29:10.827606+00:00",
+  "generated_at": "2026-12-09T18:48:22.896366+00:00",
   "api_usage": {
     "date": "2026-12-09",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 42,
+  "count": 45,
   "drafts": [
     {
       "id": "11ad9b15afc29d3e",
@@ -33,7 +33,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T10:33:42+00:00",
-      "updated_at": "2026-12-09T16:29:10.827032+00:00",
+      "updated_at": "2026-12-09T18:48:22.895968+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -46,6 +46,82 @@
           "title": "Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13",
           "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
           "published_at": "2026-12-09T02:02:32+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b6bbbcbca23b5783",
+      "signature": "b6bbbcbca23b5783",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Thunderstorm leaves 11 dead and 800,000 without drinking water in Paraguay",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Paraguay"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-09T17:57:24+00:00",
+      "updated_at": "2026-12-09T18:48:22.895999+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Thunderstorm leaves 11 dead and 800,000 without drinking water in Paraguay",
+          "url": "https://www.aljazeera.com/news/2026/12/9/thunderstorm-leaves-11-dead-and-800000-without-drinking-water-in-paraguay?traffic_source=rss",
+          "published_at": "2026-12-09T17:57:24+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1dd7ac5f4db0894a",
+      "signature": "1dd7ac5f4db0894a",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "セネガルのデモ隊、移民船の悲劇を受けEUビザの取得手続き緩和を要求",
+      "summary_ja": "セネガルで移民船に関する悲劇が発生した後、抗議デモが起きた。デモ参加者らはセネガル政府に対し、欧州連合（EU）に対して圧力をかけるよう求めた。その目的は、EUのビザ取得手続きを透明かつアクセスしやすいものにさせることである。",
+      "check": {
+        "agreed": [
+          "セネガルで移民船に関連する悲劇が起きたこと",
+          "抗議デモが発生したこと",
+          "デモ参加者がセネガル政府に対しEUのビザ手続きの透明化やアクセス改善を求めるよう要求したこと"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "移民船の悲劇の具体的な日時や被害者数",
+          "デモの規模や参加者数",
+          "セネガル政府の具体的な対応"
+        ]
+      },
+      "title": "Senegal protesters demand easier access to EU visas after migrant boat tragedy",
+      "source_count": 1,
+      "regions": [
+        "アフリカ"
+      ],
+      "countries": [
+        "Senegal"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-09T16:47:57+00:00",
+      "updated_at": "2026-12-09T18:48:22.896009+00:00",
+      "sources": [
+        {
+          "source": "BBC Africa",
+          "title": "Senegal protesters demand easier access to EU visas after migrant boat tragedy",
+          "url": "https://www.bbc.co.uk/news/articles/crly59jz31y0o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-09T16:47:57+00:00"
         }
       ]
     },
@@ -73,7 +149,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T12:29:22+00:00",
-      "updated_at": "2026-12-09T16:29:10.827065+00:00",
+      "updated_at": "2026-12-09T18:48:22.896021+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -107,7 +183,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T11:36:42+00:00",
-      "updated_at": "2026-12-09T16:29:10.827082+00:00",
+      "updated_at": "2026-12-09T18:48:22.896029+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -141,7 +217,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T11:00:38+00:00",
-      "updated_at": "2026-12-09T16:29:10.827096+00:00",
+      "updated_at": "2026-12-09T18:48:22.896038+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -175,7 +251,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T09:23:10+00:00",
-      "updated_at": "2026-12-09T16:29:10.827109+00:00",
+      "updated_at": "2026-12-09T18:48:22.896048+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -215,7 +291,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T06:20:25+00:00",
-      "updated_at": "2026-12-09T16:29:10.827129+00:00",
+      "updated_at": "2026-12-09T18:48:22.896061+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -262,7 +338,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T01:55:43+00:00",
-      "updated_at": "2026-12-09T16:29:10.827162+00:00",
+      "updated_at": "2026-12-09T18:48:22.896070+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -303,7 +379,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T01:16:30+00:00",
-      "updated_at": "2026-12-09T16:29:10.827179+00:00",
+      "updated_at": "2026-12-09T18:48:22.896078+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -344,7 +420,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T20:29:18+00:00",
-      "updated_at": "2026-12-09T16:29:10.827191+00:00",
+      "updated_at": "2026-12-09T18:48:22.896085+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -378,7 +454,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T17:18:43+00:00",
-      "updated_at": "2026-12-09T16:29:10.827204+00:00",
+      "updated_at": "2026-12-09T18:48:22.896092+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -419,7 +495,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T16:31:53+00:00",
-      "updated_at": "2026-12-09T16:29:10.827215+00:00",
+      "updated_at": "2026-12-09T18:48:22.896099+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -459,7 +535,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T08:09:19+00:00",
-      "updated_at": "2026-12-09T16:29:10.827227+00:00",
+      "updated_at": "2026-12-09T18:48:22.896106+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -501,7 +577,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T05:00:51+00:00",
-      "updated_at": "2026-12-09T16:29:10.827239+00:00",
+      "updated_at": "2026-12-09T18:48:22.896113+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -542,7 +618,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T23:28:56+00:00",
-      "updated_at": "2026-12-09T16:29:10.827251+00:00",
+      "updated_at": "2026-12-09T18:48:22.896120+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -581,7 +657,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T17:50:13+00:00",
-      "updated_at": "2026-12-09T16:29:10.827262+00:00",
+      "updated_at": "2026-12-09T18:48:22.896127+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -622,7 +698,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T11:16:18+00:00",
-      "updated_at": "2026-12-09T16:29:10.827273+00:00",
+      "updated_at": "2026-12-09T18:48:22.896135+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -664,7 +740,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T09:12:26+00:00",
-      "updated_at": "2026-12-09T16:29:10.827284+00:00",
+      "updated_at": "2026-12-09T18:48:22.896142+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -705,55 +781,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T08:07:35+00:00",
-      "updated_at": "2026-12-09T16:29:10.827296+00:00",
+      "updated_at": "2026-12-09T18:48:22.896149+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "US military attacks LPG tanker in Gulf of Oman",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-military-attacks-lpg-tanker-in-gulf-of-oman?traffic_source=rss",
           "published_at": "2026-12-07T08:07:35+00:00"
-        }
-      ]
-    },
-    {
-      "id": "1dd7ac5f4db0894a",
-      "signature": "1dd7ac5f4db0894a",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "セネガルのデモ隊、移民船の悲劇を受けEUビザの取得手続き緩和を要求",
-      "summary_ja": "セネガルで移民船に関する悲劇が発生した後、抗議デモが起きた。デモ参加者らはセネガル政府に対し、欧州連合（EU）に対して圧力をかけるよう求めた。その目的は、EUのビザ取得手続きを透明かつアクセスしやすいものにさせることである。",
-      "check": {
-        "agreed": [
-          "セネガルで移民船に関連する悲劇が起きたこと",
-          "抗議デモが発生したこと",
-          "デモ参加者がセネガル政府に対しEUのビザ手続きの透明化やアクセス改善を求めるよう要求したこと"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "移民船の悲劇の具体的な日時や被害者数",
-          "デモの規模や参加者数",
-          "セネガル政府の具体的な対応"
-        ]
-      },
-      "title": "Senegal protesters demand easier access to EU visas after migrant boat tragedy",
-      "source_count": 1,
-      "regions": [
-        "アフリカ"
-      ],
-      "countries": [
-        "Senegal"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-07T07:11:13+00:00",
-      "updated_at": "2026-12-09T16:29:10.827306+00:00",
-      "sources": [
-        {
-          "source": "BBC Africa",
-          "title": "Senegal protesters demand easier access to EU visas after migrant boat tragedy",
-          "url": "https://www.bbc.co.uk/news/articles/crly59jz31y0o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-07T07:11:13+00:00"
         }
       ]
     },
@@ -789,7 +823,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T04:02:28+00:00",
-      "updated_at": "2026-12-09T16:29:10.827317+00:00",
+      "updated_at": "2026-12-09T18:48:22.896156+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -829,7 +863,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T00:04:59+00:00",
-      "updated_at": "2026-12-09T16:29:10.827327+00:00",
+      "updated_at": "2026-12-09T18:48:22.896163+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -872,7 +906,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T21:17:08+00:00",
-      "updated_at": "2026-12-09T16:29:10.827338+00:00",
+      "updated_at": "2026-12-09T18:48:22.896170+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -913,7 +947,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T18:55:01+00:00",
-      "updated_at": "2026-12-09T16:29:10.827348+00:00",
+      "updated_at": "2026-12-09T18:48:22.896177+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -955,7 +989,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T14:55:25+00:00",
-      "updated_at": "2026-12-09T16:29:10.827359+00:00",
+      "updated_at": "2026-12-09T18:48:22.896183+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -996,7 +1030,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T19:10:57+00:00",
-      "updated_at": "2026-12-09T16:29:10.827370+00:00",
+      "updated_at": "2026-12-09T18:48:22.896190+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1036,7 +1070,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:46:35+00:00",
-      "updated_at": "2026-12-09T16:29:10.827381+00:00",
+      "updated_at": "2026-12-09T18:48:22.896197+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1077,7 +1111,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T09:28:18+00:00",
-      "updated_at": "2026-12-09T16:29:10.827391+00:00",
+      "updated_at": "2026-12-09T18:48:22.896204+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1119,7 +1153,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:31:39+00:00",
-      "updated_at": "2026-12-09T16:29:10.827402+00:00",
+      "updated_at": "2026-12-09T18:48:22.896211+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1160,7 +1194,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T17:17:36+00:00",
-      "updated_at": "2026-12-09T16:29:10.827412+00:00",
+      "updated_at": "2026-12-09T18:48:22.896218+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1200,7 +1234,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:47:29+00:00",
-      "updated_at": "2026-12-09T16:29:10.827423+00:00",
+      "updated_at": "2026-12-09T18:48:22.896224+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1241,13 +1275,134 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T19:37:09+00:00",
-      "updated_at": "2026-12-09T16:29:10.827433+00:00",
+      "updated_at": "2026-12-09T18:48:22.896230+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
           "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
           "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-11-30T19:37:09+00:00"
+        }
+      ]
+    },
+    {
+      "id": "48ea95be6c1451d1",
+      "signature": "48ea95be6c1451d1",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "U.S. existing home sales tumble to nearly 16-1/2-year low in November",
+      "source_count": 3,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-09T17:52:00+00:00",
+      "updated_at": "2026-12-09T18:48:22.896245+00:00",
+      "sources": [
+        {
+          "source": "The Post and Courier",
+          "title": "U.S. existing home sales tumble to nearly 16-1/2-year low in November",
+          "url": "https://www.postandcourier.com/u-s-existing-home-sales-tumble-to-nearly-16-1-2-year-low-in-november/article_47841638-af6d-45f0-8e64-c1f5e0c5e550.html",
+          "published_at": "2026-12-09T17:52:00+00:00"
+        },
+        {
+          "source": "Anchorage Daily News",
+          "title": "US home sales plunge to slowest pace in more than 16 years",
+          "url": "https://www.adn.com/business-economy/2026/12/09/us-home-sales-plunge-to-slowest-pace-in-more-than-16-years/",
+          "published_at": "2026-12-09T17:04:35+00:00"
+        },
+        {
+          "source": "Bangor Daily News",
+          "title": "US home sales slumped to slowest pace in more than 16 years in November",
+          "url": "https://www.bangordailynews.com/2026/12/09/business/business-housing/us-november-2026-home-sales-report/",
+          "published_at": "2026-12-09T16:11:42+00:00"
+        }
+      ]
+    },
+    {
+      "id": "e77d8831e1bab36e",
+      "signature": "e77d8831e1bab36e",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Colorado State releases documents supporting decision to fire football coach Jim Mora",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-09T18:30:00+00:00",
+      "updated_at": "2026-12-09T18:48:22.896255+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Colorado State releases documents supporting decision to fire football coach Jim Mora",
+          "url": "https://www.stltoday.com/sports/college/football/article_9813a2d8-4178-5161-8708-0a2e63fbf712.html",
+          "published_at": "2026-12-09T18:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Colorado State releases documents supporting decision to fire football coach Jim Mora",
+          "url": "https://buffalonews.com/sports/college/football/article_81b352b3-0227-5bd3-93d0-321a535a3d2f.html",
+          "published_at": "2026-12-09T18:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ac34374705d59665",
+      "signature": "ac34374705d59665",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "House report says CIA belittled Havana syndrome victims",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-09T16:40:00+00:00",
+      "updated_at": "2026-12-09T18:48:22.896266+00:00",
+      "sources": [
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "House report says CIA belittled Havana syndrome victims",
+          "url": "https://www.staradvertiser.com/2026/12/09/breaking-news/house-report-says-cia-belittled-havana-syndrome-victims/",
+          "published_at": "2026-12-09T16:40:00+00:00"
+        },
+        {
+          "source": "The Guardian World",
+          "title": "CIA downplayed Havana syndrome medical findings, House committee report finds",
+          "url": "https://www.theguardian.com/world/2026/dec/09/havana-syndrome-house-committee-report-findings-cia",
+          "published_at": "2026-12-09T05:03:03+00:00"
         }
       ]
     },
@@ -1273,7 +1428,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-09T15:45:00+00:00",
-      "updated_at": "2026-12-09T16:29:10.827450+00:00",
+      "updated_at": "2026-12-09T18:48:22.896276+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1311,7 +1466,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-09T15:30:00+00:00",
-      "updated_at": "2026-12-09T16:29:10.827465+00:00",
+      "updated_at": "2026-12-09T18:48:22.896285+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1349,7 +1504,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-09T15:15:00+00:00",
-      "updated_at": "2026-12-09T16:29:10.827480+00:00",
+      "updated_at": "2026-12-09T18:48:22.896297+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1387,7 +1542,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-09T15:00:09+00:00",
-      "updated_at": "2026-12-09T16:29:10.827495+00:00",
+      "updated_at": "2026-12-09T18:48:22.896305+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1425,7 +1580,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-09T15:00:08+00:00",
-      "updated_at": "2026-12-09T16:29:10.827510+00:00",
+      "updated_at": "2026-12-09T18:48:22.896314+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1463,7 +1618,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-09T14:45:00+00:00",
-      "updated_at": "2026-12-09T16:29:10.827524+00:00",
+      "updated_at": "2026-12-09T18:48:22.896322+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1501,7 +1656,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-09T12:30:00+00:00",
-      "updated_at": "2026-12-09T16:29:10.827539+00:00",
+      "updated_at": "2026-12-09T18:48:22.896332+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1540,7 +1695,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-08T17:41:26+00:00",
-      "updated_at": "2026-12-09T16:29:10.827559+00:00",
+      "updated_at": "2026-12-09T18:48:22.896344+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1585,7 +1740,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-08T05:53:01+00:00",
-      "updated_at": "2026-12-09T16:29:10.827574+00:00",
+      "updated_at": "2026-12-09T18:48:22.896353+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1598,45 +1753,6 @@
           "title": "Australian police arrest citizen accused of spying for China",
           "url": "https://www.aljazeera.com/news/2026/12/8/australian-police-arrest-citizen-accused-of-spying-for-china?traffic_source=rss",
           "published_at": "2026-12-08T02:29:42+00:00"
-        }
-      ]
-    },
-    {
-      "id": "76f58e57c6b284a2",
-      "signature": "76f58e57c6b284a2",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "French billionaire slapped in the face as he arrives at court",
-      "source_count": 2,
-      "regions": [
-        "ヨーロッパ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-08T05:13:16+00:00",
-      "updated_at": "2026-12-09T16:29:10.827588+00:00",
-      "sources": [
-        {
-          "source": "BBC Europe",
-          "title": "French billionaire slapped in the face as he arrives at court",
-          "url": "https://www.bbc.co.uk/news/videos/cklyldl3vz6do?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-08T05:13:16+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "French billionaire Bollore slapped as he arrives at court for trial",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/french-billionaire-bollore-slapped-as-he-arrives-at-court-for-trial?traffic_source=rss",
-          "published_at": "2026-12-07T14:50:04+00:00"
         }
       ]
     },
@@ -1662,7 +1778,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T20:47:43+00:00",
-      "updated_at": "2026-12-09T16:29:10.827603+00:00",
+      "updated_at": "2026-12-09T18:48:22.896364+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
