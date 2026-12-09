@@ -1,13 +1,59 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-09T04:09:50.518785+00:00",
+  "generated_at": "2026-12-09T07:26:29.121911+00:00",
   "api_usage": {
     "date": "2026-12-09",
-    "calls": 21,
+    "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 43,
+  "count": 41,
   "drafts": [
+    {
+      "id": "ac2522aee0f56716",
+      "signature": "ac2522aee0f56716",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "レバノンでヒズボラ支持者が道路封鎖や抗議活動を継続",
+      "summary_ja": "レバノンのベイルートやベッカ地区などで、ヒズボラ支持者による道路封鎖などの抗議活動が報じられている。政府による爆発物事件への対応やヒズボラの影響力排除の動きをめぐり、治安部隊とデモ参加者が対立しているとされる。首都ベイルートの路上では政治的および法的な争いが展開されていると伝えられている。",
+      "check": {
+        "agreed": [
+          "レバノン（ベイルートなど）でヒズボラ支持者による道路封鎖などの抗議活動が発生していること",
+          "政府側の動きや事件をめぐり、政治的・法的な対立や治安部隊との緊張が生じていること"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "抗議活動の具体的な規模や詳細な被害状況",
+          "今後の政府および治安部隊による具体的な対応策"
+        ]
+      },
+      "title": "Lebanon protests live: Hezbollah supporters block roads in Beirut, Bekaa",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Lebanon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-09T06:20:25+00:00",
+      "updated_at": "2026-12-09T07:26:10.362338+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Lebanon protests live: Hezbollah supporters block roads in Beirut, Bekaa",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/9/lebanon-live-pro-hezbollah-protesters-block-roads-after-calls-for-shutdown?traffic_source=rss",
+          "published_at": "2026-12-09T06:20:25+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Hezbollah supporters block roads, burn tyres as protests in Lebanon persist",
+          "url": "https://www.aljazeera.com/news/2026/12/7/hezbollah-supporters-block-roads-burn-tyres-as-protests-in-lebanon-persist?traffic_source=rss",
+          "published_at": "2026-12-07T21:11:38+00:00"
+        }
+      ]
+    },
     {
       "id": "88916b4c63067ce3",
       "signature": "88916b4c63067ce3",
@@ -39,7 +85,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T01:55:43+00:00",
-      "updated_at": "2026-12-09T04:09:43.458291+00:00",
+      "updated_at": "2026-12-09T07:26:29.121479+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -80,7 +126,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T01:16:30+00:00",
-      "updated_at": "2026-12-09T04:09:44.773473+00:00",
+      "updated_at": "2026-12-09T07:26:29.121514+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -121,7 +167,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T20:29:18+00:00",
-      "updated_at": "2026-12-09T04:09:45.961391+00:00",
+      "updated_at": "2026-12-09T07:26:29.121528+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -162,7 +208,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T16:31:53+00:00",
-      "updated_at": "2026-12-09T04:09:45.961408+00:00",
+      "updated_at": "2026-12-09T07:26:29.121539+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -202,7 +248,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T08:09:19+00:00",
-      "updated_at": "2026-12-09T04:09:45.961418+00:00",
+      "updated_at": "2026-12-09T07:26:29.121550+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -244,7 +290,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T05:00:51+00:00",
-      "updated_at": "2026-12-09T04:09:45.961427+00:00",
+      "updated_at": "2026-12-09T07:26:29.121563+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -285,55 +331,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T23:28:56+00:00",
-      "updated_at": "2026-12-09T04:09:45.961434+00:00",
+      "updated_at": "2026-12-09T07:26:29.121576+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "More than 100 states pledge to uphold rules of war at Jordan conference",
           "url": "https://www.aljazeera.com/news/2026/12/7/more-than-100-states-pledge-to-uphold-rules-of-war-at-jordan-conference?traffic_source=rss",
           "published_at": "2026-12-07T23:28:56+00:00"
-        }
-      ]
-    },
-    {
-      "id": "fab89a14a023dc49",
-      "signature": "fab89a14a023dc49",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "レバノンで抗議活動が継続、ヒズボラ支持者が道路封鎖やタイヤ燃やす",
-      "summary_ja": "レバノンにおいてヒズボラの政治的影響力を終わらせようとする動きが続く中、ベイルートの路上で政治的および法的な争いが展開されている。これに伴い、ヒズボラ支持者らが道路を封鎖し、タイヤを燃やすなどの抗議活動が行われている。こうした混乱は、同国内での対立が激化している中で発生している。",
-      "check": {
-        "agreed": [
-          "レバノンで抗議活動が継続していること",
-          "ヒズボラ支持者が道路を封鎖しタイヤを燃やしていること",
-          "ベイルートの路上で政治的・法的な争いが起きていること",
-          "レバノンがヒズボラの影響力を終わらせようとしていること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "抗議活動の具体的な参加者数",
-          "治安当局の対応や負傷者の有無"
-        ]
-      },
-      "title": "Hezbollah supporters block roads, burn tyres as protests in Lebanon persist",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Lebanon"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-07T21:11:38+00:00",
-      "updated_at": "2026-12-09T04:09:45.961446+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Hezbollah supporters block roads, burn tyres as protests in Lebanon persist",
-          "url": "https://www.aljazeera.com/news/2026/12/7/hezbollah-supporters-block-roads-burn-tyres-as-protests-in-lebanon-persist?traffic_source=rss",
-          "published_at": "2026-12-07T21:11:38+00:00"
         }
       ]
     },
@@ -366,7 +370,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T17:50:13+00:00",
-      "updated_at": "2026-12-09T04:09:45.961453+00:00",
+      "updated_at": "2026-12-09T07:26:29.121586+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -407,7 +411,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T11:16:18+00:00",
-      "updated_at": "2026-12-09T04:09:45.961460+00:00",
+      "updated_at": "2026-12-09T07:26:29.121596+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -449,7 +453,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T09:12:26+00:00",
-      "updated_at": "2026-12-09T04:09:45.961467+00:00",
+      "updated_at": "2026-12-09T07:26:29.121605+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -490,7 +494,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T08:07:35+00:00",
-      "updated_at": "2026-12-09T04:09:45.961474+00:00",
+      "updated_at": "2026-12-09T07:26:29.121614+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -532,7 +536,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T07:11:13+00:00",
-      "updated_at": "2026-12-09T04:09:45.961481+00:00",
+      "updated_at": "2026-12-09T07:26:29.121623+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -574,7 +578,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T04:02:28+00:00",
-      "updated_at": "2026-12-09T04:09:45.961488+00:00",
+      "updated_at": "2026-12-09T07:26:29.121631+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -614,7 +618,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T00:04:59+00:00",
-      "updated_at": "2026-12-09T04:09:45.961494+00:00",
+      "updated_at": "2026-12-09T07:26:29.121638+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -657,7 +661,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T21:17:08+00:00",
-      "updated_at": "2026-12-09T04:09:45.961501+00:00",
+      "updated_at": "2026-12-09T07:26:29.121646+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -695,7 +699,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T14:03:59+00:00",
-      "updated_at": "2026-12-09T04:09:45.961507+00:00",
+      "updated_at": "2026-12-09T07:26:29.121656+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -736,7 +740,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T13:08:52+00:00",
-      "updated_at": "2026-12-09T04:09:45.961514+00:00",
+      "updated_at": "2026-12-09T07:26:29.121664+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -777,7 +781,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T12:19:57+00:00",
-      "updated_at": "2026-12-09T04:09:45.961520+00:00",
+      "updated_at": "2026-12-09T07:26:29.121672+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -818,7 +822,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T10:25:33+00:00",
-      "updated_at": "2026-12-09T04:09:45.961526+00:00",
+      "updated_at": "2026-12-09T07:26:29.121681+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -858,53 +862,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T07:15:07+00:00",
-      "updated_at": "2026-12-09T04:09:45.961532+00:00",
+      "updated_at": "2026-12-09T07:26:29.121690+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Women’s World Cup: England lead European qualifiers as Iceland seal debut",
           "url": "https://www.aljazeera.com/sports/2026/12/6/womens-world-cup-england-lead-european-qualifiers-as-iceland-seal-debut?traffic_source=rss",
           "published_at": "2026-12-06T07:15:07+00:00"
-        }
-      ]
-    },
-    {
-      "id": "5fbf7d5c1eb94f0c",
-      "signature": "5fbf7d5c1eb94f0c",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "エルニーニョ現象の激化に伴い、エクアドルで大雨が洪水と土石流を引き起こす",
-      "summary_ja": "エクアドルにおいて激しい雨が降り、洪水や土石流が発生したと報じられている。国家緊急事態サービスによると、少なくとも1人が死亡し、他の3人が行方不明になっているという。この事態はエルニーニョ現象の激化に関連して引き起こされたと伝えられている。",
-      "check": {
-        "agreed": [
-          "エクアドルで大雨により洪水と土石流が発生した点",
-          "国家緊急事態サービスの情報によると、少なくとも1人が死亡し、3人が行方不明である点",
-          "エルニーニョ現象の激化が背景にある点"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "被害の全容や今後の気象見通しの詳細"
-        ]
-      },
-      "title": "Heavy rains trigger floods and landslides in Ecuador as El Nino intensifies",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Ecuador"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-06T05:45:29+00:00",
-      "updated_at": "2026-12-09T04:09:47.003368+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Heavy rains trigger floods and landslides in Ecuador as El Nino intensifies",
-          "url": "https://www.aljazeera.com/news/2026/12/6/heavy-rains-trigger-floods-and-landslides-in-ecuador-as-el-nino-intensifies?traffic_source=rss",
-          "published_at": "2026-12-06T05:45:29+00:00"
         }
       ]
     },
@@ -939,7 +903,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T18:55:01+00:00",
-      "updated_at": "2026-12-09T04:09:47.003383+00:00",
+      "updated_at": "2026-12-09T07:26:29.121699+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -981,7 +945,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T14:55:25+00:00",
-      "updated_at": "2026-12-09T04:09:48.165061+00:00",
+      "updated_at": "2026-12-09T07:26:29.121707+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1022,7 +986,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T19:10:57+00:00",
-      "updated_at": "2026-12-09T04:09:48.165077+00:00",
+      "updated_at": "2026-12-09T07:26:29.121715+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1062,7 +1026,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:46:35+00:00",
-      "updated_at": "2026-12-09T04:09:48.165086+00:00",
+      "updated_at": "2026-12-09T07:26:29.121723+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1103,7 +1067,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T09:28:18+00:00",
-      "updated_at": "2026-12-09T04:09:48.165093+00:00",
+      "updated_at": "2026-12-09T07:26:29.121731+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1145,7 +1109,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:31:39+00:00",
-      "updated_at": "2026-12-09T04:09:49.401240+00:00",
+      "updated_at": "2026-12-09T07:26:29.121738+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1186,7 +1150,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T17:17:36+00:00",
-      "updated_at": "2026-12-09T04:09:49.401256+00:00",
+      "updated_at": "2026-12-09T07:26:29.121746+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1226,7 +1190,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:47:29+00:00",
-      "updated_at": "2026-12-09T04:09:50.518625+00:00",
+      "updated_at": "2026-12-09T07:26:29.121753+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1267,58 +1231,13 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T19:37:09+00:00",
-      "updated_at": "2026-12-09T04:09:50.518640+00:00",
+      "updated_at": "2026-12-09T07:26:29.121762+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
           "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
           "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-11-30T19:37:09+00:00"
-        }
-      ]
-    },
-    {
-      "id": "aa5fda96055a6f33",
-      "signature": "aa5fda96055a6f33",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Batman and Sin City comic book writer Frank Miller dies at 69",
-      "source_count": 3,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-09T00:54:28+00:00",
-      "updated_at": "2026-12-09T04:09:50.518659+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Batman and Sin City comic book writer Frank Miller dies at 69",
-          "url": "https://www.aljazeera.com/news/2026/12/9/batman-and-sin-city-comic-book-writer-frank-miller-dies-at-69?traffic_source=rss",
-          "published_at": "2026-12-09T00:54:28+00:00"
-        },
-        {
-          "source": "The Post and Courier",
-          "title": "'Batman' and 'Sin City' comic book writer Frank Miller dies at 69",
-          "url": "https://www.postandcourier.com/nation-world/batman-and-sin-city-comic-book-writer-frank-miller-dies-at-69/article_fe5c6f52-61bd-4564-90c4-8c89548e7153.html",
-          "published_at": "2026-12-08T23:00:00+00:00"
-        },
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Frank Miller, comic book icon and creator of ‘Sin City’ and ’300,′ dies at 69",
-          "url": "https://www.inquirer.com/obituaries/obit-frank-miller-20261208.html",
-          "published_at": "2026-12-08T21:13:18+00:00"
         }
       ]
     },
@@ -1344,7 +1263,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-08T23:30:00+00:00",
-      "updated_at": "2026-12-09T04:09:50.518674+00:00",
+      "updated_at": "2026-12-09T07:26:29.121780+00:00",
       "sources": [
         {
           "source": "Honolulu Star-Advertiser",
@@ -1367,8 +1286,8 @@
       ]
     },
     {
-      "id": "791d3e7d3d429e12",
-      "signature": "791d3e7d3d429e12",
+      "id": "9c55faade4e7679b",
+      "signature": "9c55faade4e7679b",
       "labels": [
         "複数社一致"
       ],
@@ -1380,34 +1299,106 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Who’s the CEO allegedly working to divert Nvidia AI chips to China?",
-      "source_count": 3,
+      "title": "Arsonist gets 34 years to life in prison",
+      "source_count": 2,
       "regions": [
         "アメリカ",
         "世界"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-08T22:18:21+00:00",
-      "updated_at": "2026-12-09T04:09:50.518688+00:00",
+      "latest_at": "2026-12-09T07:05:19+00:00",
+      "updated_at": "2026-12-09T07:26:29.121794+00:00",
       "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Arsonist gets 34 years to life in prison",
+          "url": "https://www.stltoday.com/article_2dbbf156-fdcb-5178-879b-73307917939a.html",
+          "published_at": "2026-12-09T07:05:19+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "California sentences Park Fire arsonist to 34 years to life in prison",
+          "url": "https://www.aljazeera.com/news/2026/12/8/california-sentences-park-fire-arsonist-to-34-years-to-life-in-prison?traffic_source=rss",
+          "published_at": "2026-12-08T06:38:08+00:00"
+        }
+      ]
+    },
+    {
+      "id": "176e2baeee9da9ad",
+      "signature": "176e2baeee9da9ad",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "US alleges CEO worked to divert chips to China",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-09T07:05:19+00:00",
+      "updated_at": "2026-12-09T07:26:29.121805+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "US alleges CEO worked to divert chips to China",
+          "url": "https://www.stltoday.com/article_a5585aa1-fea1-5c81-8743-a2a4d93fce5b.html",
+          "published_at": "2026-12-09T07:05:19+00:00"
+        },
         {
           "source": "Al Jazeera English",
           "title": "Who’s the CEO allegedly working to divert Nvidia AI chips to China?",
           "url": "https://www.aljazeera.com/news/2026/12/8/whos-the-ceo-allegedly-working-to-divert-nvidia-ai-chips-to-china?traffic_source=rss",
           "published_at": "2026-12-08T22:18:21+00:00"
+        }
+      ]
+    },
+    {
+      "id": "909181de01133745",
+      "signature": "909181de01133745",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Batman and Sin City comic book writer Frank Miller dies at 69",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-09T00:54:28+00:00",
+      "updated_at": "2026-12-09T07:26:29.121818+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Batman and Sin City comic book writer Frank Miller dies at 69",
+          "url": "https://www.aljazeera.com/news/2026/12/9/batman-and-sin-city-comic-book-writer-frank-miller-dies-at-69?traffic_source=rss",
+          "published_at": "2026-12-09T00:54:28+00:00"
         },
         {
-          "source": "Anchorage Daily News",
-          "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges",
-          "url": "https://www.adn.com/business-economy/2026/12/08/chinese-ceo-working-on-behalf-of-megaspeed-diverted-nvidia-ai-chips-to-china-us-indictment-alleges/",
-          "published_at": "2026-12-08T20:36:27+00:00"
-        },
-        {
-          "source": "The Guardian World",
-          "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
-          "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
-          "published_at": "2026-12-08T20:05:39+00:00"
+          "source": "The Post and Courier",
+          "title": "'Batman' and 'Sin City' comic book writer Frank Miller dies at 69",
+          "url": "https://www.postandcourier.com/nation-world/batman-and-sin-city-comic-book-writer-frank-miller-dies-at-69/article_fe5c6f52-61bd-4564-90c4-8c89548e7153.html",
+          "published_at": "2026-12-08T23:00:00+00:00"
         }
       ]
     },
@@ -1434,7 +1425,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-08T23:37:32+00:00",
-      "updated_at": "2026-12-09T04:09:50.518699+00:00",
+      "updated_at": "2026-12-09T07:26:29.121830+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1473,7 +1464,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-08T17:41:26+00:00",
-      "updated_at": "2026-12-09T04:09:50.518713+00:00",
+      "updated_at": "2026-12-09T07:26:29.121846+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1518,7 +1509,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-08T05:53:01+00:00",
-      "updated_at": "2026-12-09T04:09:50.518723+00:00",
+      "updated_at": "2026-12-09T07:26:29.121859+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1557,7 +1548,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-08T05:13:16+00:00",
-      "updated_at": "2026-12-09T04:09:50.518733+00:00",
+      "updated_at": "2026-12-09T07:26:29.121872+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1595,7 +1586,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T20:47:43+00:00",
-      "updated_at": "2026-12-09T04:09:50.518742+00:00",
+      "updated_at": "2026-12-09T07:26:29.121884+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1634,7 +1625,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T16:22:49+00:00",
-      "updated_at": "2026-12-09T04:09:50.518752+00:00",
+      "updated_at": "2026-12-09T07:26:29.121897+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1672,7 +1663,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-07T11:53:24+00:00",
-      "updated_at": "2026-12-09T04:09:50.518761+00:00",
+      "updated_at": "2026-12-09T07:26:29.121908+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1685,84 +1676,6 @@
           "title": "North Korea calls on its citizens to crowdfund warship construction",
           "url": "https://www.theguardian.com/world/2026/dec/07/north-korea-crowdfunding-warship-construction-smartphone-app-kim-jong-un",
           "published_at": "2026-12-07T05:58:28+00:00"
-        }
-      ]
-    },
-    {
-      "id": "ef63d1f4f7b0e68c",
-      "signature": "ef63d1f4f7b0e68c",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
-      "source_count": 2,
-      "regions": [
-        "世界",
-        "中東"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-07T09:34:52+00:00",
-      "updated_at": "2026-12-09T04:09:50.518771+00:00",
-      "sources": [
-        {
-          "source": "BBC Middle East",
-          "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
-          "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-07T09:34:52+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Context as Eisenkot says he has formed a new government in Israel",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/context-as-eisenkot-says-he-has-formed-a-new-government-in-israel?traffic_source=rss",
-          "published_at": "2026-12-07T01:22:26+00:00"
-        }
-      ]
-    },
-    {
-      "id": "df17f8d67d0ee77c",
-      "signature": "df17f8d67d0ee77c",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Israeli opposition leader Eisenkot forms a government. What’s next?",
-      "source_count": 2,
-      "regions": [
-        "世界",
-        "中東"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-07T01:14:39+00:00",
-      "updated_at": "2026-12-09T04:09:50.518782+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Israeli opposition leader Eisenkot forms a government. What’s next?",
-          "url": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next?traffic_source=rss",
-          "published_at": "2026-12-07T01:14:39+00:00"
-        },
-        {
-          "source": "BBC Middle East",
-          "title": "Watch: What hurdles remain before a new Israeli government forms?",
-          "url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-06T22:51:59+00:00"
         }
       ]
     }
