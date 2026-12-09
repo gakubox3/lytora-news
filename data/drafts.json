@@ -1,13 +1,53 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-09T18:48:22.896366+00:00",
+  "generated_at": "2026-12-09T21:55:28.371828+00:00",
   "api_usage": {
     "date": "2026-12-09",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 45,
+  "count": 43,
   "drafts": [
+    {
+      "id": "67b2b9000e304907",
+      "signature": "67b2b9000e304907",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Supreme Court seems unlikely to stop Trump administration from deporting migrants to third countries",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [
+        "Guyana"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-09T20:42:07+00:00",
+      "updated_at": "2026-12-09T21:55:28.371192+00:00",
+      "sources": [
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Supreme Court seems unlikely to stop Trump administration from deporting migrants to third countries",
+          "url": "https://www.inquirer.com/news/nation-world/third-party-deportation-supreme-court-20261209.html",
+          "published_at": "2026-12-09T20:42:07+00:00"
+        },
+        {
+          "source": "Anchorage Daily News",
+          "title": "Supreme Court seems unlikely to block Trump administration from deporting to third countries",
+          "url": "https://www.adn.com/nation-world/2026/12/09/supreme-court-seems-unlikely-to-block-trump-administration-from-deporting-to-third-countries/",
+          "published_at": "2026-12-09T17:35:33+00:00"
+        }
+      ]
+    },
     {
       "id": "11ad9b15afc29d3e",
       "signature": "11ad9b15afc29d3e",
@@ -33,7 +73,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T10:33:42+00:00",
-      "updated_at": "2026-12-09T18:48:22.895968+00:00",
+      "updated_at": "2026-12-09T21:55:28.371236+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -73,7 +113,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T17:57:24+00:00",
-      "updated_at": "2026-12-09T18:48:22.895999+00:00",
+      "updated_at": "2026-12-09T21:55:28.371254+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -115,7 +155,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T16:47:57+00:00",
-      "updated_at": "2026-12-09T18:48:22.896009+00:00",
+      "updated_at": "2026-12-09T21:55:28.371269+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -149,7 +189,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T12:29:22+00:00",
-      "updated_at": "2026-12-09T18:48:22.896021+00:00",
+      "updated_at": "2026-12-09T21:55:28.371286+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -183,7 +223,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T11:36:42+00:00",
-      "updated_at": "2026-12-09T18:48:22.896029+00:00",
+      "updated_at": "2026-12-09T21:55:28.371302+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -217,7 +257,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T11:00:38+00:00",
-      "updated_at": "2026-12-09T18:48:22.896038+00:00",
+      "updated_at": "2026-12-09T21:55:28.371316+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -251,7 +291,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T09:23:10+00:00",
-      "updated_at": "2026-12-09T18:48:22.896048+00:00",
+      "updated_at": "2026-12-09T21:55:28.371332+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -291,7 +331,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T06:20:25+00:00",
-      "updated_at": "2026-12-09T18:48:22.896061+00:00",
+      "updated_at": "2026-12-09T21:55:28.371350+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -338,7 +378,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T01:55:43+00:00",
-      "updated_at": "2026-12-09T18:48:22.896070+00:00",
+      "updated_at": "2026-12-09T21:55:28.371364+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -379,7 +419,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T01:16:30+00:00",
-      "updated_at": "2026-12-09T18:48:22.896078+00:00",
+      "updated_at": "2026-12-09T21:55:28.371377+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -420,7 +460,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T20:29:18+00:00",
-      "updated_at": "2026-12-09T18:48:22.896085+00:00",
+      "updated_at": "2026-12-09T21:55:28.371389+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -454,7 +494,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T17:18:43+00:00",
-      "updated_at": "2026-12-09T18:48:22.896092+00:00",
+      "updated_at": "2026-12-09T21:55:28.371402+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -495,7 +535,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T16:31:53+00:00",
-      "updated_at": "2026-12-09T18:48:22.896099+00:00",
+      "updated_at": "2026-12-09T21:55:28.371414+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -535,7 +575,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T08:09:19+00:00",
-      "updated_at": "2026-12-09T18:48:22.896106+00:00",
+      "updated_at": "2026-12-09T21:55:28.371427+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -577,7 +617,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T05:00:51+00:00",
-      "updated_at": "2026-12-09T18:48:22.896113+00:00",
+      "updated_at": "2026-12-09T21:55:28.371439+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -618,7 +658,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T23:28:56+00:00",
-      "updated_at": "2026-12-09T18:48:22.896120+00:00",
+      "updated_at": "2026-12-09T21:55:28.371451+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -657,7 +697,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T17:50:13+00:00",
-      "updated_at": "2026-12-09T18:48:22.896127+00:00",
+      "updated_at": "2026-12-09T21:55:28.371464+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -698,7 +738,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T11:16:18+00:00",
-      "updated_at": "2026-12-09T18:48:22.896135+00:00",
+      "updated_at": "2026-12-09T21:55:28.371476+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -740,7 +780,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T09:12:26+00:00",
-      "updated_at": "2026-12-09T18:48:22.896142+00:00",
+      "updated_at": "2026-12-09T21:55:28.371488+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -781,7 +821,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T08:07:35+00:00",
-      "updated_at": "2026-12-09T18:48:22.896149+00:00",
+      "updated_at": "2026-12-09T21:55:28.371501+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -823,7 +863,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T04:02:28+00:00",
-      "updated_at": "2026-12-09T18:48:22.896156+00:00",
+      "updated_at": "2026-12-09T21:55:28.371512+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -863,7 +903,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T00:04:59+00:00",
-      "updated_at": "2026-12-09T18:48:22.896163+00:00",
+      "updated_at": "2026-12-09T21:55:28.371524+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -906,7 +946,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-06T21:17:08+00:00",
-      "updated_at": "2026-12-09T18:48:22.896170+00:00",
+      "updated_at": "2026-12-09T21:55:28.371535+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -947,7 +987,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T18:55:01+00:00",
-      "updated_at": "2026-12-09T18:48:22.896177+00:00",
+      "updated_at": "2026-12-09T21:55:28.371547+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -989,7 +1029,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T14:55:25+00:00",
-      "updated_at": "2026-12-09T18:48:22.896183+00:00",
+      "updated_at": "2026-12-09T21:55:28.371559+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1030,7 +1070,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T19:10:57+00:00",
-      "updated_at": "2026-12-09T18:48:22.896190+00:00",
+      "updated_at": "2026-12-09T21:55:28.371571+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1070,7 +1110,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:46:35+00:00",
-      "updated_at": "2026-12-09T18:48:22.896197+00:00",
+      "updated_at": "2026-12-09T21:55:28.371583+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1111,7 +1151,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T09:28:18+00:00",
-      "updated_at": "2026-12-09T18:48:22.896204+00:00",
+      "updated_at": "2026-12-09T21:55:28.371594+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1153,7 +1193,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:31:39+00:00",
-      "updated_at": "2026-12-09T18:48:22.896211+00:00",
+      "updated_at": "2026-12-09T21:55:28.371605+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1194,7 +1234,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T17:17:36+00:00",
-      "updated_at": "2026-12-09T18:48:22.896218+00:00",
+      "updated_at": "2026-12-09T21:55:28.371617+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1234,7 +1274,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:47:29+00:00",
-      "updated_at": "2026-12-09T18:48:22.896224+00:00",
+      "updated_at": "2026-12-09T21:55:28.371629+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1275,13 +1315,102 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T19:37:09+00:00",
-      "updated_at": "2026-12-09T18:48:22.896230+00:00",
+      "updated_at": "2026-12-09T21:55:28.371640+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
           "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
           "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-11-30T19:37:09+00:00"
+        }
+      ]
+    },
+    {
+      "id": "84a8deb1e8566bc8",
+      "signature": "84a8deb1e8566bc8",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump's pressure",
+      "source_count": 3,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-09T20:09:11+00:00",
+      "updated_at": "2026-12-09T21:55:28.371663+00:00",
+      "sources": [
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump's pressure",
+          "url": "https://www.inquirer.com/business/federal-reserve-interest-rates-hike-inflation-warsh-trump-20261209.html",
+          "published_at": "2026-12-09T20:09:11+00:00"
+        },
+        {
+          "source": "Las Vegas Review-Journal",
+          "title": "Fed lifts key interest rate, signals more hikes to come, despite Trump’s pressure",
+          "url": "https://www.reviewjournal.com/news/politics-and-government/fed-lifts-key-interest-rate-signals-more-hikes-to-come-despite-trumps-pressure-3924712/",
+          "published_at": "2026-12-09T19:20:21+00:00"
+        },
+        {
+          "source": "Anchorage Daily News",
+          "title": "Defying Trump demands, Fed lifts key interest rate and signals more hikes to come",
+          "url": "https://www.adn.com/business-economy/2026/12/09/trump-ramps-up-pressure-on-fed-officials-ahead-of-expected-interest-rate-hikes-today/",
+          "published_at": "2026-12-09T16:27:12+00:00"
+        }
+      ]
+    },
+    {
+      "id": "e25ecdc406fe7857",
+      "signature": "e25ecdc406fe7857",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "US House passes stopgap funding bill as government shutdown looms",
+      "source_count": 3,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-09T20:02:41+00:00",
+      "updated_at": "2026-12-09T21:55:28.371684+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "US House passes stopgap funding bill as government shutdown looms",
+          "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms?traffic_source=rss",
+          "published_at": "2026-12-09T20:02:41+00:00"
+        },
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "The House passes a short-term government funding bill to avoid a looming shutdown",
+          "url": "https://www.inquirer.com/politics/nation/government-shutdown-house-funding-bill-20261209.html",
+          "published_at": "2026-12-09T19:15:39+00:00"
+        },
+        {
+          "source": "Anchorage Daily News",
+          "title": "US House passes short-term government funding bill to avoid Friday’s looming shutdown",
+          "url": "https://www.adn.com/nation-world/2026/12/09/us-house-passes-short-term-government-funding-bill-to-avoid-fridays-looming-shutdown/",
+          "published_at": "2026-12-09T19:00:07+00:00"
         }
       ]
     },
@@ -1307,7 +1436,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-09T17:52:00+00:00",
-      "updated_at": "2026-12-09T18:48:22.896245+00:00",
+      "updated_at": "2026-12-09T21:55:28.371706+00:00",
       "sources": [
         {
           "source": "The Post and Courier",
@@ -1326,6 +1455,159 @@
           "title": "US home sales slumped to slowest pace in more than 16 years in November",
           "url": "https://www.bangordailynews.com/2026/12/09/business/business-housing/us-november-2026-home-sales-report/",
           "published_at": "2026-12-09T16:11:42+00:00"
+        }
+      ]
+    },
+    {
+      "id": "0df017dc325ca410",
+      "signature": "0df017dc325ca410",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Survey: Few Americans with good, fair or poor credit say they have plenty of credit card options",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-09T21:00:08+00:00",
+      "updated_at": "2026-12-09T21:55:28.371723+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Survey: Few Americans with good, fair or poor credit say they have plenty of credit card options",
+          "url": "https://www.stltoday.com/news/nation-world/business/personal-finance/article_9c88affb-e52d-5a2b-a8c5-863f63776cfb.html",
+          "published_at": "2026-12-09T21:00:08+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Survey: Few Americans with good, fair or poor credit say they have plenty of credit card options",
+          "url": "https://buffalonews.com/news/nation-world/business/personal-finance/article_df3b4f61-5809-5af3-83ea-68a2a080cc10.html",
+          "published_at": "2026-12-09T21:00:08+00:00"
+        }
+      ]
+    },
+    {
+      "id": "a5941619d5d743b7",
+      "signature": "a5941619d5d743b7",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Women clean America’s homes. AI robots could take their jobs.",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-09T20:30:08+00:00",
+      "updated_at": "2026-12-09T21:55:28.371739+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Women clean America’s homes. AI robots could take their jobs.",
+          "url": "https://www.stltoday.com/news/nation-world/article_72f8b553-ba40-54dc-bcc6-d904181ac365.html",
+          "published_at": "2026-12-09T20:30:08+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Women clean America’s homes. AI robots could take their jobs.",
+          "url": "https://buffalonews.com/news/nation-world/article_2f5d4f85-8699-5016-8480-70516573d915.html",
+          "published_at": "2026-12-09T20:30:08+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d377cc1aea2e61ea",
+      "signature": "d377cc1aea2e61ea",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "It's time to let someone else call the shots in Dallas, Jerry",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-09T20:30:00+00:00",
+      "updated_at": "2026-12-09T21:55:28.371759+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "It's time to let someone else call the shots in Dallas, Jerry",
+          "url": "https://www.stltoday.com/sports/professional/nfl/article_e103bc28-662c-5af3-aa34-013667bbfcd0.html",
+          "published_at": "2026-12-09T20:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "It's time to let someone else call the shots in Dallas, Jerry",
+          "url": "https://buffalonews.com/sports/professional/nfl/article_d96e21d5-f9c4-5609-bd03-9f8e58d839be.html",
+          "published_at": "2026-12-09T20:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c5ad1bb1871426bd",
+      "signature": "c5ad1bb1871426bd",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Canada unveils new foreign policy to cut U.S. reliance, building on Carney’s Davos speech",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-09T19:44:10+00:00",
+      "updated_at": "2026-12-09T21:55:28.371775+00:00",
+      "sources": [
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Canada unveils new foreign policy to cut U.S. reliance, building on Carney’s Davos speech",
+          "url": "https://www.inquirer.com/news/nation-world/canada-foreign-policy-us-carney-20261209.html",
+          "published_at": "2026-12-09T19:44:10+00:00"
+        },
+        {
+          "source": "The Guardian World",
+          "title": "Canada unveils new ‘North Star’ foreign policy plan to reduce reliance on US",
+          "url": "https://www.theguardian.com/world/2026/dec/09/canada-north-star-foreign-policy-plan-reliance-us",
+          "published_at": "2026-12-09T19:04:07+00:00"
         }
       ]
     },
@@ -1351,7 +1633,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-09T18:30:00+00:00",
-      "updated_at": "2026-12-09T18:48:22.896255+00:00",
+      "updated_at": "2026-12-09T21:55:28.371791+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1390,7 +1672,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-09T16:40:00+00:00",
-      "updated_at": "2026-12-09T18:48:22.896266+00:00",
+      "updated_at": "2026-12-09T21:55:28.371807+00:00",
       "sources": [
         {
           "source": "Honolulu Star-Advertiser",
@@ -1403,317 +1685,6 @@
           "title": "CIA downplayed Havana syndrome medical findings, House committee report finds",
           "url": "https://www.theguardian.com/world/2026/dec/09/havana-syndrome-house-committee-report-findings-cia",
           "published_at": "2026-12-09T05:03:03+00:00"
-        }
-      ]
-    },
-    {
-      "id": "f0af8e74931fc49e",
-      "signature": "f0af8e74931fc49e",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Are the nostalgic pleasures of college bowl games worth saving? | Chicago Tribune",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-09T15:45:00+00:00",
-      "updated_at": "2026-12-09T18:48:22.896276+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Are the nostalgic pleasures of college bowl games worth saving? | Chicago Tribune",
-          "url": "https://www.stltoday.com/opinion/column/article_2783df6f-b403-5d9f-8778-e2d7ca01a61e.html",
-          "published_at": "2026-12-09T15:45:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Are the nostalgic pleasures of college bowl games worth saving? | Chicago Tribune",
-          "url": "https://buffalonews.com/opinion/column/article_59804cb1-caca-57dc-bcdb-2d71ceecad37.html",
-          "published_at": "2026-12-09T15:45:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "0dd7f1e18a82606f",
-      "signature": "0dd7f1e18a82606f",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Top Google trends of 2026: See what people searched for most",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-09T15:30:00+00:00",
-      "updated_at": "2026-12-09T18:48:22.896285+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Top Google trends of 2026: See what people searched for most",
-          "url": "https://www.stltoday.com/life-entertainment/nation-world/article_a54cfa3f-eca0-55de-8514-b76dbc031872.html",
-          "published_at": "2026-12-09T15:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Top Google trends of 2026: See what people searched for most",
-          "url": "https://buffalonews.com/life-entertainment/nation-world/article_ec61eaba-8a77-5388-b2c4-370df974c0da.html",
-          "published_at": "2026-12-09T15:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "604df9d494da6594",
-      "signature": "604df9d494da6594",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "The $2 billion curriculum failing our children | Abby McCloskey",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-09T15:15:00+00:00",
-      "updated_at": "2026-12-09T18:48:22.896297+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "The $2 billion curriculum failing our children | Abby McCloskey",
-          "url": "https://www.stltoday.com/opinion/column/article_bb13eaea-a993-5a48-a385-f711525d3cf2.html",
-          "published_at": "2026-12-09T15:15:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "The $2 billion curriculum failing our children | Abby McCloskey",
-          "url": "https://buffalonews.com/opinion/column/article_679487c5-5184-56ab-a152-caf176a70a18.html",
-          "published_at": "2026-12-09T15:15:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "31645cbd9d899e28",
-      "signature": "31645cbd9d899e28",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Sports depression: The dark side of being an athlete",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-09T15:00:09+00:00",
-      "updated_at": "2026-12-09T18:48:22.896305+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Sports depression: The dark side of being an athlete",
-          "url": "https://www.stltoday.com/life-entertainment/nation-world/wellness/article_5ebe5d07-7d3a-5e9c-90e6-3e6bad9df87e.html",
-          "published_at": "2026-12-09T15:00:09+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Sports depression: The dark side of being an athlete",
-          "url": "https://buffalonews.com/life-entertainment/nation-world/wellness/article_2f7fd4d9-69a6-5739-b3a7-82ff577dcd36.html",
-          "published_at": "2026-12-09T15:00:09+00:00"
-        }
-      ]
-    },
-    {
-      "id": "7632d11011d16cb1",
-      "signature": "7632d11011d16cb1",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Survey: Airplane etiquette trends in 2026",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-09T15:00:08+00:00",
-      "updated_at": "2026-12-09T18:48:22.896314+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Survey: Airplane etiquette trends in 2026",
-          "url": "https://www.stltoday.com/life-entertainment/nation-world/travel/article_827612a0-06d2-589f-a78e-c8132cb72702.html",
-          "published_at": "2026-12-09T15:00:08+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Survey: Airplane etiquette trends in 2026",
-          "url": "https://buffalonews.com/life-entertainment/nation-world/travel/article_4b30fa90-aec5-541d-a268-4d5b3b95bad5.html",
-          "published_at": "2026-12-09T15:00:08+00:00"
-        }
-      ]
-    },
-    {
-      "id": "a34b485d3431028e",
-      "signature": "a34b485d3431028e",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "White House fencing raises questions for the public | Kaitlyn Buss",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-09T14:45:00+00:00",
-      "updated_at": "2026-12-09T18:48:22.896322+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "White House fencing raises questions for the public | Kaitlyn Buss",
-          "url": "https://www.stltoday.com/opinion/column/article_58f6d653-e0d6-53d7-93c2-df63ba22a81c.html",
-          "published_at": "2026-12-09T14:45:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "White House fencing raises questions for the public | Kaitlyn Buss",
-          "url": "https://buffalonews.com/opinion/column/article_88b993ac-299f-500c-84f6-05739d10ce6c.html",
-          "published_at": "2026-12-09T14:45:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "9b552cabadbae764",
-      "signature": "9b552cabadbae764",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Without Ocasio-Cortez, progressives scramble to find a 2028 presidential candidate",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-09T12:30:00+00:00",
-      "updated_at": "2026-12-09T18:48:22.896332+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Without Ocasio-Cortez, progressives scramble to find a 2028 presidential candidate",
-          "url": "https://www.stltoday.com/news/nation-world/government-politics/article_f5c5a0f4-cf7a-538e-b56f-58e336c7d226.html",
-          "published_at": "2026-12-09T12:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Without Ocasio-Cortez, progressives scramble to find a 2028 presidential candidate",
-          "url": "https://buffalonews.com/news/nation-world/government-politics/article_f230f3b2-1dbe-537d-a9d2-df33f7a23c75.html",
-          "published_at": "2026-12-09T12:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "12506b4a3e843e55",
-      "signature": "12506b4a3e843e55",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Convicted murderer escapes Belgian prison dressed as her daughter",
-      "source_count": 2,
-      "regions": [
-        "ヨーロッパ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-08T17:41:26+00:00",
-      "updated_at": "2026-12-09T18:48:22.896344+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Convicted murderer escapes Belgian prison dressed as her daughter",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/convicted-murderer-escapes-belgian-prison-dressed-as-her-daughter?traffic_source=rss",
-          "published_at": "2026-12-08T17:41:26+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Murderer swaps places with daughter to escape Belgian prison",
-          "url": "https://www.aljazeera.com/news/2026/12/7/murderer-swaps-places-with-daughter-to-escape-belgian-prison?traffic_source=rss",
-          "published_at": "2026-12-07T19:55:59+00:00"
-        },
-        {
-          "source": "BBC Europe",
-          "title": "Belgian murderer swaps clothes with daughter to escape prison",
-          "url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-07T17:08:23+00:00"
         }
       ]
     },
@@ -1740,7 +1711,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-08T05:53:01+00:00",
-      "updated_at": "2026-12-09T18:48:22.896353+00:00",
+      "updated_at": "2026-12-09T21:55:28.371824+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1753,44 +1724,6 @@
           "title": "Australian police arrest citizen accused of spying for China",
           "url": "https://www.aljazeera.com/news/2026/12/8/australian-police-arrest-citizen-accused-of-spying-for-china?traffic_source=rss",
           "published_at": "2026-12-08T02:29:42+00:00"
-        }
-      ]
-    },
-    {
-      "id": "a69bfa69e4bfbb49",
-      "signature": "a69bfa69e4bfbb49",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Search on for Canadian pilot who crash-landed in Florida after Cuba stunt",
-      "source_count": 2,
-      "regions": [
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-07T20:47:43+00:00",
-      "updated_at": "2026-12-09T18:48:22.896364+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Search on for Canadian pilot who crash-landed in Florida after Cuba stunt",
-          "url": "https://www.aljazeera.com/news/2026/12/7/search-on-for-canadian-pilot-who-crash-landed-in-florida-after-cuba-stunt?traffic_source=rss",
-          "published_at": "2026-12-07T20:47:43+00:00"
-        },
-        {
-          "source": "The Guardian World",
-          "title": "Pilot who dropped leaflets over Cuba reportedly missing after crash in Florida",
-          "url": "https://www.theguardian.com/us-news/2026/dec/07/pilot-leaflets-cuba-missing-florida",
-          "published_at": "2026-12-07T17:22:04+00:00"
         }
       ]
     }
