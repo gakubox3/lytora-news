@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-10T10:37:33.673100+00:00",
+  "generated_at": "2026-12-10T13:21:13.967247+00:00",
   "api_usage": {
     "date": "2026-12-10",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 36,
+  "count": 35,
   "drafts": [
     {
       "id": "380489fa923922d3",
@@ -22,7 +22,7 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Colombian president says his helicopter was targeted in fatal drone attack",
+      "title": "Colombian president says his helicopter was targeted in drone attack that killed woman",
       "source_count": 3,
       "regions": [
         "世界",
@@ -33,11 +33,11 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T06:07:39+00:00",
-      "updated_at": "2026-12-10T10:37:33.672557+00:00",
+      "updated_at": "2026-12-10T13:21:13.966709+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
-          "title": "Colombian president says his helicopter was targeted in fatal drone attack",
+          "title": "Colombian president says his helicopter was targeted in drone attack that killed woman",
           "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-10T06:07:39+00:00"
         },
@@ -97,7 +97,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T10:33:42+00:00",
-      "updated_at": "2026-12-10T10:37:33.672598+00:00",
+      "updated_at": "2026-12-10T13:21:13.966754+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -110,6 +110,40 @@
           "title": "Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13",
           "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
           "published_at": "2026-12-09T02:02:32+00:00"
+        }
+      ]
+    },
+    {
+      "id": "59a2216b92492775",
+      "signature": "59a2216b92492775",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Hezbollah calls day of protest against Lebanon’s government",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Lebanon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-10T10:56:29+00:00",
+      "updated_at": "2026-12-10T13:21:13.966775+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Hezbollah calls day of protest against Lebanon’s government",
+          "url": "https://www.aljazeera.com/news/2026/12/10/hezbollah-calls-for-day-of-protest-against-the-government-in-lebanon?traffic_source=rss",
+          "published_at": "2026-12-10T10:56:29+00:00"
         }
       ]
     },
@@ -137,7 +171,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:18:59+00:00",
-      "updated_at": "2026-12-10T10:37:33.672619+00:00",
+      "updated_at": "2026-12-10T13:21:13.966793+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -179,7 +213,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T07:06:52+00:00",
-      "updated_at": "2026-12-10T10:37:33.672637+00:00",
+      "updated_at": "2026-12-10T13:21:13.966809+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -213,7 +247,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T05:24:44+00:00",
-      "updated_at": "2026-12-10T10:37:33.672653+00:00",
+      "updated_at": "2026-12-10T13:21:13.966824+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -247,53 +281,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T05:03:17+00:00",
-      "updated_at": "2026-12-10T10:37:33.672668+00:00",
+      "updated_at": "2026-12-10T13:21:13.966837+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "‘Half country’: Iran-Azerbaijan ties sour following Aliyev’s US visit",
           "url": "https://www.aljazeera.com/news-analysis/2026/12/10/half-country-iran-azerbaijan-ties-sour-following-aliyevs-us-visit?traffic_source=rss",
           "published_at": "2026-12-10T05:03:17+00:00"
-        }
-      ]
-    },
-    {
-      "id": "ad9eb3d8b0ba33f8",
-      "signature": "ad9eb3d8b0ba33f8",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "チャールストン大学が圧倒的勝利、シタデル大学はACCの強敵に惜敗",
-      "summary_ja": "チャールストン大学がVoorhees戦でプログラム記録となる126点を挙げて大勝した。一方、シタデル大学はアトランタでACC所属のジョージア工科大学と対戦し、健闘したものの終盤に力尽きて敗れた。本記事ではこれら2つの大学バスケットボールの試合結果が報じられている。",
-      "check": {
-        "agreed": [
-          "チャールストン大学が試合に勝利したこと",
-          "チャールストン大学がVoorhees相手に126得点を記録したこと",
-          "シタデル大学がACCの対戦相手であるジョージア工科大学と対戦し、終盤に敗れたこと"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "試合の詳細な経過や具体的な点差"
-        ]
-      },
-      "title": "College of Charleston rolls to victory; The Citadel puts a scare into ACC foe",
-      "source_count": 1,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [
-        "Georgia"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-10T03:15:00+00:00",
-      "updated_at": "2026-12-10T10:37:33.672681+00:00",
-      "sources": [
-        {
-          "source": "The Post and Courier",
-          "title": "College of Charleston rolls to victory; The Citadel puts a scare into ACC foe",
-          "url": "https://www.postandcourier.com/sports/citadel/college-of-charleston-the-citadel-college-basketball/article_ff0aa593-c20d-4371-9d4b-1e0e64f4dd27.html",
-          "published_at": "2026-12-10T03:15:00+00:00"
         }
       ]
     },
@@ -329,7 +323,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T01:16:11+00:00",
-      "updated_at": "2026-12-10T10:37:33.672698+00:00",
+      "updated_at": "2026-12-10T13:21:13.966852+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -370,7 +364,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T01:15:44+00:00",
-      "updated_at": "2026-12-10T10:37:33.672711+00:00",
+      "updated_at": "2026-12-10T13:21:13.966866+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -411,7 +405,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T00:01:12+00:00",
-      "updated_at": "2026-12-10T10:37:33.672725+00:00",
+      "updated_at": "2026-12-10T13:21:13.966880+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -452,7 +446,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T17:57:24+00:00",
-      "updated_at": "2026-12-10T10:37:33.672738+00:00",
+      "updated_at": "2026-12-10T13:21:13.966893+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -494,7 +488,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T16:47:57+00:00",
-      "updated_at": "2026-12-10T10:37:33.672751+00:00",
+      "updated_at": "2026-12-10T13:21:13.966906+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -533,7 +527,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T12:29:22+00:00",
-      "updated_at": "2026-12-10T10:37:33.672764+00:00",
+      "updated_at": "2026-12-10T13:21:13.966919+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -574,7 +568,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T11:36:42+00:00",
-      "updated_at": "2026-12-10T10:37:33.672776+00:00",
+      "updated_at": "2026-12-10T13:21:13.966932+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -608,7 +602,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T11:00:38+00:00",
-      "updated_at": "2026-12-10T10:37:33.672805+00:00",
+      "updated_at": "2026-12-10T13:21:13.966944+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -642,7 +636,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T09:23:10+00:00",
-      "updated_at": "2026-12-10T10:37:33.672822+00:00",
+      "updated_at": "2026-12-10T13:21:13.966956+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -682,7 +676,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T06:20:25+00:00",
-      "updated_at": "2026-12-10T10:37:33.672838+00:00",
+      "updated_at": "2026-12-10T13:21:13.966973+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -729,7 +723,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T01:55:43+00:00",
-      "updated_at": "2026-12-10T10:37:33.672852+00:00",
+      "updated_at": "2026-12-10T13:21:13.966992+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -770,7 +764,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T01:16:30+00:00",
-      "updated_at": "2026-12-10T10:37:33.672864+00:00",
+      "updated_at": "2026-12-10T13:21:13.967005+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -811,7 +805,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T20:29:18+00:00",
-      "updated_at": "2026-12-10T10:37:33.672877+00:00",
+      "updated_at": "2026-12-10T13:21:13.967017+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -845,7 +839,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T17:18:43+00:00",
-      "updated_at": "2026-12-10T10:37:33.672889+00:00",
+      "updated_at": "2026-12-10T13:21:13.967030+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -886,7 +880,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T16:31:53+00:00",
-      "updated_at": "2026-12-10T10:37:33.672900+00:00",
+      "updated_at": "2026-12-10T13:21:13.967041+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -926,7 +920,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T08:09:19+00:00",
-      "updated_at": "2026-12-10T10:37:33.672912+00:00",
+      "updated_at": "2026-12-10T13:21:13.967053+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -968,7 +962,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T05:00:51+00:00",
-      "updated_at": "2026-12-10T10:37:33.672925+00:00",
+      "updated_at": "2026-12-10T13:21:13.967066+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1009,7 +1003,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T23:28:56+00:00",
-      "updated_at": "2026-12-10T10:37:33.672937+00:00",
+      "updated_at": "2026-12-10T13:21:13.967079+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1048,7 +1042,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T17:50:13+00:00",
-      "updated_at": "2026-12-10T10:37:33.672950+00:00",
+      "updated_at": "2026-12-10T13:21:13.967091+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1089,7 +1083,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T11:16:18+00:00",
-      "updated_at": "2026-12-10T10:37:33.672962+00:00",
+      "updated_at": "2026-12-10T13:21:13.967104+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1130,7 +1124,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T18:55:01+00:00",
-      "updated_at": "2026-12-10T10:37:33.672975+00:00",
+      "updated_at": "2026-12-10T13:21:13.967116+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1171,7 +1165,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T19:10:57+00:00",
-      "updated_at": "2026-12-10T10:37:33.672987+00:00",
+      "updated_at": "2026-12-10T13:21:13.967148+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1211,7 +1205,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:46:35+00:00",
-      "updated_at": "2026-12-10T10:37:33.672998+00:00",
+      "updated_at": "2026-12-10T13:21:13.967168+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1252,7 +1246,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T09:28:18+00:00",
-      "updated_at": "2026-12-10T10:37:33.673010+00:00",
+      "updated_at": "2026-12-10T13:21:13.967183+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1294,7 +1288,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:31:39+00:00",
-      "updated_at": "2026-12-10T10:37:33.673022+00:00",
+      "updated_at": "2026-12-10T13:21:13.967196+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1335,64 +1329,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T17:17:36+00:00",
-      "updated_at": "2026-12-10T10:37:33.673034+00:00",
+      "updated_at": "2026-12-10T13:21:13.967208+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
           "title": "Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
           "url": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-02T17:17:36+00:00"
-        }
-      ]
-    },
-    {
-      "id": "6f85d4ab2e17ecaf",
-      "signature": "6f85d4ab2e17ecaf",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Mbappé bullies Arsenal to take a Champions League scoring record from Messi",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-10T00:27:36+00:00",
-      "updated_at": "2026-12-10T10:37:33.673061+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "Mbappé bullies Arsenal to take a Champions League scoring record from Messi",
-          "url": "https://www.adn.com/sports/national-sports/2026/12/09/mbappe-bullies-arsenal-to-take-a-champions-league-scoring-record-from-messi/",
-          "published_at": "2026-12-10T00:27:36+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Mbappe breaks Messi’s Champions League record as Real Madrid beat Arsenal",
-          "url": "https://www.aljazeera.com/sports/2026/12/9/mbappe-breaks-messis-champions-league-record-as-real-madrid-beat-arsenal?traffic_source=rss",
-          "published_at": "2026-12-09T22:10:15+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Arsenal vs Real Madrid LIVE: UEFA Champions League",
-          "url": "https://www.aljazeera.com/sports/liveblog/2026/12/9/arsenal-vs-real-madrid-live-uefa-champions-league?traffic_source=rss",
-          "published_at": "2026-12-09T16:59:56+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Arsenal vs Real Madrid: Champions League – Teams, predictions, lineups, TV",
-          "url": "https://www.aljazeera.com/sports/2026/12/8/arsenal-vs-real-madrid-champions-league-teams-predictions-lineups-tv?traffic_source=rss",
-          "published_at": "2026-12-08T19:03:05+00:00"
         }
       ]
     },
@@ -1419,7 +1362,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-10T00:26:50+00:00",
-      "updated_at": "2026-12-10T10:37:33.673080+00:00",
+      "updated_at": "2026-12-10T13:21:13.967226+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1458,7 +1401,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-09T23:09:13+00:00",
-      "updated_at": "2026-12-10T10:37:33.673097+00:00",
+      "updated_at": "2026-12-10T13:21:13.967243+00:00",
       "sources": [
         {
           "source": "BBC Asia",
