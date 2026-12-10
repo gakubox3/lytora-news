@@ -1,50 +1,57 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-09T21:55:28.371828+00:00",
+  "generated_at": "2026-12-10T01:01:50.469301+00:00",
   "api_usage": {
-    "date": "2026-12-09",
-    "calls": 24,
+    "date": "2026-12-10",
+    "calls": 8,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 43,
+  "count": 49,
   "drafts": [
     {
-      "id": "67b2b9000e304907",
-      "signature": "67b2b9000e304907",
+      "id": "2fd0cf7e4f16f1ec",
+      "signature": "2fd0cf7e4f16f1ec",
       "labels": [
         "複数社一致"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "コロンビア大統領のヘリコプターがドローン攻撃の標的になったと主張、1人死亡",
+      "summary_ja": "コロンビアのパスト市において、アベルルド・デ・ラ・エスプリエラ大統領のヘリコプターがドローン攻撃の標的になったと、大統領自身が主張した。このインシデントにより女性1人が死亡し、もう1人が重傷を負った。大統領は自身のSNSに投稿した動画の中で、今回の件は「テロ攻撃」であると述べている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "コロンビアのパスト市でインシデントが発生したこと",
+          "アベルルド・デ・ラ・エスプリエラ大統領のヘリコプターがドローン攻撃の標的になったと大統領が主張したこと",
+          "このインシデントにより1人の女性が死亡したこと"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "ドローン攻撃が実際に大統領のヘリコプターを意図していたかどうかの客観的な確証",
+          "負傷者の詳細な人数や容態に関する更なる情報"
+        ]
       },
-      "title": "Supreme Court seems unlikely to stop Trump administration from deporting migrants to third countries",
+      "title": "Colombia president says his helicopter targeted in drone attack",
       "source_count": 2,
       "regions": [
-        "アメリカ"
+        "世界"
       ],
       "countries": [
-        "Guyana"
+        "Ecuador"
       ],
       "priority": true,
-      "latest_at": "2026-12-09T20:42:07+00:00",
-      "updated_at": "2026-12-09T21:55:28.371192+00:00",
+      "latest_at": "2026-12-09T23:29:12+00:00",
+      "updated_at": "2026-12-10T01:01:42.486985+00:00",
       "sources": [
         {
-          "source": "The Philadelphia Inquirer",
-          "title": "Supreme Court seems unlikely to stop Trump administration from deporting migrants to third countries",
-          "url": "https://www.inquirer.com/news/nation-world/third-party-deportation-supreme-court-20261209.html",
-          "published_at": "2026-12-09T20:42:07+00:00"
+          "source": "The Guardian World",
+          "title": "Colombia president says his helicopter targeted in drone attack",
+          "url": "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack",
+          "published_at": "2026-12-09T23:29:12+00:00"
         },
         {
-          "source": "Anchorage Daily News",
-          "title": "Supreme Court seems unlikely to block Trump administration from deporting to third countries",
-          "url": "https://www.adn.com/nation-world/2026/12/09/supreme-court-seems-unlikely-to-block-trump-administration-from-deporting-to-third-countries/",
-          "published_at": "2026-12-09T17:35:33+00:00"
+          "source": "Al Jazeera English",
+          "title": "One killed in drone attack that Colombian president says targeted him",
+          "url": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him?traffic_source=rss",
+          "published_at": "2026-12-09T22:26:58+00:00"
         }
       ]
     },
@@ -52,15 +59,26 @@
       "id": "11ad9b15afc29d3e",
       "signature": "11ad9b15afc29d3e",
       "labels": [
-        "複数社一致"
+        "複数社一致",
+        "食い違いあり"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "イエメンのフーシ派によるリヤドのキングダム・タワーへの攻撃で13人が負傷",
+      "summary_ja": "イエメンの親イラン武装組織フーシ派がサウジアラビアの首都リヤドにあるキングダム・タワーを攻撃し、少なくとも13人が負傷したと報じられている。フーシ派は攻撃の前に、同タワーを正当な標的として警告を発し、退避を促していたとされる。攻撃は火曜日の夜に行われたと伝えられているが、公開時間や詳細な表現には各社間で若干の違いがみられる。",
       "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
+        "agreed": [
+          "フーシ派によるサウジアラビアのリヤドのキングダム・タワーへの攻撃があったこと",
+          "この攻撃により13人が負傷したこと",
+          "フーシ派が攻撃前に何らかの警告を発していたこと"
+        ],
+        "discrepancies": [
+          "BBCが火曜日の夜の攻撃であるとし、キングダム・タワーを攻撃する準備をしていると警告したとする一方、アルジャジーラは一般の人々に避難するよう警告したと報じている点",
+          "公開日時に数時間の差がある点"
+        ],
+        "unconfirmed": [
+          "攻撃の正確な規模や被害の全容",
+          "サウジ当局による公式な詳細な発表内容"
+        ]
       },
       "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
       "source_count": 2,
@@ -73,7 +91,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T10:33:42+00:00",
-      "updated_at": "2026-12-09T21:55:28.371236+00:00",
+      "updated_at": "2026-12-10T01:01:43.787342+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -90,18 +108,150 @@
       ]
     },
     {
+      "id": "3146f0aa2fa36ded",
+      "signature": "3146f0aa2fa36ded",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "フィジーとパプアニューギニアの干ばつ、原因はエルニーニョ現象であると科学者らが指摘",
+      "summary_ja": "国際的な科学者チームの調査により、フィジーとパプアニューギニアで猛威を振るう深刻な干ばつは記録的なエルニーニョ現象が原因であることが判明した。降水量が4分の一以上減少したことにより、メラネシア地域では約200万人が人道支援を必要とする状況に置かれている。",
+      "check": {
+        "agreed": [
+          "フィジーとパプアニューギニアで干ばつが発生している点",
+          "原因がエルニーニョ現象であると科学者らが指摘している点",
+          "降水量が4分の一以上減少した点",
+          "約200万人が人道支援を必要としている点"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "報道された内容以外の詳細な被害状況や支援の具体策"
+        ]
+      },
+      "title": "Fiji and Papua New Guinea droughts caused by El Niño, say scientists",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Fiji"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-10T00:01:12+00:00",
+      "updated_at": "2026-12-10T01:01:45.228463+00:00",
+      "sources": [
+        {
+          "source": "The Guardian World",
+          "title": "Fiji and Papua New Guinea droughts caused by El Niño, say scientists",
+          "url": "https://www.theguardian.com/environment/2026/dec/10/fiji-papua-new-guinea-droughts-el-nino-climate-change",
+          "published_at": "2026-12-10T00:01:12+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8f77b305c88c45b0",
+      "signature": "8f77b305c88c45b0",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "Foraの予約データに基づく2027年の注目渡航先",
+      "summary_ja": "旅行代理店Fora Travelの予約データによると、2027年の主な注目渡航先には中国、マルタ、スロベニアが含まれている。これらの地域への関心は、冒険的な旅行トレンド、新しいホテルの開業、および航空路線の増加によって高まっていると報じられている。",
+      "check": {
+        "agreed": [
+          "Fora Travelの予約データに基づいて2027年の注目渡航先が挙げられている点",
+          "主な渡航先として中国、マルタ、スロベニアが含まれている点",
+          "人気の背景として冒険的な旅行トレンド、新ホテルの開業、航空路線の増加が挙げられている点"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "他のメディアやデータ源による同様の予測や裏付け",
+          "挙げられた国々における具体的な客数や予約増加率の数値"
+        ]
+      },
+      "title": "The hottest destinations for 2027, according to Fora booking data",
+      "source_count": 1,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [
+        "Malta"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-09T21:30:08+00:00",
+      "updated_at": "2026-12-10T01:01:46.653519+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "The hottest destinations for 2027, according to Fora booking data",
+          "url": "https://www.stltoday.com/life-entertainment/nation-world/travel/article_dc856be5-6138-519b-b6c8-baf25e76dce3.html",
+          "published_at": "2026-12-09T21:30:08+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1eff6688b9c63ad1",
+      "signature": "1eff6688b9c63ad1",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "最高裁判所、トランプ政権による第三国への移民送還を阻止しない見通し",
+      "summary_ja": "トランプ政権が、リベリアからガイアナまで24カ国以上の国々に対し、秘密裏の協定に基づいて2万5000人以上の人々を強制送還したことが報じられている。最高裁判所は、トランプ政権によるこうした第三国への移民送還を阻止しない可能性が高いとみられている。本件に関する司法判断の行方や送還政策の詳細について注目が集まっている。",
+      "check": {
+        "agreed": [
+          "トランプ政権が2万5000人以上の人々を複数の第三国へ送還している点",
+          "送還先にはリベリアやガイアナなどが含まれており、2カ国以上に及ぶ点",
+          "しばしば秘密裏とされる協定に基づいて送還が実施されている点",
+          "最高裁判所がトランプ政権によるこうした送還を阻止する可能性が低いとみられている点"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "最高裁判所による最終的な判断やその時期",
+          "秘密裏とされる協定の具体的な内容や全貌",
+          "送還された人々のその後の状況や法的保護の有無"
+        ]
+      },
+      "title": "Supreme Court seems unlikely to stop Trump administration from deporting migrants to third countries",
+      "source_count": 1,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [
+        "Guyana"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-09T20:42:07+00:00",
+      "updated_at": "2026-12-10T01:01:48.003644+00:00",
+      "sources": [
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Supreme Court seems unlikely to stop Trump administration from deporting migrants to third countries",
+          "url": "https://www.inquirer.com/news/nation-world/third-party-deportation-supreme-court-20261209.html",
+          "published_at": "2026-12-09T20:42:07+00:00"
+        }
+      ]
+    },
+    {
       "id": "b6bbbcbca23b5783",
       "signature": "b6bbbcbca23b5783",
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "パラグアイで雷雨により11人が死亡、80万人が飲料水なしの状態に",
+      "summary_ja": "パラグアイにおいて雷雨が発生し、11人の死者が出ている。また、80万人が飲料水を失う事態となっている。ペドロ・アリアナ大統領は、首都およびその周辺地域を対象に30日間の非常事態を宣言した。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "雷雨により11人が死亡した",
+          "80万人が飲料水を得られない状態となった",
+          "ペドロ・アリアナ大統領が首都および周辺地域に30日間の非常事態を宣言した"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "被害の全容や今後の復旧見通し",
+          "非常事態宣言の具体的な効力や実施内容"
+        ]
       },
       "title": "Thunderstorm leaves 11 dead and 800,000 without drinking water in Paraguay",
       "source_count": 1,
@@ -113,7 +263,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T17:57:24+00:00",
-      "updated_at": "2026-12-09T21:55:28.371254+00:00",
+      "updated_at": "2026-12-10T01:01:49.322065+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -155,7 +305,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T16:47:57+00:00",
-      "updated_at": "2026-12-09T21:55:28.371269+00:00",
+      "updated_at": "2026-12-10T01:01:50.468567+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -189,7 +339,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T12:29:22+00:00",
-      "updated_at": "2026-12-09T21:55:28.371286+00:00",
+      "updated_at": "2026-12-10T01:01:50.468612+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -223,7 +373,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T11:36:42+00:00",
-      "updated_at": "2026-12-09T21:55:28.371302+00:00",
+      "updated_at": "2026-12-10T01:01:50.468633+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -257,7 +407,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T11:00:38+00:00",
-      "updated_at": "2026-12-09T21:55:28.371316+00:00",
+      "updated_at": "2026-12-10T01:01:50.468653+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -291,7 +441,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T09:23:10+00:00",
-      "updated_at": "2026-12-09T21:55:28.371332+00:00",
+      "updated_at": "2026-12-10T01:01:50.468669+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -331,7 +481,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T06:20:25+00:00",
-      "updated_at": "2026-12-09T21:55:28.371350+00:00",
+      "updated_at": "2026-12-10T01:01:50.468693+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -378,7 +528,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T01:55:43+00:00",
-      "updated_at": "2026-12-09T21:55:28.371364+00:00",
+      "updated_at": "2026-12-10T01:01:50.468712+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -419,7 +569,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T01:16:30+00:00",
-      "updated_at": "2026-12-09T21:55:28.371377+00:00",
+      "updated_at": "2026-12-10T01:01:50.468730+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -460,7 +610,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T20:29:18+00:00",
-      "updated_at": "2026-12-09T21:55:28.371389+00:00",
+      "updated_at": "2026-12-10T01:01:50.468746+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -494,7 +644,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T17:18:43+00:00",
-      "updated_at": "2026-12-09T21:55:28.371402+00:00",
+      "updated_at": "2026-12-10T01:01:50.468764+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -535,7 +685,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T16:31:53+00:00",
-      "updated_at": "2026-12-09T21:55:28.371414+00:00",
+      "updated_at": "2026-12-10T01:01:50.468780+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -575,7 +725,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T08:09:19+00:00",
-      "updated_at": "2026-12-09T21:55:28.371427+00:00",
+      "updated_at": "2026-12-10T01:01:50.468798+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -617,7 +767,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T05:00:51+00:00",
-      "updated_at": "2026-12-09T21:55:28.371439+00:00",
+      "updated_at": "2026-12-10T01:01:50.468815+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -658,7 +808,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T23:28:56+00:00",
-      "updated_at": "2026-12-09T21:55:28.371451+00:00",
+      "updated_at": "2026-12-10T01:01:50.468831+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -697,7 +847,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T17:50:13+00:00",
-      "updated_at": "2026-12-09T21:55:28.371464+00:00",
+      "updated_at": "2026-12-10T01:01:50.468845+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -738,7 +888,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T11:16:18+00:00",
-      "updated_at": "2026-12-09T21:55:28.371476+00:00",
+      "updated_at": "2026-12-10T01:01:50.468858+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -780,7 +930,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T09:12:26+00:00",
-      "updated_at": "2026-12-09T21:55:28.371488+00:00",
+      "updated_at": "2026-12-10T01:01:50.468871+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -821,7 +971,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T08:07:35+00:00",
-      "updated_at": "2026-12-09T21:55:28.371501+00:00",
+      "updated_at": "2026-12-10T01:01:50.468884+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -863,7 +1013,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T04:02:28+00:00",
-      "updated_at": "2026-12-09T21:55:28.371512+00:00",
+      "updated_at": "2026-12-10T01:01:50.468898+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -903,56 +1053,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T00:04:59+00:00",
-      "updated_at": "2026-12-09T21:55:28.371524+00:00",
+      "updated_at": "2026-12-10T01:01:50.468912+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Justice on wheels: Inside Harare’s new mobile courtroom",
           "url": "https://www.aljazeera.com/news/2026/12/7/justice-on-wheels-inside-harares-new-mobile-courtroom?traffic_source=rss",
           "published_at": "2026-12-07T00:04:59+00:00"
-        }
-      ]
-    },
-    {
-      "id": "5ac924e78fa98c5e",
-      "signature": "5ac924e78fa98c5e",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "エクアドルで地すべりが発生し、家族の家が埋もれて子供5人が死亡",
-      "summary_ja": "エクアドルにおいて、エルニーニョに関連するとみられる大雨により地すべりが発生し、ある家族の家が埋もれて子供5人が死亡した。さらに、同国の沿岸部では洪水も発生し、少なくとも3人が死亡したと報じられている。これらの被害はいずれも大雨に関連していると伝えられている。",
-      "check": {
-        "agreed": [
-          "エクアドルで大雨に関連する災害が発生したこと",
-          "地すべりにより家族の家が埋まり、子供5人が死亡したこと",
-          "沿岸部での洪水等により、少なくとも計3人が死亡したこと",
-          "一連の災害がエルニーニョに関連していること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "被災した家族の具体的な身元や状況",
-          "死傷者の最終的な総数",
-          "被害を受けた地域の詳細な範囲"
-        ]
-      },
-      "title": "Five children killed as landslide buries family home in Ecuador",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Ecuador"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-06T21:17:08+00:00",
-      "updated_at": "2026-12-09T21:55:28.371535+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Five children killed as landslide buries family home in Ecuador",
-          "url": "https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador?traffic_source=rss",
-          "published_at": "2026-12-06T21:17:08+00:00"
         }
       ]
     },
@@ -987,7 +1094,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T18:55:01+00:00",
-      "updated_at": "2026-12-09T21:55:28.371547+00:00",
+      "updated_at": "2026-12-10T01:01:50.468926+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1029,7 +1136,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-04T14:55:25+00:00",
-      "updated_at": "2026-12-09T21:55:28.371559+00:00",
+      "updated_at": "2026-12-10T01:01:50.468939+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1070,7 +1177,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T19:10:57+00:00",
-      "updated_at": "2026-12-09T21:55:28.371571+00:00",
+      "updated_at": "2026-12-10T01:01:50.468952+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1110,7 +1217,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:46:35+00:00",
-      "updated_at": "2026-12-09T21:55:28.371583+00:00",
+      "updated_at": "2026-12-10T01:01:50.468965+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1151,7 +1258,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T09:28:18+00:00",
-      "updated_at": "2026-12-09T21:55:28.371594+00:00",
+      "updated_at": "2026-12-10T01:01:50.468978+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1193,7 +1300,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:31:39+00:00",
-      "updated_at": "2026-12-09T21:55:28.371605+00:00",
+      "updated_at": "2026-12-10T01:01:50.468990+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1234,7 +1341,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T17:17:36+00:00",
-      "updated_at": "2026-12-09T21:55:28.371617+00:00",
+      "updated_at": "2026-12-10T01:01:50.469002+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1274,7 +1381,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-01T17:47:29+00:00",
-      "updated_at": "2026-12-09T21:55:28.371629+00:00",
+      "updated_at": "2026-12-10T01:01:50.469015+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1315,7 +1422,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T19:37:09+00:00",
-      "updated_at": "2026-12-09T21:55:28.371640+00:00",
+      "updated_at": "2026-12-10T01:01:50.469027+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1326,8 +1433,8 @@
       ]
     },
     {
-      "id": "84a8deb1e8566bc8",
-      "signature": "84a8deb1e8566bc8",
+      "id": "7a034151eba2a2fe",
+      "signature": "7a034151eba2a2fe",
       "labels": [
         "複数社一致"
       ],
@@ -1339,39 +1446,39 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump's pressure",
+      "title": "César Chávez accused of rape and sexual misconduct involving children in 2 new lawsuits",
       "source_count": 3,
       "regions": [
         "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-09T20:09:11+00:00",
-      "updated_at": "2026-12-09T21:55:28.371663+00:00",
+      "latest_at": "2026-12-09T23:42:42+00:00",
+      "updated_at": "2026-12-10T01:01:50.469052+00:00",
       "sources": [
         {
-          "source": "The Philadelphia Inquirer",
-          "title": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump's pressure",
-          "url": "https://www.inquirer.com/business/federal-reserve-interest-rates-hike-inflation-warsh-trump-20261209.html",
-          "published_at": "2026-12-09T20:09:11+00:00"
-        },
-        {
-          "source": "Las Vegas Review-Journal",
-          "title": "Fed lifts key interest rate, signals more hikes to come, despite Trump’s pressure",
-          "url": "https://www.reviewjournal.com/news/politics-and-government/fed-lifts-key-interest-rate-signals-more-hikes-to-come-despite-trumps-pressure-3924712/",
-          "published_at": "2026-12-09T19:20:21+00:00"
-        },
-        {
           "source": "Anchorage Daily News",
-          "title": "Defying Trump demands, Fed lifts key interest rate and signals more hikes to come",
-          "url": "https://www.adn.com/business-economy/2026/12/09/trump-ramps-up-pressure-on-fed-officials-ahead-of-expected-interest-rate-hikes-today/",
-          "published_at": "2026-12-09T16:27:12+00:00"
+          "title": "César Chávez accused of rape and sexual misconduct involving children in 2 new lawsuits",
+          "url": "https://www.adn.com/nation-world/2026/12/09/more-sex-abuse-survivors-sue-groups-for-allegedly-covering-for-cesar-chavez/",
+          "published_at": "2026-12-09T23:42:42+00:00"
+        },
+        {
+          "source": "Los Angeles Times",
+          "title": "César Chávez accused of rape and sexual misconduct involving children in two new lawsuits",
+          "url": "https://www.latimes.com/california/story/2026-12-09/cesar-chavez-lawsuits-allegations",
+          "published_at": "2026-12-09T23:38:49+00:00"
+        },
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Cesar Chavez is newly accused of sexual misconduct involving children",
+          "url": "https://www.inquirer.com/news/nation-world/cesar-chavez-sexual-misconduct-children-girls-20261209.html",
+          "published_at": "2026-12-09T22:25:10+00:00"
         }
       ]
     },
     {
-      "id": "e25ecdc406fe7857",
-      "signature": "e25ecdc406fe7857",
+      "id": "db0b995cd3fbc264",
+      "signature": "db0b995cd3fbc264",
       "labels": [
         "複数社一致"
       ],
@@ -1383,7 +1490,7 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "US House passes stopgap funding bill as government shutdown looms",
+      "title": "Canada unveils new foreign policy to cut US reliance",
       "source_count": 3,
       "regions": [
         "アメリカ",
@@ -1391,32 +1498,32 @@
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-09T20:02:41+00:00",
-      "updated_at": "2026-12-09T21:55:28.371684+00:00",
+      "latest_at": "2026-12-09T23:23:27+00:00",
+      "updated_at": "2026-12-10T01:01:50.469075+00:00",
       "sources": [
         {
-          "source": "Al Jazeera English",
-          "title": "US House passes stopgap funding bill as government shutdown looms",
-          "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms?traffic_source=rss",
-          "published_at": "2026-12-09T20:02:41+00:00"
+          "source": "Anchorage Daily News",
+          "title": "Canada unveils new foreign policy to cut US reliance",
+          "url": "https://www.adn.com/nation-world/2026/12/09/canada-unveils-new-foreign-policy-to-cut-us-reliance/",
+          "published_at": "2026-12-09T23:23:27+00:00"
         },
         {
           "source": "The Philadelphia Inquirer",
-          "title": "The House passes a short-term government funding bill to avoid a looming shutdown",
-          "url": "https://www.inquirer.com/politics/nation/government-shutdown-house-funding-bill-20261209.html",
-          "published_at": "2026-12-09T19:15:39+00:00"
+          "title": "Canada unveils new foreign policy to cut U.S. reliance, building on Carney’s Davos speech",
+          "url": "https://www.inquirer.com/news/nation-world/canada-foreign-policy-us-carney-20261209.html",
+          "published_at": "2026-12-09T19:44:10+00:00"
         },
         {
-          "source": "Anchorage Daily News",
-          "title": "US House passes short-term government funding bill to avoid Friday’s looming shutdown",
-          "url": "https://www.adn.com/nation-world/2026/12/09/us-house-passes-short-term-government-funding-bill-to-avoid-fridays-looming-shutdown/",
-          "published_at": "2026-12-09T19:00:07+00:00"
+          "source": "The Guardian World",
+          "title": "Canada unveils new ‘North Star’ foreign policy plan to reduce reliance on US",
+          "url": "https://www.theguardian.com/world/2026/dec/09/canada-north-star-foreign-policy-plan-reliance-us",
+          "published_at": "2026-12-09T19:04:07+00:00"
         }
       ]
     },
     {
-      "id": "48ea95be6c1451d1",
-      "signature": "48ea95be6c1451d1",
+      "id": "5e3a587eed73550e",
+      "signature": "5e3a587eed73550e",
       "labels": [
         "複数社一致"
       ],
@@ -1428,33 +1535,245 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "U.S. existing home sales tumble to nearly 16-1/2-year low in November",
+      "title": "Megaspeed distances itself from Chinese CEO accused in scheme to divert Nvidia chips to China",
       "source_count": 3,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-09T22:31:48+00:00",
+      "updated_at": "2026-12-10T01:01:50.469099+00:00",
+      "sources": [
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Megaspeed distances itself from Chinese CEO accused in scheme to divert Nvidia chips to China",
+          "url": "https://www.inquirer.com/news/nation-world/nvidia-megaspeed-sam-shao-20261209.html",
+          "published_at": "2026-12-09T22:31:48+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Who’s the CEO allegedly working to divert Nvidia AI chips to China?",
+          "url": "https://www.aljazeera.com/news/2026/12/8/whos-the-ceo-allegedly-working-to-divert-nvidia-ai-chips-to-china?traffic_source=rss",
+          "published_at": "2026-12-08T22:18:21+00:00"
+        },
+        {
+          "source": "The Guardian World",
+          "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
+          "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
+          "published_at": "2026-12-08T20:05:39+00:00"
+        }
+      ]
+    },
+    {
+      "id": "6f85d4ab2e17ecaf",
+      "signature": "6f85d4ab2e17ecaf",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Mbappé bullies Arsenal to take a Champions League scoring record from Messi",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-10T00:27:36+00:00",
+      "updated_at": "2026-12-10T01:01:50.469126+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "Mbappé bullies Arsenal to take a Champions League scoring record from Messi",
+          "url": "https://www.adn.com/sports/national-sports/2026/12/09/mbappe-bullies-arsenal-to-take-a-champions-league-scoring-record-from-messi/",
+          "published_at": "2026-12-10T00:27:36+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Mbappe breaks Messi’s Champions League record as Real Madrid beat Arsenal",
+          "url": "https://www.aljazeera.com/sports/2026/12/9/mbappe-breaks-messis-champions-league-record-as-real-madrid-beat-arsenal?traffic_source=rss",
+          "published_at": "2026-12-09T22:10:15+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Arsenal vs Real Madrid LIVE: UEFA Champions League",
+          "url": "https://www.aljazeera.com/sports/liveblog/2026/12/9/arsenal-vs-real-madrid-live-uefa-champions-league?traffic_source=rss",
+          "published_at": "2026-12-09T16:59:56+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Arsenal vs Real Madrid: Champions League – Teams, predictions, lineups, TV",
+          "url": "https://www.aljazeera.com/sports/2026/12/8/arsenal-vs-real-madrid-champions-league-teams-predictions-lineups-tv?traffic_source=rss",
+          "published_at": "2026-12-08T19:03:05+00:00"
+        }
+      ]
+    },
+    {
+      "id": "a5e119abbc7d1d97",
+      "signature": "a5e119abbc7d1d97",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Princess Diana’s iconic black ‘revenge dress’ sells at auction for $7.2 million",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-09T23:19:03+00:00",
+      "updated_at": "2026-12-10T01:01:50.469144+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "Princess Diana’s iconic black ‘revenge dress’ sells at auction for $7.2 million",
+          "url": "https://www.adn.com/nation-world/2026/12/09/princess-dianas-iconic-black-revenge-dress-sells-at-auction-for-72-million/",
+          "published_at": "2026-12-09T23:19:03+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Princess Diana’s ‘revenge dress’ sells for $7.2m, setting a world record",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/princess-dianas-revenge-dress-sells-for-7-2m-setting-a-world-record?traffic_source=rss",
+          "published_at": "2026-12-09T22:18:06+00:00"
+        }
+      ]
+    },
+    {
+      "id": "a10bb37c230960e0",
+      "signature": "a10bb37c230960e0",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Has Australia's under-16s social media ban worked, one year on?",
+      "source_count": 2,
+      "regions": [
+        "アジア",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-09T23:09:13+00:00",
+      "updated_at": "2026-12-10T01:01:50.469165+00:00",
+      "sources": [
+        {
+          "source": "BBC Asia",
+          "title": "Has Australia's under-16s social media ban worked, one year on?",
+          "url": "https://www.bbc.co.uk/news/videos/c6x201w832edo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-09T23:09:13+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "One year on, has Australia’s social media ban for under-16s worked?",
+          "url": "https://www.aljazeera.com/news/2026/12/9/one-year-on-has-australias-social-media-ban-for-under-16s-worked?traffic_source=rss",
+          "published_at": "2026-12-09T22:59:20+00:00"
+        },
+        {
+          "source": "BBC Asia",
+          "title": "TikTok first company to be fined under Australia's social media ban",
+          "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-09T11:01:36+00:00"
+        }
+      ]
+    },
+    {
+      "id": "f11200724105ece8",
+      "signature": "f11200724105ece8",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Rubio calls Zelenskyy ‘ungrateful’ and offers grim view on Russia-Ukraine peace talks",
+      "source_count": 2,
       "regions": [
         "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-09T17:52:00+00:00",
-      "updated_at": "2026-12-09T21:55:28.371706+00:00",
+      "latest_at": "2026-12-09T23:02:32+00:00",
+      "updated_at": "2026-12-10T01:01:50.469182+00:00",
       "sources": [
         {
-          "source": "The Post and Courier",
-          "title": "U.S. existing home sales tumble to nearly 16-1/2-year low in November",
-          "url": "https://www.postandcourier.com/u-s-existing-home-sales-tumble-to-nearly-16-1-2-year-low-in-november/article_47841638-af6d-45f0-8e64-c1f5e0c5e550.html",
-          "published_at": "2026-12-09T17:52:00+00:00"
-        },
-        {
           "source": "Anchorage Daily News",
-          "title": "US home sales plunge to slowest pace in more than 16 years",
-          "url": "https://www.adn.com/business-economy/2026/12/09/us-home-sales-plunge-to-slowest-pace-in-more-than-16-years/",
-          "published_at": "2026-12-09T17:04:35+00:00"
+          "title": "Rubio calls Zelenskyy ‘ungrateful’ and offers grim view on Russia-Ukraine peace talks",
+          "url": "https://www.adn.com/nation-world/2026/12/09/rubio-calls-zelenskyy-ungrateful-and-offers-grim-view-on-russia-ukraine-peace-talks/",
+          "published_at": "2026-12-09T23:02:32+00:00"
         },
         {
-          "source": "Bangor Daily News",
-          "title": "US home sales slumped to slowest pace in more than 16 years in November",
-          "url": "https://www.bangordailynews.com/2026/12/09/business/business-housing/us-november-2026-home-sales-report/",
-          "published_at": "2026-12-09T16:11:42+00:00"
+          "source": "The Philadelphia Inquirer",
+          "title": "Rubio calls Zelensky ‘ungrateful’ and offers a grim view of talks on the Russia-Ukraine war",
+          "url": "https://www.inquirer.com/news/nation-world/marco-rubio-russia-ukraine-zelensky-ungrateful-20261209.html",
+          "published_at": "2026-12-09T21:40:16+00:00"
+        }
+      ]
+    },
+    {
+      "id": "eb96d94bfb05aecb",
+      "signature": "eb96d94bfb05aecb",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Jimmy V Classic winners, losers: Boumtje Boumtje, Thomas Jr. have breakout nights",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-09T22:30:00+00:00",
+      "updated_at": "2026-12-10T01:01:50.469199+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Jimmy V Classic winners, losers: Boumtje Boumtje, Thomas Jr. have breakout nights",
+          "url": "https://www.stltoday.com/sports/college/basketball/men/article_94eb642f-744a-5718-8f4e-5e687eaf244b.html",
+          "published_at": "2026-12-09T22:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Jimmy V Classic winners, losers: Boumtje Boumtje, Thomas Jr. have breakout nights",
+          "url": "https://buffalonews.com/sports/college/basketball/men/article_5ef78422-20b3-5512-9afc-ed6b673935b5.html",
+          "published_at": "2026-12-09T22:30:00+00:00"
         }
       ]
     },
@@ -1480,7 +1799,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-09T21:00:08+00:00",
-      "updated_at": "2026-12-09T21:55:28.371723+00:00",
+      "updated_at": "2026-12-10T01:01:50.469215+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1518,7 +1837,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-09T20:30:08+00:00",
-      "updated_at": "2026-12-09T21:55:28.371739+00:00",
+      "updated_at": "2026-12-10T01:01:50.469232+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1556,7 +1875,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-09T20:30:00+00:00",
-      "updated_at": "2026-12-09T21:55:28.371759+00:00",
+      "updated_at": "2026-12-10T01:01:50.469248+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1573,8 +1892,8 @@
       ]
     },
     {
-      "id": "c5ad1bb1871426bd",
-      "signature": "c5ad1bb1871426bd",
+      "id": "4104fb10e2edefb4",
+      "signature": "4104fb10e2edefb4",
       "labels": [
         "複数社一致"
       ],
@@ -1586,72 +1905,33 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Canada unveils new foreign policy to cut U.S. reliance, building on Carney’s Davos speech",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-09T19:44:10+00:00",
-      "updated_at": "2026-12-09T21:55:28.371775+00:00",
-      "sources": [
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Canada unveils new foreign policy to cut U.S. reliance, building on Carney’s Davos speech",
-          "url": "https://www.inquirer.com/news/nation-world/canada-foreign-policy-us-carney-20261209.html",
-          "published_at": "2026-12-09T19:44:10+00:00"
-        },
-        {
-          "source": "The Guardian World",
-          "title": "Canada unveils new ‘North Star’ foreign policy plan to reduce reliance on US",
-          "url": "https://www.theguardian.com/world/2026/dec/09/canada-north-star-foreign-policy-plan-reliance-us",
-          "published_at": "2026-12-09T19:04:07+00:00"
-        }
-      ]
-    },
-    {
-      "id": "e77d8831e1bab36e",
-      "signature": "e77d8831e1bab36e",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Colorado State releases documents supporting decision to fire football coach Jim Mora",
+      "title": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump's pressure",
       "source_count": 2,
       "regions": [
         "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-09T18:30:00+00:00",
-      "updated_at": "2026-12-09T21:55:28.371791+00:00",
+      "latest_at": "2026-12-09T20:09:11+00:00",
+      "updated_at": "2026-12-10T01:01:50.469265+00:00",
       "sources": [
         {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Colorado State releases documents supporting decision to fire football coach Jim Mora",
-          "url": "https://www.stltoday.com/sports/college/football/article_9813a2d8-4178-5161-8708-0a2e63fbf712.html",
-          "published_at": "2026-12-09T18:30:00+00:00"
+          "source": "The Philadelphia Inquirer",
+          "title": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump's pressure",
+          "url": "https://www.inquirer.com/business/federal-reserve-interest-rates-hike-inflation-warsh-trump-20261209.html",
+          "published_at": "2026-12-09T20:09:11+00:00"
         },
         {
-          "source": "The Buffalo News",
-          "title": "Colorado State releases documents supporting decision to fire football coach Jim Mora",
-          "url": "https://buffalonews.com/sports/college/football/article_81b352b3-0227-5bd3-93d0-321a535a3d2f.html",
-          "published_at": "2026-12-09T18:30:00+00:00"
+          "source": "Las Vegas Review-Journal",
+          "title": "Fed lifts key interest rate, signals more hikes to come, despite Trump’s pressure",
+          "url": "https://www.reviewjournal.com/news/politics-and-government/fed-lifts-key-interest-rate-signals-more-hikes-to-come-despite-trumps-pressure-3924712/",
+          "published_at": "2026-12-09T19:20:21+00:00"
         }
       ]
     },
     {
-      "id": "ac34374705d59665",
-      "signature": "ac34374705d59665",
+      "id": "7ad2a7e312f8c3b7",
+      "signature": "7ad2a7e312f8c3b7",
       "labels": [
         "複数社一致"
       ],
@@ -1663,7 +1943,7 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "House report says CIA belittled Havana syndrome victims",
+      "title": "US House passes stopgap funding bill as government shutdown looms",
       "source_count": 2,
       "regions": [
         "アメリカ",
@@ -1671,20 +1951,20 @@
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-09T16:40:00+00:00",
-      "updated_at": "2026-12-09T21:55:28.371807+00:00",
+      "latest_at": "2026-12-09T20:02:41+00:00",
+      "updated_at": "2026-12-10T01:01:50.469281+00:00",
       "sources": [
         {
-          "source": "Honolulu Star-Advertiser",
-          "title": "House report says CIA belittled Havana syndrome victims",
-          "url": "https://www.staradvertiser.com/2026/12/09/breaking-news/house-report-says-cia-belittled-havana-syndrome-victims/",
-          "published_at": "2026-12-09T16:40:00+00:00"
+          "source": "Al Jazeera English",
+          "title": "US House passes stopgap funding bill as government shutdown looms",
+          "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms?traffic_source=rss",
+          "published_at": "2026-12-09T20:02:41+00:00"
         },
         {
-          "source": "The Guardian World",
-          "title": "CIA downplayed Havana syndrome medical findings, House committee report finds",
-          "url": "https://www.theguardian.com/world/2026/dec/09/havana-syndrome-house-committee-report-findings-cia",
-          "published_at": "2026-12-09T05:03:03+00:00"
+          "source": "The Philadelphia Inquirer",
+          "title": "The House passes a short-term government funding bill to avoid a looming shutdown",
+          "url": "https://www.inquirer.com/politics/nation/government-shutdown-house-funding-bill-20261209.html",
+          "published_at": "2026-12-09T19:15:39+00:00"
         }
       ]
     },
@@ -1711,7 +1991,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-08T05:53:01+00:00",
-      "updated_at": "2026-12-09T21:55:28.371824+00:00",
+      "updated_at": "2026-12-10T01:01:50.469297+00:00",
       "sources": [
         {
           "source": "BBC Asia",
