@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-10T04:34:55.533460+00:00",
+  "generated_at": "2026-12-10T07:27:48.408782+00:00",
   "api_usage": {
     "date": "2026-12-10",
-    "calls": 21,
+    "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 44,
+  "count": 42,
   "drafts": [
     {
       "id": "1842df53358e3696",
@@ -39,7 +39,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T04:08:43+00:00",
-      "updated_at": "2026-12-10T04:34:49.504946+00:00",
+      "updated_at": "2026-12-10T07:27:47.232102+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -97,7 +97,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T10:33:42+00:00",
-      "updated_at": "2026-12-10T04:34:50.652941+00:00",
+      "updated_at": "2026-12-10T07:27:47.232156+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -110,6 +110,116 @@
           "title": "Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13",
           "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
           "published_at": "2026-12-09T02:02:32+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10be2fa39f9cc183",
+      "signature": "10be2fa39f9cc183",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "パラグアイの首都を強力な嵐が直撃し、少なくとも12人が死亡",
+      "summary_ja": "パラグアイのアスンシオンを激しい嵐が直撃し、少なくとも12人が死亡したと報じられている。この嵐の影響により、大部分の地域で停電が発生しているという。",
+      "check": {
+        "agreed": [
+          "パラグアイの首都アスンシオンが強力な嵐に見舞われたこと",
+          "少なくとも12人が死亡したこと",
+          "大規模な停電が発生したこと"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "嵐による死者数がさらに増加する可能性",
+          "停電の具体的な復旧見込み時期",
+          "インフラストラクチャーに対する具体的な被害総額や規模"
+        ]
+      },
+      "title": "At least 12 dead as powerful storm hits Paraguay’s capital",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Paraguay"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-10T07:06:52+00:00",
+      "updated_at": "2026-12-10T07:27:47.232176+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "At least 12 dead as powerful storm hits Paraguay’s capital",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_at-least-12-dead-as-powerful-storm-hits-paraguay-101226?traffic_source=rss",
+          "published_at": "2026-12-10T07:06:52+00:00"
+        }
+      ]
+    },
+    {
+      "id": "967bce3c30f68a39",
+      "signature": "967bce3c30f68a39",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Is Lebanon’s political system reaching breaking point?",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Lebanon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-10T05:24:44+00:00",
+      "updated_at": "2026-12-10T07:27:48.408226+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Is Lebanon’s political system reaching breaking point?",
+          "url": "https://www.aljazeera.com/opinions/2026/12/10/is-lebanons-political-system-reaching-breaking-point?traffic_source=rss",
+          "published_at": "2026-12-10T05:24:44+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c077d603382a4bf5",
+      "signature": "c077d603382a4bf5",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "‘Half country’: Iran-Azerbaijan ties sour following Aliyev’s US visit",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Azerbaijan"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-10T05:03:17+00:00",
+      "updated_at": "2026-12-10T07:27:48.408262+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "‘Half country’: Iran-Azerbaijan ties sour following Aliyev’s US visit",
+          "url": "https://www.aljazeera.com/news-analysis/2026/12/10/half-country-iran-azerbaijan-ties-sour-following-aliyevs-us-visit?traffic_source=rss",
+          "published_at": "2026-12-10T05:03:17+00:00"
         }
       ]
     },
@@ -143,7 +253,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T03:15:00+00:00",
-      "updated_at": "2026-12-10T04:34:50.652981+00:00",
+      "updated_at": "2026-12-10T07:27:48.408278+00:00",
       "sources": [
         {
           "source": "The Post and Courier",
@@ -185,7 +295,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T01:16:11+00:00",
-      "updated_at": "2026-12-10T04:34:51.648060+00:00",
+      "updated_at": "2026-12-10T07:27:48.408294+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -226,7 +336,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T01:15:44+00:00",
-      "updated_at": "2026-12-10T04:34:52.665619+00:00",
+      "updated_at": "2026-12-10T07:27:48.408310+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -267,54 +377,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T00:01:12+00:00",
-      "updated_at": "2026-12-10T04:34:53.703668+00:00",
+      "updated_at": "2026-12-10T07:27:48.408324+00:00",
       "sources": [
         {
           "source": "The Guardian World",
           "title": "Fiji and Papua New Guinea droughts caused by El Niño, say scientists",
           "url": "https://www.theguardian.com/environment/2026/dec/10/fiji-papua-new-guinea-droughts-el-nino-climate-change",
           "published_at": "2026-12-10T00:01:12+00:00"
-        }
-      ]
-    },
-    {
-      "id": "8f77b305c88c45b0",
-      "signature": "8f77b305c88c45b0",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "Foraの予約データに基づく2027年の注目渡航先",
-      "summary_ja": "旅行代理店Fora Travelの予約データによると、2027年の主な注目渡航先には中国、マルタ、スロベニアが含まれている。これらの地域への関心は、冒険的な旅行トレンド、新しいホテルの開業、および航空路線の増加によって高まっていると報じられている。",
-      "check": {
-        "agreed": [
-          "Fora Travelの予約データに基づいて2027年の注目渡航先が挙げられている点",
-          "主な渡航先として中国、マルタ、スロベニアが含まれている点",
-          "人気の背景として冒険的な旅行トレンド、新ホテルの開業、航空路線の増加が挙げられている点"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "他のメディアやデータ源による同様の予測や裏付け",
-          "挙げられた国々における具体的な客数や予約増加率の数値"
-        ]
-      },
-      "title": "The hottest destinations for 2027, according to Fora booking data",
-      "source_count": 1,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [
-        "Malta"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-09T21:30:08+00:00",
-      "updated_at": "2026-12-10T04:34:53.703703+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "The hottest destinations for 2027, according to Fora booking data",
-          "url": "https://www.stltoday.com/life-entertainment/nation-world/travel/article_dc856be5-6138-519b-b6c8-baf25e76dce3.html",
-          "published_at": "2026-12-09T21:30:08+00:00"
         }
       ]
     },
@@ -349,7 +418,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T17:57:24+00:00",
-      "updated_at": "2026-12-10T04:34:53.703721+00:00",
+      "updated_at": "2026-12-10T07:27:48.408337+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -384,17 +453,17 @@
       "title": "Senegal protesters demand easier access to EU visas after migrant boat tragedy",
       "source_count": 1,
       "regions": [
-        "アフリカ"
+        "ヨーロッパ"
       ],
       "countries": [
         "Senegal"
       ],
       "priority": true,
       "latest_at": "2026-12-09T16:47:57+00:00",
-      "updated_at": "2026-12-10T04:34:53.703735+00:00",
+      "updated_at": "2026-12-10T07:27:48.408350+00:00",
       "sources": [
         {
-          "source": "BBC Africa",
+          "source": "BBC Europe",
           "title": "Senegal protesters demand easier access to EU visas after migrant boat tragedy",
           "url": "https://www.bbc.co.uk/news/articles/crly59jz31y0o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-09T16:47:57+00:00"
@@ -430,7 +499,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T12:29:22+00:00",
-      "updated_at": "2026-12-10T04:34:53.703749+00:00",
+      "updated_at": "2026-12-10T07:27:48.408362+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -471,7 +540,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T11:36:42+00:00",
-      "updated_at": "2026-12-10T04:34:54.530398+00:00",
+      "updated_at": "2026-12-10T07:27:48.408375+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -505,7 +574,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T11:00:38+00:00",
-      "updated_at": "2026-12-10T04:34:55.532958+00:00",
+      "updated_at": "2026-12-10T07:27:48.408386+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -539,7 +608,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T09:23:10+00:00",
-      "updated_at": "2026-12-10T04:34:55.532992+00:00",
+      "updated_at": "2026-12-10T07:27:48.408399+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -579,7 +648,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T06:20:25+00:00",
-      "updated_at": "2026-12-10T04:34:55.533011+00:00",
+      "updated_at": "2026-12-10T07:27:48.408416+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -626,7 +695,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T01:55:43+00:00",
-      "updated_at": "2026-12-10T04:34:55.533025+00:00",
+      "updated_at": "2026-12-10T07:27:48.408429+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -667,7 +736,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T01:16:30+00:00",
-      "updated_at": "2026-12-10T04:34:55.533036+00:00",
+      "updated_at": "2026-12-10T07:27:48.408442+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -708,7 +777,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T20:29:18+00:00",
-      "updated_at": "2026-12-10T04:34:55.533048+00:00",
+      "updated_at": "2026-12-10T07:27:48.408454+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -742,7 +811,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T17:18:43+00:00",
-      "updated_at": "2026-12-10T04:34:55.533060+00:00",
+      "updated_at": "2026-12-10T07:27:48.408467+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -783,7 +852,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T16:31:53+00:00",
-      "updated_at": "2026-12-10T04:34:55.533070+00:00",
+      "updated_at": "2026-12-10T07:27:48.408479+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -823,7 +892,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T08:09:19+00:00",
-      "updated_at": "2026-12-10T04:34:55.533082+00:00",
+      "updated_at": "2026-12-10T07:27:48.408490+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -865,7 +934,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T05:00:51+00:00",
-      "updated_at": "2026-12-10T04:34:55.533093+00:00",
+      "updated_at": "2026-12-10T07:27:48.408503+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -906,7 +975,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T23:28:56+00:00",
-      "updated_at": "2026-12-10T04:34:55.533105+00:00",
+      "updated_at": "2026-12-10T07:27:48.408515+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -945,7 +1014,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T17:50:13+00:00",
-      "updated_at": "2026-12-10T04:34:55.533115+00:00",
+      "updated_at": "2026-12-10T07:27:48.408527+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -986,7 +1055,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T11:16:18+00:00",
-      "updated_at": "2026-12-10T04:34:55.533126+00:00",
+      "updated_at": "2026-12-10T07:27:48.408539+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1028,7 +1097,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T09:12:26+00:00",
-      "updated_at": "2026-12-10T04:34:55.533136+00:00",
+      "updated_at": "2026-12-10T07:27:48.408551+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1069,55 +1138,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T08:07:35+00:00",
-      "updated_at": "2026-12-10T04:34:55.533146+00:00",
+      "updated_at": "2026-12-10T07:27:48.408563+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "US military attacks LPG tanker in Gulf of Oman",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-military-attacks-lpg-tanker-in-gulf-of-oman?traffic_source=rss",
           "published_at": "2026-12-07T08:07:35+00:00"
-        }
-      ]
-    },
-    {
-      "id": "4ac846754b3e08f3",
-      "signature": "4ac846754b3e08f3",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "エクアドル警察、独裁政権時代の殺人に関与した元チリ警察少佐を逮捕",
-      "summary_ja": "エクアドルの内相によると、53年前に発生した殺人事件に関連して指名手配されていた元チリ警察官がエクアドルで逮捕された。この事件は独裁政権時代のものであると報じられている。公開された情報はこれらの一連の事実にとどまっている。",
-      "check": {
-        "agreed": [
-          "エクアドルで元チリ警察官が逮捕されたこと",
-          "逮捕の理由は独裁政権時代の殺人に関するものであること",
-          "容疑となった事件は約53年前のものであること",
-          "エクアドルの内相がこの件について言及していること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "元警察官のその後の身柄の引き渡しに関する詳細",
-          "被害者の具体的な身元や事件の詳細な経緯"
-        ]
-      },
-      "title": "Ecuador arrests former Chilean police major over dictatorship-era murders",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Ecuador"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-07T04:02:28+00:00",
-      "updated_at": "2026-12-10T04:34:55.533158+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Ecuador arrests former Chilean police major over dictatorship-era murders",
-          "url": "https://www.aljazeera.com/news/2026/12/7/ecuador-arrests-former-chilean-police-major-over-dictatorship-era-murders?traffic_source=rss",
-          "published_at": "2026-12-07T04:02:28+00:00"
         }
       ]
     },
@@ -1152,7 +1179,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T18:55:01+00:00",
-      "updated_at": "2026-12-10T04:34:55.533168+00:00",
+      "updated_at": "2026-12-10T07:27:48.408574+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1193,7 +1220,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T19:10:57+00:00",
-      "updated_at": "2026-12-10T04:34:55.533178+00:00",
+      "updated_at": "2026-12-10T07:27:48.408586+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1233,7 +1260,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:46:35+00:00",
-      "updated_at": "2026-12-10T04:34:55.533190+00:00",
+      "updated_at": "2026-12-10T07:27:48.408597+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1274,7 +1301,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T09:28:18+00:00",
-      "updated_at": "2026-12-10T04:34:55.533200+00:00",
+      "updated_at": "2026-12-10T07:27:48.408609+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1316,7 +1343,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:31:39+00:00",
-      "updated_at": "2026-12-10T04:34:55.533211+00:00",
+      "updated_at": "2026-12-10T07:27:48.408620+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1357,54 +1384,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T17:17:36+00:00",
-      "updated_at": "2026-12-10T04:34:55.533222+00:00",
+      "updated_at": "2026-12-10T07:27:48.408632+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
           "title": "Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
           "url": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-02T17:17:36+00:00"
-        }
-      ]
-    },
-    {
-      "id": "5be495a738e44873",
-      "signature": "5be495a738e44873",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "レバノン、化学兵器攻撃に関連して指名手配されていたシリアの元将軍を拘束",
-      "summary_ja": "レバノン当局が、シリアの化学兵器計画を監督し、失脚したバッシャール・アサド前大統領の高級顧問を務めていたバッサム・アル・ハッサン元将軍を拘束したと報じられている。同氏は化学兵器攻撃に関連して指名手配されていた。今回の報道は2026年11月30日に公開された。",
-      "check": {
-        "agreed": [
-          "バッサム・アル・ハッサン元将軍がレバノンで拘束された",
-          "同氏はシリアの化学兵器計画を監督し、アサド前大統領の高級顧問であった",
-          "同氏は化学兵器攻撃に関連して指名手配されていた"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "拘束された具体的な日時や場所の詳細",
-          "今後の身柄の引き渡しや法的手続きに関する方針"
-        ]
-      },
-      "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
-      "source_count": 1,
-      "regions": [
-        "中東"
-      ],
-      "countries": [
-        "Lebanon"
-      ],
-      "priority": true,
-      "latest_at": "2026-11-30T19:37:09+00:00",
-      "updated_at": "2026-12-10T04:34:55.533232+00:00",
-      "sources": [
-        {
-          "source": "BBC Middle East",
-          "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
-          "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-11-30T19:37:09+00:00"
         }
       ]
     },
@@ -1430,7 +1416,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-09T23:42:42+00:00",
-      "updated_at": "2026-12-10T04:34:55.533256+00:00",
+      "updated_at": "2026-12-10T07:27:48.408653+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1475,7 +1461,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-09T22:31:48+00:00",
-      "updated_at": "2026-12-10T04:34:55.533277+00:00",
+      "updated_at": "2026-12-10T07:27:48.408674+00:00",
       "sources": [
         {
           "source": "The Philadelphia Inquirer",
@@ -1520,7 +1506,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-10T00:27:36+00:00",
-      "updated_at": "2026-12-10T04:34:55.533303+00:00",
+      "updated_at": "2026-12-10T07:27:48.408701+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1549,6 +1535,45 @@
       ]
     },
     {
+      "id": "1ad39f6abf9a0e69",
+      "signature": "1ad39f6abf9a0e69",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "What can Germany's far-right AfD do with its new power in the east?",
+      "source_count": 2,
+      "regions": [
+        "ヨーロッパ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-10T00:26:50+00:00",
+      "updated_at": "2026-12-10T07:27:48.408718+00:00",
+      "sources": [
+        {
+          "source": "BBC Europe",
+          "title": "What can Germany's far-right AfD do with its new power in the east?",
+          "url": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-10T00:26:50+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Why has the far-right won power in Germany?",
+          "url": "https://www.aljazeera.com/video/inside-story/2026/12/9/why-has-the-far-right-won-power-in?traffic_source=rss",
+          "published_at": "2026-12-09T18:48:59+00:00"
+        }
+      ]
+    },
+    {
       "id": "7e38417ceaa742ba",
       "signature": "7e38417ceaa742ba",
       "labels": [
@@ -1571,7 +1596,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-09T23:23:27+00:00",
-      "updated_at": "2026-12-10T04:34:55.533319+00:00",
+      "updated_at": "2026-12-10T07:27:48.408733+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1610,7 +1635,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-09T23:19:03+00:00",
-      "updated_at": "2026-12-10T04:34:55.533333+00:00",
+      "updated_at": "2026-12-10T07:27:48.408749+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1649,7 +1674,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-09T23:09:13+00:00",
-      "updated_at": "2026-12-10T04:34:55.533348+00:00",
+      "updated_at": "2026-12-10T07:27:48.408764+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1662,44 +1687,6 @@
           "title": "One year on, has Australia’s social media ban for under-16s worked?",
           "url": "https://www.aljazeera.com/news/2026/12/9/one-year-on-has-australias-social-media-ban-for-under-16s-worked?traffic_source=rss",
           "published_at": "2026-12-09T22:59:20+00:00"
-        }
-      ]
-    },
-    {
-      "id": "f11200724105ece8",
-      "signature": "f11200724105ece8",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Rubio calls Zelenskyy ‘ungrateful’ and offers grim view on Russia-Ukraine peace talks",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-09T23:02:32+00:00",
-      "updated_at": "2026-12-10T04:34:55.533364+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "Rubio calls Zelenskyy ‘ungrateful’ and offers grim view on Russia-Ukraine peace talks",
-          "url": "https://www.adn.com/nation-world/2026/12/09/rubio-calls-zelenskyy-ungrateful-and-offers-grim-view-on-russia-ukraine-peace-talks/",
-          "published_at": "2026-12-09T23:02:32+00:00"
-        },
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Rubio calls Zelensky ‘ungrateful’ and offers a grim view of talks on the Russia-Ukraine war",
-          "url": "https://www.inquirer.com/news/nation-world/marco-rubio-russia-ukraine-zelensky-ungrateful-20261209.html",
-          "published_at": "2026-12-09T21:40:16+00:00"
         }
       ]
     },
@@ -1725,7 +1712,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-09T22:30:00+00:00",
-      "updated_at": "2026-12-10T04:34:55.533399+00:00",
+      "updated_at": "2026-12-10T07:27:48.408779+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1738,83 +1725,6 @@
           "title": "Jimmy V Classic winners, losers: Boumtje Boumtje, Thomas Jr. have breakout nights",
           "url": "https://buffalonews.com/sports/college/basketball/men/article_5ef78422-20b3-5512-9afc-ed6b673935b5.html",
           "published_at": "2026-12-09T22:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "0df017dc325ca410",
-      "signature": "0df017dc325ca410",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Survey: Few Americans with good, fair or poor credit say they have plenty of credit card options",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-09T21:00:08+00:00",
-      "updated_at": "2026-12-10T04:34:55.533425+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Survey: Few Americans with good, fair or poor credit say they have plenty of credit card options",
-          "url": "https://www.stltoday.com/news/nation-world/business/personal-finance/article_9c88affb-e52d-5a2b-a8c5-863f63776cfb.html",
-          "published_at": "2026-12-09T21:00:08+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Survey: Few Americans with good, fair or poor credit say they have plenty of credit card options",
-          "url": "https://buffalonews.com/news/nation-world/business/personal-finance/article_df3b4f61-5809-5af3-83ea-68a2a080cc10.html",
-          "published_at": "2026-12-09T21:00:08+00:00"
-        }
-      ]
-    },
-    {
-      "id": "295434856bc277b5",
-      "signature": "295434856bc277b5",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Australia police arrest accountant accused of spying for China",
-      "source_count": 2,
-      "regions": [
-        "アジア",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-08T05:53:01+00:00",
-      "updated_at": "2026-12-10T04:34:55.533455+00:00",
-      "sources": [
-        {
-          "source": "BBC Asia",
-          "title": "Australia police arrest accountant accused of spying for China",
-          "url": "https://www.bbc.co.uk/news/articles/c6qx5ln2prvno?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-08T05:53:01+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Australian police arrest citizen accused of spying for China",
-          "url": "https://www.aljazeera.com/news/2026/12/8/australian-police-arrest-citizen-accused-of-spying-for-china?traffic_source=rss",
-          "published_at": "2026-12-08T02:29:42+00:00"
         }
       ]
     }
