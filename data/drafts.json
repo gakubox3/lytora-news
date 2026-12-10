@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-10T19:02:03.294991+00:00",
+  "generated_at": "2026-12-10T22:03:58.748675+00:00",
   "api_usage": {
     "date": "2026-12-10",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 41,
+  "count": 43,
   "drafts": [
     {
       "id": "380489fa923922d3",
@@ -33,7 +33,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T06:07:39+00:00",
-      "updated_at": "2026-12-10T19:02:03.294577+00:00",
+      "updated_at": "2026-12-10T22:03:58.748318+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -97,7 +97,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T10:33:42+00:00",
-      "updated_at": "2026-12-10T19:02:03.294606+00:00",
+      "updated_at": "2026-12-10T22:03:58.748349+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -110,6 +110,142 @@
           "title": "Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13",
           "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
           "published_at": "2026-12-09T02:02:32+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b453f2decd176083",
+      "signature": "b453f2decd176083",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "US ends temporary legal status for Lebanon despite ongoing Israeli invasion",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Lebanon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-10T21:23:28+00:00",
+      "updated_at": "2026-12-10T22:03:58.748362+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "US ends temporary legal status for Lebanon despite ongoing Israeli invasion",
+          "url": "https://www.aljazeera.com/news/2026/12/10/us-ends-temporary-legal-status-for-lebanon-despite-ongoing-israeli-invasion?traffic_source=rss",
+          "published_at": "2026-12-10T21:23:28+00:00"
+        }
+      ]
+    },
+    {
+      "id": "797bb5a221a5a73a",
+      "signature": "797bb5a221a5a73a",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Judge orders decades in prison for man who committed deadly New Year’s Eve robbery spree",
+      "source_count": 1,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [
+        "Jordan"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-10T20:27:06+00:00",
+      "updated_at": "2026-12-10T22:03:58.748372+00:00",
+      "sources": [
+        {
+          "source": "Las Vegas Review-Journal",
+          "title": "Judge orders decades in prison for man who committed deadly New Year’s Eve robbery spree",
+          "url": "https://www.reviewjournal.com/crime/courts/judge-orders-decades-in-prison-for-man-who-committed-deadly-new-years-eve-robbery-spree-3925230/",
+          "published_at": "2026-12-10T20:27:06+00:00"
+        }
+      ]
+    },
+    {
+      "id": "546a4a3bd02e6eae",
+      "signature": "546a4a3bd02e6eae",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Women in Yemen face growing hardship as war rages on",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Yemen"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-10T20:12:28+00:00",
+      "updated_at": "2026-12-10T22:03:58.748380+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Women in Yemen face growing hardship as war rages on",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/women-in-yemen-face-growing-hardship-as-war-rages-on?traffic_source=rss",
+          "published_at": "2026-12-10T20:12:28+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c01db9842e2a46c9",
+      "signature": "c01db9842e2a46c9",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "For the 4th time in his 16 seasons, Cam Jordan is the Saints Walter Payton Man of the Year",
+      "source_count": 1,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [
+        "Jordan"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-10T16:49:00+00:00",
+      "updated_at": "2026-12-10T22:03:58.748388+00:00",
+      "sources": [
+        {
+          "source": "The Times-Picayune",
+          "title": "For the 4th time in his 16 seasons, Cam Jordan is the Saints Walter Payton Man of the Year",
+          "url": "https://www.nola.com/sports/saints/for-the-4th-time-in-his-16-seasons-cam-jordan-is-the-saints-walter-payton/article_10f51734-898d-4387-9859-7e82694ce27b.html",
+          "published_at": "2026-12-10T16:49:00+00:00"
         }
       ]
     },
@@ -137,7 +273,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:56:29+00:00",
-      "updated_at": "2026-12-10T19:02:03.294621+00:00",
+      "updated_at": "2026-12-10T22:03:58.748395+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -171,7 +307,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:18:59+00:00",
-      "updated_at": "2026-12-10T19:02:03.294634+00:00",
+      "updated_at": "2026-12-10T22:03:58.748404+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -213,7 +349,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T07:06:52+00:00",
-      "updated_at": "2026-12-10T19:02:03.294645+00:00",
+      "updated_at": "2026-12-10T22:03:58.748411+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -247,7 +383,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T05:24:44+00:00",
-      "updated_at": "2026-12-10T19:02:03.294655+00:00",
+      "updated_at": "2026-12-10T22:03:58.748419+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -281,7 +417,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T05:03:17+00:00",
-      "updated_at": "2026-12-10T19:02:03.294663+00:00",
+      "updated_at": "2026-12-10T22:03:58.748426+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -323,7 +459,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T01:16:11+00:00",
-      "updated_at": "2026-12-10T19:02:03.294673+00:00",
+      "updated_at": "2026-12-10T22:03:58.748432+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -364,7 +500,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T01:15:44+00:00",
-      "updated_at": "2026-12-10T19:02:03.294682+00:00",
+      "updated_at": "2026-12-10T22:03:58.748438+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -405,7 +541,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T00:01:12+00:00",
-      "updated_at": "2026-12-10T19:02:03.294691+00:00",
+      "updated_at": "2026-12-10T22:03:58.748445+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -446,7 +582,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T17:57:24+00:00",
-      "updated_at": "2026-12-10T19:02:03.294700+00:00",
+      "updated_at": "2026-12-10T22:03:58.748452+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -488,7 +624,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T16:47:57+00:00",
-      "updated_at": "2026-12-10T19:02:03.294709+00:00",
+      "updated_at": "2026-12-10T22:03:58.748458+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -527,7 +663,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T12:29:22+00:00",
-      "updated_at": "2026-12-10T19:02:03.294718+00:00",
+      "updated_at": "2026-12-10T22:03:58.748465+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -568,7 +704,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T11:36:42+00:00",
-      "updated_at": "2026-12-10T19:02:03.294727+00:00",
+      "updated_at": "2026-12-10T22:03:58.748471+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -602,7 +738,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T11:00:38+00:00",
-      "updated_at": "2026-12-10T19:02:03.294735+00:00",
+      "updated_at": "2026-12-10T22:03:58.748478+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -636,7 +772,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T09:23:10+00:00",
-      "updated_at": "2026-12-10T19:02:03.294743+00:00",
+      "updated_at": "2026-12-10T22:03:58.748484+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -676,7 +812,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T06:20:25+00:00",
-      "updated_at": "2026-12-10T19:02:03.294755+00:00",
+      "updated_at": "2026-12-10T22:03:58.748493+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -723,7 +859,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T01:55:43+00:00",
-      "updated_at": "2026-12-10T19:02:03.294764+00:00",
+      "updated_at": "2026-12-10T22:03:58.748499+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -764,7 +900,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T01:16:30+00:00",
-      "updated_at": "2026-12-10T19:02:03.294776+00:00",
+      "updated_at": "2026-12-10T22:03:58.748505+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -805,7 +941,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T20:29:18+00:00",
-      "updated_at": "2026-12-10T19:02:03.294784+00:00",
+      "updated_at": "2026-12-10T22:03:58.748511+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -839,7 +975,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T17:18:43+00:00",
-      "updated_at": "2026-12-10T19:02:03.294792+00:00",
+      "updated_at": "2026-12-10T22:03:58.748517+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -880,7 +1016,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T16:31:53+00:00",
-      "updated_at": "2026-12-10T19:02:03.294800+00:00",
+      "updated_at": "2026-12-10T22:03:58.748523+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -920,7 +1056,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T08:09:19+00:00",
-      "updated_at": "2026-12-10T19:02:03.294809+00:00",
+      "updated_at": "2026-12-10T22:03:58.748529+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -962,7 +1098,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T05:00:51+00:00",
-      "updated_at": "2026-12-10T19:02:03.294817+00:00",
+      "updated_at": "2026-12-10T22:03:58.748537+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1003,7 +1139,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T23:28:56+00:00",
-      "updated_at": "2026-12-10T19:02:03.294825+00:00",
+      "updated_at": "2026-12-10T22:03:58.748543+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1044,7 +1180,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T11:16:18+00:00",
-      "updated_at": "2026-12-10T19:02:03.294833+00:00",
+      "updated_at": "2026-12-10T22:03:58.748550+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1085,7 +1221,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T18:55:01+00:00",
-      "updated_at": "2026-12-10T19:02:03.294841+00:00",
+      "updated_at": "2026-12-10T22:03:58.748557+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1126,7 +1262,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T19:10:57+00:00",
-      "updated_at": "2026-12-10T19:02:03.294849+00:00",
+      "updated_at": "2026-12-10T22:03:58.748563+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1166,7 +1302,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:46:35+00:00",
-      "updated_at": "2026-12-10T19:02:03.294857+00:00",
+      "updated_at": "2026-12-10T22:03:58.748569+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1207,7 +1343,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T09:28:18+00:00",
-      "updated_at": "2026-12-10T19:02:03.294865+00:00",
+      "updated_at": "2026-12-10T22:03:58.748575+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1249,7 +1385,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:31:39+00:00",
-      "updated_at": "2026-12-10T19:02:03.294873+00:00",
+      "updated_at": "2026-12-10T22:03:58.748582+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1290,13 +1426,164 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T17:17:36+00:00",
-      "updated_at": "2026-12-10T19:02:03.294881+00:00",
+      "updated_at": "2026-12-10T22:03:58.748589+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
           "title": "Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
           "url": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-02T17:17:36+00:00"
+        }
+      ]
+    },
+    {
+      "id": "a76af080b49f8218",
+      "signature": "a76af080b49f8218",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Gadi Eisenkot wins vote to become new prime minister of Israel",
+      "source_count": 5,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-10T21:08:34+00:00",
+      "updated_at": "2026-12-10T22:03:58.748612+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Gadi Eisenkot wins vote to become new prime minister of Israel",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-wins-vote-to-become-new-prime-minister-of-israel?traffic_source=rss",
+          "published_at": "2026-12-10T21:08:34+00:00"
+        },
+        {
+          "source": "Las Vegas Review-Journal",
+          "title": "Netanyahu unseated as Israel’s prime minister; Eisenkot wins vote",
+          "url": "https://www.reviewjournal.com/news/nation-and-world/netanyahu-unseated-as-israels-prime-minister-eisenkot-wins-vote-3925240/",
+          "published_at": "2026-12-10T20:47:25+00:00"
+        },
+        {
+          "source": "Anchorage Daily News",
+          "title": "Eisenkot topples Netanyahu to become Israel’s new prime minister",
+          "url": "https://www.adn.com/nation-world/2026/12/10/eisenkot-topples-netanyahu-to-become-israels-new-prime-minister/",
+          "published_at": "2026-12-10T20:32:18+00:00"
+        },
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Israel’s Eisenkot ousts Netanyahu as prime minister in close vote",
+          "url": "https://www.staradvertiser.com/2026/12/10/breaking-news/israels-eisenkot-ousts-netanyahu-as-prime-minister-in-close-vote/",
+          "published_at": "2026-12-10T20:30:00+00:00"
+        },
+        {
+          "source": "Bangor Daily News",
+          "title": "Gadi Eisenkot wins vote to become Israel’s prime minister, unseating Benjamin Netanyahu",
+          "url": "https://www.bangordailynews.com/2026/12/10/world-news/gadi-eisenkot-wins-vote-to-become-israels-prime-minister-unseating-benjamin-netanyahu/",
+          "published_at": "2026-12-10T20:29:00+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Who is Israel’s new prime minister, Gadi Eisenkot?",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/who-is-israels-new-prime-minister-gadi-eisenkot?traffic_source=rss",
+          "published_at": "2026-12-10T20:22:42+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Gadi Eisenkot becomes Israel’s new prime minister, replacing Netanyahu",
+          "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm?traffic_source=rss",
+          "published_at": "2026-12-10T20:21:38+00:00"
+        }
+      ]
+    },
+    {
+      "id": "53dea8c53aa3abdb",
+      "signature": "53dea8c53aa3abdb",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "‘American Pie’ writer-singer Don McLean dies at 81",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-10T21:51:28+00:00",
+      "updated_at": "2026-12-10T22:03:58.748625+00:00",
+      "sources": [
+        {
+          "source": "Las Vegas Review-Journal",
+          "title": "‘American Pie’ writer-singer Don McLean dies at 81",
+          "url": "https://www.reviewjournal.com/news/nation-and-world/american-pie-writer-singer-don-mclean-dies-at-81-3925271/",
+          "published_at": "2026-12-10T21:51:28+00:00"
+        },
+        {
+          "source": "Bangor Daily News",
+          "title": "Don McLean, who wrote ‘American Pie,’ dies at 81",
+          "url": "https://www.bangordailynews.com/2026/12/10/nation/don-mclean-who-wrote-american-pie-dies-at-81/",
+          "published_at": "2026-12-10T21:34:00+00:00"
+        },
+        {
+          "source": "Bangor Daily News",
+          "title": "Don McLean, who wrote the masterpiece eulogy ‘American Pie,’ dies at 81",
+          "url": "https://www.bangordailynews.com/2026/12/10/nation/don-mclean-who-wrote-the-masterpiece-eulogy-american-pie-dies-at-81/",
+          "published_at": "2026-12-10T21:26:13+00:00"
+        }
+      ]
+    },
+    {
+      "id": "f1f435d97858b0b9",
+      "signature": "f1f435d97858b0b9",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Trump administration proposes rule barring some immigrant kids from Head Start preschools",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-10T20:13:46+00:00",
+      "updated_at": "2026-12-10T22:03:58.748635+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "Trump administration proposes rule barring some immigrant kids from Head Start preschools",
+          "url": "https://www.adn.com/nation-world/2026/12/10/trump-administration-proposes-rule-barring-some-immigrant-kids-from-head-start-preschools/",
+          "published_at": "2026-12-10T20:13:46+00:00"
+        },
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Trump administration proposes rule barring some immigrant kids from Head Start preschools",
+          "url": "https://www.inquirer.com/news/nation-world/head-start-immigrant-kids-preschool-20261210.html",
+          "published_at": "2026-12-10T17:32:47+00:00"
         }
       ]
     },
@@ -1314,7 +1601,7 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "S&P 500 tumbles 2%, Dow drops 1,300 points in a near wipeout on Wall Street",
+      "title": "SP 500 sinks 2.9%, Dow drops 1,500 in a wipeout on Wall Street as inflation stays high",
       "source_count": 2,
       "regions": [
         "アメリカ"
@@ -1322,133 +1609,19 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-10T18:19:24+00:00",
-      "updated_at": "2026-12-10T19:02:03.294894+00:00",
+      "updated_at": "2026-12-10T22:03:58.748644+00:00",
       "sources": [
         {
           "source": "Las Vegas Review-Journal",
-          "title": "S&P 500 tumbles 2%, Dow drops 1,300 points in a near wipeout on Wall Street",
+          "title": "SP 500 sinks 2.9%, Dow drops 1,500 in a wipeout on Wall Street as inflation stays high",
           "url": "https://www.reviewjournal.com/business/sp-500-tumbles-2-dow-drops-1300-points-in-a-near-wipeout-on-wall-street-3925206/",
           "published_at": "2026-12-10T18:19:24+00:00"
         },
         {
           "source": "Anchorage Daily News",
-          "title": "S&P 500 tumbles 2%, and the Dow drops 1,200 points in a near wipeout on Wall Street",
+          "title": "S&P 500 tumbles nearly 3%, and the Dow drops 1,500 points in a wipeout on Wall Street",
           "url": "https://www.adn.com/business-economy/2026/12/10/dow-drops-nearly-1000-points-following-latest-reminder-that-inflation-remains-too-high/",
           "published_at": "2026-12-10T16:10:20+00:00"
-        }
-      ]
-    },
-    {
-      "id": "d94bf1e3dcc409ee",
-      "signature": "d94bf1e3dcc409ee",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "U.S. Labor Department says it’s investigating AI-assisted attacks that hit state unemployment systems",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-10T17:43:00+00:00",
-      "updated_at": "2026-12-10T19:02:03.294906+00:00",
-      "sources": [
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "U.S. Labor Department says it’s investigating AI-assisted attacks that hit state unemployment systems",
-          "url": "https://www.inquirer.com/news/nation-world/labor-department-unemployment-system-hacks-ai-20261210.html",
-          "published_at": "2026-12-10T17:43:00+00:00"
-        },
-        {
-          "source": "Bangor Daily News",
-          "title": "US Labor Department says it’s investigating AI-assisted attacks that hit state unemployment systems",
-          "url": "https://www.bangordailynews.com/2026/12/10/nation/us-labor-department-says-its-investigating-ai-assisted-attacks-that-hit-state-unemployment-systems/",
-          "published_at": "2026-12-10T14:31:11+00:00"
-        }
-      ]
-    },
-    {
-      "id": "cff22fa3dec55224",
-      "signature": "cff22fa3dec55224",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "FBI hack compromised data of at least 100,000 people, lawmaker says",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-10T17:00:00+00:00",
-      "updated_at": "2026-12-10T19:02:03.294918+00:00",
-      "sources": [
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "FBI hack compromised data of at least 100,000 people, lawmaker says",
-          "url": "https://www.staradvertiser.com/2026/12/10/breaking-news/fbi-hack-compromised-data-of-at-least-100000-people-lawmaker-says/",
-          "published_at": "2026-12-10T17:00:00+00:00"
-        },
-        {
-          "source": "Bangor Daily News",
-          "title": "Hack of FBI jobs portal compromised personal information on more than 100,000 people, lawmaker says",
-          "url": "https://www.bangordailynews.com/2026/12/10/nation/hack-of-fbi-jobs-portal-compromised-personal-information-on-more-than-100000-people-lawmaker-says/",
-          "published_at": "2026-12-10T13:58:50+00:00"
-        }
-      ]
-    },
-    {
-      "id": "2d60d32224c11190",
-      "signature": "2d60d32224c11190",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Inflation remained high last month even as gas prices fell, presenting a challenge for Fed",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-10T16:13:46+00:00",
-      "updated_at": "2026-12-10T19:02:03.294928+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "Inflation remained high last month even as gas prices fell, presenting a challenge for Fed",
-          "url": "https://www.adn.com/business-economy/2026/12/10/inflation-remained-high-last-month-even-as-gas-prices-fell-presenting-a-challenge-for-fed/",
-          "published_at": "2026-12-10T16:13:46+00:00"
-        },
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Inflation likely stayed high last month even as gas prices fell",
-          "url": "https://www.inquirer.com/news/nation-world/inflation-consumer-gas-prices-20261210.html",
-          "published_at": "2026-12-10T13:28:21+00:00"
         }
       ]
     },
@@ -1475,7 +1648,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-10T16:12:12+00:00",
-      "updated_at": "2026-12-10T19:02:03.294943+00:00",
+      "updated_at": "2026-12-10T22:03:58.748655+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1494,84 +1667,6 @@
           "title": "Why has the far-right won power in Germany?",
           "url": "https://www.aljazeera.com/video/inside-story/2026/12/9/why-has-the-far-right-won-power-in?traffic_source=rss",
           "published_at": "2026-12-09T18:48:59+00:00"
-        }
-      ]
-    },
-    {
-      "id": "3ed0f82708127d19",
-      "signature": "3ed0f82708127d19",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Princess Diana's 'revenge' dress sells for record $7.2 million at auction",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-10T15:30:00+00:00",
-      "updated_at": "2026-12-10T19:02:03.294955+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Princess Diana's 'revenge' dress sells for record $7.2 million at auction",
-          "url": "https://www.stltoday.com/life-entertainment/nation-world/fashion-style/article_fcea3f2e-8554-5017-800c-c6db8b503ccf.html",
-          "published_at": "2026-12-10T15:30:00+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Princess Diana’s ‘revenge dress’ sells for $7.2m, setting a world record",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/princess-dianas-revenge-dress-sells-for-7-2m-setting-a-world-record?traffic_source=rss",
-          "published_at": "2026-12-09T22:18:06+00:00"
-        }
-      ]
-    },
-    {
-      "id": "50468c48f9eda143",
-      "signature": "50468c48f9eda143",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Nvidia cuts Huang’s salary to $1 as legal woes mount",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-10T13:25:00+00:00",
-      "updated_at": "2026-12-10T19:02:03.294966+00:00",
-      "sources": [
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Nvidia cuts Huang’s salary to $1 as legal woes mount",
-          "url": "https://www.staradvertiser.com/2026/12/10/breaking-news/nvidia-cuts-huangs-salary-to-1-as-legal-woes-mount/",
-          "published_at": "2026-12-10T13:25:00+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Nvidia cuts Jensen Huang’s salary to $1: How will he get by?",
-          "url": "https://www.aljazeera.com/news/2026/12/10/nvidia-cuts-jensen-huangs-salary-to-1-how-will-he-get-by?traffic_source=rss",
-          "published_at": "2026-12-10T10:35:26+00:00"
         }
       ]
     },
@@ -1598,7 +1693,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-10T11:20:41+00:00",
-      "updated_at": "2026-12-10T19:02:03.294977+00:00",
+      "updated_at": "2026-12-10T22:03:58.748664+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1637,7 +1732,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-09T23:09:13+00:00",
-      "updated_at": "2026-12-10T19:02:03.294989+00:00",
+      "updated_at": "2026-12-10T22:03:58.748673+00:00",
       "sources": [
         {
           "source": "BBC Asia",
