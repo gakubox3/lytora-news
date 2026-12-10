@@ -1,35 +1,35 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-10T01:01:50.469301+00:00",
+  "generated_at": "2026-12-10T04:34:55.533460+00:00",
   "api_usage": {
     "date": "2026-12-10",
-    "calls": 13,
+    "calls": 21,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 49,
+  "count": 44,
   "drafts": [
     {
-      "id": "2fd0cf7e4f16f1ec",
-      "signature": "2fd0cf7e4f16f1ec",
+      "id": "1842df53358e3696",
+      "signature": "1842df53358e3696",
       "labels": [
         "複数社一致"
       ],
       "check_status": "gemini",
-      "headline_ja": "コロンビア大統領のヘリコプターがドローン攻撃の標的になったと主張、1人死亡",
-      "summary_ja": "コロンビアのパスト市において、アベルルド・デ・ラ・エスプリエラ大統領のヘリコプターがドローン攻撃の標的になったと、大統領自身が主張した。このインシデントにより女性1人が死亡し、もう1人が重傷を負った。大統領は自身のSNSに投稿した動画の中で、今回の件は「テロ攻撃」であると述べている。",
+      "headline_ja": "コロンビア大統領、自身のヘリがドローン攻撃の標的だったと主張、1人死亡",
+      "summary_ja": "コロンビアのパスト市において、同国大統領のヘリコプターがドローン攻撃の標的になったと伝えられている。大統領はこのインシデントを「テロ攻撃」と呼んでいる。この攻撃または墜落により女性1人が死亡し、別の1人が重傷を負ったと報じられている。大統領自身は無事で、ドローンは標的を外れたとされている。",
       "check": {
         "agreed": [
-          "コロンビアのパスト市でインシデントが発生したこと",
-          "アベルルド・デ・ラ・エスプリエラ大統領のヘリコプターがドローン攻撃の標的になったと大統領が主張したこと",
-          "このインシデントにより1人の女性が死亡したこと"
+          "コロンビアの大統領のヘリコプターがドローン攻撃の標的になったと大統領自身が主張していること",
+          "パスト市で発生したインシデントであること",
+          "女性1人が死亡したこと"
         ],
         "discrepancies": [],
         "unconfirmed": [
-          "ドローン攻撃が実際に大統領のヘリコプターを意図していたかどうかの客観的な確証",
-          "負傷者の詳細な人数や容態に関する更なる情報"
+          "実際にドローン攻撃が意図的に大統領を狙ったものかどうか",
+          "重傷者の正確な人数や状況の詳細"
         ]
       },
-      "title": "Colombia president says his helicopter targeted in drone attack",
+      "title": "Colombia’s president says drone missed him but killed a woman",
       "source_count": 2,
       "regions": [
         "世界"
@@ -38,9 +38,15 @@
         "Ecuador"
       ],
       "priority": true,
-      "latest_at": "2026-12-09T23:29:12+00:00",
-      "updated_at": "2026-12-10T01:01:42.486985+00:00",
+      "latest_at": "2026-12-10T04:08:43+00:00",
+      "updated_at": "2026-12-10T04:34:49.504946+00:00",
       "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Colombia’s president says drone missed him but killed a woman",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/colombias-president-says-drone-missed-him-but-killed-a-woman?traffic_source=rss",
+          "published_at": "2026-12-10T04:08:43+00:00"
+        },
         {
           "source": "The Guardian World",
           "title": "Colombia president says his helicopter targeted in drone attack",
@@ -91,7 +97,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T10:33:42+00:00",
-      "updated_at": "2026-12-10T01:01:43.787342+00:00",
+      "updated_at": "2026-12-10T04:34:50.652941+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -104,6 +110,129 @@
           "title": "Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13",
           "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
           "published_at": "2026-12-09T02:02:32+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ad9eb3d8b0ba33f8",
+      "signature": "ad9eb3d8b0ba33f8",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "チャールストン大学が圧倒的勝利、シタデル大学はACCの強敵に惜敗",
+      "summary_ja": "チャールストン大学がVoorhees戦でプログラム記録となる126点を挙げて大勝した。一方、シタデル大学はアトランタでACC所属のジョージア工科大学と対戦し、健闘したものの終盤に力尽きて敗れた。本記事ではこれら2つの大学バスケットボールの試合結果が報じられている。",
+      "check": {
+        "agreed": [
+          "チャールストン大学が試合に勝利したこと",
+          "チャールストン大学がVoorhees相手に126得点を記録したこと",
+          "シタデル大学がACCの対戦相手であるジョージア工科大学と対戦し、終盤に敗れたこと"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "試合の詳細な経過や具体的な点差"
+        ]
+      },
+      "title": "College of Charleston rolls to victory; The Citadel puts a scare into ACC foe",
+      "source_count": 1,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [
+        "Georgia"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-10T03:15:00+00:00",
+      "updated_at": "2026-12-10T04:34:50.652981+00:00",
+      "sources": [
+        {
+          "source": "The Post and Courier",
+          "title": "College of Charleston rolls to victory; The Citadel puts a scare into ACC foe",
+          "url": "https://www.postandcourier.com/sports/citadel/college-of-charleston-the-citadel-college-basketball/article_ff0aa593-c20d-4371-9d4b-1e0e64f4dd27.html",
+          "published_at": "2026-12-10T03:15:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "6b180b9ccf9a411d",
+      "signature": "6b180b9ccf9a411d",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "ヒズボラ支持者が機動隊と衝突、抗議デモ9日目",
+      "summary_ja": "レバノンの首都ベイルートにある首相官邸「グランド・セライ」近郊において、ヒズボラの支持者らが機動隊と夜間に衝突した。この出来事は、抗議活動が始まってから9日目に発生したものである。",
+      "check": {
+        "agreed": [
+          "ヒズボラの支持者が機動隊と衝突したこと",
+          "場所がベイルートのグランド・セライ（首相官邸）近郊であったこと",
+          "時期が抗議デモの9日目、夜間であったこと"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "衝突にいたる具体的なきっかけや詳細な経緯",
+          "負傷者や逮捕者の有無",
+          "今後の抗議活動の動向"
+        ]
+      },
+      "title": "Hezbollah supporters clash with riot police on ninth day of protests",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Lebanon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-10T01:16:11+00:00",
+      "updated_at": "2026-12-10T04:34:51.648060+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Hezbollah supporters clash with riot police on ninth day of protests",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_hezbollah-supporters-clash-with-riot-police-day-9-091226?traffic_source=rss",
+          "published_at": "2026-12-10T01:16:11+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c1289bac9e720e4e",
+      "signature": "c1289bac9e720e4e",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "ペルーを含むアンデス諸国でデング熱の症例が40％増加",
+      "summary_ja": "パンアメリカン保健機構によると、地域全体ではデング熱の症例が減少しているものの、ペルーやエクアドルなどの国々では増加している。ペルーを含むアンデス諸国では、デング熱の症例が40％増加した。この記事はアルジャジーラ・イングリッシュによって2026年12月10日に報じられた。",
+      "check": {
+        "agreed": [
+          "ペルーなどのアンデス諸国でデング熱の症例が増加していること",
+          "パンアメリカン保健機構が言及していること",
+          "地域全体としてはデング熱の症例が減少傾向にあること"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "他のメディアによる報道が存在するかどうか",
+          "増加した具体的な患者数や詳細な背景"
+        ]
+      },
+      "title": "Cases of dengue increase by 40 percent in Andean countries, including Peru",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Ecuador"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-10T01:15:44+00:00",
+      "updated_at": "2026-12-10T04:34:52.665619+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Cases of dengue increase by 40 percent in Andean countries, including Peru",
+          "url": "https://www.aljazeera.com/news/2026/12/10/cases-of-dengue-increase-by-40-percent-in-andean-countries-including-peru?traffic_source=rss",
+          "published_at": "2026-12-10T01:15:44+00:00"
         }
       ]
     },
@@ -138,7 +267,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T00:01:12+00:00",
-      "updated_at": "2026-12-10T01:01:45.228463+00:00",
+      "updated_at": "2026-12-10T04:34:53.703668+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -179,56 +308,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T21:30:08+00:00",
-      "updated_at": "2026-12-10T01:01:46.653519+00:00",
+      "updated_at": "2026-12-10T04:34:53.703703+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
           "title": "The hottest destinations for 2027, according to Fora booking data",
           "url": "https://www.stltoday.com/life-entertainment/nation-world/travel/article_dc856be5-6138-519b-b6c8-baf25e76dce3.html",
           "published_at": "2026-12-09T21:30:08+00:00"
-        }
-      ]
-    },
-    {
-      "id": "1eff6688b9c63ad1",
-      "signature": "1eff6688b9c63ad1",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "最高裁判所、トランプ政権による第三国への移民送還を阻止しない見通し",
-      "summary_ja": "トランプ政権が、リベリアからガイアナまで24カ国以上の国々に対し、秘密裏の協定に基づいて2万5000人以上の人々を強制送還したことが報じられている。最高裁判所は、トランプ政権によるこうした第三国への移民送還を阻止しない可能性が高いとみられている。本件に関する司法判断の行方や送還政策の詳細について注目が集まっている。",
-      "check": {
-        "agreed": [
-          "トランプ政権が2万5000人以上の人々を複数の第三国へ送還している点",
-          "送還先にはリベリアやガイアナなどが含まれており、2カ国以上に及ぶ点",
-          "しばしば秘密裏とされる協定に基づいて送還が実施されている点",
-          "最高裁判所がトランプ政権によるこうした送還を阻止する可能性が低いとみられている点"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "最高裁判所による最終的な判断やその時期",
-          "秘密裏とされる協定の具体的な内容や全貌",
-          "送還された人々のその後の状況や法的保護の有無"
-        ]
-      },
-      "title": "Supreme Court seems unlikely to stop Trump administration from deporting migrants to third countries",
-      "source_count": 1,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [
-        "Guyana"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-09T20:42:07+00:00",
-      "updated_at": "2026-12-10T01:01:48.003644+00:00",
-      "sources": [
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Supreme Court seems unlikely to stop Trump administration from deporting migrants to third countries",
-          "url": "https://www.inquirer.com/news/nation-world/third-party-deportation-supreme-court-20261209.html",
-          "published_at": "2026-12-09T20:42:07+00:00"
         }
       ]
     },
@@ -263,7 +349,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T17:57:24+00:00",
-      "updated_at": "2026-12-10T01:01:49.322065+00:00",
+      "updated_at": "2026-12-10T04:34:53.703721+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -305,7 +391,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T16:47:57+00:00",
-      "updated_at": "2026-12-10T01:01:50.468567+00:00",
+      "updated_at": "2026-12-10T04:34:53.703735+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -321,13 +407,18 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "ヒズボラ対レバノン国家：2008年からの主要な対立点",
+      "summary_ja": "この記事では、レバノン全土での現在の抗議活動に至るまでの出来事の年表が示されている。2008年以降のヒズボラとレバノン国家の間の主要な対立点について報じられている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "2008年以降のヒズボラとレバノン国家の間の主要な対立点が存在すること",
+          "レバノン全土で抗議活動が発生していること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "年表に含まれる個別の事件や抗議活動の詳細な背景"
+        ]
       },
       "title": "Hezbollah v the Lebanese state: Key flashpoints since 2008",
       "source_count": 1,
@@ -339,7 +430,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T12:29:22+00:00",
-      "updated_at": "2026-12-10T01:01:50.468612+00:00",
+      "updated_at": "2026-12-10T04:34:53.703749+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -355,13 +446,20 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "ネパール：災害からの復興",
+      "summary_ja": "氷岩雪崩によって引き起こされた洪水が、ネパールの村々を押し流したと報じられている。アルジャジーラは、復興に向けて奮闘するコミュニティを訪れた。この災害からの立て直しを図る人々の様子が伝えられている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "氷岩雪崩が引き起こした洪水によってネパールの村々が被害を受けたこと",
+          "あるコミュニティが復興に向けて奮闘していること",
+          "アルジャジーラがそのコミュニティを訪問したこと"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "被災した村の正確な数や被害の全容",
+          "復興活動の具体的な進捗状況や支援の有無"
+        ]
       },
       "title": "Nepal: Rebuilding After Disaster",
       "source_count": 1,
@@ -373,7 +471,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T11:36:42+00:00",
-      "updated_at": "2026-12-10T01:01:50.468633+00:00",
+      "updated_at": "2026-12-10T04:34:54.530398+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -407,7 +505,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T11:00:38+00:00",
-      "updated_at": "2026-12-10T01:01:50.468653+00:00",
+      "updated_at": "2026-12-10T04:34:55.532958+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -441,7 +539,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T09:23:10+00:00",
-      "updated_at": "2026-12-10T01:01:50.468669+00:00",
+      "updated_at": "2026-12-10T04:34:55.532992+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -481,7 +579,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T06:20:25+00:00",
-      "updated_at": "2026-12-10T01:01:50.468693+00:00",
+      "updated_at": "2026-12-10T04:34:55.533011+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -528,7 +626,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T01:55:43+00:00",
-      "updated_at": "2026-12-10T01:01:50.468712+00:00",
+      "updated_at": "2026-12-10T04:34:55.533025+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -569,7 +667,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T01:16:30+00:00",
-      "updated_at": "2026-12-10T01:01:50.468730+00:00",
+      "updated_at": "2026-12-10T04:34:55.533036+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -610,7 +708,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T20:29:18+00:00",
-      "updated_at": "2026-12-10T01:01:50.468746+00:00",
+      "updated_at": "2026-12-10T04:34:55.533048+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -644,7 +742,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T17:18:43+00:00",
-      "updated_at": "2026-12-10T01:01:50.468764+00:00",
+      "updated_at": "2026-12-10T04:34:55.533060+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -685,7 +783,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T16:31:53+00:00",
-      "updated_at": "2026-12-10T01:01:50.468780+00:00",
+      "updated_at": "2026-12-10T04:34:55.533070+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -725,7 +823,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T08:09:19+00:00",
-      "updated_at": "2026-12-10T01:01:50.468798+00:00",
+      "updated_at": "2026-12-10T04:34:55.533082+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -767,7 +865,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T05:00:51+00:00",
-      "updated_at": "2026-12-10T01:01:50.468815+00:00",
+      "updated_at": "2026-12-10T04:34:55.533093+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -808,7 +906,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T23:28:56+00:00",
-      "updated_at": "2026-12-10T01:01:50.468831+00:00",
+      "updated_at": "2026-12-10T04:34:55.533105+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -847,7 +945,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T17:50:13+00:00",
-      "updated_at": "2026-12-10T01:01:50.468845+00:00",
+      "updated_at": "2026-12-10T04:34:55.533115+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -888,7 +986,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T11:16:18+00:00",
-      "updated_at": "2026-12-10T01:01:50.468858+00:00",
+      "updated_at": "2026-12-10T04:34:55.533126+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -930,7 +1028,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T09:12:26+00:00",
-      "updated_at": "2026-12-10T01:01:50.468871+00:00",
+      "updated_at": "2026-12-10T04:34:55.533136+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -971,7 +1069,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T08:07:35+00:00",
-      "updated_at": "2026-12-10T01:01:50.468884+00:00",
+      "updated_at": "2026-12-10T04:34:55.533146+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1013,53 +1111,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T04:02:28+00:00",
-      "updated_at": "2026-12-10T01:01:50.468898+00:00",
+      "updated_at": "2026-12-10T04:34:55.533158+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Ecuador arrests former Chilean police major over dictatorship-era murders",
           "url": "https://www.aljazeera.com/news/2026/12/7/ecuador-arrests-former-chilean-police-major-over-dictatorship-era-murders?traffic_source=rss",
           "published_at": "2026-12-07T04:02:28+00:00"
-        }
-      ]
-    },
-    {
-      "id": "b4b87ff6d5ba4ec2",
-      "signature": "b4b87ff6d5ba4ec2",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "車輪の上の正義：ハラレの新移動式法廷の内部",
-      "summary_ja": "ジンバブエのハラレにおいて、移動式法廷が導入されたと報じられている。この移動式法廷は、司法アクセスが不足しているコミュニティに司法を近づけることを目的としている。報道では、車輪上の正義としてその内部の様子が伝えられている。",
-      "check": {
-        "agreed": [
-          "ジンバブエのハラレに新しい移動式法廷が導入されたこと",
-          "移動式法廷が司法の届きにくいコミュニティに貢献していること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "移動式法廷の具体的な稼働状況や今後の展開について",
-          "利用者の具体的な反応について"
-        ]
-      },
-      "title": "Justice on wheels: Inside Harare’s new mobile courtroom",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Zimbabwe"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-07T00:04:59+00:00",
-      "updated_at": "2026-12-10T01:01:50.468912+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Justice on wheels: Inside Harare’s new mobile courtroom",
-          "url": "https://www.aljazeera.com/news/2026/12/7/justice-on-wheels-inside-harares-new-mobile-courtroom?traffic_source=rss",
-          "published_at": "2026-12-07T00:04:59+00:00"
         }
       ]
     },
@@ -1094,55 +1152,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T18:55:01+00:00",
-      "updated_at": "2026-12-10T01:01:50.468926+00:00",
+      "updated_at": "2026-12-10T04:34:55.533168+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
           "title": "Hezbollah says it is launching political campaign to defend its existence",
           "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-05T18:55:01+00:00"
-        }
-      ]
-    },
-    {
-      "id": "295b893c34ebe63e",
-      "signature": "295b893c34ebe63e",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "ボツワナのスター・ダイヤモンド、カットや競売の前に世界ツアーへ",
-      "summary_ja": "1,098カラットのボツワナ・スター・ダイヤモンドが、カットされてオークションにかけられる前に世界ツアーを行う予定と報じられています。このダイヤモンドは地球の表面から100マイル（約160キロメートル）以上深くで形成されたものです。また、世界最大級のダイヤモンドの一つであると伝えられています。",
-      "check": {
-        "agreed": [
-          "ダイヤモンドの大きさが1,098カラットであること",
-          "地球の表面から100マイル以上下で形成されたこと",
-          "世界最大級のダイヤモンドの一つであること",
-          "カットされ競売にかける前に世界ツアーが予定されていること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "世界ツアーの具体的な日程や訪問都市",
-          "競売の予定時期や予想落札価格"
-        ]
-      },
-      "title": "Botswana Star diamond set for world tour before it is cut up and auctioned",
-      "source_count": 1,
-      "regions": [
-        "アフリカ"
-      ],
-      "countries": [
-        "Botswana"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-04T14:55:25+00:00",
-      "updated_at": "2026-12-10T01:01:50.468939+00:00",
-      "sources": [
-        {
-          "source": "BBC Africa",
-          "title": "Botswana Star diamond set for world tour before it is cut up and auctioned",
-          "url": "https://www.bbc.co.uk/news/articles/c6j4rlg0ln0jo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-04T14:55:25+00:00"
         }
       ]
     },
@@ -1177,7 +1193,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T19:10:57+00:00",
-      "updated_at": "2026-12-10T01:01:50.468952+00:00",
+      "updated_at": "2026-12-10T04:34:55.533178+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1217,7 +1233,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:46:35+00:00",
-      "updated_at": "2026-12-10T01:01:50.468965+00:00",
+      "updated_at": "2026-12-10T04:34:55.533190+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1258,7 +1274,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T09:28:18+00:00",
-      "updated_at": "2026-12-10T01:01:50.468978+00:00",
+      "updated_at": "2026-12-10T04:34:55.533200+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1300,7 +1316,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:31:39+00:00",
-      "updated_at": "2026-12-10T01:01:50.468990+00:00",
+      "updated_at": "2026-12-10T04:34:55.533211+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1341,53 +1357,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T17:17:36+00:00",
-      "updated_at": "2026-12-10T01:01:50.469002+00:00",
+      "updated_at": "2026-12-10T04:34:55.533222+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
           "title": "Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
           "url": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-02T17:17:36+00:00"
-        }
-      ]
-    },
-    {
-      "id": "4323a6d0445657e5",
-      "signature": "4323a6d0445657e5",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "国連、レバノン紛争でイスラエルとヒズボラが戦争犯罪の可能性を指摘",
-      "summary_ja": "国連人権事務所の報告書によると、イスラエルとヒズボラがレバノン紛争において戦争犯罪を犯した可能性があるとされる。これに対し、イスラエルはこの報告書を偏向していると拒絶した。イスラエル側は、国連人権事務所からのメッセージは「テロリズムは報われる」というものだと主張している。",
-      "check": {
-        "agreed": [
-          "国連がイスラエルとヒズボラによる戦争犯罪の可能性に言及したこと",
-          "イスラエル側がこの報告書に対して反発・拒絶を示していること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "戦争犯罪の具体的な内容や証拠の詳細は示されていない",
-          "ヒズボラ側の反応については本概要に含まれていない"
-        ]
-      },
-      "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
-      "source_count": 1,
-      "regions": [
-        "中東"
-      ],
-      "countries": [
-        "Lebanon"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-01T17:47:29+00:00",
-      "updated_at": "2026-12-10T01:01:50.469015+00:00",
-      "sources": [
-        {
-          "source": "BBC Middle East",
-          "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
-          "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-01T17:47:29+00:00"
         }
       ]
     },
@@ -1422,7 +1398,7 @@
       ],
       "priority": true,
       "latest_at": "2026-11-30T19:37:09+00:00",
-      "updated_at": "2026-12-10T01:01:50.469027+00:00",
+      "updated_at": "2026-12-10T04:34:55.533232+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1454,7 +1430,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-09T23:42:42+00:00",
-      "updated_at": "2026-12-10T01:01:50.469052+00:00",
+      "updated_at": "2026-12-10T04:34:55.533256+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1473,51 +1449,6 @@
           "title": "Cesar Chavez is newly accused of sexual misconduct involving children",
           "url": "https://www.inquirer.com/news/nation-world/cesar-chavez-sexual-misconduct-children-girls-20261209.html",
           "published_at": "2026-12-09T22:25:10+00:00"
-        }
-      ]
-    },
-    {
-      "id": "db0b995cd3fbc264",
-      "signature": "db0b995cd3fbc264",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Canada unveils new foreign policy to cut US reliance",
-      "source_count": 3,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-09T23:23:27+00:00",
-      "updated_at": "2026-12-10T01:01:50.469075+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "Canada unveils new foreign policy to cut US reliance",
-          "url": "https://www.adn.com/nation-world/2026/12/09/canada-unveils-new-foreign-policy-to-cut-us-reliance/",
-          "published_at": "2026-12-09T23:23:27+00:00"
-        },
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Canada unveils new foreign policy to cut U.S. reliance, building on Carney’s Davos speech",
-          "url": "https://www.inquirer.com/news/nation-world/canada-foreign-policy-us-carney-20261209.html",
-          "published_at": "2026-12-09T19:44:10+00:00"
-        },
-        {
-          "source": "The Guardian World",
-          "title": "Canada unveils new ‘North Star’ foreign policy plan to reduce reliance on US",
-          "url": "https://www.theguardian.com/world/2026/dec/09/canada-north-star-foreign-policy-plan-reliance-us",
-          "published_at": "2026-12-09T19:04:07+00:00"
         }
       ]
     },
@@ -1544,7 +1475,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-09T22:31:48+00:00",
-      "updated_at": "2026-12-10T01:01:50.469099+00:00",
+      "updated_at": "2026-12-10T04:34:55.533277+00:00",
       "sources": [
         {
           "source": "The Philadelphia Inquirer",
@@ -1589,7 +1520,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-10T00:27:36+00:00",
-      "updated_at": "2026-12-10T01:01:50.469126+00:00",
+      "updated_at": "2026-12-10T04:34:55.533303+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1618,6 +1549,45 @@
       ]
     },
     {
+      "id": "7e38417ceaa742ba",
+      "signature": "7e38417ceaa742ba",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Canada unveils new foreign policy to cut US reliance",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-09T23:23:27+00:00",
+      "updated_at": "2026-12-10T04:34:55.533319+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "Canada unveils new foreign policy to cut US reliance",
+          "url": "https://www.adn.com/nation-world/2026/12/09/canada-unveils-new-foreign-policy-to-cut-us-reliance/",
+          "published_at": "2026-12-09T23:23:27+00:00"
+        },
+        {
+          "source": "The Guardian World",
+          "title": "Canada unveils new ‘North Star’ foreign policy plan to reduce reliance on US",
+          "url": "https://www.theguardian.com/world/2026/dec/09/canada-north-star-foreign-policy-plan-reliance-us",
+          "published_at": "2026-12-09T19:04:07+00:00"
+        }
+      ]
+    },
+    {
       "id": "a5e119abbc7d1d97",
       "signature": "a5e119abbc7d1d97",
       "labels": [
@@ -1640,7 +1610,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-09T23:19:03+00:00",
-      "updated_at": "2026-12-10T01:01:50.469144+00:00",
+      "updated_at": "2026-12-10T04:34:55.533333+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1657,8 +1627,8 @@
       ]
     },
     {
-      "id": "a10bb37c230960e0",
-      "signature": "a10bb37c230960e0",
+      "id": "4546bb5a8f1e54fb",
+      "signature": "4546bb5a8f1e54fb",
       "labels": [
         "複数社一致"
       ],
@@ -1679,7 +1649,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-09T23:09:13+00:00",
-      "updated_at": "2026-12-10T01:01:50.469165+00:00",
+      "updated_at": "2026-12-10T04:34:55.533348+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1692,12 +1662,6 @@
           "title": "One year on, has Australia’s social media ban for under-16s worked?",
           "url": "https://www.aljazeera.com/news/2026/12/9/one-year-on-has-australias-social-media-ban-for-under-16s-worked?traffic_source=rss",
           "published_at": "2026-12-09T22:59:20+00:00"
-        },
-        {
-          "source": "BBC Asia",
-          "title": "TikTok first company to be fined under Australia's social media ban",
-          "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-09T11:01:36+00:00"
         }
       ]
     },
@@ -1723,7 +1687,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-09T23:02:32+00:00",
-      "updated_at": "2026-12-10T01:01:50.469182+00:00",
+      "updated_at": "2026-12-10T04:34:55.533364+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1761,7 +1725,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-09T22:30:00+00:00",
-      "updated_at": "2026-12-10T01:01:50.469199+00:00",
+      "updated_at": "2026-12-10T04:34:55.533399+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1799,7 +1763,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-09T21:00:08+00:00",
-      "updated_at": "2026-12-10T01:01:50.469215+00:00",
+      "updated_at": "2026-12-10T04:34:55.533425+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1812,159 +1776,6 @@
           "title": "Survey: Few Americans with good, fair or poor credit say they have plenty of credit card options",
           "url": "https://buffalonews.com/news/nation-world/business/personal-finance/article_df3b4f61-5809-5af3-83ea-68a2a080cc10.html",
           "published_at": "2026-12-09T21:00:08+00:00"
-        }
-      ]
-    },
-    {
-      "id": "a5941619d5d743b7",
-      "signature": "a5941619d5d743b7",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Women clean America’s homes. AI robots could take their jobs.",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-09T20:30:08+00:00",
-      "updated_at": "2026-12-10T01:01:50.469232+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Women clean America’s homes. AI robots could take their jobs.",
-          "url": "https://www.stltoday.com/news/nation-world/article_72f8b553-ba40-54dc-bcc6-d904181ac365.html",
-          "published_at": "2026-12-09T20:30:08+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Women clean America’s homes. AI robots could take their jobs.",
-          "url": "https://buffalonews.com/news/nation-world/article_2f5d4f85-8699-5016-8480-70516573d915.html",
-          "published_at": "2026-12-09T20:30:08+00:00"
-        }
-      ]
-    },
-    {
-      "id": "d377cc1aea2e61ea",
-      "signature": "d377cc1aea2e61ea",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "It's time to let someone else call the shots in Dallas, Jerry",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-09T20:30:00+00:00",
-      "updated_at": "2026-12-10T01:01:50.469248+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "It's time to let someone else call the shots in Dallas, Jerry",
-          "url": "https://www.stltoday.com/sports/professional/nfl/article_e103bc28-662c-5af3-aa34-013667bbfcd0.html",
-          "published_at": "2026-12-09T20:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "It's time to let someone else call the shots in Dallas, Jerry",
-          "url": "https://buffalonews.com/sports/professional/nfl/article_d96e21d5-f9c4-5609-bd03-9f8e58d839be.html",
-          "published_at": "2026-12-09T20:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "4104fb10e2edefb4",
-      "signature": "4104fb10e2edefb4",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump's pressure",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-09T20:09:11+00:00",
-      "updated_at": "2026-12-10T01:01:50.469265+00:00",
-      "sources": [
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump's pressure",
-          "url": "https://www.inquirer.com/business/federal-reserve-interest-rates-hike-inflation-warsh-trump-20261209.html",
-          "published_at": "2026-12-09T20:09:11+00:00"
-        },
-        {
-          "source": "Las Vegas Review-Journal",
-          "title": "Fed lifts key interest rate, signals more hikes to come, despite Trump’s pressure",
-          "url": "https://www.reviewjournal.com/news/politics-and-government/fed-lifts-key-interest-rate-signals-more-hikes-to-come-despite-trumps-pressure-3924712/",
-          "published_at": "2026-12-09T19:20:21+00:00"
-        }
-      ]
-    },
-    {
-      "id": "7ad2a7e312f8c3b7",
-      "signature": "7ad2a7e312f8c3b7",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "US House passes stopgap funding bill as government shutdown looms",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-09T20:02:41+00:00",
-      "updated_at": "2026-12-10T01:01:50.469281+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "US House passes stopgap funding bill as government shutdown looms",
-          "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms?traffic_source=rss",
-          "published_at": "2026-12-09T20:02:41+00:00"
-        },
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "The House passes a short-term government funding bill to avoid a looming shutdown",
-          "url": "https://www.inquirer.com/politics/nation/government-shutdown-house-funding-bill-20261209.html",
-          "published_at": "2026-12-09T19:15:39+00:00"
         }
       ]
     },
@@ -1991,7 +1802,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-08T05:53:01+00:00",
-      "updated_at": "2026-12-10T01:01:50.469297+00:00",
+      "updated_at": "2026-12-10T04:34:55.533455+00:00",
       "sources": [
         {
           "source": "BBC Asia",
