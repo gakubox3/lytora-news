@@ -1,26 +1,37 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-10T22:03:58.748675+00:00",
+  "generated_at": "2026-12-11T00:54:53.103251+00:00",
   "api_usage": {
-    "date": "2026-12-10",
-    "calls": 24,
+    "date": "2026-12-11",
+    "calls": 8,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 43,
+  "count": 39,
   "drafts": [
     {
       "id": "380489fa923922d3",
       "signature": "380489fa923922d3",
       "labels": [
-        "複数社一致"
+        "複数社一致",
+        "食い違いあり"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "コロンビア大統領、自身のヘリコプターがドローン攻撃の標的だったと主張",
+      "summary_ja": "コロンビアのパスト市において、同国大統領のヘリコプターを標的としたとされるドローン攻撃が発生した。このインシデントにより女性1人が死亡し、別の1人が重傷を負ったとの報道がなされている。大統領はこの出来事を「テロ攻撃」と呼び、ドローンが自身のヘリコプターを狙ったが外れたと主張している。各メディアは、ドローンが民家に衝突し被害が出たこと、および大統領自身がビデオを通じて見解を発表したことを伝えている。",
       "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
+        "agreed": [
+          "コロンビアの大統領が、自身のヘリコプターがドローン攻撃の標的になったと主張していること",
+          "ドローン攻撃（またはインシデント）により女性1人が死亡したこと",
+          "大統領がこの出来事を「テロ攻撃」と呼んでいること"
+        ],
+        "discrepancies": [
+          "大統領の名前について、The Guardianでは「Abelardo de la Espriella」と記載されBBCでも同名の大統領の発言として扱われているが、Al Jazeeraの記事では名前が直接記載されていない（「Colombia's president」と表現されている）",
+          "被害について、The Guardianが「女性1人死亡、別の1人が重傷」と伝えている一方、他のメディアでは「女性1人の死亡」のみに言及している"
+        ],
+        "unconfirmed": [
+          "実際に大統領のヘリコプターがドローンの標的であったかどうかは、大統領の主張に基づくものであり、客観的に検証された事実としては各記事で断定されていない",
+          "攻撃を実行した組織や背景にある詳細な動機"
+        ]
       },
       "title": "Colombian president says his helicopter was targeted in drone attack that killed woman",
       "source_count": 3,
@@ -33,7 +44,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T06:07:39+00:00",
-      "updated_at": "2026-12-10T22:03:58.748318+00:00",
+      "updated_at": "2026-12-11T00:54:45.592429+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -97,7 +108,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T10:33:42+00:00",
-      "updated_at": "2026-12-10T22:03:58.748349+00:00",
+      "updated_at": "2026-12-11T00:54:47.250522+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -119,13 +130,22 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "アメリカ、イスラエルによる侵攻が続く中でレバノンに対する一時的法的保護を終了",
+      "summary_ja": "トランプ政権が、戦争中のレバノン国籍の市民がアメリカ国内に留まることを認めていた一時的保護資格を終了させた。この措置はイスラエルによる侵攻が継続している最中に行われた。レバノン市民の在留資格に関する今後の対応が注目されている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "アメリカがレバノンに対する一時的な法的保護（Temporary Protected Status）を終了したこと",
+          "トランプ政権のもとで決定されたこと",
+          "イスラエルによる侵攻が継続している状況下で行われたこと",
+          "この資格により、レバノン市民がアメリカ国内に留まることが認められていたこと"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "この決定によって影響を受ける正確なレバノン市民の人数",
+          "保護終了に伴う具体的な強制送還や出国期限のスケジュール",
+          "レバノン政府や国際社会からの具体的な反応"
+        ]
       },
       "title": "US ends temporary legal status for Lebanon despite ongoing Israeli invasion",
       "source_count": 1,
@@ -137,7 +157,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T21:23:28+00:00",
-      "updated_at": "2026-12-10T22:03:58.748362+00:00",
+      "updated_at": "2026-12-11T00:54:47.250593+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -153,13 +173,21 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "大晦日の強盗事件で有罪の男に数十年の禁錮刑、裁判所が命じる",
+      "summary_ja": "Las Vegas Review-Journalの報道によると、ジェサニ・カーターとジョーダン・ルビーは2021年の大晦日に発生した2人の死者を出した強盗事件に関与していた。以前、両被告は死刑求刑の対象となっていた。裁判所は、この致命的な連続強盗事件を起こした男に対して数十年の禁錮刑を言い渡した。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "ジェサニ・カーターとジョーダン・ルビーが事件に関与したこと",
+          "2021年の大晦日に事件が発生したこと",
+          "事件により2人の命が失われたこと",
+          "被告らが以前は死刑求刑に直面していたこと",
+          "男に対して数十年の禁錮刑が言い渡されたこと"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "複数メディアの比較対象がないため、他の報道における詳細な食い違いや追加情報は確認されていない"
+        ]
       },
       "title": "Judge orders decades in prison for man who committed deadly New Year’s Eve robbery spree",
       "source_count": 1,
@@ -171,7 +199,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T20:27:06+00:00",
-      "updated_at": "2026-12-10T22:03:58.748372+00:00",
+      "updated_at": "2026-12-11T00:54:48.453003+00:00",
       "sources": [
         {
           "source": "Las Vegas Review-Journal",
@@ -187,13 +215,19 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "イエメンの女性たちが続く戦争の中で増大する困難に直面",
+      "summary_ja": "戦闘が激化する中、イエメンでは何百万人もの人々が人道危機に直面していると報じられている。戦争が続くことで、現地の女性たちも大きな困難を抱えているという。この状況は継続的な紛争の深刻な影響を示している。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "イエメンで戦争や戦闘が続いていること",
+          "何百万人もの人々が人道危機に苦しんでいること",
+          "女性が困難に直面していること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "具体的な被災者数や被害の規模の詳細"
+        ]
       },
       "title": "Women in Yemen face growing hardship as war rages on",
       "source_count": 1,
@@ -205,7 +239,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T20:12:28+00:00",
-      "updated_at": "2026-12-10T22:03:58.748380+00:00",
+      "updated_at": "2026-12-11T00:54:50.085945+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -216,52 +250,26 @@
       ]
     },
     {
-      "id": "c01db9842e2a46c9",
-      "signature": "c01db9842e2a46c9",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "For the 4th time in his 16 seasons, Cam Jordan is the Saints Walter Payton Man of the Year",
-      "source_count": 1,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [
-        "Jordan"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-10T16:49:00+00:00",
-      "updated_at": "2026-12-10T22:03:58.748388+00:00",
-      "sources": [
-        {
-          "source": "The Times-Picayune",
-          "title": "For the 4th time in his 16 seasons, Cam Jordan is the Saints Walter Payton Man of the Year",
-          "url": "https://www.nola.com/sports/saints/for-the-4th-time-in-his-16-seasons-cam-jordan-is-the-saints-walter-payton/article_10f51734-898d-4387-9859-7e82694ce27b.html",
-          "published_at": "2026-12-10T16:49:00+00:00"
-        }
-      ]
-    },
-    {
       "id": "59a2216b92492775",
       "signature": "59a2216b92492775",
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "ヒズボラ、レバノン政府に対する抗議日を呼びかけ",
+      "summary_ja": "アルジャジーラ・イングリッシュの報道によると、ヒズボラはレバノン政府に対する抗議行動の日を呼びかけた。このデモは、ヒズボラの閣僚がボイコットしている閣議に合わせて行われる予定である。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "ヒズボラがレバノン政府に対する抗議を呼びかけたこと",
+          "デモが閣議の開催に合わせたタイミングで行われること",
+          "ヒズボラの閣僚が当該の閣議をボイコットしていること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "抗議行動の具体的な規模や参加者数",
+          "閣議ボイコットの背景にある詳細な政治的要求",
+          "政府側の公式な反応"
+        ]
       },
       "title": "Hezbollah calls day of protest against Lebanon’s government",
       "source_count": 1,
@@ -273,7 +281,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:56:29+00:00",
-      "updated_at": "2026-12-10T22:03:58.748395+00:00",
+      "updated_at": "2026-12-11T00:54:51.005068+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -289,13 +297,20 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "エクアドルの麻薬ギャングが遺体をワニに与えていたと当局が発表",
+      "summary_ja": "エクアドル政府は、殺人率が急増したことを受けて、ギャングに対する長期的な治安作戦を開始した。報道によると、麻薬ギャングが遺体をワニに与えていたと当局が述べている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "エクアドル政府がギャングに対する治安作戦を開始した点",
+          "殺人率が急増した背景がある点",
+          "当局が、麻薬ギャングが遺体をワニに与えていたとしている点"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "ワニに与えられたとされる遺体の数や身元",
+          "治安作戦の具体的な成果や期間"
+        ]
       },
       "title": "Bodies fed to crocodiles by Ecuadorean drug gang, say officials",
       "source_count": 1,
@@ -307,7 +322,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:18:59+00:00",
-      "updated_at": "2026-12-10T22:03:58.748404+00:00",
+      "updated_at": "2026-12-11T00:54:52.099450+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -349,7 +364,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T07:06:52+00:00",
-      "updated_at": "2026-12-10T22:03:58.748411+00:00",
+      "updated_at": "2026-12-11T00:54:53.102761+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -383,7 +398,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T05:24:44+00:00",
-      "updated_at": "2026-12-10T22:03:58.748419+00:00",
+      "updated_at": "2026-12-11T00:54:53.102795+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -417,7 +432,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T05:03:17+00:00",
-      "updated_at": "2026-12-10T22:03:58.748426+00:00",
+      "updated_at": "2026-12-11T00:54:53.102811+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -459,7 +474,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T01:16:11+00:00",
-      "updated_at": "2026-12-10T22:03:58.748432+00:00",
+      "updated_at": "2026-12-11T00:54:53.102823+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -500,7 +515,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T01:15:44+00:00",
-      "updated_at": "2026-12-10T22:03:58.748438+00:00",
+      "updated_at": "2026-12-11T00:54:53.102837+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -541,7 +556,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T00:01:12+00:00",
-      "updated_at": "2026-12-10T22:03:58.748445+00:00",
+      "updated_at": "2026-12-11T00:54:53.102849+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -582,7 +597,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T17:57:24+00:00",
-      "updated_at": "2026-12-10T22:03:58.748452+00:00",
+      "updated_at": "2026-12-11T00:54:53.102862+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -624,7 +639,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T16:47:57+00:00",
-      "updated_at": "2026-12-10T22:03:58.748458+00:00",
+      "updated_at": "2026-12-11T00:54:53.102874+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -663,7 +678,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T12:29:22+00:00",
-      "updated_at": "2026-12-10T22:03:58.748465+00:00",
+      "updated_at": "2026-12-11T00:54:53.102887+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -704,7 +719,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T11:36:42+00:00",
-      "updated_at": "2026-12-10T22:03:58.748471+00:00",
+      "updated_at": "2026-12-11T00:54:53.102899+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -738,7 +753,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T11:00:38+00:00",
-      "updated_at": "2026-12-10T22:03:58.748478+00:00",
+      "updated_at": "2026-12-11T00:54:53.102911+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -772,7 +787,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T09:23:10+00:00",
-      "updated_at": "2026-12-10T22:03:58.748484+00:00",
+      "updated_at": "2026-12-11T00:54:53.102923+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -783,24 +798,18 @@
       ]
     },
     {
-      "id": "ac2522aee0f56716",
-      "signature": "ac2522aee0f56716",
+      "id": "bab02649260ce3c4",
+      "signature": "bab02649260ce3c4",
       "labels": [
         "単独報道"
       ],
-      "check_status": "gemini",
-      "headline_ja": "レバノンでヒズボラ支持者が道路封鎖や抗議活動を継続",
-      "summary_ja": "レバノンのベイルートやベッカ地区などで、ヒズボラ支持者による道路封鎖などの抗議活動が報じられている。政府による爆発物事件への対応やヒズボラの影響力排除の動きをめぐり、治安部隊とデモ参加者が対立しているとされる。首都ベイルートの路上では政治的および法的な争いが展開されていると伝えられている。",
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
       "check": {
-        "agreed": [
-          "レバノン（ベイルートなど）でヒズボラ支持者による道路封鎖などの抗議活動が発生していること",
-          "政府側の動きや事件をめぐり、政治的・法的な対立や治安部隊との緊張が生じていること"
-        ],
+        "agreed": [],
         "discrepancies": [],
-        "unconfirmed": [
-          "抗議活動の具体的な規模や詳細な被害状況",
-          "今後の政府および治安部隊による具体的な対応策"
-        ]
+        "unconfirmed": []
       },
       "title": "Lebanon protests live: Hezbollah supporters block roads in Beirut, Bekaa",
       "source_count": 1,
@@ -812,19 +821,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T06:20:25+00:00",
-      "updated_at": "2026-12-10T22:03:58.748493+00:00",
+      "updated_at": "2026-12-11T00:54:53.102934+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Lebanon protests live: Hezbollah supporters block roads in Beirut, Bekaa",
           "url": "https://www.aljazeera.com/news/liveblog/2026/12/9/lebanon-live-pro-hezbollah-protesters-block-roads-after-calls-for-shutdown?traffic_source=rss",
           "published_at": "2026-12-09T06:20:25+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Hezbollah supporters block roads, burn tyres as protests in Lebanon persist",
-          "url": "https://www.aljazeera.com/news/2026/12/7/hezbollah-supporters-block-roads-burn-tyres-as-protests-in-lebanon-persist?traffic_source=rss",
-          "published_at": "2026-12-07T21:11:38+00:00"
         }
       ]
     },
@@ -859,7 +862,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T01:55:43+00:00",
-      "updated_at": "2026-12-10T22:03:58.748499+00:00",
+      "updated_at": "2026-12-11T00:54:53.102944+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -900,7 +903,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T01:16:30+00:00",
-      "updated_at": "2026-12-10T22:03:58.748505+00:00",
+      "updated_at": "2026-12-11T00:54:53.102956+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -941,7 +944,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T20:29:18+00:00",
-      "updated_at": "2026-12-10T22:03:58.748511+00:00",
+      "updated_at": "2026-12-11T00:54:53.102968+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -975,7 +978,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T17:18:43+00:00",
-      "updated_at": "2026-12-10T22:03:58.748517+00:00",
+      "updated_at": "2026-12-11T00:54:53.102980+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1016,7 +1019,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T16:31:53+00:00",
-      "updated_at": "2026-12-10T22:03:58.748523+00:00",
+      "updated_at": "2026-12-11T00:54:53.102992+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1056,7 +1059,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T08:09:19+00:00",
-      "updated_at": "2026-12-10T22:03:58.748529+00:00",
+      "updated_at": "2026-12-11T00:54:53.103004+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1098,7 +1101,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T05:00:51+00:00",
-      "updated_at": "2026-12-10T22:03:58.748537+00:00",
+      "updated_at": "2026-12-11T00:54:53.103017+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1139,7 +1142,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T23:28:56+00:00",
-      "updated_at": "2026-12-10T22:03:58.748543+00:00",
+      "updated_at": "2026-12-11T00:54:53.103031+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1180,7 +1183,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T11:16:18+00:00",
-      "updated_at": "2026-12-10T22:03:58.748550+00:00",
+      "updated_at": "2026-12-11T00:54:53.103043+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1221,7 +1224,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T18:55:01+00:00",
-      "updated_at": "2026-12-10T22:03:58.748557+00:00",
+      "updated_at": "2026-12-11T00:54:53.103055+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1262,7 +1265,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T19:10:57+00:00",
-      "updated_at": "2026-12-10T22:03:58.748563+00:00",
+      "updated_at": "2026-12-11T00:54:53.103067+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1302,54 +1305,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:46:35+00:00",
-      "updated_at": "2026-12-10T22:03:58.748569+00:00",
+      "updated_at": "2026-12-11T00:54:53.103078+00:00",
       "sources": [
         {
           "source": "BBC Africa",
           "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
           "url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-03T16:46:35+00:00"
-        }
-      ]
-    },
-    {
-      "id": "f8cccb7667ee91b3",
-      "signature": "f8cccb7667ee91b3",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "ネパール、8月の洪水による死者数が数千人増加したことを確認",
-      "summary_ja": "ネパールにおいて、8月の洪水により行方不明としてリストアップされていた約4,000人の犠牲者の遺族らが、法的な不安定な状態から解放されることになった。BBC Asiaの報道によると、政府側が死者の増加を確認したとされている。",
-      "check": {
-        "agreed": [
-          "ネパールで発生した8月の洪水に関連する話題である点",
-          "約4,000人の犠牲者や行方不明者に関する法的な状態について報じている点",
-          "死者数の増加が確認されたとしている点"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "他メディアとの比較データがないため、他の情報源における数値や状況の確認",
-          "法律上の「法的な不安定な状態」が具体的にどのような手続きや影響を指すのかの詳細"
-        ]
-      },
-      "title": "Nepal confirms thousands more deaths from August floods",
-      "source_count": 1,
-      "regions": [
-        "アジア"
-      ],
-      "countries": [
-        "Nepal"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-03T09:28:18+00:00",
-      "updated_at": "2026-12-10T22:03:58.748575+00:00",
-      "sources": [
-        {
-          "source": "BBC Asia",
-          "title": "Nepal confirms thousands more deaths from August floods",
-          "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-03T09:28:18+00:00"
         }
       ]
     },
@@ -1385,7 +1347,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:31:39+00:00",
-      "updated_at": "2026-12-10T22:03:58.748582+00:00",
+      "updated_at": "2026-12-11T00:54:53.103089+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1426,7 +1388,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T17:17:36+00:00",
-      "updated_at": "2026-12-10T22:03:58.748589+00:00",
+      "updated_at": "2026-12-11T00:54:53.103101+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1437,8 +1399,8 @@
       ]
     },
     {
-      "id": "a76af080b49f8218",
-      "signature": "a76af080b49f8218",
+      "id": "c487dc507a8c9b39",
+      "signature": "c487dc507a8c9b39",
       "labels": [
         "複数社一致"
       ],
@@ -1450,7 +1412,69 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Gadi Eisenkot wins vote to become new prime minister of Israel",
+      "title": "Don McLean, singer-songwriter of folk-rock hit 'American Pie,' dies at 81",
+      "source_count": 5,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-10T23:28:25+00:00",
+      "updated_at": "2026-12-11T00:54:53.103142+00:00",
+      "sources": [
+        {
+          "source": "The Forum of Fargo-Moorhead",
+          "title": "Don McLean, singer-songwriter of folk-rock hit 'American Pie,' dies at 81",
+          "url": "https://www.inforum.com/news/national/don-mclean-singer-songwriter-of-folk-rock-hit-american-pie-dies-at-81",
+          "published_at": "2026-12-10T23:28:25+00:00"
+        },
+        {
+          "source": "The Post and Courier",
+          "title": "Don McLean, who sang folk-rock epic 'American Pie', dies at 81",
+          "url": "https://www.postandcourier.com/nation-world/don-mclean-who-sang-folk-rock-epic-american-pie-dies-at-81/article_ee167d4f-ebd8-4674-9cf5-5cf6194b7488.html",
+          "published_at": "2026-12-10T22:17:00+00:00"
+        },
+        {
+          "source": "Las Vegas Review-Journal",
+          "title": "‘American Pie’ writer-singer Don McLean dies at 81",
+          "url": "https://www.reviewjournal.com/news/nation-and-world/american-pie-writer-singer-don-mclean-dies-at-81-3925271/",
+          "published_at": "2026-12-10T21:51:28+00:00"
+        },
+        {
+          "source": "Portland Press Herald",
+          "title": "Don McLean, longtime Camden resident known for hit song ‘American Pie,’ dies at 81",
+          "url": "https://www.pressherald.com/2026/12/10/don-mclean-longtime-camden-resident-known-for-hit-song-american-pie-dies-at-81/",
+          "published_at": "2026-12-10T21:50:38+00:00"
+        },
+        {
+          "source": "Bangor Daily News",
+          "title": "Don McLean, who wrote ‘American Pie,’ dies at 81",
+          "url": "https://www.bangordailynews.com/2026/12/10/nation/don-mclean-who-wrote-american-pie-dies-at-81/",
+          "published_at": "2026-12-10T21:34:00+00:00"
+        },
+        {
+          "source": "Bangor Daily News",
+          "title": "Don McLean, who wrote the masterpiece eulogy ‘American Pie,’ dies at 81",
+          "url": "https://www.bangordailynews.com/2026/12/10/nation/don-mclean-who-wrote-the-masterpiece-eulogy-american-pie-dies-at-81/",
+          "published_at": "2026-12-10T21:26:13+00:00"
+        }
+      ]
+    },
+    {
+      "id": "56b9e4ac80bc5ee7",
+      "signature": "56b9e4ac80bc5ee7",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Gadi Eisenkot sworn in as Israel’s next prime minister",
       "source_count": 5,
       "regions": [
         "アメリカ",
@@ -1458,9 +1482,15 @@
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-10T21:08:34+00:00",
-      "updated_at": "2026-12-10T22:03:58.748612+00:00",
+      "latest_at": "2026-12-10T21:44:43+00:00",
+      "updated_at": "2026-12-11T00:54:53.103188+00:00",
       "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Gadi Eisenkot sworn in as Israel’s next prime minister",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-sworn-in-as-israels-next-prime-minister?traffic_source=rss",
+          "published_at": "2026-12-10T21:44:43+00:00"
+        },
         {
           "source": "Al Jazeera English",
           "title": "Gadi Eisenkot wins vote to become new prime minister of Israel",
@@ -1506,126 +1536,6 @@
       ]
     },
     {
-      "id": "53dea8c53aa3abdb",
-      "signature": "53dea8c53aa3abdb",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "‘American Pie’ writer-singer Don McLean dies at 81",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-10T21:51:28+00:00",
-      "updated_at": "2026-12-10T22:03:58.748625+00:00",
-      "sources": [
-        {
-          "source": "Las Vegas Review-Journal",
-          "title": "‘American Pie’ writer-singer Don McLean dies at 81",
-          "url": "https://www.reviewjournal.com/news/nation-and-world/american-pie-writer-singer-don-mclean-dies-at-81-3925271/",
-          "published_at": "2026-12-10T21:51:28+00:00"
-        },
-        {
-          "source": "Bangor Daily News",
-          "title": "Don McLean, who wrote ‘American Pie,’ dies at 81",
-          "url": "https://www.bangordailynews.com/2026/12/10/nation/don-mclean-who-wrote-american-pie-dies-at-81/",
-          "published_at": "2026-12-10T21:34:00+00:00"
-        },
-        {
-          "source": "Bangor Daily News",
-          "title": "Don McLean, who wrote the masterpiece eulogy ‘American Pie,’ dies at 81",
-          "url": "https://www.bangordailynews.com/2026/12/10/nation/don-mclean-who-wrote-the-masterpiece-eulogy-american-pie-dies-at-81/",
-          "published_at": "2026-12-10T21:26:13+00:00"
-        }
-      ]
-    },
-    {
-      "id": "f1f435d97858b0b9",
-      "signature": "f1f435d97858b0b9",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Trump administration proposes rule barring some immigrant kids from Head Start preschools",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-10T20:13:46+00:00",
-      "updated_at": "2026-12-10T22:03:58.748635+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "Trump administration proposes rule barring some immigrant kids from Head Start preschools",
-          "url": "https://www.adn.com/nation-world/2026/12/10/trump-administration-proposes-rule-barring-some-immigrant-kids-from-head-start-preschools/",
-          "published_at": "2026-12-10T20:13:46+00:00"
-        },
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Trump administration proposes rule barring some immigrant kids from Head Start preschools",
-          "url": "https://www.inquirer.com/news/nation-world/head-start-immigrant-kids-preschool-20261210.html",
-          "published_at": "2026-12-10T17:32:47+00:00"
-        }
-      ]
-    },
-    {
-      "id": "85bfb395f37829e2",
-      "signature": "85bfb395f37829e2",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "SP 500 sinks 2.9%, Dow drops 1,500 in a wipeout on Wall Street as inflation stays high",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-10T18:19:24+00:00",
-      "updated_at": "2026-12-10T22:03:58.748644+00:00",
-      "sources": [
-        {
-          "source": "Las Vegas Review-Journal",
-          "title": "SP 500 sinks 2.9%, Dow drops 1,500 in a wipeout on Wall Street as inflation stays high",
-          "url": "https://www.reviewjournal.com/business/sp-500-tumbles-2-dow-drops-1300-points-in-a-near-wipeout-on-wall-street-3925206/",
-          "published_at": "2026-12-10T18:19:24+00:00"
-        },
-        {
-          "source": "Anchorage Daily News",
-          "title": "S&P 500 tumbles nearly 3%, and the Dow drops 1,500 points in a wipeout on Wall Street",
-          "url": "https://www.adn.com/business-economy/2026/12/10/dow-drops-nearly-1000-points-following-latest-reminder-that-inflation-remains-too-high/",
-          "published_at": "2026-12-10T16:10:20+00:00"
-        }
-      ]
-    },
-    {
       "id": "89391bac9285c302",
       "signature": "89391bac9285c302",
       "labels": [
@@ -1648,7 +1558,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-10T16:12:12+00:00",
-      "updated_at": "2026-12-10T22:03:58.748655+00:00",
+      "updated_at": "2026-12-11T00:54:53.103213+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1693,7 +1603,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-10T11:20:41+00:00",
-      "updated_at": "2026-12-10T22:03:58.748664+00:00",
+      "updated_at": "2026-12-11T00:54:53.103230+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1732,7 +1642,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-09T23:09:13+00:00",
-      "updated_at": "2026-12-10T22:03:58.748673+00:00",
+      "updated_at": "2026-12-11T00:54:53.103247+00:00",
       "sources": [
         {
           "source": "BBC Asia",
