@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-11T10:30:42.105728+00:00",
+  "generated_at": "2026-12-11T13:07:00.741845+00:00",
   "api_usage": {
     "date": "2026-12-11",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 46,
+  "count": 47,
   "drafts": [
     {
       "id": "380489fa923922d3",
@@ -44,7 +44,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T06:07:39+00:00",
-      "updated_at": "2026-12-11T10:30:42.105079+00:00",
+      "updated_at": "2026-12-11T13:07:00.741349+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -73,6 +73,40 @@
       ]
     },
     {
+      "id": "a653e77c85bfe4e7",
+      "signature": "a653e77c85bfe4e7",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Construction in downtown North Augusta due to start in February. City to update citizens via social media.",
+      "source_count": 1,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [
+        "Georgia"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-11T11:26:00+00:00",
+      "updated_at": "2026-12-11T13:07:00.741375+00:00",
+      "sources": [
+        {
+          "source": "The Post and Courier",
+          "title": "Construction in downtown North Augusta due to start in February. City to update citizens via social media.",
+          "url": "https://www.postandcourier.com/northaugusta/government/north-augusta-holds-info-session-georgia-avenue-construction-february/article_2ccaad15-eb6e-46c3-bf16-c47282558599.html",
+          "published_at": "2026-12-11T11:26:00+00:00"
+        }
+      ]
+    },
+    {
       "id": "1e9cff93849d418e",
       "signature": "1e9cff93849d418e",
       "labels": [
@@ -96,7 +130,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T07:29:54+00:00",
-      "updated_at": "2026-12-11T10:30:42.105107+00:00",
+      "updated_at": "2026-12-11T13:07:00.741388+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -130,7 +164,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T05:04:56+00:00",
-      "updated_at": "2026-12-11T10:30:42.105124+00:00",
+      "updated_at": "2026-12-11T13:07:00.741399+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -171,7 +205,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T04:17:38+00:00",
-      "updated_at": "2026-12-11T10:30:42.105139+00:00",
+      "updated_at": "2026-12-11T13:07:00.741411+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -214,47 +248,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T01:42:30+00:00",
-      "updated_at": "2026-12-11T10:30:42.105156+00:00",
+      "updated_at": "2026-12-11T13:07:00.741423+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Uzbekistan’s Javokhir Sindarov wins World Chess Championship at 21",
           "url": "https://www.aljazeera.com/news/2026/12/11/uzbekistans-javokhir-sindarov-wins-world-chess-championship-at-21?traffic_source=rss",
           "published_at": "2026-12-11T01:42:30+00:00"
-        }
-      ]
-    },
-    {
-      "id": "ef756c25a3e130f6",
-      "signature": "ef756c25a3e130f6",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Man who police say killed a 5-year-old Philadelphia girl told investigators masked men forced him to rape her",
-      "source_count": 1,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [
-        "Honduras"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-10T23:24:03+00:00",
-      "updated_at": "2026-12-11T10:30:42.105169+00:00",
-      "sources": [
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Man who police say killed a 5-year-old Philadelphia girl told investigators masked men forced him to rape her",
-          "url": "https://www.inquirer.com/crime/alexis-flores-iriana-dejesus-rape-hunting-park-20261210.html",
-          "published_at": "2026-12-10T23:24:03+00:00"
         }
       ]
     },
@@ -291,7 +291,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T21:23:28+00:00",
-      "updated_at": "2026-12-11T10:30:42.105182+00:00",
+      "updated_at": "2026-12-11T13:07:00.741432+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -331,7 +331,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T20:12:28+00:00",
-      "updated_at": "2026-12-11T10:30:42.105197+00:00",
+      "updated_at": "2026-12-11T13:07:00.741444+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -373,7 +373,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:56:29+00:00",
-      "updated_at": "2026-12-11T10:30:42.105210+00:00",
+      "updated_at": "2026-12-11T13:07:00.741453+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -414,7 +414,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:18:59+00:00",
-      "updated_at": "2026-12-11T10:30:42.105221+00:00",
+      "updated_at": "2026-12-11T13:07:00.741462+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -456,7 +456,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T07:06:52+00:00",
-      "updated_at": "2026-12-11T10:30:42.105233+00:00",
+      "updated_at": "2026-12-11T13:07:00.741471+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -496,7 +496,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T05:24:44+00:00",
-      "updated_at": "2026-12-11T10:30:42.105245+00:00",
+      "updated_at": "2026-12-11T13:07:00.741479+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -537,7 +537,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T05:03:17+00:00",
-      "updated_at": "2026-12-11T10:30:42.105256+00:00",
+      "updated_at": "2026-12-11T13:07:00.741488+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -579,7 +579,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T01:16:11+00:00",
-      "updated_at": "2026-12-11T10:30:42.105267+00:00",
+      "updated_at": "2026-12-11T13:07:00.741496+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -620,7 +620,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T01:15:44+00:00",
-      "updated_at": "2026-12-11T10:30:42.105279+00:00",
+      "updated_at": "2026-12-11T13:07:00.741504+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -661,7 +661,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T00:01:12+00:00",
-      "updated_at": "2026-12-11T10:30:42.105290+00:00",
+      "updated_at": "2026-12-11T13:07:00.741513+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -702,7 +702,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T17:57:24+00:00",
-      "updated_at": "2026-12-11T10:30:42.105302+00:00",
+      "updated_at": "2026-12-11T13:07:00.741521+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -744,7 +744,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T16:47:57+00:00",
-      "updated_at": "2026-12-11T10:30:42.105314+00:00",
+      "updated_at": "2026-12-11T13:07:00.741529+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -783,7 +783,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T12:29:22+00:00",
-      "updated_at": "2026-12-11T10:30:42.105326+00:00",
+      "updated_at": "2026-12-11T13:07:00.741537+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -824,7 +824,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T11:36:42+00:00",
-      "updated_at": "2026-12-11T10:30:42.105337+00:00",
+      "updated_at": "2026-12-11T13:07:00.741546+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -865,7 +865,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T11:00:38+00:00",
-      "updated_at": "2026-12-11T10:30:42.105348+00:00",
+      "updated_at": "2026-12-11T13:07:00.741567+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -909,7 +909,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T10:33:42+00:00",
-      "updated_at": "2026-12-11T10:30:42.105359+00:00",
+      "updated_at": "2026-12-11T13:07:00.741575+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -943,7 +943,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T09:23:10+00:00",
-      "updated_at": "2026-12-11T10:30:42.105371+00:00",
+      "updated_at": "2026-12-11T13:07:00.741584+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -977,7 +977,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T06:20:25+00:00",
-      "updated_at": "2026-12-11T10:30:42.105382+00:00",
+      "updated_at": "2026-12-11T13:07:00.741593+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1018,7 +1018,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T01:55:43+00:00",
-      "updated_at": "2026-12-11T10:30:42.105392+00:00",
+      "updated_at": "2026-12-11T13:07:00.741600+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1059,7 +1059,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T01:16:30+00:00",
-      "updated_at": "2026-12-11T10:30:42.105408+00:00",
+      "updated_at": "2026-12-11T13:07:00.741608+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1100,7 +1100,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T20:29:18+00:00",
-      "updated_at": "2026-12-11T10:30:42.105420+00:00",
+      "updated_at": "2026-12-11T13:07:00.741617+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1134,7 +1134,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T17:18:43+00:00",
-      "updated_at": "2026-12-11T10:30:42.105432+00:00",
+      "updated_at": "2026-12-11T13:07:00.741625+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1175,7 +1175,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T16:31:53+00:00",
-      "updated_at": "2026-12-11T10:30:42.105443+00:00",
+      "updated_at": "2026-12-11T13:07:00.741632+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1215,7 +1215,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T08:09:19+00:00",
-      "updated_at": "2026-12-11T10:30:42.105454+00:00",
+      "updated_at": "2026-12-11T13:07:00.741640+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1257,7 +1257,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T05:00:51+00:00",
-      "updated_at": "2026-12-11T10:30:42.105466+00:00",
+      "updated_at": "2026-12-11T13:07:00.741648+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1298,7 +1298,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T18:55:01+00:00",
-      "updated_at": "2026-12-11T10:30:42.105477+00:00",
+      "updated_at": "2026-12-11T13:07:00.741656+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1339,7 +1339,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T19:10:57+00:00",
-      "updated_at": "2026-12-11T10:30:42.105488+00:00",
+      "updated_at": "2026-12-11T13:07:00.741664+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1379,7 +1379,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:46:35+00:00",
-      "updated_at": "2026-12-11T10:30:42.105500+00:00",
+      "updated_at": "2026-12-11T13:07:00.741673+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1421,7 +1421,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:31:39+00:00",
-      "updated_at": "2026-12-11T10:30:42.105513+00:00",
+      "updated_at": "2026-12-11T13:07:00.741680+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1462,7 +1462,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T17:17:36+00:00",
-      "updated_at": "2026-12-11T10:30:42.105524+00:00",
+      "updated_at": "2026-12-11T13:07:00.741688+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1494,7 +1494,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T10:05:49+00:00",
-      "updated_at": "2026-12-11T10:30:42.105570+00:00",
+      "updated_at": "2026-12-11T13:07:00.741722+00:00",
       "sources": [
         {
           "source": "Honolulu Star-Advertiser",
@@ -1553,6 +1553,44 @@
       ]
     },
     {
+      "id": "556787def187a171",
+      "signature": "556787def187a171",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "US Senate nears deal on spending bill to avert government shutdown",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-11T12:30:00+00:00",
+      "updated_at": "2026-12-11T13:07:00.741735+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "US Senate nears deal on spending bill to avert government shutdown",
+          "url": "https://www.stltoday.com/news/nation-world/government-politics/article_65e6b670-135c-5543-a7c3-6be53c2283ac.html",
+          "published_at": "2026-12-11T12:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "US Senate nears deal on spending bill to avert government shutdown",
+          "url": "https://buffalonews.com/news/nation-world/government-politics/article_4eddab95-20b7-5cac-99bd-bb7813f9c7a6.html",
+          "published_at": "2026-12-11T12:30:00+00:00"
+        }
+      ]
+    },
+    {
       "id": "8912da9ce1b84e5e",
       "signature": "8912da9ce1b84e5e",
       "labels": [
@@ -1574,7 +1612,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T09:57:12+00:00",
-      "updated_at": "2026-12-11T10:30:42.105589+00:00",
+      "updated_at": "2026-12-11T13:07:00.741747+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1612,7 +1650,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T08:30:00+00:00",
-      "updated_at": "2026-12-11T10:30:42.105605+00:00",
+      "updated_at": "2026-12-11T13:07:00.741759+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1650,7 +1688,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T08:30:00+00:00",
-      "updated_at": "2026-12-11T10:30:42.105620+00:00",
+      "updated_at": "2026-12-11T13:07:00.741770+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1688,7 +1726,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T08:30:00+00:00",
-      "updated_at": "2026-12-11T10:30:42.105638+00:00",
+      "updated_at": "2026-12-11T13:07:00.741781+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1726,7 +1764,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T08:30:00+00:00",
-      "updated_at": "2026-12-11T10:30:42.105653+00:00",
+      "updated_at": "2026-12-11T13:07:00.741791+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1765,7 +1803,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T02:45:56+00:00",
-      "updated_at": "2026-12-11T10:30:42.105674+00:00",
+      "updated_at": "2026-12-11T13:07:00.741806+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1810,7 +1848,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-10T16:12:12+00:00",
-      "updated_at": "2026-12-11T10:30:42.105694+00:00",
+      "updated_at": "2026-12-11T13:07:00.741821+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1855,7 +1893,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-10T11:20:41+00:00",
-      "updated_at": "2026-12-11T10:30:42.105710+00:00",
+      "updated_at": "2026-12-11T13:07:00.741832+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1894,7 +1932,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-09T23:09:13+00:00",
-      "updated_at": "2026-12-11T10:30:42.105725+00:00",
+      "updated_at": "2026-12-11T13:07:00.741843+00:00",
       "sources": [
         {
           "source": "BBC Asia",
