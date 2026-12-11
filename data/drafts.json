@@ -1,9 +1,9 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-11T04:26:05.522717+00:00",
+  "generated_at": "2026-12-11T07:23:25.771664+00:00",
   "api_usage": {
     "date": "2026-12-11",
-    "calls": 21,
+    "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
   "count": 41,
@@ -44,7 +44,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T06:07:39+00:00",
-      "updated_at": "2026-12-11T04:25:54.904013+00:00",
+      "updated_at": "2026-12-11T07:23:24.565390+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -69,6 +69,40 @@
           "title": "One killed in drone attack that Colombian president says targeted him",
           "url": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him?traffic_source=rss",
           "published_at": "2026-12-09T22:26:58+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ac0c0c2fe39fc014",
+      "signature": "ac0c0c2fe39fc014",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Can a government-backed telecoms company weaken Yemen’s Houthis?",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Yemen"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-11T05:04:56+00:00",
+      "updated_at": "2026-12-11T07:23:24.565426+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Can a government-backed telecoms company weaken Yemen’s Houthis?",
+          "url": "https://www.aljazeera.com/news/2026/12/11/can-a-government-backed-telecoms-company-weaken-yemens-houthis?traffic_source=rss",
+          "published_at": "2026-12-11T05:04:56+00:00"
         }
       ]
     },
@@ -103,7 +137,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T04:17:38+00:00",
-      "updated_at": "2026-12-11T04:25:54.904050+00:00",
+      "updated_at": "2026-12-11T07:23:25.771272+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -146,7 +180,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T01:42:30+00:00",
-      "updated_at": "2026-12-11T04:25:56.444663+00:00",
+      "updated_at": "2026-12-11T07:23:25.771306+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -189,55 +223,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T21:23:28+00:00",
-      "updated_at": "2026-12-11T04:25:58.639622+00:00",
+      "updated_at": "2026-12-11T07:23:25.771318+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "US ends temporary legal status for Lebanon despite ongoing Israeli invasion",
           "url": "https://www.aljazeera.com/news/2026/12/10/us-ends-temporary-legal-status-for-lebanon-despite-ongoing-israeli-invasion?traffic_source=rss",
           "published_at": "2026-12-10T21:23:28+00:00"
-        }
-      ]
-    },
-    {
-      "id": "797bb5a221a5a73a",
-      "signature": "797bb5a221a5a73a",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "大晦日の強盗事件で有罪の男に数十年の禁錮刑、裁判所が命じる",
-      "summary_ja": "Las Vegas Review-Journalの報道によると、ジェサニ・カーターとジョーダン・ルビーは2021年の大晦日に発生した2人の死者を出した強盗事件に関与していた。以前、両被告は死刑求刑の対象となっていた。裁判所は、この致命的な連続強盗事件を起こした男に対して数十年の禁錮刑を言い渡した。",
-      "check": {
-        "agreed": [
-          "ジェサニ・カーターとジョーダン・ルビーが事件に関与したこと",
-          "2021年の大晦日に事件が発生したこと",
-          "事件により2人の命が失われたこと",
-          "被告らが以前は死刑求刑に直面していたこと",
-          "男に対して数十年の禁錮刑が言い渡されたこと"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "複数メディアの比較対象がないため、他の報道における詳細な食い違いや追加情報は確認されていない"
-        ]
-      },
-      "title": "Judge orders decades in prison for man who committed deadly New Year’s Eve robbery spree",
-      "source_count": 1,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [
-        "Jordan"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-10T20:27:06+00:00",
-      "updated_at": "2026-12-11T04:25:58.639657+00:00",
-      "sources": [
-        {
-          "source": "Las Vegas Review-Journal",
-          "title": "Judge orders decades in prison for man who committed deadly New Year’s Eve robbery spree",
-          "url": "https://www.reviewjournal.com/crime/courts/judge-orders-decades-in-prison-for-man-who-committed-deadly-new-years-eve-robbery-spree-3925230/",
-          "published_at": "2026-12-10T20:27:06+00:00"
         }
       ]
     },
@@ -271,7 +263,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T20:12:28+00:00",
-      "updated_at": "2026-12-11T04:25:58.639671+00:00",
+      "updated_at": "2026-12-11T07:23:25.771329+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -313,7 +305,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:56:29+00:00",
-      "updated_at": "2026-12-11T04:25:58.639682+00:00",
+      "updated_at": "2026-12-11T07:23:25.771339+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -354,7 +346,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:18:59+00:00",
-      "updated_at": "2026-12-11T04:25:58.639696+00:00",
+      "updated_at": "2026-12-11T07:23:25.771351+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -396,7 +388,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T07:06:52+00:00",
-      "updated_at": "2026-12-11T04:25:58.639706+00:00",
+      "updated_at": "2026-12-11T07:23:25.771360+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -436,7 +428,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T05:24:44+00:00",
-      "updated_at": "2026-12-11T04:25:58.639717+00:00",
+      "updated_at": "2026-12-11T07:23:25.771369+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -477,7 +469,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T05:03:17+00:00",
-      "updated_at": "2026-12-11T04:26:00.746409+00:00",
+      "updated_at": "2026-12-11T07:23:25.771378+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -519,7 +511,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T01:16:11+00:00",
-      "updated_at": "2026-12-11T04:26:01.729256+00:00",
+      "updated_at": "2026-12-11T07:23:25.771386+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -560,7 +552,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T01:15:44+00:00",
-      "updated_at": "2026-12-11T04:26:01.729287+00:00",
+      "updated_at": "2026-12-11T07:23:25.771394+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -601,7 +593,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T00:01:12+00:00",
-      "updated_at": "2026-12-11T04:26:01.729300+00:00",
+      "updated_at": "2026-12-11T07:23:25.771402+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -642,7 +634,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T17:57:24+00:00",
-      "updated_at": "2026-12-11T04:26:01.729314+00:00",
+      "updated_at": "2026-12-11T07:23:25.771411+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -684,7 +676,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T16:47:57+00:00",
-      "updated_at": "2026-12-11T04:26:01.729325+00:00",
+      "updated_at": "2026-12-11T07:23:25.771419+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -723,7 +715,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T12:29:22+00:00",
-      "updated_at": "2026-12-11T04:26:01.729336+00:00",
+      "updated_at": "2026-12-11T07:23:25.771428+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -764,7 +756,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T11:36:42+00:00",
-      "updated_at": "2026-12-11T04:26:01.729347+00:00",
+      "updated_at": "2026-12-11T07:23:25.771437+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -805,7 +797,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T11:00:38+00:00",
-      "updated_at": "2026-12-11T04:26:01.729357+00:00",
+      "updated_at": "2026-12-11T07:23:25.771445+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -849,7 +841,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T10:33:42+00:00",
-      "updated_at": "2026-12-11T04:26:04.432928+00:00",
+      "updated_at": "2026-12-11T07:23:25.771453+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -883,7 +875,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T09:23:10+00:00",
-      "updated_at": "2026-12-11T04:26:05.522415+00:00",
+      "updated_at": "2026-12-11T07:23:25.771461+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -917,7 +909,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T06:20:25+00:00",
-      "updated_at": "2026-12-11T04:26:05.522445+00:00",
+      "updated_at": "2026-12-11T07:23:25.771468+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -958,7 +950,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T01:55:43+00:00",
-      "updated_at": "2026-12-11T04:26:05.522456+00:00",
+      "updated_at": "2026-12-11T07:23:25.771475+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -999,7 +991,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T01:16:30+00:00",
-      "updated_at": "2026-12-11T04:26:05.522468+00:00",
+      "updated_at": "2026-12-11T07:23:25.771481+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1040,7 +1032,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T20:29:18+00:00",
-      "updated_at": "2026-12-11T04:26:05.522477+00:00",
+      "updated_at": "2026-12-11T07:23:25.771490+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1074,7 +1066,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T17:18:43+00:00",
-      "updated_at": "2026-12-11T04:26:05.522488+00:00",
+      "updated_at": "2026-12-11T07:23:25.771498+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1115,7 +1107,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T16:31:53+00:00",
-      "updated_at": "2026-12-11T04:26:05.522497+00:00",
+      "updated_at": "2026-12-11T07:23:25.771505+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1155,7 +1147,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T08:09:19+00:00",
-      "updated_at": "2026-12-11T04:26:05.522508+00:00",
+      "updated_at": "2026-12-11T07:23:25.771513+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1197,54 +1189,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T05:00:51+00:00",
-      "updated_at": "2026-12-11T04:26:05.522517+00:00",
+      "updated_at": "2026-12-11T07:23:25.771521+00:00",
       "sources": [
         {
           "source": "The Guardian World",
           "title": "‘My goal is to get to Saudi Arabia’: the east Africans trapped in Yemen",
           "url": "https://www.theguardian.com/world/2026/dec/08/my-goal-is-to-get-to-saudi-arabia-the-east-africans-trapped-in-yemen",
           "published_at": "2026-12-08T05:00:51+00:00"
-        }
-      ]
-    },
-    {
-      "id": "35c4d66939b241ec",
-      "signature": "35c4d66939b241ec",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "元U-17イングランド代表のワールドカップ王者ダニー・ナマソがカメルーンの紛争地域で若手サッカーを支援",
-      "summary_ja": "U-17ワールドカップをイングランド代表として制したダニー・ナマソが、現在はカメルーンでプレーしている。同選手は自身の知名度を利用して、紛争に見舞われている同国内の一地域の若手サッカーの振興を図っている。この活動を通じて、困難な状況にある地域社会へ貢献しようとしている。",
-      "check": {
-        "agreed": [
-          "ダニー・ナマソがU-17ワールドカップでイングランド代表として優勝したこと",
-          "現在カメルーンでプレーしていること",
-          "紛争の影響を受けるカメルーンの地域で、自身の知名度を活かしてユースサッカーを支援していること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "支援活動の具体的な成果や今後の展開",
-          "対象となっている「隠された」紛争地域の具体的な状況や名称"
-        ]
-      },
-      "title": "The England World Cup winner helping Cameroon's 'hidden' conflict zone",
-      "source_count": 1,
-      "regions": [
-        "アフリカ"
-      ],
-      "countries": [
-        "Cameroon"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-07T11:16:18+00:00",
-      "updated_at": "2026-12-11T04:26:05.522527+00:00",
-      "sources": [
-        {
-          "source": "BBC Africa",
-          "title": "The England World Cup winner helping Cameroon's 'hidden' conflict zone",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cmx2rg9dgw6wo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-07T11:16:18+00:00"
         }
       ]
     },
@@ -1279,7 +1230,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T18:55:01+00:00",
-      "updated_at": "2026-12-11T04:26:05.522537+00:00",
+      "updated_at": "2026-12-11T07:23:25.771528+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1320,7 +1271,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T19:10:57+00:00",
-      "updated_at": "2026-12-11T04:26:05.522547+00:00",
+      "updated_at": "2026-12-11T07:23:25.771535+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1360,7 +1311,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:46:35+00:00",
-      "updated_at": "2026-12-11T04:26:05.522557+00:00",
+      "updated_at": "2026-12-11T07:23:25.771542+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1402,7 +1353,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:31:39+00:00",
-      "updated_at": "2026-12-11T04:26:05.522568+00:00",
+      "updated_at": "2026-12-11T07:23:25.771550+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1443,7 +1394,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T17:17:36+00:00",
-      "updated_at": "2026-12-11T04:26:05.522578+00:00",
+      "updated_at": "2026-12-11T07:23:25.771559+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1454,8 +1405,8 @@
       ]
     },
     {
-      "id": "c487dc507a8c9b39",
-      "signature": "c487dc507a8c9b39",
+      "id": "0af909e0e2288d0b",
+      "signature": "0af909e0e2288d0b",
       "labels": [
         "複数社一致"
       ],
@@ -1475,7 +1426,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-10T23:28:25+00:00",
-      "updated_at": "2026-12-11T04:26:05.522610+00:00",
+      "updated_at": "2026-12-11T07:23:25.771584+00:00",
       "sources": [
         {
           "source": "The Forum of Fargo-Moorhead",
@@ -1506,18 +1457,12 @@
           "title": "Don McLean, who wrote ‘American Pie,’ dies at 81",
           "url": "https://www.bangordailynews.com/2026/12/10/nation/don-mclean-who-wrote-american-pie-dies-at-81/",
           "published_at": "2026-12-10T21:34:00+00:00"
-        },
-        {
-          "source": "Bangor Daily News",
-          "title": "Don McLean, who wrote the masterpiece eulogy ‘American Pie,’ dies at 81",
-          "url": "https://www.bangordailynews.com/2026/12/10/nation/don-mclean-who-wrote-the-masterpiece-eulogy-american-pie-dies-at-81/",
-          "published_at": "2026-12-10T21:26:13+00:00"
         }
       ]
     },
     {
-      "id": "56b9e4ac80bc5ee7",
-      "signature": "56b9e4ac80bc5ee7",
+      "id": "5151b534dff467f9",
+      "signature": "5151b534dff467f9",
       "labels": [
         "複数社一致"
       ],
@@ -1529,103 +1474,111 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Gadi Eisenkot sworn in as Israel’s next prime minister",
-      "source_count": 5,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-10T21:44:43+00:00",
-      "updated_at": "2026-12-11T04:26:05.522649+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Gadi Eisenkot sworn in as Israel’s next prime minister",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-sworn-in-as-israels-next-prime-minister?traffic_source=rss",
-          "published_at": "2026-12-10T21:44:43+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Gadi Eisenkot wins vote to become new prime minister of Israel",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-wins-vote-to-become-new-prime-minister-of-israel?traffic_source=rss",
-          "published_at": "2026-12-10T21:08:34+00:00"
-        },
-        {
-          "source": "Las Vegas Review-Journal",
-          "title": "Netanyahu unseated as Israel’s prime minister; Eisenkot wins vote",
-          "url": "https://www.reviewjournal.com/news/nation-and-world/netanyahu-unseated-as-israels-prime-minister-eisenkot-wins-vote-3925240/",
-          "published_at": "2026-12-10T20:47:25+00:00"
-        },
-        {
-          "source": "Anchorage Daily News",
-          "title": "Eisenkot topples Netanyahu to become Israel’s new prime minister",
-          "url": "https://www.adn.com/nation-world/2026/12/10/eisenkot-topples-netanyahu-to-become-israels-new-prime-minister/",
-          "published_at": "2026-12-10T20:32:18+00:00"
-        },
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Israel’s Eisenkot ousts Netanyahu as prime minister in close vote",
-          "url": "https://www.staradvertiser.com/2026/12/10/breaking-news/israels-eisenkot-ousts-netanyahu-as-prime-minister-in-close-vote/",
-          "published_at": "2026-12-10T20:30:00+00:00"
-        },
-        {
-          "source": "Bangor Daily News",
-          "title": "Gadi Eisenkot wins vote to become Israel’s prime minister, unseating Benjamin Netanyahu",
-          "url": "https://www.bangordailynews.com/2026/12/10/world-news/gadi-eisenkot-wins-vote-to-become-israels-prime-minister-unseating-benjamin-netanyahu/",
-          "published_at": "2026-12-10T20:29:00+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Who is Israel’s new prime minister, Gadi Eisenkot?",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/who-is-israels-new-prime-minister-gadi-eisenkot?traffic_source=rss",
-          "published_at": "2026-12-10T20:22:42+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Gadi Eisenkot becomes Israel’s new prime minister, replacing Netanyahu",
-          "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm?traffic_source=rss",
-          "published_at": "2026-12-10T20:21:38+00:00"
-        }
-      ]
-    },
-    {
-      "id": "7acca2e05cf993bc",
-      "signature": "7acca2e05cf993bc",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "World reacts as Eisenkot ousts Netanyahu as Israeli PM",
+      "title": "JONAH GOLDBERG: Vance is running as a Republican Barack Obama",
       "source_count": 2,
       "regions": [
-        "アメリカ",
-        "世界"
+        "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-11T00:38:41+00:00",
-      "updated_at": "2026-12-11T04:26:05.522667+00:00",
+      "latest_at": "2026-12-11T05:00:48+00:00",
+      "updated_at": "2026-12-11T07:23:25.771598+00:00",
+      "sources": [
+        {
+          "source": "Las Vegas Review-Journal",
+          "title": "JONAH GOLDBERG: Vance is running as a Republican Barack Obama",
+          "url": "https://www.reviewjournal.com/opinion/jonah-goldberg-vance-is-running-as-a-republican-barack-obama-3925526/",
+          "published_at": "2026-12-11T05:00:48+00:00"
+        },
+        {
+          "source": "The Post and Courier",
+          "title": "Goldberg: Vance is running as a Republican Barack Obama",
+          "url": "https://www.postandcourier.com/opinion/commentary/jd-vance-running-as-a-republican-barack-obama/article_ab58c554-2189-4259-bc02-ac9e91c9226d.html",
+          "published_at": "2026-12-10T22:15:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "f76869c1d2269110",
+      "signature": "f76869c1d2269110",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
+      "source_count": 2,
+      "regions": [
+        "世界",
+        "中東"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-11T04:22:31+00:00",
+      "updated_at": "2026-12-11T07:23:25.771611+00:00",
+      "sources": [
+        {
+          "source": "BBC Middle East",
+          "title": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
+          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-11T04:22:31+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Gadi Eisenkot’s incoming Israeli cabinet: Who might be in it?",
+          "url": "https://www.aljazeera.com/news/2026/12/10/gadi-eisenkots-incoming-israeli-cabinet-who-might-be-in-it?traffic_source=rss",
+          "published_at": "2026-12-10T11:48:51+00:00"
+        }
+      ]
+    },
+    {
+      "id": "6b55498fe876f4de",
+      "signature": "6b55498fe876f4de",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Netanyahu is out. So what’s next for Palestinians?",
+      "source_count": 2,
+      "regions": [
+        "世界",
+        "中東"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-11T02:45:56+00:00",
+      "updated_at": "2026-12-11T07:23:25.771625+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
-          "title": "World reacts as Eisenkot ousts Netanyahu as Israeli PM",
-          "url": "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel?traffic_source=rss",
-          "published_at": "2026-12-11T00:38:41+00:00"
+          "title": "Netanyahu is out. So what’s next for Palestinians?",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/netanyahu-is-out-so-whats-next-for-palestinians?traffic_source=rss",
+          "published_at": "2026-12-11T02:45:56+00:00"
         },
         {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Eisenkot ousts Netanyahu as leader",
-          "url": "https://www.stltoday.com/news/nation-world/article_39eeea36-43fe-52bb-9344-6a548d300e4d.html",
-          "published_at": "2026-12-10T21:15:00+00:00"
+          "source": "BBC Middle East",
+          "title": "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?",
+          "url": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-10T22:12:55+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Netanyahu out, Eisenkot in: What changes for Iran?",
+          "url": "https://www.aljazeera.com/news/2026/12/10/netanyahu-out-eisenkot-in-what-changes-for-iran?traffic_source=rss",
+          "published_at": "2026-12-10T12:05:35+00:00"
         }
       ]
     },
@@ -1652,7 +1605,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-10T16:12:12+00:00",
-      "updated_at": "2026-12-11T04:26:05.522685+00:00",
+      "updated_at": "2026-12-11T07:23:25.771641+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1697,7 +1650,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-10T11:20:41+00:00",
-      "updated_at": "2026-12-11T04:26:05.522699+00:00",
+      "updated_at": "2026-12-11T07:23:25.771652+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1736,7 +1689,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-09T23:09:13+00:00",
-      "updated_at": "2026-12-11T04:26:05.522713+00:00",
+      "updated_at": "2026-12-11T07:23:25.771662+00:00",
       "sources": [
         {
           "source": "BBC Asia",
