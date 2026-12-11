@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-11T07:23:25.771664+00:00",
+  "generated_at": "2026-12-11T10:30:42.105728+00:00",
   "api_usage": {
     "date": "2026-12-11",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 41,
+  "count": 46,
   "drafts": [
     {
       "id": "380489fa923922d3",
@@ -44,7 +44,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T06:07:39+00:00",
-      "updated_at": "2026-12-11T07:23:24.565390+00:00",
+      "updated_at": "2026-12-11T10:30:42.105079+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -73,6 +73,40 @@
       ]
     },
     {
+      "id": "1e9cff93849d418e",
+      "signature": "1e9cff93849d418e",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Angola's ruling party picks interior minister to succeed Lourenço",
+      "source_count": 1,
+      "regions": [
+        "アフリカ"
+      ],
+      "countries": [
+        "Angola"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-11T07:29:54+00:00",
+      "updated_at": "2026-12-11T10:30:42.105107+00:00",
+      "sources": [
+        {
+          "source": "BBC Africa",
+          "title": "Angola's ruling party picks interior minister to succeed Lourenço",
+          "url": "https://www.bbc.co.uk/news/articles/ckz74550qge7o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-11T07:29:54+00:00"
+        }
+      ]
+    },
+    {
       "id": "ac0c0c2fe39fc014",
       "signature": "ac0c0c2fe39fc014",
       "labels": [
@@ -96,7 +130,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T05:04:56+00:00",
-      "updated_at": "2026-12-11T07:23:24.565426+00:00",
+      "updated_at": "2026-12-11T10:30:42.105124+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -137,7 +171,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T04:17:38+00:00",
-      "updated_at": "2026-12-11T07:23:25.771272+00:00",
+      "updated_at": "2026-12-11T10:30:42.105139+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -180,13 +214,47 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T01:42:30+00:00",
-      "updated_at": "2026-12-11T07:23:25.771306+00:00",
+      "updated_at": "2026-12-11T10:30:42.105156+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Uzbekistan’s Javokhir Sindarov wins World Chess Championship at 21",
           "url": "https://www.aljazeera.com/news/2026/12/11/uzbekistans-javokhir-sindarov-wins-world-chess-championship-at-21?traffic_source=rss",
           "published_at": "2026-12-11T01:42:30+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ef756c25a3e130f6",
+      "signature": "ef756c25a3e130f6",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Man who police say killed a 5-year-old Philadelphia girl told investigators masked men forced him to rape her",
+      "source_count": 1,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [
+        "Honduras"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-10T23:24:03+00:00",
+      "updated_at": "2026-12-11T10:30:42.105169+00:00",
+      "sources": [
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Man who police say killed a 5-year-old Philadelphia girl told investigators masked men forced him to rape her",
+          "url": "https://www.inquirer.com/crime/alexis-flores-iriana-dejesus-rape-hunting-park-20261210.html",
+          "published_at": "2026-12-10T23:24:03+00:00"
         }
       ]
     },
@@ -223,7 +291,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T21:23:28+00:00",
-      "updated_at": "2026-12-11T07:23:25.771318+00:00",
+      "updated_at": "2026-12-11T10:30:42.105182+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -263,7 +331,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T20:12:28+00:00",
-      "updated_at": "2026-12-11T07:23:25.771329+00:00",
+      "updated_at": "2026-12-11T10:30:42.105197+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -305,7 +373,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:56:29+00:00",
-      "updated_at": "2026-12-11T07:23:25.771339+00:00",
+      "updated_at": "2026-12-11T10:30:42.105210+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -346,7 +414,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:18:59+00:00",
-      "updated_at": "2026-12-11T07:23:25.771351+00:00",
+      "updated_at": "2026-12-11T10:30:42.105221+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -388,7 +456,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T07:06:52+00:00",
-      "updated_at": "2026-12-11T07:23:25.771360+00:00",
+      "updated_at": "2026-12-11T10:30:42.105233+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -428,7 +496,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T05:24:44+00:00",
-      "updated_at": "2026-12-11T07:23:25.771369+00:00",
+      "updated_at": "2026-12-11T10:30:42.105245+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -469,7 +537,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T05:03:17+00:00",
-      "updated_at": "2026-12-11T07:23:25.771378+00:00",
+      "updated_at": "2026-12-11T10:30:42.105256+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -511,7 +579,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T01:16:11+00:00",
-      "updated_at": "2026-12-11T07:23:25.771386+00:00",
+      "updated_at": "2026-12-11T10:30:42.105267+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -552,7 +620,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T01:15:44+00:00",
-      "updated_at": "2026-12-11T07:23:25.771394+00:00",
+      "updated_at": "2026-12-11T10:30:42.105279+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -593,7 +661,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T00:01:12+00:00",
-      "updated_at": "2026-12-11T07:23:25.771402+00:00",
+      "updated_at": "2026-12-11T10:30:42.105290+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -634,7 +702,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T17:57:24+00:00",
-      "updated_at": "2026-12-11T07:23:25.771411+00:00",
+      "updated_at": "2026-12-11T10:30:42.105302+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -676,7 +744,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T16:47:57+00:00",
-      "updated_at": "2026-12-11T07:23:25.771419+00:00",
+      "updated_at": "2026-12-11T10:30:42.105314+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -715,7 +783,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T12:29:22+00:00",
-      "updated_at": "2026-12-11T07:23:25.771428+00:00",
+      "updated_at": "2026-12-11T10:30:42.105326+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -756,7 +824,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T11:36:42+00:00",
-      "updated_at": "2026-12-11T07:23:25.771437+00:00",
+      "updated_at": "2026-12-11T10:30:42.105337+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -797,7 +865,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T11:00:38+00:00",
-      "updated_at": "2026-12-11T07:23:25.771445+00:00",
+      "updated_at": "2026-12-11T10:30:42.105348+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -841,7 +909,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T10:33:42+00:00",
-      "updated_at": "2026-12-11T07:23:25.771453+00:00",
+      "updated_at": "2026-12-11T10:30:42.105359+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -875,7 +943,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T09:23:10+00:00",
-      "updated_at": "2026-12-11T07:23:25.771461+00:00",
+      "updated_at": "2026-12-11T10:30:42.105371+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -909,7 +977,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T06:20:25+00:00",
-      "updated_at": "2026-12-11T07:23:25.771468+00:00",
+      "updated_at": "2026-12-11T10:30:42.105382+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -950,7 +1018,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T01:55:43+00:00",
-      "updated_at": "2026-12-11T07:23:25.771475+00:00",
+      "updated_at": "2026-12-11T10:30:42.105392+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -991,7 +1059,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T01:16:30+00:00",
-      "updated_at": "2026-12-11T07:23:25.771481+00:00",
+      "updated_at": "2026-12-11T10:30:42.105408+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1032,7 +1100,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T20:29:18+00:00",
-      "updated_at": "2026-12-11T07:23:25.771490+00:00",
+      "updated_at": "2026-12-11T10:30:42.105420+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1066,7 +1134,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T17:18:43+00:00",
-      "updated_at": "2026-12-11T07:23:25.771498+00:00",
+      "updated_at": "2026-12-11T10:30:42.105432+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1107,7 +1175,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T16:31:53+00:00",
-      "updated_at": "2026-12-11T07:23:25.771505+00:00",
+      "updated_at": "2026-12-11T10:30:42.105443+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1147,7 +1215,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T08:09:19+00:00",
-      "updated_at": "2026-12-11T07:23:25.771513+00:00",
+      "updated_at": "2026-12-11T10:30:42.105454+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1189,7 +1257,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T05:00:51+00:00",
-      "updated_at": "2026-12-11T07:23:25.771521+00:00",
+      "updated_at": "2026-12-11T10:30:42.105466+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1230,7 +1298,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T18:55:01+00:00",
-      "updated_at": "2026-12-11T07:23:25.771528+00:00",
+      "updated_at": "2026-12-11T10:30:42.105477+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1271,7 +1339,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T19:10:57+00:00",
-      "updated_at": "2026-12-11T07:23:25.771535+00:00",
+      "updated_at": "2026-12-11T10:30:42.105488+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1311,7 +1379,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:46:35+00:00",
-      "updated_at": "2026-12-11T07:23:25.771542+00:00",
+      "updated_at": "2026-12-11T10:30:42.105500+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1353,7 +1421,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:31:39+00:00",
-      "updated_at": "2026-12-11T07:23:25.771550+00:00",
+      "updated_at": "2026-12-11T10:30:42.105513+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1394,7 +1462,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T17:17:36+00:00",
-      "updated_at": "2026-12-11T07:23:25.771559+00:00",
+      "updated_at": "2026-12-11T10:30:42.105524+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1405,8 +1473,8 @@
       ]
     },
     {
-      "id": "0af909e0e2288d0b",
-      "signature": "0af909e0e2288d0b",
+      "id": "311046e166368575",
+      "signature": "311046e166368575",
       "labels": [
         "複数社一致"
       ],
@@ -1418,51 +1486,75 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Don McLean, singer-songwriter of folk-rock hit 'American Pie,' dies at 81",
-      "source_count": 5,
+      "title": "Scoreboard – December 11, 2026",
+      "source_count": 4,
       "regions": [
         "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-10T23:28:25+00:00",
-      "updated_at": "2026-12-11T07:23:25.771584+00:00",
+      "latest_at": "2026-12-11T10:05:49+00:00",
+      "updated_at": "2026-12-11T10:30:42.105570+00:00",
       "sources": [
         {
-          "source": "The Forum of Fargo-Moorhead",
-          "title": "Don McLean, singer-songwriter of folk-rock hit 'American Pie,' dies at 81",
-          "url": "https://www.inforum.com/news/national/don-mclean-singer-songwriter-of-folk-rock-hit-american-pie-dies-at-81",
-          "published_at": "2026-12-10T23:28:25+00:00"
+          "source": "Honolulu Star-Advertiser",
+          "title": "Scoreboard – December 11, 2026",
+          "url": "https://www.staradvertiser.com/2026/12/11/sports/scoreboard-december-11-2026/",
+          "published_at": "2026-12-11T10:05:49+00:00"
+        },
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Television and radio – December 11, 2026",
+          "url": "https://www.staradvertiser.com/2026/12/11/sports/tv-radio/television-and-radio-december-11-2026/",
+          "published_at": "2026-12-11T10:05:01+00:00"
+        },
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Editorial cartoon for Friday, December 11, 2026",
+          "url": "https://www.staradvertiser.com/2026/12/11/editorial/editorial-cartoons/editorial-cartoon-for-friday-december-11-2026/",
+          "published_at": "2026-12-11T10:05:00+00:00"
         },
         {
           "source": "The Post and Courier",
-          "title": "Don McLean, who sang folk-rock epic 'American Pie', dies at 81",
-          "url": "https://www.postandcourier.com/nation-world/don-mclean-who-sang-folk-rock-epic-american-pie-dies-at-81/article_ee167d4f-ebd8-4674-9cf5-5cf6194b7488.html",
-          "published_at": "2026-12-10T22:17:00+00:00"
+          "title": "Today in history: December 11",
+          "url": "https://www.postandcourier.com/to-edit/today-in-history-december-11/article_ca1259a3-4a49-4a5e-846b-f7c53444c907.html",
+          "published_at": "2026-12-11T10:00:00+00:00"
         },
         {
-          "source": "Las Vegas Review-Journal",
-          "title": "‘American Pie’ writer-singer Don McLean dies at 81",
-          "url": "https://www.reviewjournal.com/news/nation-and-world/american-pie-writer-singer-don-mclean-dies-at-81-3925271/",
-          "published_at": "2026-12-10T21:51:28+00:00"
+          "source": "St. Louis Post-Dispatch",
+          "title": "The Rewind: December 11",
+          "url": "https://www.stltoday.com/newsletter-templates/paid/rewind/article_8d6c6ff7-e012-51ed-812a-9986603c28a4.html",
+          "published_at": "2026-12-11T08:06:22+00:00"
         },
         {
-          "source": "Portland Press Herald",
-          "title": "Don McLean, longtime Camden resident known for hit song ‘American Pie,’ dies at 81",
-          "url": "https://www.pressherald.com/2026/12/10/don-mclean-longtime-camden-resident-known-for-hit-song-american-pie-dies-at-81/",
-          "published_at": "2026-12-10T21:50:38+00:00"
+          "source": "The Buffalo News",
+          "title": "The Rewind: December 11",
+          "url": "https://buffalonews.com/newsletter-templates/paid/rewind/article_4e969c14-2cf2-52a0-a813-e302c492f2dc.html",
+          "published_at": "2026-12-11T08:00:43+00:00"
         },
         {
-          "source": "Bangor Daily News",
-          "title": "Don McLean, who wrote ‘American Pie,’ dies at 81",
-          "url": "https://www.bangordailynews.com/2026/12/10/nation/don-mclean-who-wrote-american-pie-dies-at-81/",
-          "published_at": "2026-12-10T21:34:00+00:00"
+          "source": "The Post and Courier",
+          "title": "Dear Abby for December 11, 2026",
+          "url": "https://www.postandcourier.com/features/dear-abby-for-december-11-2026/article_6c0fb515-5a53-4f09-af42-1e50638d2d52.html",
+          "published_at": "2026-12-11T05:00:00+00:00"
+        },
+        {
+          "source": "The Post and Courier",
+          "title": "Deaths and Funerals for Friday, December 11, 2026",
+          "url": "https://www.postandcourier.com/news/obituaries/deaths-and-funerals-for-friday-december-11-2026/article_ffef2048-ee48-46a9-a900-f536282b0399.html",
+          "published_at": "2026-12-11T05:00:00+00:00"
+        },
+        {
+          "source": "The Post and Courier",
+          "title": "Deaths Summary for Friday, December 11, 2026",
+          "url": "https://www.postandcourier.com/news/obituaries/deaths-summary-for-friday-december-11-2026/article_0556b981-d5dc-4c46-b127-a1eb66ff9f1c.html",
+          "published_at": "2026-12-11T05:00:00+00:00"
         }
       ]
     },
     {
-      "id": "5151b534dff467f9",
-      "signature": "5151b534dff467f9",
+      "id": "8912da9ce1b84e5e",
+      "signature": "8912da9ce1b84e5e",
       "labels": [
         "複数社一致"
       ],
@@ -1474,66 +1566,179 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "JONAH GOLDBERG: Vance is running as a Republican Barack Obama",
+      "title": "Colombia’s president declares 20 FARC rebels killed in gang camp strike",
       "source_count": 2,
       "regions": [
-        "アメリカ"
+        "世界"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-11T05:00:48+00:00",
-      "updated_at": "2026-12-11T07:23:25.771598+00:00",
+      "latest_at": "2026-12-11T09:57:12+00:00",
+      "updated_at": "2026-12-11T10:30:42.105589+00:00",
       "sources": [
-        {
-          "source": "Las Vegas Review-Journal",
-          "title": "JONAH GOLDBERG: Vance is running as a Republican Barack Obama",
-          "url": "https://www.reviewjournal.com/opinion/jonah-goldberg-vance-is-running-as-a-republican-barack-obama-3925526/",
-          "published_at": "2026-12-11T05:00:48+00:00"
-        },
-        {
-          "source": "The Post and Courier",
-          "title": "Goldberg: Vance is running as a Republican Barack Obama",
-          "url": "https://www.postandcourier.com/opinion/commentary/jd-vance-running-as-a-republican-barack-obama/article_ab58c554-2189-4259-bc02-ac9e91c9226d.html",
-          "published_at": "2026-12-10T22:15:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "f76869c1d2269110",
-      "signature": "f76869c1d2269110",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
-      "source_count": 2,
-      "regions": [
-        "世界",
-        "中東"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-11T04:22:31+00:00",
-      "updated_at": "2026-12-11T07:23:25.771611+00:00",
-      "sources": [
-        {
-          "source": "BBC Middle East",
-          "title": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
-          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-11T04:22:31+00:00"
-        },
         {
           "source": "Al Jazeera English",
-          "title": "Gadi Eisenkot’s incoming Israeli cabinet: Who might be in it?",
-          "url": "https://www.aljazeera.com/news/2026/12/10/gadi-eisenkots-incoming-israeli-cabinet-who-might-be-in-it?traffic_source=rss",
-          "published_at": "2026-12-10T11:48:51+00:00"
+          "title": "Colombia’s president declares 20 FARC rebels killed in gang camp strike",
+          "url": "https://www.aljazeera.com/news/2026/12/11/colombias-president-declares-20-farc-rebels-killed-in-gang-camp-strike?traffic_source=rss",
+          "published_at": "2026-12-11T09:57:12+00:00"
+        },
+        {
+          "source": "The Guardian World",
+          "title": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
+          "url": "https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp",
+          "published_at": "2026-12-11T06:23:16+00:00"
+        }
+      ]
+    },
+    {
+      "id": "29d79b513ffab8e9",
+      "signature": "29d79b513ffab8e9",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "9 Ways Older Adults Can Better Manage Their Medications",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-11T08:30:00+00:00",
+      "updated_at": "2026-12-11T10:30:42.105605+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "9 Ways Older Adults Can Better Manage Their Medications",
+          "url": "https://www.stltoday.com/online_features/health_and_wellness/article_28886795-0f11-5b06-b290-419e06acd5ec.html",
+          "published_at": "2026-12-11T08:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "9 Ways Older Adults Can Better Manage Their Medications",
+          "url": "https://buffalonews.com/online_features/health_and_wellness/article_bf86272e-e99f-5cdb-8eb0-f3cf99740a0a.html",
+          "published_at": "2026-12-11T08:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "af3d600d95132845",
+      "signature": "af3d600d95132845",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Before the Guests Arrive: A Holiday HVAC Maintenance Checklist",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-11T08:30:00+00:00",
+      "updated_at": "2026-12-11T10:30:42.105620+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Before the Guests Arrive: A Holiday HVAC Maintenance Checklist",
+          "url": "https://www.stltoday.com/online_features/health_and_wellness/article_c237e6bc-fb12-5947-bb54-7f2f7f3f7ddd.html",
+          "published_at": "2026-12-11T08:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Before the Guests Arrive: A Holiday HVAC Maintenance Checklist",
+          "url": "https://buffalonews.com/online_features/health_and_wellness/article_e06da998-8ab8-597c-adb9-83b259f8af1f.html",
+          "published_at": "2026-12-11T08:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "88656e893fdc3dd8",
+      "signature": "88656e893fdc3dd8",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Winter Weather Readiness: 7 Questions to Ask Before Powering Up the Snow Thrower",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-11T08:30:00+00:00",
+      "updated_at": "2026-12-11T10:30:42.105638+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Winter Weather Readiness: 7 Questions to Ask Before Powering Up the Snow Thrower",
+          "url": "https://www.stltoday.com/online_features/green_living/article_cf9434e2-8d67-59b3-9838-6277d9ff2f61.html",
+          "published_at": "2026-12-11T08:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Winter Weather Readiness: 7 Questions to Ask Before Powering Up the Snow Thrower",
+          "url": "https://buffalonews.com/online_features/green_living/article_cb6c7c25-05ec-5dde-b162-a824384c7f6b.html",
+          "published_at": "2026-12-11T08:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "47314afd0baf1510",
+      "signature": "47314afd0baf1510",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Still Time For A Flu Shot: Pharmacists Answer Common Questions",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-11T08:30:00+00:00",
+      "updated_at": "2026-12-11T10:30:42.105653+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Still Time For A Flu Shot: Pharmacists Answer Common Questions",
+          "url": "https://www.stltoday.com/online_features/health_and_wellness/article_41dc2a06-3a14-5888-815f-c3b9b4220d9a.html",
+          "published_at": "2026-12-11T08:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Still Time For A Flu Shot: Pharmacists Answer Common Questions",
+          "url": "https://buffalonews.com/online_features/health_and_wellness/article_2dadbf86-59f3-58aa-a39e-2bd95ce29ddf.html",
+          "published_at": "2026-12-11T08:30:00+00:00"
         }
       ]
     },
@@ -1560,7 +1765,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T02:45:56+00:00",
-      "updated_at": "2026-12-11T07:23:25.771625+00:00",
+      "updated_at": "2026-12-11T10:30:42.105674+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1605,7 +1810,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-10T16:12:12+00:00",
-      "updated_at": "2026-12-11T07:23:25.771641+00:00",
+      "updated_at": "2026-12-11T10:30:42.105694+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1650,7 +1855,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-10T11:20:41+00:00",
-      "updated_at": "2026-12-11T07:23:25.771652+00:00",
+      "updated_at": "2026-12-11T10:30:42.105710+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1689,7 +1894,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-09T23:09:13+00:00",
-      "updated_at": "2026-12-11T07:23:25.771662+00:00",
+      "updated_at": "2026-12-11T10:30:42.105725+00:00",
       "sources": [
         {
           "source": "BBC Asia",
