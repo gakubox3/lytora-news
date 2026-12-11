@@ -1,6 +1,6 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-11T16:21:14.478783+00:00",
+  "generated_at": "2026-12-11T18:58:36.171942+00:00",
   "api_usage": {
     "date": "2026-12-11",
     "calls": 24,
@@ -44,7 +44,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T06:07:39+00:00",
-      "updated_at": "2026-12-11T16:21:14.478441+00:00",
+      "updated_at": "2026-12-11T18:58:36.171637+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -73,10 +73,10 @@
       ]
     },
     {
-      "id": "0cbd4fcb07e6a801",
-      "signature": "0cbd4fcb07e6a801",
+      "id": "3b67076399b6a42b",
+      "signature": "3b67076399b6a42b",
       "labels": [
-        "単独報道"
+        "複数社一致"
       ],
       "check_status": "rule",
       "headline_ja": "",
@@ -86,8 +86,8 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Huge passport hack catches celebrities, politicians and tech leaders",
-      "source_count": 1,
+      "title": "Celebrities, politicians and tech leaders appear to have been caught up in huge passport hack",
+      "source_count": 2,
       "regions": [
         "アメリカ"
       ],
@@ -95,116 +95,20 @@
         "Fiji"
       ],
       "priority": true,
-      "latest_at": "2026-12-11T15:17:27+00:00",
-      "updated_at": "2026-12-11T16:21:14.478459+00:00",
+      "latest_at": "2026-12-11T16:53:36+00:00",
+      "updated_at": "2026-12-11T18:58:36.171657+00:00",
       "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "Celebrities, politicians and tech leaders appear to have been caught up in huge passport hack",
+          "url": "https://www.adn.com/nation-world/2026/12/11/celebrities-politicians-and-tech-leaders-appear-to-have-been-caught-up-in-huge-passport-hack/",
+          "published_at": "2026-12-11T16:53:36+00:00"
+        },
         {
           "source": "Las Vegas Review-Journal",
           "title": "Huge passport hack catches celebrities, politicians and tech leaders",
           "url": "https://www.reviewjournal.com/news/nation-and-world/huge-passport-hack-catches-celebrities-politicians-and-tech-leaders-3925685/",
           "published_at": "2026-12-11T15:17:27+00:00"
-        }
-      ]
-    },
-    {
-      "id": "a653e77c85bfe4e7",
-      "signature": "a653e77c85bfe4e7",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Construction in downtown North Augusta due to start in February. City to update citizens via social media.",
-      "source_count": 1,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [
-        "Georgia"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-11T11:26:00+00:00",
-      "updated_at": "2026-12-11T16:21:14.478468+00:00",
-      "sources": [
-        {
-          "source": "The Post and Courier",
-          "title": "Construction in downtown North Augusta due to start in February. City to update citizens via social media.",
-          "url": "https://www.postandcourier.com/northaugusta/government/north-augusta-holds-info-session-georgia-avenue-construction-february/article_2ccaad15-eb6e-46c3-bf16-c47282558599.html",
-          "published_at": "2026-12-11T11:26:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "1e9cff93849d418e",
-      "signature": "1e9cff93849d418e",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Angola's ruling party picks interior minister to succeed Lourenço",
-      "source_count": 1,
-      "regions": [
-        "アフリカ"
-      ],
-      "countries": [
-        "Angola"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-11T07:29:54+00:00",
-      "updated_at": "2026-12-11T16:21:14.478476+00:00",
-      "sources": [
-        {
-          "source": "BBC Africa",
-          "title": "Angola's ruling party picks interior minister to succeed Lourenço",
-          "url": "https://www.bbc.co.uk/news/articles/ckz74550qge7o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-11T07:29:54+00:00"
-        }
-      ]
-    },
-    {
-      "id": "ac0c0c2fe39fc014",
-      "signature": "ac0c0c2fe39fc014",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Can a government-backed telecoms company weaken Yemen’s Houthis?",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Yemen"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-11T05:04:56+00:00",
-      "updated_at": "2026-12-11T16:21:14.478486+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Can a government-backed telecoms company weaken Yemen’s Houthis?",
-          "url": "https://www.aljazeera.com/news/2026/12/11/can-a-government-backed-telecoms-company-weaken-yemens-houthis?traffic_source=rss",
-          "published_at": "2026-12-11T05:04:56+00:00"
         }
       ]
     },
@@ -238,14 +142,116 @@
         "Sri Lanka"
       ],
       "priority": true,
-      "latest_at": "2026-12-11T04:17:38+00:00",
-      "updated_at": "2026-12-11T16:21:14.478493+00:00",
+      "latest_at": "2026-12-11T17:03:26+00:00",
+      "updated_at": "2026-12-11T18:58:36.171667+00:00",
       "sources": [
         {
           "source": "BBC Asia",
           "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
           "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-11T04:17:38+00:00"
+          "published_at": "2026-12-11T17:03:26+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1c03d363c3d6b5f8",
+      "signature": "1c03d363c3d6b5f8",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Walking a fine line: Hezbollah and government positions harden in Lebanon",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Lebanon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-11T16:57:34+00:00",
+      "updated_at": "2026-12-11T18:58:36.171677+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Walking a fine line: Hezbollah and government positions harden in Lebanon",
+          "url": "https://www.aljazeera.com/news/2026/12/11/hezbollah-government-lebanon-positions-harden?traffic_source=rss",
+          "published_at": "2026-12-11T16:57:34+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1e9cff93849d418e",
+      "signature": "1e9cff93849d418e",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Angola's ruling party picks interior minister to succeed Lourenço",
+      "source_count": 1,
+      "regions": [
+        "アフリカ"
+      ],
+      "countries": [
+        "Angola"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-11T07:29:54+00:00",
+      "updated_at": "2026-12-11T18:58:36.171684+00:00",
+      "sources": [
+        {
+          "source": "BBC Africa",
+          "title": "Angola's ruling party picks interior minister to succeed Lourenço",
+          "url": "https://www.bbc.co.uk/news/articles/ckz74550qge7o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-11T07:29:54+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ac0c0c2fe39fc014",
+      "signature": "ac0c0c2fe39fc014",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Can a government-backed telecoms company weaken Yemen’s Houthis?",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Yemen"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-11T05:04:56+00:00",
+      "updated_at": "2026-12-11T18:58:36.171690+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Can a government-backed telecoms company weaken Yemen’s Houthis?",
+          "url": "https://www.aljazeera.com/news/2026/12/11/can-a-government-backed-telecoms-company-weaken-yemens-houthis?traffic_source=rss",
+          "published_at": "2026-12-11T05:04:56+00:00"
         }
       ]
     },
@@ -282,7 +288,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T01:42:30+00:00",
-      "updated_at": "2026-12-11T16:21:14.478500+00:00",
+      "updated_at": "2026-12-11T18:58:36.171696+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -325,7 +331,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T21:23:28+00:00",
-      "updated_at": "2026-12-11T16:21:14.478509+00:00",
+      "updated_at": "2026-12-11T18:58:36.171704+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -365,7 +371,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T20:12:28+00:00",
-      "updated_at": "2026-12-11T16:21:14.478515+00:00",
+      "updated_at": "2026-12-11T18:58:36.171710+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -407,7 +413,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:56:29+00:00",
-      "updated_at": "2026-12-11T16:21:14.478522+00:00",
+      "updated_at": "2026-12-11T18:58:36.171716+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -448,7 +454,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:18:59+00:00",
-      "updated_at": "2026-12-11T16:21:14.478528+00:00",
+      "updated_at": "2026-12-11T18:58:36.171722+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -490,7 +496,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T07:06:52+00:00",
-      "updated_at": "2026-12-11T16:21:14.478533+00:00",
+      "updated_at": "2026-12-11T18:58:36.171727+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -530,7 +536,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T05:24:44+00:00",
-      "updated_at": "2026-12-11T16:21:14.478539+00:00",
+      "updated_at": "2026-12-11T18:58:36.171732+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -571,7 +577,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T05:03:17+00:00",
-      "updated_at": "2026-12-11T16:21:14.478545+00:00",
+      "updated_at": "2026-12-11T18:58:36.171738+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -613,7 +619,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T01:16:11+00:00",
-      "updated_at": "2026-12-11T16:21:14.478550+00:00",
+      "updated_at": "2026-12-11T18:58:36.171743+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -654,7 +660,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T01:15:44+00:00",
-      "updated_at": "2026-12-11T16:21:14.478556+00:00",
+      "updated_at": "2026-12-11T18:58:36.171748+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -695,7 +701,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T00:01:12+00:00",
-      "updated_at": "2026-12-11T16:21:14.478562+00:00",
+      "updated_at": "2026-12-11T18:58:36.171754+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -736,7 +742,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T17:57:24+00:00",
-      "updated_at": "2026-12-11T16:21:14.478567+00:00",
+      "updated_at": "2026-12-11T18:58:36.171759+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -778,7 +784,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T16:47:57+00:00",
-      "updated_at": "2026-12-11T16:21:14.478573+00:00",
+      "updated_at": "2026-12-11T18:58:36.171764+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -817,7 +823,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T12:29:22+00:00",
-      "updated_at": "2026-12-11T16:21:14.478579+00:00",
+      "updated_at": "2026-12-11T18:58:36.171769+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -858,7 +864,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T11:36:42+00:00",
-      "updated_at": "2026-12-11T16:21:14.478584+00:00",
+      "updated_at": "2026-12-11T18:58:36.171775+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -899,7 +905,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T11:00:38+00:00",
-      "updated_at": "2026-12-11T16:21:14.478590+00:00",
+      "updated_at": "2026-12-11T18:58:36.171780+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -943,7 +949,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T10:33:42+00:00",
-      "updated_at": "2026-12-11T16:21:14.478596+00:00",
+      "updated_at": "2026-12-11T18:58:36.171785+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -977,7 +983,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T09:23:10+00:00",
-      "updated_at": "2026-12-11T16:21:14.478601+00:00",
+      "updated_at": "2026-12-11T18:58:36.171790+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1011,7 +1017,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T06:20:25+00:00",
-      "updated_at": "2026-12-11T16:21:14.478607+00:00",
+      "updated_at": "2026-12-11T18:58:36.171796+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1052,7 +1058,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T01:55:43+00:00",
-      "updated_at": "2026-12-11T16:21:14.478612+00:00",
+      "updated_at": "2026-12-11T18:58:36.171801+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1093,7 +1099,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T01:16:30+00:00",
-      "updated_at": "2026-12-11T16:21:14.478619+00:00",
+      "updated_at": "2026-12-11T18:58:36.171806+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1134,7 +1140,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T20:29:18+00:00",
-      "updated_at": "2026-12-11T16:21:14.478624+00:00",
+      "updated_at": "2026-12-11T18:58:36.171811+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1168,54 +1174,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T17:18:43+00:00",
-      "updated_at": "2026-12-11T16:21:14.478630+00:00",
+      "updated_at": "2026-12-11T18:58:36.171816+00:00",
       "sources": [
         {
           "source": "BBC Europe",
           "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
           "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-08T17:18:43+00:00"
-        }
-      ]
-    },
-    {
-      "id": "5828c8647ca942c9",
-      "signature": "5828c8647ca942c9",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "レバノンはヒズボラの賭けに対してどれだけの代償を支払うのか",
-      "summary_ja": "イランは影響力を求め、ワシントンはヒズボラの排除を望んでいる。どちらもレバノンよりも長く待つことができる状態にある。レバノンがヒズボラの動向により大きな代償を支払う可能性について報じられている。",
-      "check": {
-        "agreed": [
-          "イランが影響力を求めていること",
-          "ワシントンがヒズボラの排除を望んでいること",
-          "イランとワシントンの双方がレバノンよりも長く待つ余裕を持っていること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "レバノンが実際に支払う具体的な代償の規模",
-          "イランおよびワシントンの今後の具体的な政策や対応"
-        ]
-      },
-      "title": "How much will Lebanon pay for Hezbollah’s gamble?",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Lebanon"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-08T16:31:53+00:00",
-      "updated_at": "2026-12-11T16:21:14.478635+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "How much will Lebanon pay for Hezbollah’s gamble?",
-          "url": "https://www.aljazeera.com/opinions/2026/12/8/how-much-will-lebanon-pay-for-hezbollahs-gamble?traffic_source=rss",
-          "published_at": "2026-12-08T16:31:53+00:00"
         }
       ]
     },
@@ -1249,7 +1214,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T08:09:19+00:00",
-      "updated_at": "2026-12-11T16:21:14.478641+00:00",
+      "updated_at": "2026-12-11T18:58:36.171822+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1291,7 +1256,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T05:00:51+00:00",
-      "updated_at": "2026-12-11T16:21:14.478647+00:00",
+      "updated_at": "2026-12-11T18:58:36.171827+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1332,7 +1297,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T18:55:01+00:00",
-      "updated_at": "2026-12-11T16:21:14.478652+00:00",
+      "updated_at": "2026-12-11T18:58:36.171833+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1373,7 +1338,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T19:10:57+00:00",
-      "updated_at": "2026-12-11T16:21:14.478658+00:00",
+      "updated_at": "2026-12-11T18:58:36.171838+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1413,7 +1378,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:46:35+00:00",
-      "updated_at": "2026-12-11T16:21:14.478673+00:00",
+      "updated_at": "2026-12-11T18:58:36.171844+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1455,7 +1420,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:31:39+00:00",
-      "updated_at": "2026-12-11T16:21:14.478679+00:00",
+      "updated_at": "2026-12-11T18:58:36.171849+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1496,13 +1461,90 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T17:17:36+00:00",
-      "updated_at": "2026-12-11T16:21:14.478684+00:00",
+      "updated_at": "2026-12-11T18:58:36.171854+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
           "title": "Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
           "url": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-02T17:17:36+00:00"
+        }
+      ]
+    },
+    {
+      "id": "492702c88781cba5",
+      "signature": "492702c88781cba5",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "US House passes a 5-year farm bill with rare buy-in from both parties",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-11T18:31:54+00:00",
+      "updated_at": "2026-12-11T18:58:36.171863+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "US House passes a 5-year farm bill with rare buy-in from both parties",
+          "url": "https://www.aljazeera.com/economy/2026/12/11/us-house-passes-a-5-year-farm-bill-with-rare-buy-in-from-both-parties?traffic_source=rss",
+          "published_at": "2026-12-11T18:31:54+00:00"
+        },
+        {
+          "source": "Anchorage Daily News",
+          "title": "House passes 5-year farm bill that delays cuts to SNAP spending",
+          "url": "https://www.adn.com/nation-world/2026/12/11/house-passes-5-year-farm-bill-with-rare-buy-in-from-both-parties-senate-action-awaits/",
+          "published_at": "2026-12-11T16:23:52+00:00"
+        }
+      ]
+    },
+    {
+      "id": "200a229419ea5d51",
+      "signature": "200a229419ea5d51",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "The Senate has until midnight to pass a bill to avoid a government shutdown",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-11T17:00:56+00:00",
+      "updated_at": "2026-12-11T18:58:36.171871+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "The Senate has until midnight to pass a bill to avoid a government shutdown",
+          "url": "https://www.adn.com/nation-world/2026/12/11/the-senate-has-until-midnight-to-pass-a-bill-to-avoid-a-government-shutdown/",
+          "published_at": "2026-12-11T17:00:56+00:00"
+        },
+        {
+          "source": "Bangor Daily News",
+          "title": "The Latest: Senate expects to pass bill to avoid shutdown before midnight deadline",
+          "url": "https://www.bangordailynews.com/2026/12/11/nation/the-latest-senate-expects-to-pass-bill-to-avoid-shutdown-before-midnight-deadline/",
+          "published_at": "2026-12-11T13:41:46+00:00"
         }
       ]
     },
@@ -1529,7 +1571,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T16:00:00+00:00",
-      "updated_at": "2026-12-11T16:21:14.478694+00:00",
+      "updated_at": "2026-12-11T18:58:36.171878+00:00",
       "sources": [
         {
           "source": "Honolulu Star-Advertiser",
@@ -1567,7 +1609,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T14:57:00+00:00",
-      "updated_at": "2026-12-11T16:21:14.478702+00:00",
+      "updated_at": "2026-12-11T18:58:36.171886+00:00",
       "sources": [
         {
           "source": "Las Vegas Review-Journal",
@@ -1605,7 +1647,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T14:02:06+00:00",
-      "updated_at": "2026-12-11T16:21:14.478710+00:00",
+      "updated_at": "2026-12-11T18:58:36.171893+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1643,7 +1685,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T12:30:00+00:00",
-      "updated_at": "2026-12-11T16:21:14.478718+00:00",
+      "updated_at": "2026-12-11T18:58:36.171901+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1656,56 +1698,6 @@
           "title": "US Senate nears deal on spending bill to avert government shutdown",
           "url": "https://buffalonews.com/news/nation-world/government-politics/article_4eddab95-20b7-5cac-99bd-bb7813f9c7a6.html",
           "published_at": "2026-12-11T12:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "1feb942833b6e8d2",
-      "signature": "1feb942833b6e8d2",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Scoreboard – December 11, 2026",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-11T10:05:49+00:00",
-      "updated_at": "2026-12-11T16:21:14.478732+00:00",
-      "sources": [
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Scoreboard – December 11, 2026",
-          "url": "https://www.staradvertiser.com/2026/12/11/sports/scoreboard-december-11-2026/",
-          "published_at": "2026-12-11T10:05:49+00:00"
-        },
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Television and radio – December 11, 2026",
-          "url": "https://www.staradvertiser.com/2026/12/11/sports/tv-radio/television-and-radio-december-11-2026/",
-          "published_at": "2026-12-11T10:05:01+00:00"
-        },
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Editorial cartoon for Friday, December 11, 2026",
-          "url": "https://www.staradvertiser.com/2026/12/11/editorial/editorial-cartoons/editorial-cartoon-for-friday-december-11-2026/",
-          "published_at": "2026-12-11T10:05:00+00:00"
-        },
-        {
-          "source": "The Post and Courier",
-          "title": "Today in history: December 11",
-          "url": "https://www.postandcourier.com/to-edit/today-in-history-december-11/article_ca1259a3-4a49-4a5e-846b-f7c53444c907.html",
-          "published_at": "2026-12-11T10:00:00+00:00"
         }
       ]
     },
@@ -1731,7 +1723,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T09:57:12+00:00",
-      "updated_at": "2026-12-11T16:21:14.478741+00:00",
+      "updated_at": "2026-12-11T18:58:36.171908+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1770,7 +1762,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T02:45:56+00:00",
-      "updated_at": "2026-12-11T16:21:14.478754+00:00",
+      "updated_at": "2026-12-11T18:58:36.171918+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1793,8 +1785,8 @@
       ]
     },
     {
-      "id": "89391bac9285c302",
-      "signature": "89391bac9285c302",
+      "id": "e95aff58ace80f92",
+      "signature": "e95aff58ace80f92",
       "labels": [
         "複数社一致"
       ],
@@ -1815,7 +1807,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-10T16:12:12+00:00",
-      "updated_at": "2026-12-11T16:21:14.478765+00:00",
+      "updated_at": "2026-12-11T18:58:36.171925+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1828,12 +1820,6 @@
           "title": "Germany’s far-right AfD now has a state government: What’s next?",
           "url": "https://www.aljazeera.com/news/2026/12/10/germanys-far-right-afd-now-has-a-state-government-whats-next?traffic_source=rss",
           "published_at": "2026-12-10T14:12:10+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Why has the far-right won power in Germany?",
-          "url": "https://www.aljazeera.com/video/inside-story/2026/12/9/why-has-the-far-right-won-power-in?traffic_source=rss",
-          "published_at": "2026-12-09T18:48:59+00:00"
         }
       ]
     },
@@ -1860,7 +1846,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-10T11:20:41+00:00",
-      "updated_at": "2026-12-11T16:21:14.478773+00:00",
+      "updated_at": "2026-12-11T18:58:36.171933+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1899,7 +1885,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-09T23:09:13+00:00",
-      "updated_at": "2026-12-11T16:21:14.478781+00:00",
+      "updated_at": "2026-12-11T18:58:36.171940+00:00",
       "sources": [
         {
           "source": "BBC Asia",
