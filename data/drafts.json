@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-11T00:54:53.103251+00:00",
+  "generated_at": "2026-12-11T04:26:05.522717+00:00",
   "api_usage": {
     "date": "2026-12-11",
-    "calls": 13,
+    "calls": 21,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 39,
+  "count": 41,
   "drafts": [
     {
       "id": "380489fa923922d3",
@@ -44,7 +44,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T06:07:39+00:00",
-      "updated_at": "2026-12-11T00:54:45.592429+00:00",
+      "updated_at": "2026-12-11T04:25:54.904013+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -73,54 +73,86 @@
       ]
     },
     {
-      "id": "11ad9b15afc29d3e",
-      "signature": "11ad9b15afc29d3e",
+      "id": "669bd601e63bfa70",
+      "signature": "669bd601e63bfa70",
       "labels": [
-        "複数社一致",
-        "食い違いあり"
+        "単独報道"
       ],
       "check_status": "gemini",
-      "headline_ja": "イエメンのフーシ派によるリヤドのキングダム・タワーへの攻撃で13人が負傷",
-      "summary_ja": "イエメンの親イラン武装組織フーシ派がサウジアラビアの首都リヤドにあるキングダム・タワーを攻撃し、少なくとも13人が負傷したと報じられている。フーシ派は攻撃の前に、同タワーを正当な標的として警告を発し、退避を促していたとされる。攻撃は火曜日の夜に行われたと伝えられているが、公開時間や詳細な表現には各社間で若干の違いがみられる。",
+      "headline_ja": "スリランカでの洪水発生後、サイクロンがモルディブを直撃",
+      "summary_ja": "サイクロン「カーニ」の接近に伴い、モルディブが国家非常事態を宣言したと報じられている。このサイクロンは、事前にスリランカで洪水を引き起こしていた。モルディブでは被害への警戒が強まっている。",
       "check": {
         "agreed": [
-          "フーシ派によるサウジアラビアのリヤドのキングダム・タワーへの攻撃があったこと",
-          "この攻撃により13人が負傷したこと",
-          "フーシ派が攻撃前に何らかの警告を発していたこと"
+          "サイクロンがスリランカで洪水を引き起こしたこと",
+          "サイクロンがモルディブを直撃したこと",
+          "モルディブが国家非常事態を宣言したこと"
         ],
-        "discrepancies": [
-          "BBCが火曜日の夜の攻撃であるとし、キングダム・タワーを攻撃する準備をしていると警告したとする一方、アルジャジーラは一般の人々に避難するよう警告したと報じている点",
-          "公開日時に数時間の差がある点"
-        ],
+        "discrepancies": [],
         "unconfirmed": [
-          "攻撃の正確な規模や被害の全容",
-          "サウジ当局による公式な詳細な発表内容"
+          "サイクロンの規模や具体的な被害の全容",
+          "スリランカにおける洪水の詳しい規模や影響範囲"
         ]
       },
-      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-      "source_count": 2,
+      "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+      "source_count": 1,
       "regions": [
-        "世界",
-        "中東"
+        "アジア"
       ],
       "countries": [
-        "Yemen"
+        "Sri Lanka"
       ],
       "priority": true,
-      "latest_at": "2026-12-09T10:33:42+00:00",
-      "updated_at": "2026-12-11T00:54:47.250522+00:00",
+      "latest_at": "2026-12-11T04:17:38+00:00",
+      "updated_at": "2026-12-11T04:25:54.904050+00:00",
       "sources": [
         {
-          "source": "BBC Middle East",
-          "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-          "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-09T10:33:42+00:00"
-        },
+          "source": "BBC Asia",
+          "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+          "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-11T04:17:38+00:00"
+        }
+      ]
+    },
+    {
+      "id": "18a6af4924f46fa0",
+      "signature": "18a6af4924f46fa0",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "ウズベキスタンのジャボヒル・シンダロフ選手が21歳で世界チェス選手権で優勝",
+      "summary_ja": "ウズベキスタンのジャボヒル・シンダロフ選手が世界チェス選手権で優勝を果たした。インドのグケシュ・ドマラジュ選手との14番勝負において、1試合を残してタイトルを獲得したと報じられている。この試合結果により、シンダロフ選手が21歳で同選手権を制したことが伝えられている。",
+      "check": {
+        "agreed": [
+          "ジャボヒル・シンダロフが世界チェス選手権で優勝したこと",
+          "シンダロフの年齢が21歳であること",
+          "対戦相手がインドのグケシュ・ドマラジュであること",
+          "14番勝負のうち1試合を残してタイトルを確定させたこと",
+          "ウズベキスタン出身であること"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "対戦の詳しい経過や局面の内容",
+          "今後の大会スケジュールや防衛戦の予定"
+        ]
+      },
+      "title": "Uzbekistan’s Javokhir Sindarov wins World Chess Championship at 21",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Uzbekistan"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-11T01:42:30+00:00",
+      "updated_at": "2026-12-11T04:25:56.444663+00:00",
+      "sources": [
         {
           "source": "Al Jazeera English",
-          "title": "Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13",
-          "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
-          "published_at": "2026-12-09T02:02:32+00:00"
+          "title": "Uzbekistan’s Javokhir Sindarov wins World Chess Championship at 21",
+          "url": "https://www.aljazeera.com/news/2026/12/11/uzbekistans-javokhir-sindarov-wins-world-chess-championship-at-21?traffic_source=rss",
+          "published_at": "2026-12-11T01:42:30+00:00"
         }
       ]
     },
@@ -157,7 +189,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T21:23:28+00:00",
-      "updated_at": "2026-12-11T00:54:47.250593+00:00",
+      "updated_at": "2026-12-11T04:25:58.639622+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -199,7 +231,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T20:27:06+00:00",
-      "updated_at": "2026-12-11T00:54:48.453003+00:00",
+      "updated_at": "2026-12-11T04:25:58.639657+00:00",
       "sources": [
         {
           "source": "Las Vegas Review-Journal",
@@ -239,7 +271,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T20:12:28+00:00",
-      "updated_at": "2026-12-11T00:54:50.085945+00:00",
+      "updated_at": "2026-12-11T04:25:58.639671+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -281,7 +313,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:56:29+00:00",
-      "updated_at": "2026-12-11T00:54:51.005068+00:00",
+      "updated_at": "2026-12-11T04:25:58.639682+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -322,7 +354,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:18:59+00:00",
-      "updated_at": "2026-12-11T00:54:52.099450+00:00",
+      "updated_at": "2026-12-11T04:25:58.639696+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -364,7 +396,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T07:06:52+00:00",
-      "updated_at": "2026-12-11T00:54:53.102761+00:00",
+      "updated_at": "2026-12-11T04:25:58.639706+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -380,13 +412,19 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "レバノンの政治体制は限界点に達しつつあるのか",
+      "summary_ja": "ヒズボラの武器をめぐる対立が、危機の解決を図る数十年からの仕組みを試している。この問題によって、レバノンの政治体制が限界点に達しつつあるのではないかと報じられている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "ヒズボラの武器をめぐる対立が存在している点",
+          "その対立が数十年からの危機解決の仕組みを試している点"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "政治体制が実際に崩壊するのかどうか",
+          "今後どのような事態に発展するのか"
+        ]
       },
       "title": "Is Lebanon’s political system reaching breaking point?",
       "source_count": 1,
@@ -398,7 +436,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T05:24:44+00:00",
-      "updated_at": "2026-12-11T00:54:53.102795+00:00",
+      "updated_at": "2026-12-11T04:25:58.639717+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -414,13 +452,20 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "アリエフ大統領の米国訪問を受けてイランとアゼルバイジャンの関係が悪化",
+      "summary_ja": "アリエフ大統領の米国訪問を契機に、イランとアゼルバイジャンの関係が悪化していると報じられている。アナリストらによれば、今回の対立は長年の緊張を反映したものであり、米国・イスラエルによる対イラン戦争によってさらに高まっているという。この状況について、一部のメディアでは「半分の国」と表現されている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "アリエフ大統領の米国訪問を契機としてイランとアゼルバイジャンの関係が悪化していること",
+          "長年の緊張が存在していたこと",
+          "米国とイスラエルによる対イランの動きが緊張を高めているとアナリストが指摘していること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "アリエフ大統領の米国訪問の具体的な日程や会談の詳細",
+          "両国関係の悪化による具体的な外交・政治的影響"
+        ]
       },
       "title": "‘Half country’: Iran-Azerbaijan ties sour following Aliyev’s US visit",
       "source_count": 1,
@@ -432,7 +477,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T05:03:17+00:00",
-      "updated_at": "2026-12-11T00:54:53.102811+00:00",
+      "updated_at": "2026-12-11T04:26:00.746409+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -474,7 +519,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T01:16:11+00:00",
-      "updated_at": "2026-12-11T00:54:53.102823+00:00",
+      "updated_at": "2026-12-11T04:26:01.729256+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -515,7 +560,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T01:15:44+00:00",
-      "updated_at": "2026-12-11T00:54:53.102837+00:00",
+      "updated_at": "2026-12-11T04:26:01.729287+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -556,7 +601,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T00:01:12+00:00",
-      "updated_at": "2026-12-11T00:54:53.102849+00:00",
+      "updated_at": "2026-12-11T04:26:01.729300+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -597,7 +642,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T17:57:24+00:00",
-      "updated_at": "2026-12-11T00:54:53.102862+00:00",
+      "updated_at": "2026-12-11T04:26:01.729314+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -639,7 +684,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T16:47:57+00:00",
-      "updated_at": "2026-12-11T00:54:53.102874+00:00",
+      "updated_at": "2026-12-11T04:26:01.729325+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -678,7 +723,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T12:29:22+00:00",
-      "updated_at": "2026-12-11T00:54:53.102887+00:00",
+      "updated_at": "2026-12-11T04:26:01.729336+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -719,7 +764,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T11:36:42+00:00",
-      "updated_at": "2026-12-11T00:54:53.102899+00:00",
+      "updated_at": "2026-12-11T04:26:01.729347+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -735,13 +780,20 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "ハーバード大学マネージャーのルワンダ系反体制派を巡る「プロパガンダ」活動に専門家が懸念",
+      "summary_ja": "ハーバード大学のマネージャーであるボジャナ・クリバリ氏が、民主共和国コンゴで戦争犯罪の非難を受けているルワンダ支援の反乱組織「M23」を擁護する活動を行っていたことが報じられた。クリバリ氏のSNS等を通じた活動について、専門家らは数年にわたり懸念を示していたという。ハーバード大学は、同氏がすでに大学を去ったことを明らかにしている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "ハーバード大学のマネージャー（ボジャナ・クリバリ氏）がルワンダ支援の反乱組織M23を擁護または宣伝する役割を担っていたと指摘されている点",
+          "専門家から数年にわたり懸念が示されていた点",
+          "ハーバード大学が同氏の退職を発表した点"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "大学側が専門家からの警告に対して具体的にどのような対応を長年取ってきたのかという点",
+          "同氏の退職が自主的なものか解雇などの措置によるものかという点"
+        ]
       },
       "title": "Experts alarmed over Harvard manager’s ‘propaganda’ role for Rwanda-backed rebel movement",
       "source_count": 1,
@@ -753,13 +805,57 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T11:00:38+00:00",
-      "updated_at": "2026-12-11T00:54:53.102911+00:00",
+      "updated_at": "2026-12-11T04:26:01.729357+00:00",
       "sources": [
         {
           "source": "The Guardian World",
           "title": "Experts alarmed over Harvard manager’s ‘propaganda’ role for Rwanda-backed rebel movement",
           "url": "https://www.theguardian.com/education/2026/dec/09/harvard-administrator-propaganda-rebel-group-m23",
           "published_at": "2026-12-09T11:00:38+00:00"
+        }
+      ]
+    },
+    {
+      "id": "dce873f57b11be87",
+      "signature": "dce873f57b11be87",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "サウジアラビア当局によると、フーシ派の発射体がリヤドの高層ビルに命中し少なくとも13人が負傷",
+      "summary_ja": "イエメンのイラン支援を受けるフーシ派反体制派が、火曜夜の攻撃の前にキングダム・タワーを攻撃する準備をしていると警告していたと報じられている。サウジアラビア当局によれば、フーシ派の発射体がリヤドの高層ビルに命中し、少なくとも13人が負傷したという。",
+      "check": {
+        "agreed": [
+          "イエメンのフーシ派反体制派が攻撃に関与していると報じられている",
+          "リヤドの高層ビルが攻撃を受けた",
+          "火曜日の夜に発生した",
+          "少なくとも13人が負傷したとサウジアラビア当局が述べている",
+          "フーシ派が攻撃前に警告を発していた"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "負傷者の詳細な容体や国籍",
+          "使用された発射体の詳細な種類",
+          "ビルへの具体的な被害の程度"
+        ]
+      },
+      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+      "source_count": 1,
+      "regions": [
+        "中東"
+      ],
+      "countries": [
+        "Yemen"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-09T10:33:42+00:00",
+      "updated_at": "2026-12-11T04:26:04.432928+00:00",
+      "sources": [
+        {
+          "source": "BBC Middle East",
+          "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+          "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-09T10:33:42+00:00"
         }
       ]
     },
@@ -787,7 +883,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T09:23:10+00:00",
-      "updated_at": "2026-12-11T00:54:53.102923+00:00",
+      "updated_at": "2026-12-11T04:26:05.522415+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -821,7 +917,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T06:20:25+00:00",
-      "updated_at": "2026-12-11T00:54:53.102934+00:00",
+      "updated_at": "2026-12-11T04:26:05.522445+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -862,7 +958,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T01:55:43+00:00",
-      "updated_at": "2026-12-11T00:54:53.102944+00:00",
+      "updated_at": "2026-12-11T04:26:05.522456+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -903,7 +999,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T01:16:30+00:00",
-      "updated_at": "2026-12-11T00:54:53.102956+00:00",
+      "updated_at": "2026-12-11T04:26:05.522468+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -944,7 +1040,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T20:29:18+00:00",
-      "updated_at": "2026-12-11T00:54:53.102968+00:00",
+      "updated_at": "2026-12-11T04:26:05.522477+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -978,7 +1074,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T17:18:43+00:00",
-      "updated_at": "2026-12-11T00:54:53.102980+00:00",
+      "updated_at": "2026-12-11T04:26:05.522488+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1019,7 +1115,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T16:31:53+00:00",
-      "updated_at": "2026-12-11T00:54:53.102992+00:00",
+      "updated_at": "2026-12-11T04:26:05.522497+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1059,7 +1155,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T08:09:19+00:00",
-      "updated_at": "2026-12-11T00:54:53.103004+00:00",
+      "updated_at": "2026-12-11T04:26:05.522508+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1101,54 +1197,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T05:00:51+00:00",
-      "updated_at": "2026-12-11T00:54:53.103017+00:00",
+      "updated_at": "2026-12-11T04:26:05.522517+00:00",
       "sources": [
         {
           "source": "The Guardian World",
           "title": "‘My goal is to get to Saudi Arabia’: the east Africans trapped in Yemen",
           "url": "https://www.theguardian.com/world/2026/dec/08/my-goal-is-to-get-to-saudi-arabia-the-east-africans-trapped-in-yemen",
           "published_at": "2026-12-08T05:00:51+00:00"
-        }
-      ]
-    },
-    {
-      "id": "af426966bef02366",
-      "signature": "af426966bef02366",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "ヨルダンでの会議で100か国以上が戦争ルールの遵守を誓約",
-      "summary_ja": "ヨルダンで開催された会議において、100か国以上が戦争のルールを遵守することを誓約した。署名国は133か国にのぼる一方で、ミャンマーとイスラエルはこの宣言の署名国には含まれていない。本件は公開された情報に基づいて報じられている。",
-      "check": {
-        "agreed": [
-          "ヨルダンでの会議が開催されたこと",
-          "100か国以上（133か国）が戦争のルール遵守を誓約したこと",
-          "ミャンマーとイスラエルが署名国に含まれていないこと"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "会議に参加した全国家の詳細なリスト",
-          "署名しなかった他の国家の有無"
-        ]
-      },
-      "title": "More than 100 states pledge to uphold rules of war at Jordan conference",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Jordan"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-07T23:28:56+00:00",
-      "updated_at": "2026-12-11T00:54:53.103031+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "More than 100 states pledge to uphold rules of war at Jordan conference",
-          "url": "https://www.aljazeera.com/news/2026/12/7/more-than-100-states-pledge-to-uphold-rules-of-war-at-jordan-conference?traffic_source=rss",
-          "published_at": "2026-12-07T23:28:56+00:00"
         }
       ]
     },
@@ -1183,7 +1238,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-07T11:16:18+00:00",
-      "updated_at": "2026-12-11T00:54:53.103043+00:00",
+      "updated_at": "2026-12-11T04:26:05.522527+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1224,7 +1279,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T18:55:01+00:00",
-      "updated_at": "2026-12-11T00:54:53.103055+00:00",
+      "updated_at": "2026-12-11T04:26:05.522537+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1265,7 +1320,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T19:10:57+00:00",
-      "updated_at": "2026-12-11T00:54:53.103067+00:00",
+      "updated_at": "2026-12-11T04:26:05.522547+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1305,7 +1360,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:46:35+00:00",
-      "updated_at": "2026-12-11T00:54:53.103078+00:00",
+      "updated_at": "2026-12-11T04:26:05.522557+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1347,7 +1402,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:31:39+00:00",
-      "updated_at": "2026-12-11T00:54:53.103089+00:00",
+      "updated_at": "2026-12-11T04:26:05.522568+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1388,7 +1443,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T17:17:36+00:00",
-      "updated_at": "2026-12-11T00:54:53.103101+00:00",
+      "updated_at": "2026-12-11T04:26:05.522578+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1420,7 +1475,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-10T23:28:25+00:00",
-      "updated_at": "2026-12-11T00:54:53.103142+00:00",
+      "updated_at": "2026-12-11T04:26:05.522610+00:00",
       "sources": [
         {
           "source": "The Forum of Fargo-Moorhead",
@@ -1483,7 +1538,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-10T21:44:43+00:00",
-      "updated_at": "2026-12-11T00:54:53.103188+00:00",
+      "updated_at": "2026-12-11T04:26:05.522649+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1536,6 +1591,45 @@
       ]
     },
     {
+      "id": "7acca2e05cf993bc",
+      "signature": "7acca2e05cf993bc",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "World reacts as Eisenkot ousts Netanyahu as Israeli PM",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-11T00:38:41+00:00",
+      "updated_at": "2026-12-11T04:26:05.522667+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "World reacts as Eisenkot ousts Netanyahu as Israeli PM",
+          "url": "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel?traffic_source=rss",
+          "published_at": "2026-12-11T00:38:41+00:00"
+        },
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Eisenkot ousts Netanyahu as leader",
+          "url": "https://www.stltoday.com/news/nation-world/article_39eeea36-43fe-52bb-9344-6a548d300e4d.html",
+          "published_at": "2026-12-10T21:15:00+00:00"
+        }
+      ]
+    },
+    {
       "id": "89391bac9285c302",
       "signature": "89391bac9285c302",
       "labels": [
@@ -1558,7 +1652,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-10T16:12:12+00:00",
-      "updated_at": "2026-12-11T00:54:53.103213+00:00",
+      "updated_at": "2026-12-11T04:26:05.522685+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1603,7 +1697,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-10T11:20:41+00:00",
-      "updated_at": "2026-12-11T00:54:53.103230+00:00",
+      "updated_at": "2026-12-11T04:26:05.522699+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1642,7 +1736,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-09T23:09:13+00:00",
-      "updated_at": "2026-12-11T00:54:53.103247+00:00",
+      "updated_at": "2026-12-11T04:26:05.522713+00:00",
       "sources": [
         {
           "source": "BBC Asia",
