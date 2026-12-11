@@ -1,6 +1,6 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-11T13:07:00.741845+00:00",
+  "generated_at": "2026-12-11T16:21:14.478783+00:00",
   "api_usage": {
     "date": "2026-12-11",
     "calls": 24,
@@ -44,7 +44,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T06:07:39+00:00",
-      "updated_at": "2026-12-11T13:07:00.741349+00:00",
+      "updated_at": "2026-12-11T16:21:14.478441+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -73,6 +73,40 @@
       ]
     },
     {
+      "id": "0cbd4fcb07e6a801",
+      "signature": "0cbd4fcb07e6a801",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Huge passport hack catches celebrities, politicians and tech leaders",
+      "source_count": 1,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [
+        "Fiji"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-11T15:17:27+00:00",
+      "updated_at": "2026-12-11T16:21:14.478459+00:00",
+      "sources": [
+        {
+          "source": "Las Vegas Review-Journal",
+          "title": "Huge passport hack catches celebrities, politicians and tech leaders",
+          "url": "https://www.reviewjournal.com/news/nation-and-world/huge-passport-hack-catches-celebrities-politicians-and-tech-leaders-3925685/",
+          "published_at": "2026-12-11T15:17:27+00:00"
+        }
+      ]
+    },
+    {
       "id": "a653e77c85bfe4e7",
       "signature": "a653e77c85bfe4e7",
       "labels": [
@@ -96,7 +130,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T11:26:00+00:00",
-      "updated_at": "2026-12-11T13:07:00.741375+00:00",
+      "updated_at": "2026-12-11T16:21:14.478468+00:00",
       "sources": [
         {
           "source": "The Post and Courier",
@@ -130,7 +164,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T07:29:54+00:00",
-      "updated_at": "2026-12-11T13:07:00.741388+00:00",
+      "updated_at": "2026-12-11T16:21:14.478476+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -164,7 +198,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T05:04:56+00:00",
-      "updated_at": "2026-12-11T13:07:00.741399+00:00",
+      "updated_at": "2026-12-11T16:21:14.478486+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -205,7 +239,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T04:17:38+00:00",
-      "updated_at": "2026-12-11T13:07:00.741411+00:00",
+      "updated_at": "2026-12-11T16:21:14.478493+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -248,7 +282,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T01:42:30+00:00",
-      "updated_at": "2026-12-11T13:07:00.741423+00:00",
+      "updated_at": "2026-12-11T16:21:14.478500+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -291,7 +325,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T21:23:28+00:00",
-      "updated_at": "2026-12-11T13:07:00.741432+00:00",
+      "updated_at": "2026-12-11T16:21:14.478509+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -331,7 +365,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T20:12:28+00:00",
-      "updated_at": "2026-12-11T13:07:00.741444+00:00",
+      "updated_at": "2026-12-11T16:21:14.478515+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -373,7 +407,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:56:29+00:00",
-      "updated_at": "2026-12-11T13:07:00.741453+00:00",
+      "updated_at": "2026-12-11T16:21:14.478522+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -414,7 +448,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:18:59+00:00",
-      "updated_at": "2026-12-11T13:07:00.741462+00:00",
+      "updated_at": "2026-12-11T16:21:14.478528+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -456,7 +490,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T07:06:52+00:00",
-      "updated_at": "2026-12-11T13:07:00.741471+00:00",
+      "updated_at": "2026-12-11T16:21:14.478533+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -496,7 +530,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T05:24:44+00:00",
-      "updated_at": "2026-12-11T13:07:00.741479+00:00",
+      "updated_at": "2026-12-11T16:21:14.478539+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -537,7 +571,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T05:03:17+00:00",
-      "updated_at": "2026-12-11T13:07:00.741488+00:00",
+      "updated_at": "2026-12-11T16:21:14.478545+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -579,7 +613,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T01:16:11+00:00",
-      "updated_at": "2026-12-11T13:07:00.741496+00:00",
+      "updated_at": "2026-12-11T16:21:14.478550+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -620,7 +654,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T01:15:44+00:00",
-      "updated_at": "2026-12-11T13:07:00.741504+00:00",
+      "updated_at": "2026-12-11T16:21:14.478556+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -661,7 +695,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T00:01:12+00:00",
-      "updated_at": "2026-12-11T13:07:00.741513+00:00",
+      "updated_at": "2026-12-11T16:21:14.478562+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -702,7 +736,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T17:57:24+00:00",
-      "updated_at": "2026-12-11T13:07:00.741521+00:00",
+      "updated_at": "2026-12-11T16:21:14.478567+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -744,7 +778,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T16:47:57+00:00",
-      "updated_at": "2026-12-11T13:07:00.741529+00:00",
+      "updated_at": "2026-12-11T16:21:14.478573+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -783,7 +817,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T12:29:22+00:00",
-      "updated_at": "2026-12-11T13:07:00.741537+00:00",
+      "updated_at": "2026-12-11T16:21:14.478579+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -824,7 +858,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T11:36:42+00:00",
-      "updated_at": "2026-12-11T13:07:00.741546+00:00",
+      "updated_at": "2026-12-11T16:21:14.478584+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -865,7 +899,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T11:00:38+00:00",
-      "updated_at": "2026-12-11T13:07:00.741567+00:00",
+      "updated_at": "2026-12-11T16:21:14.478590+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -909,7 +943,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T10:33:42+00:00",
-      "updated_at": "2026-12-11T13:07:00.741575+00:00",
+      "updated_at": "2026-12-11T16:21:14.478596+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -943,7 +977,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T09:23:10+00:00",
-      "updated_at": "2026-12-11T13:07:00.741584+00:00",
+      "updated_at": "2026-12-11T16:21:14.478601+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -977,7 +1011,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T06:20:25+00:00",
-      "updated_at": "2026-12-11T13:07:00.741593+00:00",
+      "updated_at": "2026-12-11T16:21:14.478607+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1018,7 +1052,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T01:55:43+00:00",
-      "updated_at": "2026-12-11T13:07:00.741600+00:00",
+      "updated_at": "2026-12-11T16:21:14.478612+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1059,7 +1093,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T01:16:30+00:00",
-      "updated_at": "2026-12-11T13:07:00.741608+00:00",
+      "updated_at": "2026-12-11T16:21:14.478619+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1100,7 +1134,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T20:29:18+00:00",
-      "updated_at": "2026-12-11T13:07:00.741617+00:00",
+      "updated_at": "2026-12-11T16:21:14.478624+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1134,7 +1168,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T17:18:43+00:00",
-      "updated_at": "2026-12-11T13:07:00.741625+00:00",
+      "updated_at": "2026-12-11T16:21:14.478630+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1175,7 +1209,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T16:31:53+00:00",
-      "updated_at": "2026-12-11T13:07:00.741632+00:00",
+      "updated_at": "2026-12-11T16:21:14.478635+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1215,7 +1249,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T08:09:19+00:00",
-      "updated_at": "2026-12-11T13:07:00.741640+00:00",
+      "updated_at": "2026-12-11T16:21:14.478641+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1257,7 +1291,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T05:00:51+00:00",
-      "updated_at": "2026-12-11T13:07:00.741648+00:00",
+      "updated_at": "2026-12-11T16:21:14.478647+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1298,7 +1332,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T18:55:01+00:00",
-      "updated_at": "2026-12-11T13:07:00.741656+00:00",
+      "updated_at": "2026-12-11T16:21:14.478652+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1339,7 +1373,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T19:10:57+00:00",
-      "updated_at": "2026-12-11T13:07:00.741664+00:00",
+      "updated_at": "2026-12-11T16:21:14.478658+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1379,7 +1413,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:46:35+00:00",
-      "updated_at": "2026-12-11T13:07:00.741673+00:00",
+      "updated_at": "2026-12-11T16:21:14.478673+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1421,7 +1455,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:31:39+00:00",
-      "updated_at": "2026-12-11T13:07:00.741680+00:00",
+      "updated_at": "2026-12-11T16:21:14.478679+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1462,7 +1496,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T17:17:36+00:00",
-      "updated_at": "2026-12-11T13:07:00.741688+00:00",
+      "updated_at": "2026-12-11T16:21:14.478684+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1473,8 +1507,8 @@
       ]
     },
     {
-      "id": "311046e166368575",
-      "signature": "311046e166368575",
+      "id": "f41ed5556cfb5eb1",
+      "signature": "f41ed5556cfb5eb1",
       "labels": [
         "複数社一致"
       ],
@@ -1486,69 +1520,104 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Scoreboard – December 11, 2026",
-      "source_count": 4,
+      "title": "Punch the snow monkey dies in Japan",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-11T16:00:00+00:00",
+      "updated_at": "2026-12-11T16:21:14.478694+00:00",
+      "sources": [
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Punch the snow monkey dies in Japan",
+          "url": "https://www.staradvertiser.com/2026/12/11/breaking-news/punch-the-snow-monkey-dies-in-japan/",
+          "published_at": "2026-12-11T16:00:00+00:00"
+        },
+        {
+          "source": "The Guardian World",
+          "title": "Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan",
+          "url": "https://www.theguardian.com/world/2026/dec/11/punch-the-monkey-dies-japan",
+          "published_at": "2026-12-11T10:32:12+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c3b7b12a66aad1e3",
+      "signature": "c3b7b12a66aad1e3",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "‘Making a Murderer’ subject asks to be released early from life prison sentence",
+      "source_count": 2,
       "regions": [
         "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-11T10:05:49+00:00",
-      "updated_at": "2026-12-11T13:07:00.741722+00:00",
+      "latest_at": "2026-12-11T14:57:00+00:00",
+      "updated_at": "2026-12-11T16:21:14.478702+00:00",
       "sources": [
         {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Scoreboard – December 11, 2026",
-          "url": "https://www.staradvertiser.com/2026/12/11/sports/scoreboard-december-11-2026/",
-          "published_at": "2026-12-11T10:05:49+00:00"
+          "source": "Las Vegas Review-Journal",
+          "title": "‘Making a Murderer’ subject asks to be released early from life prison sentence",
+          "url": "https://www.reviewjournal.com/news/nation-and-world/making-a-murderer-subject-asks-to-be-released-early-from-life-prison-sentence-3925672/",
+          "published_at": "2026-12-11T14:57:00+00:00"
         },
         {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Television and radio – December 11, 2026",
-          "url": "https://www.staradvertiser.com/2026/12/11/sports/tv-radio/television-and-radio-december-11-2026/",
-          "published_at": "2026-12-11T10:05:01+00:00"
+          "source": "Wisconsin State Journal",
+          "title": "State to consider reducing life sentence of 'Making a Murderer' subject Brendan Dassey",
+          "url": "https://madison.com/news/local/crime-courts/article_34fb2443-f95e-42ad-8d32-752d49a4e86f.html",
+          "published_at": "2026-12-11T13:15:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "7f0d58032958bbfe",
+      "signature": "7f0d58032958bbfe",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Why is Canada launching its first foreign spy agency?",
+      "source_count": 2,
+      "regions": [
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-11T14:02:06+00:00",
+      "updated_at": "2026-12-11T16:21:14.478710+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Why is Canada launching its first foreign spy agency?",
+          "url": "https://www.aljazeera.com/news/2026/12/11/why-is-canada-launching-its-first-foreign-spy-agency?traffic_source=rss",
+          "published_at": "2026-12-11T14:02:06+00:00"
         },
         {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Editorial cartoon for Friday, December 11, 2026",
-          "url": "https://www.staradvertiser.com/2026/12/11/editorial/editorial-cartoons/editorial-cartoon-for-friday-december-11-2026/",
-          "published_at": "2026-12-11T10:05:00+00:00"
-        },
-        {
-          "source": "The Post and Courier",
-          "title": "Today in history: December 11",
-          "url": "https://www.postandcourier.com/to-edit/today-in-history-december-11/article_ca1259a3-4a49-4a5e-846b-f7c53444c907.html",
-          "published_at": "2026-12-11T10:00:00+00:00"
-        },
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "The Rewind: December 11",
-          "url": "https://www.stltoday.com/newsletter-templates/paid/rewind/article_8d6c6ff7-e012-51ed-812a-9986603c28a4.html",
-          "published_at": "2026-12-11T08:06:22+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "The Rewind: December 11",
-          "url": "https://buffalonews.com/newsletter-templates/paid/rewind/article_4e969c14-2cf2-52a0-a813-e302c492f2dc.html",
-          "published_at": "2026-12-11T08:00:43+00:00"
-        },
-        {
-          "source": "The Post and Courier",
-          "title": "Dear Abby for December 11, 2026",
-          "url": "https://www.postandcourier.com/features/dear-abby-for-december-11-2026/article_6c0fb515-5a53-4f09-af42-1e50638d2d52.html",
-          "published_at": "2026-12-11T05:00:00+00:00"
-        },
-        {
-          "source": "The Post and Courier",
-          "title": "Deaths and Funerals for Friday, December 11, 2026",
-          "url": "https://www.postandcourier.com/news/obituaries/deaths-and-funerals-for-friday-december-11-2026/article_ffef2048-ee48-46a9-a900-f536282b0399.html",
-          "published_at": "2026-12-11T05:00:00+00:00"
-        },
-        {
-          "source": "The Post and Courier",
-          "title": "Deaths Summary for Friday, December 11, 2026",
-          "url": "https://www.postandcourier.com/news/obituaries/deaths-summary-for-friday-december-11-2026/article_0556b981-d5dc-4c46-b127-a1eb66ff9f1c.html",
-          "published_at": "2026-12-11T05:00:00+00:00"
+          "source": "The Guardian World",
+          "title": "Canada launches first foreign spy agency ‘to determine own destiny’",
+          "url": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency",
+          "published_at": "2026-12-10T20:12:34+00:00"
         }
       ]
     },
@@ -1574,7 +1643,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T12:30:00+00:00",
-      "updated_at": "2026-12-11T13:07:00.741735+00:00",
+      "updated_at": "2026-12-11T16:21:14.478718+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1587,6 +1656,56 @@
           "title": "US Senate nears deal on spending bill to avert government shutdown",
           "url": "https://buffalonews.com/news/nation-world/government-politics/article_4eddab95-20b7-5cac-99bd-bb7813f9c7a6.html",
           "published_at": "2026-12-11T12:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1feb942833b6e8d2",
+      "signature": "1feb942833b6e8d2",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Scoreboard – December 11, 2026",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-11T10:05:49+00:00",
+      "updated_at": "2026-12-11T16:21:14.478732+00:00",
+      "sources": [
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Scoreboard – December 11, 2026",
+          "url": "https://www.staradvertiser.com/2026/12/11/sports/scoreboard-december-11-2026/",
+          "published_at": "2026-12-11T10:05:49+00:00"
+        },
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Television and radio – December 11, 2026",
+          "url": "https://www.staradvertiser.com/2026/12/11/sports/tv-radio/television-and-radio-december-11-2026/",
+          "published_at": "2026-12-11T10:05:01+00:00"
+        },
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Editorial cartoon for Friday, December 11, 2026",
+          "url": "https://www.staradvertiser.com/2026/12/11/editorial/editorial-cartoons/editorial-cartoon-for-friday-december-11-2026/",
+          "published_at": "2026-12-11T10:05:00+00:00"
+        },
+        {
+          "source": "The Post and Courier",
+          "title": "Today in history: December 11",
+          "url": "https://www.postandcourier.com/to-edit/today-in-history-december-11/article_ca1259a3-4a49-4a5e-846b-f7c53444c907.html",
+          "published_at": "2026-12-11T10:00:00+00:00"
         }
       ]
     },
@@ -1612,7 +1731,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T09:57:12+00:00",
-      "updated_at": "2026-12-11T13:07:00.741747+00:00",
+      "updated_at": "2026-12-11T16:21:14.478741+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1625,158 +1744,6 @@
           "title": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
           "url": "https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp",
           "published_at": "2026-12-11T06:23:16+00:00"
-        }
-      ]
-    },
-    {
-      "id": "29d79b513ffab8e9",
-      "signature": "29d79b513ffab8e9",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "9 Ways Older Adults Can Better Manage Their Medications",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-11T08:30:00+00:00",
-      "updated_at": "2026-12-11T13:07:00.741759+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "9 Ways Older Adults Can Better Manage Their Medications",
-          "url": "https://www.stltoday.com/online_features/health_and_wellness/article_28886795-0f11-5b06-b290-419e06acd5ec.html",
-          "published_at": "2026-12-11T08:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "9 Ways Older Adults Can Better Manage Their Medications",
-          "url": "https://buffalonews.com/online_features/health_and_wellness/article_bf86272e-e99f-5cdb-8eb0-f3cf99740a0a.html",
-          "published_at": "2026-12-11T08:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "af3d600d95132845",
-      "signature": "af3d600d95132845",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Before the Guests Arrive: A Holiday HVAC Maintenance Checklist",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-11T08:30:00+00:00",
-      "updated_at": "2026-12-11T13:07:00.741770+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Before the Guests Arrive: A Holiday HVAC Maintenance Checklist",
-          "url": "https://www.stltoday.com/online_features/health_and_wellness/article_c237e6bc-fb12-5947-bb54-7f2f7f3f7ddd.html",
-          "published_at": "2026-12-11T08:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Before the Guests Arrive: A Holiday HVAC Maintenance Checklist",
-          "url": "https://buffalonews.com/online_features/health_and_wellness/article_e06da998-8ab8-597c-adb9-83b259f8af1f.html",
-          "published_at": "2026-12-11T08:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "88656e893fdc3dd8",
-      "signature": "88656e893fdc3dd8",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Winter Weather Readiness: 7 Questions to Ask Before Powering Up the Snow Thrower",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-11T08:30:00+00:00",
-      "updated_at": "2026-12-11T13:07:00.741781+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Winter Weather Readiness: 7 Questions to Ask Before Powering Up the Snow Thrower",
-          "url": "https://www.stltoday.com/online_features/green_living/article_cf9434e2-8d67-59b3-9838-6277d9ff2f61.html",
-          "published_at": "2026-12-11T08:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Winter Weather Readiness: 7 Questions to Ask Before Powering Up the Snow Thrower",
-          "url": "https://buffalonews.com/online_features/green_living/article_cb6c7c25-05ec-5dde-b162-a824384c7f6b.html",
-          "published_at": "2026-12-11T08:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "47314afd0baf1510",
-      "signature": "47314afd0baf1510",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Still Time For A Flu Shot: Pharmacists Answer Common Questions",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-11T08:30:00+00:00",
-      "updated_at": "2026-12-11T13:07:00.741791+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Still Time For A Flu Shot: Pharmacists Answer Common Questions",
-          "url": "https://www.stltoday.com/online_features/health_and_wellness/article_41dc2a06-3a14-5888-815f-c3b9b4220d9a.html",
-          "published_at": "2026-12-11T08:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Still Time For A Flu Shot: Pharmacists Answer Common Questions",
-          "url": "https://buffalonews.com/online_features/health_and_wellness/article_2dadbf86-59f3-58aa-a39e-2bd95ce29ddf.html",
-          "published_at": "2026-12-11T08:30:00+00:00"
         }
       ]
     },
@@ -1803,7 +1770,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T02:45:56+00:00",
-      "updated_at": "2026-12-11T13:07:00.741806+00:00",
+      "updated_at": "2026-12-11T16:21:14.478754+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1848,7 +1815,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-10T16:12:12+00:00",
-      "updated_at": "2026-12-11T13:07:00.741821+00:00",
+      "updated_at": "2026-12-11T16:21:14.478765+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1893,7 +1860,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-10T11:20:41+00:00",
-      "updated_at": "2026-12-11T13:07:00.741832+00:00",
+      "updated_at": "2026-12-11T16:21:14.478773+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1932,7 +1899,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-09T23:09:13+00:00",
-      "updated_at": "2026-12-11T13:07:00.741843+00:00",
+      "updated_at": "2026-12-11T16:21:14.478781+00:00",
       "sources": [
         {
           "source": "BBC Asia",
