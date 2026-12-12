@@ -1,40 +1,39 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-11T21:54:47.208614+00:00",
+  "generated_at": "2026-12-12T00:56:18.318859+00:00",
   "api_usage": {
-    "date": "2026-12-11",
-    "calls": 24,
+    "date": "2026-12-12",
+    "calls": 8,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 49,
+  "count": 51,
   "drafts": [
     {
-      "id": "380489fa923922d3",
-      "signature": "380489fa923922d3",
+      "id": "20e560ca94778cad",
+      "signature": "20e560ca94778cad",
       "labels": [
         "複数社一致",
         "食い違いあり"
       ],
       "check_status": "gemini",
       "headline_ja": "コロンビア大統領、自身のヘリコプターがドローン攻撃の標的だったと主張",
-      "summary_ja": "コロンビアのパスト市において、同国大統領のヘリコプターを標的としたとされるドローン攻撃が発生した。このインシデントにより女性1人が死亡し、別の1人が重傷を負ったとの報道がなされている。大統領はこの出来事を「テロ攻撃」と呼び、ドローンが自身のヘリコプターを狙ったが外れたと主張している。各メディアは、ドローンが民家に衝突し被害が出たこと、および大統領自身がビデオを通じて見解を発表したことを伝えている。",
+      "summary_ja": "コロンビアのパスト市において、ドローンが住宅に衝突する事件が発生した。このインシデントにより女性1人が死亡し、もう1人が重傷を負ったと報じられている。アベラルド・デ・ラ・エスプリエジャ大統領は自身のヘリコプターが攻撃の標的であったと主張し、これを「テロ攻撃」と呼んでいる。大統領によるこの発言は、大統領府のソーシャルメディアアカウントに投稿された動画の中でなされた。",
       "check": {
         "agreed": [
-          "コロンビアの大統領が、自身のヘリコプターがドローン攻撃の標的になったと主張していること",
-          "ドローン攻撃（またはインシデント）により女性1人が死亡したこと",
-          "大統領がこの出来事を「テロ攻撃」と呼んでいること"
+          "アベラルド・デ・ラ・エスプリエジャ大統領のヘリコプターがドローン攻撃の標的であったと大統領自身が主張している点",
+          "ドローンが住宅に衝突する事件により女性1人が死亡した点",
+          "大統領がこの事件を「テロ攻撃」と称している点"
         ],
         "discrepancies": [
-          "大統領の名前について、The Guardianでは「Abelardo de la Espriella」と記載されBBCでも同名の大統領の発言として扱われているが、Al Jazeeraの記事では名前が直接記載されていない（「Colombia's president」と表現されている）",
-          "被害について、The Guardianが「女性1人死亡、別の1人が重傷」と伝えている一方、他のメディアでは「女性1人の死亡」のみに言及している"
+          "BBCの公開日時は2026-12-10T06:07:39+00:00であるのに対し、The Guardianは2026-12-09T23:29:12+00:00と公開時刻に差がある（The Guardianの記事内では水曜日に発言したとされている）"
         ],
         "unconfirmed": [
-          "実際に大統領のヘリコプターがドローンの標的であったかどうかは、大統領の主張に基づくものであり、客観的に検証された事実としては各記事で断定されていない",
-          "攻撃を実行した組織や背景にある詳細な動機"
+          "負傷者の詳細な人数や容態に関する全体像",
+          "ドローン攻撃の実行犯や背後関係に関する詳細"
         ]
       },
       "title": "Colombian president says his helicopter was targeted in drone attack that killed woman",
-      "source_count": 3,
+      "source_count": 2,
       "regions": [
         "世界",
         "中南米"
@@ -44,7 +43,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T06:07:39+00:00",
-      "updated_at": "2026-12-11T21:54:47.208087+00:00",
+      "updated_at": "2026-12-12T00:56:11.100062+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -53,22 +52,52 @@
           "published_at": "2026-12-10T06:07:39+00:00"
         },
         {
-          "source": "Al Jazeera English",
-          "title": "Colombia’s president says drone missed him but killed a woman",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/colombias-president-says-drone-missed-him-but-killed-a-woman?traffic_source=rss",
-          "published_at": "2026-12-10T04:08:43+00:00"
-        },
-        {
           "source": "The Guardian World",
           "title": "Colombia president says his helicopter targeted in drone attack",
           "url": "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack",
           "published_at": "2026-12-09T23:29:12+00:00"
-        },
+        }
+      ]
+    },
+    {
+      "id": "fa8f983b3c992442",
+      "signature": "fa8f983b3c992442",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "イラン関連の戦闘：フーシ派ミサイルがリヤドを標的とし、イエメンで戦闘が激化",
+      "summary_ja": "イエメンでの戦闘が激化し、包囲されたタイズへの圧力が強まる中、リヤド近郊でフーシ派の弾道ミサイルが迎撃されたと報じられている。この出来事はイラン戦争関連のライブブログで伝えられた。現時点では複数のメディア間での食い違いは報告されていないが、今後の詳細な被害状況などはまだ確認できていない。",
+      "check": {
+        "agreed": [
+          "フーシ派のミサイルがリヤド近郊を標的としたこと",
+          "リヤド近郊でミサイルが撃墜されたこと",
+          "イエメンでの戦闘が激化していること",
+          "包囲されたタイズへの圧力が強まっていること"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "ミサイルの発射数や具体的な被害・負傷者の有無",
+          "迎撃の詳細な状況"
+        ]
+      },
+      "title": "Iran war live: Houthi missiles target Riyadh as Yemen fighting escalates",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Yemen"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-12T00:00:00+00:00",
+      "updated_at": "2026-12-12T00:56:12.615290+00:00",
+      "sources": [
         {
           "source": "Al Jazeera English",
-          "title": "One killed in drone attack that Colombian president says targeted him",
-          "url": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him?traffic_source=rss",
-          "published_at": "2026-12-09T22:26:58+00:00"
+          "title": "Iran war live: Houthi missiles target Riyadh as Yemen fighting escalates",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates?traffic_source=rss",
+          "published_at": "2026-12-12T00:00:00+00:00"
         }
       ]
     },
@@ -103,7 +132,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T17:03:26+00:00",
-      "updated_at": "2026-12-11T21:54:47.208120+00:00",
+      "updated_at": "2026-12-12T00:56:13.873554+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -119,13 +148,20 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "微妙なバランス：レバノンでヒズボラと政府の立場が硬化",
+      "summary_ja": "レバノンにおいて、ヒズボラと政府の双方が強硬な姿勢を示していることが報じられている。武器と武装解除をめぐる対立が拡大している状況である。ヒズボラと政府の修辞（レトリック）から、対立が発生する可能性が示唆されている。公開された情報によると、これらの一連の動向は2026年12月11日に伝えられた。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "レバノンにおいてヒズボラと政府の立場が硬化していること",
+          "武器や武装解除をめぐる紛争・対立が拡大していること",
+          "対立や衝突（コンフフロントレーション）が発生する可能性が示唆されていること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "対立が実際に武力衝突に発展するかどうか",
+          "具体的な武装解除の期限や政府側の具体的な措置内容"
+        ]
       },
       "title": "Walking a fine line: Hezbollah and government positions harden in Lebanon",
       "source_count": 1,
@@ -137,7 +173,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T16:57:34+00:00",
-      "updated_at": "2026-12-11T21:54:47.208134+00:00",
+      "updated_at": "2026-12-12T00:56:13.873577+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -148,52 +184,24 @@
       ]
     },
     {
-      "id": "6a8a6cd8b845b731",
-      "signature": "6a8a6cd8b845b731",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Celebrities, politicians and tech leaders appear to have been caught up in huge passport hack",
-      "source_count": 1,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [
-        "Fiji"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-11T16:53:36+00:00",
-      "updated_at": "2026-12-11T21:54:47.208146+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "Celebrities, politicians and tech leaders appear to have been caught up in huge passport hack",
-          "url": "https://www.adn.com/nation-world/2026/12/11/celebrities-politicians-and-tech-leaders-appear-to-have-been-caught-up-in-huge-passport-hack/",
-          "published_at": "2026-12-11T16:53:36+00:00"
-        }
-      ]
-    },
-    {
       "id": "1e9cff93849d418e",
       "signature": "1e9cff93849d418e",
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "アンゴラの与党、ロレンソ大統領の後継に内相を指名",
+      "summary_ja": "アンゴラの与党が、大統領任期制限により3選を目指せないジョアン・ロレンソ現大統領の後継者として、内務大臣を指名したと報じられている。ロレンソ大統領は任期制限のため、次の選挙に出馬できない状況にある。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "アンゴラの与党が内務大臣を後継として指名したこと",
+          "ジョアン・ロレンソ大統領が任期制限により3選に出馬できないこと"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "指名された内務大臣の具体的な氏名",
+          "後継指名に対する党内や国民の反応"
+        ]
       },
       "title": "Angola's ruling party picks interior minister to succeed Lourenço",
       "source_count": 1,
@@ -205,7 +213,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T07:29:54+00:00",
-      "updated_at": "2026-12-11T21:54:47.208158+00:00",
+      "updated_at": "2026-12-12T00:56:14.986252+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -221,13 +229,20 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "政府系通信会社はイエメンのフーシ派を弱体化できるか",
+      "summary_ja": "イエメン政府は、サウジアラビアの支援を受けた8億1000万ドルの新会社を通じて、フーシ派による通信分野の支配に挑戦することを目指している。この記事では、政府系通信会社がフーシ派にどのような影響を与える可能性があるかについて報じている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "イエメン政府が通信分野に関して新たな動きを見せていること",
+          "サウジアラビアが支援する8億1000万ドルの会社が関与していること",
+          "フーシ派による通信支配の打破が目的であること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "新会社が実際にフーシ派の支配を弱体化できるかどうか",
+          "今後の具体的な運用の詳細や影響の全容"
+        ]
       },
       "title": "Can a government-backed telecoms company weaken Yemen’s Houthis?",
       "source_count": 1,
@@ -239,7 +254,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T05:04:56+00:00",
-      "updated_at": "2026-12-11T21:54:47.208169+00:00",
+      "updated_at": "2026-12-12T00:56:16.006844+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -282,7 +297,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T01:42:30+00:00",
-      "updated_at": "2026-12-11T21:54:47.208178+00:00",
+      "updated_at": "2026-12-12T00:56:17.256007+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -325,7 +340,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T21:23:28+00:00",
-      "updated_at": "2026-12-11T21:54:47.208190+00:00",
+      "updated_at": "2026-12-12T00:56:17.256034+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -365,7 +380,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T20:12:28+00:00",
-      "updated_at": "2026-12-11T21:54:47.208199+00:00",
+      "updated_at": "2026-12-12T00:56:17.256046+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -407,7 +422,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:56:29+00:00",
-      "updated_at": "2026-12-11T21:54:47.208209+00:00",
+      "updated_at": "2026-12-12T00:56:17.256057+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -448,7 +463,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:18:59+00:00",
-      "updated_at": "2026-12-11T21:54:47.208218+00:00",
+      "updated_at": "2026-12-12T00:56:17.256067+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -490,7 +505,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T07:06:52+00:00",
-      "updated_at": "2026-12-11T21:54:47.208228+00:00",
+      "updated_at": "2026-12-12T00:56:17.256076+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -530,7 +545,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T05:24:44+00:00",
-      "updated_at": "2026-12-11T21:54:47.208236+00:00",
+      "updated_at": "2026-12-12T00:56:17.256086+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -571,7 +586,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T05:03:17+00:00",
-      "updated_at": "2026-12-11T21:54:47.208245+00:00",
+      "updated_at": "2026-12-12T00:56:17.256096+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -613,7 +628,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T01:16:11+00:00",
-      "updated_at": "2026-12-11T21:54:47.208253+00:00",
+      "updated_at": "2026-12-12T00:56:17.256105+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -654,7 +669,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T01:15:44+00:00",
-      "updated_at": "2026-12-11T21:54:47.208262+00:00",
+      "updated_at": "2026-12-12T00:56:17.256114+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -695,7 +710,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T00:01:12+00:00",
-      "updated_at": "2026-12-11T21:54:47.208271+00:00",
+      "updated_at": "2026-12-12T00:56:17.256122+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -736,7 +751,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T17:57:24+00:00",
-      "updated_at": "2026-12-11T21:54:47.208280+00:00",
+      "updated_at": "2026-12-12T00:56:17.256131+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -778,7 +793,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T16:47:57+00:00",
-      "updated_at": "2026-12-11T21:54:47.208289+00:00",
+      "updated_at": "2026-12-12T00:56:17.256141+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -817,7 +832,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T12:29:22+00:00",
-      "updated_at": "2026-12-11T21:54:47.208298+00:00",
+      "updated_at": "2026-12-12T00:56:17.256150+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -858,7 +873,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T11:36:42+00:00",
-      "updated_at": "2026-12-11T21:54:47.208306+00:00",
+      "updated_at": "2026-12-12T00:56:17.256158+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -899,7 +914,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T11:00:38+00:00",
-      "updated_at": "2026-12-11T21:54:47.208315+00:00",
+      "updated_at": "2026-12-12T00:56:17.256168+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -943,7 +958,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T10:33:42+00:00",
-      "updated_at": "2026-12-11T21:54:47.208324+00:00",
+      "updated_at": "2026-12-12T00:56:17.256177+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -959,13 +974,18 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "レバノン危機：エスカレートする抗議活動は引き返せない地点を示すのか",
+      "summary_ja": "レバノンにおいて政治指導部に対する抗議活動がエスカレートしていると報じられている。ヒズボラは政治指導部への最新の示威行為として首都を閉鎖したと伝えられている。この動向が引き返せない地点を示すものとなるかどうかが問われている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "レバノンで危機や抗議活動のエスカレートが生じている点",
+          "ヒズボラが政治指導部への示威行為として首都を閉鎖した点"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "抗議活動が引き返せない地点に達しているかどうか"
+        ]
       },
       "title": "Lebanon in crisis: Do escalating protests mark a point of no return?",
       "source_count": 1,
@@ -977,7 +997,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T09:23:10+00:00",
-      "updated_at": "2026-12-11T21:54:47.208333+00:00",
+      "updated_at": "2026-12-12T00:56:17.256186+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1011,7 +1031,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T06:20:25+00:00",
-      "updated_at": "2026-12-11T21:54:47.208342+00:00",
+      "updated_at": "2026-12-12T00:56:18.318480+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1052,7 +1072,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T01:55:43+00:00",
-      "updated_at": "2026-12-11T21:54:47.208350+00:00",
+      "updated_at": "2026-12-12T00:56:18.318539+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1093,7 +1113,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T01:16:30+00:00",
-      "updated_at": "2026-12-11T21:54:47.208358+00:00",
+      "updated_at": "2026-12-12T00:56:18.318552+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1127,7 +1147,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T17:18:43+00:00",
-      "updated_at": "2026-12-11T21:54:47.208367+00:00",
+      "updated_at": "2026-12-12T00:56:18.318564+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1167,7 +1187,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T08:09:19+00:00",
-      "updated_at": "2026-12-11T21:54:47.208376+00:00",
+      "updated_at": "2026-12-12T00:56:18.318573+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1209,7 +1229,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T05:00:51+00:00",
-      "updated_at": "2026-12-11T21:54:47.208384+00:00",
+      "updated_at": "2026-12-12T00:56:18.318583+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1250,7 +1270,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T18:55:01+00:00",
-      "updated_at": "2026-12-11T21:54:47.208392+00:00",
+      "updated_at": "2026-12-12T00:56:18.318591+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1291,7 +1311,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T19:10:57+00:00",
-      "updated_at": "2026-12-11T21:54:47.208400+00:00",
+      "updated_at": "2026-12-12T00:56:18.318600+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1331,7 +1351,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:46:35+00:00",
-      "updated_at": "2026-12-11T21:54:47.208409+00:00",
+      "updated_at": "2026-12-12T00:56:18.318609+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1373,7 +1393,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:31:39+00:00",
-      "updated_at": "2026-12-11T21:54:47.208417+00:00",
+      "updated_at": "2026-12-12T00:56:18.318619+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1414,13 +1434,101 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T17:17:36+00:00",
-      "updated_at": "2026-12-11T21:54:47.208426+00:00",
+      "updated_at": "2026-12-12T00:56:18.318628+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
           "title": "Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
           "url": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-02T17:17:36+00:00"
+        }
+      ]
+    },
+    {
+      "id": "215985d21e3ebc47",
+      "signature": "215985d21e3ebc47",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Maryland becomes first state to declare emergency over cyberattacks targeting government agencies",
+      "source_count": 3,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-11T23:48:05+00:00",
+      "updated_at": "2026-12-12T00:56:18.318649+00:00",
+      "sources": [
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Maryland becomes first state to declare emergency over cyberattacks targeting government agencies",
+          "url": "https://www.inquirer.com/news/nation-world/unemployment-systems-offline-cyberattacks-ai-states-20261211.html",
+          "published_at": "2026-12-11T23:48:05+00:00"
+        },
+        {
+          "source": "Anchorage Daily News",
+          "title": "Maryland becomes first state to declare emergency over cyberattacks targeting government agencies",
+          "url": "https://www.adn.com/nation-world/2026/12/11/maryland-becomes-first-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies/",
+          "published_at": "2026-12-11T20:21:58+00:00"
+        },
+        {
+          "source": "Bangor Daily News",
+          "title": "Maryland becomes first state to declare emergency over cyberattacks targeting government agencies",
+          "url": "https://www.bangordailynews.com/2026/12/11/nation/maryland-becomes-first-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies/",
+          "published_at": "2026-12-11T19:19:48+00:00"
+        }
+      ]
+    },
+    {
+      "id": "7a5281743db16845",
+      "signature": "7a5281743db16845",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Shooter dead after killing one at Milwaukee Islamic center",
+      "source_count": 3,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-11T21:05:00+00:00",
+      "updated_at": "2026-12-12T00:56:18.318666+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Shooter dead after killing one at Milwaukee Islamic center",
+          "url": "https://www.stltoday.com/news/nation-world/article_6e8370e9-49f0-5668-84c5-1e342c682254.html",
+          "published_at": "2026-12-11T21:05:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Shooter dead after killing one at Milwaukee Islamic center",
+          "url": "https://buffalonews.com/news/nation-world/article_7c8004a9-4f72-573e-8b99-9b79cce7ee64.html",
+          "published_at": "2026-12-11T21:05:00+00:00"
+        },
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Swastika-wearing gunman fatally shot after killing 1 at Milwaukee Islamic center",
+          "url": "https://www.staradvertiser.com/2026/12/11/breaking-news/multiple-people-shot-at-milwaukee-islamic-center/",
+          "published_at": "2026-12-11T20:45:00+00:00"
         }
       ]
     },
@@ -1447,7 +1555,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T20:47:38+00:00",
-      "updated_at": "2026-12-11T21:54:47.208443+00:00",
+      "updated_at": "2026-12-12T00:56:18.318683+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1470,8 +1578,8 @@
       ]
     },
     {
-      "id": "e337faf9f96e805a",
-      "signature": "e337faf9f96e805a",
+      "id": "25eac91b260a8429",
+      "signature": "25eac91b260a8429",
       "labels": [
         "複数社一致"
       ],
@@ -1483,40 +1591,34 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Punch the monkey, who captured hearts around the world, dies in Japan",
-      "source_count": 3,
+      "title": "Police: Milwaukee shooting a ‘targeted attack on Muslim community’",
+      "source_count": 2,
       "regions": [
         "アメリカ",
         "世界"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-11T19:31:14+00:00",
-      "updated_at": "2026-12-11T21:54:47.208459+00:00",
+      "latest_at": "2026-12-12T00:12:08+00:00",
+      "updated_at": "2026-12-12T00:56:18.318697+00:00",
       "sources": [
         {
-          "source": "Anchorage Daily News",
-          "title": "Punch the monkey, who captured hearts around the world, dies in Japan",
-          "url": "https://www.adn.com/nation-world/2026/12/11/punch-the-monkey-who-captured-hearts-around-the-world-dies-in-japan/",
-          "published_at": "2026-12-11T19:31:14+00:00"
+          "source": "Al Jazeera English",
+          "title": "Police: Milwaukee shooting a ‘targeted attack on Muslim community’",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/police-milwaukee-shooting-a-targeted-attack-on-muslim?traffic_source=rss",
+          "published_at": "2026-12-12T00:12:08+00:00"
         },
         {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Punch the snow monkey dies in Japan",
-          "url": "https://www.staradvertiser.com/2026/12/11/breaking-news/punch-the-snow-monkey-dies-in-japan/",
-          "published_at": "2026-12-11T16:00:00+00:00"
-        },
-        {
-          "source": "The Guardian World",
-          "title": "Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan",
-          "url": "https://www.theguardian.com/world/2026/dec/11/punch-the-monkey-dies-japan",
-          "published_at": "2026-12-11T10:32:12+00:00"
+          "source": "MLive",
+          "title": "2 dead after shooting at a Milwaukee Muslim community center",
+          "url": "https://www.mlive.com/news/2026/12/2-dead-after-shooting-at-a-milwaukee-muslim-community-center.html",
+          "published_at": "2026-12-11T21:43:14+00:00"
         }
       ]
     },
     {
-      "id": "cbbe1bdaa93aa18f",
-      "signature": "cbbe1bdaa93aa18f",
+      "id": "454f52bd488f629b",
+      "signature": "454f52bd488f629b",
       "labels": [
         "複数社一致"
       ],
@@ -1528,33 +1630,33 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "2 dead, including suspected shooter, after shooting at Milwaukee mosque, AP source says",
+      "title": "19-year-old man kills 1 and injures another in a ‘targeted attack’ at a Milwaukee mosque, police say",
       "source_count": 2,
       "regions": [
         "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-11T21:33:40+00:00",
-      "updated_at": "2026-12-11T21:54:47.208472+00:00",
+      "latest_at": "2026-12-12T00:09:34+00:00",
+      "updated_at": "2026-12-12T00:56:18.318709+00:00",
       "sources": [
         {
           "source": "The Philadelphia Inquirer",
-          "title": "2 dead, including suspected shooter, after shooting at Milwaukee mosque, AP source says",
+          "title": "19-year-old man kills 1 and injures another in a ‘targeted attack’ at a Milwaukee mosque, police say",
           "url": "https://www.inquirer.com/news/nation-world/milwaukee-islamic-center-shooting-20261211.html",
-          "published_at": "2026-12-11T21:33:40+00:00"
+          "published_at": "2026-12-12T00:09:34+00:00"
         },
         {
-          "source": "Bangor Daily News",
-          "title": "Shooting at Milwaukee mosque leaves 2 dead, including the suspected shooter, AP sources say",
-          "url": "https://www.bangordailynews.com/2026/12/11/nation/shooting-at-milwaukee-mosque-leaves-2-dead-including-the-suspected-shooter-ap-sources-say/",
-          "published_at": "2026-12-11T20:01:28+00:00"
+          "source": "Anchorage Daily News",
+          "title": "19-year-old kills 1 and injures another in ‘targeted attack’ at a Milwaukee mosque, police say",
+          "url": "https://www.adn.com/nation-world/2026/12/11/19-year-old-kills-1-and-injures-another-in-targeted-attack-at-a-milwaukee-mosque-police-say/",
+          "published_at": "2026-12-11T23:36:00+00:00"
         }
       ]
     },
     {
-      "id": "0ea5c84cb4c40c42",
-      "signature": "0ea5c84cb4c40c42",
+      "id": "c553bdb044dd884d",
+      "signature": "c553bdb044dd884d",
       "labels": [
         "複数社一致"
       ],
@@ -1566,66 +1668,141 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Kyiv car bomb kills a senior Ukrainian commander in an attack Russians say was overdue",
+      "title": "Dr. Barton Goldsmith’s holistic holiday gift guide for 2026",
       "source_count": 2,
       "regions": [
         "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-11T21:09:21+00:00",
-      "updated_at": "2026-12-11T21:54:47.208484+00:00",
-      "sources": [
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Kyiv car bomb kills a senior Ukrainian commander in an attack Russians say was overdue",
-          "url": "https://www.inquirer.com/news/nation-world/russia-ukraine-war-kyiv-car-bomb-20261211.html",
-          "published_at": "2026-12-11T21:09:21+00:00"
-        },
-        {
-          "source": "Anchorage Daily News",
-          "title": "Kyiv car bomb kills senior Ukrainian commander in an attack Russians say was overdue",
-          "url": "https://www.adn.com/nation-world/2026/12/11/kyiv-car-bomb-kills-senior-ukrainian-commander-in-an-attack-russians-say-was-overdue/",
-          "published_at": "2026-12-11T17:07:18+00:00"
-        }
-      ]
-    },
-    {
-      "id": "0c2f5b1754d58a1b",
-      "signature": "0c2f5b1754d58a1b",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Police respond to shooting at Milwaukee Islamic center",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-11T21:05:00+00:00",
-      "updated_at": "2026-12-11T21:54:47.208495+00:00",
+      "latest_at": "2026-12-11T22:00:00+00:00",
+      "updated_at": "2026-12-12T00:56:18.318722+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
-          "title": "Police respond to shooting at Milwaukee Islamic center",
-          "url": "https://www.stltoday.com/news/nation-world/article_6e8370e9-49f0-5668-84c5-1e342c682254.html",
-          "published_at": "2026-12-11T21:05:00+00:00"
+          "title": "Dr. Barton Goldsmith’s holistic holiday gift guide for 2026",
+          "url": "https://www.stltoday.com/life-entertainment/article_86367237-6ca7-5a5e-8935-49f97e30b6b0.html",
+          "published_at": "2026-12-11T22:00:00+00:00"
         },
         {
-          "source": "Al Jazeera English",
-          "title": "Police responding to shooting at Milwaukee Islamic centre in US",
-          "url": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre?traffic_source=rss",
-          "published_at": "2026-12-11T20:32:00+00:00"
+          "source": "The Buffalo News",
+          "title": "Dr. Barton Goldsmith’s holistic holiday gift guide for 2026",
+          "url": "https://buffalonews.com/life-entertainment/article_d7bb9cc8-cfde-5501-b1bb-829f06171a66.html",
+          "published_at": "2026-12-11T22:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1303d72b74677697",
+      "signature": "1303d72b74677697",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Between the Notes: Jackson Browne — The music of a lifetime",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-11T22:00:00+00:00",
+      "updated_at": "2026-12-12T00:56:18.318734+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Between the Notes: Jackson Browne — The music of a lifetime",
+          "url": "https://www.stltoday.com/life-entertainment/article_e0c7e19b-7d7c-505b-9720-260b1fb2eb41.html",
+          "published_at": "2026-12-11T22:00:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Between the Notes: Jackson Browne — The music of a lifetime",
+          "url": "https://buffalonews.com/life-entertainment/article_e4c5bce1-0aa4-5dd9-930c-3b980bd52fd3.html",
+          "published_at": "2026-12-11T22:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "291d2ec20c78067d",
+      "signature": "291d2ec20c78067d",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Your AI assistant is shopping, and so are scammers",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-11T21:50:09+00:00",
+      "updated_at": "2026-12-12T00:56:18.318745+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Your AI assistant is shopping, and so are scammers",
+          "url": "https://www.stltoday.com/life-entertainment/nation-world/article_a1e011ca-6cc8-5c62-88f5-7a5b4eb73b50.html",
+          "published_at": "2026-12-11T21:50:09+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Your AI assistant is shopping, and so are scammers",
+          "url": "https://buffalonews.com/life-entertainment/nation-world/article_8a410bcc-7b1a-5714-a224-b4560d327041.html",
+          "published_at": "2026-12-11T21:50:09+00:00"
+        }
+      ]
+    },
+    {
+      "id": "04dbc903f3032687",
+      "signature": "04dbc903f3032687",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "College football has lost its soul. Army-Navy reminds us where to find it",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-11T21:30:00+00:00",
+      "updated_at": "2026-12-12T00:56:18.318757+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "College football has lost its soul. Army-Navy reminds us where to find it",
+          "url": "https://www.stltoday.com/sports/college/football/article_aab1c7d7-ac28-51a3-b728-78aff59b9944.html",
+          "published_at": "2026-12-11T21:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "College football has lost its soul. Army-Navy reminds us where to find it",
+          "url": "https://buffalonews.com/sports/college/football/article_111d4c7b-12c4-5d40-850c-ed9a19a1c8ef.html",
+          "published_at": "2026-12-11T21:30:00+00:00"
         }
       ]
     },
@@ -1652,7 +1829,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T20:31:19+00:00",
-      "updated_at": "2026-12-11T21:54:47.208506+00:00",
+      "updated_at": "2026-12-12T00:56:18.318770+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1669,8 +1846,8 @@
       ]
     },
     {
-      "id": "1fbf6a0fd8a13c07",
-      "signature": "1fbf6a0fd8a13c07",
+      "id": "6e2194b8d27281c1",
+      "signature": "6e2194b8d27281c1",
       "labels": [
         "複数社一致"
       ],
@@ -1682,45 +1859,7 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Maryland becomes first state to declare emergency over cyberattacks targeting government agencies",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-11T20:21:58+00:00",
-      "updated_at": "2026-12-11T21:54:47.208517+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "Maryland becomes first state to declare emergency over cyberattacks targeting government agencies",
-          "url": "https://www.adn.com/nation-world/2026/12/11/maryland-becomes-first-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies/",
-          "published_at": "2026-12-11T20:21:58+00:00"
-        },
-        {
-          "source": "Bangor Daily News",
-          "title": "Maryland becomes first state to declare emergency over cyberattacks targeting government agencies",
-          "url": "https://www.bangordailynews.com/2026/12/11/nation/maryland-becomes-first-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies/",
-          "published_at": "2026-12-11T19:19:48+00:00"
-        }
-      ]
-    },
-    {
-      "id": "492702c88781cba5",
-      "signature": "492702c88781cba5",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "US House passes a 5-year farm bill with rare buy-in from both parties",
+      "title": "Punch the monkey, who captured hearts around the world, dies in Japan",
       "source_count": 2,
       "regions": [
         "アメリカ",
@@ -1728,20 +1867,20 @@
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-11T18:31:54+00:00",
-      "updated_at": "2026-12-11T21:54:47.208538+00:00",
+      "latest_at": "2026-12-11T19:31:14+00:00",
+      "updated_at": "2026-12-12T00:56:18.318787+00:00",
       "sources": [
         {
-          "source": "Al Jazeera English",
-          "title": "US House passes a 5-year farm bill with rare buy-in from both parties",
-          "url": "https://www.aljazeera.com/economy/2026/12/11/us-house-passes-a-5-year-farm-bill-with-rare-buy-in-from-both-parties?traffic_source=rss",
-          "published_at": "2026-12-11T18:31:54+00:00"
+          "source": "Anchorage Daily News",
+          "title": "Punch the monkey, who captured hearts around the world, dies in Japan",
+          "url": "https://www.adn.com/nation-world/2026/12/11/punch-the-monkey-who-captured-hearts-around-the-world-dies-in-japan/",
+          "published_at": "2026-12-11T19:31:14+00:00"
         },
         {
-          "source": "Anchorage Daily News",
-          "title": "House passes 5-year farm bill that delays cuts to SNAP spending",
-          "url": "https://www.adn.com/nation-world/2026/12/11/house-passes-5-year-farm-bill-with-rare-buy-in-from-both-parties-senate-action-awaits/",
-          "published_at": "2026-12-11T16:23:52+00:00"
+          "source": "The Guardian World",
+          "title": "Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan",
+          "url": "https://www.theguardian.com/world/2026/dec/11/punch-the-monkey-dies-japan",
+          "published_at": "2026-12-11T10:32:12+00:00"
         }
       ]
     },
@@ -1767,7 +1906,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T14:02:06+00:00",
-      "updated_at": "2026-12-11T21:54:47.208550+00:00",
+      "updated_at": "2026-12-12T00:56:18.318800+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1805,7 +1944,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T09:57:12+00:00",
-      "updated_at": "2026-12-11T21:54:47.208561+00:00",
+      "updated_at": "2026-12-12T00:56:18.318813+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1844,7 +1983,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T02:45:56+00:00",
-      "updated_at": "2026-12-11T21:54:47.208577+00:00",
+      "updated_at": "2026-12-12T00:56:18.318830+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1889,7 +2028,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-10T16:12:12+00:00",
-      "updated_at": "2026-12-11T21:54:47.208589+00:00",
+      "updated_at": "2026-12-12T00:56:18.318843+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1928,7 +2067,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-10T11:20:41+00:00",
-      "updated_at": "2026-12-11T21:54:47.208600+00:00",
+      "updated_at": "2026-12-12T00:56:18.318856+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1941,45 +2080,6 @@
           "title": "US confirms FBI’s Patel made unannounced trip to Russia",
           "url": "https://www.aljazeera.com/news/2026/12/10/us-confirms-fbis-patel-made-unannounced-trip-to-russia?traffic_source=rss",
           "published_at": "2026-12-10T11:15:49+00:00"
-        }
-      ]
-    },
-    {
-      "id": "4546bb5a8f1e54fb",
-      "signature": "4546bb5a8f1e54fb",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Has Australia's under-16s social media ban worked, one year on?",
-      "source_count": 2,
-      "regions": [
-        "アジア",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-09T23:09:13+00:00",
-      "updated_at": "2026-12-11T21:54:47.208611+00:00",
-      "sources": [
-        {
-          "source": "BBC Asia",
-          "title": "Has Australia's under-16s social media ban worked, one year on?",
-          "url": "https://www.bbc.co.uk/news/videos/c6x201w832edo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-09T23:09:13+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "One year on, has Australia’s social media ban for under-16s worked?",
-          "url": "https://www.aljazeera.com/news/2026/12/9/one-year-on-has-australias-social-media-ban-for-under-16s-worked?traffic_source=rss",
-          "published_at": "2026-12-09T22:59:20+00:00"
         }
       ]
     }
