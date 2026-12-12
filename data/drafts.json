@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-12T00:56:18.318859+00:00",
+  "generated_at": "2026-12-12T04:22:13.859060+00:00",
   "api_usage": {
     "date": "2026-12-12",
-    "calls": 13,
+    "calls": 21,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 51,
+  "count": 48,
   "drafts": [
     {
       "id": "20e560ca94778cad",
@@ -43,7 +43,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T06:07:39+00:00",
-      "updated_at": "2026-12-12T00:56:11.100062+00:00",
+      "updated_at": "2026-12-12T04:22:06.519313+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -91,7 +91,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T00:00:00+00:00",
-      "updated_at": "2026-12-12T00:56:12.615290+00:00",
+      "updated_at": "2026-12-12T04:22:06.519337+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -132,7 +132,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T17:03:26+00:00",
-      "updated_at": "2026-12-12T00:56:13.873554+00:00",
+      "updated_at": "2026-12-12T04:22:06.519348+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -173,7 +173,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T16:57:34+00:00",
-      "updated_at": "2026-12-12T00:56:13.873577+00:00",
+      "updated_at": "2026-12-12T04:22:06.519357+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -213,7 +213,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T07:29:54+00:00",
-      "updated_at": "2026-12-12T00:56:14.986252+00:00",
+      "updated_at": "2026-12-12T04:22:06.519364+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -254,7 +254,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T05:04:56+00:00",
-      "updated_at": "2026-12-12T00:56:16.006844+00:00",
+      "updated_at": "2026-12-12T04:22:06.519372+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -297,7 +297,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T01:42:30+00:00",
-      "updated_at": "2026-12-12T00:56:17.256007+00:00",
+      "updated_at": "2026-12-12T04:22:06.519380+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -340,7 +340,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T21:23:28+00:00",
-      "updated_at": "2026-12-12T00:56:17.256034+00:00",
+      "updated_at": "2026-12-12T04:22:06.519390+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -380,7 +380,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T20:12:28+00:00",
-      "updated_at": "2026-12-12T00:56:17.256046+00:00",
+      "updated_at": "2026-12-12T04:22:06.519397+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -422,7 +422,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:56:29+00:00",
-      "updated_at": "2026-12-12T00:56:17.256057+00:00",
+      "updated_at": "2026-12-12T04:22:06.519403+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -463,7 +463,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:18:59+00:00",
-      "updated_at": "2026-12-12T00:56:17.256067+00:00",
+      "updated_at": "2026-12-12T04:22:06.519410+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -505,7 +505,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T07:06:52+00:00",
-      "updated_at": "2026-12-12T00:56:17.256076+00:00",
+      "updated_at": "2026-12-12T04:22:06.519416+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -545,7 +545,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T05:24:44+00:00",
-      "updated_at": "2026-12-12T00:56:17.256086+00:00",
+      "updated_at": "2026-12-12T04:22:06.519423+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -586,7 +586,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T05:03:17+00:00",
-      "updated_at": "2026-12-12T00:56:17.256096+00:00",
+      "updated_at": "2026-12-12T04:22:06.519429+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -628,7 +628,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T01:16:11+00:00",
-      "updated_at": "2026-12-12T00:56:17.256105+00:00",
+      "updated_at": "2026-12-12T04:22:06.519435+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -669,7 +669,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T01:15:44+00:00",
-      "updated_at": "2026-12-12T00:56:17.256114+00:00",
+      "updated_at": "2026-12-12T04:22:06.519441+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -710,7 +710,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T00:01:12+00:00",
-      "updated_at": "2026-12-12T00:56:17.256122+00:00",
+      "updated_at": "2026-12-12T04:22:06.519448+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -751,7 +751,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T17:57:24+00:00",
-      "updated_at": "2026-12-12T00:56:17.256131+00:00",
+      "updated_at": "2026-12-12T04:22:06.519455+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -793,7 +793,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T16:47:57+00:00",
-      "updated_at": "2026-12-12T00:56:17.256141+00:00",
+      "updated_at": "2026-12-12T04:22:06.519461+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -832,7 +832,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T12:29:22+00:00",
-      "updated_at": "2026-12-12T00:56:17.256150+00:00",
+      "updated_at": "2026-12-12T04:22:06.519467+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -873,7 +873,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T11:36:42+00:00",
-      "updated_at": "2026-12-12T00:56:17.256158+00:00",
+      "updated_at": "2026-12-12T04:22:06.519473+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -914,7 +914,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T11:00:38+00:00",
-      "updated_at": "2026-12-12T00:56:17.256168+00:00",
+      "updated_at": "2026-12-12T04:22:06.519480+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -958,7 +958,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T10:33:42+00:00",
-      "updated_at": "2026-12-12T00:56:17.256177+00:00",
+      "updated_at": "2026-12-12T04:22:06.519486+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -997,7 +997,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T09:23:10+00:00",
-      "updated_at": "2026-12-12T00:56:17.256186+00:00",
+      "updated_at": "2026-12-12T04:22:06.519492+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1013,13 +1013,19 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "レバノン抗議活動：ヒズボラ支持者がベイルートやベカ地区で道路を封鎖",
+      "summary_ja": "政府がヒズボラに対する爆発物関連の事件への対応を強硬にした後、ベイルートにおいて治安部隊と抗議者らが対峙した。ヒズボラの支持者らがベイルートやベカ地区で道路を封鎖する事態となっている。この動きは、閉鎖を求める呼びかけのあとに発生したライブブログ形式の報道で伝えられている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "ヒズボラの支持者がベイルートやベカ地区で道路を封鎖したこと",
+          "政府の爆発物関連の事件への対応強化後に、ベイルートで治安部隊と抗議者が対峙したこと"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "抗議活動や道路封鎖の具体的な規模や長期的な影響",
+          "治安部隊との対峙における具体的な負傷者や逮捕者の有無"
+        ]
       },
       "title": "Lebanon protests live: Hezbollah supporters block roads in Beirut, Bekaa",
       "source_count": 1,
@@ -1031,7 +1037,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T06:20:25+00:00",
-      "updated_at": "2026-12-12T00:56:18.318480+00:00",
+      "updated_at": "2026-12-12T04:22:06.519498+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1042,100 +1048,23 @@
       ]
     },
     {
-      "id": "88916b4c63067ce3",
-      "signature": "88916b4c63067ce3",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "ボリビア、病院での銃撃戦の翌日にブラジルの犯罪組織ボスを追放",
-      "summary_ja": "ボリビアは、病院での大胆な銃撃戦が発生した翌日、ブラジルの犯罪組織のボスとされるエンギル・ジュニア・デ・アルメイダ・マイアを国外追放したと報じられている。この事件は、病院での銃撃戦をきっかけに展開された。報道によれば、同人物は銃撃戦の1日後にボリビアから追放処分を受けたという。",
-      "check": {
-        "agreed": [
-          "ボリビアがブラジルの犯罪組織のボスとされる人物を追放したこと",
-          "病院で銃撃戦が発生したこと",
-          "銃撃戦の翌日に追放が行われたこと"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "銃撃戦の詳細な経緯や負傷者の有無",
-          "追放された人物のその後の行方"
-        ]
-      },
-      "title": "Brazilian crime boss expelled by Bolivia after hospital shootout",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Bolivia"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-09T01:55:43+00:00",
-      "updated_at": "2026-12-12T00:56:18.318539+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Brazilian crime boss expelled by Bolivia after hospital shootout",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/brazilian-crime-boss-expelled-by-bolivia-after-hospital-shootout?traffic_source=rss",
-          "published_at": "2026-12-09T01:55:43+00:00"
-        }
-      ]
-    },
-    {
-      "id": "042a076b34344c34",
-      "signature": "042a076b34344c34",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "サウジアラビアがフーシ派のミサイルを迎撃、リヤドで爆発音",
-      "summary_ja": "サウジアラビア率いる連合軍が、イエメンから発射された2発のミサイルを迎撃したと発表した。これに伴い、リヤドの上空には煙が立ち上るなど爆発音が響いた。報道によると、今回の事象はフーシ派によるミサイル発射に関連している。",
-      "check": {
-        "agreed": [
-          "サウジアラビアのリヤドで爆発が発生したこと",
-          "サウジアラビア主導の連合軍がイエメンから発射されたフーシ派のミサイルを迎撃したこと",
-          "リヤドの上空に煙が立ち上ったこと"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "ミサイルの正確な着弾点や被害の全容",
-          "迎撃されたミサイルの残骸による具体的な人的・物的被害の有無"
-        ]
-      },
-      "title": "Blast rocks Riyadh as Saudi Arabia intercepts Houthi missiles",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Yemen"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-09T01:16:30+00:00",
-      "updated_at": "2026-12-12T00:56:18.318552+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Blast rocks Riyadh as Saudi Arabia intercepts Houthi missiles",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/blast-rocks-riyadh-as-saudi-arabia-intercepts-houthi-missiles?traffic_source=rss",
-          "published_at": "2026-12-09T01:16:30+00:00"
-        }
-      ]
-    },
-    {
       "id": "d1acd52c6005d529",
       "signature": "d1acd52c6005d529",
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "エストニア、2030年までのロシアの脅威に対するNATOの防衛準備に疑問を呈す",
+      "summary_ja": "BBC Europeの報道によると、エストニアの国防大臣がNATOは2030年以前のロシアによる攻撃を撃退する準備ができているか疑問視しているという。同大臣はNATOの防衛態勢について懸念を示している。この問題に関してNATO側の公式な対応や他国の見解についての詳細は報じられていない。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "エストニアの国防大臣が2030年までのロシアの脅威に対するNATOの防衛準備に疑問を呈したこと"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "この発言に対するNATOの公式な反応",
+          "他加盟国の同様の懸念の有無"
+        ]
       },
       "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
       "source_count": 1,
@@ -1147,7 +1076,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T17:18:43+00:00",
-      "updated_at": "2026-12-12T00:56:18.318564+00:00",
+      "updated_at": "2026-12-12T04:22:07.646566+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1187,7 +1116,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T08:09:19+00:00",
-      "updated_at": "2026-12-12T00:56:18.318573+00:00",
+      "updated_at": "2026-12-12T04:22:08.665010+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1229,7 +1158,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T05:00:51+00:00",
-      "updated_at": "2026-12-12T00:56:18.318583+00:00",
+      "updated_at": "2026-12-12T04:22:08.665024+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1270,7 +1199,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T18:55:01+00:00",
-      "updated_at": "2026-12-12T00:56:18.318591+00:00",
+      "updated_at": "2026-12-12T04:22:08.665033+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1311,7 +1240,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T19:10:57+00:00",
-      "updated_at": "2026-12-12T00:56:18.318600+00:00",
+      "updated_at": "2026-12-12T04:22:08.665040+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1351,7 +1280,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:46:35+00:00",
-      "updated_at": "2026-12-12T00:56:18.318609+00:00",
+      "updated_at": "2026-12-12T04:22:08.665047+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1393,7 +1322,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:31:39+00:00",
-      "updated_at": "2026-12-12T00:56:18.318619+00:00",
+      "updated_at": "2026-12-12T04:22:08.665053+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1434,7 +1363,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T17:17:36+00:00",
-      "updated_at": "2026-12-12T00:56:18.318628+00:00",
+      "updated_at": "2026-12-12T04:22:08.665059+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1445,29 +1374,47 @@
       ]
     },
     {
-      "id": "215985d21e3ebc47",
-      "signature": "215985d21e3ebc47",
+      "id": "59215920617df4b9",
+      "signature": "59215920617df4b9",
       "labels": [
-        "複数社一致"
+        "複数社一致",
+        "食い違いあり"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "メリーランド州がサイバー攻撃をめぐり非常事態宣言を発令",
+      "summary_ja": "アメリカ国内の政府機関などを標的としたサイバー攻撃により、各州の政府サイトや失業保険システムなどが停止する影響が出ている。これを受け、メリーランド州知事は非常事態宣言を発令した。今回の攻撃は人工知能（AI）が関与しているとみられており、複数の州に影響が及んでいると報じられている。",
       "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
+        "agreed": [
+          "メリーランド州がサイバー攻撃をめぐり非常事態宣言を発令したこと",
+          "政府機関などを標的としたサイバー攻撃が発生していること",
+          "失業保険システムや政府サイトが影響を受けたこと"
+        ],
+        "discrepancies": [
+          "Al Jazeera Englishは政府サイト全体が閉鎖されたとしている一方、The Philadelphia InquirerやAnchorage Daily Newsは失業保険や支払いシステムに影響があったとしている",
+          "The Philadelphia Inquirerは1ダース以上の州で影響が出たと報じているが、他の媒体ではその具体的な数は言及されていない"
+        ],
+        "unconfirmed": [
+          "人工知能（AI）がどのように攻撃を支援したのかその具体的な手口",
+          "被害を受けている正確な州の数や全容"
+        ]
       },
-      "title": "Maryland becomes first state to declare emergency over cyberattacks targeting government agencies",
+      "title": "Maryland declares State of Emergency over cyberattacks",
       "source_count": 3,
       "regions": [
-        "アメリカ"
+        "アメリカ",
+        "世界"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-11T23:48:05+00:00",
-      "updated_at": "2026-12-12T00:56:18.318649+00:00",
+      "latest_at": "2026-12-12T03:14:14+00:00",
+      "updated_at": "2026-12-12T04:22:08.665073+00:00",
       "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Maryland declares State of Emergency over cyberattacks",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_maryland-declares-state-of-emergency-cyberattacks-111226?traffic_source=rss",
+          "published_at": "2026-12-12T03:14:14+00:00"
+        },
         {
           "source": "The Philadelphia Inquirer",
           "title": "Maryland becomes first state to declare emergency over cyberattacks targeting government agencies",
@@ -1479,12 +1426,6 @@
           "title": "Maryland becomes first state to declare emergency over cyberattacks targeting government agencies",
           "url": "https://www.adn.com/nation-world/2026/12/11/maryland-becomes-first-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies/",
           "published_at": "2026-12-11T20:21:58+00:00"
-        },
-        {
-          "source": "Bangor Daily News",
-          "title": "Maryland becomes first state to declare emergency over cyberattacks targeting government agencies",
-          "url": "https://www.bangordailynews.com/2026/12/11/nation/maryland-becomes-first-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies/",
-          "published_at": "2026-12-11T19:19:48+00:00"
         }
       ]
     },
@@ -1492,15 +1433,26 @@
       "id": "7a5281743db16845",
       "signature": "7a5281743db16845",
       "labels": [
-        "複数社一致"
+        "複数社一致",
+        "食い違いあり"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "ミルウォーキーのイスラムセンターで銃撃、容疑者含む2人が死亡",
+      "summary_ja": "金曜日にミルウォーキーのイスラムセンターの屋外で、防弾装具にハーケンクロイツを付けた武装した男が発砲した。この事件により1人が死亡、もう1人が負傷した。容疑者もその後死亡した。警察はこの事件をイスラム教徒を標的とした攻撃であると発表している。",
       "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
+        "agreed": [
+          "金曜日にミルウォーキーのイスラムセンター付近で銃撃事件が発生したこと",
+          "容疑者が防弾装具にハーケンクロイツ（かぎ十字）を身につけていたこと",
+          "1人が死亡し、もう1人が負傷したこと",
+          "容疑者も死亡したこと"
+        ],
+        "discrepancies": [
+          "Honolulu Star-Advertiserの報道では、容疑者が武装した一般市民によって射殺されたと警察が述べた点が含まれているが、他の2紙の概要にはその詳細が記載されていない"
+        ],
+        "unconfirmed": [
+          "負傷者の人数や状態の詳細",
+          "容疑者の身元や犯行の具体的な動機に関する詳細"
+        ]
       },
       "title": "Shooter dead after killing one at Milwaukee Islamic center",
       "source_count": 3,
@@ -1510,7 +1462,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T21:05:00+00:00",
-      "updated_at": "2026-12-12T00:56:18.318666+00:00",
+      "updated_at": "2026-12-12T04:22:10.077985+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1538,13 +1490,19 @@
       "labels": [
         "複数社一致"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "米控訴裁判所、ペンタゴンによるマーク・ケリー上院議員への処罰を禁じる判決を下す",
+      "summary_ja": "連邦控訴裁判所のパネルが、ペンタゴンがマーク・ケリー上院議員に対して行った軍籍の剥奪や年金没収などの処罰措置を阻止する命令を支持した。問題となったのは、ケリー議員や他の退役軍人議員らが昨年公開した動画であり、その中で軍人に対し違法な命令には抵抗できることを想起させていた。この司法判断について、退役した米国軍人の政府批判に対する表現の自由の保護を強化するものだと報じられている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "米控訴裁判所がペンタゴンによるマーク・ケリー上院議員への処罰を阻止したこと",
+          "ケリー議員（アリゾナ州選出の民主党議員）らが軍人に向けたメッセージ動画を発信したこと",
+          "動画の内容が違法な命令に対する抵抗や拒否に関するものであったこと"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "控訴審の判断に対するペンタゴンやトランプ政権側の今後の具体的な対応方針"
+        ]
       },
       "title": "Pentagon can’t punish Sen. Mark Kelly for his message to troops, appeals court rules",
       "source_count": 3,
@@ -1555,7 +1513,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T20:47:38+00:00",
-      "updated_at": "2026-12-12T00:56:18.318683+00:00",
+      "updated_at": "2026-12-12T04:22:11.340468+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1574,6 +1532,51 @@
           "title": "Pentagon blocked by US appeals court from punishing Senator Mark Kelly",
           "url": "https://www.aljazeera.com/news/2026/12/11/pentagon-blocked-by-us-appeals-court-from-punishing-senator-mark-kelly?traffic_source=rss",
           "published_at": "2026-12-11T17:28:49+00:00"
+        }
+      ]
+    },
+    {
+      "id": "454f52bd488f629b",
+      "signature": "454f52bd488f629b",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "ミルウォーキーのモスクで19歳男が1人を殺害し1人に重傷を負わせる、警察によると「標的型襲撃」",
+      "summary_ja": "警察によると、ミルウォーキーのモスクで19歳の男による標的型襲撃が発生し、1人が死亡、1人が負傷した。容疑者は複数の武器を所持し、かぎ十字の描かれた防弾装具を着用していたと報じられている。また、容疑者はモスクの外の駐車場で一般人に銃撃された後に死亡したとミルウォーキー警察署長が述べている。",
+      "check": {
+        "agreed": [
+          "19歳の男がミルウォーキーのモスクで発生した「標的型襲撃」に関与したこと",
+          "この事件により1人が死亡し、もう1人が負傷したこと",
+          "警察が発表を行っていること"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "容疑者の死因や、駐車場で誰に銃撃されたかの詳細",
+          "容疑者が所持していた武器や防弾装具の詳細"
+        ]
+      },
+      "title": "19-year-old man kills 1 and injures another in a ‘targeted attack’ at a Milwaukee mosque, police say",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-12T01:29:34+00:00",
+      "updated_at": "2026-12-12T04:22:12.636486+00:00",
+      "sources": [
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "19-year-old man kills 1 and injures another in a ‘targeted attack’ at a Milwaukee mosque, police say",
+          "url": "https://www.inquirer.com/news/nation-world/milwaukee-islamic-center-shooting-20261211.html",
+          "published_at": "2026-12-12T01:29:34+00:00"
+        },
+        {
+          "source": "Anchorage Daily News",
+          "title": "19-year-old kills 1 and injures another in ‘targeted attack’ at a Milwaukee mosque, police say",
+          "url": "https://www.adn.com/nation-world/2026/12/11/19-year-old-kills-1-and-injures-another-in-targeted-attack-at-a-milwaukee-mosque-police-say/",
+          "published_at": "2026-12-11T23:36:00+00:00"
         }
       ]
     },
@@ -1600,7 +1603,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-12T00:12:08+00:00",
-      "updated_at": "2026-12-12T00:56:18.318697+00:00",
+      "updated_at": "2026-12-12T04:22:13.858953+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1613,44 +1616,6 @@
           "title": "2 dead after shooting at a Milwaukee Muslim community center",
           "url": "https://www.mlive.com/news/2026/12/2-dead-after-shooting-at-a-milwaukee-muslim-community-center.html",
           "published_at": "2026-12-11T21:43:14+00:00"
-        }
-      ]
-    },
-    {
-      "id": "454f52bd488f629b",
-      "signature": "454f52bd488f629b",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "19-year-old man kills 1 and injures another in a ‘targeted attack’ at a Milwaukee mosque, police say",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-12T00:09:34+00:00",
-      "updated_at": "2026-12-12T00:56:18.318709+00:00",
-      "sources": [
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "19-year-old man kills 1 and injures another in a ‘targeted attack’ at a Milwaukee mosque, police say",
-          "url": "https://www.inquirer.com/news/nation-world/milwaukee-islamic-center-shooting-20261211.html",
-          "published_at": "2026-12-12T00:09:34+00:00"
-        },
-        {
-          "source": "Anchorage Daily News",
-          "title": "19-year-old kills 1 and injures another in ‘targeted attack’ at a Milwaukee mosque, police say",
-          "url": "https://www.adn.com/nation-world/2026/12/11/19-year-old-kills-1-and-injures-another-in-targeted-attack-at-a-milwaukee-mosque-police-say/",
-          "published_at": "2026-12-11T23:36:00+00:00"
         }
       ]
     },
@@ -1676,7 +1641,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T22:00:00+00:00",
-      "updated_at": "2026-12-12T00:56:18.318722+00:00",
+      "updated_at": "2026-12-12T04:22:13.858971+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1714,7 +1679,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T22:00:00+00:00",
-      "updated_at": "2026-12-12T00:56:18.318734+00:00",
+      "updated_at": "2026-12-12T04:22:13.858981+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1752,7 +1717,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T21:50:09+00:00",
-      "updated_at": "2026-12-12T00:56:18.318745+00:00",
+      "updated_at": "2026-12-12T04:22:13.858990+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1790,7 +1755,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T21:30:00+00:00",
-      "updated_at": "2026-12-12T00:56:18.318757+00:00",
+      "updated_at": "2026-12-12T04:22:13.859000+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1829,7 +1794,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T20:31:19+00:00",
-      "updated_at": "2026-12-12T00:56:18.318770+00:00",
+      "updated_at": "2026-12-12T04:22:13.859010+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1842,45 +1807,6 @@
           "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
           "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-11T00:12:22+00:00"
-        }
-      ]
-    },
-    {
-      "id": "6e2194b8d27281c1",
-      "signature": "6e2194b8d27281c1",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Punch the monkey, who captured hearts around the world, dies in Japan",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-11T19:31:14+00:00",
-      "updated_at": "2026-12-12T00:56:18.318787+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "Punch the monkey, who captured hearts around the world, dies in Japan",
-          "url": "https://www.adn.com/nation-world/2026/12/11/punch-the-monkey-who-captured-hearts-around-the-world-dies-in-japan/",
-          "published_at": "2026-12-11T19:31:14+00:00"
-        },
-        {
-          "source": "The Guardian World",
-          "title": "Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan",
-          "url": "https://www.theguardian.com/world/2026/dec/11/punch-the-monkey-dies-japan",
-          "published_at": "2026-12-11T10:32:12+00:00"
         }
       ]
     },
@@ -1906,7 +1832,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T14:02:06+00:00",
-      "updated_at": "2026-12-12T00:56:18.318800+00:00",
+      "updated_at": "2026-12-12T04:22:13.859020+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1944,7 +1870,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T09:57:12+00:00",
-      "updated_at": "2026-12-12T00:56:18.318813+00:00",
+      "updated_at": "2026-12-12T04:22:13.859029+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1983,7 +1909,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T02:45:56+00:00",
-      "updated_at": "2026-12-12T00:56:18.318830+00:00",
+      "updated_at": "2026-12-12T04:22:13.859041+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -2028,7 +1954,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-10T16:12:12+00:00",
-      "updated_at": "2026-12-12T00:56:18.318843+00:00",
+      "updated_at": "2026-12-12T04:22:13.859050+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -2067,7 +1993,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-10T11:20:41+00:00",
-      "updated_at": "2026-12-12T00:56:18.318856+00:00",
+      "updated_at": "2026-12-12T04:22:13.859058+00:00",
       "sources": [
         {
           "source": "BBC Europe",
