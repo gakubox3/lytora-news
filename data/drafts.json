@@ -1,13 +1,81 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-12T15:49:09.361511+00:00",
+  "generated_at": "2026-12-12T18:48:24.198121+00:00",
   "api_usage": {
     "date": "2026-12-12",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 44,
+  "count": 49,
   "drafts": [
+    {
+      "id": "9898c2b2feb042e5",
+      "signature": "9898c2b2feb042e5",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Death toll from strike on Houthi-run prison climbs to 57",
+      "source_count": 1,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [
+        "Yemen"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-12T16:38:30+00:00",
+      "updated_at": "2026-12-12T18:48:24.197559+00:00",
+      "sources": [
+        {
+          "source": "Las Vegas Review-Journal",
+          "title": "Death toll from strike on Houthi-run prison climbs to 57",
+          "url": "https://www.reviewjournal.com/news/politics-and-government/death-toll-from-strike-on-houthi-run-prison-climbs-to-57-3926149/",
+          "published_at": "2026-12-12T16:38:30+00:00"
+        }
+      ]
+    },
+    {
+      "id": "87ad70411df3b2e0",
+      "signature": "87ad70411df3b2e0",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Four killed in drone attack on coastguard HQ in Yemen’s Aden: Authorities",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Yemen"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-12T16:27:37+00:00",
+      "updated_at": "2026-12-12T18:48:24.197602+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Four killed in drone attack on coastguard HQ in Yemen’s Aden: Authorities",
+          "url": "https://www.aljazeera.com/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities?traffic_source=rss",
+          "published_at": "2026-12-12T16:27:37+00:00"
+        }
+      ]
+    },
     {
       "id": "355a230ec7a3cc23",
       "signature": "355a230ec7a3cc23",
@@ -32,7 +100,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T15:05:46+00:00",
-      "updated_at": "2026-12-12T15:49:09.361107+00:00",
+      "updated_at": "2026-12-12T18:48:24.197616+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -66,7 +134,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T09:18:58+00:00",
-      "updated_at": "2026-12-12T15:49:09.361131+00:00",
+      "updated_at": "2026-12-12T18:48:24.197628+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -100,7 +168,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T09:13:31+00:00",
-      "updated_at": "2026-12-12T15:49:09.361141+00:00",
+      "updated_at": "2026-12-12T18:48:24.197639+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -142,7 +210,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T00:00:00+00:00",
-      "updated_at": "2026-12-12T15:49:09.361150+00:00",
+      "updated_at": "2026-12-12T18:48:24.197650+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -183,7 +251,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T17:03:26+00:00",
-      "updated_at": "2026-12-12T15:49:09.361161+00:00",
+      "updated_at": "2026-12-12T18:48:24.197661+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -224,7 +292,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T16:57:34+00:00",
-      "updated_at": "2026-12-12T15:49:09.361170+00:00",
+      "updated_at": "2026-12-12T18:48:24.197677+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -264,7 +332,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T07:29:54+00:00",
-      "updated_at": "2026-12-12T15:49:09.361179+00:00",
+      "updated_at": "2026-12-12T18:48:24.197688+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -305,7 +373,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T05:04:56+00:00",
-      "updated_at": "2026-12-12T15:49:09.361191+00:00",
+      "updated_at": "2026-12-12T18:48:24.197698+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -348,7 +416,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T01:42:30+00:00",
-      "updated_at": "2026-12-12T15:49:09.361201+00:00",
+      "updated_at": "2026-12-12T18:48:24.197708+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -391,7 +459,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T21:23:28+00:00",
-      "updated_at": "2026-12-12T15:49:09.361209+00:00",
+      "updated_at": "2026-12-12T18:48:24.197717+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -431,7 +499,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T20:12:28+00:00",
-      "updated_at": "2026-12-12T15:49:09.361217+00:00",
+      "updated_at": "2026-12-12T18:48:24.197726+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -473,7 +541,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:56:29+00:00",
-      "updated_at": "2026-12-12T15:49:09.361225+00:00",
+      "updated_at": "2026-12-12T18:48:24.197736+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -514,7 +582,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:18:59+00:00",
-      "updated_at": "2026-12-12T15:49:09.361232+00:00",
+      "updated_at": "2026-12-12T18:48:24.197746+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -556,7 +624,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T07:06:52+00:00",
-      "updated_at": "2026-12-12T15:49:09.361240+00:00",
+      "updated_at": "2026-12-12T18:48:24.197758+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -596,7 +664,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T05:24:44+00:00",
-      "updated_at": "2026-12-12T15:49:09.361247+00:00",
+      "updated_at": "2026-12-12T18:48:24.197767+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -637,7 +705,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T05:03:17+00:00",
-      "updated_at": "2026-12-12T15:49:09.361254+00:00",
+      "updated_at": "2026-12-12T18:48:24.197777+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -679,7 +747,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T01:16:11+00:00",
-      "updated_at": "2026-12-12T15:49:09.361262+00:00",
+      "updated_at": "2026-12-12T18:48:24.197786+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -720,7 +788,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T01:15:44+00:00",
-      "updated_at": "2026-12-12T15:49:09.361270+00:00",
+      "updated_at": "2026-12-12T18:48:24.197795+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -761,7 +829,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T00:01:12+00:00",
-      "updated_at": "2026-12-12T15:49:09.361278+00:00",
+      "updated_at": "2026-12-12T18:48:24.197805+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -795,54 +863,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T23:29:12+00:00",
-      "updated_at": "2026-12-12T15:49:09.361285+00:00",
+      "updated_at": "2026-12-12T18:48:24.197813+00:00",
       "sources": [
         {
           "source": "The Guardian World",
           "title": "Colombia president says his helicopter targeted in drone attack",
           "url": "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack",
           "published_at": "2026-12-09T23:29:12+00:00"
-        }
-      ]
-    },
-    {
-      "id": "b6bbbcbca23b5783",
-      "signature": "b6bbbcbca23b5783",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "パラグアイで雷雨により11人が死亡、80万人が飲料水なしの状態に",
-      "summary_ja": "パラグアイにおいて雷雨が発生し、11人の死者が出ている。また、80万人が飲料水を失う事態となっている。ペドロ・アリアナ大統領は、首都およびその周辺地域を対象に30日間の非常事態を宣言した。",
-      "check": {
-        "agreed": [
-          "雷雨により11人が死亡した",
-          "80万人が飲料水を得られない状態となった",
-          "ペドロ・アリアナ大統領が首都および周辺地域に30日間の非常事態を宣言した"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "被害の全容や今後の復旧見通し",
-          "非常事態宣言の具体的な効力や実施内容"
-        ]
-      },
-      "title": "Thunderstorm leaves 11 dead and 800,000 without drinking water in Paraguay",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Paraguay"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-09T17:57:24+00:00",
-      "updated_at": "2026-12-12T15:49:09.361292+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Thunderstorm leaves 11 dead and 800,000 without drinking water in Paraguay",
-          "url": "https://www.aljazeera.com/news/2026/12/9/thunderstorm-leaves-11-dead-and-800000-without-drinking-water-in-paraguay?traffic_source=rss",
-          "published_at": "2026-12-09T17:57:24+00:00"
         }
       ]
     },
@@ -878,7 +905,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T16:47:57+00:00",
-      "updated_at": "2026-12-12T15:49:09.361300+00:00",
+      "updated_at": "2026-12-12T18:48:24.197823+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -919,7 +946,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T11:00:38+00:00",
-      "updated_at": "2026-12-12T15:49:09.361307+00:00",
+      "updated_at": "2026-12-12T18:48:24.197832+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -963,7 +990,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T10:33:42+00:00",
-      "updated_at": "2026-12-12T15:49:09.361314+00:00",
+      "updated_at": "2026-12-12T18:48:24.197841+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1002,7 +1029,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T17:18:43+00:00",
-      "updated_at": "2026-12-12T15:49:09.361321+00:00",
+      "updated_at": "2026-12-12T18:48:24.197850+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1042,7 +1069,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T08:09:19+00:00",
-      "updated_at": "2026-12-12T15:49:09.361329+00:00",
+      "updated_at": "2026-12-12T18:48:24.197860+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1083,7 +1110,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T18:55:01+00:00",
-      "updated_at": "2026-12-12T15:49:09.361338+00:00",
+      "updated_at": "2026-12-12T18:48:24.197868+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1124,7 +1151,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T19:10:57+00:00",
-      "updated_at": "2026-12-12T15:49:09.361346+00:00",
+      "updated_at": "2026-12-12T18:48:24.197876+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1164,7 +1191,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:46:35+00:00",
-      "updated_at": "2026-12-12T15:49:09.361354+00:00",
+      "updated_at": "2026-12-12T18:48:24.197885+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1206,7 +1233,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:31:39+00:00",
-      "updated_at": "2026-12-12T15:49:09.361361+00:00",
+      "updated_at": "2026-12-12T18:48:24.197894+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1247,13 +1274,249 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T17:17:36+00:00",
-      "updated_at": "2026-12-12T15:49:09.361368+00:00",
+      "updated_at": "2026-12-12T18:48:24.197902+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
           "title": "Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
           "url": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-02T17:17:36+00:00"
+        }
+      ]
+    },
+    {
+      "id": "39e56bd02eeda26e",
+      "signature": "39e56bd02eeda26e",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Ethel Caterham, the world’s oldest person, dies at 117; a Pa. woman inherits the title",
+      "source_count": 3,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-12T17:17:07+00:00",
+      "updated_at": "2026-12-12T18:48:24.197921+00:00",
+      "sources": [
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Ethel Caterham, the world’s oldest person, dies at 117; a Pa. woman inherits the title",
+          "url": "https://www.inquirer.com/news/nation-world/world-oldest-person-dies-britain-caterham-naomi-whitehead-pennsylvania-20261212.html",
+          "published_at": "2026-12-12T17:17:07+00:00"
+        },
+        {
+          "source": "Anchorage Daily News",
+          "title": "Ethel Caterham, the world’s oldest person, dies at 117; title passes to an American",
+          "url": "https://www.adn.com/nation-world/2026/12/12/ethel-caterham-the-worlds-oldest-person-dies-at-117-title-passes-to-an-american/",
+          "published_at": "2026-12-12T16:48:12+00:00"
+        },
+        {
+          "source": "Bangor Daily News",
+          "title": "Ethel Caterham, the world’s oldest person, dies at 117; the title passes to an American",
+          "url": "https://www.bangordailynews.com/2026/12/12/nation/ethel-caterham-the-worlds-oldest-person-dies-at-117-the-title-passes-to-an-american/",
+          "published_at": "2026-12-12T10:23:04+00:00"
+        }
+      ]
+    },
+    {
+      "id": "69490d091139678b",
+      "signature": "69490d091139678b",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Slammed by ‘China shock,’ a North Carolina area is growing again as rural areas rebound",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-12T18:30:00+00:00",
+      "updated_at": "2026-12-12T18:48:24.197934+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Slammed by ‘China shock,’ a North Carolina area is growing again as rural areas rebound",
+          "url": "https://www.stltoday.com/news/nation-world/business/article_51fa72d5-78bb-5917-a60c-90b383ac3a42.html",
+          "published_at": "2026-12-12T18:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Slammed by ‘China shock,’ a North Carolina area is growing again as rural areas rebound",
+          "url": "https://buffalonews.com/news/nation-world/business/article_c98a0041-0393-51cb-9380-74c0afcdc104.html",
+          "published_at": "2026-12-12T18:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "33bc1feffdc8639b",
+      "signature": "33bc1feffdc8639b",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Spice up your Christmas music with new songs from Olivia Rodrigo, Debbie Gibson, more",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-12T17:30:00+00:00",
+      "updated_at": "2026-12-12T18:48:24.197946+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Spice up your Christmas music with new songs from Olivia Rodrigo, Debbie Gibson, more",
+          "url": "https://www.stltoday.com/life-entertainment/nation-world/music/article_8cbd6521-db4e-5655-80dd-5caa3ce50b2b.html",
+          "published_at": "2026-12-12T17:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Spice up your Christmas music with new songs from Olivia Rodrigo, Debbie Gibson, more",
+          "url": "https://buffalonews.com/life-entertainment/nation-world/music/article_78899c83-f3d7-50a3-85db-1ff58b90915f.html",
+          "published_at": "2026-12-12T17:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "faddd2cf633efcdb",
+      "signature": "faddd2cf633efcdb",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Huge blast levels Serbian explosives factory, killing at least 11 and injuring over 1,770",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-12T16:51:10+00:00",
+      "updated_at": "2026-12-12T18:48:24.197958+00:00",
+      "sources": [
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Huge blast levels Serbian explosives factory, killing at least 11 and injuring over 1,770",
+          "url": "https://www.inquirer.com/news/nation-world/serbia-blast-explosive-factory-killed-belgrade-20261212.html",
+          "published_at": "2026-12-12T16:51:10+00:00"
+        },
+        {
+          "source": "Anchorage Daily News",
+          "title": "Huge blast levels Serbian explosives factory, killing at least 11 and injuring over 1,600",
+          "url": "https://www.adn.com/nation-world/2026/12/12/huge-blast-levels-serbian-explosives-factory-killing-at-least-11-and-injuring-over-1600/",
+          "published_at": "2026-12-12T15:52:48+00:00"
+        }
+      ]
+    },
+    {
+      "id": "136cd3ca3ec2df4e",
+      "signature": "136cd3ca3ec2df4e",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Milwaukee Muslim community mourns, calls for unity after shooting",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-12T16:15:00+00:00",
+      "updated_at": "2026-12-12T18:48:24.197970+00:00",
+      "sources": [
+        {
+          "source": "Wisconsin State Journal",
+          "title": "Milwaukee Muslim community mourns, calls for unity after shooting",
+          "url": "https://madison.com/news/state-regional/crime-courts/article_a0403c97-64bd-5c0d-89bd-0fbeb813e8a9.html",
+          "published_at": "2026-12-12T16:15:00+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Police: Milwaukee shooting a ‘targeted attack on Muslim community’",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/police-milwaukee-shooting-a-targeted-attack-on-muslim?traffic_source=rss",
+          "published_at": "2026-12-12T00:12:08+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8107526b6fcabc04",
+      "signature": "8107526b6fcabc04",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "What we know and don't know about fatal Milwaukee mosque shooting",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-12T16:01:00+00:00",
+      "updated_at": "2026-12-12T18:48:24.197984+00:00",
+      "sources": [
+        {
+          "source": "Wisconsin State Journal",
+          "title": "What we know and don't know about fatal Milwaukee mosque shooting",
+          "url": "https://madison.com/news/state-regional/crime-courts/article_f857c43b-ccf4-5548-abd2-1cd584f8363a.html",
+          "published_at": "2026-12-12T16:01:00+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Milwaukee mosque attack: What we know about the victims, suspect",
+          "url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman?traffic_source=rss",
+          "published_at": "2026-12-12T03:41:25+00:00"
         }
       ]
     },
@@ -1279,7 +1542,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-12T15:34:57+00:00",
-      "updated_at": "2026-12-12T15:49:09.361381+00:00",
+      "updated_at": "2026-12-12T18:48:24.197997+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1317,7 +1580,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-12T15:30:00+00:00",
-      "updated_at": "2026-12-12T15:49:09.361392+00:00",
+      "updated_at": "2026-12-12T18:48:24.198008+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1356,7 +1619,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-12T14:58:44+00:00",
-      "updated_at": "2026-12-12T15:49:09.361402+00:00",
+      "updated_at": "2026-12-12T18:48:24.198019+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1394,7 +1657,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-12T14:30:00+00:00",
-      "updated_at": "2026-12-12T15:49:09.361414+00:00",
+      "updated_at": "2026-12-12T18:48:24.198030+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1432,7 +1695,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-12T13:30:00+00:00",
-      "updated_at": "2026-12-12T15:49:09.361424+00:00",
+      "updated_at": "2026-12-12T18:48:24.198042+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1470,7 +1733,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-12T12:30:00+00:00",
-      "updated_at": "2026-12-12T15:49:09.361433+00:00",
+      "updated_at": "2026-12-12T18:48:24.198054+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1483,45 +1746,6 @@
           "title": "Another subway killing shocks a nation. Why does this keep happening?",
           "url": "https://buffalonews.com/news/nation-world/crime-courts/article_00cb2b82-2f27-5e7e-9aa4-1f02ad56cd1f.html",
           "published_at": "2026-12-12T12:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "7cc2e44fe8f4b23a",
-      "signature": "7cc2e44fe8f4b23a",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "House passes 5-year farm bill",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-12T07:45:21+00:00",
-      "updated_at": "2026-12-12T15:49:09.361443+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "House passes 5-year farm bill",
-          "url": "https://www.stltoday.com/article_67717105-d562-5811-a371-818cf62a154c.html",
-          "published_at": "2026-12-12T07:45:21+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "US House passes a 5-year farm bill with rare buy-in from both parties",
-          "url": "https://www.aljazeera.com/economy/2026/12/11/us-house-passes-a-5-year-farm-bill-with-rare-buy-in-from-both-parties?traffic_source=rss",
-          "published_at": "2026-12-11T18:31:54+00:00"
         }
       ]
     },
@@ -1548,7 +1772,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T20:31:19+00:00",
-      "updated_at": "2026-12-12T15:49:09.361453+00:00",
+      "updated_at": "2026-12-12T18:48:24.198066+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1587,7 +1811,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T17:44:45+00:00",
-      "updated_at": "2026-12-12T15:49:09.361463+00:00",
+      "updated_at": "2026-12-12T18:48:24.198081+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1625,7 +1849,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T14:02:06+00:00",
-      "updated_at": "2026-12-12T15:49:09.361473+00:00",
+      "updated_at": "2026-12-12T18:48:24.198095+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1663,7 +1887,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T09:57:12+00:00",
-      "updated_at": "2026-12-12T15:49:09.361484+00:00",
+      "updated_at": "2026-12-12T18:48:24.198106+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1676,51 +1900,6 @@
           "title": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
           "url": "https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp",
           "published_at": "2026-12-11T06:23:16+00:00"
-        }
-      ]
-    },
-    {
-      "id": "6b55498fe876f4de",
-      "signature": "6b55498fe876f4de",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Netanyahu is out. So what’s next for Palestinians?",
-      "source_count": 2,
-      "regions": [
-        "世界",
-        "中東"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-11T02:45:56+00:00",
-      "updated_at": "2026-12-12T15:49:09.361498+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Netanyahu is out. So what’s next for Palestinians?",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/netanyahu-is-out-so-whats-next-for-palestinians?traffic_source=rss",
-          "published_at": "2026-12-11T02:45:56+00:00"
-        },
-        {
-          "source": "BBC Middle East",
-          "title": "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?",
-          "url": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-10T22:12:55+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Netanyahu out, Eisenkot in: What changes for Iran?",
-          "url": "https://www.aljazeera.com/news/2026/12/10/netanyahu-out-eisenkot-in-what-changes-for-iran?traffic_source=rss",
-          "published_at": "2026-12-10T12:05:35+00:00"
         }
       ]
     },
@@ -1747,7 +1926,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-10T16:12:12+00:00",
-      "updated_at": "2026-12-12T15:49:09.361509+00:00",
+      "updated_at": "2026-12-12T18:48:24.198118+00:00",
       "sources": [
         {
           "source": "BBC Europe",
