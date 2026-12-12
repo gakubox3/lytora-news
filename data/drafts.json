@@ -1,6 +1,6 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-12T12:48:58.927702+00:00",
+  "generated_at": "2026-12-12T15:49:09.361511+00:00",
   "api_usage": {
     "date": "2026-12-12",
     "calls": 24,
@@ -8,6 +8,40 @@
   },
   "count": 44,
   "drafts": [
+    {
+      "id": "355a230ec7a3cc23",
+      "signature": "355a230ec7a3cc23",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Why are tensions between Hezbollah and Lebanon’s government escalating?",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Lebanon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-12T15:05:46+00:00",
+      "updated_at": "2026-12-12T15:49:09.361107+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Why are tensions between Hezbollah and Lebanon’s government escalating?",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/why-are-tensions-between-hezbollah-and-lebanons-government-escalating?traffic_source=rss",
+          "published_at": "2026-12-12T15:05:46+00:00"
+        }
+      ]
+    },
     {
       "id": "15b58d14b8c5e92a",
       "signature": "15b58d14b8c5e92a",
@@ -32,7 +66,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T09:18:58+00:00",
-      "updated_at": "2026-12-12T12:48:58.927305+00:00",
+      "updated_at": "2026-12-12T15:49:09.361131+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -66,7 +100,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T09:13:31+00:00",
-      "updated_at": "2026-12-12T12:48:58.927325+00:00",
+      "updated_at": "2026-12-12T15:49:09.361141+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -108,7 +142,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T00:00:00+00:00",
-      "updated_at": "2026-12-12T12:48:58.927336+00:00",
+      "updated_at": "2026-12-12T15:49:09.361150+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -149,7 +183,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T17:03:26+00:00",
-      "updated_at": "2026-12-12T12:48:58.927347+00:00",
+      "updated_at": "2026-12-12T15:49:09.361161+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -190,7 +224,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T16:57:34+00:00",
-      "updated_at": "2026-12-12T12:48:58.927357+00:00",
+      "updated_at": "2026-12-12T15:49:09.361170+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -230,7 +264,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T07:29:54+00:00",
-      "updated_at": "2026-12-12T12:48:58.927366+00:00",
+      "updated_at": "2026-12-12T15:49:09.361179+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -271,7 +305,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T05:04:56+00:00",
-      "updated_at": "2026-12-12T12:48:58.927374+00:00",
+      "updated_at": "2026-12-12T15:49:09.361191+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -314,7 +348,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T01:42:30+00:00",
-      "updated_at": "2026-12-12T12:48:58.927386+00:00",
+      "updated_at": "2026-12-12T15:49:09.361201+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -357,7 +391,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T21:23:28+00:00",
-      "updated_at": "2026-12-12T12:48:58.927394+00:00",
+      "updated_at": "2026-12-12T15:49:09.361209+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -397,7 +431,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T20:12:28+00:00",
-      "updated_at": "2026-12-12T12:48:58.927402+00:00",
+      "updated_at": "2026-12-12T15:49:09.361217+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -439,7 +473,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:56:29+00:00",
-      "updated_at": "2026-12-12T12:48:58.927410+00:00",
+      "updated_at": "2026-12-12T15:49:09.361225+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -480,7 +514,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:18:59+00:00",
-      "updated_at": "2026-12-12T12:48:58.927418+00:00",
+      "updated_at": "2026-12-12T15:49:09.361232+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -522,7 +556,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T07:06:52+00:00",
-      "updated_at": "2026-12-12T12:48:58.927425+00:00",
+      "updated_at": "2026-12-12T15:49:09.361240+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -562,7 +596,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T05:24:44+00:00",
-      "updated_at": "2026-12-12T12:48:58.927432+00:00",
+      "updated_at": "2026-12-12T15:49:09.361247+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -603,7 +637,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T05:03:17+00:00",
-      "updated_at": "2026-12-12T12:48:58.927440+00:00",
+      "updated_at": "2026-12-12T15:49:09.361254+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -645,7 +679,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T01:16:11+00:00",
-      "updated_at": "2026-12-12T12:48:58.927447+00:00",
+      "updated_at": "2026-12-12T15:49:09.361262+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -686,7 +720,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T01:15:44+00:00",
-      "updated_at": "2026-12-12T12:48:58.927455+00:00",
+      "updated_at": "2026-12-12T15:49:09.361270+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -727,7 +761,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T00:01:12+00:00",
-      "updated_at": "2026-12-12T12:48:58.927463+00:00",
+      "updated_at": "2026-12-12T15:49:09.361278+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -761,7 +795,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T23:29:12+00:00",
-      "updated_at": "2026-12-12T12:48:58.927470+00:00",
+      "updated_at": "2026-12-12T15:49:09.361285+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -802,7 +836,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T17:57:24+00:00",
-      "updated_at": "2026-12-12T12:48:58.927477+00:00",
+      "updated_at": "2026-12-12T15:49:09.361292+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -844,93 +878,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T16:47:57+00:00",
-      "updated_at": "2026-12-12T12:48:58.927485+00:00",
+      "updated_at": "2026-12-12T15:49:09.361300+00:00",
       "sources": [
         {
           "source": "BBC Europe",
           "title": "Senegal protesters demand easier access to EU visas after migrant boat tragedy",
           "url": "https://www.bbc.co.uk/news/articles/crly59jz31y0o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-09T16:47:57+00:00"
-        }
-      ]
-    },
-    {
-      "id": "d4f0227355682c69",
-      "signature": "d4f0227355682c69",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "ヒズボラ対レバノン国家：2008年からの主要な対立点",
-      "summary_ja": "この記事では、レバノン全土での現在の抗議活動に至るまでの出来事の年表が示されている。2008年以降のヒズボラとレバノン国家の間の主要な対立点について報じられている。",
-      "check": {
-        "agreed": [
-          "2008年以降のヒズボラとレバノン国家の間の主要な対立点が存在すること",
-          "レバノン全土で抗議活動が発生していること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "年表に含まれる個別の事件や抗議活動の詳細な背景"
-        ]
-      },
-      "title": "Hezbollah v the Lebanese state: Key flashpoints since 2008",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Lebanon"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-09T12:29:22+00:00",
-      "updated_at": "2026-12-12T12:48:58.927492+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Hezbollah v the Lebanese state: Key flashpoints since 2008",
-          "url": "https://www.aljazeera.com/news/2026/12/9/hezbollah-v-the-lebanese-state-key-flashpoints-since-2008?traffic_source=rss",
-          "published_at": "2026-12-09T12:29:22+00:00"
-        }
-      ]
-    },
-    {
-      "id": "293166d6b6876bb9",
-      "signature": "293166d6b6876bb9",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "ネパール：災害からの復興",
-      "summary_ja": "氷岩雪崩によって引き起こされた洪水が、ネパールの村々を押し流したと報じられている。アルジャジーラは、復興に向けて奮闘するコミュニティを訪れた。この災害からの立て直しを図る人々の様子が伝えられている。",
-      "check": {
-        "agreed": [
-          "氷岩雪崩が引き起こした洪水によってネパールの村々が被害を受けたこと",
-          "あるコミュニティが復興に向けて奮闘していること",
-          "アルジャジーラがそのコミュニティを訪問したこと"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "被災した村の正確な数や被害の全容",
-          "復興活動の具体的な進捗状況や支援の有無"
-        ]
-      },
-      "title": "Nepal: Rebuilding After Disaster",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Nepal"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-09T11:36:42+00:00",
-      "updated_at": "2026-12-12T12:48:58.927499+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Nepal: Rebuilding After Disaster",
-          "url": "https://www.aljazeera.com/video/featured-documentaries/2026/12/9/nepal-rebuilding-after-disaster?traffic_source=rss",
-          "published_at": "2026-12-09T11:36:42+00:00"
         }
       ]
     },
@@ -965,7 +919,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T11:00:38+00:00",
-      "updated_at": "2026-12-12T12:48:58.927509+00:00",
+      "updated_at": "2026-12-12T15:49:09.361307+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1009,7 +963,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T10:33:42+00:00",
-      "updated_at": "2026-12-12T12:48:58.927516+00:00",
+      "updated_at": "2026-12-12T15:49:09.361314+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1048,7 +1002,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T17:18:43+00:00",
-      "updated_at": "2026-12-12T12:48:58.927523+00:00",
+      "updated_at": "2026-12-12T15:49:09.361321+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1088,55 +1042,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T08:09:19+00:00",
-      "updated_at": "2026-12-12T12:48:58.927531+00:00",
+      "updated_at": "2026-12-12T15:49:09.361329+00:00",
       "sources": [
         {
           "source": "BBC Africa",
           "title": "Zimbabwe brings home remains of 12 ancestors from UK",
           "url": "https://www.bbc.co.uk/news/articles/cv4gn0zj4zelo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-08T08:09:19+00:00"
-        }
-      ]
-    },
-    {
-      "id": "322642aee97bed1a",
-      "signature": "322642aee97bed1a",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "「サウジアラビアに行くのが目標だ」：イエメンに取り残された東アフリカの人々",
-      "summary_ja": "戦闘の再開により、脆弱な難民が危険にさらされ、移動や密入国のルートが変化している。8月中旬、ダニエルさんと3人の親族がエチオピアの自宅を出発し、ソマリアでボートを待つ密入国業者と合流した。密入国業者は彼らをシャブワ県に連れて行き、そこからは歩くよう指示した。",
-      "check": {
-        "agreed": [
-          "ダニエルさんと親族が8月中旬にエチオピアを出発したこと",
-          "ソマリアで密入国業者のボートを利用したこと",
-          "シャブワ県に到着し、そこから徒歩での移動を強いられたこと",
-          "戦闘の再開が難民を危険にさらしていること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "ダニエルさん以外の具体的な被災者や密入国者の詳細な人数",
-          "徒歩での移動の具体的な全行程やその後の経過"
-        ]
-      },
-      "title": "‘My goal is to get to Saudi Arabia’: the east Africans trapped in Yemen",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Yemen"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-08T05:00:51+00:00",
-      "updated_at": "2026-12-12T12:48:58.927538+00:00",
-      "sources": [
-        {
-          "source": "The Guardian World",
-          "title": "‘My goal is to get to Saudi Arabia’: the east Africans trapped in Yemen",
-          "url": "https://www.theguardian.com/world/2026/dec/08/my-goal-is-to-get-to-saudi-arabia-the-east-africans-trapped-in-yemen",
-          "published_at": "2026-12-08T05:00:51+00:00"
         }
       ]
     },
@@ -1171,7 +1083,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T18:55:01+00:00",
-      "updated_at": "2026-12-12T12:48:58.927545+00:00",
+      "updated_at": "2026-12-12T15:49:09.361338+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1212,7 +1124,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T19:10:57+00:00",
-      "updated_at": "2026-12-12T12:48:58.927552+00:00",
+      "updated_at": "2026-12-12T15:49:09.361346+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1252,7 +1164,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:46:35+00:00",
-      "updated_at": "2026-12-12T12:48:58.927559+00:00",
+      "updated_at": "2026-12-12T15:49:09.361354+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1294,7 +1206,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:31:39+00:00",
-      "updated_at": "2026-12-12T12:48:58.927566+00:00",
+      "updated_at": "2026-12-12T15:49:09.361361+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1335,13 +1247,204 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T17:17:36+00:00",
-      "updated_at": "2026-12-12T12:48:58.927573+00:00",
+      "updated_at": "2026-12-12T15:49:09.361368+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
           "title": "Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
           "url": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-02T17:17:36+00:00"
+        }
+      ]
+    },
+    {
+      "id": "0f96a0524c615010",
+      "signature": "0f96a0524c615010",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "12 GOP-led states press ahead with Medicaid work rules despite option for delay",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-12T15:34:57+00:00",
+      "updated_at": "2026-12-12T15:49:09.361381+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "12 GOP-led states press ahead with Medicaid work rules despite option for delay",
+          "url": "https://www.adn.com/nation-world/2026/12/12/12-gop-led-states-press-ahead-with-medicaid-work-rules-despite-option-for-delay/",
+          "published_at": "2026-12-12T15:34:57+00:00"
+        },
+        {
+          "source": "The Seattle Times",
+          "title": "12 Republican-led states press ahead with Medicaid work rules despite the option for delay",
+          "url": "https://www.seattletimes.com/seattle-news/health/12-republican-led-states-press-ahead-with-medicaid-work-rules-despite-the-option-for-delay/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_seattle-news",
+          "published_at": "2026-12-12T15:01:07+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ad864c9d67a74df7",
+      "signature": "ad864c9d67a74df7",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "'Bad Santa': Man in red found stuck in chimney of California home",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-12T15:30:00+00:00",
+      "updated_at": "2026-12-12T15:49:09.361392+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "'Bad Santa': Man in red found stuck in chimney of California home",
+          "url": "https://www.stltoday.com/news/nation-world/crime-courts/article_ca5b10f4-733c-5c87-ad22-17201e6ad8f4.html",
+          "published_at": "2026-12-12T15:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "'Bad Santa': Man in red found stuck in chimney of California home",
+          "url": "https://buffalonews.com/news/nation-world/crime-courts/article_f776f916-aa47-5db2-ab8a-3849b74d085f.html",
+          "published_at": "2026-12-12T15:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "abd0fc050de13fa2",
+      "signature": "abd0fc050de13fa2",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Gaza doctors deliver baby after Israeli strike kills pregnant mother",
+      "source_count": 2,
+      "regions": [
+        "世界",
+        "中東"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-12T14:58:44+00:00",
+      "updated_at": "2026-12-12T15:49:09.361402+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Gaza doctors deliver baby after Israeli strike kills pregnant mother",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/gaza-doctors-deliver-baby-after-israeli-strike-kills-pregnant-mother?traffic_source=rss",
+          "published_at": "2026-12-12T14:58:44+00:00"
+        },
+        {
+          "source": "BBC Middle East",
+          "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+          "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-12T12:44:39+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ba65472de253e4d0",
+      "signature": "ba65472de253e4d0",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "SNAP restrictions on candy, sugary drinks now in place in these states",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-12T14:30:00+00:00",
+      "updated_at": "2026-12-12T15:49:09.361414+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "SNAP restrictions on candy, sugary drinks now in place in these states",
+          "url": "https://www.stltoday.com/news/nation-world/article_71b55ac4-984d-525b-8eab-2c6c6f3d6e8f.html",
+          "published_at": "2026-12-12T14:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "SNAP restrictions on candy, sugary drinks now in place in these states",
+          "url": "https://buffalonews.com/news/nation-world/article_8df1138f-ba19-55a9-a3c2-e38c91bf05ea.html",
+          "published_at": "2026-12-12T14:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9d2c67aed9591343",
+      "signature": "9d2c67aed9591343",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Millions live in US weather radar gaps. A new effort aims to fill them",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-12T13:30:00+00:00",
+      "updated_at": "2026-12-12T15:49:09.361424+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Millions live in US weather radar gaps. A new effort aims to fill them",
+          "url": "https://www.stltoday.com/news/nation-world/weather/article_6a1a3e3f-12c5-5111-a1f3-b8a46b54d813.html",
+          "published_at": "2026-12-12T13:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Millions live in US weather radar gaps. A new effort aims to fill them",
+          "url": "https://buffalonews.com/news/nation-world/weather/article_abf0197c-c929-5146-94e7-7c32a786d516.html",
+          "published_at": "2026-12-12T13:30:00+00:00"
         }
       ]
     },
@@ -1367,7 +1470,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-12T12:30:00+00:00",
-      "updated_at": "2026-12-12T12:48:58.927586+00:00",
+      "updated_at": "2026-12-12T15:49:09.361433+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1380,101 +1483,6 @@
           "title": "Another subway killing shocks a nation. Why does this keep happening?",
           "url": "https://buffalonews.com/news/nation-world/crime-courts/article_00cb2b82-2f27-5e7e-9aa4-1f02ad56cd1f.html",
           "published_at": "2026-12-12T12:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "6c14fa3359b51a20",
-      "signature": "6c14fa3359b51a20",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Television and radio – Dec. 12, 2026",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-12T10:05:34+00:00",
-      "updated_at": "2026-12-12T12:48:58.927605+00:00",
-      "sources": [
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Television and radio – Dec. 12, 2026",
-          "url": "https://www.staradvertiser.com/2026/12/12/sports/television-and-radio-dec-12-2026/",
-          "published_at": "2026-12-12T10:05:34+00:00"
-        },
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Corrections – Dec. 12, 2026",
-          "url": "https://www.staradvertiser.com/2026/12/12/corrections/corrections-dec-12-2026/",
-          "published_at": "2026-12-12T10:05:00+00:00"
-        },
-        {
-          "source": "The Post and Courier",
-          "title": "Dear Abby for December 12, 2026",
-          "url": "https://www.postandcourier.com/features/dear-abby-for-december-12-2026/article_5c601ff6-a995-42ae-9989-d3392e7f30bc.html",
-          "published_at": "2026-12-12T05:00:00+00:00"
-        },
-        {
-          "source": "The Post and Courier",
-          "title": "Deaths and Funerals for Saturday, December 12, 2026",
-          "url": "https://www.postandcourier.com/news/obituaries/deaths-and-funerals-for-saturday-december-12-2026/article_b8d683fa-8180-4833-a1b4-9fbb287980e8.html",
-          "published_at": "2026-12-12T05:00:00+00:00"
-        },
-        {
-          "source": "The Post and Courier",
-          "title": "Deaths Summary for Saturday, December 12, 2026",
-          "url": "https://www.postandcourier.com/news/obituaries/deaths-summary-for-saturday-december-12-2026/article_7a81feef-cb01-4d03-8658-34ce21f3332a.html",
-          "published_at": "2026-12-12T05:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "1c6534d476c26ad2",
-      "signature": "1c6534d476c26ad2",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "US Senate passes bill to avert government shutdown, sending it to Trump",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-12T07:47:21+00:00",
-      "updated_at": "2026-12-12T12:48:58.927616+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "US Senate passes bill to avert government shutdown, sending it to Trump",
-          "url": "https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump?traffic_source=rss",
-          "published_at": "2026-12-12T07:47:21+00:00"
-        },
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Senate passes spending bill, averting a government shutdown",
-          "url": "https://www.staradvertiser.com/2026/12/11/breaking-news/senate-passes-spending-bill-averting-a-government-shutdown/",
-          "published_at": "2026-12-12T02:29:00+00:00"
         }
       ]
     },
@@ -1501,7 +1509,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-12T07:45:21+00:00",
-      "updated_at": "2026-12-12T12:48:58.927626+00:00",
+      "updated_at": "2026-12-12T15:49:09.361443+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1540,7 +1548,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T20:31:19+00:00",
-      "updated_at": "2026-12-12T12:48:58.927636+00:00",
+      "updated_at": "2026-12-12T15:49:09.361453+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1579,7 +1587,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T17:44:45+00:00",
-      "updated_at": "2026-12-12T12:48:58.927648+00:00",
+      "updated_at": "2026-12-12T15:49:09.361463+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1617,7 +1625,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T14:02:06+00:00",
-      "updated_at": "2026-12-12T12:48:58.927658+00:00",
+      "updated_at": "2026-12-12T15:49:09.361473+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1655,7 +1663,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T09:57:12+00:00",
-      "updated_at": "2026-12-12T12:48:58.927668+00:00",
+      "updated_at": "2026-12-12T15:49:09.361484+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1694,7 +1702,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T02:45:56+00:00",
-      "updated_at": "2026-12-12T12:48:58.927681+00:00",
+      "updated_at": "2026-12-12T15:49:09.361498+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1739,7 +1747,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-10T16:12:12+00:00",
-      "updated_at": "2026-12-12T12:48:58.927691+00:00",
+      "updated_at": "2026-12-12T15:49:09.361509+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1752,45 +1760,6 @@
           "title": "Germany’s far-right AfD now has a state government: What’s next?",
           "url": "https://www.aljazeera.com/news/2026/12/10/germanys-far-right-afd-now-has-a-state-government-whats-next?traffic_source=rss",
           "published_at": "2026-12-10T14:12:10+00:00"
-        }
-      ]
-    },
-    {
-      "id": "9b8cf71ae8912ba3",
-      "signature": "9b8cf71ae8912ba3",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
-      "source_count": 2,
-      "regions": [
-        "ヨーロッパ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-10T11:20:41+00:00",
-      "updated_at": "2026-12-12T12:48:58.927700+00:00",
-      "sources": [
-        {
-          "source": "BBC Europe",
-          "title": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
-          "url": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-10T11:20:41+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "US confirms FBI’s Patel made unannounced trip to Russia",
-          "url": "https://www.aljazeera.com/news/2026/12/10/us-confirms-fbis-patel-made-unannounced-trip-to-russia?traffic_source=rss",
-          "published_at": "2026-12-10T11:15:49+00:00"
         }
       ]
     }
