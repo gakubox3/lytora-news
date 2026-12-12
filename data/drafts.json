@@ -1,13 +1,47 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-12T18:48:24.198121+00:00",
+  "generated_at": "2026-12-12T21:55:15.930994+00:00",
   "api_usage": {
     "date": "2026-12-12",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 49,
+  "count": 51,
   "drafts": [
+    {
+      "id": "d15e22bb8663693f",
+      "signature": "d15e22bb8663693f",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "SEC chased playoff riches and killed its golden goose. Brilliant move",
+      "source_count": 1,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [
+        "Georgia"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-12T19:30:00+00:00",
+      "updated_at": "2026-12-12T21:55:15.930490+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "SEC chased playoff riches and killed its golden goose. Brilliant move",
+          "url": "https://www.stltoday.com/sports/college/football/article_0b85b6a3-172c-59bb-8239-14608391fdba.html",
+          "published_at": "2026-12-12T19:30:00+00:00"
+        }
+      ]
+    },
     {
       "id": "9898c2b2feb042e5",
       "signature": "9898c2b2feb042e5",
@@ -32,7 +66,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T16:38:30+00:00",
-      "updated_at": "2026-12-12T18:48:24.197559+00:00",
+      "updated_at": "2026-12-12T21:55:15.930515+00:00",
       "sources": [
         {
           "source": "Las Vegas Review-Journal",
@@ -66,7 +100,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T16:27:37+00:00",
-      "updated_at": "2026-12-12T18:48:24.197602+00:00",
+      "updated_at": "2026-12-12T21:55:15.930528+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -100,7 +134,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T15:05:46+00:00",
-      "updated_at": "2026-12-12T18:48:24.197616+00:00",
+      "updated_at": "2026-12-12T21:55:15.930539+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -134,7 +168,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T09:18:58+00:00",
-      "updated_at": "2026-12-12T18:48:24.197628+00:00",
+      "updated_at": "2026-12-12T21:55:15.930548+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -168,7 +202,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T09:13:31+00:00",
-      "updated_at": "2026-12-12T18:48:24.197639+00:00",
+      "updated_at": "2026-12-12T21:55:15.930557+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -210,7 +244,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T00:00:00+00:00",
-      "updated_at": "2026-12-12T18:48:24.197650+00:00",
+      "updated_at": "2026-12-12T21:55:15.930566+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -251,7 +285,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T17:03:26+00:00",
-      "updated_at": "2026-12-12T18:48:24.197661+00:00",
+      "updated_at": "2026-12-12T21:55:15.930580+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -292,7 +326,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T16:57:34+00:00",
-      "updated_at": "2026-12-12T18:48:24.197677+00:00",
+      "updated_at": "2026-12-12T21:55:15.930591+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -332,7 +366,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T07:29:54+00:00",
-      "updated_at": "2026-12-12T18:48:24.197688+00:00",
+      "updated_at": "2026-12-12T21:55:15.930600+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -373,7 +407,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T05:04:56+00:00",
-      "updated_at": "2026-12-12T18:48:24.197698+00:00",
+      "updated_at": "2026-12-12T21:55:15.930609+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -416,7 +450,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T01:42:30+00:00",
-      "updated_at": "2026-12-12T18:48:24.197708+00:00",
+      "updated_at": "2026-12-12T21:55:15.930617+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -459,7 +493,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T21:23:28+00:00",
-      "updated_at": "2026-12-12T18:48:24.197717+00:00",
+      "updated_at": "2026-12-12T21:55:15.930625+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -499,7 +533,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T20:12:28+00:00",
-      "updated_at": "2026-12-12T18:48:24.197726+00:00",
+      "updated_at": "2026-12-12T21:55:15.930633+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -541,7 +575,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:56:29+00:00",
-      "updated_at": "2026-12-12T18:48:24.197736+00:00",
+      "updated_at": "2026-12-12T21:55:15.930641+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -582,7 +616,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:18:59+00:00",
-      "updated_at": "2026-12-12T18:48:24.197746+00:00",
+      "updated_at": "2026-12-12T21:55:15.930650+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -624,7 +658,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T07:06:52+00:00",
-      "updated_at": "2026-12-12T18:48:24.197758+00:00",
+      "updated_at": "2026-12-12T21:55:15.930658+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -664,7 +698,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T05:24:44+00:00",
-      "updated_at": "2026-12-12T18:48:24.197767+00:00",
+      "updated_at": "2026-12-12T21:55:15.930666+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -705,7 +739,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T05:03:17+00:00",
-      "updated_at": "2026-12-12T18:48:24.197777+00:00",
+      "updated_at": "2026-12-12T21:55:15.930675+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -747,7 +781,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T01:16:11+00:00",
-      "updated_at": "2026-12-12T18:48:24.197786+00:00",
+      "updated_at": "2026-12-12T21:55:15.930683+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -788,7 +822,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T01:15:44+00:00",
-      "updated_at": "2026-12-12T18:48:24.197795+00:00",
+      "updated_at": "2026-12-12T21:55:15.930690+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -829,7 +863,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T00:01:12+00:00",
-      "updated_at": "2026-12-12T18:48:24.197805+00:00",
+      "updated_at": "2026-12-12T21:55:15.930699+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -863,7 +897,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T23:29:12+00:00",
-      "updated_at": "2026-12-12T18:48:24.197813+00:00",
+      "updated_at": "2026-12-12T21:55:15.930707+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -905,7 +939,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T16:47:57+00:00",
-      "updated_at": "2026-12-12T18:48:24.197823+00:00",
+      "updated_at": "2026-12-12T21:55:15.930714+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -946,7 +980,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T11:00:38+00:00",
-      "updated_at": "2026-12-12T18:48:24.197832+00:00",
+      "updated_at": "2026-12-12T21:55:15.930722+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -990,7 +1024,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T10:33:42+00:00",
-      "updated_at": "2026-12-12T18:48:24.197841+00:00",
+      "updated_at": "2026-12-12T21:55:15.930731+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1029,7 +1063,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T17:18:43+00:00",
-      "updated_at": "2026-12-12T18:48:24.197850+00:00",
+      "updated_at": "2026-12-12T21:55:15.930739+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1069,7 +1103,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T08:09:19+00:00",
-      "updated_at": "2026-12-12T18:48:24.197860+00:00",
+      "updated_at": "2026-12-12T21:55:15.930747+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1110,7 +1144,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T18:55:01+00:00",
-      "updated_at": "2026-12-12T18:48:24.197868+00:00",
+      "updated_at": "2026-12-12T21:55:15.930755+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1151,7 +1185,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T19:10:57+00:00",
-      "updated_at": "2026-12-12T18:48:24.197876+00:00",
+      "updated_at": "2026-12-12T21:55:15.930763+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1191,7 +1225,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:46:35+00:00",
-      "updated_at": "2026-12-12T18:48:24.197885+00:00",
+      "updated_at": "2026-12-12T21:55:15.930771+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1233,7 +1267,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T00:31:39+00:00",
-      "updated_at": "2026-12-12T18:48:24.197894+00:00",
+      "updated_at": "2026-12-12T21:55:15.930778+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1274,7 +1308,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T17:17:36+00:00",
-      "updated_at": "2026-12-12T18:48:24.197902+00:00",
+      "updated_at": "2026-12-12T21:55:15.930786+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1285,8 +1319,8 @@
       ]
     },
     {
-      "id": "39e56bd02eeda26e",
-      "signature": "39e56bd02eeda26e",
+      "id": "3dc2892da4e7d676",
+      "signature": "3dc2892da4e7d676",
       "labels": [
         "複数社一致"
       ],
@@ -1298,33 +1332,65 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Ethel Caterham, the world’s oldest person, dies at 117; a Pa. woman inherits the title",
-      "source_count": 3,
+      "title": "After 1,044 days, 7-year-old boy finally gets a new heart",
+      "source_count": 2,
       "regions": [
         "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-12T17:17:07+00:00",
-      "updated_at": "2026-12-12T18:48:24.197921+00:00",
+      "latest_at": "2026-12-12T20:30:00+00:00",
+      "updated_at": "2026-12-12T21:55:15.930799+00:00",
       "sources": [
         {
-          "source": "The Philadelphia Inquirer",
-          "title": "Ethel Caterham, the world’s oldest person, dies at 117; a Pa. woman inherits the title",
-          "url": "https://www.inquirer.com/news/nation-world/world-oldest-person-dies-britain-caterham-naomi-whitehead-pennsylvania-20261212.html",
-          "published_at": "2026-12-12T17:17:07+00:00"
+          "source": "St. Louis Post-Dispatch",
+          "title": "After 1,044 days, 7-year-old boy finally gets a new heart",
+          "url": "https://www.stltoday.com/life-entertainment/nation-world/wellness/article_90f0695d-a41c-5e72-98c7-6e30dcda7821.html",
+          "published_at": "2026-12-12T20:30:00+00:00"
         },
         {
-          "source": "Anchorage Daily News",
-          "title": "Ethel Caterham, the world’s oldest person, dies at 117; title passes to an American",
-          "url": "https://www.adn.com/nation-world/2026/12/12/ethel-caterham-the-worlds-oldest-person-dies-at-117-title-passes-to-an-american/",
-          "published_at": "2026-12-12T16:48:12+00:00"
+          "source": "The Buffalo News",
+          "title": "After 1,044 days, 7-year-old boy finally gets a new heart",
+          "url": "https://buffalonews.com/life-entertainment/nation-world/wellness/article_a424c964-a5fb-5bea-9702-97fe0ce987bb.html",
+          "published_at": "2026-12-12T20:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "e5413c7ebd519dc1",
+      "signature": "e5413c7ebd519dc1",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "‘Tragically predictable’ attack at Milwaukee mosque caps a year of trauma and triumph for US Muslims",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-12T18:41:12+00:00",
+      "updated_at": "2026-12-12T21:55:15.930812+00:00",
+      "sources": [
+        {
+          "source": "Las Vegas Review-Journal",
+          "title": "‘Tragically predictable’ attack at Milwaukee mosque caps a year of trauma and triumph for US Muslims",
+          "url": "https://www.reviewjournal.com/news/nation-and-world/tragically-predictable-attack-at-milwaukee-mosque-caps-a-year-of-trauma-and-triumph-for-us-muslims-3926158/",
+          "published_at": "2026-12-12T18:41:12+00:00"
         },
         {
           "source": "Bangor Daily News",
-          "title": "Ethel Caterham, the world’s oldest person, dies at 117; the title passes to an American",
-          "url": "https://www.bangordailynews.com/2026/12/12/nation/ethel-caterham-the-worlds-oldest-person-dies-at-117-the-title-passes-to-an-american/",
-          "published_at": "2026-12-12T10:23:04+00:00"
+          "title": "‘Tragically predictable’ attack at Milwaukee mosque caps a year of trauma and triumph for US Muslims",
+          "url": "https://www.bangordailynews.com/2026/12/12/nation/tragically-predictable-attack-at-milwaukee-mosque-caps-a-year-of-trauma-and-triumph-for-us-muslims/",
+          "published_at": "2026-12-12T18:22:57+00:00"
         }
       ]
     },
@@ -1350,7 +1416,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-12T18:30:00+00:00",
-      "updated_at": "2026-12-12T18:48:24.197934+00:00",
+      "updated_at": "2026-12-12T21:55:15.930824+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1388,7 +1454,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-12T17:30:00+00:00",
-      "updated_at": "2026-12-12T18:48:24.197946+00:00",
+      "updated_at": "2026-12-12T21:55:15.930834+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1401,6 +1467,44 @@
           "title": "Spice up your Christmas music with new songs from Olivia Rodrigo, Debbie Gibson, more",
           "url": "https://buffalonews.com/life-entertainment/nation-world/music/article_78899c83-f3d7-50a3-85db-1ff58b90915f.html",
           "published_at": "2026-12-12T17:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "365054eb40c2e17e",
+      "signature": "365054eb40c2e17e",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Ethel Caterham, the world’s oldest person, dies at 117; a Pa. woman inherits the title",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-12T17:17:07+00:00",
+      "updated_at": "2026-12-12T21:55:15.930845+00:00",
+      "sources": [
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Ethel Caterham, the world’s oldest person, dies at 117; a Pa. woman inherits the title",
+          "url": "https://www.inquirer.com/news/nation-world/world-oldest-person-dies-britain-caterham-naomi-whitehead-pennsylvania-20261212.html",
+          "published_at": "2026-12-12T17:17:07+00:00"
+        },
+        {
+          "source": "Anchorage Daily News",
+          "title": "Ethel Caterham, the world’s oldest person, dies at 117; title passes to an American",
+          "url": "https://www.adn.com/nation-world/2026/12/12/ethel-caterham-the-worlds-oldest-person-dies-at-117-title-passes-to-an-american/",
+          "published_at": "2026-12-12T16:48:12+00:00"
         }
       ]
     },
@@ -1426,7 +1530,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-12T16:51:10+00:00",
-      "updated_at": "2026-12-12T18:48:24.197958+00:00",
+      "updated_at": "2026-12-12T21:55:15.930856+00:00",
       "sources": [
         {
           "source": "The Philadelphia Inquirer",
@@ -1465,7 +1569,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-12T16:15:00+00:00",
-      "updated_at": "2026-12-12T18:48:24.197970+00:00",
+      "updated_at": "2026-12-12T21:55:15.930868+00:00",
       "sources": [
         {
           "source": "Wisconsin State Journal",
@@ -1504,7 +1608,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-12T16:01:00+00:00",
-      "updated_at": "2026-12-12T18:48:24.197984+00:00",
+      "updated_at": "2026-12-12T21:55:15.930879+00:00",
       "sources": [
         {
           "source": "Wisconsin State Journal",
@@ -1542,7 +1646,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-12T15:34:57+00:00",
-      "updated_at": "2026-12-12T18:48:24.197997+00:00",
+      "updated_at": "2026-12-12T21:55:15.930890+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1580,7 +1684,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-12T15:30:00+00:00",
-      "updated_at": "2026-12-12T18:48:24.198008+00:00",
+      "updated_at": "2026-12-12T21:55:15.930901+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1619,7 +1723,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-12T14:58:44+00:00",
-      "updated_at": "2026-12-12T18:48:24.198019+00:00",
+      "updated_at": "2026-12-12T21:55:15.930912+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1657,7 +1761,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-12T14:30:00+00:00",
-      "updated_at": "2026-12-12T18:48:24.198030+00:00",
+      "updated_at": "2026-12-12T21:55:15.930923+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1695,7 +1799,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-12T13:30:00+00:00",
-      "updated_at": "2026-12-12T18:48:24.198042+00:00",
+      "updated_at": "2026-12-12T21:55:15.930935+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1733,7 +1837,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-12T12:30:00+00:00",
-      "updated_at": "2026-12-12T18:48:24.198054+00:00",
+      "updated_at": "2026-12-12T21:55:15.930945+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1772,7 +1876,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T20:31:19+00:00",
-      "updated_at": "2026-12-12T18:48:24.198066+00:00",
+      "updated_at": "2026-12-12T21:55:15.930956+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1811,7 +1915,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T17:44:45+00:00",
-      "updated_at": "2026-12-12T18:48:24.198081+00:00",
+      "updated_at": "2026-12-12T21:55:15.930970+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1849,7 +1953,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T14:02:06+00:00",
-      "updated_at": "2026-12-12T18:48:24.198095+00:00",
+      "updated_at": "2026-12-12T21:55:15.930981+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1887,7 +1991,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T09:57:12+00:00",
-      "updated_at": "2026-12-12T18:48:24.198106+00:00",
+      "updated_at": "2026-12-12T21:55:15.930991+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1900,45 +2004,6 @@
           "title": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
           "url": "https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp",
           "published_at": "2026-12-11T06:23:16+00:00"
-        }
-      ]
-    },
-    {
-      "id": "e95aff58ace80f92",
-      "signature": "e95aff58ace80f92",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "What can Germany's far-right AfD do with its new power in east?",
-      "source_count": 2,
-      "regions": [
-        "ヨーロッパ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-10T16:12:12+00:00",
-      "updated_at": "2026-12-12T18:48:24.198118+00:00",
-      "sources": [
-        {
-          "source": "BBC Europe",
-          "title": "What can Germany's far-right AfD do with its new power in east?",
-          "url": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-10T16:12:12+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Germany’s far-right AfD now has a state government: What’s next?",
-          "url": "https://www.aljazeera.com/news/2026/12/10/germanys-far-right-afd-now-has-a-state-government-whats-next?traffic_source=rss",
-          "published_at": "2026-12-10T14:12:10+00:00"
         }
       ]
     }
