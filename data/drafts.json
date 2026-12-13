@@ -1,13 +1,47 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-13T15:54:05.674679+00:00",
+  "generated_at": "2026-12-13T18:50:45.547191+00:00",
   "api_usage": {
     "date": "2026-12-13",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 32,
+  "count": 37,
   "drafts": [
+    {
+      "id": "e14bc3359c3bb7cc",
+      "signature": "e14bc3359c3bb7cc",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Iran’s FM makes historic Libya visit in push for African ties",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Niger"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-13T16:41:14+00:00",
+      "updated_at": "2026-12-13T18:50:45.546816+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Iran’s FM makes historic Libya visit in push for African ties",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/irans-fm-makes-historic-libya-visit-in-push-for-african-ties?traffic_source=rss",
+          "published_at": "2026-12-13T16:41:14+00:00"
+        }
+      ]
+    },
     {
       "id": "b5641c752b8f69ae",
       "signature": "b5641c752b8f69ae",
@@ -32,7 +66,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T13:54:56+00:00",
-      "updated_at": "2026-12-13T15:54:05.674139+00:00",
+      "updated_at": "2026-12-13T18:50:45.546838+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -66,7 +100,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T10:53:09+00:00",
-      "updated_at": "2026-12-13T15:54:05.674176+00:00",
+      "updated_at": "2026-12-13T18:50:45.546848+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -100,7 +134,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T08:05:08+00:00",
-      "updated_at": "2026-12-13T15:54:05.674194+00:00",
+      "updated_at": "2026-12-13T18:50:45.546858+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -138,7 +172,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T06:28:21+00:00",
-      "updated_at": "2026-12-13T15:54:05.674210+00:00",
+      "updated_at": "2026-12-13T18:50:45.546883+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -172,7 +206,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T06:25:30+00:00",
-      "updated_at": "2026-12-13T15:54:05.674226+00:00",
+      "updated_at": "2026-12-13T18:50:45.546894+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -213,7 +247,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T00:00:00+00:00",
-      "updated_at": "2026-12-13T15:54:05.674241+00:00",
+      "updated_at": "2026-12-13T18:50:45.546902+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -254,7 +288,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T16:27:37+00:00",
-      "updated_at": "2026-12-13T15:54:05.674255+00:00",
+      "updated_at": "2026-12-13T18:50:45.546914+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -294,7 +328,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T15:05:46+00:00",
-      "updated_at": "2026-12-13T15:54:05.674273+00:00",
+      "updated_at": "2026-12-13T18:50:45.546923+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -334,7 +368,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T09:18:58+00:00",
-      "updated_at": "2026-12-13T15:54:05.674302+00:00",
+      "updated_at": "2026-12-13T18:50:45.546931+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -376,7 +410,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T09:13:31+00:00",
-      "updated_at": "2026-12-13T15:54:05.674320+00:00",
+      "updated_at": "2026-12-13T18:50:45.546939+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -418,7 +452,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T00:00:00+00:00",
-      "updated_at": "2026-12-13T15:54:05.674333+00:00",
+      "updated_at": "2026-12-13T18:50:45.546946+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -459,7 +493,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T17:03:26+00:00",
-      "updated_at": "2026-12-13T15:54:05.674346+00:00",
+      "updated_at": "2026-12-13T18:50:45.546954+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -500,7 +534,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T16:57:34+00:00",
-      "updated_at": "2026-12-13T15:54:05.674358+00:00",
+      "updated_at": "2026-12-13T18:50:45.546961+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -540,7 +574,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T07:29:54+00:00",
-      "updated_at": "2026-12-13T15:54:05.674375+00:00",
+      "updated_at": "2026-12-13T18:50:45.546969+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -581,7 +615,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T05:04:56+00:00",
-      "updated_at": "2026-12-13T15:54:05.674388+00:00",
+      "updated_at": "2026-12-13T18:50:45.546976+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -624,7 +658,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T01:42:30+00:00",
-      "updated_at": "2026-12-13T15:54:05.674400+00:00",
+      "updated_at": "2026-12-13T18:50:45.546984+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -667,7 +701,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T21:23:28+00:00",
-      "updated_at": "2026-12-13T15:54:05.674412+00:00",
+      "updated_at": "2026-12-13T18:50:45.546991+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -707,7 +741,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T20:12:28+00:00",
-      "updated_at": "2026-12-13T15:54:05.674424+00:00",
+      "updated_at": "2026-12-13T18:50:45.546999+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -748,7 +782,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:18:59+00:00",
-      "updated_at": "2026-12-13T15:54:05.674437+00:00",
+      "updated_at": "2026-12-13T18:50:45.547006+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -790,7 +824,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T23:29:12+00:00",
-      "updated_at": "2026-12-13T15:54:05.674451+00:00",
+      "updated_at": "2026-12-13T18:50:45.547013+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -832,7 +866,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T16:47:57+00:00",
-      "updated_at": "2026-12-13T15:54:05.674464+00:00",
+      "updated_at": "2026-12-13T18:50:45.547021+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -876,7 +910,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T10:33:42+00:00",
-      "updated_at": "2026-12-13T15:54:05.674477+00:00",
+      "updated_at": "2026-12-13T18:50:45.547030+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -915,7 +949,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T17:18:43+00:00",
-      "updated_at": "2026-12-13T15:54:05.674490+00:00",
+      "updated_at": "2026-12-13T18:50:45.547037+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -926,8 +960,8 @@
       ]
     },
     {
-      "id": "3e380966b21ddc5e",
-      "signature": "3e380966b21ddc5e",
+      "id": "e3dabb5ed5e8320c",
+      "signature": "e3dabb5ed5e8320c",
       "labels": [
         "複数社一致"
       ],
@@ -939,78 +973,22 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Real estate transactions for Sunday, December 13, 2026",
-      "source_count": 3,
+      "title": "Lee Majors, star of 'The Six Million Dollar Man' and 'The Fall Guy,' dies at 87",
+      "source_count": 4,
       "regions": [
         "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-13T15:45:00+00:00",
-      "updated_at": "2026-12-13T15:54:05.674528+00:00",
+      "latest_at": "2026-12-13T16:52:19+00:00",
+      "updated_at": "2026-12-13T18:50:45.547055+00:00",
       "sources": [
         {
-          "source": "The Post and Courier",
-          "title": "Real estate transactions for Sunday, December 13, 2026",
-          "url": "https://www.postandcourier.com/real-estate-transactions-for-sunday-december-13-2026/article_92743f6d-0432-4044-90de-1e8383b9836c.html",
-          "published_at": "2026-12-13T15:45:00+00:00"
+          "source": "The Philadelphia Inquirer",
+          "title": "Lee Majors, star of 'The Six Million Dollar Man' and 'The Fall Guy,' dies at 87",
+          "url": "https://www.inquirer.com/news/nation-world/lee-majors-six-million-dollar-man-obituary-20261213.html",
+          "published_at": "2026-12-13T16:52:19+00:00"
         },
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Television and radio – Dec. 13, 2026",
-          "url": "https://www.staradvertiser.com/2026/12/13/sports/television-and-radio-dec-13-2026/",
-          "published_at": "2026-12-13T10:05:58+00:00"
-        },
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Scoreboard – Dec. 13, 2026",
-          "url": "https://www.staradvertiser.com/2026/12/13/sports/scoreboard-dec-13-2026/",
-          "published_at": "2026-12-13T10:05:42+00:00"
-        },
-        {
-          "source": "The Post and Courier",
-          "title": "Horoscope for Sunday, December 13, 2026",
-          "url": "https://www.postandcourier.com/features/horoscope-for-sunday-december-13-2026/article_9b1ecc53-449e-473a-a83c-0b5fd80ba89e.html",
-          "published_at": "2026-12-13T10:00:00+00:00"
-        },
-        {
-          "source": "The Post and Courier",
-          "title": "Today in history: December 13",
-          "url": "https://www.postandcourier.com/to-edit/today-in-history-december-13/article_dd8c890d-5bdf-47f6-8e52-77f9dcc76e24.html",
-          "published_at": "2026-12-13T10:00:00+00:00"
-        },
-        {
-          "source": "Anchorage Daily News",
-          "title": "Alaska sports scoreboard: Dec. 12, 2026",
-          "url": "https://www.adn.com/sports/2026/12/13/alaska-sports-scoreboard-dec-12-2026/",
-          "published_at": "2026-12-13T05:13:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "b77dff1567fa3052",
-      "signature": "b77dff1567fa3052",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Lee Majors, star of ‘The Six Million Dollar Man’ and ‘The Fall Guy,’ dies at 87",
-      "source_count": 3,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-13T15:35:43+00:00",
-      "updated_at": "2026-12-13T15:54:05.674553+00:00",
-      "sources": [
         {
           "source": "Las Vegas Review-Journal",
           "title": "Lee Majors, star of ‘The Six Million Dollar Man’ and ‘The Fall Guy,’ dies at 87",
@@ -1053,7 +1031,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-13T11:15:00+00:00",
-      "updated_at": "2026-12-13T15:54:05.674574+00:00",
+      "updated_at": "2026-12-13T18:50:45.547070+00:00",
       "sources": [
         {
           "source": "The Oregonian",
@@ -1072,6 +1050,214 @@
           "title": "Was a former NFL player the victim of a serial killer? Here’s what we know",
           "url": "https://www.masslive.com/sports/2026/12/was-a-former-nfl-player-the-victim-of-a-serial-killer-heres-what-we-know.html-2",
           "published_at": "2026-12-13T11:15:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "fdfda9b64a1ef771",
+      "signature": "fdfda9b64a1ef771",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Holiday delivery costs rise due to fuel surcharges and steeper free shipping thresholds",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-13T18:46:47+00:00",
+      "updated_at": "2026-12-13T18:50:45.547081+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "Holiday delivery costs rise due to fuel surcharges and steeper free shipping thresholds",
+          "url": "https://www.adn.com/nation-world/2026/12/13/holiday-delivery-costs-rise-due-to-fuel-surcharges-and-steeper-free-shipping-thresholds/",
+          "published_at": "2026-12-13T18:46:47+00:00"
+        },
+        {
+          "source": "Bangor Daily News",
+          "title": "Holiday delivery costs rise due to fuel surcharges and steeper free shipping thresholds",
+          "url": "https://www.bangordailynews.com/2026/12/13/nation/holiday-delivery-costs-rise-due-to-fuel-surcharges-and-steeper-free-shipping-thresholds/",
+          "published_at": "2026-12-13T14:48:01+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c43f9620b06fde4e",
+      "signature": "c43f9620b06fde4e",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Eisenkot announces an Israeli inquiry into Oct. 7 security failures, and other Mideast news",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-13T18:39:58+00:00",
+      "updated_at": "2026-12-13T18:50:45.547091+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "Eisenkot announces an Israeli inquiry into Oct. 7 security failures, and other Mideast news",
+          "url": "https://www.adn.com/nation-world/2026/12/13/eisenkot-announces-an-israeli-inquiry-into-oct-7-security-failures-and-other-mideast-news/",
+          "published_at": "2026-12-13T18:39:58+00:00"
+        },
+        {
+          "source": "Las Vegas Review-Journal",
+          "title": "Eisenkot announces an Israeli inquiry into Oct 7 security failures, and other Mideast news",
+          "url": "https://www.reviewjournal.com/news/nation-and-world/eisenkot-announces-an-israeli-inquiry-into-oct-7-security-failures-and-other-mideast-news-3926522/",
+          "published_at": "2026-12-13T18:18:38+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3094e779a6925c10",
+      "signature": "3094e779a6925c10",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Dolly Parton's $525 million empire: What's the best way to protect it now?",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-13T18:30:00+00:00",
+      "updated_at": "2026-12-13T18:50:45.547100+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Dolly Parton's $525 million empire: What's the best way to protect it now?",
+          "url": "https://www.stltoday.com/news/nation-world/business/article_acaee2ae-e94a-5d9c-9522-907841f299c9.html",
+          "published_at": "2026-12-13T18:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Dolly Parton's $525 million empire: What's the best way to protect it now?",
+          "url": "https://buffalonews.com/news/nation-world/business/article_e76d4bb6-6d3b-55be-a754-e2b70fde33b6.html",
+          "published_at": "2026-12-13T18:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "941b33cdd6182109",
+      "signature": "941b33cdd6182109",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Lewiston pushing statewide legislation to confront city’s youth violence problem",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-13T18:28:00+00:00",
+      "updated_at": "2026-12-13T18:50:45.547110+00:00",
+      "sources": [
+        {
+          "source": "Bangor Daily News",
+          "title": "Lewiston pushing statewide legislation to confront city’s youth violence problem",
+          "url": "https://www.bangordailynews.com/2026/12/13/central-maine/central-maine-police-courts/lewiston-pushing-statewide-legislation-youth-violence-problem/",
+          "published_at": "2026-12-13T18:28:00+00:00"
+        },
+        {
+          "source": "Portland Press Herald",
+          "title": "Lewiston pushing statewide legislation to confront city’s youth violence problem",
+          "url": "https://www.pressherald.com/2026/12/13/lewiston-pushing-legislation-to-confront-citys-youth-violence-problem/",
+          "published_at": "2026-12-13T09:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b8a104fa1ffebf7e",
+      "signature": "b8a104fa1ffebf7e",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Real estate transactions for Sunday, December 13, 2026",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-13T15:45:00+00:00",
+      "updated_at": "2026-12-13T18:50:45.547128+00:00",
+      "sources": [
+        {
+          "source": "The Post and Courier",
+          "title": "Real estate transactions for Sunday, December 13, 2026",
+          "url": "https://www.postandcourier.com/real-estate-transactions-for-sunday-december-13-2026/article_92743f6d-0432-4044-90de-1e8383b9836c.html",
+          "published_at": "2026-12-13T15:45:00+00:00"
+        },
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Television and radio – Dec. 13, 2026",
+          "url": "https://www.staradvertiser.com/2026/12/13/sports/television-and-radio-dec-13-2026/",
+          "published_at": "2026-12-13T10:05:58+00:00"
+        },
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Scoreboard – Dec. 13, 2026",
+          "url": "https://www.staradvertiser.com/2026/12/13/sports/scoreboard-dec-13-2026/",
+          "published_at": "2026-12-13T10:05:42+00:00"
+        },
+        {
+          "source": "The Post and Courier",
+          "title": "Horoscope for Sunday, December 13, 2026",
+          "url": "https://www.postandcourier.com/features/horoscope-for-sunday-december-13-2026/article_9b1ecc53-449e-473a-a83c-0b5fd80ba89e.html",
+          "published_at": "2026-12-13T10:00:00+00:00"
+        },
+        {
+          "source": "The Post and Courier",
+          "title": "Today in history: December 13",
+          "url": "https://www.postandcourier.com/to-edit/today-in-history-december-13/article_dd8c890d-5bdf-47f6-8e52-77f9dcc76e24.html",
+          "published_at": "2026-12-13T10:00:00+00:00"
         }
       ]
     },
@@ -1097,7 +1283,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-13T15:37:29+00:00",
-      "updated_at": "2026-12-13T15:54:05.674590+00:00",
+      "updated_at": "2026-12-13T18:50:45.547139+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1135,7 +1321,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-13T15:30:00+00:00",
-      "updated_at": "2026-12-13T15:54:05.674606+00:00",
+      "updated_at": "2026-12-13T18:50:45.547149+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1152,8 +1338,8 @@
       ]
     },
     {
-      "id": "1035ad2d5fd822ac",
-      "signature": "1035ad2d5fd822ac",
+      "id": "c7f56c2813081626",
+      "signature": "c7f56c2813081626",
       "labels": [
         "複数社一致"
       ],
@@ -1173,7 +1359,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-13T12:30:00+00:00",
-      "updated_at": "2026-12-13T15:54:05.674627+00:00",
+      "updated_at": "2026-12-13T18:50:45.547159+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1186,12 +1372,6 @@
           "title": "Elected doctors, scientists to help shape healthcare policy",
           "url": "https://buffalonews.com/news/nation-world/government-politics/article_769c3b0c-8613-52b3-bbe6-c27b3de55e85.html",
           "published_at": "2026-12-13T12:30:00+00:00"
-        },
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Elected doctors, scientists to shape policy",
-          "url": "https://www.stltoday.com/article_fe3a6293-50eb-5d7e-b0dd-125222579df0.html",
-          "published_at": "2026-12-13T07:35:48+00:00"
         }
       ]
     },
@@ -1218,7 +1398,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-12T14:58:44+00:00",
-      "updated_at": "2026-12-13T15:54:05.674644+00:00",
+      "updated_at": "2026-12-13T18:50:45.547169+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1257,7 +1437,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T17:44:45+00:00",
-      "updated_at": "2026-12-13T15:54:05.674660+00:00",
+      "updated_at": "2026-12-13T18:50:45.547179+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1295,7 +1475,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T09:57:12+00:00",
-      "updated_at": "2026-12-13T15:54:05.674676+00:00",
+      "updated_at": "2026-12-13T18:50:45.547189+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
