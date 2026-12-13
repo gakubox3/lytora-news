@@ -1,13 +1,47 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-13T07:35:34.294462+00:00",
+  "generated_at": "2026-12-13T10:15:27.832521+00:00",
   "api_usage": {
     "date": "2026-12-13",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 33,
+  "count": 32,
   "drafts": [
+    {
+      "id": "bb989d71c188331e",
+      "signature": "bb989d71c188331e",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "2026: The year in pictures",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Yemen"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-13T08:05:08+00:00",
+      "updated_at": "2026-12-13T10:15:27.831965+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "2026: The year in pictures",
+          "url": "https://www.aljazeera.com/gallery/2026/12/13/2026-the-year-in-pictures?traffic_source=rss",
+          "published_at": "2026-12-13T08:05:08+00:00"
+        }
+      ]
+    },
     {
       "id": "a4fc84c6b18bc540",
       "signature": "a4fc84c6b18bc540",
@@ -36,7 +70,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T06:28:21+00:00",
-      "updated_at": "2026-12-13T07:35:33.086563+00:00",
+      "updated_at": "2026-12-13T10:15:27.832002+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -70,7 +104,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T06:25:30+00:00",
-      "updated_at": "2026-12-13T07:35:34.294109+00:00",
+      "updated_at": "2026-12-13T10:15:27.832030+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -117,52 +151,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T00:00:00+00:00",
-      "updated_at": "2026-12-13T07:35:34.294138+00:00",
+      "updated_at": "2026-12-13T10:15:27.832049+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Iran war live: Tehran says air defences rebuilt; fighting rages in Yemen",
           "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza?traffic_source=rss",
           "published_at": "2026-12-13T00:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "d15e22bb8663693f",
-      "signature": "d15e22bb8663693f",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "SECはプレーオフの富を追い求めて金の鶏を殺した、見事な一手だ",
-      "summary_ja": "ジョージア州がテキサス州を34対17で破った試合は、平均1,580万人、最高1,800万人超の視聴者数を記録し、レギュラーシーズンの他のどの試合をも圧倒した。SECはプレーオフの利益を追求する中で結果として重要なものを失ったという趣旨が報じられている。",
-      "check": {
-        "agreed": [
-          "ジョージア州がテキサス州に34対17で勝利したこと",
-          "同試合の平均視聴者数が1,580万人、最高が1,800万人を超えたこと"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "SECがどのような経緯や方針で「金の鶏を殺した」とされる状態に至ったのかという具体的な施策や影響の全容"
-        ]
-      },
-      "title": "SEC chased playoff riches and killed its golden goose. Brilliant move",
-      "source_count": 1,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [
-        "Georgia"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-12T19:30:00+00:00",
-      "updated_at": "2026-12-13T07:35:34.294152+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "SEC chased playoff riches and killed its golden goose. Brilliant move",
-          "url": "https://www.stltoday.com/sports/college/football/article_0b85b6a3-172c-59bb-8239-14608391fdba.html",
-          "published_at": "2026-12-12T19:30:00+00:00"
         }
       ]
     },
@@ -197,7 +192,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T16:27:37+00:00",
-      "updated_at": "2026-12-13T07:35:34.294163+00:00",
+      "updated_at": "2026-12-13T10:15:27.832064+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -237,7 +232,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T15:05:46+00:00",
-      "updated_at": "2026-12-13T07:35:34.294173+00:00",
+      "updated_at": "2026-12-13T10:15:27.832078+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -277,7 +272,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T09:18:58+00:00",
-      "updated_at": "2026-12-13T07:35:34.294185+00:00",
+      "updated_at": "2026-12-13T10:15:27.832095+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -319,7 +314,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T09:13:31+00:00",
-      "updated_at": "2026-12-13T07:35:34.294197+00:00",
+      "updated_at": "2026-12-13T10:15:27.832112+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -361,7 +356,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T00:00:00+00:00",
-      "updated_at": "2026-12-13T07:35:34.294206+00:00",
+      "updated_at": "2026-12-13T10:15:27.832127+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -402,7 +397,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T17:03:26+00:00",
-      "updated_at": "2026-12-13T07:35:34.294215+00:00",
+      "updated_at": "2026-12-13T10:15:27.832142+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -443,7 +438,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T16:57:34+00:00",
-      "updated_at": "2026-12-13T07:35:34.294223+00:00",
+      "updated_at": "2026-12-13T10:15:27.832155+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -483,7 +478,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T07:29:54+00:00",
-      "updated_at": "2026-12-13T07:35:34.294232+00:00",
+      "updated_at": "2026-12-13T10:15:27.832171+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -524,7 +519,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T05:04:56+00:00",
-      "updated_at": "2026-12-13T07:35:34.294240+00:00",
+      "updated_at": "2026-12-13T10:15:27.832200+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -567,7 +562,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T01:42:30+00:00",
-      "updated_at": "2026-12-13T07:35:34.294248+00:00",
+      "updated_at": "2026-12-13T10:15:27.832215+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -610,7 +605,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T21:23:28+00:00",
-      "updated_at": "2026-12-13T07:35:34.294256+00:00",
+      "updated_at": "2026-12-13T10:15:27.832227+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -650,7 +645,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T20:12:28+00:00",
-      "updated_at": "2026-12-13T07:35:34.294265+00:00",
+      "updated_at": "2026-12-13T10:15:27.832243+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -691,7 +686,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:18:59+00:00",
-      "updated_at": "2026-12-13T07:35:34.294273+00:00",
+      "updated_at": "2026-12-13T10:15:27.832256+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -733,7 +728,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T07:06:52+00:00",
-      "updated_at": "2026-12-13T07:35:34.294282+00:00",
+      "updated_at": "2026-12-13T10:15:27.832269+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -775,7 +770,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T23:29:12+00:00",
-      "updated_at": "2026-12-13T07:35:34.294291+00:00",
+      "updated_at": "2026-12-13T10:15:27.832282+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -817,7 +812,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T16:47:57+00:00",
-      "updated_at": "2026-12-13T07:35:34.294299+00:00",
+      "updated_at": "2026-12-13T10:15:27.832298+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -858,7 +853,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T11:00:38+00:00",
-      "updated_at": "2026-12-13T07:35:34.294308+00:00",
+      "updated_at": "2026-12-13T10:15:27.832311+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -902,7 +897,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T10:33:42+00:00",
-      "updated_at": "2026-12-13T07:35:34.294316+00:00",
+      "updated_at": "2026-12-13T10:15:27.832323+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -941,7 +936,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T17:18:43+00:00",
-      "updated_at": "2026-12-13T07:35:34.294324+00:00",
+      "updated_at": "2026-12-13T10:15:27.832336+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -982,7 +977,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T18:55:01+00:00",
-      "updated_at": "2026-12-13T07:35:34.294332+00:00",
+      "updated_at": "2026-12-13T10:15:27.832352+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1022,13 +1017,81 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:46:35+00:00",
-      "updated_at": "2026-12-13T07:35:34.294356+00:00",
+      "updated_at": "2026-12-13T10:15:27.832365+00:00",
       "sources": [
         {
           "source": "BBC Africa",
           "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
           "url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-03T16:46:35+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d4ac8cbf336d66b3",
+      "signature": "d4ac8cbf336d66b3",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Television and radio – Dec. 13, 2026",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-13T10:05:58+00:00",
+      "updated_at": "2026-12-13T10:15:27.832405+00:00",
+      "sources": [
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Television and radio – Dec. 13, 2026",
+          "url": "https://www.staradvertiser.com/2026/12/13/sports/television-and-radio-dec-13-2026/",
+          "published_at": "2026-12-13T10:05:58+00:00"
+        },
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Scoreboard – Dec. 13, 2026",
+          "url": "https://www.staradvertiser.com/2026/12/13/sports/scoreboard-dec-13-2026/",
+          "published_at": "2026-12-13T10:05:42+00:00"
+        },
+        {
+          "source": "The Post and Courier",
+          "title": "Horoscope for Sunday, December 13, 2026",
+          "url": "https://www.postandcourier.com/features/horoscope-for-sunday-december-13-2026/article_9b1ecc53-449e-473a-a83c-0b5fd80ba89e.html",
+          "published_at": "2026-12-13T10:00:00+00:00"
+        },
+        {
+          "source": "The Post and Courier",
+          "title": "Today in history: December 13",
+          "url": "https://www.postandcourier.com/to-edit/today-in-history-december-13/article_dd8c890d-5bdf-47f6-8e52-77f9dcc76e24.html",
+          "published_at": "2026-12-13T10:00:00+00:00"
+        },
+        {
+          "source": "The Post and Courier",
+          "title": "Dear Abby for December 13, 2026",
+          "url": "https://www.postandcourier.com/features/dear-abby-for-december-13-2026/article_5d7ac7b5-b54b-4404-8075-1c01d791d09e.html",
+          "published_at": "2026-12-13T05:00:00+00:00"
+        },
+        {
+          "source": "The Post and Courier",
+          "title": "Deaths and Funerals for Sunday, December 13, 2026",
+          "url": "https://www.postandcourier.com/news/obituaries/deaths-and-funerals-for-sunday-december-13-2026/article_7b398582-a468-4b41-8a25-b23f41e72bd1.html",
+          "published_at": "2026-12-13T05:00:00+00:00"
+        },
+        {
+          "source": "The Post and Courier",
+          "title": "Deaths Summary for Sunday, December 13, 2026",
+          "url": "https://www.postandcourier.com/news/obituaries/deaths-summary-for-sunday-december-13-2026/article_86527ebd-9e94-4f8e-8540-32ac3990de0a.html",
+          "published_at": "2026-12-13T05:00:00+00:00"
         }
       ]
     },
@@ -1064,7 +1127,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-12T23:01:32+00:00",
-      "updated_at": "2026-12-13T07:35:34.294370+00:00",
+      "updated_at": "2026-12-13T10:15:27.832425+00:00",
       "sources": [
         {
           "source": "Bangor Daily News",
@@ -1106,7 +1169,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-12T22:30:00+00:00",
-      "updated_at": "2026-12-13T07:35:34.294385+00:00",
+      "updated_at": "2026-12-13T10:15:27.832445+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1119,44 +1182,6 @@
           "title": "Nearly 200-year-old Toledo Blade newspaper will keep publishing after a buyer is found",
           "url": "https://buffalonews.com/news/nation-world/business/article_9feb5547-376e-592b-a0f9-fc31a0c1b28b.html",
           "published_at": "2026-12-12T22:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "3dc2892da4e7d676",
-      "signature": "3dc2892da4e7d676",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "After 1,044 days, 7-year-old boy finally gets a new heart",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-12T20:30:00+00:00",
-      "updated_at": "2026-12-13T07:35:34.294399+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "After 1,044 days, 7-year-old boy finally gets a new heart",
-          "url": "https://www.stltoday.com/life-entertainment/nation-world/wellness/article_90f0695d-a41c-5e72-98c7-6e30dcda7821.html",
-          "published_at": "2026-12-12T20:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "After 1,044 days, 7-year-old boy finally gets a new heart",
-          "url": "https://buffalonews.com/life-entertainment/nation-world/wellness/article_a424c964-a5fb-5bea-9702-97fe0ce987bb.html",
-          "published_at": "2026-12-12T20:30:00+00:00"
         }
       ]
     },
@@ -1183,7 +1208,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-12T14:58:44+00:00",
-      "updated_at": "2026-12-13T07:35:34.294412+00:00",
+      "updated_at": "2026-12-13T10:15:27.832466+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1222,7 +1247,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T20:31:19+00:00",
-      "updated_at": "2026-12-13T07:35:34.294424+00:00",
+      "updated_at": "2026-12-13T10:15:27.832483+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1261,7 +1286,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T17:44:45+00:00",
-      "updated_at": "2026-12-13T07:35:34.294436+00:00",
+      "updated_at": "2026-12-13T10:15:27.832501+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1274,44 +1299,6 @@
           "title": "LIVE: FIFA Women’s World Cup 2027 draw",
           "url": "https://www.aljazeera.com/sports/liveblog/2026/12/11/live-fifa-womens-world-up-2027-draw?traffic_source=rss",
           "published_at": "2026-12-11T13:57:45+00:00"
-        }
-      ]
-    },
-    {
-      "id": "7f0d58032958bbfe",
-      "signature": "7f0d58032958bbfe",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Why is Canada launching its first foreign spy agency?",
-      "source_count": 2,
-      "regions": [
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-11T14:02:06+00:00",
-      "updated_at": "2026-12-13T07:35:34.294448+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Why is Canada launching its first foreign spy agency?",
-          "url": "https://www.aljazeera.com/news/2026/12/11/why-is-canada-launching-its-first-foreign-spy-agency?traffic_source=rss",
-          "published_at": "2026-12-11T14:02:06+00:00"
-        },
-        {
-          "source": "The Guardian World",
-          "title": "Canada launches first foreign spy agency ‘to determine own destiny’",
-          "url": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency",
-          "published_at": "2026-12-10T20:12:34+00:00"
         }
       ]
     },
@@ -1337,7 +1324,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T09:57:12+00:00",
-      "updated_at": "2026-12-13T07:35:34.294459+00:00",
+      "updated_at": "2026-12-13T10:15:27.832517+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
