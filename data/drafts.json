@@ -1,13 +1,47 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-13T10:15:27.832521+00:00",
+  "generated_at": "2026-12-13T12:52:05.087969+00:00",
   "api_usage": {
     "date": "2026-12-13",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 32,
+  "count": 29,
   "drafts": [
+    {
+      "id": "65ccc43236cf378e",
+      "signature": "65ccc43236cf378e",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Araghchi visits Libya, Niger: Why is Iran courting Tripoli and the Sahel?",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Niger"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-13T10:53:09+00:00",
+      "updated_at": "2026-12-13T12:52:05.087571+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Araghchi visits Libya, Niger: Why is Iran courting Tripoli and the Sahel?",
+          "url": "https://www.aljazeera.com/news/2026/12/13/araghchi-visits-libya-niger-why-is-iran-courting-tripoli-and-the-sahel?traffic_source=rss",
+          "published_at": "2026-12-13T10:53:09+00:00"
+        }
+      ]
+    },
     {
       "id": "bb989d71c188331e",
       "signature": "bb989d71c188331e",
@@ -32,7 +66,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T08:05:08+00:00",
-      "updated_at": "2026-12-13T10:15:27.831965+00:00",
+      "updated_at": "2026-12-13T12:52:05.087603+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -70,7 +104,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T06:28:21+00:00",
-      "updated_at": "2026-12-13T10:15:27.832002+00:00",
+      "updated_at": "2026-12-13T12:52:05.087617+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -104,7 +138,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T06:25:30+00:00",
-      "updated_at": "2026-12-13T10:15:27.832030+00:00",
+      "updated_at": "2026-12-13T12:52:05.087634+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -151,7 +185,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T00:00:00+00:00",
-      "updated_at": "2026-12-13T10:15:27.832049+00:00",
+      "updated_at": "2026-12-13T12:52:05.087646+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -192,7 +226,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T16:27:37+00:00",
-      "updated_at": "2026-12-13T10:15:27.832064+00:00",
+      "updated_at": "2026-12-13T12:52:05.087656+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -232,7 +266,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T15:05:46+00:00",
-      "updated_at": "2026-12-13T10:15:27.832078+00:00",
+      "updated_at": "2026-12-13T12:52:05.087667+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -272,7 +306,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T09:18:58+00:00",
-      "updated_at": "2026-12-13T10:15:27.832095+00:00",
+      "updated_at": "2026-12-13T12:52:05.087680+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -314,7 +348,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T09:13:31+00:00",
-      "updated_at": "2026-12-13T10:15:27.832112+00:00",
+      "updated_at": "2026-12-13T12:52:05.087690+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -356,7 +390,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T00:00:00+00:00",
-      "updated_at": "2026-12-13T10:15:27.832127+00:00",
+      "updated_at": "2026-12-13T12:52:05.087699+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -397,7 +431,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T17:03:26+00:00",
-      "updated_at": "2026-12-13T10:15:27.832142+00:00",
+      "updated_at": "2026-12-13T12:52:05.087714+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -438,7 +472,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T16:57:34+00:00",
-      "updated_at": "2026-12-13T10:15:27.832155+00:00",
+      "updated_at": "2026-12-13T12:52:05.087731+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -478,7 +512,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T07:29:54+00:00",
-      "updated_at": "2026-12-13T10:15:27.832171+00:00",
+      "updated_at": "2026-12-13T12:52:05.087743+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -519,7 +553,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T05:04:56+00:00",
-      "updated_at": "2026-12-13T10:15:27.832200+00:00",
+      "updated_at": "2026-12-13T12:52:05.087752+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -562,7 +596,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T01:42:30+00:00",
-      "updated_at": "2026-12-13T10:15:27.832215+00:00",
+      "updated_at": "2026-12-13T12:52:05.087761+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -605,7 +639,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T21:23:28+00:00",
-      "updated_at": "2026-12-13T10:15:27.832227+00:00",
+      "updated_at": "2026-12-13T12:52:05.087770+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -645,7 +679,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T20:12:28+00:00",
-      "updated_at": "2026-12-13T10:15:27.832243+00:00",
+      "updated_at": "2026-12-13T12:52:05.087780+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -686,55 +720,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:18:59+00:00",
-      "updated_at": "2026-12-13T10:15:27.832256+00:00",
+      "updated_at": "2026-12-13T12:52:05.087789+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
           "title": "Bodies fed to crocodiles by Ecuadorean drug gang, say officials",
           "url": "https://www.bbc.co.uk/news/articles/cx4gnymjrg78o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-10T10:18:59+00:00"
-        }
-      ]
-    },
-    {
-      "id": "10be2fa39f9cc183",
-      "signature": "10be2fa39f9cc183",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "パラグアイの首都を強力な嵐が直撃し、少なくとも12人が死亡",
-      "summary_ja": "パラグアイのアスンシオンを激しい嵐が直撃し、少なくとも12人が死亡したと報じられている。この嵐の影響により、大部分の地域で停電が発生しているという。",
-      "check": {
-        "agreed": [
-          "パラグアイの首都アスンシオンが強力な嵐に見舞われたこと",
-          "少なくとも12人が死亡したこと",
-          "大規模な停電が発生したこと"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "嵐による死者数がさらに増加する可能性",
-          "停電の具体的な復旧見込み時期",
-          "インフラストラクチャーに対する具体的な被害総額や規模"
-        ]
-      },
-      "title": "At least 12 dead as powerful storm hits Paraguay’s capital",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Paraguay"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-10T07:06:52+00:00",
-      "updated_at": "2026-12-13T10:15:27.832269+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "At least 12 dead as powerful storm hits Paraguay’s capital",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_at-least-12-dead-as-powerful-storm-hits-paraguay-101226?traffic_source=rss",
-          "published_at": "2026-12-10T07:06:52+00:00"
         }
       ]
     },
@@ -770,7 +762,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T23:29:12+00:00",
-      "updated_at": "2026-12-13T10:15:27.832282+00:00",
+      "updated_at": "2026-12-13T12:52:05.087801+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -812,54 +804,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T16:47:57+00:00",
-      "updated_at": "2026-12-13T10:15:27.832298+00:00",
+      "updated_at": "2026-12-13T12:52:05.087810+00:00",
       "sources": [
         {
           "source": "BBC Europe",
           "title": "Senegal protesters demand easier access to EU visas after migrant boat tragedy",
           "url": "https://www.bbc.co.uk/news/articles/crly59jz31y0o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-09T16:47:57+00:00"
-        }
-      ]
-    },
-    {
-      "id": "f7051aeb1d80bba8",
-      "signature": "f7051aeb1d80bba8",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "ハーバード大学マネージャーのルワンダ系反体制派を巡る「プロパガンダ」活動に専門家が懸念",
-      "summary_ja": "ハーバード大学のマネージャーであるボジャナ・クリバリ氏が、民主共和国コンゴで戦争犯罪の非難を受けているルワンダ支援の反乱組織「M23」を擁護する活動を行っていたことが報じられた。クリバリ氏のSNS等を通じた活動について、専門家らは数年にわたり懸念を示していたという。ハーバード大学は、同氏がすでに大学を去ったことを明らかにしている。",
-      "check": {
-        "agreed": [
-          "ハーバード大学のマネージャー（ボジャナ・クリバリ氏）がルワンダ支援の反乱組織M23を擁護または宣伝する役割を担っていたと指摘されている点",
-          "専門家から数年にわたり懸念が示されていた点",
-          "ハーバード大学が同氏の退職を発表した点"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "大学側が専門家からの警告に対して具体的にどのような対応を長年取ってきたのかという点",
-          "同氏の退職が自主的なものか解雇などの措置によるものかという点"
-        ]
-      },
-      "title": "Experts alarmed over Harvard manager’s ‘propaganda’ role for Rwanda-backed rebel movement",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Rwanda"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-09T11:00:38+00:00",
-      "updated_at": "2026-12-13T10:15:27.832311+00:00",
-      "sources": [
-        {
-          "source": "The Guardian World",
-          "title": "Experts alarmed over Harvard manager’s ‘propaganda’ role for Rwanda-backed rebel movement",
-          "url": "https://www.theguardian.com/education/2026/dec/09/harvard-administrator-propaganda-rebel-group-m23",
-          "published_at": "2026-12-09T11:00:38+00:00"
         }
       ]
     },
@@ -897,7 +848,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T10:33:42+00:00",
-      "updated_at": "2026-12-13T10:15:27.832323+00:00",
+      "updated_at": "2026-12-13T12:52:05.087819+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -936,7 +887,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T17:18:43+00:00",
-      "updated_at": "2026-12-13T10:15:27.832336+00:00",
+      "updated_at": "2026-12-13T12:52:05.087828+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -947,89 +898,52 @@
       ]
     },
     {
-      "id": "d28ad86fc0d9a4fc",
-      "signature": "d28ad86fc0d9a4fc",
+      "id": "f7f3e64fa848e1d9",
+      "signature": "f7f3e64fa848e1d9",
       "labels": [
-        "単独報道"
+        "複数社一致"
       ],
-      "check_status": "gemini",
-      "headline_ja": "ヒズボラ、存続を賭けた政治キャンペーンの開始を表明",
-      "summary_ja": "ヒズボラは、自らの存続を守るための政治キャンペーンを立ち上げると発表した。この動きは、ヒズボラ支持者による数日間の抗議活動の後に起きたものである。今回の展開は、レバノン国内における政治的緊張の著しい激化を示している。",
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
       "check": {
-        "agreed": [
-          "ヒズボラが存続を守るための政治キャンペーンを立ち上げると述べている点",
-          "ヒズボラ支持者による数日間の抗議活動があった点",
-          "レバノン国内での政治的緊張が著しく激化している点"
-        ],
+        "agreed": [],
         "discrepancies": [],
-        "unconfirmed": [
-          "政治キャンペーンの具体的な活動内容や手法",
-          "抗議活動の正確な規模や期間"
-        ]
+        "unconfirmed": []
       },
-      "title": "Hezbollah says it is launching political campaign to defend its existence",
-      "source_count": 1,
+      "title": "Was a former NFL player the victim of a serial killer? Here’s what we know",
+      "source_count": 3,
       "regions": [
-        "中東"
+        "アメリカ"
       ],
-      "countries": [
-        "Lebanon"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-05T18:55:01+00:00",
-      "updated_at": "2026-12-13T10:15:27.832352+00:00",
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-13T11:15:00+00:00",
+      "updated_at": "2026-12-13T12:52:05.087859+00:00",
       "sources": [
         {
-          "source": "BBC Middle East",
-          "title": "Hezbollah says it is launching political campaign to defend its existence",
-          "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-05T18:55:01+00:00"
+          "source": "The Oregonian",
+          "title": "Was a former NFL player the victim of a serial killer? Here’s what we know",
+          "url": "https://www.oregonlive.com/trending/2026/12/was-a-former-nfl-player-the-victim-of-a-serial-killer-heres-what-we-know.html-2",
+          "published_at": "2026-12-13T11:15:00+00:00"
+        },
+        {
+          "source": "Cleveland.com",
+          "title": "Was a former NFL player the victim of a serial killer? Here’s what we know",
+          "url": "https://www.cleveland.com/sports/2026/12/was-a-former-nfl-player-the-victim-of-a-serial-killer-heres-what-we-know.html-2",
+          "published_at": "2026-12-13T11:15:00+00:00"
+        },
+        {
+          "source": "MassLive",
+          "title": "Was a former NFL player the victim of a serial killer? Here’s what we know",
+          "url": "https://www.masslive.com/sports/2026/12/was-a-former-nfl-player-the-victim-of-a-serial-killer-heres-what-we-know.html-2",
+          "published_at": "2026-12-13T11:15:00+00:00"
         }
       ]
     },
     {
-      "id": "43ea3c419330b582",
-      "signature": "43ea3c419330b582",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "「私の親族7人がセネガルからヨーロッパへ向かうボートに秘密裏に乗り込み、全員死亡した」",
-      "summary_ja": "スペイン内務省によると、11月に西アフリカからボートでスペイン領カナリア諸島に到着した移民の数は記録的な1万5,754人に達した。記事では、移民に関する個別の悲劇的な証言とともに、この統計データが伝えられている。",
-      "check": {
-        "agreed": [
-          "西アフリカからボートでスペイン領カナリア諸島へ向かう移民が存在している点",
-          "11月にカナリア諸島に到着した移民の数がスペイン内務省の発表で1万5,754人と記録的な数字であった点"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "親族7人がボートで死亡したとされる個別の事例の詳細",
-          "セネガルを出発したとされるボートの航海や事故の具体的な状況"
-        ]
-      },
-      "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
-      "source_count": 1,
-      "regions": [
-        "アフリカ"
-      ],
-      "countries": [
-        "Senegal"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-03T16:46:35+00:00",
-      "updated_at": "2026-12-13T10:15:27.832365+00:00",
-      "sources": [
-        {
-          "source": "BBC Africa",
-          "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
-          "url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-03T16:46:35+00:00"
-        }
-      ]
-    },
-    {
-      "id": "d4ac8cbf336d66b3",
-      "signature": "d4ac8cbf336d66b3",
+      "id": "9504d19ebe3f922b",
+      "signature": "9504d19ebe3f922b",
       "labels": [
         "複数社一致"
       ],
@@ -1042,14 +956,14 @@
         "unconfirmed": []
       },
       "title": "Television and radio – Dec. 13, 2026",
-      "source_count": 2,
+      "source_count": 3,
       "regions": [
         "アメリカ"
       ],
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-13T10:05:58+00:00",
-      "updated_at": "2026-12-13T10:15:27.832405+00:00",
+      "updated_at": "2026-12-13T12:52:05.087898+00:00",
       "sources": [
         {
           "source": "Honolulu Star-Advertiser",
@@ -1076,6 +990,12 @@
           "published_at": "2026-12-13T10:00:00+00:00"
         },
         {
+          "source": "Anchorage Daily News",
+          "title": "Alaska sports scoreboard: Dec. 12, 2026",
+          "url": "https://www.adn.com/sports/2026/12/13/alaska-sports-scoreboard-dec-12-2026/",
+          "published_at": "2026-12-13T05:13:00+00:00"
+        },
+        {
           "source": "The Post and Courier",
           "title": "Dear Abby for December 13, 2026",
           "url": "https://www.postandcourier.com/features/dear-abby-for-december-13-2026/article_5d7ac7b5-b54b-4404-8075-1c01d791d09e.html",
@@ -1096,92 +1016,46 @@
       ]
     },
     {
-      "id": "735dea5858529907",
-      "signature": "735dea5858529907",
-      "labels": [
-        "複数社一致",
-        "食い違いあり"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "ヴィナルヘイブン近海で浮上しなかったホタテ貝ダイバーの捜索活動が当局によって行われている",
-      "summary_ja": "ヴィナルヘイブン近海において、ホタテ貝の潜水作業中に浮上しなかったダイバーの捜索が当局によって実施されている。行方不明となっているのは68歳のカーク・ブライアント・シニア（Kirk Bryant Sr.）氏であり、ペノブスコット湾のドッグフィッシュ・レッジズ付近で潜水していた。メイン州海洋パトロールと米国沿岸警備隊が同氏の捜索にあたっている。",
-      "check": {
-        "agreed": [
-          "ヴィナルヘイブン近海でホタテ貝のダイバーが浮上せず、当局が捜索を行っている点",
-          "行方不明のダイバーの名前がカーク・ブライアント（Kirk Bryant）氏である点"
-        ],
-        "discrepancies": [
-          " Bangor Daily Newsでは年齢が68歳と記載されているが、Portland Press Heraldでは年齢の記載がない",
-          "Portland Press Heraldの見出しには「土曜日（Saturday）」に浮上しなかったとあるが、Bangor Daily Newsの公開日時は金曜日（2026-12-12T23:01:32+00:00）となっている"
-        ],
-        "unconfirmed": [
-          "ダイバーが発見されたかどうか",
-          "捜索の最終的な結果"
-        ]
-      },
-      "title": "Officials searching for scallop diver who failed to surface near Vinalhaven",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-12T23:01:32+00:00",
-      "updated_at": "2026-12-13T10:15:27.832425+00:00",
-      "sources": [
-        {
-          "source": "Bangor Daily News",
-          "title": "Officials searching for scallop diver who failed to surface near Vinalhaven",
-          "url": "https://www.bangordailynews.com/2026/12/12/midcoast/midcoast-police-courts/search-missing-scallop-diver-vinalhaven/",
-          "published_at": "2026-12-12T23:01:32+00:00"
-        },
-        {
-          "source": "Portland Press Herald",
-          "title": "Officials searching for Vinalhaven scallop diver who failed to surface Saturday",
-          "url": "https://www.pressherald.com/2026/12/12/officials-searching-for-vinalhaven-scallop-diver-who-failed-to-surface-saturday/",
-          "published_at": "2026-12-12T22:02:26+00:00"
-        }
-      ]
-    },
-    {
-      "id": "469737f65d61f753",
-      "signature": "469737f65d61f753",
+      "id": "1035ad2d5fd822ac",
+      "signature": "1035ad2d5fd822ac",
       "labels": [
         "複数社一致"
       ],
-      "check_status": "gemini",
-      "headline_ja": "約200年の歴史を持つ新聞「トレド・ブレード」、買収先が見つかり発行継続へ",
-      "summary_ja": "歴史ある新聞「トレド・ブレード」は、年末での閉鎖を家族経営のオーナーらから示唆されていた。しかし、新聞大手のメディアニュース・グループへの売却が決まったことで、今後も発行が継続されることになった。",
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
       "check": {
-        "agreed": [
-          "トレド・ブレード（The Toledo Blade）は約200年（190年）の歴史を持つ新聞である",
-          "家族オーナーが年末での閉鎖を示唆していた",
-          "新聞大手のメディアニュース・グループへの売却により発行が継続される"
-        ],
+        "agreed": [],
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Nearly 200-year-old Toledo Blade newspaper will keep publishing after a buyer is found",
+      "title": "Elected doctors, scientists to help shape healthcare policy",
       "source_count": 2,
       "regions": [
         "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-12T22:30:00+00:00",
-      "updated_at": "2026-12-13T10:15:27.832445+00:00",
+      "latest_at": "2026-12-13T12:30:00+00:00",
+      "updated_at": "2026-12-13T12:52:05.087915+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
-          "title": "Nearly 200-year-old Toledo Blade newspaper will keep publishing after a buyer is found",
-          "url": "https://www.stltoday.com/news/nation-world/business/article_5b185baf-6b7a-5fae-9a4b-46806069d52f.html",
-          "published_at": "2026-12-12T22:30:00+00:00"
+          "title": "Elected doctors, scientists to help shape healthcare policy",
+          "url": "https://www.stltoday.com/news/nation-world/government-politics/article_e980b88a-5e98-5b89-b4ba-9ba127974e00.html",
+          "published_at": "2026-12-13T12:30:00+00:00"
         },
         {
           "source": "The Buffalo News",
-          "title": "Nearly 200-year-old Toledo Blade newspaper will keep publishing after a buyer is found",
-          "url": "https://buffalonews.com/news/nation-world/business/article_9feb5547-376e-592b-a0f9-fc31a0c1b28b.html",
-          "published_at": "2026-12-12T22:30:00+00:00"
+          "title": "Elected doctors, scientists to help shape healthcare policy",
+          "url": "https://buffalonews.com/news/nation-world/government-politics/article_769c3b0c-8613-52b3-bbe6-c27b3de55e85.html",
+          "published_at": "2026-12-13T12:30:00+00:00"
+        },
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Elected doctors, scientists to shape policy",
+          "url": "https://www.stltoday.com/article_fe3a6293-50eb-5d7e-b0dd-125222579df0.html",
+          "published_at": "2026-12-13T07:35:48+00:00"
         }
       ]
     },
@@ -1208,7 +1082,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-12T14:58:44+00:00",
-      "updated_at": "2026-12-13T10:15:27.832466+00:00",
+      "updated_at": "2026-12-13T12:52:05.087928+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1247,7 +1121,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T20:31:19+00:00",
-      "updated_at": "2026-12-13T10:15:27.832483+00:00",
+      "updated_at": "2026-12-13T12:52:05.087939+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1286,7 +1160,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T17:44:45+00:00",
-      "updated_at": "2026-12-13T10:15:27.832501+00:00",
+      "updated_at": "2026-12-13T12:52:05.087952+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1324,7 +1198,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T09:57:12+00:00",
-      "updated_at": "2026-12-13T10:15:27.832517+00:00",
+      "updated_at": "2026-12-13T12:52:05.087966+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
