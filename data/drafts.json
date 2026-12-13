@@ -1,13 +1,115 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-13T18:50:45.547191+00:00",
+  "generated_at": "2026-12-13T21:51:45.257680+00:00",
   "api_usage": {
     "date": "2026-12-13",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 37,
+  "count": 38,
   "drafts": [
+    {
+      "id": "444bfc8975f911a5",
+      "signature": "444bfc8975f911a5",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Thunderstorms to bring heavy downpours, possible tornadoes to parts of Florida and south Georgia",
+      "source_count": 1,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [
+        "Georgia"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-13T19:40:32+00:00",
+      "updated_at": "2026-12-13T21:51:45.257254+00:00",
+      "sources": [
+        {
+          "source": "Bangor Daily News",
+          "title": "Thunderstorms to bring heavy downpours, possible tornadoes to parts of Florida and south Georgia",
+          "url": "https://www.bangordailynews.com/2026/12/13/nation/thunderstorms-to-bring-heavy-downpours-possible-tornadoes-to-parts-of-florida-and-south-georgia/",
+          "published_at": "2026-12-13T19:40:32+00:00"
+        }
+      ]
+    },
+    {
+      "id": "94ad056467efd336",
+      "signature": "94ad056467efd336",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Chawinga voted BBC Women's Footballer of the Year",
+      "source_count": 1,
+      "regions": [
+        "アフリカ"
+      ],
+      "countries": [
+        "Malawi"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-13T18:35:22+00:00",
+      "updated_at": "2026-12-13T21:51:45.257283+00:00",
+      "sources": [
+        {
+          "source": "BBC Africa",
+          "title": "Chawinga voted BBC Women's Footballer of the Year",
+          "url": "https://www.bbc.co.uk/sport/articles/cqvg20mv2l7vo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-13T18:35:22+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b69b743b8a59daac",
+      "signature": "b69b743b8a59daac",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Eli Manning gets Saints edge rusher Cam Jordan to go undercover at Tulane for TV show",
+      "source_count": 1,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [
+        "Jordan"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-13T17:57:00+00:00",
+      "updated_at": "2026-12-13T21:51:45.257298+00:00",
+      "sources": [
+        {
+          "source": "The Times-Picayune",
+          "title": "Eli Manning gets Saints edge rusher Cam Jordan to go undercover at Tulane for TV show",
+          "url": "https://www.nola.com/sports/saints/eli-manning-cam-jordan-undercover-tulane-saints/article_5e21f7ac-8c5c-48ef-953e-905fd09e3f55.html",
+          "published_at": "2026-12-13T17:57:00+00:00"
+        }
+      ]
+    },
     {
       "id": "e14bc3359c3bb7cc",
       "signature": "e14bc3359c3bb7cc",
@@ -32,7 +134,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T16:41:14+00:00",
-      "updated_at": "2026-12-13T18:50:45.546816+00:00",
+      "updated_at": "2026-12-13T21:51:45.257309+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -66,7 +168,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T13:54:56+00:00",
-      "updated_at": "2026-12-13T18:50:45.546838+00:00",
+      "updated_at": "2026-12-13T21:51:45.257320+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -100,7 +202,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T10:53:09+00:00",
-      "updated_at": "2026-12-13T18:50:45.546848+00:00",
+      "updated_at": "2026-12-13T21:51:45.257331+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -134,7 +236,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T08:05:08+00:00",
-      "updated_at": "2026-12-13T18:50:45.546858+00:00",
+      "updated_at": "2026-12-13T21:51:45.257341+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -172,7 +274,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T06:28:21+00:00",
-      "updated_at": "2026-12-13T18:50:45.546883+00:00",
+      "updated_at": "2026-12-13T21:51:45.257355+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -206,7 +308,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T06:25:30+00:00",
-      "updated_at": "2026-12-13T18:50:45.546894+00:00",
+      "updated_at": "2026-12-13T21:51:45.257365+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -247,7 +349,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T00:00:00+00:00",
-      "updated_at": "2026-12-13T18:50:45.546902+00:00",
+      "updated_at": "2026-12-13T21:51:45.257374+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -288,7 +390,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T16:27:37+00:00",
-      "updated_at": "2026-12-13T18:50:45.546914+00:00",
+      "updated_at": "2026-12-13T21:51:45.257383+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -328,7 +430,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T15:05:46+00:00",
-      "updated_at": "2026-12-13T18:50:45.546923+00:00",
+      "updated_at": "2026-12-13T21:51:45.257392+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -368,7 +470,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T09:18:58+00:00",
-      "updated_at": "2026-12-13T18:50:45.546931+00:00",
+      "updated_at": "2026-12-13T21:51:45.257401+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -410,7 +512,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T09:13:31+00:00",
-      "updated_at": "2026-12-13T18:50:45.546939+00:00",
+      "updated_at": "2026-12-13T21:51:45.257410+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -452,7 +554,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T00:00:00+00:00",
-      "updated_at": "2026-12-13T18:50:45.546946+00:00",
+      "updated_at": "2026-12-13T21:51:45.257418+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -493,7 +595,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T17:03:26+00:00",
-      "updated_at": "2026-12-13T18:50:45.546954+00:00",
+      "updated_at": "2026-12-13T21:51:45.257428+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -534,7 +636,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T16:57:34+00:00",
-      "updated_at": "2026-12-13T18:50:45.546961+00:00",
+      "updated_at": "2026-12-13T21:51:45.257437+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -574,7 +676,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T07:29:54+00:00",
-      "updated_at": "2026-12-13T18:50:45.546969+00:00",
+      "updated_at": "2026-12-13T21:51:45.257445+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -615,7 +717,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T05:04:56+00:00",
-      "updated_at": "2026-12-13T18:50:45.546976+00:00",
+      "updated_at": "2026-12-13T21:51:45.257454+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -658,7 +760,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T01:42:30+00:00",
-      "updated_at": "2026-12-13T18:50:45.546984+00:00",
+      "updated_at": "2026-12-13T21:51:45.257463+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -701,7 +803,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T21:23:28+00:00",
-      "updated_at": "2026-12-13T18:50:45.546991+00:00",
+      "updated_at": "2026-12-13T21:51:45.257475+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -741,7 +843,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T20:12:28+00:00",
-      "updated_at": "2026-12-13T18:50:45.546999+00:00",
+      "updated_at": "2026-12-13T21:51:45.257484+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -782,7 +884,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:18:59+00:00",
-      "updated_at": "2026-12-13T18:50:45.547006+00:00",
+      "updated_at": "2026-12-13T21:51:45.257492+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -824,7 +926,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T23:29:12+00:00",
-      "updated_at": "2026-12-13T18:50:45.547013+00:00",
+      "updated_at": "2026-12-13T21:51:45.257501+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -866,7 +968,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T16:47:57+00:00",
-      "updated_at": "2026-12-13T18:50:45.547021+00:00",
+      "updated_at": "2026-12-13T21:51:45.257510+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -910,7 +1012,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T10:33:42+00:00",
-      "updated_at": "2026-12-13T18:50:45.547030+00:00",
+      "updated_at": "2026-12-13T21:51:45.257519+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -949,7 +1051,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T17:18:43+00:00",
-      "updated_at": "2026-12-13T18:50:45.547037+00:00",
+      "updated_at": "2026-12-13T21:51:45.257528+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -960,8 +1062,8 @@
       ]
     },
     {
-      "id": "e3dabb5ed5e8320c",
-      "signature": "e3dabb5ed5e8320c",
+      "id": "ccdead334277d458",
+      "signature": "ccdead334277d458",
       "labels": [
         "複数社一致"
       ],
@@ -974,15 +1076,21 @@
         "unconfirmed": []
       },
       "title": "Lee Majors, star of 'The Six Million Dollar Man' and 'The Fall Guy,' dies at 87",
-      "source_count": 4,
+      "source_count": 5,
       "regions": [
         "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-13T16:52:19+00:00",
-      "updated_at": "2026-12-13T18:50:45.547055+00:00",
+      "latest_at": "2026-12-13T18:56:00+00:00",
+      "updated_at": "2026-12-13T21:51:45.257552+00:00",
       "sources": [
+        {
+          "source": "Los Angeles Times",
+          "title": "Lee Majors, star of 'The Six Million Dollar Man' and 'The Fall Guy,' dies at 87",
+          "url": "https://www.latimes.com/entertainment-arts/story/2026-12-13/lee-majors-star-of-the-six-million-dollar-man-the-fall-guy-dies-at-87",
+          "published_at": "2026-12-13T18:56:00+00:00"
+        },
         {
           "source": "The Philadelphia Inquirer",
           "title": "Lee Majors, star of 'The Six Million Dollar Man' and 'The Fall Guy,' dies at 87",
@@ -1031,7 +1139,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-13T11:15:00+00:00",
-      "updated_at": "2026-12-13T18:50:45.547070+00:00",
+      "updated_at": "2026-12-13T21:51:45.257568+00:00",
       "sources": [
         {
           "source": "The Oregonian",
@@ -1050,6 +1158,45 @@
           "title": "Was a former NFL player the victim of a serial killer? Here’s what we know",
           "url": "https://www.masslive.com/sports/2026/12/was-a-former-nfl-player-the-victim-of-a-serial-killer-heres-what-we-know.html-2",
           "published_at": "2026-12-13T11:15:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "4db8519f77673a32",
+      "signature": "4db8519f77673a32",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "US judge blocks Trump’s plans to redevelop East Potomac golf course",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-13T20:30:08+00:00",
+      "updated_at": "2026-12-13T21:51:45.257581+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "US judge blocks Trump’s plans to redevelop East Potomac golf course",
+          "url": "https://www.aljazeera.com/news/2026/12/13/us-judge-blocks-trumps-plans-to-redevelop-east-potomac-golf-course?traffic_source=rss",
+          "published_at": "2026-12-13T20:30:08+00:00"
+        },
+        {
+          "source": "Anchorage Daily News",
+          "title": "In blow to Trump, judge orders East Potomac golf course to remain operational",
+          "url": "https://www.adn.com/nation-world/2026/12/13/in-blow-to-trump-judge-orders-east-potomac-golf-course-to-remain-operational/",
+          "published_at": "2026-12-13T15:30:08+00:00"
         }
       ]
     },
@@ -1075,7 +1222,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-13T18:46:47+00:00",
-      "updated_at": "2026-12-13T18:50:45.547081+00:00",
+      "updated_at": "2026-12-13T21:51:45.257592+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1113,7 +1260,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-13T18:39:58+00:00",
-      "updated_at": "2026-12-13T18:50:45.547091+00:00",
+      "updated_at": "2026-12-13T21:51:45.257605+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1151,7 +1298,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-13T18:30:00+00:00",
-      "updated_at": "2026-12-13T18:50:45.547100+00:00",
+      "updated_at": "2026-12-13T21:51:45.257617+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1164,100 +1311,6 @@
           "title": "Dolly Parton's $525 million empire: What's the best way to protect it now?",
           "url": "https://buffalonews.com/news/nation-world/business/article_e76d4bb6-6d3b-55be-a754-e2b70fde33b6.html",
           "published_at": "2026-12-13T18:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "941b33cdd6182109",
-      "signature": "941b33cdd6182109",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Lewiston pushing statewide legislation to confront city’s youth violence problem",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-13T18:28:00+00:00",
-      "updated_at": "2026-12-13T18:50:45.547110+00:00",
-      "sources": [
-        {
-          "source": "Bangor Daily News",
-          "title": "Lewiston pushing statewide legislation to confront city’s youth violence problem",
-          "url": "https://www.bangordailynews.com/2026/12/13/central-maine/central-maine-police-courts/lewiston-pushing-statewide-legislation-youth-violence-problem/",
-          "published_at": "2026-12-13T18:28:00+00:00"
-        },
-        {
-          "source": "Portland Press Herald",
-          "title": "Lewiston pushing statewide legislation to confront city’s youth violence problem",
-          "url": "https://www.pressherald.com/2026/12/13/lewiston-pushing-legislation-to-confront-citys-youth-violence-problem/",
-          "published_at": "2026-12-13T09:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "b8a104fa1ffebf7e",
-      "signature": "b8a104fa1ffebf7e",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Real estate transactions for Sunday, December 13, 2026",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-13T15:45:00+00:00",
-      "updated_at": "2026-12-13T18:50:45.547128+00:00",
-      "sources": [
-        {
-          "source": "The Post and Courier",
-          "title": "Real estate transactions for Sunday, December 13, 2026",
-          "url": "https://www.postandcourier.com/real-estate-transactions-for-sunday-december-13-2026/article_92743f6d-0432-4044-90de-1e8383b9836c.html",
-          "published_at": "2026-12-13T15:45:00+00:00"
-        },
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Television and radio – Dec. 13, 2026",
-          "url": "https://www.staradvertiser.com/2026/12/13/sports/television-and-radio-dec-13-2026/",
-          "published_at": "2026-12-13T10:05:58+00:00"
-        },
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Scoreboard – Dec. 13, 2026",
-          "url": "https://www.staradvertiser.com/2026/12/13/sports/scoreboard-dec-13-2026/",
-          "published_at": "2026-12-13T10:05:42+00:00"
-        },
-        {
-          "source": "The Post and Courier",
-          "title": "Horoscope for Sunday, December 13, 2026",
-          "url": "https://www.postandcourier.com/features/horoscope-for-sunday-december-13-2026/article_9b1ecc53-449e-473a-a83c-0b5fd80ba89e.html",
-          "published_at": "2026-12-13T10:00:00+00:00"
-        },
-        {
-          "source": "The Post and Courier",
-          "title": "Today in history: December 13",
-          "url": "https://www.postandcourier.com/to-edit/today-in-history-december-13/article_dd8c890d-5bdf-47f6-8e52-77f9dcc76e24.html",
-          "published_at": "2026-12-13T10:00:00+00:00"
         }
       ]
     },
@@ -1283,7 +1336,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-13T15:37:29+00:00",
-      "updated_at": "2026-12-13T18:50:45.547139+00:00",
+      "updated_at": "2026-12-13T21:51:45.257630+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1321,7 +1374,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-13T15:30:00+00:00",
-      "updated_at": "2026-12-13T18:50:45.547149+00:00",
+      "updated_at": "2026-12-13T21:51:45.257641+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1359,7 +1412,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-13T12:30:00+00:00",
-      "updated_at": "2026-12-13T18:50:45.547159+00:00",
+      "updated_at": "2026-12-13T21:51:45.257655+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1398,7 +1451,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-12T14:58:44+00:00",
-      "updated_at": "2026-12-13T18:50:45.547169+00:00",
+      "updated_at": "2026-12-13T21:51:45.257666+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1437,7 +1490,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T17:44:45+00:00",
-      "updated_at": "2026-12-13T18:50:45.547179+00:00",
+      "updated_at": "2026-12-13T21:51:45.257677+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1450,44 +1503,6 @@
           "title": "LIVE: FIFA Women’s World Cup 2027 draw",
           "url": "https://www.aljazeera.com/sports/liveblog/2026/12/11/live-fifa-womens-world-up-2027-draw?traffic_source=rss",
           "published_at": "2026-12-11T13:57:45+00:00"
-        }
-      ]
-    },
-    {
-      "id": "8912da9ce1b84e5e",
-      "signature": "8912da9ce1b84e5e",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Colombia’s president declares 20 FARC rebels killed in gang camp strike",
-      "source_count": 2,
-      "regions": [
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-11T09:57:12+00:00",
-      "updated_at": "2026-12-13T18:50:45.547189+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Colombia’s president declares 20 FARC rebels killed in gang camp strike",
-          "url": "https://www.aljazeera.com/news/2026/12/11/colombias-president-declares-20-farc-rebels-killed-in-gang-camp-strike?traffic_source=rss",
-          "published_at": "2026-12-11T09:57:12+00:00"
-        },
-        {
-          "source": "The Guardian World",
-          "title": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
-          "url": "https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp",
-          "published_at": "2026-12-11T06:23:16+00:00"
         }
       ]
     }
