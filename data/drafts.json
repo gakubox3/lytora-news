@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-12T21:55:15.930994+00:00",
+  "generated_at": "2026-12-13T01:05:19.687549+00:00",
   "api_usage": {
-    "date": "2026-12-12",
-    "calls": 24,
+    "date": "2026-12-13",
+    "calls": 8,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 51,
+  "count": 48,
   "drafts": [
     {
       "id": "d15e22bb8663693f",
@@ -32,7 +32,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T19:30:00+00:00",
-      "updated_at": "2026-12-12T21:55:15.930490+00:00",
+      "updated_at": "2026-12-13T01:05:13.742101+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -48,13 +48,20 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "フーシ派支配下の刑務所への空爆による死者数が57人に増加",
+      "summary_ja": "イエメンにおいて、イラン支援を受けるフーシ派反体制派が運営する刑務所に対する空爆が発生した。保健当局によると、この空爆による死者数が57人に増加したと報じられている。事件の詳細や今後の動向については引き続き情報が注目されている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "イエメンの刑務所が空爆を受けたこと",
+          "その刑務所はイラン支援を受けるフーシ派反体制派が運営していること",
+          "保健当局によると死者数が57人に増加したこと"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "空爆を実行した主体や背景に関する詳細",
+          "負傷者の総数や被害の全容"
+        ]
       },
       "title": "Death toll from strike on Houthi-run prison climbs to 57",
       "source_count": 1,
@@ -66,7 +73,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T16:38:30+00:00",
-      "updated_at": "2026-12-12T21:55:15.930515+00:00",
+      "updated_at": "2026-12-13T01:05:14.201100+00:00",
       "sources": [
         {
           "source": "Las Vegas Review-Journal",
@@ -100,7 +107,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T16:27:37+00:00",
-      "updated_at": "2026-12-12T21:55:15.930528+00:00",
+      "updated_at": "2026-12-13T01:05:15.336201+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -116,13 +123,19 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "ヒズボラとレバノン政府の間の緊張が高まっている理由とは",
+      "summary_ja": "ヒズボラとレバノン政府の間の緊張の高まりにより、レバノン全土で抗議活動が発生していると報じられている。この対立の激化がどのような経緯や背景で行われているのかについて関心が集まっている。現時点では大規模な衝突や詳細な被害状況についての具体的な言及はない。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "ヒズボラとレバノン政府の間で緊張が高まっている",
+          "レバノン国内で抗議活動が発生している"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "緊張が激化した具体的な引き金となった出来事",
+          "抗議活動の規模や参加者数、政府側の対応詳細"
+        ]
       },
       "title": "Why are tensions between Hezbollah and Lebanon’s government escalating?",
       "source_count": 1,
@@ -134,7 +147,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T15:05:46+00:00",
-      "updated_at": "2026-12-12T21:55:15.930539+00:00",
+      "updated_at": "2026-12-13T01:05:15.948277+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -150,13 +163,19 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "独占：父親のために闘いながらマダガスカルから逃亡した弁護士",
+      "summary_ja": "ある家族の苦難が、軍事政権下における政治弾圧への懸念を高めていると報じられている。弁護士である女性が、父親のために闘いながらマダガスカルから逃亡したという。この件に関する独占記事が公開された。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "父親のために闘いながらマダガスカルから逃亡した弁護士が存在すること",
+          "その家族の経験が軍事政権下での政治弾圧への懸念を引き起こしていること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "逃亡の具体的な経緯や現在の居場所",
+          "父親の具体的な状況や容疑"
+        ]
       },
       "title": "Exclusive: The lawyer who fled Madagascar while fighting for her father",
       "source_count": 1,
@@ -168,7 +187,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T09:18:58+00:00",
-      "updated_at": "2026-12-12T21:55:15.930548+00:00",
+      "updated_at": "2026-12-13T01:05:17.572568+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -184,13 +203,21 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "フーシ派がタイズの通信を遮断：イエメンの包囲された都市で何が起きているのか？",
+      "summary_ja": "イエメンのタイズ市において通信が遮断され、包囲状態が続いている。政府軍は複数の戦線で攻撃を撃退したと主張している。包囲はこの報道時点で70日目に入っている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "フーシ派によってタイズの通信が遮断されたこと",
+          "タイズ市が包囲されていること",
+          "政府軍が複数戦線での攻撃を撃退したと述べていること",
+          "包囲が70日目に入っていること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "政府軍の主張する攻撃撃退の実際の戦況",
+          "通信遮断による市民生活や人道状況への具体的な影響"
+        ]
       },
       "title": "Houthis cut Taiz communications: What’s happening in Yemen’s besieged city?",
       "source_count": 1,
@@ -202,7 +229,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T09:13:31+00:00",
-      "updated_at": "2026-12-12T21:55:15.930557+00:00",
+      "updated_at": "2026-12-13T01:05:18.608064+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -244,7 +271,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T00:00:00+00:00",
-      "updated_at": "2026-12-12T21:55:15.930566+00:00",
+      "updated_at": "2026-12-13T01:05:19.686847+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -285,7 +312,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T17:03:26+00:00",
-      "updated_at": "2026-12-12T21:55:15.930580+00:00",
+      "updated_at": "2026-12-13T01:05:19.686887+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -326,7 +353,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T16:57:34+00:00",
-      "updated_at": "2026-12-12T21:55:15.930591+00:00",
+      "updated_at": "2026-12-13T01:05:19.686906+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -366,7 +393,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T07:29:54+00:00",
-      "updated_at": "2026-12-12T21:55:15.930600+00:00",
+      "updated_at": "2026-12-13T01:05:19.686923+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -407,7 +434,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T05:04:56+00:00",
-      "updated_at": "2026-12-12T21:55:15.930609+00:00",
+      "updated_at": "2026-12-13T01:05:19.686938+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -450,7 +477,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T01:42:30+00:00",
-      "updated_at": "2026-12-12T21:55:15.930617+00:00",
+      "updated_at": "2026-12-13T01:05:19.686952+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -493,7 +520,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T21:23:28+00:00",
-      "updated_at": "2026-12-12T21:55:15.930625+00:00",
+      "updated_at": "2026-12-13T01:05:19.686965+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -533,7 +560,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T20:12:28+00:00",
-      "updated_at": "2026-12-12T21:55:15.930633+00:00",
+      "updated_at": "2026-12-13T01:05:19.686979+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -575,7 +602,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:56:29+00:00",
-      "updated_at": "2026-12-12T21:55:15.930641+00:00",
+      "updated_at": "2026-12-13T01:05:19.687036+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -616,7 +643,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:18:59+00:00",
-      "updated_at": "2026-12-12T21:55:15.930650+00:00",
+      "updated_at": "2026-12-13T01:05:19.687056+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -658,7 +685,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T07:06:52+00:00",
-      "updated_at": "2026-12-12T21:55:15.930658+00:00",
+      "updated_at": "2026-12-13T01:05:19.687070+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -698,7 +725,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T05:24:44+00:00",
-      "updated_at": "2026-12-12T21:55:15.930666+00:00",
+      "updated_at": "2026-12-13T01:05:19.687084+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -739,7 +766,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T05:03:17+00:00",
-      "updated_at": "2026-12-12T21:55:15.930675+00:00",
+      "updated_at": "2026-12-13T01:05:19.687097+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -781,7 +808,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T01:16:11+00:00",
-      "updated_at": "2026-12-12T21:55:15.930683+00:00",
+      "updated_at": "2026-12-13T01:05:19.687110+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -822,54 +849,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T01:15:44+00:00",
-      "updated_at": "2026-12-12T21:55:15.930690+00:00",
+      "updated_at": "2026-12-13T01:05:19.687122+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Cases of dengue increase by 40 percent in Andean countries, including Peru",
           "url": "https://www.aljazeera.com/news/2026/12/10/cases-of-dengue-increase-by-40-percent-in-andean-countries-including-peru?traffic_source=rss",
           "published_at": "2026-12-10T01:15:44+00:00"
-        }
-      ]
-    },
-    {
-      "id": "3146f0aa2fa36ded",
-      "signature": "3146f0aa2fa36ded",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "フィジーとパプアニューギニアの干ばつ、原因はエルニーニョ現象であると科学者らが指摘",
-      "summary_ja": "国際的な科学者チームの調査により、フィジーとパプアニューギニアで猛威を振るう深刻な干ばつは記録的なエルニーニョ現象が原因であることが判明した。降水量が4分の一以上減少したことにより、メラネシア地域では約200万人が人道支援を必要とする状況に置かれている。",
-      "check": {
-        "agreed": [
-          "フィジーとパプアニューギニアで干ばつが発生している点",
-          "原因がエルニーニョ現象であると科学者らが指摘している点",
-          "降水量が4分の一以上減少した点",
-          "約200万人が人道支援を必要としている点"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "報道された内容以外の詳細な被害状況や支援の具体策"
-        ]
-      },
-      "title": "Fiji and Papua New Guinea droughts caused by El Niño, say scientists",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Fiji"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-10T00:01:12+00:00",
-      "updated_at": "2026-12-12T21:55:15.930699+00:00",
-      "sources": [
-        {
-          "source": "The Guardian World",
-          "title": "Fiji and Papua New Guinea droughts caused by El Niño, say scientists",
-          "url": "https://www.theguardian.com/environment/2026/dec/10/fiji-papua-new-guinea-droughts-el-nino-climate-change",
-          "published_at": "2026-12-10T00:01:12+00:00"
         }
       ]
     },
@@ -897,7 +883,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T23:29:12+00:00",
-      "updated_at": "2026-12-12T21:55:15.930707+00:00",
+      "updated_at": "2026-12-13T01:05:19.687135+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -939,7 +925,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T16:47:57+00:00",
-      "updated_at": "2026-12-12T21:55:15.930714+00:00",
+      "updated_at": "2026-12-13T01:05:19.687148+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -980,7 +966,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T11:00:38+00:00",
-      "updated_at": "2026-12-12T21:55:15.930722+00:00",
+      "updated_at": "2026-12-13T01:05:19.687161+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1024,7 +1010,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T10:33:42+00:00",
-      "updated_at": "2026-12-12T21:55:15.930731+00:00",
+      "updated_at": "2026-12-13T01:05:19.687175+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1063,7 +1049,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T17:18:43+00:00",
-      "updated_at": "2026-12-12T21:55:15.930739+00:00",
+      "updated_at": "2026-12-13T01:05:19.687187+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1103,7 +1089,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T08:09:19+00:00",
-      "updated_at": "2026-12-12T21:55:15.930747+00:00",
+      "updated_at": "2026-12-13T01:05:19.687200+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1144,7 +1130,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T18:55:01+00:00",
-      "updated_at": "2026-12-12T21:55:15.930755+00:00",
+      "updated_at": "2026-12-13T01:05:19.687213+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1185,7 +1171,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T19:10:57+00:00",
-      "updated_at": "2026-12-12T21:55:15.930763+00:00",
+      "updated_at": "2026-12-13T01:05:19.687226+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1225,55 +1211,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:46:35+00:00",
-      "updated_at": "2026-12-12T21:55:15.930771+00:00",
+      "updated_at": "2026-12-13T01:05:19.687239+00:00",
       "sources": [
         {
           "source": "BBC Africa",
           "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
           "url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-03T16:46:35+00:00"
-        }
-      ]
-    },
-    {
-      "id": "fa88f42fc6c1c12b",
-      "signature": "fa88f42fc6c1c12b",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "マラウイのドライバーが燃料不足で数日間の行列、価格高騰も",
-      "summary_ja": "マラウイでは燃料不足が1十年以上にわたり繰り返されており、その多くが外貨不足に関連していると報じられている。ドライバーたちは燃料を求めて数日間も行列に並んでおり、不足が価格の高騰を招いている。今回の報道では、こうした状況が長期的な構造的課題に起因していることが示されている。",
-      "check": {
-        "agreed": [
-          "マラウイで燃料不足が起きている点",
-          "ドライバーが数日間にわたり行列に並んでいる点",
-          "燃料不足が価格の高騰を引き起こしている点",
-          "不足の背景に外貨の不足がある点"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "現在の具体的な燃料の市場価格や具体的な不足の規模",
-          "政府による今後の具体的な対策や対応方針"
-        ]
-      },
-      "title": "Malawi motorists spend days in queues as shortages drive up prices",
-      "source_count": 1,
-      "regions": [
-        "アフリカ"
-      ],
-      "countries": [
-        "Malawi"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-03T00:31:39+00:00",
-      "updated_at": "2026-12-12T21:55:15.930778+00:00",
-      "sources": [
-        {
-          "source": "BBC Africa",
-          "title": "Malawi motorists spend days in queues as shortages drive up prices",
-          "url": "https://www.bbc.co.uk/news/articles/cqdr1nnjmde7o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-03T00:31:39+00:00"
         }
       ]
     },
@@ -1308,7 +1252,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T17:17:36+00:00",
-      "updated_at": "2026-12-12T21:55:15.930786+00:00",
+      "updated_at": "2026-12-13T01:05:19.687251+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1340,7 +1284,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-12T20:30:00+00:00",
-      "updated_at": "2026-12-12T21:55:15.930799+00:00",
+      "updated_at": "2026-12-13T01:05:19.687271+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1378,7 +1322,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-12T18:41:12+00:00",
-      "updated_at": "2026-12-12T21:55:15.930812+00:00",
+      "updated_at": "2026-12-13T01:05:19.687290+00:00",
       "sources": [
         {
           "source": "Las Vegas Review-Journal",
@@ -1416,7 +1360,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-12T18:30:00+00:00",
-      "updated_at": "2026-12-12T21:55:15.930824+00:00",
+      "updated_at": "2026-12-13T01:05:19.687307+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1454,7 +1398,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-12T17:30:00+00:00",
-      "updated_at": "2026-12-12T21:55:15.930834+00:00",
+      "updated_at": "2026-12-13T01:05:19.687324+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1492,7 +1436,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-12T17:17:07+00:00",
-      "updated_at": "2026-12-12T21:55:15.930845+00:00",
+      "updated_at": "2026-12-13T01:05:19.687341+00:00",
       "sources": [
         {
           "source": "The Philadelphia Inquirer",
@@ -1530,7 +1474,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-12T16:51:10+00:00",
-      "updated_at": "2026-12-12T21:55:15.930856+00:00",
+      "updated_at": "2026-12-13T01:05:19.687359+00:00",
       "sources": [
         {
           "source": "The Philadelphia Inquirer",
@@ -1569,7 +1513,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-12T16:15:00+00:00",
-      "updated_at": "2026-12-12T21:55:15.930868+00:00",
+      "updated_at": "2026-12-13T01:05:19.687377+00:00",
       "sources": [
         {
           "source": "Wisconsin State Journal",
@@ -1608,7 +1552,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-12T16:01:00+00:00",
-      "updated_at": "2026-12-12T21:55:15.930879+00:00",
+      "updated_at": "2026-12-13T01:05:19.687394+00:00",
       "sources": [
         {
           "source": "Wisconsin State Journal",
@@ -1646,7 +1590,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-12T15:34:57+00:00",
-      "updated_at": "2026-12-12T21:55:15.930890+00:00",
+      "updated_at": "2026-12-13T01:05:19.687412+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1684,7 +1628,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-12T15:30:00+00:00",
-      "updated_at": "2026-12-12T21:55:15.930901+00:00",
+      "updated_at": "2026-12-13T01:05:19.687427+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1723,7 +1667,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-12T14:58:44+00:00",
-      "updated_at": "2026-12-12T21:55:15.930912+00:00",
+      "updated_at": "2026-12-13T01:05:19.687445+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1761,7 +1705,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-12T14:30:00+00:00",
-      "updated_at": "2026-12-12T21:55:15.930923+00:00",
+      "updated_at": "2026-12-13T01:05:19.687461+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1799,7 +1743,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-12T13:30:00+00:00",
-      "updated_at": "2026-12-12T21:55:15.930935+00:00",
+      "updated_at": "2026-12-13T01:05:19.687478+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1812,44 +1756,6 @@
           "title": "Millions live in US weather radar gaps. A new effort aims to fill them",
           "url": "https://buffalonews.com/news/nation-world/weather/article_abf0197c-c929-5146-94e7-7c32a786d516.html",
           "published_at": "2026-12-12T13:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "caff4274fd7160f7",
-      "signature": "caff4274fd7160f7",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Another subway killing shocks a nation. Why does this keep happening?",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-12T12:30:00+00:00",
-      "updated_at": "2026-12-12T21:55:15.930945+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Another subway killing shocks a nation. Why does this keep happening?",
-          "url": "https://www.stltoday.com/news/nation-world/crime-courts/article_e3d55e4f-56bf-5db1-8d70-090e7cd74c86.html",
-          "published_at": "2026-12-12T12:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Another subway killing shocks a nation. Why does this keep happening?",
-          "url": "https://buffalonews.com/news/nation-world/crime-courts/article_00cb2b82-2f27-5e7e-9aa4-1f02ad56cd1f.html",
-          "published_at": "2026-12-12T12:30:00+00:00"
         }
       ]
     },
@@ -1876,7 +1782,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T20:31:19+00:00",
-      "updated_at": "2026-12-12T21:55:15.930956+00:00",
+      "updated_at": "2026-12-13T01:05:19.687495+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1915,7 +1821,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T17:44:45+00:00",
-      "updated_at": "2026-12-12T21:55:15.930970+00:00",
+      "updated_at": "2026-12-13T01:05:19.687512+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1953,7 +1859,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T14:02:06+00:00",
-      "updated_at": "2026-12-12T21:55:15.930981+00:00",
+      "updated_at": "2026-12-13T01:05:19.687529+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1991,7 +1897,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T09:57:12+00:00",
-      "updated_at": "2026-12-12T21:55:15.930991+00:00",
+      "updated_at": "2026-12-13T01:05:19.687545+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
