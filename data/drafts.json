@@ -1,26 +1,72 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-13T01:05:19.687549+00:00",
+  "generated_at": "2026-12-13T04:38:19.967115+00:00",
   "api_usage": {
     "date": "2026-12-13",
-    "calls": 13,
+    "calls": 21,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 48,
+  "count": 40,
   "drafts": [
+    {
+      "id": "7a8dd68427c6b1d1",
+      "signature": "7a8dd68427c6b1d1",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "イラン：防空体制の再構築を主張、イエメンでは戦闘が激化",
+      "summary_ja": "イランの司令官は、同国の防空体制が再構築されたと述べたと報じられています。一方、アメリカは海上封鎖によって中国への石油輸出会が遮断されたと主張しています。また、イエメンにおいては戦闘が激化していると伝えられています。",
+      "check": {
+        "agreed": [
+          "イランの防空体制が再構築されたとイラン側が主張している点",
+          "アメリカが石油輸出の遮断に関する状況について言及している点",
+          "イエメンで戦闘が激化している点"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "防空体制の再構築が実際にどの程度完了しているか",
+          "アメリカによる封鎖が中国への石油輸実にどのような影響を及ぼしているかの詳細"
+        ]
+      },
+      "title": "Iran war live: Tehran says air defences rebuilt; fighting rages in Yemen",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Yemen"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-13T00:00:00+00:00",
+      "updated_at": "2026-12-13T04:38:12.398885+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Iran war live: Tehran says air defences rebuilt; fighting rages in Yemen",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza?traffic_source=rss",
+          "published_at": "2026-12-13T00:00:00+00:00"
+        }
+      ]
+    },
     {
       "id": "d15e22bb8663693f",
       "signature": "d15e22bb8663693f",
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "SECはプレーオフの富を追い求めて金の鶏を殺した、見事な一手だ",
+      "summary_ja": "ジョージア州がテキサス州を34対17で破った試合は、平均1,580万人、最高1,800万人超の視聴者数を記録し、レギュラーシーズンの他のどの試合をも圧倒した。SECはプレーオフの利益を追求する中で結果として重要なものを失ったという趣旨が報じられている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "ジョージア州がテキサス州に34対17で勝利したこと",
+          "同試合の平均視聴者数が1,580万人、最高が1,800万人を超えたこと"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "SECがどのような経緯や方針で「金の鶏を殺した」とされる状態に至ったのかという具体的な施策や影響の全容"
+        ]
       },
       "title": "SEC chased playoff riches and killed its golden goose. Brilliant move",
       "source_count": 1,
@@ -32,7 +78,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T19:30:00+00:00",
-      "updated_at": "2026-12-13T01:05:13.742101+00:00",
+      "updated_at": "2026-12-13T04:38:13.547168+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -73,7 +119,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T16:38:30+00:00",
-      "updated_at": "2026-12-13T01:05:14.201100+00:00",
+      "updated_at": "2026-12-13T04:38:14.755702+00:00",
       "sources": [
         {
           "source": "Las Vegas Review-Journal",
@@ -89,13 +135,20 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "イエメンの港湾警備隊司令部へのドローン攻撃で4人が死亡、当局発表",
+      "summary_ja": "イエメンの首都アデンのアル・タワヒ地区にある港湾警備隊司令部が、自爆ドローン3機による攻撃を受けた。この攻撃により、4人が死亡したと当局およびイエメン軍が発表している。攻撃はフーシ派によるものとされている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "イエメンのアデンにあるアル・タワヒ地区の港湾警備隊司令部がドローン攻撃を受けたこと",
+          "攻撃により4人が死亡したこと",
+          "フーシ派による攻撃であるとイエメン軍が発表していること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "フーシ派側からの公式な声明や見解",
+          "負傷者の有無や詳細な被害状況"
+        ]
       },
       "title": "Four killed in drone attack on coastguard HQ in Yemen’s Aden: Authorities",
       "source_count": 1,
@@ -107,7 +160,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T16:27:37+00:00",
-      "updated_at": "2026-12-13T01:05:15.336201+00:00",
+      "updated_at": "2026-12-13T04:38:14.755737+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -147,7 +200,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T15:05:46+00:00",
-      "updated_at": "2026-12-13T01:05:15.948277+00:00",
+      "updated_at": "2026-12-13T04:38:15.878198+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -187,7 +240,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T09:18:58+00:00",
-      "updated_at": "2026-12-13T01:05:17.572568+00:00",
+      "updated_at": "2026-12-13T04:38:15.878232+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -229,7 +282,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T09:13:31+00:00",
-      "updated_at": "2026-12-13T01:05:18.608064+00:00",
+      "updated_at": "2026-12-13T04:38:15.878244+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -271,7 +324,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T00:00:00+00:00",
-      "updated_at": "2026-12-13T01:05:19.686847+00:00",
+      "updated_at": "2026-12-13T04:38:15.878260+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -312,7 +365,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T17:03:26+00:00",
-      "updated_at": "2026-12-13T01:05:19.686887+00:00",
+      "updated_at": "2026-12-13T04:38:15.878272+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -353,7 +406,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T16:57:34+00:00",
-      "updated_at": "2026-12-13T01:05:19.686906+00:00",
+      "updated_at": "2026-12-13T04:38:15.878284+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -393,7 +446,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T07:29:54+00:00",
-      "updated_at": "2026-12-13T01:05:19.686923+00:00",
+      "updated_at": "2026-12-13T04:38:15.878293+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -434,7 +487,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T05:04:56+00:00",
-      "updated_at": "2026-12-13T01:05:19.686938+00:00",
+      "updated_at": "2026-12-13T04:38:15.878302+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -477,7 +530,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T01:42:30+00:00",
-      "updated_at": "2026-12-13T01:05:19.686952+00:00",
+      "updated_at": "2026-12-13T04:38:15.878310+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -520,7 +573,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T21:23:28+00:00",
-      "updated_at": "2026-12-13T01:05:19.686965+00:00",
+      "updated_at": "2026-12-13T04:38:15.878320+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -560,7 +613,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T20:12:28+00:00",
-      "updated_at": "2026-12-13T01:05:19.686979+00:00",
+      "updated_at": "2026-12-13T04:38:15.878329+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -602,7 +655,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:56:29+00:00",
-      "updated_at": "2026-12-13T01:05:19.687036+00:00",
+      "updated_at": "2026-12-13T04:38:15.878337+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -643,7 +696,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:18:59+00:00",
-      "updated_at": "2026-12-13T01:05:19.687056+00:00",
+      "updated_at": "2026-12-13T04:38:15.878346+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -685,7 +738,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T07:06:52+00:00",
-      "updated_at": "2026-12-13T01:05:19.687070+00:00",
+      "updated_at": "2026-12-13T04:38:15.878354+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -725,7 +778,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T05:24:44+00:00",
-      "updated_at": "2026-12-13T01:05:19.687084+00:00",
+      "updated_at": "2026-12-13T04:38:15.878362+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -766,7 +819,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T05:03:17+00:00",
-      "updated_at": "2026-12-13T01:05:19.687097+00:00",
+      "updated_at": "2026-12-13T04:38:15.878370+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -777,101 +830,26 @@
       ]
     },
     {
-      "id": "6b180b9ccf9a411d",
-      "signature": "6b180b9ccf9a411d",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "ヒズボラ支持者が機動隊と衝突、抗議デモ9日目",
-      "summary_ja": "レバノンの首都ベイルートにある首相官邸「グランド・セライ」近郊において、ヒズボラの支持者らが機動隊と夜間に衝突した。この出来事は、抗議活動が始まってから9日目に発生したものである。",
-      "check": {
-        "agreed": [
-          "ヒズボラの支持者が機動隊と衝突したこと",
-          "場所がベイルートのグランド・セライ（首相官邸）近郊であったこと",
-          "時期が抗議デモの9日目、夜間であったこと"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "衝突にいたる具体的なきっかけや詳細な経緯",
-          "負傷者や逮捕者の有無",
-          "今後の抗議活動の動向"
-        ]
-      },
-      "title": "Hezbollah supporters clash with riot police on ninth day of protests",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Lebanon"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-10T01:16:11+00:00",
-      "updated_at": "2026-12-13T01:05:19.687110+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Hezbollah supporters clash with riot police on ninth day of protests",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_hezbollah-supporters-clash-with-riot-police-day-9-091226?traffic_source=rss",
-          "published_at": "2026-12-10T01:16:11+00:00"
-        }
-      ]
-    },
-    {
-      "id": "c1289bac9e720e4e",
-      "signature": "c1289bac9e720e4e",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "ペルーを含むアンデス諸国でデング熱の症例が40％増加",
-      "summary_ja": "パンアメリカン保健機構によると、地域全体ではデング熱の症例が減少しているものの、ペルーやエクアドルなどの国々では増加している。ペルーを含むアンデス諸国では、デング熱の症例が40％増加した。この記事はアルジャジーラ・イングリッシュによって2026年12月10日に報じられた。",
-      "check": {
-        "agreed": [
-          "ペルーなどのアンデス諸国でデング熱の症例が増加していること",
-          "パンアメリカン保健機構が言及していること",
-          "地域全体としてはデング熱の症例が減少傾向にあること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "他のメディアによる報道が存在するかどうか",
-          "増加した具体的な患者数や詳細な背景"
-        ]
-      },
-      "title": "Cases of dengue increase by 40 percent in Andean countries, including Peru",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Ecuador"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-10T01:15:44+00:00",
-      "updated_at": "2026-12-13T01:05:19.687122+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Cases of dengue increase by 40 percent in Andean countries, including Peru",
-          "url": "https://www.aljazeera.com/news/2026/12/10/cases-of-dengue-increase-by-40-percent-in-andean-countries-including-peru?traffic_source=rss",
-          "published_at": "2026-12-10T01:15:44+00:00"
-        }
-      ]
-    },
-    {
       "id": "c8fc3b41f9a3d262",
       "signature": "c8fc3b41f9a3d262",
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "コロンビア大統領、自身のヘリコプターがドローン攻撃の標的だったと主張",
+      "summary_ja": "コロンビアのパスト市において、同国大統領のヘリコプターがドローン攻撃の標的になったと、大統領自身が水曜日に発表した。このインシデントにより女性1人が死亡し、もう1人が重傷を負ったとされる。大統領は自身のSNSに動画を投稿し、これを「テロ攻撃」と呼んで非難している。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "コロンビアのパスト市で事件が発生したこと",
+          "大統領のヘリコプターがドローン攻撃の標的であったと大統領が主張したこと",
+          "このインシデントにより1人が死亡し、もう1人が重傷を負ったこと",
+          "大統領がSNS上の動画で「テロ攻撃」であると述べたこと"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "実際にドローン攻撃がヘリコプターを標的として行われたのかどうか（大統領の主張に基づくもの）",
+          "死傷者の正確な身元や被害の詳細"
+        ]
       },
       "title": "Colombia president says his helicopter targeted in drone attack",
       "source_count": 1,
@@ -883,7 +861,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T23:29:12+00:00",
-      "updated_at": "2026-12-13T01:05:19.687135+00:00",
+      "updated_at": "2026-12-13T04:38:15.878378+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -925,7 +903,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T16:47:57+00:00",
-      "updated_at": "2026-12-13T01:05:19.687148+00:00",
+      "updated_at": "2026-12-13T04:38:17.041696+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -966,7 +944,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T11:00:38+00:00",
-      "updated_at": "2026-12-13T01:05:19.687161+00:00",
+      "updated_at": "2026-12-13T04:38:17.041729+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1010,7 +988,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T10:33:42+00:00",
-      "updated_at": "2026-12-13T01:05:19.687175+00:00",
+      "updated_at": "2026-12-13T04:38:17.041740+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1049,53 +1027,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T17:18:43+00:00",
-      "updated_at": "2026-12-13T01:05:19.687187+00:00",
+      "updated_at": "2026-12-13T04:38:17.041749+00:00",
       "sources": [
         {
           "source": "BBC Europe",
           "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
           "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-08T17:18:43+00:00"
-        }
-      ]
-    },
-    {
-      "id": "29190326dde1251f",
-      "signature": "29190326dde1251f",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "ジンバブエ、英国から祖先12人の遺骨を帰国させる",
-      "summary_ja": "ジンバブエ当局が英国から帰国した12人の祖先の遺骨を受け入れた。現在、当局は歴史的記録の調査を行っている。同時に、遺骨の身元を特定するために伝統的指導者らとの協議が進められている。",
-      "check": {
-        "agreed": [
-          "ジンバブエが英国から12人の祖先の遺骨を持ち帰ったこと",
-          "当局が歴史的記録の調査や伝統的指導者との協議を行っていること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "遺骨の身元の特定が完了しているかどうか",
-          "返還された経緯や背景の詳細"
-        ]
-      },
-      "title": "Zimbabwe brings home remains of 12 ancestors from UK",
-      "source_count": 1,
-      "regions": [
-        "アフリカ"
-      ],
-      "countries": [
-        "Zimbabwe"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-08T08:09:19+00:00",
-      "updated_at": "2026-12-13T01:05:19.687200+00:00",
-      "sources": [
-        {
-          "source": "BBC Africa",
-          "title": "Zimbabwe brings home remains of 12 ancestors from UK",
-          "url": "https://www.bbc.co.uk/news/articles/cv4gn0zj4zelo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-08T08:09:19+00:00"
         }
       ]
     },
@@ -1130,54 +1068,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T18:55:01+00:00",
-      "updated_at": "2026-12-13T01:05:19.687213+00:00",
+      "updated_at": "2026-12-13T04:38:17.041760+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
           "title": "Hezbollah says it is launching political campaign to defend its existence",
           "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-05T18:55:01+00:00"
-        }
-      ]
-    },
-    {
-      "id": "0c10c75e65321263",
-      "signature": "0c10c75e65321263",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "シリア当局とフーシ派によるとサウジアラビアでの演習中に海軍トップが死亡",
-      "summary_ja": "シリア当局は、ロイター通信に対し、海軍トップがイエメンのフーシ派による攻撃で死亡したと述べた。一方、フーシ派側は、2つのサウジアラビアの基地を攻撃したと主張している。この出来事はサウジアラビアでの演習中とされる。",
-      "check": {
-        "agreed": [
-          "サウジアラビアでの演習または状況に関連して海軍トップが死亡した",
-          "シリア当局がこの件についてロイター通信に語った",
-          "イエメンのフーシ派がサウジアラビアの2つの基地への攻撃を主張している"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "海軍トップの死亡がフーシ派の攻撃によるものかどうかの確証",
-          "攻撃されたとされるサウジアラビアの2つの基地の具体的な被害状況"
-        ]
-      },
-      "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
-      "source_count": 1,
-      "regions": [
-        "中東"
-      ],
-      "countries": [
-        "Yemen"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-03T19:10:57+00:00",
-      "updated_at": "2026-12-13T01:05:19.687226+00:00",
-      "sources": [
-        {
-          "source": "BBC Middle East",
-          "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
-          "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-03T19:10:57+00:00"
         }
       ]
     },
@@ -1211,7 +1108,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:46:35+00:00",
-      "updated_at": "2026-12-13T01:05:19.687239+00:00",
+      "updated_at": "2026-12-13T04:38:17.041769+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1252,13 +1149,103 @@
       ],
       "priority": true,
       "latest_at": "2026-12-02T17:17:36+00:00",
-      "updated_at": "2026-12-13T01:05:19.687251+00:00",
+      "updated_at": "2026-12-13T04:38:17.041778+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
           "title": "Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
           "url": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-02T17:17:36+00:00"
+        }
+      ]
+    },
+    {
+      "id": "735dea5858529907",
+      "signature": "735dea5858529907",
+      "labels": [
+        "複数社一致",
+        "食い違いあり"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "ヴィナルヘイブン近海で浮上しなかったホタテ貝ダイバーの捜索活動が当局によって行われている",
+      "summary_ja": "ヴィナルヘイブン近海において、ホタテ貝の潜水作業中に浮上しなかったダイバーの捜索が当局によって実施されている。行方不明となっているのは68歳のカーク・ブライアント・シニア（Kirk Bryant Sr.）氏であり、ペノブスコット湾のドッグフィッシュ・レッジズ付近で潜水していた。メイン州海洋パトロールと米国沿岸警備隊が同氏の捜索にあたっている。",
+      "check": {
+        "agreed": [
+          "ヴィナルヘイブン近海でホタテ貝のダイバーが浮上せず、当局が捜索を行っている点",
+          "行方不明のダイバーの名前がカーク・ブライアント（Kirk Bryant）氏である点"
+        ],
+        "discrepancies": [
+          " Bangor Daily Newsでは年齢が68歳と記載されているが、Portland Press Heraldでは年齢の記載がない",
+          "Portland Press Heraldの見出しには「土曜日（Saturday）」に浮上しなかったとあるが、Bangor Daily Newsの公開日時は金曜日（2026-12-12T23:01:32+00:00）となっている"
+        ],
+        "unconfirmed": [
+          "ダイバーが発見されたかどうか",
+          "捜索の最終的な結果"
+        ]
+      },
+      "title": "Officials searching for scallop diver who failed to surface near Vinalhaven",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-12T23:01:32+00:00",
+      "updated_at": "2026-12-13T04:38:17.041795+00:00",
+      "sources": [
+        {
+          "source": "Bangor Daily News",
+          "title": "Officials searching for scallop diver who failed to surface near Vinalhaven",
+          "url": "https://www.bangordailynews.com/2026/12/12/midcoast/midcoast-police-courts/search-missing-scallop-diver-vinalhaven/",
+          "published_at": "2026-12-12T23:01:32+00:00"
+        },
+        {
+          "source": "Portland Press Herald",
+          "title": "Officials searching for Vinalhaven scallop diver who failed to surface Saturday",
+          "url": "https://www.pressherald.com/2026/12/12/officials-searching-for-vinalhaven-scallop-diver-who-failed-to-surface-saturday/",
+          "published_at": "2026-12-12T22:02:26+00:00"
+        }
+      ]
+    },
+    {
+      "id": "469737f65d61f753",
+      "signature": "469737f65d61f753",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "約200年の歴史を持つ新聞「トレド・ブレード」、買収先が見つかり発行継続へ",
+      "summary_ja": "歴史ある新聞「トレド・ブレード」は、年末での閉鎖を家族経営のオーナーらから示唆されていた。しかし、新聞大手のメディアニュース・グループへの売却が決まったことで、今後も発行が継続されることになった。",
+      "check": {
+        "agreed": [
+          "トレド・ブレード（The Toledo Blade）は約200年（190年）の歴史を持つ新聞である",
+          "家族オーナーが年末での閉鎖を示唆していた",
+          "新聞大手のメディアニュース・グループへの売却により発行が継続される"
+        ],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Nearly 200-year-old Toledo Blade newspaper will keep publishing after a buyer is found",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-12T22:30:00+00:00",
+      "updated_at": "2026-12-13T04:38:18.887324+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Nearly 200-year-old Toledo Blade newspaper will keep publishing after a buyer is found",
+          "url": "https://www.stltoday.com/news/nation-world/business/article_5b185baf-6b7a-5fae-9a4b-46806069d52f.html",
+          "published_at": "2026-12-12T22:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Nearly 200-year-old Toledo Blade newspaper will keep publishing after a buyer is found",
+          "url": "https://buffalonews.com/news/nation-world/business/article_9feb5547-376e-592b-a0f9-fc31a0c1b28b.html",
+          "published_at": "2026-12-12T22:30:00+00:00"
         }
       ]
     },
@@ -1284,7 +1271,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-12T20:30:00+00:00",
-      "updated_at": "2026-12-13T01:05:19.687271+00:00",
+      "updated_at": "2026-12-13T04:38:19.966973+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1322,7 +1309,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-12T18:41:12+00:00",
-      "updated_at": "2026-12-13T01:05:19.687290+00:00",
+      "updated_at": "2026-12-13T04:38:19.967008+00:00",
       "sources": [
         {
           "source": "Las Vegas Review-Journal",
@@ -1360,7 +1347,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-12T18:30:00+00:00",
-      "updated_at": "2026-12-13T01:05:19.687307+00:00",
+      "updated_at": "2026-12-13T04:38:19.967021+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1398,7 +1385,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-12T17:30:00+00:00",
-      "updated_at": "2026-12-13T01:05:19.687324+00:00",
+      "updated_at": "2026-12-13T04:38:19.967034+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1436,7 +1423,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-12T17:17:07+00:00",
-      "updated_at": "2026-12-13T01:05:19.687341+00:00",
+      "updated_at": "2026-12-13T04:38:19.967046+00:00",
       "sources": [
         {
           "source": "The Philadelphia Inquirer",
@@ -1449,198 +1436,6 @@
           "title": "Ethel Caterham, the world’s oldest person, dies at 117; title passes to an American",
           "url": "https://www.adn.com/nation-world/2026/12/12/ethel-caterham-the-worlds-oldest-person-dies-at-117-title-passes-to-an-american/",
           "published_at": "2026-12-12T16:48:12+00:00"
-        }
-      ]
-    },
-    {
-      "id": "faddd2cf633efcdb",
-      "signature": "faddd2cf633efcdb",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Huge blast levels Serbian explosives factory, killing at least 11 and injuring over 1,770",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-12T16:51:10+00:00",
-      "updated_at": "2026-12-13T01:05:19.687359+00:00",
-      "sources": [
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Huge blast levels Serbian explosives factory, killing at least 11 and injuring over 1,770",
-          "url": "https://www.inquirer.com/news/nation-world/serbia-blast-explosive-factory-killed-belgrade-20261212.html",
-          "published_at": "2026-12-12T16:51:10+00:00"
-        },
-        {
-          "source": "Anchorage Daily News",
-          "title": "Huge blast levels Serbian explosives factory, killing at least 11 and injuring over 1,600",
-          "url": "https://www.adn.com/nation-world/2026/12/12/huge-blast-levels-serbian-explosives-factory-killing-at-least-11-and-injuring-over-1600/",
-          "published_at": "2026-12-12T15:52:48+00:00"
-        }
-      ]
-    },
-    {
-      "id": "136cd3ca3ec2df4e",
-      "signature": "136cd3ca3ec2df4e",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Milwaukee Muslim community mourns, calls for unity after shooting",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-12T16:15:00+00:00",
-      "updated_at": "2026-12-13T01:05:19.687377+00:00",
-      "sources": [
-        {
-          "source": "Wisconsin State Journal",
-          "title": "Milwaukee Muslim community mourns, calls for unity after shooting",
-          "url": "https://madison.com/news/state-regional/crime-courts/article_a0403c97-64bd-5c0d-89bd-0fbeb813e8a9.html",
-          "published_at": "2026-12-12T16:15:00+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Police: Milwaukee shooting a ‘targeted attack on Muslim community’",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/police-milwaukee-shooting-a-targeted-attack-on-muslim?traffic_source=rss",
-          "published_at": "2026-12-12T00:12:08+00:00"
-        }
-      ]
-    },
-    {
-      "id": "8107526b6fcabc04",
-      "signature": "8107526b6fcabc04",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "What we know and don't know about fatal Milwaukee mosque shooting",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-12T16:01:00+00:00",
-      "updated_at": "2026-12-13T01:05:19.687394+00:00",
-      "sources": [
-        {
-          "source": "Wisconsin State Journal",
-          "title": "What we know and don't know about fatal Milwaukee mosque shooting",
-          "url": "https://madison.com/news/state-regional/crime-courts/article_f857c43b-ccf4-5548-abd2-1cd584f8363a.html",
-          "published_at": "2026-12-12T16:01:00+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Milwaukee mosque attack: What we know about the victims, suspect",
-          "url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman?traffic_source=rss",
-          "published_at": "2026-12-12T03:41:25+00:00"
-        }
-      ]
-    },
-    {
-      "id": "0f96a0524c615010",
-      "signature": "0f96a0524c615010",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "12 GOP-led states press ahead with Medicaid work rules despite option for delay",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-12T15:34:57+00:00",
-      "updated_at": "2026-12-13T01:05:19.687412+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "12 GOP-led states press ahead with Medicaid work rules despite option for delay",
-          "url": "https://www.adn.com/nation-world/2026/12/12/12-gop-led-states-press-ahead-with-medicaid-work-rules-despite-option-for-delay/",
-          "published_at": "2026-12-12T15:34:57+00:00"
-        },
-        {
-          "source": "The Seattle Times",
-          "title": "12 Republican-led states press ahead with Medicaid work rules despite the option for delay",
-          "url": "https://www.seattletimes.com/seattle-news/health/12-republican-led-states-press-ahead-with-medicaid-work-rules-despite-the-option-for-delay/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_seattle-news",
-          "published_at": "2026-12-12T15:01:07+00:00"
-        }
-      ]
-    },
-    {
-      "id": "ad864c9d67a74df7",
-      "signature": "ad864c9d67a74df7",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "'Bad Santa': Man in red found stuck in chimney of California home",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-12T15:30:00+00:00",
-      "updated_at": "2026-12-13T01:05:19.687427+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "'Bad Santa': Man in red found stuck in chimney of California home",
-          "url": "https://www.stltoday.com/news/nation-world/crime-courts/article_ca5b10f4-733c-5c87-ad22-17201e6ad8f4.html",
-          "published_at": "2026-12-12T15:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "'Bad Santa': Man in red found stuck in chimney of California home",
-          "url": "https://buffalonews.com/news/nation-world/crime-courts/article_f776f916-aa47-5db2-ab8a-3849b74d085f.html",
-          "published_at": "2026-12-12T15:30:00+00:00"
         }
       ]
     },
@@ -1667,7 +1462,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-12T14:58:44+00:00",
-      "updated_at": "2026-12-13T01:05:19.687445+00:00",
+      "updated_at": "2026-12-13T04:38:19.967060+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1680,82 +1475,6 @@
           "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
           "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-12T12:44:39+00:00"
-        }
-      ]
-    },
-    {
-      "id": "ba65472de253e4d0",
-      "signature": "ba65472de253e4d0",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "SNAP restrictions on candy, sugary drinks now in place in these states",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-12T14:30:00+00:00",
-      "updated_at": "2026-12-13T01:05:19.687461+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "SNAP restrictions on candy, sugary drinks now in place in these states",
-          "url": "https://www.stltoday.com/news/nation-world/article_71b55ac4-984d-525b-8eab-2c6c6f3d6e8f.html",
-          "published_at": "2026-12-12T14:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "SNAP restrictions on candy, sugary drinks now in place in these states",
-          "url": "https://buffalonews.com/news/nation-world/article_8df1138f-ba19-55a9-a3c2-e38c91bf05ea.html",
-          "published_at": "2026-12-12T14:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "9d2c67aed9591343",
-      "signature": "9d2c67aed9591343",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Millions live in US weather radar gaps. A new effort aims to fill them",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-12T13:30:00+00:00",
-      "updated_at": "2026-12-13T01:05:19.687478+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Millions live in US weather radar gaps. A new effort aims to fill them",
-          "url": "https://www.stltoday.com/news/nation-world/weather/article_6a1a3e3f-12c5-5111-a1f3-b8a46b54d813.html",
-          "published_at": "2026-12-12T13:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Millions live in US weather radar gaps. A new effort aims to fill them",
-          "url": "https://buffalonews.com/news/nation-world/weather/article_abf0197c-c929-5146-94e7-7c32a786d516.html",
-          "published_at": "2026-12-12T13:30:00+00:00"
         }
       ]
     },
@@ -1782,7 +1501,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T20:31:19+00:00",
-      "updated_at": "2026-12-13T01:05:19.687495+00:00",
+      "updated_at": "2026-12-13T04:38:19.967074+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1821,7 +1540,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T17:44:45+00:00",
-      "updated_at": "2026-12-13T01:05:19.687512+00:00",
+      "updated_at": "2026-12-13T04:38:19.967087+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1859,7 +1578,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T14:02:06+00:00",
-      "updated_at": "2026-12-13T01:05:19.687529+00:00",
+      "updated_at": "2026-12-13T04:38:19.967099+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1897,7 +1616,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T09:57:12+00:00",
-      "updated_at": "2026-12-13T01:05:19.687545+00:00",
+      "updated_at": "2026-12-13T04:38:19.967112+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
