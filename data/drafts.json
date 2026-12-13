@@ -1,13 +1,91 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-13T04:38:19.967115+00:00",
+  "generated_at": "2026-12-13T07:35:34.294462+00:00",
   "api_usage": {
     "date": "2026-12-13",
-    "calls": 21,
+    "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 40,
+  "count": 33,
   "drafts": [
+    {
+      "id": "a4fc84c6b18bc540",
+      "signature": "a4fc84c6b18bc540",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "フーシ派が本当に求めているもの",
+      "summary_ja": "イエメン戦争におけるフーシ派の最終的な目標について報じている。グループのイデオロギーがその目的を明らかにしている。",
+      "check": {
+        "agreed": [
+          "フーシ派のイデオロギーがイエメン戦争における彼らの目標や終着点を示している点"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "フーシ派の具体的な最終目標の内容"
+        ]
+      },
+      "title": "What the Houthis really want",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Yemen"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-13T06:28:21+00:00",
+      "updated_at": "2026-12-13T07:35:33.086563+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "What the Houthis really want",
+          "url": "https://www.aljazeera.com/opinions/2026/12/13/what-the-houthis-really-want?traffic_source=rss",
+          "published_at": "2026-12-13T06:28:21+00:00"
+        }
+      ]
+    },
+    {
+      "id": "e2da10842a03a23e",
+      "signature": "e2da10842a03a23e",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Hezbollah supporters protest in Lebanon for 12th straight day",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Lebanon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-13T06:25:30+00:00",
+      "updated_at": "2026-12-13T07:35:34.294109+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Hezbollah supporters protest in Lebanon for 12th straight day",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/hezbollah-supporters-protest-in-lebanon-for-12th-straight-day?traffic_source=rss",
+          "published_at": "2026-12-13T06:25:30+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Hezbollah calls day of protest against Lebanon’s government",
+          "url": "https://www.aljazeera.com/news/2026/12/10/hezbollah-calls-for-day-of-protest-against-the-government-in-lebanon?traffic_source=rss",
+          "published_at": "2026-12-10T10:56:29+00:00"
+        }
+      ]
+    },
     {
       "id": "7a8dd68427c6b1d1",
       "signature": "7a8dd68427c6b1d1",
@@ -39,7 +117,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T00:00:00+00:00",
-      "updated_at": "2026-12-13T04:38:12.398885+00:00",
+      "updated_at": "2026-12-13T07:35:34.294138+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -78,54 +156,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T19:30:00+00:00",
-      "updated_at": "2026-12-13T04:38:13.547168+00:00",
+      "updated_at": "2026-12-13T07:35:34.294152+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
           "title": "SEC chased playoff riches and killed its golden goose. Brilliant move",
           "url": "https://www.stltoday.com/sports/college/football/article_0b85b6a3-172c-59bb-8239-14608391fdba.html",
           "published_at": "2026-12-12T19:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "9898c2b2feb042e5",
-      "signature": "9898c2b2feb042e5",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "フーシ派支配下の刑務所への空爆による死者数が57人に増加",
-      "summary_ja": "イエメンにおいて、イラン支援を受けるフーシ派反体制派が運営する刑務所に対する空爆が発生した。保健当局によると、この空爆による死者数が57人に増加したと報じられている。事件の詳細や今後の動向については引き続き情報が注目されている。",
-      "check": {
-        "agreed": [
-          "イエメンの刑務所が空爆を受けたこと",
-          "その刑務所はイラン支援を受けるフーシ派反体制派が運営していること",
-          "保健当局によると死者数が57人に増加したこと"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "空爆を実行した主体や背景に関する詳細",
-          "負傷者の総数や被害の全容"
-        ]
-      },
-      "title": "Death toll from strike on Houthi-run prison climbs to 57",
-      "source_count": 1,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [
-        "Yemen"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-12T16:38:30+00:00",
-      "updated_at": "2026-12-13T04:38:14.755702+00:00",
-      "sources": [
-        {
-          "source": "Las Vegas Review-Journal",
-          "title": "Death toll from strike on Houthi-run prison climbs to 57",
-          "url": "https://www.reviewjournal.com/news/politics-and-government/death-toll-from-strike-on-houthi-run-prison-climbs-to-57-3926149/",
-          "published_at": "2026-12-12T16:38:30+00:00"
         }
       ]
     },
@@ -160,7 +197,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T16:27:37+00:00",
-      "updated_at": "2026-12-13T04:38:14.755737+00:00",
+      "updated_at": "2026-12-13T07:35:34.294163+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -200,7 +237,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T15:05:46+00:00",
-      "updated_at": "2026-12-13T04:38:15.878198+00:00",
+      "updated_at": "2026-12-13T07:35:34.294173+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -240,7 +277,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T09:18:58+00:00",
-      "updated_at": "2026-12-13T04:38:15.878232+00:00",
+      "updated_at": "2026-12-13T07:35:34.294185+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -282,7 +319,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T09:13:31+00:00",
-      "updated_at": "2026-12-13T04:38:15.878244+00:00",
+      "updated_at": "2026-12-13T07:35:34.294197+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -324,7 +361,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T00:00:00+00:00",
-      "updated_at": "2026-12-13T04:38:15.878260+00:00",
+      "updated_at": "2026-12-13T07:35:34.294206+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -365,7 +402,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T17:03:26+00:00",
-      "updated_at": "2026-12-13T04:38:15.878272+00:00",
+      "updated_at": "2026-12-13T07:35:34.294215+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -406,7 +443,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T16:57:34+00:00",
-      "updated_at": "2026-12-13T04:38:15.878284+00:00",
+      "updated_at": "2026-12-13T07:35:34.294223+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -446,7 +483,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T07:29:54+00:00",
-      "updated_at": "2026-12-13T04:38:15.878293+00:00",
+      "updated_at": "2026-12-13T07:35:34.294232+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -487,7 +524,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T05:04:56+00:00",
-      "updated_at": "2026-12-13T04:38:15.878302+00:00",
+      "updated_at": "2026-12-13T07:35:34.294240+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -530,7 +567,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T01:42:30+00:00",
-      "updated_at": "2026-12-13T04:38:15.878310+00:00",
+      "updated_at": "2026-12-13T07:35:34.294248+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -573,7 +610,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T21:23:28+00:00",
-      "updated_at": "2026-12-13T04:38:15.878320+00:00",
+      "updated_at": "2026-12-13T07:35:34.294256+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -613,55 +650,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T20:12:28+00:00",
-      "updated_at": "2026-12-13T04:38:15.878329+00:00",
+      "updated_at": "2026-12-13T07:35:34.294265+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Women in Yemen face growing hardship as war rages on",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/women-in-yemen-face-growing-hardship-as-war-rages-on?traffic_source=rss",
           "published_at": "2026-12-10T20:12:28+00:00"
-        }
-      ]
-    },
-    {
-      "id": "59a2216b92492775",
-      "signature": "59a2216b92492775",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "ヒズボラ、レバノン政府に対する抗議日を呼びかけ",
-      "summary_ja": "アルジャジーラ・イングリッシュの報道によると、ヒズボラはレバノン政府に対する抗議行動の日を呼びかけた。このデモは、ヒズボラの閣僚がボイコットしている閣議に合わせて行われる予定である。",
-      "check": {
-        "agreed": [
-          "ヒズボラがレバノン政府に対する抗議を呼びかけたこと",
-          "デモが閣議の開催に合わせたタイミングで行われること",
-          "ヒズボラの閣僚が当該の閣議をボイコットしていること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "抗議行動の具体的な規模や参加者数",
-          "閣議ボイコットの背景にある詳細な政治的要求",
-          "政府側の公式な反応"
-        ]
-      },
-      "title": "Hezbollah calls day of protest against Lebanon’s government",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Lebanon"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-10T10:56:29+00:00",
-      "updated_at": "2026-12-13T04:38:15.878337+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Hezbollah calls day of protest against Lebanon’s government",
-          "url": "https://www.aljazeera.com/news/2026/12/10/hezbollah-calls-for-day-of-protest-against-the-government-in-lebanon?traffic_source=rss",
-          "published_at": "2026-12-10T10:56:29+00:00"
         }
       ]
     },
@@ -696,7 +691,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:18:59+00:00",
-      "updated_at": "2026-12-13T04:38:15.878346+00:00",
+      "updated_at": "2026-12-13T07:35:34.294273+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -738,94 +733,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T07:06:52+00:00",
-      "updated_at": "2026-12-13T04:38:15.878354+00:00",
+      "updated_at": "2026-12-13T07:35:34.294282+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "At least 12 dead as powerful storm hits Paraguay’s capital",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_at-least-12-dead-as-powerful-storm-hits-paraguay-101226?traffic_source=rss",
           "published_at": "2026-12-10T07:06:52+00:00"
-        }
-      ]
-    },
-    {
-      "id": "967bce3c30f68a39",
-      "signature": "967bce3c30f68a39",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "レバノンの政治体制は限界点に達しつつあるのか",
-      "summary_ja": "ヒズボラの武器をめぐる対立が、危機の解決を図る数十年からの仕組みを試している。この問題によって、レバノンの政治体制が限界点に達しつつあるのではないかと報じられている。",
-      "check": {
-        "agreed": [
-          "ヒズボラの武器をめぐる対立が存在している点",
-          "その対立が数十年からの危機解決の仕組みを試している点"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "政治体制が実際に崩壊するのかどうか",
-          "今後どのような事態に発展するのか"
-        ]
-      },
-      "title": "Is Lebanon’s political system reaching breaking point?",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Lebanon"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-10T05:24:44+00:00",
-      "updated_at": "2026-12-13T04:38:15.878362+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Is Lebanon’s political system reaching breaking point?",
-          "url": "https://www.aljazeera.com/opinions/2026/12/10/is-lebanons-political-system-reaching-breaking-point?traffic_source=rss",
-          "published_at": "2026-12-10T05:24:44+00:00"
-        }
-      ]
-    },
-    {
-      "id": "c077d603382a4bf5",
-      "signature": "c077d603382a4bf5",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "アリエフ大統領の米国訪問を受けてイランとアゼルバイジャンの関係が悪化",
-      "summary_ja": "アリエフ大統領の米国訪問を契機に、イランとアゼルバイジャンの関係が悪化していると報じられている。アナリストらによれば、今回の対立は長年の緊張を反映したものであり、米国・イスラエルによる対イラン戦争によってさらに高まっているという。この状況について、一部のメディアでは「半分の国」と表現されている。",
-      "check": {
-        "agreed": [
-          "アリエフ大統領の米国訪問を契機としてイランとアゼルバイジャンの関係が悪化していること",
-          "長年の緊張が存在していたこと",
-          "米国とイスラエルによる対イランの動きが緊張を高めているとアナリストが指摘していること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "アリエフ大統領の米国訪問の具体的な日程や会談の詳細",
-          "両国関係の悪化による具体的な外交・政治的影響"
-        ]
-      },
-      "title": "‘Half country’: Iran-Azerbaijan ties sour following Aliyev’s US visit",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Azerbaijan"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-10T05:03:17+00:00",
-      "updated_at": "2026-12-13T04:38:15.878370+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "‘Half country’: Iran-Azerbaijan ties sour following Aliyev’s US visit",
-          "url": "https://www.aljazeera.com/news-analysis/2026/12/10/half-country-iran-azerbaijan-ties-sour-following-aliyevs-us-visit?traffic_source=rss",
-          "published_at": "2026-12-10T05:03:17+00:00"
         }
       ]
     },
@@ -861,7 +775,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T23:29:12+00:00",
-      "updated_at": "2026-12-13T04:38:15.878378+00:00",
+      "updated_at": "2026-12-13T07:35:34.294291+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -903,7 +817,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T16:47:57+00:00",
-      "updated_at": "2026-12-13T04:38:17.041696+00:00",
+      "updated_at": "2026-12-13T07:35:34.294299+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -944,7 +858,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T11:00:38+00:00",
-      "updated_at": "2026-12-13T04:38:17.041729+00:00",
+      "updated_at": "2026-12-13T07:35:34.294308+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -988,7 +902,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T10:33:42+00:00",
-      "updated_at": "2026-12-13T04:38:17.041740+00:00",
+      "updated_at": "2026-12-13T07:35:34.294316+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1027,7 +941,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T17:18:43+00:00",
-      "updated_at": "2026-12-13T04:38:17.041749+00:00",
+      "updated_at": "2026-12-13T07:35:34.294324+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1068,7 +982,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-05T18:55:01+00:00",
-      "updated_at": "2026-12-13T04:38:17.041760+00:00",
+      "updated_at": "2026-12-13T07:35:34.294332+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1108,54 +1022,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-03T16:46:35+00:00",
-      "updated_at": "2026-12-13T04:38:17.041769+00:00",
+      "updated_at": "2026-12-13T07:35:34.294356+00:00",
       "sources": [
         {
           "source": "BBC Africa",
           "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
           "url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-03T16:46:35+00:00"
-        }
-      ]
-    },
-    {
-      "id": "097070fb6f151bf7",
-      "signature": "097070fb6f151bf7",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "パラグアイのウエノ銀行破綻を受け、元大統領夫人が資金洗浄の罪で起訴",
-      "summary_ja": "パラグアイの金融危機を引き起こしたウエノ銀行の破綻に関連し、収監中のサンティアゴ・ペニャ前大統領の妻であるレティシア・オカンポスが資金洗浄の共犯として起訴された。彼女は共同正犯であるとの容疑を否認している。この破綻により同国では金融危機が発生していた。",
-      "check": {
-        "agreed": [
-          "ウエノ銀行が破綻し金融危機を引き起こしたこと",
-          "サンティアゴ・ペニャ前大統領の妻であるレティシア・オカンポスが資金洗浄の罪で起訴されたこと",
-          "オカンポス氏が容疑を否認していること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "起訴の具体的な法的根拠や証拠の詳細",
-          "今後の裁判のスケジュールや司法手続きの行方"
-        ]
-      },
-      "title": "Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
-      "source_count": 1,
-      "regions": [
-        "中南米"
-      ],
-      "countries": [
-        "Paraguay"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-02T17:17:36+00:00",
-      "updated_at": "2026-12-13T04:38:17.041778+00:00",
-      "sources": [
-        {
-          "source": "BBC Latin America",
-          "title": "Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
-          "url": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-02T17:17:36+00:00"
         }
       ]
     },
@@ -1191,7 +1064,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-12T23:01:32+00:00",
-      "updated_at": "2026-12-13T04:38:17.041795+00:00",
+      "updated_at": "2026-12-13T07:35:34.294370+00:00",
       "sources": [
         {
           "source": "Bangor Daily News",
@@ -1233,7 +1106,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-12T22:30:00+00:00",
-      "updated_at": "2026-12-13T04:38:18.887324+00:00",
+      "updated_at": "2026-12-13T07:35:34.294385+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1271,7 +1144,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-12T20:30:00+00:00",
-      "updated_at": "2026-12-13T04:38:19.966973+00:00",
+      "updated_at": "2026-12-13T07:35:34.294399+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1284,158 +1157,6 @@
           "title": "After 1,044 days, 7-year-old boy finally gets a new heart",
           "url": "https://buffalonews.com/life-entertainment/nation-world/wellness/article_a424c964-a5fb-5bea-9702-97fe0ce987bb.html",
           "published_at": "2026-12-12T20:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "e5413c7ebd519dc1",
-      "signature": "e5413c7ebd519dc1",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "‘Tragically predictable’ attack at Milwaukee mosque caps a year of trauma and triumph for US Muslims",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-12T18:41:12+00:00",
-      "updated_at": "2026-12-13T04:38:19.967008+00:00",
-      "sources": [
-        {
-          "source": "Las Vegas Review-Journal",
-          "title": "‘Tragically predictable’ attack at Milwaukee mosque caps a year of trauma and triumph for US Muslims",
-          "url": "https://www.reviewjournal.com/news/nation-and-world/tragically-predictable-attack-at-milwaukee-mosque-caps-a-year-of-trauma-and-triumph-for-us-muslims-3926158/",
-          "published_at": "2026-12-12T18:41:12+00:00"
-        },
-        {
-          "source": "Bangor Daily News",
-          "title": "‘Tragically predictable’ attack at Milwaukee mosque caps a year of trauma and triumph for US Muslims",
-          "url": "https://www.bangordailynews.com/2026/12/12/nation/tragically-predictable-attack-at-milwaukee-mosque-caps-a-year-of-trauma-and-triumph-for-us-muslims/",
-          "published_at": "2026-12-12T18:22:57+00:00"
-        }
-      ]
-    },
-    {
-      "id": "69490d091139678b",
-      "signature": "69490d091139678b",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Slammed by ‘China shock,’ a North Carolina area is growing again as rural areas rebound",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-12T18:30:00+00:00",
-      "updated_at": "2026-12-13T04:38:19.967021+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Slammed by ‘China shock,’ a North Carolina area is growing again as rural areas rebound",
-          "url": "https://www.stltoday.com/news/nation-world/business/article_51fa72d5-78bb-5917-a60c-90b383ac3a42.html",
-          "published_at": "2026-12-12T18:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Slammed by ‘China shock,’ a North Carolina area is growing again as rural areas rebound",
-          "url": "https://buffalonews.com/news/nation-world/business/article_c98a0041-0393-51cb-9380-74c0afcdc104.html",
-          "published_at": "2026-12-12T18:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "33bc1feffdc8639b",
-      "signature": "33bc1feffdc8639b",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Spice up your Christmas music with new songs from Olivia Rodrigo, Debbie Gibson, more",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-12T17:30:00+00:00",
-      "updated_at": "2026-12-13T04:38:19.967034+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Spice up your Christmas music with new songs from Olivia Rodrigo, Debbie Gibson, more",
-          "url": "https://www.stltoday.com/life-entertainment/nation-world/music/article_8cbd6521-db4e-5655-80dd-5caa3ce50b2b.html",
-          "published_at": "2026-12-12T17:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Spice up your Christmas music with new songs from Olivia Rodrigo, Debbie Gibson, more",
-          "url": "https://buffalonews.com/life-entertainment/nation-world/music/article_78899c83-f3d7-50a3-85db-1ff58b90915f.html",
-          "published_at": "2026-12-12T17:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "365054eb40c2e17e",
-      "signature": "365054eb40c2e17e",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Ethel Caterham, the world’s oldest person, dies at 117; a Pa. woman inherits the title",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-12T17:17:07+00:00",
-      "updated_at": "2026-12-13T04:38:19.967046+00:00",
-      "sources": [
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Ethel Caterham, the world’s oldest person, dies at 117; a Pa. woman inherits the title",
-          "url": "https://www.inquirer.com/news/nation-world/world-oldest-person-dies-britain-caterham-naomi-whitehead-pennsylvania-20261212.html",
-          "published_at": "2026-12-12T17:17:07+00:00"
-        },
-        {
-          "source": "Anchorage Daily News",
-          "title": "Ethel Caterham, the world’s oldest person, dies at 117; title passes to an American",
-          "url": "https://www.adn.com/nation-world/2026/12/12/ethel-caterham-the-worlds-oldest-person-dies-at-117-title-passes-to-an-american/",
-          "published_at": "2026-12-12T16:48:12+00:00"
         }
       ]
     },
@@ -1462,7 +1183,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-12T14:58:44+00:00",
-      "updated_at": "2026-12-13T04:38:19.967060+00:00",
+      "updated_at": "2026-12-13T07:35:34.294412+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1501,7 +1222,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T20:31:19+00:00",
-      "updated_at": "2026-12-13T04:38:19.967074+00:00",
+      "updated_at": "2026-12-13T07:35:34.294424+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1540,7 +1261,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T17:44:45+00:00",
-      "updated_at": "2026-12-13T04:38:19.967087+00:00",
+      "updated_at": "2026-12-13T07:35:34.294436+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1578,7 +1299,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T14:02:06+00:00",
-      "updated_at": "2026-12-13T04:38:19.967099+00:00",
+      "updated_at": "2026-12-13T07:35:34.294448+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1616,7 +1337,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T09:57:12+00:00",
-      "updated_at": "2026-12-13T04:38:19.967112+00:00",
+      "updated_at": "2026-12-13T07:35:34.294459+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
