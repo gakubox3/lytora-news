@@ -1,13 +1,47 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-13T12:52:05.087969+00:00",
+  "generated_at": "2026-12-13T15:54:05.674679+00:00",
   "api_usage": {
     "date": "2026-12-13",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 29,
+  "count": 32,
   "drafts": [
+    {
+      "id": "b5641c752b8f69ae",
+      "signature": "b5641c752b8f69ae",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Houthi drone downed near Riyadh as fighting in Yemen’s Taiz intensifies",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Yemen"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-13T13:54:56+00:00",
+      "updated_at": "2026-12-13T15:54:05.674139+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Houthi drone downed near Riyadh as fighting in Yemen’s Taiz intensifies",
+          "url": "https://www.aljazeera.com/news/2026/12/13/houthi-drone-downed-near-riyadh-as-fighting-in-yemens-taiz-intensifies?traffic_source=rss",
+          "published_at": "2026-12-13T13:54:56+00:00"
+        }
+      ]
+    },
     {
       "id": "65ccc43236cf378e",
       "signature": "65ccc43236cf378e",
@@ -32,7 +66,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T10:53:09+00:00",
-      "updated_at": "2026-12-13T12:52:05.087571+00:00",
+      "updated_at": "2026-12-13T15:54:05.674176+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -66,7 +100,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T08:05:08+00:00",
-      "updated_at": "2026-12-13T12:52:05.087603+00:00",
+      "updated_at": "2026-12-13T15:54:05.674194+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -104,7 +138,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T06:28:21+00:00",
-      "updated_at": "2026-12-13T12:52:05.087617+00:00",
+      "updated_at": "2026-12-13T15:54:05.674210+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -115,8 +149,8 @@
       ]
     },
     {
-      "id": "e2da10842a03a23e",
-      "signature": "e2da10842a03a23e",
+      "id": "15c0af7e74cb3cc1",
+      "signature": "15c0af7e74cb3cc1",
       "labels": [
         "単独報道"
       ],
@@ -138,19 +172,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T06:25:30+00:00",
-      "updated_at": "2026-12-13T12:52:05.087634+00:00",
+      "updated_at": "2026-12-13T15:54:05.674226+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Hezbollah supporters protest in Lebanon for 12th straight day",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/hezbollah-supporters-protest-in-lebanon-for-12th-straight-day?traffic_source=rss",
           "published_at": "2026-12-13T06:25:30+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Hezbollah calls day of protest against Lebanon’s government",
-          "url": "https://www.aljazeera.com/news/2026/12/10/hezbollah-calls-for-day-of-protest-against-the-government-in-lebanon?traffic_source=rss",
-          "published_at": "2026-12-10T10:56:29+00:00"
         }
       ]
     },
@@ -185,7 +213,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T00:00:00+00:00",
-      "updated_at": "2026-12-13T12:52:05.087646+00:00",
+      "updated_at": "2026-12-13T15:54:05.674241+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -226,7 +254,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T16:27:37+00:00",
-      "updated_at": "2026-12-13T12:52:05.087656+00:00",
+      "updated_at": "2026-12-13T15:54:05.674255+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -266,7 +294,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T15:05:46+00:00",
-      "updated_at": "2026-12-13T12:52:05.087667+00:00",
+      "updated_at": "2026-12-13T15:54:05.674273+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -306,7 +334,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T09:18:58+00:00",
-      "updated_at": "2026-12-13T12:52:05.087680+00:00",
+      "updated_at": "2026-12-13T15:54:05.674302+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -348,7 +376,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T09:13:31+00:00",
-      "updated_at": "2026-12-13T12:52:05.087690+00:00",
+      "updated_at": "2026-12-13T15:54:05.674320+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -390,7 +418,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T00:00:00+00:00",
-      "updated_at": "2026-12-13T12:52:05.087699+00:00",
+      "updated_at": "2026-12-13T15:54:05.674333+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -431,7 +459,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T17:03:26+00:00",
-      "updated_at": "2026-12-13T12:52:05.087714+00:00",
+      "updated_at": "2026-12-13T15:54:05.674346+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -472,7 +500,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T16:57:34+00:00",
-      "updated_at": "2026-12-13T12:52:05.087731+00:00",
+      "updated_at": "2026-12-13T15:54:05.674358+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -512,7 +540,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T07:29:54+00:00",
-      "updated_at": "2026-12-13T12:52:05.087743+00:00",
+      "updated_at": "2026-12-13T15:54:05.674375+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -553,7 +581,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T05:04:56+00:00",
-      "updated_at": "2026-12-13T12:52:05.087752+00:00",
+      "updated_at": "2026-12-13T15:54:05.674388+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -596,7 +624,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T01:42:30+00:00",
-      "updated_at": "2026-12-13T12:52:05.087761+00:00",
+      "updated_at": "2026-12-13T15:54:05.674400+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -639,7 +667,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T21:23:28+00:00",
-      "updated_at": "2026-12-13T12:52:05.087770+00:00",
+      "updated_at": "2026-12-13T15:54:05.674412+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -679,7 +707,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T20:12:28+00:00",
-      "updated_at": "2026-12-13T12:52:05.087780+00:00",
+      "updated_at": "2026-12-13T15:54:05.674424+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -720,7 +748,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:18:59+00:00",
-      "updated_at": "2026-12-13T12:52:05.087789+00:00",
+      "updated_at": "2026-12-13T15:54:05.674437+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -762,7 +790,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T23:29:12+00:00",
-      "updated_at": "2026-12-13T12:52:05.087801+00:00",
+      "updated_at": "2026-12-13T15:54:05.674451+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -804,7 +832,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T16:47:57+00:00",
-      "updated_at": "2026-12-13T12:52:05.087810+00:00",
+      "updated_at": "2026-12-13T15:54:05.674464+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -848,7 +876,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T10:33:42+00:00",
-      "updated_at": "2026-12-13T12:52:05.087819+00:00",
+      "updated_at": "2026-12-13T15:54:05.674477+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -887,7 +915,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T17:18:43+00:00",
-      "updated_at": "2026-12-13T12:52:05.087828+00:00",
+      "updated_at": "2026-12-13T15:54:05.674490+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -898,8 +926,8 @@
       ]
     },
     {
-      "id": "f7f3e64fa848e1d9",
-      "signature": "f7f3e64fa848e1d9",
+      "id": "3e380966b21ddc5e",
+      "signature": "3e380966b21ddc5e",
       "labels": [
         "複数社一致"
       ],
@@ -911,60 +939,22 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Was a former NFL player the victim of a serial killer? Here’s what we know",
+      "title": "Real estate transactions for Sunday, December 13, 2026",
       "source_count": 3,
       "regions": [
         "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-13T11:15:00+00:00",
-      "updated_at": "2026-12-13T12:52:05.087859+00:00",
+      "latest_at": "2026-12-13T15:45:00+00:00",
+      "updated_at": "2026-12-13T15:54:05.674528+00:00",
       "sources": [
         {
-          "source": "The Oregonian",
-          "title": "Was a former NFL player the victim of a serial killer? Here’s what we know",
-          "url": "https://www.oregonlive.com/trending/2026/12/was-a-former-nfl-player-the-victim-of-a-serial-killer-heres-what-we-know.html-2",
-          "published_at": "2026-12-13T11:15:00+00:00"
+          "source": "The Post and Courier",
+          "title": "Real estate transactions for Sunday, December 13, 2026",
+          "url": "https://www.postandcourier.com/real-estate-transactions-for-sunday-december-13-2026/article_92743f6d-0432-4044-90de-1e8383b9836c.html",
+          "published_at": "2026-12-13T15:45:00+00:00"
         },
-        {
-          "source": "Cleveland.com",
-          "title": "Was a former NFL player the victim of a serial killer? Here’s what we know",
-          "url": "https://www.cleveland.com/sports/2026/12/was-a-former-nfl-player-the-victim-of-a-serial-killer-heres-what-we-know.html-2",
-          "published_at": "2026-12-13T11:15:00+00:00"
-        },
-        {
-          "source": "MassLive",
-          "title": "Was a former NFL player the victim of a serial killer? Here’s what we know",
-          "url": "https://www.masslive.com/sports/2026/12/was-a-former-nfl-player-the-victim-of-a-serial-killer-heres-what-we-know.html-2",
-          "published_at": "2026-12-13T11:15:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "9504d19ebe3f922b",
-      "signature": "9504d19ebe3f922b",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Television and radio – Dec. 13, 2026",
-      "source_count": 3,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-13T10:05:58+00:00",
-      "updated_at": "2026-12-13T12:52:05.087898+00:00",
-      "sources": [
         {
           "source": "Honolulu Star-Advertiser",
           "title": "Television and radio – Dec. 13, 2026",
@@ -994,24 +984,170 @@
           "title": "Alaska sports scoreboard: Dec. 12, 2026",
           "url": "https://www.adn.com/sports/2026/12/13/alaska-sports-scoreboard-dec-12-2026/",
           "published_at": "2026-12-13T05:13:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b77dff1567fa3052",
+      "signature": "b77dff1567fa3052",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Lee Majors, star of ‘The Six Million Dollar Man’ and ‘The Fall Guy,’ dies at 87",
+      "source_count": 3,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-13T15:35:43+00:00",
+      "updated_at": "2026-12-13T15:54:05.674553+00:00",
+      "sources": [
+        {
+          "source": "Las Vegas Review-Journal",
+          "title": "Lee Majors, star of ‘The Six Million Dollar Man’ and ‘The Fall Guy,’ dies at 87",
+          "url": "https://www.reviewjournal.com/news/nation-and-world/lee-majors-star-of-the-six-million-dollar-man-and-the-fall-guy-dies-at-87-3926496/",
+          "published_at": "2026-12-13T15:35:43+00:00"
         },
         {
-          "source": "The Post and Courier",
-          "title": "Dear Abby for December 13, 2026",
-          "url": "https://www.postandcourier.com/features/dear-abby-for-december-13-2026/article_5d7ac7b5-b54b-4404-8075-1c01d791d09e.html",
-          "published_at": "2026-12-13T05:00:00+00:00"
+          "source": "Anchorage Daily News",
+          "title": "Lee Majors, star of ‘The Six Million Dollar Man’ and ‘The Fall Guy,’ dies at 87",
+          "url": "https://www.adn.com/nation-world/2026/12/13/lee-majors-star-of-the-six-million-dollar-man-and-the-fall-guy-dies-at-87/",
+          "published_at": "2026-12-13T15:33:36+00:00"
         },
         {
-          "source": "The Post and Courier",
-          "title": "Deaths and Funerals for Sunday, December 13, 2026",
-          "url": "https://www.postandcourier.com/news/obituaries/deaths-and-funerals-for-sunday-december-13-2026/article_7b398582-a468-4b41-8a25-b23f41e72bd1.html",
-          "published_at": "2026-12-13T05:00:00+00:00"
+          "source": "Bangor Daily News",
+          "title": "Lee Majors, star of ‘The Six Million Dollar Man’ and ‘The Fall Guy,’ dies at 87",
+          "url": "https://www.bangordailynews.com/2026/12/13/nation/lee-majors-star-of-the-six-million-dollar-man-and-the-fall-guy-dies-at-87/",
+          "published_at": "2026-12-13T15:00:37+00:00"
+        }
+      ]
+    },
+    {
+      "id": "f7f3e64fa848e1d9",
+      "signature": "f7f3e64fa848e1d9",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Was a former NFL player the victim of a serial killer? Here’s what we know",
+      "source_count": 3,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-13T11:15:00+00:00",
+      "updated_at": "2026-12-13T15:54:05.674574+00:00",
+      "sources": [
+        {
+          "source": "The Oregonian",
+          "title": "Was a former NFL player the victim of a serial killer? Here’s what we know",
+          "url": "https://www.oregonlive.com/trending/2026/12/was-a-former-nfl-player-the-victim-of-a-serial-killer-heres-what-we-know.html-2",
+          "published_at": "2026-12-13T11:15:00+00:00"
         },
         {
-          "source": "The Post and Courier",
-          "title": "Deaths Summary for Sunday, December 13, 2026",
-          "url": "https://www.postandcourier.com/news/obituaries/deaths-summary-for-sunday-december-13-2026/article_86527ebd-9e94-4f8e-8540-32ac3990de0a.html",
-          "published_at": "2026-12-13T05:00:00+00:00"
+          "source": "Cleveland.com",
+          "title": "Was a former NFL player the victim of a serial killer? Here’s what we know",
+          "url": "https://www.cleveland.com/sports/2026/12/was-a-former-nfl-player-the-victim-of-a-serial-killer-heres-what-we-know.html-2",
+          "published_at": "2026-12-13T11:15:00+00:00"
+        },
+        {
+          "source": "MassLive",
+          "title": "Was a former NFL player the victim of a serial killer? Here’s what we know",
+          "url": "https://www.masslive.com/sports/2026/12/was-a-former-nfl-player-the-victim-of-a-serial-killer-heres-what-we-know.html-2",
+          "published_at": "2026-12-13T11:15:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "db471b3fce42e1ce",
+      "signature": "db471b3fce42e1ce",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Banks scramble to block a credit card rate cap as Washington eyes a crackdown",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-13T15:37:29+00:00",
+      "updated_at": "2026-12-13T15:54:05.674590+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "Banks scramble to block a credit card rate cap as Washington eyes a crackdown",
+          "url": "https://www.adn.com/nation-world/2026/12/13/banks-scramble-to-block-a-credit-card-rate-cap-as-washington-eyes-a-crackdown/",
+          "published_at": "2026-12-13T15:37:29+00:00"
+        },
+        {
+          "source": "Bangor Daily News",
+          "title": "Banks scramble to block a credit card rate cap as Washington eyes a crackdown",
+          "url": "https://www.bangordailynews.com/2026/12/13/uncategorized/banks-scramble-to-block-a-credit-card-rate-cap-as-washington-eyes-a-crackdown/",
+          "published_at": "2026-12-13T12:51:56+00:00"
+        }
+      ]
+    },
+    {
+      "id": "a27ce035c666c905",
+      "signature": "a27ce035c666c905",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Cleveland Browns' Deshaun Watson gets 'courage' award? Sickening",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-13T15:30:00+00:00",
+      "updated_at": "2026-12-13T15:54:05.674606+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Cleveland Browns' Deshaun Watson gets 'courage' award? Sickening",
+          "url": "https://www.stltoday.com/sports/professional/nfl/article_d79da7e0-3806-57d2-9cb0-78a57657a34f.html",
+          "published_at": "2026-12-13T15:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Cleveland Browns' Deshaun Watson gets 'courage' award? Sickening",
+          "url": "https://buffalonews.com/sports/professional/nfl/article_ba92cb8b-dcd8-5db1-9807-c8d49c29425e.html",
+          "published_at": "2026-12-13T15:30:00+00:00"
         }
       ]
     },
@@ -1037,7 +1173,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-13T12:30:00+00:00",
-      "updated_at": "2026-12-13T12:52:05.087915+00:00",
+      "updated_at": "2026-12-13T15:54:05.674627+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1082,7 +1218,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-12T14:58:44+00:00",
-      "updated_at": "2026-12-13T12:52:05.087928+00:00",
+      "updated_at": "2026-12-13T15:54:05.674644+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1095,45 +1231,6 @@
           "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
           "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-12T12:44:39+00:00"
-        }
-      ]
-    },
-    {
-      "id": "699cb4bf8f3d807e",
-      "signature": "699cb4bf8f3d807e",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Can Gadi Eisenkot deliver political change in Israel?",
-      "source_count": 2,
-      "regions": [
-        "世界",
-        "中東"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-11T20:31:19+00:00",
-      "updated_at": "2026-12-13T12:52:05.087939+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Can Gadi Eisenkot deliver political change in Israel?",
-          "url": "https://www.aljazeera.com/video/inside-story/2026/12/11/can-gadi-eisenkot-deliver-political-change-in-israel?traffic_source=rss",
-          "published_at": "2026-12-11T20:31:19+00:00"
-        },
-        {
-          "source": "BBC Middle East",
-          "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
-          "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-11T00:12:22+00:00"
         }
       ]
     },
@@ -1160,7 +1257,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T17:44:45+00:00",
-      "updated_at": "2026-12-13T12:52:05.087952+00:00",
+      "updated_at": "2026-12-13T15:54:05.674660+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1198,7 +1295,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T09:57:12+00:00",
-      "updated_at": "2026-12-13T12:52:05.087966+00:00",
+      "updated_at": "2026-12-13T15:54:05.674676+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
