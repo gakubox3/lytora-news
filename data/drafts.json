@@ -1,13 +1,154 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-14T16:27:04.950404+00:00",
+  "generated_at": "2026-12-14T19:07:04.309563+00:00",
   "api_usage": {
     "date": "2026-12-14",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 47,
+  "count": 55,
   "drafts": [
+    {
+      "id": "b2b369655abd6002",
+      "signature": "b2b369655abd6002",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "OPEC can deal with instability from conflict in Iran and Yemen: Al Ghais",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Yemen"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-14T18:51:56+00:00",
+      "updated_at": "2026-12-14T19:07:04.308948+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "OPEC can deal with instability from conflict in Iran and Yemen: Al Ghais",
+          "url": "https://www.aljazeera.com/news/2026/12/14/opec-can-deal-with-instability-from-conflict-in-iran-and-yemen-al-ghais?traffic_source=rss",
+          "published_at": "2026-12-14T18:51:56+00:00"
+        }
+      ]
+    },
+    {
+      "id": "5a50f923954232d9",
+      "signature": "5a50f923954232d9",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "ザンビア大統領は民主主義の寵児から「冷酷な独裁者」へ変貌したのか",
+      "summary_ja": "野党の逮捕やカトリック教会との緊張関係が、ザンビアの民主主義の将来に対する懸念を引き起こしていると報じられている。BBC Africaによる報道で、大統領の政治姿勢を巡る懸念が示されている。",
+      "check": {
+        "agreed": [
+          "ザンビアの大統領に関して民主主義の将来に対する懸念が生じている点",
+          "野党の逮捕やカトリック教会との緊張が問題視されている点"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "他メディアとの比較データがないため、他の報道における一致点や食い違い"
+        ]
+      },
+      "title": "Has Zambia's president gone from democratic darling to 'ruthless autocrat'?",
+      "source_count": 1,
+      "regions": [
+        "アフリカ"
+      ],
+      "countries": [
+        "Zambia"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-14T17:53:53+00:00",
+      "updated_at": "2026-12-14T19:07:04.308975+00:00",
+      "sources": [
+        {
+          "source": "BBC Africa",
+          "title": "Has Zambia's president gone from democratic darling to 'ruthless autocrat'?",
+          "url": "https://www.bbc.co.uk/news/articles/crz9dln5z720o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-14T17:53:53+00:00"
+        }
+      ]
+    },
+    {
+      "id": "e663157c73276007",
+      "signature": "e663157c73276007",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Raffensperger, who stood up to Trump after 2020 election, will work to recruit conservative leaders",
+      "source_count": 1,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [
+        "Georgia"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-14T16:52:25+00:00",
+      "updated_at": "2026-12-14T19:07:04.308989+00:00",
+      "sources": [
+        {
+          "source": "Bangor Daily News",
+          "title": "Raffensperger, who stood up to Trump after 2020 election, will work to recruit conservative leaders",
+          "url": "https://www.bangordailynews.com/2026/12/14/nation/raffensperger-who-stood-up-to-trump-after-2020-election-will-work-to-recruit-conservative-leaders/",
+          "published_at": "2026-12-14T16:52:25+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b401180c744261aa",
+      "signature": "b401180c744261aa",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "India says sailors missing after attack on UAE boat near Oman",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Oman"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-14T16:42:25+00:00",
+      "updated_at": "2026-12-14T19:07:04.309001+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "India says sailors missing after attack on UAE boat near Oman",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/india-says-sailors-missing-after-attack-on-uae-boat-near-oman?traffic_source=rss",
+          "published_at": "2026-12-14T16:42:25+00:00"
+        }
+      ]
+    },
     {
       "id": "f04ef5d6fe32d978",
       "signature": "f04ef5d6fe32d978",
@@ -32,7 +173,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T13:56:38+00:00",
-      "updated_at": "2026-12-14T16:27:04.949927+00:00",
+      "updated_at": "2026-12-14T19:07:04.309015+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -72,7 +213,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T13:49:17+00:00",
-      "updated_at": "2026-12-14T16:27:04.949964+00:00",
+      "updated_at": "2026-12-14T19:07:04.309027+00:00",
       "sources": [
         {
           "source": "Bangor Daily News",
@@ -106,7 +247,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T12:23:52+00:00",
-      "updated_at": "2026-12-14T16:27:04.949976+00:00",
+      "updated_at": "2026-12-14T19:07:04.309037+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -140,7 +281,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T11:58:35+00:00",
-      "updated_at": "2026-12-14T16:27:04.949985+00:00",
+      "updated_at": "2026-12-14T19:07:04.309050+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -174,7 +315,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T11:48:32+00:00",
-      "updated_at": "2026-12-14T16:27:04.949994+00:00",
+      "updated_at": "2026-12-14T19:07:04.309059+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -208,52 +349,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T07:58:46+00:00",
-      "updated_at": "2026-12-14T16:27:04.950003+00:00",
+      "updated_at": "2026-12-14T19:07:04.309067+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "World chess champion Sindarov given a grand welcome back in Uzbekistan",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/world-chess-champion-sindarov-given-a-grand-welcome-back-in-uzbekistan?traffic_source=rss",
           "published_at": "2026-12-14T07:58:46+00:00"
-        }
-      ]
-    },
-    {
-      "id": "5a50f923954232d9",
-      "signature": "5a50f923954232d9",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "ザンビア大統領は民主主義の寵児から「冷酷な独裁者」へ変貌したのか",
-      "summary_ja": "野党の逮捕やカトリック教会との緊張関係が、ザンビアの民主主義の将来に対する懸念を引き起こしていると報じられている。BBC Africaによる報道で、大統領の政治姿勢を巡る懸念が示されている。",
-      "check": {
-        "agreed": [
-          "ザンビアの大統領に関して民主主義の将来に対する懸念が生じている点",
-          "野党の逮捕やカトリック教会との緊張が問題視されている点"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "他メディアとの比較データがないため、他の報道における一致点や食い違い"
-        ]
-      },
-      "title": "Has Zambia's president gone from democratic darling to 'ruthless autocrat'?",
-      "source_count": 1,
-      "regions": [
-        "アフリカ"
-      ],
-      "countries": [
-        "Zambia"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-14T00:28:12+00:00",
-      "updated_at": "2026-12-14T16:27:04.950013+00:00",
-      "sources": [
-        {
-          "source": "BBC Africa",
-          "title": "Has Zambia's president gone from democratic darling to 'ruthless autocrat'?",
-          "url": "https://www.bbc.co.uk/news/articles/crz9dln5z720o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-14T00:28:12+00:00"
         }
       ]
     },
@@ -289,7 +391,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T00:00:00+00:00",
-      "updated_at": "2026-12-14T16:27:04.950026+00:00",
+      "updated_at": "2026-12-14T19:07:04.309075+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -329,7 +431,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T18:35:22+00:00",
-      "updated_at": "2026-12-14T16:27:04.950035+00:00",
+      "updated_at": "2026-12-14T19:07:04.309085+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -370,7 +472,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T16:41:14+00:00",
-      "updated_at": "2026-12-14T16:27:04.950044+00:00",
+      "updated_at": "2026-12-14T19:07:04.309094+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -412,7 +514,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T13:54:56+00:00",
-      "updated_at": "2026-12-14T16:27:04.950052+00:00",
+      "updated_at": "2026-12-14T19:07:04.309102+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -451,7 +553,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T10:53:09+00:00",
-      "updated_at": "2026-12-14T16:27:04.950060+00:00",
+      "updated_at": "2026-12-14T19:07:04.309110+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -485,7 +587,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T08:05:08+00:00",
-      "updated_at": "2026-12-14T16:27:04.950068+00:00",
+      "updated_at": "2026-12-14T19:07:04.309118+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -523,7 +625,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T06:28:21+00:00",
-      "updated_at": "2026-12-14T16:27:04.950075+00:00",
+      "updated_at": "2026-12-14T19:07:04.309126+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -564,7 +666,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T06:25:30+00:00",
-      "updated_at": "2026-12-14T16:27:04.950083+00:00",
+      "updated_at": "2026-12-14T19:07:04.309134+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -605,7 +707,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T00:00:00+00:00",
-      "updated_at": "2026-12-14T16:27:04.950091+00:00",
+      "updated_at": "2026-12-14T19:07:04.309142+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -646,7 +748,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T16:27:37+00:00",
-      "updated_at": "2026-12-14T16:27:04.950099+00:00",
+      "updated_at": "2026-12-14T19:07:04.309150+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -686,7 +788,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T15:05:46+00:00",
-      "updated_at": "2026-12-14T16:27:04.950107+00:00",
+      "updated_at": "2026-12-14T19:07:04.309159+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -726,7 +828,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T09:18:58+00:00",
-      "updated_at": "2026-12-14T16:27:04.950114+00:00",
+      "updated_at": "2026-12-14T19:07:04.309167+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -768,7 +870,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T09:13:31+00:00",
-      "updated_at": "2026-12-14T16:27:04.950123+00:00",
+      "updated_at": "2026-12-14T19:07:04.309175+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -810,7 +912,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T00:00:00+00:00",
-      "updated_at": "2026-12-14T16:27:04.950130+00:00",
+      "updated_at": "2026-12-14T19:07:04.309185+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -851,54 +953,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T17:03:26+00:00",
-      "updated_at": "2026-12-14T16:27:04.950141+00:00",
+      "updated_at": "2026-12-14T19:07:04.309193+00:00",
       "sources": [
         {
           "source": "BBC Asia",
           "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
           "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-11T17:03:26+00:00"
-        }
-      ]
-    },
-    {
-      "id": "1c03d363c3d6b5f8",
-      "signature": "1c03d363c3d6b5f8",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "微妙なバランス：レバノンでヒズボラと政府の立場が硬化",
-      "summary_ja": "レバノンにおいて、ヒズボラと政府の双方が強硬な姿勢を示していることが報じられている。武器と武装解除をめぐる対立が拡大している状況である。ヒズボラと政府の修辞（レトリック）から、対立が発生する可能性が示唆されている。公開された情報によると、これらの一連の動向は2026年12月11日に伝えられた。",
-      "check": {
-        "agreed": [
-          "レバノンにおいてヒズボラと政府の立場が硬化していること",
-          "武器や武装解除をめぐる紛争・対立が拡大していること",
-          "対立や衝突（コンフフロントレーション）が発生する可能性が示唆されていること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "対立が実際に武力衝突に発展するかどうか",
-          "具体的な武装解除の期限や政府側の具体的な措置内容"
-        ]
-      },
-      "title": "Walking a fine line: Hezbollah and government positions harden in Lebanon",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Lebanon"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-11T16:57:34+00:00",
-      "updated_at": "2026-12-14T16:27:04.950149+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Walking a fine line: Hezbollah and government positions harden in Lebanon",
-          "url": "https://www.aljazeera.com/news/2026/12/11/hezbollah-government-lebanon-positions-harden?traffic_source=rss",
-          "published_at": "2026-12-11T16:57:34+00:00"
         }
       ]
     },
@@ -932,7 +993,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T07:29:54+00:00",
-      "updated_at": "2026-12-14T16:27:04.950157+00:00",
+      "updated_at": "2026-12-14T19:07:04.309202+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -973,7 +1034,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:18:59+00:00",
-      "updated_at": "2026-12-14T16:27:04.950164+00:00",
+      "updated_at": "2026-12-14T19:07:04.309210+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1015,7 +1076,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T16:47:57+00:00",
-      "updated_at": "2026-12-14T16:27:04.950172+00:00",
+      "updated_at": "2026-12-14T19:07:04.309219+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1059,7 +1120,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T10:33:42+00:00",
-      "updated_at": "2026-12-14T16:27:04.950179+00:00",
+      "updated_at": "2026-12-14T19:07:04.309227+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1070,8 +1131,8 @@
       ]
     },
     {
-      "id": "4f42a78f82a69d26",
-      "signature": "4f42a78f82a69d26",
+      "id": "01d4dcf87627dd79",
+      "signature": "01d4dcf87627dd79",
       "labels": [
         "複数社一致"
       ],
@@ -1083,8 +1144,8 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-      "source_count": 3,
+      "title": "Earthquake in northwest China kills at least 62, damages homes",
+      "source_count": 5,
       "regions": [
         "アジア",
         "アメリカ",
@@ -1092,9 +1153,15 @@
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-14T15:03:43+00:00",
-      "updated_at": "2026-12-14T16:27:04.950197+00:00",
+      "latest_at": "2026-12-14T17:00:00+00:00",
+      "updated_at": "2026-12-14T19:07:04.309254+00:00",
       "sources": [
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Earthquake in northwest China kills at least 62, damages homes",
+          "url": "https://www.staradvertiser.com/2026/12/14/breaking-news/earthquake-in-northwest-china-kills-at-least-62-damages-homes/",
+          "published_at": "2026-12-14T17:00:00+00:00"
+        },
         {
           "source": "BBC Asia",
           "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
@@ -1108,6 +1175,12 @@
           "published_at": "2026-12-14T13:52:17+00:00"
         },
         {
+          "source": "The Guardian World",
+          "title": "China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures",
+          "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
+          "published_at": "2026-12-14T12:09:25+00:00"
+        },
+        {
           "source": "Al Jazeera English",
           "title": "China earthquake kills at least 61: Why Gansu region is so vulnerable",
           "url": "https://www.aljazeera.com/news/2026/12/14/china-earthquake-kills-at-least-61-why-gansu-region-is-so-vulnerable?traffic_source=rss",
@@ -1118,6 +1191,139 @@
           "title": "Earthquake in northwest China kills at least 61 people",
           "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss",
           "published_at": "2026-12-14T03:02:15+00:00"
+        }
+      ]
+    },
+    {
+      "id": "72da85bbf8d4b5da",
+      "signature": "72da85bbf8d4b5da",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "China’s Xi calls for ‘unfettered trade’ as G20 summit opens under Trump in Florida",
+      "source_count": 3,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-14T18:56:58+00:00",
+      "updated_at": "2026-12-14T19:07:04.309270+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "China’s Xi calls for ‘unfettered trade’ as G20 summit opens under Trump in Florida",
+          "url": "https://www.adn.com/nation-world/2026/12/14/chinas-xi-calls-for-unfettered-trade-as-g20-summit-opens-under-trump-in-florida/",
+          "published_at": "2026-12-14T18:56:58+00:00"
+        },
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "China’s Xi calls for ‘unfettered trade’ as G20 summit opens under Trump in Florida",
+          "url": "https://www.inquirer.com/news/nation-world/trump-g20-summit-miami-doral-china-putin-20261214.html",
+          "published_at": "2026-12-14T18:26:09+00:00"
+        },
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Trump opens G20 Florida summit amid trade push, Ukraine rift",
+          "url": "https://www.staradvertiser.com/2026/12/14/breaking-news/trump-opens-g20-florida-summit-amid-trade-push-ukraine-rift/",
+          "published_at": "2026-12-14T17:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c2824e176597c4f6",
+      "signature": "c2824e176597c4f6",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Supreme Court declines to hear challenges to laws requiring Ten Commandments in public schools",
+      "source_count": 3,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-14T18:48:49+00:00",
+      "updated_at": "2026-12-14T19:07:04.309285+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "Supreme Court declines to hear challenges to laws requiring Ten Commandments in public schools",
+          "url": "https://www.adn.com/nation-world/2026/12/14/supreme-court-declines-to-hear-challenges-to-laws-requiring-ten-commandments-in-public-schools/",
+          "published_at": "2026-12-14T18:48:49+00:00"
+        },
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Supreme Court rebuffs challenges to laws in 2 states requiring Ten Commandments in public schools",
+          "url": "https://www.inquirer.com/politics/nation/supreme-court-ten-commandments-schools-20261214.html",
+          "published_at": "2026-12-14T18:34:41+00:00"
+        },
+        {
+          "source": "Bangor Daily News",
+          "title": "Supreme Court rebuffs challenge to laws requiring Ten Commandments in public schools",
+          "url": "https://www.bangordailynews.com/2026/12/14/nation/supreme-court-rebuffs-challenge-to-laws-requiring-ten-commandments-in-public-schools/",
+          "published_at": "2026-12-14T15:06:47+00:00"
+        }
+      ]
+    },
+    {
+      "id": "88a16998bb0fd9a3",
+      "signature": "88a16998bb0fd9a3",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Former Canadian Prime Minister Paul Martin has died at 88",
+      "source_count": 3,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-14T18:04:47+00:00",
+      "updated_at": "2026-12-14T19:07:04.309300+00:00",
+      "sources": [
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Former Canadian Prime Minister Paul Martin has died at 88",
+          "url": "https://www.inquirer.com/obituaries/canada-prime-minister-paul-martin-20261214.html",
+          "published_at": "2026-12-14T18:04:47+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Former Canadian Prime Minister and G20 pioneer Paul Martin dies at 88",
+          "url": "https://www.aljazeera.com/news/2026/12/14/former-canadian-prime-minister-and-g20-pioneer-paul-martin-dies-at-88?traffic_source=rss",
+          "published_at": "2026-12-14T01:27:34+00:00"
+        },
+        {
+          "source": "The Guardian World",
+          "title": "Paul Martin, former Canadian PM and ‘father of G20’, dies aged 88",
+          "url": "https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88",
+          "published_at": "2026-12-14T01:24:02+00:00"
         }
       ]
     },
@@ -1144,7 +1350,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T09:57:54+00:00",
-      "updated_at": "2026-12-14T16:27:04.950214+00:00",
+      "updated_at": "2026-12-14T19:07:04.309318+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1173,8 +1379,8 @@
       ]
     },
     {
-      "id": "21318279de52f58f",
-      "signature": "21318279de52f58f",
+      "id": "244e675addb9cd93",
+      "signature": "244e675addb9cd93",
       "labels": [
         "複数社一致"
       ],
@@ -1186,27 +1392,293 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Supreme Court rebuffs challenges to laws in 2 states requiring Ten Commandments in public schools",
+      "title": "Russia announces 3 holiday ceasefires in Ukraine, warning it will respond if Kyiv continues fighting",
       "source_count": 2,
       "regions": [
         "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-14T16:16:10+00:00",
-      "updated_at": "2026-12-14T16:27:04.950225+00:00",
+      "latest_at": "2026-12-14T18:53:13+00:00",
+      "updated_at": "2026-12-14T19:07:04.309330+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "Russia announces 3 holiday ceasefires in Ukraine, warning it will respond if Kyiv continues fighting",
+          "url": "https://www.adn.com/nation-world/2026/12/14/russia-announces-3-holiday-ceasefires-in-ukraine-warning-it-will-respond-if-kyiv-continues-fighting/",
+          "published_at": "2026-12-14T18:53:13+00:00"
+        },
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Russia announces 3 holiday ceasefires in Ukraine, warning it will respond if Kyiv fights on",
+          "url": "https://www.inquirer.com/news/nation-world/russia-ukraine-war-holiday-ceasefires-20261214.html",
+          "published_at": "2026-12-14T18:17:27+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1659fd999c339785",
+      "signature": "1659fd999c339785",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Billionaire Warren Buffett leaves money for his family and all the longtime employees at his HQ",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-14T18:52:21+00:00",
+      "updated_at": "2026-12-14T19:07:04.309341+00:00",
       "sources": [
         {
           "source": "The Philadelphia Inquirer",
-          "title": "Supreme Court rebuffs challenges to laws in 2 states requiring Ten Commandments in public schools",
-          "url": "https://www.inquirer.com/politics/nation/supreme-court-ten-commandments-schools-20261214.html",
-          "published_at": "2026-12-14T16:16:10+00:00"
+          "title": "Billionaire Warren Buffett leaves money for his family and all the longtime employees at his HQ",
+          "url": "https://www.inquirer.com/business/warren-buffett-berkshire-hathaway-will-inheritance-philanthropy-20261214.html",
+          "published_at": "2026-12-14T18:52:21+00:00"
         },
         {
           "source": "Bangor Daily News",
-          "title": "Supreme Court rebuffs challenge to laws requiring Ten Commandments in public schools",
-          "url": "https://www.bangordailynews.com/2026/12/14/nation/supreme-court-rebuffs-challenge-to-laws-requiring-ten-commandments-in-public-schools/",
-          "published_at": "2026-12-14T15:06:47+00:00"
+          "title": "Billionaire Warren Buffett’s will sets aside money for all the longtime employees at his HQ",
+          "url": "https://www.bangordailynews.com/2026/12/14/nation/billionaire-warren-buffetts-will-sets-aside-money-for-all-the-longtime-employees-at-his-hq/",
+          "published_at": "2026-12-14T16:25:10+00:00"
+        }
+      ]
+    },
+    {
+      "id": "cc41a1e27aee01b8",
+      "signature": "cc41a1e27aee01b8",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Jake Dickert tried to rule two kingdoms. Wake Forest kicked him off its throne",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-14T18:30:00+00:00",
+      "updated_at": "2026-12-14T19:07:04.309353+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Jake Dickert tried to rule two kingdoms. Wake Forest kicked him off its throne",
+          "url": "https://www.stltoday.com/sports/college/football/article_3f8c7f41-fe3a-5405-9b6e-d71260c8b46c.html",
+          "published_at": "2026-12-14T18:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Jake Dickert tried to rule two kingdoms. Wake Forest kicked him off its throne",
+          "url": "https://buffalonews.com/sports/college/football/article_969bb594-aa39-5a1b-984a-5dca6cf5896a.html",
+          "published_at": "2026-12-14T18:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d6c08a42f98c9901",
+      "signature": "d6c08a42f98c9901",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Lee Majors, 'Fall Guy' and 'Six Million Dollar Man' star, dies at 87",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-14T17:54:00+00:00",
+      "updated_at": "2026-12-14T19:07:04.309364+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Lee Majors, 'Fall Guy' and 'Six Million Dollar Man' star, dies at 87",
+          "url": "https://www.stltoday.com/life-entertainment/nation-world/movies-tv/article_4befc834-6919-50c5-8f89-d1f7022819cc.html",
+          "published_at": "2026-12-14T17:54:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Lee Majors, 'Fall Guy' and 'Six Million Dollar Man' star, dies at 87",
+          "url": "https://buffalonews.com/life-entertainment/nation-world/movies-tv/article_b62da577-4526-5a7c-86eb-e0a62c57bfa6.html",
+          "published_at": "2026-12-14T17:54:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "40b828dfe844917b",
+      "signature": "40b828dfe844917b",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Judge rules that 17-year-old charged in Brooklyn subway killing should be tried in adult court",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-14T17:52:37+00:00",
+      "updated_at": "2026-12-14T19:07:04.309374+00:00",
+      "sources": [
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Judge rules that 17-year-old charged in Brooklyn subway killing should be tried in adult court",
+          "url": "https://www.inquirer.com/news/nation-world/liang-jiecai-subway-beating-death-nyc-20261214.html",
+          "published_at": "2026-12-14T17:52:37+00:00"
+        },
+        {
+          "source": "Anchorage Daily News",
+          "title": "Judge rules that 17-year-old charged in Brooklyn subway killing should be tried in adult court",
+          "url": "https://www.adn.com/nation-world/2026/12/14/a-17-year-old-faces-arraignment-on-murder-charges-in-chinese-immigrants-nyc-subway-beating-death/",
+          "published_at": "2026-12-14T14:03:01+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9a7afd3bb7c8db57",
+      "signature": "9a7afd3bb7c8db57",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Survey: 62% of Gen Z report a holiday spending spiral, more than 3 times the rate of Boomers",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-14T17:30:08+00:00",
+      "updated_at": "2026-12-14T19:07:04.309385+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Survey: 62% of Gen Z report a holiday spending spiral, more than 3 times the rate of Boomers",
+          "url": "https://www.stltoday.com/news/nation-world/business/personal-finance/article_b6129893-4e6b-5fe4-a9c1-99feceb55048.html",
+          "published_at": "2026-12-14T17:30:08+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Survey: 62% of Gen Z report a holiday spending spiral, more than 3 times the rate of Boomers",
+          "url": "https://buffalonews.com/news/nation-world/business/personal-finance/article_17d689ae-6e47-5c6d-8dd8-8dd6368a0a8c.html",
+          "published_at": "2026-12-14T17:30:08+00:00"
+        }
+      ]
+    },
+    {
+      "id": "96322d7630feae49",
+      "signature": "96322d7630feae49",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "The best and worst Christmas rom-coms of 2026",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-14T17:30:00+00:00",
+      "updated_at": "2026-12-14T19:07:04.309396+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "The best and worst Christmas rom-coms of 2026",
+          "url": "https://www.stltoday.com/life-entertainment/nation-world/movies-tv/article_9cf51d16-eb92-56f7-b881-b6f9da46b4fc.html",
+          "published_at": "2026-12-14T17:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "The best and worst Christmas rom-coms of 2026",
+          "url": "https://buffalonews.com/life-entertainment/nation-world/movies-tv/article_14791698-727b-5ac6-b42c-81eff0228a5f.html",
+          "published_at": "2026-12-14T17:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1361dd3d9b9f0c38",
+      "signature": "1361dd3d9b9f0c38",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Creatine is no longer just for bodybuilders. Why has it become popular?",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-14T17:00:08+00:00",
+      "updated_at": "2026-12-14T19:07:04.309407+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Creatine is no longer just for bodybuilders. Why has it become popular?",
+          "url": "https://www.stltoday.com/life-entertainment/nation-world/wellness/article_bbf5ecbd-23e6-5f56-b598-939290ab9cae.html",
+          "published_at": "2026-12-14T17:00:08+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Creatine is no longer just for bodybuilders. Why has it become popular?",
+          "url": "https://buffalonews.com/life-entertainment/nation-world/wellness/article_48ae0816-1b40-5f6a-a46d-128d2253e81f.html",
+          "published_at": "2026-12-14T17:00:08+00:00"
         }
       ]
     },
@@ -1233,7 +1705,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T16:03:48+00:00",
-      "updated_at": "2026-12-14T16:27:04.950236+00:00",
+      "updated_at": "2026-12-14T19:07:04.309418+00:00",
       "sources": [
         {
           "source": "Las Vegas Review-Journal",
@@ -1272,7 +1744,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T16:03:02+00:00",
-      "updated_at": "2026-12-14T16:27:04.950249+00:00",
+      "updated_at": "2026-12-14T19:07:04.309433+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1316,7 +1788,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T15:50:40+00:00",
-      "updated_at": "2026-12-14T16:27:04.950260+00:00",
+      "updated_at": "2026-12-14T19:07:04.309446+00:00",
       "sources": [
         {
           "source": "The Philadelphia Inquirer",
@@ -1354,7 +1826,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T15:45:00+00:00",
-      "updated_at": "2026-12-14T16:27:04.950270+00:00",
+      "updated_at": "2026-12-14T19:07:04.309457+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1392,7 +1864,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T15:30:06+00:00",
-      "updated_at": "2026-12-14T16:27:04.950280+00:00",
+      "updated_at": "2026-12-14T19:07:04.309468+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1430,7 +1902,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T15:30:00+00:00",
-      "updated_at": "2026-12-14T16:27:04.950290+00:00",
+      "updated_at": "2026-12-14T19:07:04.309479+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1468,7 +1940,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T15:15:00+00:00",
-      "updated_at": "2026-12-14T16:27:04.950300+00:00",
+      "updated_at": "2026-12-14T19:07:04.309489+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1506,7 +1978,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T15:00:07+00:00",
-      "updated_at": "2026-12-14T16:27:04.950311+00:00",
+      "updated_at": "2026-12-14T19:07:04.309500+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1544,7 +2016,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T15:00:06+00:00",
-      "updated_at": "2026-12-14T16:27:04.950322+00:00",
+      "updated_at": "2026-12-14T19:07:04.309510+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1582,7 +2054,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T14:45:00+00:00",
-      "updated_at": "2026-12-14T16:27:04.950332+00:00",
+      "updated_at": "2026-12-14T19:07:04.309521+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1595,121 +2067,6 @@
           "title": "Credit Fed Chair Kevin Warsh for defying Donald Trump’s interest-rate bluster | Chicago Tribune",
           "url": "https://buffalonews.com/opinion/column/article_4e500cab-9cdf-5160-8d11-ed9148b06343.html",
           "published_at": "2026-12-14T14:45:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "d6c08a42f98c9901",
-      "signature": "d6c08a42f98c9901",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Lee Majors, 'Fall Guy' and 'Six Million Dollar Man' star, dies at 87",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-14T14:30:00+00:00",
-      "updated_at": "2026-12-14T16:27:04.950341+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Lee Majors, 'Fall Guy' and 'Six Million Dollar Man' star, dies at 87",
-          "url": "https://www.stltoday.com/life-entertainment/nation-world/movies-tv/article_4befc834-6919-50c5-8f89-d1f7022819cc.html",
-          "published_at": "2026-12-14T14:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Lee Majors, 'Fall Guy' and 'Six Million Dollar Man' star, dies at 87",
-          "url": "https://buffalonews.com/life-entertainment/nation-world/movies-tv/article_b62da577-4526-5a7c-86eb-e0a62c57bfa6.html",
-          "published_at": "2026-12-14T14:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "7aa2adfdbd5d3692",
-      "signature": "7aa2adfdbd5d3692",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Meet the key US swing voters of 2028: Blue-collar millennials",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-14T12:30:00+00:00",
-      "updated_at": "2026-12-14T16:27:04.950352+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Meet the key US swing voters of 2028: Blue-collar millennials",
-          "url": "https://www.stltoday.com/news/nation-world/government-politics/article_6ee9244e-2b54-5f29-9aab-3a33660e0092.html",
-          "published_at": "2026-12-14T12:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Meet the key US swing voters of 2028: Blue-collar millennials",
-          "url": "https://buffalonews.com/news/nation-world/government-politics/article_51622b1a-3e8a-5fb7-bb2f-6a894365f9b7.html",
-          "published_at": "2026-12-14T12:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "c4c6704b8838f228",
-      "signature": "c4c6704b8838f228",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "British leader says Russia was behind a cyberattack on the UK energy sector in June",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-14T11:57:48+00:00",
-      "updated_at": "2026-12-14T16:27:04.950362+00:00",
-      "sources": [
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "British leader says Russia was behind a cyberattack on the UK energy sector in June",
-          "url": "https://www.inquirer.com/news/nation-world/russia-cyberattack-britain-energy-sector-20261214.html",
-          "published_at": "2026-12-14T11:57:48+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "UK accuses Russia of cyberattack on energy sector this summer",
-          "url": "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector?traffic_source=rss",
-          "published_at": "2026-12-14T09:54:45+00:00"
         }
       ]
     },
@@ -1736,7 +2093,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T05:17:58+00:00",
-      "updated_at": "2026-12-14T16:27:04.950371+00:00",
+      "updated_at": "2026-12-14T19:07:04.309536+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1749,44 +2106,6 @@
           "title": "Trump to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago next week",
           "url": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week?traffic_source=rss",
           "published_at": "2026-12-14T00:05:57+00:00"
-        }
-      ]
-    },
-    {
-      "id": "d5fa80a449df1a1d",
-      "signature": "d5fa80a449df1a1d",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Former Canadian Prime Minister and G20 pioneer Paul Martin dies at 88",
-      "source_count": 2,
-      "regions": [
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-14T01:27:34+00:00",
-      "updated_at": "2026-12-14T16:27:04.950381+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Former Canadian Prime Minister and G20 pioneer Paul Martin dies at 88",
-          "url": "https://www.aljazeera.com/news/2026/12/14/former-canadian-prime-minister-and-g20-pioneer-paul-martin-dies-at-88?traffic_source=rss",
-          "published_at": "2026-12-14T01:27:34+00:00"
-        },
-        {
-          "source": "The Guardian World",
-          "title": "Paul Martin, former Canadian PM and ‘father of G20’, dies aged 88",
-          "url": "https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88",
-          "published_at": "2026-12-14T01:24:02+00:00"
         }
       ]
     },
@@ -1813,7 +2132,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T00:38:55+00:00",
-      "updated_at": "2026-12-14T16:27:04.950392+00:00",
+      "updated_at": "2026-12-14T19:07:04.309547+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1852,7 +2171,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-12T14:58:44+00:00",
-      "updated_at": "2026-12-14T16:27:04.950402+00:00",
+      "updated_at": "2026-12-14T19:07:04.309560+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
