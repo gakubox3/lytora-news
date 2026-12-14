@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-14T10:44:37.707011+00:00",
+  "generated_at": "2026-12-14T13:31:14.095583+00:00",
   "api_usage": {
     "date": "2026-12-14",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 35,
+  "count": 36,
   "drafts": [
     {
       "id": "a79a15394745212f",
@@ -33,7 +33,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T09:35:07+00:00",
-      "updated_at": "2026-12-14T10:44:37.706463+00:00",
+      "updated_at": "2026-12-14T13:31:14.095226+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -46,6 +46,108 @@
           "title": "2026: The year in pictures",
           "url": "https://www.aljazeera.com/gallery/2026/12/13/2026-the-year-in-pictures?traffic_source=rss",
           "published_at": "2026-12-13T08:05:08+00:00"
+        }
+      ]
+    },
+    {
+      "id": "2fefe1747bc8e41e",
+      "signature": "2fefe1747bc8e41e",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Players attack referee at a Uganda match over a decision dispute",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Uganda"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-14T12:23:52+00:00",
+      "updated_at": "2026-12-14T13:31:14.095251+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Players attack referee at a Uganda match over a decision dispute",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/players-attack-referee-at-a-uganda-match-over-a-decision-dispute?traffic_source=rss",
+          "published_at": "2026-12-14T12:23:52+00:00"
+        }
+      ]
+    },
+    {
+      "id": "113b34213be334b0",
+      "signature": "113b34213be334b0",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Lebanon judge summons former PM, dozens others over Beirut port blast",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Lebanon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-14T11:58:35+00:00",
+      "updated_at": "2026-12-14T13:31:14.095262+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Lebanon judge summons former PM, dozens others over Beirut port blast",
+          "url": "https://www.aljazeera.com/news/2026/12/14/lebanon-judge-summons-former-pm-dozens-others-over-beirut-port-blast?traffic_source=rss",
+          "published_at": "2026-12-14T11:58:35+00:00"
+        }
+      ]
+    },
+    {
+      "id": "fa2ca3ed3edde774",
+      "signature": "fa2ca3ed3edde774",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Hospital struck in Taiz as fighting intensifies across Yemen",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Yemen"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-14T11:48:32+00:00",
+      "updated_at": "2026-12-14T13:31:14.095271+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Hospital struck in Taiz as fighting intensifies across Yemen",
+          "url": "https://www.aljazeera.com/news/2026/12/14/hospital-struck-in-taiz-as-fighting-intensifies-across-yemen?traffic_source=rss",
+          "published_at": "2026-12-14T11:48:32+00:00"
         }
       ]
     },
@@ -73,7 +175,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T09:20:39+00:00",
-      "updated_at": "2026-12-14T10:44:37.706490+00:00",
+      "updated_at": "2026-12-14T13:31:14.095280+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -107,7 +209,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T07:58:46+00:00",
-      "updated_at": "2026-12-14T10:44:37.706507+00:00",
+      "updated_at": "2026-12-14T13:31:14.095289+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -146,7 +248,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T00:28:12+00:00",
-      "updated_at": "2026-12-14T10:44:37.706537+00:00",
+      "updated_at": "2026-12-14T13:31:14.095300+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -188,7 +290,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T00:00:00+00:00",
-      "updated_at": "2026-12-14T10:44:37.706556+00:00",
+      "updated_at": "2026-12-14T13:31:14.095312+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -228,7 +330,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T18:35:22+00:00",
-      "updated_at": "2026-12-14T10:44:37.706572+00:00",
+      "updated_at": "2026-12-14T13:31:14.095320+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -269,7 +371,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T16:41:14+00:00",
-      "updated_at": "2026-12-14T10:44:37.706588+00:00",
+      "updated_at": "2026-12-14T13:31:14.095328+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -311,7 +413,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T13:54:56+00:00",
-      "updated_at": "2026-12-14T10:44:37.706603+00:00",
+      "updated_at": "2026-12-14T13:31:14.095336+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -350,7 +452,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T10:53:09+00:00",
-      "updated_at": "2026-12-14T10:44:37.706616+00:00",
+      "updated_at": "2026-12-14T13:31:14.095344+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -388,7 +490,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T06:28:21+00:00",
-      "updated_at": "2026-12-14T10:44:37.706628+00:00",
+      "updated_at": "2026-12-14T13:31:14.095352+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -429,7 +531,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T06:25:30+00:00",
-      "updated_at": "2026-12-14T10:44:37.706640+00:00",
+      "updated_at": "2026-12-14T13:31:14.095359+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -470,7 +572,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T00:00:00+00:00",
-      "updated_at": "2026-12-14T10:44:37.706652+00:00",
+      "updated_at": "2026-12-14T13:31:14.095367+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -511,7 +613,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T16:27:37+00:00",
-      "updated_at": "2026-12-14T10:44:37.706663+00:00",
+      "updated_at": "2026-12-14T13:31:14.095374+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -551,7 +653,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T15:05:46+00:00",
-      "updated_at": "2026-12-14T10:44:37.706675+00:00",
+      "updated_at": "2026-12-14T13:31:14.095382+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -591,7 +693,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T09:18:58+00:00",
-      "updated_at": "2026-12-14T10:44:37.706690+00:00",
+      "updated_at": "2026-12-14T13:31:14.095390+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -633,7 +735,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T09:13:31+00:00",
-      "updated_at": "2026-12-14T10:44:37.706702+00:00",
+      "updated_at": "2026-12-14T13:31:14.095397+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -675,7 +777,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T00:00:00+00:00",
-      "updated_at": "2026-12-14T10:44:37.706713+00:00",
+      "updated_at": "2026-12-14T13:31:14.095405+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -716,7 +818,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T17:03:26+00:00",
-      "updated_at": "2026-12-14T10:44:37.706725+00:00",
+      "updated_at": "2026-12-14T13:31:14.095415+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -757,7 +859,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T16:57:34+00:00",
-      "updated_at": "2026-12-14T10:44:37.706736+00:00",
+      "updated_at": "2026-12-14T13:31:14.095423+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -797,7 +899,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T07:29:54+00:00",
-      "updated_at": "2026-12-14T10:44:37.706747+00:00",
+      "updated_at": "2026-12-14T13:31:14.095431+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -838,7 +940,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:18:59+00:00",
-      "updated_at": "2026-12-14T10:44:37.706759+00:00",
+      "updated_at": "2026-12-14T13:31:14.095438+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -880,7 +982,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T16:47:57+00:00",
-      "updated_at": "2026-12-14T10:44:37.706770+00:00",
+      "updated_at": "2026-12-14T13:31:14.095446+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -924,7 +1026,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T10:33:42+00:00",
-      "updated_at": "2026-12-14T10:44:37.706781+00:00",
+      "updated_at": "2026-12-14T13:31:14.095459+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -957,7 +1059,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T09:57:54+00:00",
-      "updated_at": "2026-12-14T10:44:37.706807+00:00",
+      "updated_at": "2026-12-14T13:31:14.095476+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -986,8 +1088,8 @@
       ]
     },
     {
-      "id": "aff9b3e2a7bb3558",
-      "signature": "aff9b3e2a7bb3558",
+      "id": "7aa2adfdbd5d3692",
+      "signature": "7aa2adfdbd5d3692",
       "labels": [
         "複数社一致"
       ],
@@ -999,100 +1101,72 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "China earthquake kills at least 61: Why Gansu region is so vulnerable",
-      "source_count": 3,
+      "title": "Meet the key US swing voters of 2028: Blue-collar millennials",
+      "source_count": 2,
       "regions": [
-        "アジア",
-        "世界"
+        "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-14T09:53:22+00:00",
-      "updated_at": "2026-12-14T10:44:37.706833+00:00",
+      "latest_at": "2026-12-14T12:30:00+00:00",
+      "updated_at": "2026-12-14T13:31:14.095488+00:00",
       "sources": [
         {
-          "source": "Al Jazeera English",
-          "title": "China earthquake kills at least 61: Why Gansu region is so vulnerable",
-          "url": "https://www.aljazeera.com/news/2026/12/14/china-earthquake-kills-at-least-61-why-gansu-region-is-so-vulnerable?traffic_source=rss",
-          "published_at": "2026-12-14T09:53:22+00:00"
+          "source": "St. Louis Post-Dispatch",
+          "title": "Meet the key US swing voters of 2028: Blue-collar millennials",
+          "url": "https://www.stltoday.com/news/nation-world/government-politics/article_6ee9244e-2b54-5f29-9aab-3a33660e0092.html",
+          "published_at": "2026-12-14T12:30:00+00:00"
         },
         {
-          "source": "BBC Asia",
-          "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-          "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-14T09:43:56+00:00"
-        },
-        {
-          "source": "The Guardian World",
-          "title": "China earthquake kills at least 61 as rescuers race to find survivors in sub-zero temperatures",
-          "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
-          "published_at": "2026-12-14T04:56:11+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Earthquake in northwest China kills at least 61 people",
-          "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss",
-          "published_at": "2026-12-14T03:02:15+00:00"
+          "source": "The Buffalo News",
+          "title": "Meet the key US swing voters of 2028: Blue-collar millennials",
+          "url": "https://buffalonews.com/news/nation-world/government-politics/article_51622b1a-3e8a-5fb7-bb2f-6a894365f9b7.html",
+          "published_at": "2026-12-14T12:30:00+00:00"
         }
       ]
     },
     {
-      "id": "768086940e939b33",
-      "signature": "768086940e939b33",
+      "id": "c4c6704b8838f228",
+      "signature": "c4c6704b8838f228",
       "labels": [
-        "複数社一致",
-        "食い違いあり"
+        "複数社一致"
       ],
-      "check_status": "gemini",
-      "headline_ja": "元カナダ首相でG20の立役者ポール・マーティン氏が88歳で死去",
-      "summary_ja": "各メディアの報道によると、元カナダ首相でG20の創設に尽力したポール・マーティン氏が88歳で死去した。マーティン氏は2003年から2006年までカナダの自由党政権で首相を務めた。財政危機の克服や国際的な首脳会議の設立において重要な役割を果たしたと伝えられている。また、カナダ政府によって同氏の死去が発表された。",
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
       "check": {
-        "agreed": [
-          "ポール・マーティン元カナダ首相が88歳で死去したこと",
-          "同氏がG20の創設や設立に関わった主要人物であること",
-          "自由党の首相を務めたこと"
-        ],
-        "discrepancies": [
-          "任期の終了理由や背景について、Al Jazeeraは財政危機からの立て直しを強調し、The Guardianは特記せず、Honolulu Star-Advertiserは前任者から引き継いだスキャンダルを伴う2年の任期であったと報じている"
-        ],
-        "unconfirmed": [
-          "死去の正確な日時や死因の詳細は各報道の概要からは確認されていない"
-        ]
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
       },
-      "title": "Former Canadian Prime Minister and G20 pioneer Paul Martin dies at 88",
-      "source_count": 3,
+      "title": "British leader says Russia was behind a cyberattack on the UK energy sector in June",
+      "source_count": 2,
       "regions": [
         "アメリカ",
         "世界"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-14T01:27:34+00:00",
-      "updated_at": "2026-12-14T10:44:37.706854+00:00",
+      "latest_at": "2026-12-14T11:57:48+00:00",
+      "updated_at": "2026-12-14T13:31:14.095498+00:00",
       "sources": [
         {
+          "source": "The Philadelphia Inquirer",
+          "title": "British leader says Russia was behind a cyberattack on the UK energy sector in June",
+          "url": "https://www.inquirer.com/news/nation-world/russia-cyberattack-britain-energy-sector-20261214.html",
+          "published_at": "2026-12-14T11:57:48+00:00"
+        },
+        {
           "source": "Al Jazeera English",
-          "title": "Former Canadian Prime Minister and G20 pioneer Paul Martin dies at 88",
-          "url": "https://www.aljazeera.com/news/2026/12/14/former-canadian-prime-minister-and-g20-pioneer-paul-martin-dies-at-88?traffic_source=rss",
-          "published_at": "2026-12-14T01:27:34+00:00"
-        },
-        {
-          "source": "The Guardian World",
-          "title": "Paul Martin, former Canadian PM and ‘father of G20’, dies aged 88",
-          "url": "https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88",
-          "published_at": "2026-12-14T01:24:02+00:00"
-        },
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Former Canadian Prime Minister Paul Martin dies at 88",
-          "url": "https://www.staradvertiser.com/2026/12/13/breaking-news/former-canadian-prime-minister-paul-martin-dies-at-88/",
-          "published_at": "2026-12-13T22:58:00+00:00"
+          "title": "UK accuses Russia of cyberattack on energy sector this summer",
+          "url": "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector?traffic_source=rss",
+          "published_at": "2026-12-14T09:54:45+00:00"
         }
       ]
     },
     {
-      "id": "4d2786c8ccd47d50",
-      "signature": "4d2786c8ccd47d50",
+      "id": "d53e3a0680d36142",
+      "signature": "d53e3a0680d36142",
       "labels": [
         "複数社一致"
       ],
@@ -1104,7 +1178,7 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+      "title": "Israeli cabinet approves state inquiry into October 7 attack failures",
       "source_count": 2,
       "regions": [
         "世界",
@@ -1112,14 +1186,20 @@
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-14T10:30:41+00:00",
-      "updated_at": "2026-12-14T10:44:37.706872+00:00",
+      "latest_at": "2026-12-14T11:05:12+00:00",
+      "updated_at": "2026-12-14T13:31:14.095512+00:00",
       "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Israeli cabinet approves state inquiry into October 7 attack failures",
+          "url": "https://www.aljazeera.com/news/2026/12/14/israeli-cabinet-approves-state-inquiry-into-october-7-attack-failures?traffic_source=rss",
+          "published_at": "2026-12-14T11:05:12+00:00"
+        },
         {
           "source": "BBC Middle East",
           "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
           "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-14T10:30:41+00:00"
+          "published_at": "2026-12-14T11:03:53+00:00"
         },
         {
           "source": "Al Jazeera English",
@@ -1130,8 +1210,8 @@
       ]
     },
     {
-      "id": "fe9d4080f6598094",
-      "signature": "fe9d4080f6598094",
+      "id": "ad59366dd955c106",
+      "signature": "ad59366dd955c106",
       "labels": [
         "複数社一致"
       ],
@@ -1151,7 +1231,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T10:05:55+00:00",
-      "updated_at": "2026-12-14T10:44:37.706900+00:00",
+      "updated_at": "2026-12-14T13:31:14.095528+00:00",
       "sources": [
         {
           "source": "Honolulu Star-Advertiser",
@@ -1176,18 +1256,12 @@
           "title": "Deaths and Funerals for Monday, December 14, 2026",
           "url": "https://www.postandcourier.com/news/obituaries/deaths-and-funerals-for-monday-december-14-2026/article_dc532aca-065c-4c7e-b4b0-f65fb15fd2e4.html",
           "published_at": "2026-12-14T05:00:00+00:00"
-        },
-        {
-          "source": "The Post and Courier",
-          "title": "Deaths Summary for Monday, December 14, 2026",
-          "url": "https://www.postandcourier.com/news/obituaries/deaths-summary-for-monday-december-14-2026/article_5ff5875b-6326-4f64-be16-651b541de345.html",
-          "published_at": "2026-12-14T05:00:00+00:00"
         }
       ]
     },
     {
-      "id": "7a95e33744841a4e",
-      "signature": "7a95e33744841a4e",
+      "id": "892c226e4a68cc08",
+      "signature": "892c226e4a68cc08",
       "labels": [
         "複数社一致"
       ],
@@ -1199,28 +1273,34 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Serbia bolsters security at military facilities following deadly blast",
+      "title": "China earthquake kills at least 61: Why Gansu region is so vulnerable",
       "source_count": 2,
       "regions": [
-        "アメリカ",
+        "アジア",
         "世界"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-14T09:02:28+00:00",
-      "updated_at": "2026-12-14T10:44:37.706917+00:00",
+      "latest_at": "2026-12-14T09:53:22+00:00",
+      "updated_at": "2026-12-14T13:31:14.095540+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
-          "title": "Serbia bolsters security at military facilities following deadly blast",
-          "url": "https://www.aljazeera.com/news/2026/12/14/serbia-bolsters-security-at-military-facilities-following-deadly-blast?traffic_source=rss",
-          "published_at": "2026-12-14T09:02:28+00:00"
+          "title": "China earthquake kills at least 61: Why Gansu region is so vulnerable",
+          "url": "https://www.aljazeera.com/news/2026/12/14/china-earthquake-kills-at-least-61-why-gansu-region-is-so-vulnerable?traffic_source=rss",
+          "published_at": "2026-12-14T09:53:22+00:00"
         },
         {
-          "source": "Anchorage Daily News",
-          "title": "Serbia increases security at military facilities following deadly blasts, acting president says",
-          "url": "https://www.adn.com/nation-world/2026/12/13/serbia-increases-security-at-military-facilities-following-deadly-blasts-acting-president-says/",
-          "published_at": "2026-12-13T23:46:00+00:00"
+          "source": "BBC Asia",
+          "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+          "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-14T09:43:56+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Earthquake in northwest China kills at least 61 people",
+          "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss",
+          "published_at": "2026-12-14T03:02:15+00:00"
         }
       ]
     },
@@ -1247,7 +1327,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T05:17:58+00:00",
-      "updated_at": "2026-12-14T10:44:37.706932+00:00",
+      "updated_at": "2026-12-14T13:31:14.095551+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1264,8 +1344,8 @@
       ]
     },
     {
-      "id": "39e105c2defaa03b",
-      "signature": "39e105c2defaa03b",
+      "id": "d5fa80a449df1a1d",
+      "signature": "d5fa80a449df1a1d",
       "labels": [
         "複数社一致"
       ],
@@ -1277,28 +1357,27 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Philadelphia will host the 2028 Democratic National Convention",
+      "title": "Former Canadian Prime Minister and G20 pioneer Paul Martin dies at 88",
       "source_count": 2,
       "regions": [
-        "アメリカ",
         "世界"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-14T00:57:41+00:00",
-      "updated_at": "2026-12-14T10:44:37.706947+00:00",
+      "latest_at": "2026-12-14T01:27:34+00:00",
+      "updated_at": "2026-12-14T13:31:14.095561+00:00",
       "sources": [
         {
-          "source": "The Philadelphia Inquirer",
-          "title": "Philadelphia will host the 2028 Democratic National Convention",
-          "url": "https://www.inquirer.com/politics/philadelphia/philadelphia-host-2028-dnc-democratic-national-convention-20261213.html",
-          "published_at": "2026-12-14T00:57:41+00:00"
+          "source": "Al Jazeera English",
+          "title": "Former Canadian Prime Minister and G20 pioneer Paul Martin dies at 88",
+          "url": "https://www.aljazeera.com/news/2026/12/14/former-canadian-prime-minister-and-g20-pioneer-paul-martin-dies-at-88?traffic_source=rss",
+          "published_at": "2026-12-14T01:27:34+00:00"
         },
         {
-          "source": "Al Jazeera English",
-          "title": "Democrats announce Philadelphia as pick for 2028 presidential convention",
-          "url": "https://www.aljazeera.com/news/2026/12/14/democrats-announce-philadelphia-as-pick-for-2028-presidential-convention?traffic_source=rss",
-          "published_at": "2026-12-14T00:50:50+00:00"
+          "source": "The Guardian World",
+          "title": "Paul Martin, former Canadian PM and ‘father of G20’, dies aged 88",
+          "url": "https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88",
+          "published_at": "2026-12-14T01:24:02+00:00"
         }
       ]
     },
@@ -1325,7 +1404,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T00:38:55+00:00",
-      "updated_at": "2026-12-14T10:44:37.706962+00:00",
+      "updated_at": "2026-12-14T13:31:14.095570+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1338,82 +1417,6 @@
           "title": "A year on from Bondi shooting, a divided Australia looks for hope",
           "url": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-13T19:02:42+00:00"
-        }
-      ]
-    },
-    {
-      "id": "8f1c14993b42555f",
-      "signature": "8f1c14993b42555f",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "How to make sugar plums, fruit cake and more holiday recipes from the 40s and 50s",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-13T23:15:00+00:00",
-      "updated_at": "2026-12-14T10:44:37.706978+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "How to make sugar plums, fruit cake and more holiday recipes from the 40s and 50s",
-          "url": "https://www.stltoday.com/life-entertainment/nation-world/food-drink/article_4380a801-8830-5558-b288-52a0bdec1cbe.html",
-          "published_at": "2026-12-13T23:15:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "How to make sugar plums, fruit cake and more holiday recipes from the '40s and '50s",
-          "url": "https://buffalonews.com/life-entertainment/nation-world/food-drink/article_1ce7280f-612f-5a02-a445-64b8eed4c23f.html",
-          "published_at": "2026-12-13T23:15:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "7598ee97e283b2c4",
-      "signature": "7598ee97e283b2c4",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Online vs. in-store Christmas shopping: Which is more eco-friendly?",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-13T22:30:00+00:00",
-      "updated_at": "2026-12-14T10:44:37.706993+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Online vs. in-store Christmas shopping: Which is more eco-friendly?",
-          "url": "https://www.stltoday.com/life-entertainment/nation-world/home-gardening/article_51aa3259-b38d-5b06-ade0-2008f4ca8fa1.html",
-          "published_at": "2026-12-13T22:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Online vs. in-store Christmas shopping: Which is more eco-friendly?",
-          "url": "https://buffalonews.com/life-entertainment/nation-world/home-gardening/article_ad4cc6f8-eee8-548b-a037-d69dbda48e47.html",
-          "published_at": "2026-12-13T22:30:00+00:00"
         }
       ]
     },
@@ -1440,7 +1443,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-12T14:58:44+00:00",
-      "updated_at": "2026-12-14T10:44:37.707008+00:00",
+      "updated_at": "2026-12-14T13:31:14.095580+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
