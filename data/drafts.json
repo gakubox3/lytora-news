@@ -1,18 +1,18 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-14T13:31:14.095583+00:00",
+  "generated_at": "2026-12-14T16:27:04.950404+00:00",
   "api_usage": {
     "date": "2026-12-14",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 36,
+  "count": 47,
   "drafts": [
     {
-      "id": "a79a15394745212f",
-      "signature": "a79a15394745212f",
+      "id": "f04ef5d6fe32d978",
+      "signature": "f04ef5d6fe32d978",
       "labels": [
-        "複数社一致"
+        "単独報道"
       ],
       "check_status": "rule",
       "headline_ja": "",
@@ -22,30 +22,63 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "2026 could be hottest year ever, EU climate service finds",
-      "source_count": 2,
+      "title": "Hezbollah supporters block access to Lebanon’s central bank",
+      "source_count": 1,
       "regions": [
-        "アメリカ",
         "世界"
       ],
       "countries": [
-        "Yemen"
+        "Lebanon"
       ],
       "priority": true,
-      "latest_at": "2026-12-14T09:35:07+00:00",
-      "updated_at": "2026-12-14T13:31:14.095226+00:00",
+      "latest_at": "2026-12-14T13:56:38+00:00",
+      "updated_at": "2026-12-14T16:27:04.949927+00:00",
       "sources": [
         {
-          "source": "St. Louis Post-Dispatch",
-          "title": "2026 could be hottest year ever, EU climate service finds",
-          "url": "https://www.stltoday.com/article_60feff7a-ce1d-5ee7-b56e-5750fa9c746f.html",
-          "published_at": "2026-12-14T09:35:07+00:00"
+          "source": "Al Jazeera English",
+          "title": "Hezbollah supporters block access to Lebanon’s central bank",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/hezbollah-supporters-block-access-to-lebanons-central-bank?traffic_source=rss",
+          "published_at": "2026-12-14T13:56:38+00:00"
         },
         {
           "source": "Al Jazeera English",
-          "title": "2026: The year in pictures",
-          "url": "https://www.aljazeera.com/gallery/2026/12/13/2026-the-year-in-pictures?traffic_source=rss",
-          "published_at": "2026-12-13T08:05:08+00:00"
+          "title": "Pro-Hezbollah protesters block roads near Lebanon’s central bank",
+          "url": "https://www.aljazeera.com/news/2026/12/14/pro-hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss",
+          "published_at": "2026-12-14T09:20:39+00:00"
+        }
+      ]
+    },
+    {
+      "id": "33ba6848edb78109",
+      "signature": "33ba6848edb78109",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Maine man arrested in NH after allegedly stealing police car",
+      "source_count": 1,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [
+        "Jordan"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-14T13:49:17+00:00",
+      "updated_at": "2026-12-14T16:27:04.949964+00:00",
+      "sources": [
+        {
+          "source": "Bangor Daily News",
+          "title": "Maine man arrested in NH after allegedly stealing police car",
+          "url": "https://www.bangordailynews.com/2026/12/14/york/york-police-courts/york-maine-stolen-nh-police-car-jordan-ramirez/",
+          "published_at": "2026-12-14T13:49:17+00:00"
         }
       ]
     },
@@ -73,7 +106,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T12:23:52+00:00",
-      "updated_at": "2026-12-14T13:31:14.095251+00:00",
+      "updated_at": "2026-12-14T16:27:04.949976+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -107,7 +140,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T11:58:35+00:00",
-      "updated_at": "2026-12-14T13:31:14.095262+00:00",
+      "updated_at": "2026-12-14T16:27:04.949985+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -141,47 +174,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T11:48:32+00:00",
-      "updated_at": "2026-12-14T13:31:14.095271+00:00",
+      "updated_at": "2026-12-14T16:27:04.949994+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Hospital struck in Taiz as fighting intensifies across Yemen",
           "url": "https://www.aljazeera.com/news/2026/12/14/hospital-struck-in-taiz-as-fighting-intensifies-across-yemen?traffic_source=rss",
           "published_at": "2026-12-14T11:48:32+00:00"
-        }
-      ]
-    },
-    {
-      "id": "f4c55ca2eff0ecc2",
-      "signature": "f4c55ca2eff0ecc2",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Pro-Hezbollah protesters block roads near Lebanon’s central bank",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Lebanon"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-14T09:20:39+00:00",
-      "updated_at": "2026-12-14T13:31:14.095280+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Pro-Hezbollah protesters block roads near Lebanon’s central bank",
-          "url": "https://www.aljazeera.com/news/2026/12/14/pro-hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss",
-          "published_at": "2026-12-14T09:20:39+00:00"
         }
       ]
     },
@@ -209,7 +208,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T07:58:46+00:00",
-      "updated_at": "2026-12-14T13:31:14.095289+00:00",
+      "updated_at": "2026-12-14T16:27:04.950003+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -248,7 +247,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T00:28:12+00:00",
-      "updated_at": "2026-12-14T13:31:14.095300+00:00",
+      "updated_at": "2026-12-14T16:27:04.950013+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -290,7 +289,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T00:00:00+00:00",
-      "updated_at": "2026-12-14T13:31:14.095312+00:00",
+      "updated_at": "2026-12-14T16:27:04.950026+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -330,7 +329,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T18:35:22+00:00",
-      "updated_at": "2026-12-14T13:31:14.095320+00:00",
+      "updated_at": "2026-12-14T16:27:04.950035+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -371,7 +370,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T16:41:14+00:00",
-      "updated_at": "2026-12-14T13:31:14.095328+00:00",
+      "updated_at": "2026-12-14T16:27:04.950044+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -413,7 +412,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T13:54:56+00:00",
-      "updated_at": "2026-12-14T13:31:14.095336+00:00",
+      "updated_at": "2026-12-14T16:27:04.950052+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -452,13 +451,47 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T10:53:09+00:00",
-      "updated_at": "2026-12-14T13:31:14.095344+00:00",
+      "updated_at": "2026-12-14T16:27:04.950060+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Araghchi visits Libya, Niger: Why is Iran courting Tripoli and the Sahel?",
           "url": "https://www.aljazeera.com/news/2026/12/13/araghchi-visits-libya-niger-why-is-iran-courting-tripoli-and-the-sahel?traffic_source=rss",
           "published_at": "2026-12-13T10:53:09+00:00"
+        }
+      ]
+    },
+    {
+      "id": "bb989d71c188331e",
+      "signature": "bb989d71c188331e",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "2026: The year in pictures",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Yemen"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-13T08:05:08+00:00",
+      "updated_at": "2026-12-14T16:27:04.950068+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "2026: The year in pictures",
+          "url": "https://www.aljazeera.com/gallery/2026/12/13/2026-the-year-in-pictures?traffic_source=rss",
+          "published_at": "2026-12-13T08:05:08+00:00"
         }
       ]
     },
@@ -490,7 +523,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T06:28:21+00:00",
-      "updated_at": "2026-12-14T13:31:14.095352+00:00",
+      "updated_at": "2026-12-14T16:27:04.950075+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -531,7 +564,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T06:25:30+00:00",
-      "updated_at": "2026-12-14T13:31:14.095359+00:00",
+      "updated_at": "2026-12-14T16:27:04.950083+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -572,7 +605,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T00:00:00+00:00",
-      "updated_at": "2026-12-14T13:31:14.095367+00:00",
+      "updated_at": "2026-12-14T16:27:04.950091+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -613,7 +646,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T16:27:37+00:00",
-      "updated_at": "2026-12-14T13:31:14.095374+00:00",
+      "updated_at": "2026-12-14T16:27:04.950099+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -653,7 +686,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T15:05:46+00:00",
-      "updated_at": "2026-12-14T13:31:14.095382+00:00",
+      "updated_at": "2026-12-14T16:27:04.950107+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -693,7 +726,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T09:18:58+00:00",
-      "updated_at": "2026-12-14T13:31:14.095390+00:00",
+      "updated_at": "2026-12-14T16:27:04.950114+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -735,7 +768,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T09:13:31+00:00",
-      "updated_at": "2026-12-14T13:31:14.095397+00:00",
+      "updated_at": "2026-12-14T16:27:04.950123+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -777,7 +810,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T00:00:00+00:00",
-      "updated_at": "2026-12-14T13:31:14.095405+00:00",
+      "updated_at": "2026-12-14T16:27:04.950130+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -818,7 +851,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T17:03:26+00:00",
-      "updated_at": "2026-12-14T13:31:14.095415+00:00",
+      "updated_at": "2026-12-14T16:27:04.950141+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -859,7 +892,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T16:57:34+00:00",
-      "updated_at": "2026-12-14T13:31:14.095423+00:00",
+      "updated_at": "2026-12-14T16:27:04.950149+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -899,7 +932,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T07:29:54+00:00",
-      "updated_at": "2026-12-14T13:31:14.095431+00:00",
+      "updated_at": "2026-12-14T16:27:04.950157+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -940,7 +973,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:18:59+00:00",
-      "updated_at": "2026-12-14T13:31:14.095438+00:00",
+      "updated_at": "2026-12-14T16:27:04.950164+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -982,7 +1015,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T16:47:57+00:00",
-      "updated_at": "2026-12-14T13:31:14.095446+00:00",
+      "updated_at": "2026-12-14T16:27:04.950172+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1026,13 +1059,65 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T10:33:42+00:00",
-      "updated_at": "2026-12-14T13:31:14.095459+00:00",
+      "updated_at": "2026-12-14T16:27:04.950179+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
           "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
           "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-09T10:33:42+00:00"
+        }
+      ]
+    },
+    {
+      "id": "4f42a78f82a69d26",
+      "signature": "4f42a78f82a69d26",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+      "source_count": 3,
+      "regions": [
+        "アジア",
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-14T15:03:43+00:00",
+      "updated_at": "2026-12-14T16:27:04.950197+00:00",
+      "sources": [
+        {
+          "source": "BBC Asia",
+          "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+          "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-14T15:03:43+00:00"
+        },
+        {
+          "source": "Anchorage Daily News",
+          "title": "Earthquake in northwest China kills dozens as rescuers largely complete search",
+          "url": "https://www.adn.com/nation-world/2026/12/14/strong-earthquake-in-northwest-china-kills-dozens-as-rescuers-largely-complete-search/",
+          "published_at": "2026-12-14T13:52:17+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "China earthquake kills at least 61: Why Gansu region is so vulnerable",
+          "url": "https://www.aljazeera.com/news/2026/12/14/china-earthquake-kills-at-least-61-why-gansu-region-is-so-vulnerable?traffic_source=rss",
+          "published_at": "2026-12-14T09:53:22+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Earthquake in northwest China kills at least 61 people",
+          "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss",
+          "published_at": "2026-12-14T03:02:15+00:00"
         }
       ]
     },
@@ -1059,7 +1144,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T09:57:54+00:00",
-      "updated_at": "2026-12-14T13:31:14.095476+00:00",
+      "updated_at": "2026-12-14T16:27:04.950214+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1088,6 +1173,470 @@
       ]
     },
     {
+      "id": "21318279de52f58f",
+      "signature": "21318279de52f58f",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Supreme Court rebuffs challenges to laws in 2 states requiring Ten Commandments in public schools",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-14T16:16:10+00:00",
+      "updated_at": "2026-12-14T16:27:04.950225+00:00",
+      "sources": [
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Supreme Court rebuffs challenges to laws in 2 states requiring Ten Commandments in public schools",
+          "url": "https://www.inquirer.com/politics/nation/supreme-court-ten-commandments-schools-20261214.html",
+          "published_at": "2026-12-14T16:16:10+00:00"
+        },
+        {
+          "source": "Bangor Daily News",
+          "title": "Supreme Court rebuffs challenge to laws requiring Ten Commandments in public schools",
+          "url": "https://www.bangordailynews.com/2026/12/14/nation/supreme-court-rebuffs-challenge-to-laws-requiring-ten-commandments-in-public-schools/",
+          "published_at": "2026-12-14T15:06:47+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8e7d955cb5b46cf0",
+      "signature": "8e7d955cb5b46cf0",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Iran claims drone attack on air base in Kuwait used by US forces",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-14T16:03:48+00:00",
+      "updated_at": "2026-12-14T16:27:04.950236+00:00",
+      "sources": [
+        {
+          "source": "Las Vegas Review-Journal",
+          "title": "Iran claims drone attack on air base in Kuwait used by US forces",
+          "url": "https://www.reviewjournal.com/news/politics-and-government/iran-claims-drone-attack-on-air-base-in-kuwait-used-by-us-forces-3926868/",
+          "published_at": "2026-12-14T16:03:48+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Iran claims drone attack on Kuwaiti airbase",
+          "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase?traffic_source=rss",
+          "published_at": "2026-12-14T05:35:32+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d53e3a0680d36142",
+      "signature": "d53e3a0680d36142",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+      "source_count": 2,
+      "regions": [
+        "世界",
+        "中東"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-14T16:03:02+00:00",
+      "updated_at": "2026-12-14T16:27:04.950249+00:00",
+      "sources": [
+        {
+          "source": "BBC Middle East",
+          "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+          "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-14T16:03:02+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Israeli cabinet approves state inquiry into October 7 attack failures",
+          "url": "https://www.aljazeera.com/news/2026/12/14/israeli-cabinet-approves-state-inquiry-into-october-7-attack-failures?traffic_source=rss",
+          "published_at": "2026-12-14T11:05:12+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Israel’s Eisenkot to establish inquiry into October 7 attack failures",
+          "url": "https://www.aljazeera.com/news/2026/12/13/israels-eisenkot-to-establish-inquiry-into-october-7-attack-failures?traffic_source=rss",
+          "published_at": "2026-12-13T14:13:37+00:00"
+        }
+      ]
+    },
+    {
+      "id": "29ac20fb9f47b3c9",
+      "signature": "29ac20fb9f47b3c9",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Israel's new government approves official inquiry into security failures around the Oct. 7 attacks",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-14T15:50:40+00:00",
+      "updated_at": "2026-12-14T16:27:04.950260+00:00",
+      "sources": [
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Israel's new government approves official inquiry into security failures around the Oct. 7 attacks",
+          "url": "https://www.inquirer.com/news/nation-world/israel-official-inquiry-october-7-failures-20261214.html",
+          "published_at": "2026-12-14T15:50:40+00:00"
+        },
+        {
+          "source": "Anchorage Daily News",
+          "title": "Israel’s new government approves official inquiry into security failures around the Oct. 7 attacks",
+          "url": "https://www.adn.com/nation-world/2026/12/14/israels-new-government-approves-official-inquiry-into-security-failures-around-the-oct-7-attacks/",
+          "published_at": "2026-12-14T13:57:10+00:00"
+        }
+      ]
+    },
+    {
+      "id": "f68df2f68d5586e8",
+      "signature": "f68df2f68d5586e8",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Moms a formidable force in politics | Isabel Gonzalez Whitaker and Patrice Tomcik",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-14T15:45:00+00:00",
+      "updated_at": "2026-12-14T16:27:04.950270+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Moms a formidable force in politics | Isabel Gonzalez Whitaker and Patrice Tomcik",
+          "url": "https://www.stltoday.com/opinion/column/article_88352d2f-d484-57f7-bdaa-bc8646ecd7cd.html",
+          "published_at": "2026-12-14T15:45:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Moms a formidable force in politics | Isabel Gonzalez Whitaker and Patrice Tomcik",
+          "url": "https://buffalonews.com/opinion/column/article_d858997b-54ce-5c0a-8b3d-0c3fd2c47b09.html",
+          "published_at": "2026-12-14T15:45:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "df7f301ce5076985",
+      "signature": "df7f301ce5076985",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Gas prices are falling. Why is airfare still so expensive?",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-14T15:30:06+00:00",
+      "updated_at": "2026-12-14T16:27:04.950280+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Gas prices are falling. Why is airfare still so expensive?",
+          "url": "https://www.stltoday.com/life-entertainment/nation-world/travel/article_1b29fab2-7391-5e54-a630-4b6d4e548d55.html",
+          "published_at": "2026-12-14T15:30:06+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Gas prices are falling. Why is airfare still so expensive?",
+          "url": "https://buffalonews.com/life-entertainment/nation-world/travel/article_068b5de6-3ca1-5caa-8d4c-7d7d1dd40bf9.html",
+          "published_at": "2026-12-14T15:30:06+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9bfe8b75ceab96fd",
+      "signature": "9bfe8b75ceab96fd",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "A government shutdown was averted. Here are the winners and losers",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-14T15:30:00+00:00",
+      "updated_at": "2026-12-14T16:27:04.950290+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "A government shutdown was averted. Here are the winners and losers",
+          "url": "https://www.stltoday.com/news/nation-world/government-politics/article_ab0d3087-7f98-5fae-b99c-0959259d8511.html",
+          "published_at": "2026-12-14T15:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "A government shutdown was averted. Here are the winners and losers",
+          "url": "https://buffalonews.com/news/nation-world/government-politics/article_3808de7f-7b67-5102-845c-3a0214f3e595.html",
+          "published_at": "2026-12-14T15:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8f72946296fbd75c",
+      "signature": "8f72946296fbd75c",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Milwaukee Islamic center attack is a threat to us all | Imam Ossama Bahloul",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-14T15:15:00+00:00",
+      "updated_at": "2026-12-14T16:27:04.950300+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Milwaukee Islamic center attack is a threat to us all | Imam Ossama Bahloul",
+          "url": "https://www.stltoday.com/opinion/column/article_475b6cbd-aa25-55f7-823a-931d55dc3c63.html",
+          "published_at": "2026-12-14T15:15:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Milwaukee Islamic center attack is a threat to us all | Imam Ossama Bahloul",
+          "url": "https://buffalonews.com/opinion/column/article_0958e8d2-5881-52f2-af0c-f0d242805879.html",
+          "published_at": "2026-12-14T15:15:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c5de165a73c09532",
+      "signature": "c5de165a73c09532",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "8 tips for gracefully managing employees during the holidays",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-14T15:00:07+00:00",
+      "updated_at": "2026-12-14T16:27:04.950311+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "8 tips for gracefully managing employees during the holidays",
+          "url": "https://www.stltoday.com/news/nation-world/business/economy/article_d4eaf34e-4acb-57d2-b573-6609595c251b.html",
+          "published_at": "2026-12-14T15:00:07+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "8 tips for gracefully managing employees during the holidays",
+          "url": "https://buffalonews.com/news/nation-world/business/economy/article_9d2385e7-9cc5-538a-8c57-2020fd889266.html",
+          "published_at": "2026-12-14T15:00:07+00:00"
+        }
+      ]
+    },
+    {
+      "id": "bbcf52e05a43556f",
+      "signature": "bbcf52e05a43556f",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Pregnant women in rural areas face higher rate of death from related complications, new data says",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-14T15:00:06+00:00",
+      "updated_at": "2026-12-14T16:27:04.950322+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Pregnant women in rural areas face higher rate of death from related complications, new data says",
+          "url": "https://www.stltoday.com/news/nation-world/article_6c13c059-0b78-5ca6-ac38-efcb25abdfdb.html",
+          "published_at": "2026-12-14T15:00:06+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Pregnant women in rural areas face higher rate of death from related complications, new data says",
+          "url": "https://buffalonews.com/news/nation-world/article_4fb9f160-5160-57dc-bef0-452504644a57.html",
+          "published_at": "2026-12-14T15:00:06+00:00"
+        }
+      ]
+    },
+    {
+      "id": "43372055809b5b91",
+      "signature": "43372055809b5b91",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Credit Fed Chair Kevin Warsh for defying Donald Trump’s interest-rate bluster | Chicago Tribune",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-14T14:45:00+00:00",
+      "updated_at": "2026-12-14T16:27:04.950332+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Credit Fed Chair Kevin Warsh for defying Donald Trump’s interest-rate bluster | Chicago Tribune",
+          "url": "https://www.stltoday.com/opinion/column/article_1c0b6df7-e752-5074-9ff8-c121e9dd250a.html",
+          "published_at": "2026-12-14T14:45:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Credit Fed Chair Kevin Warsh for defying Donald Trump’s interest-rate bluster | Chicago Tribune",
+          "url": "https://buffalonews.com/opinion/column/article_4e500cab-9cdf-5160-8d11-ed9148b06343.html",
+          "published_at": "2026-12-14T14:45:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d6c08a42f98c9901",
+      "signature": "d6c08a42f98c9901",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Lee Majors, 'Fall Guy' and 'Six Million Dollar Man' star, dies at 87",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-14T14:30:00+00:00",
+      "updated_at": "2026-12-14T16:27:04.950341+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Lee Majors, 'Fall Guy' and 'Six Million Dollar Man' star, dies at 87",
+          "url": "https://www.stltoday.com/life-entertainment/nation-world/movies-tv/article_4befc834-6919-50c5-8f89-d1f7022819cc.html",
+          "published_at": "2026-12-14T14:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Lee Majors, 'Fall Guy' and 'Six Million Dollar Man' star, dies at 87",
+          "url": "https://buffalonews.com/life-entertainment/nation-world/movies-tv/article_b62da577-4526-5a7c-86eb-e0a62c57bfa6.html",
+          "published_at": "2026-12-14T14:30:00+00:00"
+        }
+      ]
+    },
+    {
       "id": "7aa2adfdbd5d3692",
       "signature": "7aa2adfdbd5d3692",
       "labels": [
@@ -1109,7 +1658,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T12:30:00+00:00",
-      "updated_at": "2026-12-14T13:31:14.095488+00:00",
+      "updated_at": "2026-12-14T16:27:04.950352+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1148,7 +1697,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T11:57:48+00:00",
-      "updated_at": "2026-12-14T13:31:14.095498+00:00",
+      "updated_at": "2026-12-14T16:27:04.950362+00:00",
       "sources": [
         {
           "source": "The Philadelphia Inquirer",
@@ -1161,146 +1710,6 @@
           "title": "UK accuses Russia of cyberattack on energy sector this summer",
           "url": "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector?traffic_source=rss",
           "published_at": "2026-12-14T09:54:45+00:00"
-        }
-      ]
-    },
-    {
-      "id": "d53e3a0680d36142",
-      "signature": "d53e3a0680d36142",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Israeli cabinet approves state inquiry into October 7 attack failures",
-      "source_count": 2,
-      "regions": [
-        "世界",
-        "中東"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-14T11:05:12+00:00",
-      "updated_at": "2026-12-14T13:31:14.095512+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Israeli cabinet approves state inquiry into October 7 attack failures",
-          "url": "https://www.aljazeera.com/news/2026/12/14/israeli-cabinet-approves-state-inquiry-into-october-7-attack-failures?traffic_source=rss",
-          "published_at": "2026-12-14T11:05:12+00:00"
-        },
-        {
-          "source": "BBC Middle East",
-          "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-          "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-14T11:03:53+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Israel’s Eisenkot to establish inquiry into October 7 attack failures",
-          "url": "https://www.aljazeera.com/news/2026/12/13/israels-eisenkot-to-establish-inquiry-into-october-7-attack-failures?traffic_source=rss",
-          "published_at": "2026-12-13T14:13:37+00:00"
-        }
-      ]
-    },
-    {
-      "id": "ad59366dd955c106",
-      "signature": "ad59366dd955c106",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Television and radio – December 14, 2026",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-14T10:05:55+00:00",
-      "updated_at": "2026-12-14T13:31:14.095528+00:00",
-      "sources": [
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Television and radio – December 14, 2026",
-          "url": "https://www.staradvertiser.com/2026/12/14/sports/television-and-radio-december-14-2026/",
-          "published_at": "2026-12-14T10:05:55+00:00"
-        },
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Scoreboard – December 14, 2026",
-          "url": "https://www.staradvertiser.com/2026/12/14/sports/scoreboard-december-14-2026/",
-          "published_at": "2026-12-14T10:05:07+00:00"
-        },
-        {
-          "source": "The Post and Courier",
-          "title": "Dear Abby for December 14, 2026",
-          "url": "https://www.postandcourier.com/features/dear-abby-for-december-14-2026/article_a3cbbdc2-1645-4076-9718-bdfcf166fc6b.html",
-          "published_at": "2026-12-14T05:00:00+00:00"
-        },
-        {
-          "source": "The Post and Courier",
-          "title": "Deaths and Funerals for Monday, December 14, 2026",
-          "url": "https://www.postandcourier.com/news/obituaries/deaths-and-funerals-for-monday-december-14-2026/article_dc532aca-065c-4c7e-b4b0-f65fb15fd2e4.html",
-          "published_at": "2026-12-14T05:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "892c226e4a68cc08",
-      "signature": "892c226e4a68cc08",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "China earthquake kills at least 61: Why Gansu region is so vulnerable",
-      "source_count": 2,
-      "regions": [
-        "アジア",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-14T09:53:22+00:00",
-      "updated_at": "2026-12-14T13:31:14.095540+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "China earthquake kills at least 61: Why Gansu region is so vulnerable",
-          "url": "https://www.aljazeera.com/news/2026/12/14/china-earthquake-kills-at-least-61-why-gansu-region-is-so-vulnerable?traffic_source=rss",
-          "published_at": "2026-12-14T09:53:22+00:00"
-        },
-        {
-          "source": "BBC Asia",
-          "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-          "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-14T09:43:56+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Earthquake in northwest China kills at least 61 people",
-          "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss",
-          "published_at": "2026-12-14T03:02:15+00:00"
         }
       ]
     },
@@ -1327,7 +1736,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T05:17:58+00:00",
-      "updated_at": "2026-12-14T13:31:14.095551+00:00",
+      "updated_at": "2026-12-14T16:27:04.950371+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1365,7 +1774,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T01:27:34+00:00",
-      "updated_at": "2026-12-14T13:31:14.095561+00:00",
+      "updated_at": "2026-12-14T16:27:04.950381+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1404,7 +1813,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T00:38:55+00:00",
-      "updated_at": "2026-12-14T13:31:14.095570+00:00",
+      "updated_at": "2026-12-14T16:27:04.950392+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1443,7 +1852,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-12T14:58:44+00:00",
-      "updated_at": "2026-12-14T13:31:14.095580+00:00",
+      "updated_at": "2026-12-14T16:27:04.950402+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
