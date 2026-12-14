@@ -1,13 +1,52 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-14T00:57:17.790152+00:00",
+  "generated_at": "2026-12-14T04:36:33.152504+00:00",
   "api_usage": {
     "date": "2026-12-14",
-    "calls": 13,
+    "calls": 21,
     "model": "gemini-3.5-flash-lite"
   },
   "count": 39,
   "drafts": [
+    {
+      "id": "5a50f923954232d9",
+      "signature": "5a50f923954232d9",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "ザンビア大統領は民主主義の寵児から「冷酷な独裁者」へ変貌したのか",
+      "summary_ja": "野党の逮捕やカトリック教会との緊張関係が、ザンビアの民主主義の将来に対する懸念を引き起こしていると報じられている。BBC Africaによる報道で、大統領の政治姿勢を巡る懸念が示されている。",
+      "check": {
+        "agreed": [
+          "ザンビアの大統領に関して民主主義の将来に対する懸念が生じている点",
+          "野党の逮捕やカトリック教会との緊張が問題視されている点"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "他メディアとの比較データがないため、他の報道における一致点や食い違い"
+        ]
+      },
+      "title": "Has Zambia's president gone from democratic darling to 'ruthless autocrat'?",
+      "source_count": 1,
+      "regions": [
+        "アフリカ"
+      ],
+      "countries": [
+        "Zambia"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-14T00:28:12+00:00",
+      "updated_at": "2026-12-14T04:36:26.310193+00:00",
+      "sources": [
+        {
+          "source": "BBC Africa",
+          "title": "Has Zambia's president gone from democratic darling to 'ruthless autocrat'?",
+          "url": "https://www.bbc.co.uk/news/articles/crz9dln5z720o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-14T00:28:12+00:00"
+        }
+      ]
+    },
     {
       "id": "50e7d11b69f80908",
       "signature": "50e7d11b69f80908",
@@ -40,7 +79,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T00:00:00+00:00",
-      "updated_at": "2026-12-14T00:56:58.335365+00:00",
+      "updated_at": "2026-12-14T04:36:27.485050+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -80,7 +119,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T19:40:32+00:00",
-      "updated_at": "2026-12-14T00:56:59.924640+00:00",
+      "updated_at": "2026-12-14T04:36:27.485092+00:00",
       "sources": [
         {
           "source": "Bangor Daily News",
@@ -120,7 +159,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T18:35:22+00:00",
-      "updated_at": "2026-12-14T00:57:08.869942+00:00",
+      "updated_at": "2026-12-14T04:36:27.485115+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -161,7 +200,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T17:57:00+00:00",
-      "updated_at": "2026-12-14T00:57:09.772669+00:00",
+      "updated_at": "2026-12-14T04:36:27.485163+00:00",
       "sources": [
         {
           "source": "The Times-Picayune",
@@ -202,7 +241,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T16:41:14+00:00",
-      "updated_at": "2026-12-14T00:57:10.833609+00:00",
+      "updated_at": "2026-12-14T04:36:27.485186+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -244,7 +283,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T13:54:56+00:00",
-      "updated_at": "2026-12-14T00:57:15.989837+00:00",
+      "updated_at": "2026-12-14T04:36:27.485205+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -260,13 +299,18 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "アラグチ氏がリビアとニジェールを訪問：イランがトリポリやサヘル地域に接近する理由とは",
+      "summary_ja": "イランのアラグチ氏がリビアとニジェールを訪問したことが報じられている。専門家によれば、テヘランは西側諸国から距離を置くアフリカ諸国との間で、新たな市場の開拓や緊密な関係の構築を目指しているという。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "アラグチ氏がリビアとニジェールを訪問したこと",
+          "イラン（テヘラン）が西側から距離を置くアフリカ諸国との関係強化や新市場の開拓を求めていると専門家が指摘していること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "訪問の具体的な成果や合意内容の詳細"
+        ]
       },
       "title": "Araghchi visits Libya, Niger: Why is Iran courting Tripoli and the Sahel?",
       "source_count": 1,
@@ -278,7 +322,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T10:53:09+00:00",
-      "updated_at": "2026-12-14T00:57:17.789807+00:00",
+      "updated_at": "2026-12-14T04:36:27.485226+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -294,13 +338,20 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "2026年：写真で振り返る1年",
+      "summary_ja": "ガザやイエメンなどにおける荒廃が伝えられている。これらの地域での被害は、紛争が激化した1年を象徴している。また、世界的な不平等に対する抗議活動も発生した。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "ガザやイエメンなどで荒廃や紛争の激化が見られたこと",
+          "世界中で不平等に対する抗議活動があったこと",
+          "2026年の出来事として報じられていること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "写真展や特集記事で具体的にどのような写真が選定されているか",
+          "抗議活動が発生した具体的な国名や規模"
+        ]
       },
       "title": "2026: The year in pictures",
       "source_count": 1,
@@ -312,7 +363,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T08:05:08+00:00",
-      "updated_at": "2026-12-14T00:57:17.789840+00:00",
+      "updated_at": "2026-12-14T04:36:28.426754+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -350,7 +401,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T06:28:21+00:00",
-      "updated_at": "2026-12-14T00:57:17.789849+00:00",
+      "updated_at": "2026-12-14T04:36:29.366841+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -366,13 +417,20 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "レバノンでヒズボラ支持者が12日連続で抗議活動",
+      "summary_ja": "レバノンにおいて、ヒズボラ支持者らが12日連続で抗議活動を実施した。この抗議活動の最中に、参加者と治安部隊との間で衝突が発生したと報じられている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "ヒズボラ支持者がレバノンで抗議活動を行ったこと",
+          "抗議活動が12日連続で行われたこと",
+          "治安部隊との衝突があったこと"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "衝突による負傷者や逮捕者の有無",
+          "抗議活動の具体的な要求内容や場所"
+        ]
       },
       "title": "Hezbollah supporters protest in Lebanon for 12th straight day",
       "source_count": 1,
@@ -384,7 +442,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T06:25:30+00:00",
-      "updated_at": "2026-12-14T00:57:17.789860+00:00",
+      "updated_at": "2026-12-14T04:36:29.366874+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -425,7 +483,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T00:00:00+00:00",
-      "updated_at": "2026-12-14T00:57:17.789868+00:00",
+      "updated_at": "2026-12-14T04:36:30.518630+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -466,7 +524,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T16:27:37+00:00",
-      "updated_at": "2026-12-14T00:57:17.789876+00:00",
+      "updated_at": "2026-12-14T04:36:30.518668+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -506,7 +564,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T15:05:46+00:00",
-      "updated_at": "2026-12-14T00:57:17.789885+00:00",
+      "updated_at": "2026-12-14T04:36:30.518688+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -546,7 +604,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T09:18:58+00:00",
-      "updated_at": "2026-12-14T00:57:17.789892+00:00",
+      "updated_at": "2026-12-14T04:36:30.518707+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -588,7 +646,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T09:13:31+00:00",
-      "updated_at": "2026-12-14T00:57:17.789900+00:00",
+      "updated_at": "2026-12-14T04:36:30.518724+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -630,7 +688,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T00:00:00+00:00",
-      "updated_at": "2026-12-14T00:57:17.789907+00:00",
+      "updated_at": "2026-12-14T04:36:30.518741+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -671,7 +729,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T17:03:26+00:00",
-      "updated_at": "2026-12-14T00:57:17.789915+00:00",
+      "updated_at": "2026-12-14T04:36:30.518758+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -712,7 +770,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T16:57:34+00:00",
-      "updated_at": "2026-12-14T00:57:17.789923+00:00",
+      "updated_at": "2026-12-14T04:36:30.518775+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -752,7 +810,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T07:29:54+00:00",
-      "updated_at": "2026-12-14T00:57:17.789930+00:00",
+      "updated_at": "2026-12-14T04:36:30.518792+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -793,56 +851,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T05:04:56+00:00",
-      "updated_at": "2026-12-14T00:57:17.789938+00:00",
+      "updated_at": "2026-12-14T04:36:30.518809+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Can a government-backed telecoms company weaken Yemen’s Houthis?",
           "url": "https://www.aljazeera.com/news/2026/12/11/can-a-government-backed-telecoms-company-weaken-yemens-houthis?traffic_source=rss",
           "published_at": "2026-12-11T05:04:56+00:00"
-        }
-      ]
-    },
-    {
-      "id": "18a6af4924f46fa0",
-      "signature": "18a6af4924f46fa0",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "ウズベキスタンのジャボヒル・シンダロフ選手が21歳で世界チェス選手権で優勝",
-      "summary_ja": "ウズベキスタンのジャボヒル・シンダロフ選手が世界チェス選手権で優勝を果たした。インドのグケシュ・ドマラジュ選手との14番勝負において、1試合を残してタイトルを獲得したと報じられている。この試合結果により、シンダロフ選手が21歳で同選手権を制したことが伝えられている。",
-      "check": {
-        "agreed": [
-          "ジャボヒル・シンダロフが世界チェス選手権で優勝したこと",
-          "シンダロフの年齢が21歳であること",
-          "対戦相手がインドのグケシュ・ドマラジュであること",
-          "14番勝負のうち1試合を残してタイトルを確定させたこと",
-          "ウズベキスタン出身であること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "対戦の詳しい経過や局面の内容",
-          "今後の大会スケジュールや防衛戦の予定"
-        ]
-      },
-      "title": "Uzbekistan’s Javokhir Sindarov wins World Chess Championship at 21",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Uzbekistan"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-11T01:42:30+00:00",
-      "updated_at": "2026-12-14T00:57:17.789946+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Uzbekistan’s Javokhir Sindarov wins World Chess Championship at 21",
-          "url": "https://www.aljazeera.com/news/2026/12/11/uzbekistans-javokhir-sindarov-wins-world-chess-championship-at-21?traffic_source=rss",
-          "published_at": "2026-12-11T01:42:30+00:00"
         }
       ]
     },
@@ -877,7 +892,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:18:59+00:00",
-      "updated_at": "2026-12-14T00:57:17.789954+00:00",
+      "updated_at": "2026-12-14T04:36:30.518825+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -919,7 +934,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T23:29:12+00:00",
-      "updated_at": "2026-12-14T00:57:17.789962+00:00",
+      "updated_at": "2026-12-14T04:36:30.518841+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -961,7 +976,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T16:47:57+00:00",
-      "updated_at": "2026-12-14T00:57:17.789969+00:00",
+      "updated_at": "2026-12-14T04:36:30.518857+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1005,7 +1020,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T10:33:42+00:00",
-      "updated_at": "2026-12-14T00:57:17.789977+00:00",
+      "updated_at": "2026-12-14T04:36:30.518874+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1016,73 +1031,55 @@
       ]
     },
     {
-      "id": "d1acd52c6005d529",
-      "signature": "d1acd52c6005d529",
+      "id": "2795f4e0878462dd",
+      "signature": "2795f4e0878462dd",
       "labels": [
-        "単独報道"
+        "複数社一致",
+        "食い違いあり"
       ],
       "check_status": "gemini",
-      "headline_ja": "エストニア、2030年までのロシアの脅威に対するNATOの防衛準備に疑問を呈す",
-      "summary_ja": "BBC Europeの報道によると、エストニアの国防大臣がNATOは2030年以前のロシアによる攻撃を撃退する準備ができているか疑問視しているという。同大臣はNATOの防衛態勢について懸念を示している。この問題に関してNATO側の公式な対応や他国の見解についての詳細は報じられていない。",
+      "headline_ja": "「地上最強の男」や「俺たち賞金稼ぎ!!」で知られる俳優リー・メジャースが87歳で死去",
+      "summary_ja": "1970年代から80年代にかけてテレビ界のトップスターとして活躍した俳優のリー・メジャースが87歳で死去した。「6百万ドルの男（地上最強の男）」や「俺たち賞金稼ぎ!!（The Fall Guy）」、「The Big Valley」などのテレビシリーズで広く知られている。複数のメディアによると、死去したのは土曜日であり、妻のフェイスが日曜日の朝に発表した声明で明らかにされた。",
       "check": {
         "agreed": [
-          "エストニアの国防大臣が2030年までのロシアの脅威に対するNATOの防衛準備に疑問を呈したこと"
+          "俳優のリー・メジャースが87歳で死去した",
+          "「6百万ドルの男（The Six Million Dollar Man）」のスターとして知られている",
+          "妻の名前はフェイスである"
         ],
-        "discrepancies": [],
+        "discrepancies": [
+          "死亡日について、土曜日（Saturday）とする報道と、具体的な曜日に言及せず公開日時のみの報道がある"
+        ],
         "unconfirmed": [
-          "この発言に対するNATOの公式な反応",
-          "他加盟国の同様の懸念の有無"
+          "死因についての言及がない点"
         ]
       },
-      "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
-      "source_count": 1,
-      "regions": [
-        "ヨーロッパ"
-      ],
-      "countries": [
-        "Estonia"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-08T17:18:43+00:00",
-      "updated_at": "2026-12-14T00:57:17.789984+00:00",
-      "sources": [
-        {
-          "source": "BBC Europe",
-          "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
-          "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-08T17:18:43+00:00"
-        }
-      ]
-    },
-    {
-      "id": "440b7ad126c5baed",
-      "signature": "440b7ad126c5baed",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Lee Majors, star of TV’s ‘Six Million Dollar Man’ and ‘Fall Guy,’ dies at 87",
-      "source_count": 6,
+      "title": "Lee Majors, star of ‘The Six Million Dollar Man,’ dies at 87",
+      "source_count": 8,
       "regions": [
         "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-13T22:12:00+00:00",
-      "updated_at": "2026-12-14T00:57:17.790013+00:00",
+      "latest_at": "2026-12-14T01:32:59+00:00",
+      "updated_at": "2026-12-14T04:36:30.518940+00:00",
       "sources": [
+        {
+          "source": "The Salt Lake Tribune",
+          "title": "Lee Majors, star of ‘The Six Million Dollar Man,’ dies at 87",
+          "url": "https://www.sltrib.com/news/2026/12/13/lee-majors-star-six-million-dollar/",
+          "published_at": "2026-12-14T01:32:59+00:00"
+        },
         {
           "source": "Honolulu Star-Advertiser",
           "title": "Lee Majors, star of TV’s ‘Six Million Dollar Man’ and ‘Fall Guy,’ dies at 87",
           "url": "https://www.staradvertiser.com/2026/12/13/breaking-news/lee-majors-star-of-tvs-six-million-dollar-man-and-fall-guy-dies-at-87/",
           "published_at": "2026-12-13T22:12:00+00:00"
+        },
+        {
+          "source": "The Post and Courier",
+          "title": "Lee Majors, star of TV's 'Six Million Dollar Man' and 'Fall Guy,' dies at 87",
+          "url": "https://www.postandcourier.com/lee-majors-star-of-tvs-six-million-dollar-man-and-fall-guy-dies-at-87/article_9a2bb584-0f70-4b0b-b6b7-492eae4553cd.html",
+          "published_at": "2026-12-13T20:05:00+00:00"
         },
         {
           "source": "Los Angeles Times",
@@ -1117,6 +1114,144 @@
       ]
     },
     {
+      "id": "768086940e939b33",
+      "signature": "768086940e939b33",
+      "labels": [
+        "複数社一致",
+        "食い違いあり"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "元カナダ首相でG20の立役者ポール・マーティン氏が88歳で死去",
+      "summary_ja": "各メディアの報道によると、元カナダ首相でG20の創設に尽力したポール・マーティン氏が88歳で死去した。マーティン氏は2003年から2006年までカナダの自由党政権で首相を務めた。財政危機の克服や国際的な首脳会議の設立において重要な役割を果たしたと伝えられている。また、カナダ政府によって同氏の死去が発表された。",
+      "check": {
+        "agreed": [
+          "ポール・マーティン元カナダ首相が88歳で死去したこと",
+          "同氏がG20の創設や設立に関わった主要人物であること",
+          "自由党の首相を務めたこと"
+        ],
+        "discrepancies": [
+          "任期の終了理由や背景について、Al Jazeeraは財政危機からの立て直しを強調し、The Guardianは特記せず、Honolulu Star-Advertiserは前任者から引き継いだスキャンダルを伴う2年の任期であったと報じている"
+        ],
+        "unconfirmed": [
+          "死去の正確な日時や死因の詳細は各報道の概要からは確認されていない"
+        ]
+      },
+      "title": "Former Canadian Prime Minister and G20 pioneer Paul Martin dies at 88",
+      "source_count": 3,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-14T01:27:34+00:00",
+      "updated_at": "2026-12-14T04:36:31.901159+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Former Canadian Prime Minister and G20 pioneer Paul Martin dies at 88",
+          "url": "https://www.aljazeera.com/news/2026/12/14/former-canadian-prime-minister-and-g20-pioneer-paul-martin-dies-at-88?traffic_source=rss",
+          "published_at": "2026-12-14T01:27:34+00:00"
+        },
+        {
+          "source": "The Guardian World",
+          "title": "Paul Martin, former Canadian PM and ‘father of G20’, dies aged 88",
+          "url": "https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88",
+          "published_at": "2026-12-14T01:24:02+00:00"
+        },
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Former Canadian Prime Minister Paul Martin dies at 88",
+          "url": "https://www.staradvertiser.com/2026/12/13/breaking-news/former-canadian-prime-minister-paul-martin-dies-at-88/",
+          "published_at": "2026-12-13T22:58:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "116fa568132acbcc",
+      "signature": "116fa568132acbcc",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Philadelphia will host the 2028 Democratic National Convention",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-14T00:57:41+00:00",
+      "updated_at": "2026-12-14T04:36:33.152288+00:00",
+      "sources": [
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Philadelphia will host the 2028 Democratic National Convention",
+          "url": "https://www.inquirer.com/politics/philadelphia/philadelphia-host-2028-dnc-democratic-national-convention-20261213.html",
+          "published_at": "2026-12-14T00:57:41+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Democrats announce Philadelphia as pick for 2028 presidential convention",
+          "url": "https://www.aljazeera.com/news/2026/12/14/democrats-announce-philadelphia-as-pick-for-2028-presidential-convention?traffic_source=rss",
+          "published_at": "2026-12-14T00:50:50+00:00"
+        },
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Philadelphia will host the 2028 Democratic National Convention",
+          "url": "https://www.inquirer.com/politics/philadelphia/philadelphia-host-2029-dnc-democratic-national-convention-20261213.html",
+          "published_at": "2026-12-13T21:41:35+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8ce657686a0af4da",
+      "signature": "8ce657686a0af4da",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Australia remembers Bondi Beach mass shooting a year after tragedy",
+      "source_count": 2,
+      "regions": [
+        "アジア",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-14T00:38:55+00:00",
+      "updated_at": "2026-12-14T04:36:33.152324+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Australia remembers Bondi Beach mass shooting a year after tragedy",
+          "url": "https://www.aljazeera.com/news/2026/12/14/australia-remembers-bondi-beach-mass-shooting-a-year-after-tragedy?traffic_source=rss",
+          "published_at": "2026-12-14T00:38:55+00:00"
+        },
+        {
+          "source": "BBC Asia",
+          "title": "A year on from Bondi shooting, a divided Australia looks for hope",
+          "url": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-13T19:02:42+00:00"
+        }
+      ]
+    },
+    {
       "id": "8f1c14993b42555f",
       "signature": "8f1c14993b42555f",
       "labels": [
@@ -1138,7 +1273,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-13T23:15:00+00:00",
-      "updated_at": "2026-12-14T00:57:17.790028+00:00",
+      "updated_at": "2026-12-14T04:36:33.152343+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1176,7 +1311,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-13T23:03:01+00:00",
-      "updated_at": "2026-12-14T00:57:17.790040+00:00",
+      "updated_at": "2026-12-14T04:36:33.152362+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1214,7 +1349,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-13T22:30:00+00:00",
-      "updated_at": "2026-12-14T00:57:17.790051+00:00",
+      "updated_at": "2026-12-14T04:36:33.152378+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1253,7 +1388,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-13T20:30:08+00:00",
-      "updated_at": "2026-12-14T00:57:17.790064+00:00",
+      "updated_at": "2026-12-14T04:36:33.152396+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1291,7 +1426,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-13T18:46:47+00:00",
-      "updated_at": "2026-12-14T00:57:17.790075+00:00",
+      "updated_at": "2026-12-14T04:36:33.152415+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1329,7 +1464,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-13T18:39:58+00:00",
-      "updated_at": "2026-12-14T00:57:17.790086+00:00",
+      "updated_at": "2026-12-14T04:36:33.152432+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1367,7 +1502,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-13T18:30:00+00:00",
-      "updated_at": "2026-12-14T00:57:17.790098+00:00",
+      "updated_at": "2026-12-14T04:36:33.152449+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1380,44 +1515,6 @@
           "title": "Dolly Parton's $525 million empire: What's the best way to protect it now?",
           "url": "https://buffalonews.com/news/nation-world/business/article_e76d4bb6-6d3b-55be-a754-e2b70fde33b6.html",
           "published_at": "2026-12-13T18:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "db471b3fce42e1ce",
-      "signature": "db471b3fce42e1ce",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Banks scramble to block a credit card rate cap as Washington eyes a crackdown",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-13T15:37:29+00:00",
-      "updated_at": "2026-12-14T00:57:17.790109+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "Banks scramble to block a credit card rate cap as Washington eyes a crackdown",
-          "url": "https://www.adn.com/nation-world/2026/12/13/banks-scramble-to-block-a-credit-card-rate-cap-as-washington-eyes-a-crackdown/",
-          "published_at": "2026-12-13T15:37:29+00:00"
-        },
-        {
-          "source": "Bangor Daily News",
-          "title": "Banks scramble to block a credit card rate cap as Washington eyes a crackdown",
-          "url": "https://www.bangordailynews.com/2026/12/13/uncategorized/banks-scramble-to-block-a-credit-card-rate-cap-as-washington-eyes-a-crackdown/",
-          "published_at": "2026-12-13T12:51:56+00:00"
         }
       ]
     },
@@ -1443,7 +1540,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-13T15:30:00+00:00",
-      "updated_at": "2026-12-14T00:57:17.790118+00:00",
+      "updated_at": "2026-12-14T04:36:33.152465+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1456,44 +1553,6 @@
           "title": "Cleveland Browns' Deshaun Watson gets 'courage' award? Sickening",
           "url": "https://buffalonews.com/sports/professional/nfl/article_ba92cb8b-dcd8-5db1-9807-c8d49c29425e.html",
           "published_at": "2026-12-13T15:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "c7f56c2813081626",
-      "signature": "c7f56c2813081626",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Elected doctors, scientists to help shape healthcare policy",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-13T12:30:00+00:00",
-      "updated_at": "2026-12-14T00:57:17.790128+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Elected doctors, scientists to help shape healthcare policy",
-          "url": "https://www.stltoday.com/news/nation-world/government-politics/article_e980b88a-5e98-5b89-b4ba-9ba127974e00.html",
-          "published_at": "2026-12-13T12:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Elected doctors, scientists to help shape healthcare policy",
-          "url": "https://buffalonews.com/news/nation-world/government-politics/article_769c3b0c-8613-52b3-bbe6-c27b3de55e85.html",
-          "published_at": "2026-12-13T12:30:00+00:00"
         }
       ]
     },
@@ -1520,7 +1579,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-12T14:58:44+00:00",
-      "updated_at": "2026-12-14T00:57:17.790139+00:00",
+      "updated_at": "2026-12-14T04:36:33.152482+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1559,7 +1618,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T17:44:45+00:00",
-      "updated_at": "2026-12-14T00:57:17.790150+00:00",
+      "updated_at": "2026-12-14T04:36:33.152500+00:00",
       "sources": [
         {
           "source": "BBC Africa",
