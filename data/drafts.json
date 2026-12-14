@@ -1,13 +1,121 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-14T19:07:04.309563+00:00",
+  "generated_at": "2026-12-14T21:49:38.929333+00:00",
   "api_usage": {
     "date": "2026-12-14",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 55,
+  "count": 53,
   "drafts": [
+    {
+      "id": "74cf9d76f09b9339",
+      "signature": "74cf9d76f09b9339",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Lebanon judge acts on Beirut port blast: Who could be held responsible?",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Lebanon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-14T21:30:34+00:00",
+      "updated_at": "2026-12-14T21:49:38.928618+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Lebanon judge acts on Beirut port blast: Who could be held responsible?",
+          "url": "https://www.aljazeera.com/news/2026/12/14/lebanon-judge-acts-on-beirut-port-blast-who-could-be-held-responsible?traffic_source=rss",
+          "published_at": "2026-12-14T21:30:34+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Lebanon judge summons former PM, dozens others over Beirut port blast",
+          "url": "https://www.aljazeera.com/news/2026/12/14/lebanon-judge-summons-former-pm-dozens-others-over-beirut-port-blast?traffic_source=rss",
+          "published_at": "2026-12-14T11:58:35+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9b7db4e83b951985",
+      "signature": "9b7db4e83b951985",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "How do the Houthis keep attacking Saudi Arabia?",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Yemen"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-14T21:26:00+00:00",
+      "updated_at": "2026-12-14T21:49:38.928652+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "How do the Houthis keep attacking Saudi Arabia?",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/how-do-the-houthis-keep-attacking-saudi-arabia?traffic_source=rss",
+          "published_at": "2026-12-14T21:26:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "92f38fd72a4b7b68",
+      "signature": "92f38fd72a4b7b68",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Yemen coalition launches dozens of attacks on Houthis along Taiz front",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Yemen"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-14T20:17:31+00:00",
+      "updated_at": "2026-12-14T21:49:38.928666+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Yemen coalition launches dozens of attacks on Houthis along Taiz front",
+          "url": "https://www.aljazeera.com/news/2026/12/14/yemen-coalition-launches-dozens-of-attacks-on-houthis-along-taiz-front?traffic_source=rss",
+          "published_at": "2026-12-14T20:17:31+00:00"
+        }
+      ]
+    },
     {
       "id": "b2b369655abd6002",
       "signature": "b2b369655abd6002",
@@ -32,7 +140,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T18:51:56+00:00",
-      "updated_at": "2026-12-14T19:07:04.308948+00:00",
+      "updated_at": "2026-12-14T21:49:38.928679+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -71,7 +179,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T17:53:53+00:00",
-      "updated_at": "2026-12-14T19:07:04.308975+00:00",
+      "updated_at": "2026-12-14T21:49:38.928691+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -105,7 +213,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T16:52:25+00:00",
-      "updated_at": "2026-12-14T19:07:04.308989+00:00",
+      "updated_at": "2026-12-14T21:49:38.928705+00:00",
       "sources": [
         {
           "source": "Bangor Daily News",
@@ -139,7 +247,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T16:42:25+00:00",
-      "updated_at": "2026-12-14T19:07:04.309001+00:00",
+      "updated_at": "2026-12-14T21:49:38.928735+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -173,7 +281,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T13:56:38+00:00",
-      "updated_at": "2026-12-14T19:07:04.309015+00:00",
+      "updated_at": "2026-12-14T21:49:38.928756+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -186,40 +294,6 @@
           "title": "Pro-Hezbollah protesters block roads near Lebanon’s central bank",
           "url": "https://www.aljazeera.com/news/2026/12/14/pro-hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss",
           "published_at": "2026-12-14T09:20:39+00:00"
-        }
-      ]
-    },
-    {
-      "id": "33ba6848edb78109",
-      "signature": "33ba6848edb78109",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Maine man arrested in NH after allegedly stealing police car",
-      "source_count": 1,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [
-        "Jordan"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-14T13:49:17+00:00",
-      "updated_at": "2026-12-14T19:07:04.309027+00:00",
-      "sources": [
-        {
-          "source": "Bangor Daily News",
-          "title": "Maine man arrested in NH after allegedly stealing police car",
-          "url": "https://www.bangordailynews.com/2026/12/14/york/york-police-courts/york-maine-stolen-nh-police-car-jordan-ramirez/",
-          "published_at": "2026-12-14T13:49:17+00:00"
         }
       ]
     },
@@ -247,47 +321,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T12:23:52+00:00",
-      "updated_at": "2026-12-14T19:07:04.309037+00:00",
+      "updated_at": "2026-12-14T21:49:38.928767+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Players attack referee at a Uganda match over a decision dispute",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/players-attack-referee-at-a-uganda-match-over-a-decision-dispute?traffic_source=rss",
           "published_at": "2026-12-14T12:23:52+00:00"
-        }
-      ]
-    },
-    {
-      "id": "113b34213be334b0",
-      "signature": "113b34213be334b0",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Lebanon judge summons former PM, dozens others over Beirut port blast",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Lebanon"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-14T11:58:35+00:00",
-      "updated_at": "2026-12-14T19:07:04.309050+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Lebanon judge summons former PM, dozens others over Beirut port blast",
-          "url": "https://www.aljazeera.com/news/2026/12/14/lebanon-judge-summons-former-pm-dozens-others-over-beirut-port-blast?traffic_source=rss",
-          "published_at": "2026-12-14T11:58:35+00:00"
         }
       ]
     },
@@ -315,7 +355,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T11:48:32+00:00",
-      "updated_at": "2026-12-14T19:07:04.309059+00:00",
+      "updated_at": "2026-12-14T21:49:38.928778+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -349,7 +389,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T07:58:46+00:00",
-      "updated_at": "2026-12-14T19:07:04.309067+00:00",
+      "updated_at": "2026-12-14T21:49:38.928788+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -391,7 +431,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T00:00:00+00:00",
-      "updated_at": "2026-12-14T19:07:04.309075+00:00",
+      "updated_at": "2026-12-14T21:49:38.928798+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -431,7 +471,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T18:35:22+00:00",
-      "updated_at": "2026-12-14T19:07:04.309085+00:00",
+      "updated_at": "2026-12-14T21:49:38.928809+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -472,7 +512,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T16:41:14+00:00",
-      "updated_at": "2026-12-14T19:07:04.309094+00:00",
+      "updated_at": "2026-12-14T21:49:38.928819+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -514,7 +554,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T13:54:56+00:00",
-      "updated_at": "2026-12-14T19:07:04.309102+00:00",
+      "updated_at": "2026-12-14T21:49:38.928829+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -553,7 +593,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T10:53:09+00:00",
-      "updated_at": "2026-12-14T19:07:04.309110+00:00",
+      "updated_at": "2026-12-14T21:49:38.928839+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -587,7 +627,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T08:05:08+00:00",
-      "updated_at": "2026-12-14T19:07:04.309118+00:00",
+      "updated_at": "2026-12-14T21:49:38.928850+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -625,7 +665,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T06:28:21+00:00",
-      "updated_at": "2026-12-14T19:07:04.309126+00:00",
+      "updated_at": "2026-12-14T21:49:38.928859+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -666,7 +706,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T06:25:30+00:00",
-      "updated_at": "2026-12-14T19:07:04.309134+00:00",
+      "updated_at": "2026-12-14T21:49:38.928869+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -707,7 +747,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T00:00:00+00:00",
-      "updated_at": "2026-12-14T19:07:04.309142+00:00",
+      "updated_at": "2026-12-14T21:49:38.928879+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -748,7 +788,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T16:27:37+00:00",
-      "updated_at": "2026-12-14T19:07:04.309150+00:00",
+      "updated_at": "2026-12-14T21:49:38.928889+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -788,7 +828,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T15:05:46+00:00",
-      "updated_at": "2026-12-14T19:07:04.309159+00:00",
+      "updated_at": "2026-12-14T21:49:38.928898+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -828,7 +868,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T09:18:58+00:00",
-      "updated_at": "2026-12-14T19:07:04.309167+00:00",
+      "updated_at": "2026-12-14T21:49:38.928908+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -870,7 +910,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T09:13:31+00:00",
-      "updated_at": "2026-12-14T19:07:04.309175+00:00",
+      "updated_at": "2026-12-14T21:49:38.928917+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -912,7 +952,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T00:00:00+00:00",
-      "updated_at": "2026-12-14T19:07:04.309185+00:00",
+      "updated_at": "2026-12-14T21:49:38.928926+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -953,7 +993,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T17:03:26+00:00",
-      "updated_at": "2026-12-14T19:07:04.309193+00:00",
+      "updated_at": "2026-12-14T21:49:38.928937+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -993,7 +1033,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T07:29:54+00:00",
-      "updated_at": "2026-12-14T19:07:04.309202+00:00",
+      "updated_at": "2026-12-14T21:49:38.928947+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1034,7 +1074,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:18:59+00:00",
-      "updated_at": "2026-12-14T19:07:04.309210+00:00",
+      "updated_at": "2026-12-14T21:49:38.928957+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1076,7 +1116,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T16:47:57+00:00",
-      "updated_at": "2026-12-14T19:07:04.309219+00:00",
+      "updated_at": "2026-12-14T21:49:38.928966+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1120,7 +1160,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T10:33:42+00:00",
-      "updated_at": "2026-12-14T19:07:04.309227+00:00",
+      "updated_at": "2026-12-14T21:49:38.928976+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1131,8 +1171,8 @@
       ]
     },
     {
-      "id": "01d4dcf87627dd79",
-      "signature": "01d4dcf87627dd79",
+      "id": "6503e9ddde65d5d8",
+      "signature": "6503e9ddde65d5d8",
       "labels": [
         "複数社一致"
       ],
@@ -1145,7 +1185,7 @@
         "unconfirmed": []
       },
       "title": "Earthquake in northwest China kills at least 62, damages homes",
-      "source_count": 5,
+      "source_count": 4,
       "regions": [
         "アジア",
         "アメリカ",
@@ -1154,7 +1194,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T17:00:00+00:00",
-      "updated_at": "2026-12-14T19:07:04.309254+00:00",
+      "updated_at": "2026-12-14T21:49:38.929003+00:00",
       "sources": [
         {
           "source": "Honolulu Star-Advertiser",
@@ -1167,12 +1207,6 @@
           "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
           "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-14T15:03:43+00:00"
-        },
-        {
-          "source": "Anchorage Daily News",
-          "title": "Earthquake in northwest China kills dozens as rescuers largely complete search",
-          "url": "https://www.adn.com/nation-world/2026/12/14/strong-earthquake-in-northwest-china-kills-dozens-as-rescuers-largely-complete-search/",
-          "published_at": "2026-12-14T13:52:17+00:00"
         },
         {
           "source": "The Guardian World",
@@ -1195,6 +1229,50 @@
       ]
     },
     {
+      "id": "168240413c05cbdc",
+      "signature": "168240413c05cbdc",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Judge dismisses classified leak case against ex-FBI director James Comey",
+      "source_count": 3,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-14T21:41:11+00:00",
+      "updated_at": "2026-12-14T21:49:38.929024+00:00",
+      "sources": [
+        {
+          "source": "Las Vegas Review-Journal",
+          "title": "Judge dismisses classified leak case against ex-FBI director James Comey",
+          "url": "https://www.reviewjournal.com/news/politics-and-government/judge-dismisses-classified-leak-case-against-ex-fbi-director-james-comey-3927005/",
+          "published_at": "2026-12-14T21:41:11+00:00"
+        },
+        {
+          "source": "Anchorage Daily News",
+          "title": "Federal judge dismisses classified leak case against former FBI director James Comey",
+          "url": "https://www.adn.com/nation-world/2026/12/14/federal-judge-dismisses-classified-leak-case-against-former-fbi-director-james-comey/",
+          "published_at": "2026-12-14T21:38:16+00:00"
+        },
+        {
+          "source": "Bangor Daily News",
+          "title": "Judge dismisses classified leak case against ex-FBI director James Comey",
+          "url": "https://www.bangordailynews.com/2026/12/14/nation/judge-dismisses-classified-leak-case-against-ex-fbi-director-james-comey/",
+          "published_at": "2026-12-14T20:52:56+00:00"
+        }
+      ]
+    },
+    {
       "id": "72da85bbf8d4b5da",
       "signature": "72da85bbf8d4b5da",
       "labels": [
@@ -1208,16 +1286,22 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "China’s Xi calls for ‘unfettered trade’ as G20 summit opens under Trump in Florida",
+      "title": "G20 summit opens with leaders split on AI governance, trade, and Ukraine",
       "source_count": 3,
       "regions": [
         "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-14T18:56:58+00:00",
-      "updated_at": "2026-12-14T19:07:04.309270+00:00",
+      "latest_at": "2026-12-14T21:40:00+00:00",
+      "updated_at": "2026-12-14T21:49:38.929041+00:00",
       "sources": [
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "G20 summit opens with leaders split on AI governance, trade, and Ukraine",
+          "url": "https://www.inquirer.com/news/nation-world/trump-g20-summit-miami-doral-china-putin-20261214.html",
+          "published_at": "2026-12-14T21:40:00+00:00"
+        },
         {
           "source": "Anchorage Daily News",
           "title": "China’s Xi calls for ‘unfettered trade’ as G20 summit opens under Trump in Florida",
@@ -1225,60 +1309,10 @@
           "published_at": "2026-12-14T18:56:58+00:00"
         },
         {
-          "source": "The Philadelphia Inquirer",
-          "title": "China’s Xi calls for ‘unfettered trade’ as G20 summit opens under Trump in Florida",
-          "url": "https://www.inquirer.com/news/nation-world/trump-g20-summit-miami-doral-china-putin-20261214.html",
-          "published_at": "2026-12-14T18:26:09+00:00"
-        },
-        {
           "source": "Honolulu Star-Advertiser",
           "title": "Trump opens G20 Florida summit amid trade push, Ukraine rift",
           "url": "https://www.staradvertiser.com/2026/12/14/breaking-news/trump-opens-g20-florida-summit-amid-trade-push-ukraine-rift/",
           "published_at": "2026-12-14T17:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "c2824e176597c4f6",
-      "signature": "c2824e176597c4f6",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Supreme Court declines to hear challenges to laws requiring Ten Commandments in public schools",
-      "source_count": 3,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-14T18:48:49+00:00",
-      "updated_at": "2026-12-14T19:07:04.309285+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "Supreme Court declines to hear challenges to laws requiring Ten Commandments in public schools",
-          "url": "https://www.adn.com/nation-world/2026/12/14/supreme-court-declines-to-hear-challenges-to-laws-requiring-ten-commandments-in-public-schools/",
-          "published_at": "2026-12-14T18:48:49+00:00"
-        },
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Supreme Court rebuffs challenges to laws in 2 states requiring Ten Commandments in public schools",
-          "url": "https://www.inquirer.com/politics/nation/supreme-court-ten-commandments-schools-20261214.html",
-          "published_at": "2026-12-14T18:34:41+00:00"
-        },
-        {
-          "source": "Bangor Daily News",
-          "title": "Supreme Court rebuffs challenge to laws requiring Ten Commandments in public schools",
-          "url": "https://www.bangordailynews.com/2026/12/14/nation/supreme-court-rebuffs-challenge-to-laws-requiring-ten-commandments-in-public-schools/",
-          "published_at": "2026-12-14T15:06:47+00:00"
         }
       ]
     },
@@ -1305,7 +1339,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T18:04:47+00:00",
-      "updated_at": "2026-12-14T19:07:04.309300+00:00",
+      "updated_at": "2026-12-14T21:49:38.929059+00:00",
       "sources": [
         {
           "source": "The Philadelphia Inquirer",
@@ -1350,7 +1384,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T09:57:54+00:00",
-      "updated_at": "2026-12-14T19:07:04.309318+00:00",
+      "updated_at": "2026-12-14T21:49:38.929080+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1379,8 +1413,8 @@
       ]
     },
     {
-      "id": "244e675addb9cd93",
-      "signature": "244e675addb9cd93",
+      "id": "869985392926a6eb",
+      "signature": "869985392926a6eb",
       "labels": [
         "複数社一致"
       ],
@@ -1392,27 +1426,180 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Russia announces 3 holiday ceasefires in Ukraine, warning it will respond if Kyiv continues fighting",
+      "title": "Teen pleads not guilty to murder of Chinese immigrant",
       "source_count": 2,
       "regions": [
         "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-14T18:53:13+00:00",
-      "updated_at": "2026-12-14T19:07:04.309330+00:00",
+      "latest_at": "2026-12-14T21:40:00+00:00",
+      "updated_at": "2026-12-14T21:49:38.929095+00:00",
       "sources": [
         {
-          "source": "Anchorage Daily News",
-          "title": "Russia announces 3 holiday ceasefires in Ukraine, warning it will respond if Kyiv continues fighting",
-          "url": "https://www.adn.com/nation-world/2026/12/14/russia-announces-3-holiday-ceasefires-in-ukraine-warning-it-will-respond-if-kyiv-continues-fighting/",
-          "published_at": "2026-12-14T18:53:13+00:00"
+          "source": "St. Louis Post-Dispatch",
+          "title": "Teen pleads not guilty to murder of Chinese immigrant",
+          "url": "https://www.stltoday.com/news/nation-world/article_264cfbd6-41d6-59b0-a885-fd61225a392a.html",
+          "published_at": "2026-12-14T21:40:00+00:00"
         },
         {
+          "source": "The Buffalo News",
+          "title": "Teen pleads not guilty to murder of Chinese immigrant",
+          "url": "https://buffalonews.com/news/nation-world/article_f46aea9d-aefa-5e88-a926-afc76ca36dc8.html",
+          "published_at": "2026-12-14T21:40:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "13f5a2c21c5198fd",
+      "signature": "13f5a2c21c5198fd",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "What to know about the 2028 Democratic National Convention in Philadelphia",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-14T21:38:19+00:00",
+      "updated_at": "2026-12-14T21:49:38.929108+00:00",
+      "sources": [
+        {
           "source": "The Philadelphia Inquirer",
-          "title": "Russia announces 3 holiday ceasefires in Ukraine, warning it will respond if Kyiv fights on",
-          "url": "https://www.inquirer.com/news/nation-world/russia-ukraine-war-holiday-ceasefires-20261214.html",
-          "published_at": "2026-12-14T18:17:27+00:00"
+          "title": "What to know about the 2028 Democratic National Convention in Philadelphia",
+          "url": "https://www.inquirer.com/politics/dnc-2028-philadelphia-democratic-national-convention-dates-history-20261214.html",
+          "published_at": "2026-12-14T21:38:19+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Democrats announce Philadelphia as pick for 2028 presidential convention",
+          "url": "https://www.aljazeera.com/news/2026/12/14/democrats-announce-philadelphia-as-pick-for-2028-presidential-convention?traffic_source=rss",
+          "published_at": "2026-12-14T00:50:50+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b2b1e25a54ea88d8",
+      "signature": "b2b1e25a54ea88d8",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "College football coaching hire grades: Some schools nailed it. Others may regret it",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-14T21:30:00+00:00",
+      "updated_at": "2026-12-14T21:49:38.929122+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "College football coaching hire grades: Some schools nailed it. Others may regret it",
+          "url": "https://www.stltoday.com/sports/college/football/article_6ea23d82-3b99-5047-9bab-94093ac9f50c.html",
+          "published_at": "2026-12-14T21:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "College football coaching hire grades: Some schools nailed it. Others may regret it",
+          "url": "https://buffalonews.com/sports/college/football/article_7b49982f-0ba2-5c21-9a1f-fc78511c97a5.html",
+          "published_at": "2026-12-14T21:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "4d252872b6e14623",
+      "signature": "4d252872b6e14623",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Large-truck crash deaths are falling, but the risk remains elevated",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-14T20:30:08+00:00",
+      "updated_at": "2026-12-14T21:49:38.929135+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Large-truck crash deaths are falling, but the risk remains elevated",
+          "url": "https://www.stltoday.com/news/nation-world/article_cd8371d4-534d-558d-b4df-7ac5fc7b0bcb.html",
+          "published_at": "2026-12-14T20:30:08+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Large-truck crash deaths are falling, but the risk remains elevated",
+          "url": "https://buffalonews.com/news/nation-world/article_b89e416f-d944-5f69-b56f-f7db4ebfc8f2.html",
+          "published_at": "2026-12-14T20:30:08+00:00"
+        }
+      ]
+    },
+    {
+      "id": "de4df74b0b588368",
+      "signature": "de4df74b0b588368",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "New $2,000 charitable tax deduction for 2026: Who qualifies?",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-14T20:30:00+00:00",
+      "updated_at": "2026-12-14T21:49:38.929148+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "New $2,000 charitable tax deduction for 2026: Who qualifies?",
+          "url": "https://www.stltoday.com/news/nation-world/business/personal-finance/article_640a06aa-72bd-5f07-aee6-f884936560dd.html",
+          "published_at": "2026-12-14T20:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "New $2,000 charitable tax deduction for 2026: Who qualifies?",
+          "url": "https://buffalonews.com/news/nation-world/business/personal-finance/article_6624a756-bfff-53ef-a024-13f520ae2122.html",
+          "published_at": "2026-12-14T20:30:00+00:00"
         }
       ]
     },
@@ -1437,20 +1624,135 @@
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-14T18:52:21+00:00",
-      "updated_at": "2026-12-14T19:07:04.309341+00:00",
+      "latest_at": "2026-12-14T20:10:27+00:00",
+      "updated_at": "2026-12-14T21:49:38.929162+00:00",
       "sources": [
         {
           "source": "The Philadelphia Inquirer",
           "title": "Billionaire Warren Buffett leaves money for his family and all the longtime employees at his HQ",
           "url": "https://www.inquirer.com/business/warren-buffett-berkshire-hathaway-will-inheritance-philanthropy-20261214.html",
-          "published_at": "2026-12-14T18:52:21+00:00"
+          "published_at": "2026-12-14T20:10:27+00:00"
         },
         {
           "source": "Bangor Daily News",
           "title": "Billionaire Warren Buffett’s will sets aside money for all the longtime employees at his HQ",
           "url": "https://www.bangordailynews.com/2026/12/14/nation/billionaire-warren-buffetts-will-sets-aside-money-for-all-the-longtime-employees-at-his-hq/",
           "published_at": "2026-12-14T16:25:10+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3904da153e361049",
+      "signature": "3904da153e361049",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Instagram, Facebook, WhatsApp restored after a widespread outage hit users",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-14T19:00:56+00:00",
+      "updated_at": "2026-12-14T21:49:38.929176+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Instagram, Facebook, WhatsApp restored after a widespread outage hit users",
+          "url": "https://www.aljazeera.com/economy/2026/12/14/instagram-facebook-whatsapp-restored-after-a-widespread-outage-hit-users?traffic_source=rss",
+          "published_at": "2026-12-14T19:00:56+00:00"
+        },
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Meta restores Instagram, Facebook, WhatsApp after global outage",
+          "url": "https://www.staradvertiser.com/2026/12/14/breaking-news/meta-restores-instagram-facebook-whatsapp-after-global-outage/",
+          "published_at": "2026-12-14T18:20:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "244e675addb9cd93",
+      "signature": "244e675addb9cd93",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Russia announces 3 holiday ceasefires in Ukraine, warning it will respond if Kyiv continues fighting",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-14T18:53:13+00:00",
+      "updated_at": "2026-12-14T21:49:38.929190+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "Russia announces 3 holiday ceasefires in Ukraine, warning it will respond if Kyiv continues fighting",
+          "url": "https://www.adn.com/nation-world/2026/12/14/russia-announces-3-holiday-ceasefires-in-ukraine-warning-it-will-respond-if-kyiv-continues-fighting/",
+          "published_at": "2026-12-14T18:53:13+00:00"
+        },
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Russia announces 3 holiday ceasefires in Ukraine, warning it will respond if Kyiv fights on",
+          "url": "https://www.inquirer.com/news/nation-world/russia-ukraine-war-holiday-ceasefires-20261214.html",
+          "published_at": "2026-12-14T18:17:27+00:00"
+        }
+      ]
+    },
+    {
+      "id": "efc23063eea52a13",
+      "signature": "efc23063eea52a13",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Supreme Court declines to hear challenges to laws requiring Ten Commandments in public schools",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-14T18:48:49+00:00",
+      "updated_at": "2026-12-14T21:49:38.929206+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "Supreme Court declines to hear challenges to laws requiring Ten Commandments in public schools",
+          "url": "https://www.adn.com/nation-world/2026/12/14/supreme-court-declines-to-hear-challenges-to-laws-requiring-ten-commandments-in-public-schools/",
+          "published_at": "2026-12-14T18:48:49+00:00"
+        },
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Supreme Court rebuffs challenges to laws in 2 states requiring Ten Commandments in public schools",
+          "url": "https://www.inquirer.com/politics/nation/supreme-court-ten-commandments-schools-20261214.html",
+          "published_at": "2026-12-14T18:34:41+00:00"
         }
       ]
     },
@@ -1476,7 +1778,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T18:30:00+00:00",
-      "updated_at": "2026-12-14T19:07:04.309353+00:00",
+      "updated_at": "2026-12-14T21:49:38.929219+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1514,7 +1816,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T17:54:00+00:00",
-      "updated_at": "2026-12-14T19:07:04.309364+00:00",
+      "updated_at": "2026-12-14T21:49:38.929233+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1527,44 +1829,6 @@
           "title": "Lee Majors, 'Fall Guy' and 'Six Million Dollar Man' star, dies at 87",
           "url": "https://buffalonews.com/life-entertainment/nation-world/movies-tv/article_b62da577-4526-5a7c-86eb-e0a62c57bfa6.html",
           "published_at": "2026-12-14T17:54:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "40b828dfe844917b",
-      "signature": "40b828dfe844917b",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Judge rules that 17-year-old charged in Brooklyn subway killing should be tried in adult court",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-14T17:52:37+00:00",
-      "updated_at": "2026-12-14T19:07:04.309374+00:00",
-      "sources": [
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Judge rules that 17-year-old charged in Brooklyn subway killing should be tried in adult court",
-          "url": "https://www.inquirer.com/news/nation-world/liang-jiecai-subway-beating-death-nyc-20261214.html",
-          "published_at": "2026-12-14T17:52:37+00:00"
-        },
-        {
-          "source": "Anchorage Daily News",
-          "title": "Judge rules that 17-year-old charged in Brooklyn subway killing should be tried in adult court",
-          "url": "https://www.adn.com/nation-world/2026/12/14/a-17-year-old-faces-arraignment-on-murder-charges-in-chinese-immigrants-nyc-subway-beating-death/",
-          "published_at": "2026-12-14T14:03:01+00:00"
         }
       ]
     },
@@ -1590,7 +1854,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T17:30:08+00:00",
-      "updated_at": "2026-12-14T19:07:04.309385+00:00",
+      "updated_at": "2026-12-14T21:49:38.929246+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1628,7 +1892,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T17:30:00+00:00",
-      "updated_at": "2026-12-14T19:07:04.309396+00:00",
+      "updated_at": "2026-12-14T21:49:38.929258+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1666,7 +1930,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T17:00:08+00:00",
-      "updated_at": "2026-12-14T19:07:04.309407+00:00",
+      "updated_at": "2026-12-14T21:49:38.929270+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1679,45 +1943,6 @@
           "title": "Creatine is no longer just for bodybuilders. Why has it become popular?",
           "url": "https://buffalonews.com/life-entertainment/nation-world/wellness/article_48ae0816-1b40-5f6a-a46d-128d2253e81f.html",
           "published_at": "2026-12-14T17:00:08+00:00"
-        }
-      ]
-    },
-    {
-      "id": "8e7d955cb5b46cf0",
-      "signature": "8e7d955cb5b46cf0",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Iran claims drone attack on air base in Kuwait used by US forces",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-14T16:03:48+00:00",
-      "updated_at": "2026-12-14T19:07:04.309418+00:00",
-      "sources": [
-        {
-          "source": "Las Vegas Review-Journal",
-          "title": "Iran claims drone attack on air base in Kuwait used by US forces",
-          "url": "https://www.reviewjournal.com/news/politics-and-government/iran-claims-drone-attack-on-air-base-in-kuwait-used-by-us-forces-3926868/",
-          "published_at": "2026-12-14T16:03:48+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Iran claims drone attack on Kuwaiti airbase",
-          "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase?traffic_source=rss",
-          "published_at": "2026-12-14T05:35:32+00:00"
         }
       ]
     },
@@ -1744,7 +1969,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T16:03:02+00:00",
-      "updated_at": "2026-12-14T19:07:04.309433+00:00",
+      "updated_at": "2026-12-14T21:49:38.929288+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1763,310 +1988,6 @@
           "title": "Israel’s Eisenkot to establish inquiry into October 7 attack failures",
           "url": "https://www.aljazeera.com/news/2026/12/13/israels-eisenkot-to-establish-inquiry-into-october-7-attack-failures?traffic_source=rss",
           "published_at": "2026-12-13T14:13:37+00:00"
-        }
-      ]
-    },
-    {
-      "id": "29ac20fb9f47b3c9",
-      "signature": "29ac20fb9f47b3c9",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Israel's new government approves official inquiry into security failures around the Oct. 7 attacks",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-14T15:50:40+00:00",
-      "updated_at": "2026-12-14T19:07:04.309446+00:00",
-      "sources": [
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Israel's new government approves official inquiry into security failures around the Oct. 7 attacks",
-          "url": "https://www.inquirer.com/news/nation-world/israel-official-inquiry-october-7-failures-20261214.html",
-          "published_at": "2026-12-14T15:50:40+00:00"
-        },
-        {
-          "source": "Anchorage Daily News",
-          "title": "Israel’s new government approves official inquiry into security failures around the Oct. 7 attacks",
-          "url": "https://www.adn.com/nation-world/2026/12/14/israels-new-government-approves-official-inquiry-into-security-failures-around-the-oct-7-attacks/",
-          "published_at": "2026-12-14T13:57:10+00:00"
-        }
-      ]
-    },
-    {
-      "id": "f68df2f68d5586e8",
-      "signature": "f68df2f68d5586e8",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Moms a formidable force in politics | Isabel Gonzalez Whitaker and Patrice Tomcik",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-14T15:45:00+00:00",
-      "updated_at": "2026-12-14T19:07:04.309457+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Moms a formidable force in politics | Isabel Gonzalez Whitaker and Patrice Tomcik",
-          "url": "https://www.stltoday.com/opinion/column/article_88352d2f-d484-57f7-bdaa-bc8646ecd7cd.html",
-          "published_at": "2026-12-14T15:45:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Moms a formidable force in politics | Isabel Gonzalez Whitaker and Patrice Tomcik",
-          "url": "https://buffalonews.com/opinion/column/article_d858997b-54ce-5c0a-8b3d-0c3fd2c47b09.html",
-          "published_at": "2026-12-14T15:45:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "df7f301ce5076985",
-      "signature": "df7f301ce5076985",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Gas prices are falling. Why is airfare still so expensive?",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-14T15:30:06+00:00",
-      "updated_at": "2026-12-14T19:07:04.309468+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Gas prices are falling. Why is airfare still so expensive?",
-          "url": "https://www.stltoday.com/life-entertainment/nation-world/travel/article_1b29fab2-7391-5e54-a630-4b6d4e548d55.html",
-          "published_at": "2026-12-14T15:30:06+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Gas prices are falling. Why is airfare still so expensive?",
-          "url": "https://buffalonews.com/life-entertainment/nation-world/travel/article_068b5de6-3ca1-5caa-8d4c-7d7d1dd40bf9.html",
-          "published_at": "2026-12-14T15:30:06+00:00"
-        }
-      ]
-    },
-    {
-      "id": "9bfe8b75ceab96fd",
-      "signature": "9bfe8b75ceab96fd",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "A government shutdown was averted. Here are the winners and losers",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-14T15:30:00+00:00",
-      "updated_at": "2026-12-14T19:07:04.309479+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "A government shutdown was averted. Here are the winners and losers",
-          "url": "https://www.stltoday.com/news/nation-world/government-politics/article_ab0d3087-7f98-5fae-b99c-0959259d8511.html",
-          "published_at": "2026-12-14T15:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "A government shutdown was averted. Here are the winners and losers",
-          "url": "https://buffalonews.com/news/nation-world/government-politics/article_3808de7f-7b67-5102-845c-3a0214f3e595.html",
-          "published_at": "2026-12-14T15:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "8f72946296fbd75c",
-      "signature": "8f72946296fbd75c",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Milwaukee Islamic center attack is a threat to us all | Imam Ossama Bahloul",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-14T15:15:00+00:00",
-      "updated_at": "2026-12-14T19:07:04.309489+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Milwaukee Islamic center attack is a threat to us all | Imam Ossama Bahloul",
-          "url": "https://www.stltoday.com/opinion/column/article_475b6cbd-aa25-55f7-823a-931d55dc3c63.html",
-          "published_at": "2026-12-14T15:15:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Milwaukee Islamic center attack is a threat to us all | Imam Ossama Bahloul",
-          "url": "https://buffalonews.com/opinion/column/article_0958e8d2-5881-52f2-af0c-f0d242805879.html",
-          "published_at": "2026-12-14T15:15:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "c5de165a73c09532",
-      "signature": "c5de165a73c09532",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "8 tips for gracefully managing employees during the holidays",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-14T15:00:07+00:00",
-      "updated_at": "2026-12-14T19:07:04.309500+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "8 tips for gracefully managing employees during the holidays",
-          "url": "https://www.stltoday.com/news/nation-world/business/economy/article_d4eaf34e-4acb-57d2-b573-6609595c251b.html",
-          "published_at": "2026-12-14T15:00:07+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "8 tips for gracefully managing employees during the holidays",
-          "url": "https://buffalonews.com/news/nation-world/business/economy/article_9d2385e7-9cc5-538a-8c57-2020fd889266.html",
-          "published_at": "2026-12-14T15:00:07+00:00"
-        }
-      ]
-    },
-    {
-      "id": "bbcf52e05a43556f",
-      "signature": "bbcf52e05a43556f",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Pregnant women in rural areas face higher rate of death from related complications, new data says",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-14T15:00:06+00:00",
-      "updated_at": "2026-12-14T19:07:04.309510+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Pregnant women in rural areas face higher rate of death from related complications, new data says",
-          "url": "https://www.stltoday.com/news/nation-world/article_6c13c059-0b78-5ca6-ac38-efcb25abdfdb.html",
-          "published_at": "2026-12-14T15:00:06+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Pregnant women in rural areas face higher rate of death from related complications, new data says",
-          "url": "https://buffalonews.com/news/nation-world/article_4fb9f160-5160-57dc-bef0-452504644a57.html",
-          "published_at": "2026-12-14T15:00:06+00:00"
-        }
-      ]
-    },
-    {
-      "id": "43372055809b5b91",
-      "signature": "43372055809b5b91",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Credit Fed Chair Kevin Warsh for defying Donald Trump’s interest-rate bluster | Chicago Tribune",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-14T14:45:00+00:00",
-      "updated_at": "2026-12-14T19:07:04.309521+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Credit Fed Chair Kevin Warsh for defying Donald Trump’s interest-rate bluster | Chicago Tribune",
-          "url": "https://www.stltoday.com/opinion/column/article_1c0b6df7-e752-5074-9ff8-c121e9dd250a.html",
-          "published_at": "2026-12-14T14:45:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Credit Fed Chair Kevin Warsh for defying Donald Trump’s interest-rate bluster | Chicago Tribune",
-          "url": "https://buffalonews.com/opinion/column/article_4e500cab-9cdf-5160-8d11-ed9148b06343.html",
-          "published_at": "2026-12-14T14:45:00+00:00"
         }
       ]
     },
@@ -2093,7 +2014,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T05:17:58+00:00",
-      "updated_at": "2026-12-14T19:07:04.309536+00:00",
+      "updated_at": "2026-12-14T21:49:38.929301+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -2132,7 +2053,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T00:38:55+00:00",
-      "updated_at": "2026-12-14T19:07:04.309547+00:00",
+      "updated_at": "2026-12-14T21:49:38.929314+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -2171,7 +2092,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-12T14:58:44+00:00",
-      "updated_at": "2026-12-14T19:07:04.309560+00:00",
+      "updated_at": "2026-12-14T21:49:38.929327+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
