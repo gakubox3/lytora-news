@@ -1,13 +1,122 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-14T07:48:06.054820+00:00",
+  "generated_at": "2026-12-14T10:44:37.707011+00:00",
   "api_usage": {
     "date": "2026-12-14",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 38,
+  "count": 35,
   "drafts": [
+    {
+      "id": "a79a15394745212f",
+      "signature": "a79a15394745212f",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "2026 could be hottest year ever, EU climate service finds",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [
+        "Yemen"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-14T09:35:07+00:00",
+      "updated_at": "2026-12-14T10:44:37.706463+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "2026 could be hottest year ever, EU climate service finds",
+          "url": "https://www.stltoday.com/article_60feff7a-ce1d-5ee7-b56e-5750fa9c746f.html",
+          "published_at": "2026-12-14T09:35:07+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "2026: The year in pictures",
+          "url": "https://www.aljazeera.com/gallery/2026/12/13/2026-the-year-in-pictures?traffic_source=rss",
+          "published_at": "2026-12-13T08:05:08+00:00"
+        }
+      ]
+    },
+    {
+      "id": "f4c55ca2eff0ecc2",
+      "signature": "f4c55ca2eff0ecc2",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Pro-Hezbollah protesters block roads near Lebanon’s central bank",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Lebanon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-14T09:20:39+00:00",
+      "updated_at": "2026-12-14T10:44:37.706490+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Pro-Hezbollah protesters block roads near Lebanon’s central bank",
+          "url": "https://www.aljazeera.com/news/2026/12/14/pro-hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss",
+          "published_at": "2026-12-14T09:20:39+00:00"
+        }
+      ]
+    },
+    {
+      "id": "fdfd14fdb0325103",
+      "signature": "fdfd14fdb0325103",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "World chess champion Sindarov given a grand welcome back in Uzbekistan",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Uzbekistan"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-14T07:58:46+00:00",
+      "updated_at": "2026-12-14T10:44:37.706507+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "World chess champion Sindarov given a grand welcome back in Uzbekistan",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/world-chess-champion-sindarov-given-a-grand-welcome-back-in-uzbekistan?traffic_source=rss",
+          "published_at": "2026-12-14T07:58:46+00:00"
+        }
+      ]
+    },
     {
       "id": "5a50f923954232d9",
       "signature": "5a50f923954232d9",
@@ -37,7 +146,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T00:28:12+00:00",
-      "updated_at": "2026-12-14T07:48:04.745252+00:00",
+      "updated_at": "2026-12-14T10:44:37.706537+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -79,53 +188,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T00:00:00+00:00",
-      "updated_at": "2026-12-14T07:48:04.745300+00:00",
+      "updated_at": "2026-12-14T10:44:37.706556+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Iran war live: Araghchi says Tehran will never surrender to US pressure",
           "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
           "published_at": "2026-12-14T00:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "444bfc8975f911a5",
-      "signature": "444bfc8975f911a5",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "フロリダ州と南ジョージア州の一部で雷雨、大雨や竜巻の可能性",
-      "summary_ja": "気象予報士らは、北フロリダおよび南ジョージアの住民に対し、日曜日から予想される激しい雷雨への警戒を呼びかけた。この雷雨により、洪水や竜巻が発生する恐れがあるとされている。国立気象局は、フロリダ州タンパからジョージア州ダグラスにかけて火曜日の朝まで洪水警報を発令した。複数回にわたる大雨が予想されている。",
-      "check": {
-        "agreed": [
-          "フロリダ州北部とジョージア州南部が対象地域であること",
-          "激しい雷雨、大雨、洪水、竜巻の可能性が予報されていること",
-          "国立気象局が火曜日の朝まで洪水警報を発令していること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "実際の被害状況や、予報通りに災害が発生したかどうか"
-        ]
-      },
-      "title": "Thunderstorms to bring heavy downpours, possible tornadoes to parts of Florida and south Georgia",
-      "source_count": 1,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [
-        "Georgia"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-13T19:40:32+00:00",
-      "updated_at": "2026-12-14T07:48:04.745318+00:00",
-      "sources": [
-        {
-          "source": "Bangor Daily News",
-          "title": "Thunderstorms to bring heavy downpours, possible tornadoes to parts of Florida and south Georgia",
-          "url": "https://www.bangordailynews.com/2026/12/13/nation/thunderstorms-to-bring-heavy-downpours-possible-tornadoes-to-parts-of-florida-and-south-georgia/",
-          "published_at": "2026-12-13T19:40:32+00:00"
         }
       ]
     },
@@ -159,54 +228,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T18:35:22+00:00",
-      "updated_at": "2026-12-14T07:48:04.745334+00:00",
+      "updated_at": "2026-12-14T10:44:37.706572+00:00",
       "sources": [
         {
           "source": "BBC Africa",
           "title": "Chawinga voted BBC Women's Footballer of the Year",
           "url": "https://www.bbc.co.uk/sport/articles/cqvg20mv2l7vo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-13T18:35:22+00:00"
-        }
-      ]
-    },
-    {
-      "id": "b69b743b8a59daac",
-      "signature": "b69b743b8a59daac",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "イーライ・マニングがセインツのパスラッシャー、キャム・ジョーダンをテューレーン大学に潜入させる",
-      "summary_ja": "2度スーパーボウルを制覇したクォーターバックのイーライ・マニングが、Amazon Primeの番組「The Undercovers」において、ニューオーリンズ・セインツのエッジラッシャーであるキャム・ジョーダンをテューレーン大学に潜入させました。この企画は同番組の撮影の一環として行われました。報道では、マニングがジョーダンを undercover（潜入）させたことが伝えられています。",
-      "check": {
-        "agreed": [
-          "イーライ・マニングが関与していること",
-          "セインツのエッジラッシャーであるキャム・ジョーダンが対象であること",
-          "テューレーン大学が舞台であること",
-          "Amazon Primeの番組「The Undercovers」に関する内容であること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "潜入企画の具体的な内容や番組の配信日時などの詳細"
-        ]
-      },
-      "title": "Eli Manning gets Saints edge rusher Cam Jordan to go undercover at Tulane for TV show",
-      "source_count": 1,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [
-        "Jordan"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-13T17:57:00+00:00",
-      "updated_at": "2026-12-14T07:48:04.745351+00:00",
-      "sources": [
-        {
-          "source": "The Times-Picayune",
-          "title": "Eli Manning gets Saints edge rusher Cam Jordan to go undercover at Tulane for TV show",
-          "url": "https://www.nola.com/sports/saints/eli-manning-cam-jordan-undercover-tulane-saints/article_5e21f7ac-8c5c-48ef-953e-905fd09e3f55.html",
-          "published_at": "2026-12-13T17:57:00+00:00"
         }
       ]
     },
@@ -241,7 +269,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T16:41:14+00:00",
-      "updated_at": "2026-12-14T07:48:04.745366+00:00",
+      "updated_at": "2026-12-14T10:44:37.706588+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -283,7 +311,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T13:54:56+00:00",
-      "updated_at": "2026-12-14T07:48:04.745380+00:00",
+      "updated_at": "2026-12-14T10:44:37.706603+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -322,54 +350,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T10:53:09+00:00",
-      "updated_at": "2026-12-14T07:48:04.745399+00:00",
+      "updated_at": "2026-12-14T10:44:37.706616+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Araghchi visits Libya, Niger: Why is Iran courting Tripoli and the Sahel?",
           "url": "https://www.aljazeera.com/news/2026/12/13/araghchi-visits-libya-niger-why-is-iran-courting-tripoli-and-the-sahel?traffic_source=rss",
           "published_at": "2026-12-13T10:53:09+00:00"
-        }
-      ]
-    },
-    {
-      "id": "bb989d71c188331e",
-      "signature": "bb989d71c188331e",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "2026年：写真で振り返る1年",
-      "summary_ja": "ガザやイエメンなどにおける荒廃が伝えられている。これらの地域での被害は、紛争が激化した1年を象徴している。また、世界的な不平等に対する抗議活動も発生した。",
-      "check": {
-        "agreed": [
-          "ガザやイエメンなどで荒廃や紛争の激化が見られたこと",
-          "世界中で不平等に対する抗議活動があったこと",
-          "2026年の出来事として報じられていること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "写真展や特集記事で具体的にどのような写真が選定されているか",
-          "抗議活動が発生した具体的な国名や規模"
-        ]
-      },
-      "title": "2026: The year in pictures",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Yemen"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-13T08:05:08+00:00",
-      "updated_at": "2026-12-14T07:48:04.745413+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "2026: The year in pictures",
-          "url": "https://www.aljazeera.com/gallery/2026/12/13/2026-the-year-in-pictures?traffic_source=rss",
-          "published_at": "2026-12-13T08:05:08+00:00"
         }
       ]
     },
@@ -401,7 +388,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T06:28:21+00:00",
-      "updated_at": "2026-12-14T07:48:04.745425+00:00",
+      "updated_at": "2026-12-14T10:44:37.706628+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -442,7 +429,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T06:25:30+00:00",
-      "updated_at": "2026-12-14T07:48:04.745437+00:00",
+      "updated_at": "2026-12-14T10:44:37.706640+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -483,7 +470,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T00:00:00+00:00",
-      "updated_at": "2026-12-14T07:48:04.745449+00:00",
+      "updated_at": "2026-12-14T10:44:37.706652+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -524,7 +511,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T16:27:37+00:00",
-      "updated_at": "2026-12-14T07:48:04.745460+00:00",
+      "updated_at": "2026-12-14T10:44:37.706663+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -564,7 +551,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T15:05:46+00:00",
-      "updated_at": "2026-12-14T07:48:04.745472+00:00",
+      "updated_at": "2026-12-14T10:44:37.706675+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -604,7 +591,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T09:18:58+00:00",
-      "updated_at": "2026-12-14T07:48:04.745483+00:00",
+      "updated_at": "2026-12-14T10:44:37.706690+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -646,7 +633,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T09:13:31+00:00",
-      "updated_at": "2026-12-14T07:48:04.745494+00:00",
+      "updated_at": "2026-12-14T10:44:37.706702+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -688,7 +675,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T00:00:00+00:00",
-      "updated_at": "2026-12-14T07:48:04.745505+00:00",
+      "updated_at": "2026-12-14T10:44:37.706713+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -729,7 +716,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T17:03:26+00:00",
-      "updated_at": "2026-12-14T07:48:04.745518+00:00",
+      "updated_at": "2026-12-14T10:44:37.706725+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -770,7 +757,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T16:57:34+00:00",
-      "updated_at": "2026-12-14T07:48:04.745529+00:00",
+      "updated_at": "2026-12-14T10:44:37.706736+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -810,7 +797,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T07:29:54+00:00",
-      "updated_at": "2026-12-14T07:48:04.745542+00:00",
+      "updated_at": "2026-12-14T10:44:37.706747+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -851,55 +838,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:18:59+00:00",
-      "updated_at": "2026-12-14T07:48:04.745553+00:00",
+      "updated_at": "2026-12-14T10:44:37.706759+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
           "title": "Bodies fed to crocodiles by Ecuadorean drug gang, say officials",
           "url": "https://www.bbc.co.uk/news/articles/cx4gnymjrg78o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-10T10:18:59+00:00"
-        }
-      ]
-    },
-    {
-      "id": "c8fc3b41f9a3d262",
-      "signature": "c8fc3b41f9a3d262",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "コロンビア大統領、自身のヘリコプターがドローン攻撃の標的だったと主張",
-      "summary_ja": "コロンビアのパスト市において、同国大統領のヘリコプターがドローン攻撃の標的になったと、大統領自身が水曜日に発表した。このインシデントにより女性1人が死亡し、もう1人が重傷を負ったとされる。大統領は自身のSNSに動画を投稿し、これを「テロ攻撃」と呼んで非難している。",
-      "check": {
-        "agreed": [
-          "コロンビアのパスト市で事件が発生したこと",
-          "大統領のヘリコプターがドローン攻撃の標的であったと大統領が主張したこと",
-          "このインシデントにより1人が死亡し、もう1人が重傷を負ったこと",
-          "大統領がSNS上の動画で「テロ攻撃」であると述べたこと"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "実際にドローン攻撃がヘリコプターを標的として行われたのかどうか（大統領の主張に基づくもの）",
-          "死傷者の正確な身元や被害の詳細"
-        ]
-      },
-      "title": "Colombia president says his helicopter targeted in drone attack",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Ecuador"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-09T23:29:12+00:00",
-      "updated_at": "2026-12-14T07:48:04.745566+00:00",
-      "sources": [
-        {
-          "source": "The Guardian World",
-          "title": "Colombia president says his helicopter targeted in drone attack",
-          "url": "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack",
-          "published_at": "2026-12-09T23:29:12+00:00"
         }
       ]
     },
@@ -935,7 +880,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T16:47:57+00:00",
-      "updated_at": "2026-12-14T07:48:04.745577+00:00",
+      "updated_at": "2026-12-14T10:44:37.706770+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -979,7 +924,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T10:33:42+00:00",
-      "updated_at": "2026-12-14T07:48:04.745590+00:00",
+      "updated_at": "2026-12-14T10:44:37.706781+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -990,67 +935,8 @@
       ]
     },
     {
-      "id": "0ae0e13036d99c36",
-      "signature": "0ae0e13036d99c36",
-      "labels": [
-        "複数社一致",
-        "食い違いあり"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "「600万ドルの男」などで知られる俳優リー・メジャースさんが87歳で死去",
-      "summary_ja": "俳優のリー・メジャースさんが87歳で死去したと報じられている。メジャースさんは1970年代のテレビシリーズ「600万ドルの男」で主演を務め、大きなスターとなった。「秋の日は釣瓶落とし（原題：The Fall Guy）」や「大いなる西部（原題：The Big Valley）」などの作品でも成功を収めたとされる。一部の報道では亡くなったのが土曜日であると伝えられている。",
-      "check": {
-        "agreed": [
-          "リー・メジャースさんが87歳で死去したこと",
-          "テレビシリーズ「600万ドルの男」のスターであったこと",
-          "「Fall Guy」にも出演していたこと"
-        ],
-        "discrepancies": [
-          "死亡日について、土曜日であるとする報道と、具体的な曜日を明記していない報道がある"
-        ],
-        "unconfirmed": [
-          "死去の具体的な死因や詳細な状況"
-        ]
-      },
-      "title": "Lee Majors, star of ‘The Six Million Dollar Man,’ dies at 87",
-      "source_count": 4,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-14T01:32:59+00:00",
-      "updated_at": "2026-12-14T07:48:04.745633+00:00",
-      "sources": [
-        {
-          "source": "The Salt Lake Tribune",
-          "title": "Lee Majors, star of ‘The Six Million Dollar Man,’ dies at 87",
-          "url": "https://www.sltrib.com/news/2026/12/13/lee-majors-star-six-million-dollar/",
-          "published_at": "2026-12-14T01:32:59+00:00"
-        },
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Lee Majors, star of TV’s ‘Six Million Dollar Man’ and ‘Fall Guy,’ dies at 87",
-          "url": "https://www.staradvertiser.com/2026/12/13/breaking-news/lee-majors-star-of-tvs-six-million-dollar-man-and-fall-guy-dies-at-87/",
-          "published_at": "2026-12-13T22:12:00+00:00"
-        },
-        {
-          "source": "The Post and Courier",
-          "title": "Lee Majors, star of TV's 'Six Million Dollar Man' and 'Fall Guy,' dies at 87",
-          "url": "https://www.postandcourier.com/lee-majors-star-of-tvs-six-million-dollar-man-and-fall-guy-dies-at-87/article_9a2bb584-0f70-4b0b-b6b7-492eae4553cd.html",
-          "published_at": "2026-12-13T20:05:00+00:00"
-        },
-        {
-          "source": "Los Angeles Times",
-          "title": "Lee Majors, star of 'The Six Million Dollar Man' and 'The Fall Guy,' dies at 87",
-          "url": "https://www.latimes.com/entertainment-arts/story/2026-12-13/lee-majors-star-of-the-six-million-dollar-man-the-fall-guy-dies-at-87",
-          "published_at": "2026-12-13T18:56:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "04d759d042eff420",
-      "signature": "04d759d042eff420",
+      "id": "39979fb9a3bc67a6",
+      "signature": "39979fb9a3bc67a6",
       "labels": [
         "複数社一致"
       ],
@@ -1062,7 +948,58 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+      "title": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
+      "source_count": 3,
+      "regions": [
+        "アフリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-14T09:57:54+00:00",
+      "updated_at": "2026-12-14T10:44:37.706807+00:00",
+      "sources": [
+        {
+          "source": "The Guardian World",
+          "title": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
+          "url": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
+          "published_at": "2026-12-14T09:57:54+00:00"
+        },
+        {
+          "source": "BBC Africa",
+          "title": "Somalia's national airline takes off again after 35 years on the ground",
+          "url": "https://www.bbc.co.uk/news/articles/cq39gmrkx92do?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-14T05:18:43+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Somalia relaunches its national airline after a 35-year hiatus",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/somalia-relaunches-its-national-airline-after-a-35-year-hiatus?traffic_source=rss",
+          "published_at": "2026-12-13T21:59:16+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Somalia relaunches national airline after 35-year absence from the skies",
+          "url": "https://www.aljazeera.com/news/2026/12/13/somalia-relaunches-national-airline-after-35-year-absence-from-the-skies?traffic_source=rss",
+          "published_at": "2026-12-13T16:58:28+00:00"
+        }
+      ]
+    },
+    {
+      "id": "aff9b3e2a7bb3558",
+      "signature": "aff9b3e2a7bb3558",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "China earthquake kills at least 61: Why Gansu region is so vulnerable",
       "source_count": 3,
       "regions": [
         "アジア",
@@ -1070,14 +1007,20 @@
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-14T05:33:36+00:00",
-      "updated_at": "2026-12-14T07:48:06.054472+00:00",
+      "latest_at": "2026-12-14T09:53:22+00:00",
+      "updated_at": "2026-12-14T10:44:37.706833+00:00",
       "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "China earthquake kills at least 61: Why Gansu region is so vulnerable",
+          "url": "https://www.aljazeera.com/news/2026/12/14/china-earthquake-kills-at-least-61-why-gansu-region-is-so-vulnerable?traffic_source=rss",
+          "published_at": "2026-12-14T09:53:22+00:00"
+        },
         {
           "source": "BBC Asia",
           "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
           "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-14T05:33:36+00:00"
+          "published_at": "2026-12-14T09:43:56+00:00"
         },
         {
           "source": "The Guardian World",
@@ -1090,52 +1033,6 @@
           "title": "Earthquake in northwest China kills at least 61 people",
           "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss",
           "published_at": "2026-12-14T03:02:15+00:00"
-        }
-      ]
-    },
-    {
-      "id": "826c3526ea4db505",
-      "signature": "826c3526ea4db505",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Trump to host new Israeli PM in Florida next week",
-      "source_count": 3,
-      "regions": [
-        "アメリカ",
-        "世界",
-        "中東"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-14T05:17:58+00:00",
-      "updated_at": "2026-12-14T07:48:06.054533+00:00",
-      "sources": [
-        {
-          "source": "BBC Middle East",
-          "title": "Trump to host new Israeli PM in Florida next week",
-          "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-14T05:17:58+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Trump to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago next week",
-          "url": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week?traffic_source=rss",
-          "published_at": "2026-12-14T00:05:57+00:00"
-        },
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Trump will host new Israeli PM Eisenkot for talks in Florida, officials say",
-          "url": "https://www.inquirer.com/news/nation-world/israel-prime-minister-eisenkot-trump-meeting-florida-20261213.html",
-          "published_at": "2026-12-13T21:37:24+00:00"
         }
       ]
     },
@@ -1171,7 +1068,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T01:27:34+00:00",
-      "updated_at": "2026-12-14T07:48:06.054566+00:00",
+      "updated_at": "2026-12-14T10:44:37.706854+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1194,8 +1091,8 @@
       ]
     },
     {
-      "id": "a957ee031d66037e",
-      "signature": "a957ee031d66037e",
+      "id": "4d2786c8ccd47d50",
+      "signature": "4d2786c8ccd47d50",
       "labels": [
         "複数社一致"
       ],
@@ -1207,7 +1104,102 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Nithya Raman sworn in as Los Angeles mayor",
+      "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+      "source_count": 2,
+      "regions": [
+        "世界",
+        "中東"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-14T10:30:41+00:00",
+      "updated_at": "2026-12-14T10:44:37.706872+00:00",
+      "sources": [
+        {
+          "source": "BBC Middle East",
+          "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+          "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-14T10:30:41+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Israel’s Eisenkot to establish inquiry into October 7 attack failures",
+          "url": "https://www.aljazeera.com/news/2026/12/13/israels-eisenkot-to-establish-inquiry-into-october-7-attack-failures?traffic_source=rss",
+          "published_at": "2026-12-13T14:13:37+00:00"
+        }
+      ]
+    },
+    {
+      "id": "fe9d4080f6598094",
+      "signature": "fe9d4080f6598094",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Television and radio – December 14, 2026",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-14T10:05:55+00:00",
+      "updated_at": "2026-12-14T10:44:37.706900+00:00",
+      "sources": [
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Television and radio – December 14, 2026",
+          "url": "https://www.staradvertiser.com/2026/12/14/sports/television-and-radio-december-14-2026/",
+          "published_at": "2026-12-14T10:05:55+00:00"
+        },
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Scoreboard – December 14, 2026",
+          "url": "https://www.staradvertiser.com/2026/12/14/sports/scoreboard-december-14-2026/",
+          "published_at": "2026-12-14T10:05:07+00:00"
+        },
+        {
+          "source": "The Post and Courier",
+          "title": "Dear Abby for December 14, 2026",
+          "url": "https://www.postandcourier.com/features/dear-abby-for-december-14-2026/article_a3cbbdc2-1645-4076-9718-bdfcf166fc6b.html",
+          "published_at": "2026-12-14T05:00:00+00:00"
+        },
+        {
+          "source": "The Post and Courier",
+          "title": "Deaths and Funerals for Monday, December 14, 2026",
+          "url": "https://www.postandcourier.com/news/obituaries/deaths-and-funerals-for-monday-december-14-2026/article_dc532aca-065c-4c7e-b4b0-f65fb15fd2e4.html",
+          "published_at": "2026-12-14T05:00:00+00:00"
+        },
+        {
+          "source": "The Post and Courier",
+          "title": "Deaths Summary for Monday, December 14, 2026",
+          "url": "https://www.postandcourier.com/news/obituaries/deaths-summary-for-monday-december-14-2026/article_5ff5875b-6326-4f64-be16-651b541de345.html",
+          "published_at": "2026-12-14T05:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "7a95e33744841a4e",
+      "signature": "7a95e33744841a4e",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Serbia bolsters security at military facilities following deadly blast",
       "source_count": 2,
       "regions": [
         "アメリカ",
@@ -1215,26 +1207,26 @@
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-14T06:50:00+00:00",
-      "updated_at": "2026-12-14T07:48:06.054592+00:00",
+      "latest_at": "2026-12-14T09:02:28+00:00",
+      "updated_at": "2026-12-14T10:44:37.706917+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
-          "title": "Nithya Raman sworn in as Los Angeles mayor",
-          "url": "https://www.aljazeera.com/news/2026/12/14/nithya-raman-sworn-in-as-los-angeles-mayor?traffic_source=rss",
-          "published_at": "2026-12-14T06:50:00+00:00"
+          "title": "Serbia bolsters security at military facilities following deadly blast",
+          "url": "https://www.aljazeera.com/news/2026/12/14/serbia-bolsters-security-at-military-facilities-following-deadly-blast?traffic_source=rss",
+          "published_at": "2026-12-14T09:02:28+00:00"
         },
         {
-          "source": "Bangor Daily News",
-          "title": "Democratic socialist Nithya Raman to be sworn in as Los Angeles mayor",
-          "url": "https://www.bangordailynews.com/2026/12/13/nation/democratic-socialist-nithya-raman-to-be-sworn-in-as-los-angeles-mayor/",
-          "published_at": "2026-12-13T19:35:32+00:00"
+          "source": "Anchorage Daily News",
+          "title": "Serbia increases security at military facilities following deadly blasts, acting president says",
+          "url": "https://www.adn.com/nation-world/2026/12/13/serbia-increases-security-at-military-facilities-following-deadly-blasts-acting-president-says/",
+          "published_at": "2026-12-13T23:46:00+00:00"
         }
       ]
     },
     {
-      "id": "1f96baa45a4e6ded",
-      "signature": "1f96baa45a4e6ded",
+      "id": "80d5e3771eae0bca",
+      "signature": "80d5e3771eae0bca",
       "labels": [
         "複数社一致"
       ],
@@ -1246,40 +1238,34 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Somalia's national airline takes off again after 35 years on the ground",
+      "title": "Trump to host new Israeli PM in Florida next week",
       "source_count": 2,
       "regions": [
-        "アフリカ",
-        "世界"
+        "世界",
+        "中東"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-14T05:18:43+00:00",
-      "updated_at": "2026-12-14T07:48:06.054638+00:00",
+      "latest_at": "2026-12-14T05:17:58+00:00",
+      "updated_at": "2026-12-14T10:44:37.706932+00:00",
       "sources": [
         {
-          "source": "BBC Africa",
-          "title": "Somalia's national airline takes off again after 35 years on the ground",
-          "url": "https://www.bbc.co.uk/news/articles/cq39gmrkx92do?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-14T05:18:43+00:00"
+          "source": "BBC Middle East",
+          "title": "Trump to host new Israeli PM in Florida next week",
+          "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-14T05:17:58+00:00"
         },
         {
           "source": "Al Jazeera English",
-          "title": "Somalia relaunches its national airline after a 35-year hiatus",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/somalia-relaunches-its-national-airline-after-a-35-year-hiatus?traffic_source=rss",
-          "published_at": "2026-12-13T21:59:16+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Somalia relaunches national airline after 35-year absence from the skies",
-          "url": "https://www.aljazeera.com/news/2026/12/13/somalia-relaunches-national-airline-after-35-year-absence-from-the-skies?traffic_source=rss",
-          "published_at": "2026-12-13T16:58:28+00:00"
+          "title": "Trump to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago next week",
+          "url": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week?traffic_source=rss",
+          "published_at": "2026-12-14T00:05:57+00:00"
         }
       ]
     },
     {
-      "id": "116fa568132acbcc",
-      "signature": "116fa568132acbcc",
+      "id": "39e105c2defaa03b",
+      "signature": "39e105c2defaa03b",
       "labels": [
         "複数社一致"
       ],
@@ -1300,7 +1286,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T00:57:41+00:00",
-      "updated_at": "2026-12-14T07:48:06.054667+00:00",
+      "updated_at": "2026-12-14T10:44:37.706947+00:00",
       "sources": [
         {
           "source": "The Philadelphia Inquirer",
@@ -1313,12 +1299,6 @@
           "title": "Democrats announce Philadelphia as pick for 2028 presidential convention",
           "url": "https://www.aljazeera.com/news/2026/12/14/democrats-announce-philadelphia-as-pick-for-2028-presidential-convention?traffic_source=rss",
           "published_at": "2026-12-14T00:50:50+00:00"
-        },
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Philadelphia will host the 2028 Democratic National Convention",
-          "url": "https://www.inquirer.com/politics/philadelphia/philadelphia-host-2029-dnc-democratic-national-convention-20261213.html",
-          "published_at": "2026-12-13T21:41:35+00:00"
         }
       ]
     },
@@ -1345,7 +1325,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T00:38:55+00:00",
-      "updated_at": "2026-12-14T07:48:06.054688+00:00",
+      "updated_at": "2026-12-14T10:44:37.706962+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1383,7 +1363,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-13T23:15:00+00:00",
-      "updated_at": "2026-12-14T07:48:06.054711+00:00",
+      "updated_at": "2026-12-14T10:44:37.706978+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1396,44 +1376,6 @@
           "title": "How to make sugar plums, fruit cake and more holiday recipes from the '40s and '50s",
           "url": "https://buffalonews.com/life-entertainment/nation-world/food-drink/article_1ce7280f-612f-5a02-a445-64b8eed4c23f.html",
           "published_at": "2026-12-13T23:15:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "6873519c9a7b0b59",
-      "signature": "6873519c9a7b0b59",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Zelenskyy warns partners against welcoming Russia back as Trump presses him to ‘make a deal’",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-13T23:03:01+00:00",
-      "updated_at": "2026-12-14T07:48:06.054733+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "Zelenskyy warns partners against welcoming Russia back as Trump presses him to ‘make a deal’",
-          "url": "https://www.adn.com/nation-world/2026/12/13/zelenskyy-warns-partners-against-welcoming-russia-back-as-trump-presses-him-to-make-a-deal/",
-          "published_at": "2026-12-13T23:03:01+00:00"
-        },
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Zelensky warns partners against welcoming Russia back as Trump presses him to ‘make a deal’",
-          "url": "https://www.inquirer.com/news/nation-world/zelensky-ukraine-russia-europe-international-stage-20261213.html",
-          "published_at": "2026-12-13T18:15:27+00:00"
         }
       ]
     },
@@ -1459,7 +1401,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-13T22:30:00+00:00",
-      "updated_at": "2026-12-14T07:48:06.054753+00:00",
+      "updated_at": "2026-12-14T10:44:37.706993+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1472,82 +1414,6 @@
           "title": "Online vs. in-store Christmas shopping: Which is more eco-friendly?",
           "url": "https://buffalonews.com/life-entertainment/nation-world/home-gardening/article_ad4cc6f8-eee8-548b-a037-d69dbda48e47.html",
           "published_at": "2026-12-13T22:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "c43f9620b06fde4e",
-      "signature": "c43f9620b06fde4e",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Eisenkot announces an Israeli inquiry into Oct. 7 security failures, and other Mideast news",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-13T18:39:58+00:00",
-      "updated_at": "2026-12-14T07:48:06.054775+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "Eisenkot announces an Israeli inquiry into Oct. 7 security failures, and other Mideast news",
-          "url": "https://www.adn.com/nation-world/2026/12/13/eisenkot-announces-an-israeli-inquiry-into-oct-7-security-failures-and-other-mideast-news/",
-          "published_at": "2026-12-13T18:39:58+00:00"
-        },
-        {
-          "source": "Las Vegas Review-Journal",
-          "title": "Eisenkot announces an Israeli inquiry into Oct 7 security failures, and other Mideast news",
-          "url": "https://www.reviewjournal.com/news/nation-and-world/eisenkot-announces-an-israeli-inquiry-into-oct-7-security-failures-and-other-mideast-news-3926522/",
-          "published_at": "2026-12-13T18:18:38+00:00"
-        }
-      ]
-    },
-    {
-      "id": "3094e779a6925c10",
-      "signature": "3094e779a6925c10",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Dolly Parton's $525 million empire: What's the best way to protect it now?",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-13T18:30:00+00:00",
-      "updated_at": "2026-12-14T07:48:06.054794+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Dolly Parton's $525 million empire: What's the best way to protect it now?",
-          "url": "https://www.stltoday.com/news/nation-world/business/article_acaee2ae-e94a-5d9c-9522-907841f299c9.html",
-          "published_at": "2026-12-13T18:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Dolly Parton's $525 million empire: What's the best way to protect it now?",
-          "url": "https://buffalonews.com/news/nation-world/business/article_e76d4bb6-6d3b-55be-a754-e2b70fde33b6.html",
-          "published_at": "2026-12-13T18:30:00+00:00"
         }
       ]
     },
@@ -1574,7 +1440,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-12T14:58:44+00:00",
-      "updated_at": "2026-12-14T07:48:06.054815+00:00",
+      "updated_at": "2026-12-14T10:44:37.707008+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
