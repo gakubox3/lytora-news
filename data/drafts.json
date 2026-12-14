@@ -1,26 +1,74 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-13T21:51:45.257680+00:00",
+  "generated_at": "2026-12-14T00:57:17.790152+00:00",
   "api_usage": {
-    "date": "2026-12-13",
-    "calls": 24,
+    "date": "2026-12-14",
+    "calls": 8,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 38,
+  "count": 39,
   "drafts": [
+    {
+      "id": "50e7d11b69f80908",
+      "signature": "50e7d11b69f80908",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "イランのアラグチ外相が米国からの圧力に決して屈しないと述べたとAl Jazeeraが報じる",
+      "summary_ja": "Al Jazeera Englishの報道によると、イランの高官であるアラグチ氏が米国からの圧力に決して屈しない姿勢を示し、紛争に「軍事的な解決策はない」と主張したという。同時期に、イエメンで戦闘が激化し、イスラエルがガザで9人を殺害したと伝えられている。また、フーシ派がマアリブに向けて4発の発射体を発射したとされる。これらの情報は特定のメディアによる報道に基づくものであり、客観的な事実として確定したものではない。",
+      "check": {
+        "agreed": [
+          "アラグチ氏が米国からの圧力に対して屈しない旨の発言をしたとされる点",
+          "紛争に関して軍事的解決はないとの見解が示された点",
+          "イエメンでの戦闘やガザにおける死者の発生、フーシ派のミサイル発射に関する状況が含まれている点"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "アラグチ氏の発言の正確な意図や背景",
+          "ガザやイエメンにおける実際の被害状況の全容",
+          "フーシ派によるミサイル攻撃の被害詳細"
+        ]
+      },
+      "title": "Iran war live: Araghchi says Tehran will never surrender to US pressure",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Yemen"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-14T00:00:00+00:00",
+      "updated_at": "2026-12-14T00:56:58.335365+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Iran war live: Araghchi says Tehran will never surrender to US pressure",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
+          "published_at": "2026-12-14T00:00:00+00:00"
+        }
+      ]
+    },
     {
       "id": "444bfc8975f911a5",
       "signature": "444bfc8975f911a5",
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "フロリダ州と南ジョージア州の一部で雷雨、大雨や竜巻の可能性",
+      "summary_ja": "気象予報士らは、北フロリダおよび南ジョージアの住民に対し、日曜日から予想される激しい雷雨への警戒を呼びかけた。この雷雨により、洪水や竜巻が発生する恐れがあるとされている。国立気象局は、フロリダ州タンパからジョージア州ダグラスにかけて火曜日の朝まで洪水警報を発令した。複数回にわたる大雨が予想されている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "フロリダ州北部とジョージア州南部が対象地域であること",
+          "激しい雷雨、大雨、洪水、竜巻の可能性が予報されていること",
+          "国立気象局が火曜日の朝まで洪水警報を発令していること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "実際の被害状況や、予報通りに災害が発生したかどうか"
+        ]
       },
       "title": "Thunderstorms to bring heavy downpours, possible tornadoes to parts of Florida and south Georgia",
       "source_count": 1,
@@ -32,7 +80,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T19:40:32+00:00",
-      "updated_at": "2026-12-13T21:51:45.257254+00:00",
+      "updated_at": "2026-12-14T00:56:59.924640+00:00",
       "sources": [
         {
           "source": "Bangor Daily News",
@@ -48,13 +96,19 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "チャウィンガ選手がBBC女子年間最優秀選手に選出",
+      "summary_ja": "カンザスシティ・カレントおよびマラウイ代表のフォワードであるテムワ・チャウィンガ選手が、BBCワールドサービスの2026年女子年間最優秀サッカー選手に選出されたことが報じられている。この情報はBBC Africaによって2026年12月13日に公開された。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "テムワ・チャウィンガ選手がBBC女子年間最優秀選手に選出されたこと",
+          "チャウィンガ選手がカンザスシティ・カレントおよびマラウイ代表のフォワードであること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "選出に至る詳細な投票結果や得票数",
+          "他メディアによる報道の有無"
+        ]
       },
       "title": "Chawinga voted BBC Women's Footballer of the Year",
       "source_count": 1,
@@ -66,7 +120,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T18:35:22+00:00",
-      "updated_at": "2026-12-13T21:51:45.257283+00:00",
+      "updated_at": "2026-12-14T00:57:08.869942+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -82,13 +136,20 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "イーライ・マニングがセインツのパスラッシャー、キャム・ジョーダンをテューレーン大学に潜入させる",
+      "summary_ja": "2度スーパーボウルを制覇したクォーターバックのイーライ・マニングが、Amazon Primeの番組「The Undercovers」において、ニューオーリンズ・セインツのエッジラッシャーであるキャム・ジョーダンをテューレーン大学に潜入させました。この企画は同番組の撮影の一環として行われました。報道では、マニングがジョーダンを undercover（潜入）させたことが伝えられています。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "イーライ・マニングが関与していること",
+          "セインツのエッジラッシャーであるキャム・ジョーダンが対象であること",
+          "テューレーン大学が舞台であること",
+          "Amazon Primeの番組「The Undercovers」に関する内容であること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "潜入企画の具体的な内容や番組の配信日時などの詳細"
+        ]
       },
       "title": "Eli Manning gets Saints edge rusher Cam Jordan to go undercover at Tulane for TV show",
       "source_count": 1,
@@ -100,7 +161,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T17:57:00+00:00",
-      "updated_at": "2026-12-13T21:51:45.257298+00:00",
+      "updated_at": "2026-12-14T00:57:09.772669+00:00",
       "sources": [
         {
           "source": "The Times-Picayune",
@@ -116,13 +177,20 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "イランの外相がリビアを訪問、アフリカとの関係強化を図る",
+      "summary_ja": "イランのアッバス・アラグチ外相がリビアおよびニジェールを訪問していることが報じられた。テヘラン当局は、米国の海上封鎖に対処する中で新たな市場を求めており、今回の訪問はそのアフリカとの関係強化の一環とされている。Al Jazeera Englishによると、イランの外相によるリビア訪問は歴史的なものとされる。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "イランの外相がリビアとニジェールを訪問していること",
+          "イラン側が新たな市場を求めていること",
+          "米国による海上封鎖が背景にあること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "今回の訪問によって具体的な経済的成果や合意が得られたかどうか",
+          "今後の両国間の外交関係の具体的な展開"
+        ]
       },
       "title": "Iran’s FM makes historic Libya visit in push for African ties",
       "source_count": 1,
@@ -134,7 +202,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T16:41:14+00:00",
-      "updated_at": "2026-12-13T21:51:45.257309+00:00",
+      "updated_at": "2026-12-14T00:57:10.833609+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -150,13 +218,21 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "リヤド近郊でフーシ派のドローンが撃墜、イエメンのタイズで戦闘が激化",
+      "summary_ja": "イエメンのタイズにおける都市の支配権を巡る戦闘が4日目を迎え、イエメン軍はフーシ派の陣地に対して68回の攻撃を行ったと主張している。また、リヤド近郊ではフーシ派のドローンが撃墜されたと報じられている。これらの出来事は、現地での武力衝突が続いている状況を示している。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "リヤド近郊でフーシ派のドローンが撃墜されたこと",
+          "イエメンのタイズで戦闘が激化していること",
+          "タイズでの戦闘が4日目に入っていること",
+          "イエメン軍がフーシ派陣地への攻撃について主張していること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "イエメン軍が主張する68回の攻撃の実際の被害状況",
+          "撃墜されたドローンの正確な発射元や目的"
+        ]
       },
       "title": "Houthi drone downed near Riyadh as fighting in Yemen’s Taiz intensifies",
       "source_count": 1,
@@ -168,7 +244,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T13:54:56+00:00",
-      "updated_at": "2026-12-13T21:51:45.257320+00:00",
+      "updated_at": "2026-12-14T00:57:15.989837+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -202,7 +278,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T10:53:09+00:00",
-      "updated_at": "2026-12-13T21:51:45.257331+00:00",
+      "updated_at": "2026-12-14T00:57:17.789807+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -236,7 +312,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T08:05:08+00:00",
-      "updated_at": "2026-12-13T21:51:45.257341+00:00",
+      "updated_at": "2026-12-14T00:57:17.789840+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -274,7 +350,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T06:28:21+00:00",
-      "updated_at": "2026-12-13T21:51:45.257355+00:00",
+      "updated_at": "2026-12-14T00:57:17.789849+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -308,7 +384,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T06:25:30+00:00",
-      "updated_at": "2026-12-13T21:51:45.257365+00:00",
+      "updated_at": "2026-12-14T00:57:17.789860+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -349,7 +425,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T00:00:00+00:00",
-      "updated_at": "2026-12-13T21:51:45.257374+00:00",
+      "updated_at": "2026-12-14T00:57:17.789868+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -390,7 +466,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T16:27:37+00:00",
-      "updated_at": "2026-12-13T21:51:45.257383+00:00",
+      "updated_at": "2026-12-14T00:57:17.789876+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -430,7 +506,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T15:05:46+00:00",
-      "updated_at": "2026-12-13T21:51:45.257392+00:00",
+      "updated_at": "2026-12-14T00:57:17.789885+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -470,7 +546,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T09:18:58+00:00",
-      "updated_at": "2026-12-13T21:51:45.257401+00:00",
+      "updated_at": "2026-12-14T00:57:17.789892+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -512,7 +588,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T09:13:31+00:00",
-      "updated_at": "2026-12-13T21:51:45.257410+00:00",
+      "updated_at": "2026-12-14T00:57:17.789900+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -554,7 +630,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T00:00:00+00:00",
-      "updated_at": "2026-12-13T21:51:45.257418+00:00",
+      "updated_at": "2026-12-14T00:57:17.789907+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -595,7 +671,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T17:03:26+00:00",
-      "updated_at": "2026-12-13T21:51:45.257428+00:00",
+      "updated_at": "2026-12-14T00:57:17.789915+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -636,7 +712,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T16:57:34+00:00",
-      "updated_at": "2026-12-13T21:51:45.257437+00:00",
+      "updated_at": "2026-12-14T00:57:17.789923+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -676,7 +752,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T07:29:54+00:00",
-      "updated_at": "2026-12-13T21:51:45.257445+00:00",
+      "updated_at": "2026-12-14T00:57:17.789930+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -717,7 +793,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T05:04:56+00:00",
-      "updated_at": "2026-12-13T21:51:45.257454+00:00",
+      "updated_at": "2026-12-14T00:57:17.789938+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -760,96 +836,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T01:42:30+00:00",
-      "updated_at": "2026-12-13T21:51:45.257463+00:00",
+      "updated_at": "2026-12-14T00:57:17.789946+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Uzbekistan’s Javokhir Sindarov wins World Chess Championship at 21",
           "url": "https://www.aljazeera.com/news/2026/12/11/uzbekistans-javokhir-sindarov-wins-world-chess-championship-at-21?traffic_source=rss",
           "published_at": "2026-12-11T01:42:30+00:00"
-        }
-      ]
-    },
-    {
-      "id": "b453f2decd176083",
-      "signature": "b453f2decd176083",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "アメリカ、イスラエルによる侵攻が続く中でレバノンに対する一時的法的保護を終了",
-      "summary_ja": "トランプ政権が、戦争中のレバノン国籍の市民がアメリカ国内に留まることを認めていた一時的保護資格を終了させた。この措置はイスラエルによる侵攻が継続している最中に行われた。レバノン市民の在留資格に関する今後の対応が注目されている。",
-      "check": {
-        "agreed": [
-          "アメリカがレバノンに対する一時的な法的保護（Temporary Protected Status）を終了したこと",
-          "トランプ政権のもとで決定されたこと",
-          "イスラエルによる侵攻が継続している状況下で行われたこと",
-          "この資格により、レバノン市民がアメリカ国内に留まることが認められていたこと"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "この決定によって影響を受ける正確なレバノン市民の人数",
-          "保護終了に伴う具体的な強制送還や出国期限のスケジュール",
-          "レバノン政府や国際社会からの具体的な反応"
-        ]
-      },
-      "title": "US ends temporary legal status for Lebanon despite ongoing Israeli invasion",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Lebanon"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-10T21:23:28+00:00",
-      "updated_at": "2026-12-13T21:51:45.257475+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "US ends temporary legal status for Lebanon despite ongoing Israeli invasion",
-          "url": "https://www.aljazeera.com/news/2026/12/10/us-ends-temporary-legal-status-for-lebanon-despite-ongoing-israeli-invasion?traffic_source=rss",
-          "published_at": "2026-12-10T21:23:28+00:00"
-        }
-      ]
-    },
-    {
-      "id": "546a4a3bd02e6eae",
-      "signature": "546a4a3bd02e6eae",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "イエメンの女性たちが続く戦争の中で増大する困難に直面",
-      "summary_ja": "戦闘が激化する中、イエメンでは何百万人もの人々が人道危機に直面していると報じられている。戦争が続くことで、現地の女性たちも大きな困難を抱えているという。この状況は継続的な紛争の深刻な影響を示している。",
-      "check": {
-        "agreed": [
-          "イエメンで戦争や戦闘が続いていること",
-          "何百万人もの人々が人道危機に苦しんでいること",
-          "女性が困難に直面していること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "具体的な被災者数や被害の規模の詳細"
-        ]
-      },
-      "title": "Women in Yemen face growing hardship as war rages on",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Yemen"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-10T20:12:28+00:00",
-      "updated_at": "2026-12-13T21:51:45.257484+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Women in Yemen face growing hardship as war rages on",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/women-in-yemen-face-growing-hardship-as-war-rages-on?traffic_source=rss",
-          "published_at": "2026-12-10T20:12:28+00:00"
         }
       ]
     },
@@ -884,7 +877,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:18:59+00:00",
-      "updated_at": "2026-12-13T21:51:45.257492+00:00",
+      "updated_at": "2026-12-14T00:57:17.789954+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -926,7 +919,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T23:29:12+00:00",
-      "updated_at": "2026-12-13T21:51:45.257501+00:00",
+      "updated_at": "2026-12-14T00:57:17.789962+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -968,7 +961,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T16:47:57+00:00",
-      "updated_at": "2026-12-13T21:51:45.257510+00:00",
+      "updated_at": "2026-12-14T00:57:17.789969+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1012,7 +1005,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T10:33:42+00:00",
-      "updated_at": "2026-12-13T21:51:45.257519+00:00",
+      "updated_at": "2026-12-14T00:57:17.789977+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1051,7 +1044,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-08T17:18:43+00:00",
-      "updated_at": "2026-12-13T21:51:45.257528+00:00",
+      "updated_at": "2026-12-14T00:57:17.789984+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1062,8 +1055,8 @@
       ]
     },
     {
-      "id": "ccdead334277d458",
-      "signature": "ccdead334277d458",
+      "id": "440b7ad126c5baed",
+      "signature": "440b7ad126c5baed",
       "labels": [
         "複数社一致"
       ],
@@ -1075,16 +1068,22 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Lee Majors, star of 'The Six Million Dollar Man' and 'The Fall Guy,' dies at 87",
-      "source_count": 5,
+      "title": "Lee Majors, star of TV’s ‘Six Million Dollar Man’ and ‘Fall Guy,’ dies at 87",
+      "source_count": 6,
       "regions": [
         "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-13T18:56:00+00:00",
-      "updated_at": "2026-12-13T21:51:45.257552+00:00",
+      "latest_at": "2026-12-13T22:12:00+00:00",
+      "updated_at": "2026-12-14T00:57:17.790013+00:00",
       "sources": [
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Lee Majors, star of TV’s ‘Six Million Dollar Man’ and ‘Fall Guy,’ dies at 87",
+          "url": "https://www.staradvertiser.com/2026/12/13/breaking-news/lee-majors-star-of-tvs-six-million-dollar-man-and-fall-guy-dies-at-87/",
+          "published_at": "2026-12-13T22:12:00+00:00"
+        },
         {
           "source": "Los Angeles Times",
           "title": "Lee Majors, star of 'The Six Million Dollar Man' and 'The Fall Guy,' dies at 87",
@@ -1118,8 +1117,8 @@
       ]
     },
     {
-      "id": "f7f3e64fa848e1d9",
-      "signature": "f7f3e64fa848e1d9",
+      "id": "8f1c14993b42555f",
+      "signature": "8f1c14993b42555f",
       "labels": [
         "複数社一致"
       ],
@@ -1131,33 +1130,103 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Was a former NFL player the victim of a serial killer? Here’s what we know",
-      "source_count": 3,
+      "title": "How to make sugar plums, fruit cake and more holiday recipes from the 40s and 50s",
+      "source_count": 2,
       "regions": [
         "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-13T11:15:00+00:00",
-      "updated_at": "2026-12-13T21:51:45.257568+00:00",
+      "latest_at": "2026-12-13T23:15:00+00:00",
+      "updated_at": "2026-12-14T00:57:17.790028+00:00",
       "sources": [
         {
-          "source": "The Oregonian",
-          "title": "Was a former NFL player the victim of a serial killer? Here’s what we know",
-          "url": "https://www.oregonlive.com/trending/2026/12/was-a-former-nfl-player-the-victim-of-a-serial-killer-heres-what-we-know.html-2",
-          "published_at": "2026-12-13T11:15:00+00:00"
+          "source": "St. Louis Post-Dispatch",
+          "title": "How to make sugar plums, fruit cake and more holiday recipes from the 40s and 50s",
+          "url": "https://www.stltoday.com/life-entertainment/nation-world/food-drink/article_4380a801-8830-5558-b288-52a0bdec1cbe.html",
+          "published_at": "2026-12-13T23:15:00+00:00"
         },
         {
-          "source": "Cleveland.com",
-          "title": "Was a former NFL player the victim of a serial killer? Here’s what we know",
-          "url": "https://www.cleveland.com/sports/2026/12/was-a-former-nfl-player-the-victim-of-a-serial-killer-heres-what-we-know.html-2",
-          "published_at": "2026-12-13T11:15:00+00:00"
+          "source": "The Buffalo News",
+          "title": "How to make sugar plums, fruit cake and more holiday recipes from the '40s and '50s",
+          "url": "https://buffalonews.com/life-entertainment/nation-world/food-drink/article_1ce7280f-612f-5a02-a445-64b8eed4c23f.html",
+          "published_at": "2026-12-13T23:15:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "6873519c9a7b0b59",
+      "signature": "6873519c9a7b0b59",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Zelenskyy warns partners against welcoming Russia back as Trump presses him to ‘make a deal’",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-13T23:03:01+00:00",
+      "updated_at": "2026-12-14T00:57:17.790040+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "Zelenskyy warns partners against welcoming Russia back as Trump presses him to ‘make a deal’",
+          "url": "https://www.adn.com/nation-world/2026/12/13/zelenskyy-warns-partners-against-welcoming-russia-back-as-trump-presses-him-to-make-a-deal/",
+          "published_at": "2026-12-13T23:03:01+00:00"
         },
         {
-          "source": "MassLive",
-          "title": "Was a former NFL player the victim of a serial killer? Here’s what we know",
-          "url": "https://www.masslive.com/sports/2026/12/was-a-former-nfl-player-the-victim-of-a-serial-killer-heres-what-we-know.html-2",
-          "published_at": "2026-12-13T11:15:00+00:00"
+          "source": "The Philadelphia Inquirer",
+          "title": "Zelensky warns partners against welcoming Russia back as Trump presses him to ‘make a deal’",
+          "url": "https://www.inquirer.com/news/nation-world/zelensky-ukraine-russia-europe-international-stage-20261213.html",
+          "published_at": "2026-12-13T18:15:27+00:00"
+        }
+      ]
+    },
+    {
+      "id": "7598ee97e283b2c4",
+      "signature": "7598ee97e283b2c4",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Online vs. in-store Christmas shopping: Which is more eco-friendly?",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-13T22:30:00+00:00",
+      "updated_at": "2026-12-14T00:57:17.790051+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Online vs. in-store Christmas shopping: Which is more eco-friendly?",
+          "url": "https://www.stltoday.com/life-entertainment/nation-world/home-gardening/article_51aa3259-b38d-5b06-ade0-2008f4ca8fa1.html",
+          "published_at": "2026-12-13T22:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Online vs. in-store Christmas shopping: Which is more eco-friendly?",
+          "url": "https://buffalonews.com/life-entertainment/nation-world/home-gardening/article_ad4cc6f8-eee8-548b-a037-d69dbda48e47.html",
+          "published_at": "2026-12-13T22:30:00+00:00"
         }
       ]
     },
@@ -1184,7 +1253,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-13T20:30:08+00:00",
-      "updated_at": "2026-12-13T21:51:45.257581+00:00",
+      "updated_at": "2026-12-14T00:57:17.790064+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1222,7 +1291,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-13T18:46:47+00:00",
-      "updated_at": "2026-12-13T21:51:45.257592+00:00",
+      "updated_at": "2026-12-14T00:57:17.790075+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1260,7 +1329,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-13T18:39:58+00:00",
-      "updated_at": "2026-12-13T21:51:45.257605+00:00",
+      "updated_at": "2026-12-14T00:57:17.790086+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1298,7 +1367,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-13T18:30:00+00:00",
-      "updated_at": "2026-12-13T21:51:45.257617+00:00",
+      "updated_at": "2026-12-14T00:57:17.790098+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1336,7 +1405,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-13T15:37:29+00:00",
-      "updated_at": "2026-12-13T21:51:45.257630+00:00",
+      "updated_at": "2026-12-14T00:57:17.790109+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1374,7 +1443,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-13T15:30:00+00:00",
-      "updated_at": "2026-12-13T21:51:45.257641+00:00",
+      "updated_at": "2026-12-14T00:57:17.790118+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1412,7 +1481,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-13T12:30:00+00:00",
-      "updated_at": "2026-12-13T21:51:45.257655+00:00",
+      "updated_at": "2026-12-14T00:57:17.790128+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1451,7 +1520,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-12T14:58:44+00:00",
-      "updated_at": "2026-12-13T21:51:45.257666+00:00",
+      "updated_at": "2026-12-14T00:57:17.790139+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1490,7 +1559,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-11T17:44:45+00:00",
-      "updated_at": "2026-12-13T21:51:45.257677+00:00",
+      "updated_at": "2026-12-14T00:57:17.790150+00:00",
       "sources": [
         {
           "source": "BBC Africa",
