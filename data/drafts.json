@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-15T16:24:51.449917+00:00",
+  "generated_at": "2026-12-15T19:01:12.753584+00:00",
   "api_usage": {
     "date": "2026-12-15",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 47,
+  "count": 51,
   "drafts": [
     {
       "id": "cc3a4c6bdecacef5",
@@ -33,7 +33,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T15:34:03+00:00",
-      "updated_at": "2026-12-15T16:24:51.449441+00:00",
+      "updated_at": "2026-12-15T19:01:12.752876+00:00",
       "sources": [
         {
           "source": "Portland Press Herald",
@@ -46,6 +46,74 @@
           "title": "2026: The year in pictures",
           "url": "https://www.aljazeera.com/gallery/2026/12/13/2026-the-year-in-pictures?traffic_source=rss",
           "published_at": "2026-12-13T08:05:08+00:00"
+        }
+      ]
+    },
+    {
+      "id": "e1f35ba115feb064",
+      "signature": "e1f35ba115feb064",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Uganda arrests former army commander for 'subversive activities'",
+      "source_count": 1,
+      "regions": [
+        "アフリカ"
+      ],
+      "countries": [
+        "Uganda"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-15T17:32:59+00:00",
+      "updated_at": "2026-12-15T19:01:12.752907+00:00",
+      "sources": [
+        {
+          "source": "BBC Africa",
+          "title": "Uganda arrests former army commander for 'subversive activities'",
+          "url": "https://www.bbc.co.uk/news/articles/c6zxvj0npl0go?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-15T17:32:59+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8d7b7c072522b2e9",
+      "signature": "8d7b7c072522b2e9",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Maine man gets life in prison for murdering his ex’s 3-year-old daughter",
+      "source_count": 1,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [
+        "Jordan"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-15T17:05:20+00:00",
+      "updated_at": "2026-12-15T19:01:12.752923+00:00",
+      "sources": [
+        {
+          "source": "Bangor Daily News",
+          "title": "Maine man gets life in prison for murdering his ex’s 3-year-old daughter",
+          "url": "https://www.bangordailynews.com/2026/12/15/midcoast/midcoast-police-courts/edgecomb-maine-sentencing-tyler-witham-jordan/",
+          "published_at": "2026-12-15T17:05:20+00:00"
         }
       ]
     },
@@ -73,7 +141,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T13:15:09+00:00",
-      "updated_at": "2026-12-15T16:24:51.449474+00:00",
+      "updated_at": "2026-12-15T19:01:12.752937+00:00",
       "sources": [
         {
           "source": "Bangor Daily News",
@@ -107,7 +175,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T11:37:02+00:00",
-      "updated_at": "2026-12-15T16:24:51.449485+00:00",
+      "updated_at": "2026-12-15T19:01:12.752950+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -141,7 +209,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T08:00:12+00:00",
-      "updated_at": "2026-12-15T16:24:51.449495+00:00",
+      "updated_at": "2026-12-15T19:01:12.752963+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -175,7 +243,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T06:15:15+00:00",
-      "updated_at": "2026-12-15T16:24:51.449509+00:00",
+      "updated_at": "2026-12-15T19:01:12.752982+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -222,7 +290,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T02:22:15+00:00",
-      "updated_at": "2026-12-15T16:24:51.449520+00:00",
+      "updated_at": "2026-12-15T19:01:12.752997+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -263,7 +331,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T02:03:09+00:00",
-      "updated_at": "2026-12-15T16:24:51.449529+00:00",
+      "updated_at": "2026-12-15T19:01:12.753010+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -304,7 +372,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T00:33:48+00:00",
-      "updated_at": "2026-12-15T16:24:51.449541+00:00",
+      "updated_at": "2026-12-15T19:01:12.753022+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -345,7 +413,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T21:30:34+00:00",
-      "updated_at": "2026-12-15T16:24:51.449552+00:00",
+      "updated_at": "2026-12-15T19:01:12.753039+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -391,7 +459,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T21:26:00+00:00",
-      "updated_at": "2026-12-15T16:24:51.449561+00:00",
+      "updated_at": "2026-12-15T19:01:12.753051+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -432,7 +500,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T20:17:31+00:00",
-      "updated_at": "2026-12-15T16:24:51.449569+00:00",
+      "updated_at": "2026-12-15T19:01:12.753064+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -472,7 +540,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T18:51:56+00:00",
-      "updated_at": "2026-12-15T16:24:51.449577+00:00",
+      "updated_at": "2026-12-15T19:01:12.753074+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -511,7 +579,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T17:53:53+00:00",
-      "updated_at": "2026-12-15T16:24:51.449585+00:00",
+      "updated_at": "2026-12-15T19:01:12.753086+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -553,7 +621,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T16:42:25+00:00",
-      "updated_at": "2026-12-15T16:24:51.449593+00:00",
+      "updated_at": "2026-12-15T19:01:12.753097+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -598,7 +666,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T13:56:38+00:00",
-      "updated_at": "2026-12-15T16:24:51.449603+00:00",
+      "updated_at": "2026-12-15T19:01:12.753111+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -646,7 +714,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T12:23:52+00:00",
-      "updated_at": "2026-12-15T16:24:51.449612+00:00",
+      "updated_at": "2026-12-15T19:01:12.753124+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -689,7 +757,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T11:48:32+00:00",
-      "updated_at": "2026-12-15T16:24:51.449620+00:00",
+      "updated_at": "2026-12-15T19:01:12.753135+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -729,7 +797,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T07:58:46+00:00",
-      "updated_at": "2026-12-15T16:24:51.449628+00:00",
+      "updated_at": "2026-12-15T19:01:12.753145+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -771,7 +839,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T00:00:00+00:00",
-      "updated_at": "2026-12-15T16:24:51.449635+00:00",
+      "updated_at": "2026-12-15T19:01:12.753156+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -811,7 +879,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T18:35:22+00:00",
-      "updated_at": "2026-12-15T16:24:51.449642+00:00",
+      "updated_at": "2026-12-15T19:01:12.753167+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -852,7 +920,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T16:41:14+00:00",
-      "updated_at": "2026-12-15T16:24:51.449650+00:00",
+      "updated_at": "2026-12-15T19:01:12.753178+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -894,7 +962,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T13:54:56+00:00",
-      "updated_at": "2026-12-15T16:24:51.449657+00:00",
+      "updated_at": "2026-12-15T19:01:12.753189+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -933,7 +1001,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T10:53:09+00:00",
-      "updated_at": "2026-12-15T16:24:51.449664+00:00",
+      "updated_at": "2026-12-15T19:01:12.753200+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -971,7 +1039,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T06:28:21+00:00",
-      "updated_at": "2026-12-15T16:24:51.449672+00:00",
+      "updated_at": "2026-12-15T19:01:12.753210+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1012,7 +1080,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T06:25:30+00:00",
-      "updated_at": "2026-12-15T16:24:51.449679+00:00",
+      "updated_at": "2026-12-15T19:01:12.753221+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1053,54 +1121,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T00:00:00+00:00",
-      "updated_at": "2026-12-15T16:24:51.449687+00:00",
+      "updated_at": "2026-12-15T19:01:12.753231+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Iran war live: Tehran says air defences rebuilt; fighting rages in Yemen",
           "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza?traffic_source=rss",
           "published_at": "2026-12-13T00:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "87ad70411df3b2e0",
-      "signature": "87ad70411df3b2e0",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "イエメンの港湾警備隊司令部へのドローン攻撃で4人が死亡、当局発表",
-      "summary_ja": "イエメンの首都アデンのアル・タワヒ地区にある港湾警備隊司令部が、自爆ドローン3機による攻撃を受けた。この攻撃により、4人が死亡したと当局およびイエメン軍が発表している。攻撃はフーシ派によるものとされている。",
-      "check": {
-        "agreed": [
-          "イエメンのアデンにあるアル・タワヒ地区の港湾警備隊司令部がドローン攻撃を受けたこと",
-          "攻撃により4人が死亡したこと",
-          "フーシ派による攻撃であるとイエメン軍が発表していること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "フーシ派側からの公式な声明や見解",
-          "負傷者の有無や詳細な被害状況"
-        ]
-      },
-      "title": "Four killed in drone attack on coastguard HQ in Yemen’s Aden: Authorities",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Yemen"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-12T16:27:37+00:00",
-      "updated_at": "2026-12-15T16:24:51.449694+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Four killed in drone attack on coastguard HQ in Yemen’s Aden: Authorities",
-          "url": "https://www.aljazeera.com/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities?traffic_source=rss",
-          "published_at": "2026-12-12T16:27:37+00:00"
         }
       ]
     },
@@ -1135,7 +1162,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T17:03:26+00:00",
-      "updated_at": "2026-12-15T16:24:51.449702+00:00",
+      "updated_at": "2026-12-15T19:01:12.753242+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1175,7 +1202,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T07:29:54+00:00",
-      "updated_at": "2026-12-15T16:24:51.449710+00:00",
+      "updated_at": "2026-12-15T19:01:12.753253+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1216,7 +1243,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:18:59+00:00",
-      "updated_at": "2026-12-15T16:24:51.449717+00:00",
+      "updated_at": "2026-12-15T19:01:12.753264+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1260,7 +1287,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T10:33:42+00:00",
-      "updated_at": "2026-12-15T16:24:51.449724+00:00",
+      "updated_at": "2026-12-15T19:01:12.753275+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1271,8 +1298,8 @@
       ]
     },
     {
-      "id": "a1def0af22c02e61",
-      "signature": "a1def0af22c02e61",
+      "id": "656487970d7c669e",
+      "signature": "656487970d7c669e",
       "labels": [
         "複数社一致"
       ],
@@ -1284,41 +1311,33 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Venezuela announces presidential pardon for over 1,000 political prisoners",
-      "source_count": 4,
+      "title": "Trump will sit for deposition starting Jan. 19 in $10B defamation lawsuit against BBC",
+      "source_count": 3,
       "regions": [
-        "アメリカ",
-        "世界",
-        "中南米"
+        "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-15T13:52:00+00:00",
-      "updated_at": "2026-12-15T16:24:51.449751+00:00",
+      "latest_at": "2026-12-15T18:13:26+00:00",
+      "updated_at": "2026-12-15T19:01:12.753296+00:00",
       "sources": [
         {
-          "source": "The Guardian World",
-          "title": "Venezuela announces presidential pardon for over 1,000 political prisoners",
-          "url": "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon",
-          "published_at": "2026-12-15T13:52:00+00:00"
+          "source": "The Philadelphia Inquirer",
+          "title": "Trump will sit for deposition starting Jan. 19 in $10B defamation lawsuit against BBC",
+          "url": "https://www.inquirer.com/news/nation-world/trump-deposition-bbc-lawsuit-defamation-20261215.html",
+          "published_at": "2026-12-15T18:13:26+00:00"
         },
         {
-          "source": "Anchorage Daily News",
-          "title": "Venezuela begins releasing prisoners after president announces pardons for more than 1,000 people",
-          "url": "https://www.adn.com/nation-world/2026/12/15/venezuela-begins-releasing-prisoners-after-president-announces-pardons-for-more-than-1000-people/",
-          "published_at": "2026-12-15T11:55:01+00:00"
+          "source": "Las Vegas Review-Journal",
+          "title": "Trump will sit for deposition starting Jan. 19 in $10B defamation lawsuit against BBC, lawyers say",
+          "url": "https://www.reviewjournal.com/news/politics-and-government/trump-will-sit-for-deposition-starting-jan-19-in-10b-defamation-lawsuit-against-bbc-lawyers-say-3927302/",
+          "published_at": "2026-12-15T17:07:43+00:00"
         },
         {
-          "source": "BBC Latin America",
-          "title": "Venezuela pardons more than 1,000 people detained over political protests",
-          "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-15T11:21:45+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Delcy Rodriguez announces Venezuela’s ‘largest’ presidential pardon",
-          "url": "https://www.aljazeera.com/news/2026/12/15/delcy-rodriguez-announces-venezuelas-largest-presidential-pardon?traffic_source=rss",
-          "published_at": "2026-12-15T00:41:35+00:00"
+          "source": "Bangor Daily News",
+          "title": "Trump will sit for deposition starting Jan. 19 in $10B defamation lawsuit against BBC, lawyers say",
+          "url": "https://www.bangordailynews.com/2026/12/15/nation/trump-will-sit-for-deposition-starting-jan-19-in-10b-defamation-lawsuit-against-bbc-lawyers-say/",
+          "published_at": "2026-12-15T16:23:28+00:00"
         }
       ]
     },
@@ -1345,7 +1364,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T09:57:54+00:00",
-      "updated_at": "2026-12-15T16:24:51.449768+00:00",
+      "updated_at": "2026-12-15T19:01:12.753321+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1374,6 +1393,160 @@
       ]
     },
     {
+      "id": "1d2164be045994f0",
+      "signature": "1d2164be045994f0",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Death Cab for Cutie to play 2027 Alaska State Fair",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-15T17:39:22+00:00",
+      "updated_at": "2026-12-15T19:01:12.753337+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "Death Cab for Cutie to play 2027 Alaska State Fair",
+          "url": "https://www.adn.com/alaska-life/2026/12/15/death-cab-for-cutie-to-play-2027-alaska-state-fair/",
+          "published_at": "2026-12-15T17:39:22+00:00"
+        },
+        {
+          "source": "Tampa Bay Times",
+          "title": "2027 Florida State Fair: A look at its food lineup",
+          "url": "https://www.tampabay.com/food/2026/12/15/florida-state-fair-food-menu-lineup-2027/",
+          "published_at": "2026-12-15T13:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "328d4fd5c39f4236",
+      "signature": "328d4fd5c39f4236",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+      "source_count": 2,
+      "regions": [
+        "ヨーロッパ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-15T17:38:11+00:00",
+      "updated_at": "2026-12-15T19:01:12.753352+00:00",
+      "sources": [
+        {
+          "source": "BBC Europe",
+          "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-15T17:38:11+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Russia and Ukraine conduct largest prisoner swap of war",
+          "url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war?traffic_source=rss",
+          "published_at": "2026-12-15T16:18:17+00:00"
+        }
+      ]
+    },
+    {
+      "id": "56026bc0b0cb5210",
+      "signature": "56026bc0b0cb5210",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "UN decries Haiti raids that killed nearly 300 people",
+      "source_count": 2,
+      "regions": [
+        "世界",
+        "中南米"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-15T17:32:27+00:00",
+      "updated_at": "2026-12-15T19:01:12.753366+00:00",
+      "sources": [
+        {
+          "source": "BBC Latin America",
+          "title": "UN decries Haiti raids that killed nearly 300 people",
+          "url": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-15T17:32:27+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "UN rights chief decries death toll of nearly 300 in Haiti anti-gang drive",
+          "url": "https://www.aljazeera.com/news/2026/12/15/un-rights-chief-decries-death-toll-of-nearly-300-in-haiti-anti-gang-drive?traffic_source=rss",
+          "published_at": "2026-12-15T16:54:51+00:00"
+        }
+      ]
+    },
+    {
+      "id": "44f2398c3dc627d6",
+      "signature": "44f2398c3dc627d6",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Need holiday cheer? There’s a free 24-hour phone hotline to request your favorite carols sung live.",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-15T16:53:40+00:00",
+      "updated_at": "2026-12-15T19:01:12.753380+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "Need holiday cheer? There’s a free 24-hour phone hotline to request your favorite carols sung live.",
+          "url": "https://www.adn.com/nation-world/2026/12/15/need-holiday-cheer-theres-a-free-24-hour-phone-hotline-to-request-your-favorite-carols-sung-live/",
+          "published_at": "2026-12-15T16:53:40+00:00"
+        },
+        {
+          "source": "Bangor Daily News",
+          "title": "Need holiday cheer? There’s a free 24-hour phone hotline to request your favorite carols sung live",
+          "url": "https://www.bangordailynews.com/2026/12/15/nation/need-holiday-cheer-theres-a-free-24-hour-phone-hotline-to-request-your-favorite-carols-sung-live/",
+          "published_at": "2026-12-15T16:43:11+00:00"
+        }
+      ]
+    },
+    {
       "id": "6aa57157edff3cf2",
       "signature": "6aa57157edff3cf2",
       "labels": [
@@ -1396,7 +1569,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-15T16:00:00+00:00",
-      "updated_at": "2026-12-15T16:24:51.449779+00:00",
+      "updated_at": "2026-12-15T19:01:12.753394+00:00",
       "sources": [
         {
           "source": "Honolulu Star-Advertiser",
@@ -1435,7 +1608,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-15T13:59:00+00:00",
-      "updated_at": "2026-12-15T16:24:51.449789+00:00",
+      "updated_at": "2026-12-15T19:01:12.753408+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1448,6 +1621,44 @@
           "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
           "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-15T04:14:31+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3b3bf9221c4d6918",
+      "signature": "3b3bf9221c4d6918",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Venezuela announces presidential pardon for over 1,000 political prisoners",
+      "source_count": 2,
+      "regions": [
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-15T13:52:00+00:00",
+      "updated_at": "2026-12-15T19:01:12.753423+00:00",
+      "sources": [
+        {
+          "source": "The Guardian World",
+          "title": "Venezuela announces presidential pardon for over 1,000 political prisoners",
+          "url": "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon",
+          "published_at": "2026-12-15T13:52:00+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Delcy Rodriguez announces Venezuela’s ‘largest’ presidential pardon",
+          "url": "https://www.aljazeera.com/news/2026/12/15/delcy-rodriguez-announces-venezuelas-largest-presidential-pardon?traffic_source=rss",
+          "published_at": "2026-12-15T00:41:35+00:00"
         }
       ]
     },
@@ -1473,7 +1684,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-15T13:01:49+00:00",
-      "updated_at": "2026-12-15T16:24:51.449799+00:00",
+      "updated_at": "2026-12-15T19:01:12.753438+00:00",
       "sources": [
         {
           "source": "The Oregonian",
@@ -1511,7 +1722,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-15T13:00:00+00:00",
-      "updated_at": "2026-12-15T16:24:51.449808+00:00",
+      "updated_at": "2026-12-15T19:01:12.753453+00:00",
       "sources": [
         {
           "source": "Cleveland.com",
@@ -1524,83 +1735,6 @@
           "title": "R&B star responds to claims he sexually abused young girl: ‘No basis in fact’",
           "url": "https://www.masslive.com/entertainment/2026/12/rb-star-responds-to-claims-he-sexually-abused-young-girl-no-basis-in-fact.html",
           "published_at": "2026-12-15T13:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "10c74690c5f34649",
-      "signature": "10c74690c5f34649",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Shipping gifts for Christmas? Deadlines are days away",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-15T12:30:00+00:00",
-      "updated_at": "2026-12-15T16:24:51.449818+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Shipping gifts for Christmas? Deadlines are days away",
-          "url": "https://www.stltoday.com/news/nation-world/article_3ffc75c0-7bfa-5598-bcde-3be4fb440613.html",
-          "published_at": "2026-12-15T12:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Shipping gifts for Christmas? Deadlines are days away",
-          "url": "https://buffalonews.com/news/nation-world/article_88f1be1a-e4bd-5c2c-9420-f53f20ef5f86.html",
-          "published_at": "2026-12-15T12:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "6f54b51a95ddae57",
-      "signature": "6f54b51a95ddae57",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "G20 summit opens with leaders split on AI governance, trade, and Ukraine",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-15T11:34:51+00:00",
-      "updated_at": "2026-12-15T16:24:51.449827+00:00",
-      "sources": [
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "G20 summit opens with leaders split on AI governance, trade, and Ukraine",
-          "url": "https://www.inquirer.com/news/nation-world/trump-g20-summit-miami-doral-china-putin-20261214.html",
-          "published_at": "2026-12-15T11:34:51+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "G20 summit opens with leaders divided on Ukraine war, international trade",
-          "url": "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade?traffic_source=rss",
-          "published_at": "2026-12-15T05:57:44+00:00"
         }
       ]
     },
@@ -1627,7 +1761,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T22:54:23+00:00",
-      "updated_at": "2026-12-15T16:24:51.449836+00:00",
+      "updated_at": "2026-12-15T19:01:12.753468+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1666,7 +1800,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T18:07:22+00:00",
-      "updated_at": "2026-12-15T16:24:51.449845+00:00",
+      "updated_at": "2026-12-15T19:01:12.753482+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1683,8 +1817,8 @@
       ]
     },
     {
-      "id": "d53e3a0680d36142",
-      "signature": "d53e3a0680d36142",
+      "id": "077725b000df4f55",
+      "signature": "077725b000df4f55",
       "labels": [
         "複数社一致"
       ],
@@ -1705,7 +1839,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T16:03:02+00:00",
-      "updated_at": "2026-12-15T16:24:51.449859+00:00",
+      "updated_at": "2026-12-15T19:01:12.753496+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1718,12 +1852,6 @@
           "title": "Israeli cabinet approves state inquiry into October 7 attack failures",
           "url": "https://www.aljazeera.com/news/2026/12/14/israeli-cabinet-approves-state-inquiry-into-october-7-attack-failures?traffic_source=rss",
           "published_at": "2026-12-14T11:05:12+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Israel’s Eisenkot to establish inquiry into October 7 attack failures",
-          "url": "https://www.aljazeera.com/news/2026/12/13/israels-eisenkot-to-establish-inquiry-into-october-7-attack-failures?traffic_source=rss",
-          "published_at": "2026-12-13T14:13:37+00:00"
         }
       ]
     },
@@ -1750,7 +1878,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T15:03:43+00:00",
-      "updated_at": "2026-12-15T16:24:51.449870+00:00",
+      "updated_at": "2026-12-15T19:01:12.753514+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1795,7 +1923,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T14:16:43+00:00",
-      "updated_at": "2026-12-15T16:24:51.449883+00:00",
+      "updated_at": "2026-12-15T19:01:12.753532+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1840,7 +1968,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T05:17:58+00:00",
-      "updated_at": "2026-12-15T16:24:51.449897+00:00",
+      "updated_at": "2026-12-15T19:01:12.753546+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1878,7 +2006,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T01:27:34+00:00",
-      "updated_at": "2026-12-15T16:24:51.449906+00:00",
+      "updated_at": "2026-12-15T19:01:12.753561+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1917,7 +2045,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T00:38:55+00:00",
-      "updated_at": "2026-12-15T16:24:51.449915+00:00",
+      "updated_at": "2026-12-15T19:01:12.753580+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
