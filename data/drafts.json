@@ -1,26 +1,74 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-14T21:49:38.929333+00:00",
+  "generated_at": "2026-12-15T01:00:18.586674+00:00",
   "api_usage": {
-    "date": "2026-12-14",
-    "calls": 24,
+    "date": "2026-12-15",
+    "calls": 8,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 53,
+  "count": 44,
   "drafts": [
+    {
+      "id": "681520671c372f6d",
+      "signature": "681520671c372f6d",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "サウジアラビア主導連合軍による刑務所空爆で多数が死亡したとフーシ派が主張",
+      "summary_ja": "イエメンのサアダにある刑務所施設に対してサウジアラビア主導連合軍による空爆が行われたと報じられている。フーシ派が運営するメディアによって、その様子を示すとされる映像が公開された。フーシ派はこの攻撃により数十人が死亡したと主張している。",
+      "check": {
+        "agreed": [
+          "サウジアラビア主導連合軍による刑務所への攻撃があったとフーシ派が主張している点",
+          "対象となった施設がイエメンのサアダにある刑務所である点",
+          "フーシ派運営のメディアが関連する映像を公開している点"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "サウジアラビア主導連合軍による空爆が実際に存在したかどうか",
+          "数十人が死亡したという主張の真偽"
+        ]
+      },
+      "title": "Houthis claim dozens killed in Saudi-led strike on prison",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Yemen"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-15T00:33:48+00:00",
+      "updated_at": "2026-12-15T01:00:02.830061+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Houthis claim dozens killed in Saudi-led strike on prison",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/houthis-claim-dozens-killed-in-saudi-led-strike-on-prison?traffic_source=rss",
+          "published_at": "2026-12-15T00:33:48+00:00"
+        }
+      ]
+    },
     {
       "id": "74cf9d76f09b9339",
       "signature": "74cf9d76f09b9339",
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "レバノンの裁判官がベイルート港爆発事故をめぐり前首相らを召喚",
+      "summary_ja": "レバノンの裁判官が、ベイルート港での大爆発事故に関して法的措置に動いたことが報じられた。担当のタレク・ビタル裁判官は、ハッサン・ディアブ前首相を含む数十人に対して召喚状を発行したとされる。この事故から約6年が経過する中、責任の所在を追及するための動きが進められている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "レバノンの裁判官がベイルート港の爆発事故に関して召喚状を発行したこと",
+          "事故から約6年が経過していること",
+          "前首相を含む多数の人物が対象となっていること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "実際に召喚された人物の正確な総数",
+          "今後、法的手続きがどのように進行するかについての詳細"
+        ]
       },
       "title": "Lebanon judge acts on Beirut port blast: Who could be held responsible?",
       "source_count": 1,
@@ -32,7 +80,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T21:30:34+00:00",
-      "updated_at": "2026-12-14T21:49:38.928618+00:00",
+      "updated_at": "2026-12-15T01:00:10.159264+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -54,13 +102,19 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "フーシ派はどのようにサウジアラビアへの攻撃を続けているのか",
+      "summary_ja": "イエメンのフーシ派がサウジアラビアに対して攻撃を行っている。その攻撃は頻度と激しさを増していると報じられている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "フーシ派がサウジアラビアを攻撃している点",
+          "攻撃の頻度と激しさが増している点"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "攻撃の具体的な手段や兵器の詳細",
+          "被害の規模や特定の攻撃日時"
+        ]
       },
       "title": "How do the Houthis keep attacking Saudi Arabia?",
       "source_count": 1,
@@ -72,7 +126,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T21:26:00+00:00",
-      "updated_at": "2026-12-14T21:49:38.928652+00:00",
+      "updated_at": "2026-12-15T01:00:11.300811+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -88,13 +142,20 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "イエメン連合軍、タイズ戦線でフーシ派に対し多数の攻撃を開始",
+      "summary_ja": "イエメンのタイズ周辺において戦闘が激化していると報じられている。この地域はフーシ派によって包囲されている状態にある。アルジャジーラによれば、連合軍はタイズ戦線に沿ってフーシ派に対し数十回の攻撃を仕掛けたという。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "イエメンのタイズ周辺で戦闘が行われていること",
+          "タイズがフーシ派に包囲されていること",
+          "連合軍がフーシ派に対して攻撃を行ったこと"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "攻撃の具体的な成果や被害の状況",
+          "今後の軍事作戦の展開"
+        ]
       },
       "title": "Yemen coalition launches dozens of attacks on Houthis along Taiz front",
       "source_count": 1,
@@ -106,7 +167,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T20:17:31+00:00",
-      "updated_at": "2026-12-14T21:49:38.928666+00:00",
+      "updated_at": "2026-12-15T01:00:12.170322+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -122,13 +183,19 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "OPEC事務局長、イランとイェメンの紛争による不安定化に対処可能と表明",
+      "summary_ja": "Al Jazeera Englishの報道によると、OPECのトップであるアル・ガイス事務局長が、イランおよびイェメンの紛争に起因する不安定な状況には対処できるとの見解を示した。また同組織は、2027年に石油需要が減少するという予測を一蹴したと伝えられている。この内容は2026年12月14日に公開された。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "OPECのアル・ガイス事務局長がイランとイェメンの紛争に伴う不安定さに対処できると述べたこと",
+          "OPECが2027年の石油需要減少という予測を否定したこと"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "紛争による不安定化に対する具体的な対処手段",
+          "2027年の石油需要に関する予測の具体的な内容や発信元"
+        ]
       },
       "title": "OPEC can deal with instability from conflict in Iran and Yemen: Al Ghais",
       "source_count": 1,
@@ -140,7 +207,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T18:51:56+00:00",
-      "updated_at": "2026-12-14T21:49:38.928679+00:00",
+      "updated_at": "2026-12-15T01:00:13.351823+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -179,7 +246,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T17:53:53+00:00",
-      "updated_at": "2026-12-14T21:49:38.928691+00:00",
+      "updated_at": "2026-12-15T01:00:16.168321+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -190,52 +257,26 @@
       ]
     },
     {
-      "id": "e663157c73276007",
-      "signature": "e663157c73276007",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Raffensperger, who stood up to Trump after 2020 election, will work to recruit conservative leaders",
-      "source_count": 1,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [
-        "Georgia"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-14T16:52:25+00:00",
-      "updated_at": "2026-12-14T21:49:38.928705+00:00",
-      "sources": [
-        {
-          "source": "Bangor Daily News",
-          "title": "Raffensperger, who stood up to Trump after 2020 election, will work to recruit conservative leaders",
-          "url": "https://www.bangordailynews.com/2026/12/14/nation/raffensperger-who-stood-up-to-trump-after-2020-election-will-work-to-recruit-conservative-leaders/",
-          "published_at": "2026-12-14T16:52:25+00:00"
-        }
-      ]
-    },
-    {
       "id": "b401180c744261aa",
       "signature": "b401180c744261aa",
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "インド、オマーン近海でのUAE船攻撃後に乗組員が行方不明と発表",
+      "summary_ja": "インド外務省によると、オマーン沖でUAE船籍の船舶が攻撃を受けたものとみられている。この攻撃に関連して、インド人船員らが行方不明になっていると伝えられている。具体的な攻撃の実行者や詳細な被害状況については言及されていない。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "UAE船籍の船舶がオマーン沖で攻撃を受けたこと",
+          "事件に関連して船員が行方不明となっていること",
+          "インドの外務省がこの件について見解を述べたこと"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "攻撃を実行した勢力や組織",
+          "行方不明となっている船員の本国籍や正確な人数",
+          "UAE船籍の船舶の具体的な被害の程度"
+        ]
       },
       "title": "India says sailors missing after attack on UAE boat near Oman",
       "source_count": 1,
@@ -247,7 +288,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T16:42:25+00:00",
-      "updated_at": "2026-12-14T21:49:38.928735+00:00",
+      "updated_at": "2026-12-15T01:00:16.168351+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -281,7 +322,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T13:56:38+00:00",
-      "updated_at": "2026-12-14T21:49:38.928756+00:00",
+      "updated_at": "2026-12-15T01:00:18.586325+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -321,7 +362,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T12:23:52+00:00",
-      "updated_at": "2026-12-14T21:49:38.928767+00:00",
+      "updated_at": "2026-12-15T01:00:18.586347+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -355,7 +396,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T11:48:32+00:00",
-      "updated_at": "2026-12-14T21:49:38.928778+00:00",
+      "updated_at": "2026-12-15T01:00:18.586356+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -389,7 +430,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T07:58:46+00:00",
-      "updated_at": "2026-12-14T21:49:38.928788+00:00",
+      "updated_at": "2026-12-15T01:00:18.586363+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -431,7 +472,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T00:00:00+00:00",
-      "updated_at": "2026-12-14T21:49:38.928798+00:00",
+      "updated_at": "2026-12-15T01:00:18.586370+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -471,7 +512,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T18:35:22+00:00",
-      "updated_at": "2026-12-14T21:49:38.928809+00:00",
+      "updated_at": "2026-12-15T01:00:18.586378+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -512,7 +553,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T16:41:14+00:00",
-      "updated_at": "2026-12-14T21:49:38.928819+00:00",
+      "updated_at": "2026-12-15T01:00:18.586385+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -554,7 +595,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T13:54:56+00:00",
-      "updated_at": "2026-12-14T21:49:38.928829+00:00",
+      "updated_at": "2026-12-15T01:00:18.586393+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -593,7 +634,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T10:53:09+00:00",
-      "updated_at": "2026-12-14T21:49:38.928839+00:00",
+      "updated_at": "2026-12-15T01:00:18.586401+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -627,7 +668,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T08:05:08+00:00",
-      "updated_at": "2026-12-14T21:49:38.928850+00:00",
+      "updated_at": "2026-12-15T01:00:18.586409+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -665,7 +706,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T06:28:21+00:00",
-      "updated_at": "2026-12-14T21:49:38.928859+00:00",
+      "updated_at": "2026-12-15T01:00:18.586415+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -706,7 +747,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T06:25:30+00:00",
-      "updated_at": "2026-12-14T21:49:38.928869+00:00",
+      "updated_at": "2026-12-15T01:00:18.586422+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -747,7 +788,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T00:00:00+00:00",
-      "updated_at": "2026-12-14T21:49:38.928879+00:00",
+      "updated_at": "2026-12-15T01:00:18.586429+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -788,7 +829,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T16:27:37+00:00",
-      "updated_at": "2026-12-14T21:49:38.928889+00:00",
+      "updated_at": "2026-12-15T01:00:18.586436+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -828,7 +869,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T15:05:46+00:00",
-      "updated_at": "2026-12-14T21:49:38.928898+00:00",
+      "updated_at": "2026-12-15T01:00:18.586443+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -868,7 +909,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T09:18:58+00:00",
-      "updated_at": "2026-12-14T21:49:38.928908+00:00",
+      "updated_at": "2026-12-15T01:00:18.586449+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -910,7 +951,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T09:13:31+00:00",
-      "updated_at": "2026-12-14T21:49:38.928917+00:00",
+      "updated_at": "2026-12-15T01:00:18.586457+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -952,7 +993,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T00:00:00+00:00",
-      "updated_at": "2026-12-14T21:49:38.928926+00:00",
+      "updated_at": "2026-12-15T01:00:18.586465+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -993,7 +1034,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T17:03:26+00:00",
-      "updated_at": "2026-12-14T21:49:38.928937+00:00",
+      "updated_at": "2026-12-15T01:00:18.586473+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1033,7 +1074,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T07:29:54+00:00",
-      "updated_at": "2026-12-14T21:49:38.928947+00:00",
+      "updated_at": "2026-12-15T01:00:18.586481+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1074,7 +1115,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:18:59+00:00",
-      "updated_at": "2026-12-14T21:49:38.928957+00:00",
+      "updated_at": "2026-12-15T01:00:18.586487+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1116,7 +1157,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T16:47:57+00:00",
-      "updated_at": "2026-12-14T21:49:38.928966+00:00",
+      "updated_at": "2026-12-15T01:00:18.586495+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1160,7 +1201,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T10:33:42+00:00",
-      "updated_at": "2026-12-14T21:49:38.928976+00:00",
+      "updated_at": "2026-12-15T01:00:18.586502+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1171,66 +1212,8 @@
       ]
     },
     {
-      "id": "6503e9ddde65d5d8",
-      "signature": "6503e9ddde65d5d8",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Earthquake in northwest China kills at least 62, damages homes",
-      "source_count": 4,
-      "regions": [
-        "アジア",
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-14T17:00:00+00:00",
-      "updated_at": "2026-12-14T21:49:38.929003+00:00",
-      "sources": [
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Earthquake in northwest China kills at least 62, damages homes",
-          "url": "https://www.staradvertiser.com/2026/12/14/breaking-news/earthquake-in-northwest-china-kills-at-least-62-damages-homes/",
-          "published_at": "2026-12-14T17:00:00+00:00"
-        },
-        {
-          "source": "BBC Asia",
-          "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-          "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-14T15:03:43+00:00"
-        },
-        {
-          "source": "The Guardian World",
-          "title": "China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures",
-          "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
-          "published_at": "2026-12-14T12:09:25+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "China earthquake kills at least 61: Why Gansu region is so vulnerable",
-          "url": "https://www.aljazeera.com/news/2026/12/14/china-earthquake-kills-at-least-61-why-gansu-region-is-so-vulnerable?traffic_source=rss",
-          "published_at": "2026-12-14T09:53:22+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Earthquake in northwest China kills at least 61 people",
-          "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss",
-          "published_at": "2026-12-14T03:02:15+00:00"
-        }
-      ]
-    },
-    {
-      "id": "168240413c05cbdc",
-      "signature": "168240413c05cbdc",
+      "id": "d6fbb16c8fc65d83",
+      "signature": "d6fbb16c8fc65d83",
       "labels": [
         "複数社一致"
       ],
@@ -1243,15 +1226,28 @@
         "unconfirmed": []
       },
       "title": "Judge dismisses classified leak case against ex-FBI director James Comey",
-      "source_count": 3,
+      "source_count": 5,
       "regions": [
-        "アメリカ"
+        "アメリカ",
+        "世界"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-14T21:41:11+00:00",
-      "updated_at": "2026-12-14T21:49:38.929024+00:00",
+      "latest_at": "2026-12-15T00:43:24+00:00",
+      "updated_at": "2026-12-15T01:00:18.586525+00:00",
       "sources": [
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Judge dismisses classified leak case against ex-FBI director James Comey",
+          "url": "https://www.inquirer.com/politics/nation/comey-trump-classified-leak-justice-20261214.html",
+          "published_at": "2026-12-15T00:43:24+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Judge tosses Trump’s classified leak case against ex-FBI head James Comey",
+          "url": "https://www.aljazeera.com/news/2026/12/14/judge-tosses-trumps-classified-leak-case-against-ex-fbi-head-james-comey?traffic_source=rss",
+          "published_at": "2026-12-14T23:33:57+00:00"
+        },
         {
           "source": "Las Vegas Review-Journal",
           "title": "Judge dismisses classified leak case against ex-FBI director James Comey",
@@ -1269,95 +1265,6 @@
           "title": "Judge dismisses classified leak case against ex-FBI director James Comey",
           "url": "https://www.bangordailynews.com/2026/12/14/nation/judge-dismisses-classified-leak-case-against-ex-fbi-director-james-comey/",
           "published_at": "2026-12-14T20:52:56+00:00"
-        }
-      ]
-    },
-    {
-      "id": "72da85bbf8d4b5da",
-      "signature": "72da85bbf8d4b5da",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "G20 summit opens with leaders split on AI governance, trade, and Ukraine",
-      "source_count": 3,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-14T21:40:00+00:00",
-      "updated_at": "2026-12-14T21:49:38.929041+00:00",
-      "sources": [
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "G20 summit opens with leaders split on AI governance, trade, and Ukraine",
-          "url": "https://www.inquirer.com/news/nation-world/trump-g20-summit-miami-doral-china-putin-20261214.html",
-          "published_at": "2026-12-14T21:40:00+00:00"
-        },
-        {
-          "source": "Anchorage Daily News",
-          "title": "China’s Xi calls for ‘unfettered trade’ as G20 summit opens under Trump in Florida",
-          "url": "https://www.adn.com/nation-world/2026/12/14/chinas-xi-calls-for-unfettered-trade-as-g20-summit-opens-under-trump-in-florida/",
-          "published_at": "2026-12-14T18:56:58+00:00"
-        },
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Trump opens G20 Florida summit amid trade push, Ukraine rift",
-          "url": "https://www.staradvertiser.com/2026/12/14/breaking-news/trump-opens-g20-florida-summit-amid-trade-push-ukraine-rift/",
-          "published_at": "2026-12-14T17:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "88a16998bb0fd9a3",
-      "signature": "88a16998bb0fd9a3",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Former Canadian Prime Minister Paul Martin has died at 88",
-      "source_count": 3,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-14T18:04:47+00:00",
-      "updated_at": "2026-12-14T21:49:38.929059+00:00",
-      "sources": [
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Former Canadian Prime Minister Paul Martin has died at 88",
-          "url": "https://www.inquirer.com/obituaries/canada-prime-minister-paul-martin-20261214.html",
-          "published_at": "2026-12-14T18:04:47+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Former Canadian Prime Minister and G20 pioneer Paul Martin dies at 88",
-          "url": "https://www.aljazeera.com/news/2026/12/14/former-canadian-prime-minister-and-g20-pioneer-paul-martin-dies-at-88?traffic_source=rss",
-          "published_at": "2026-12-14T01:27:34+00:00"
-        },
-        {
-          "source": "The Guardian World",
-          "title": "Paul Martin, former Canadian PM and ‘father of G20’, dies aged 88",
-          "url": "https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88",
-          "published_at": "2026-12-14T01:24:02+00:00"
         }
       ]
     },
@@ -1384,7 +1291,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T09:57:54+00:00",
-      "updated_at": "2026-12-14T21:49:38.929080+00:00",
+      "updated_at": "2026-12-15T01:00:18.586545+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1413,6 +1320,83 @@
       ]
     },
     {
+      "id": "743321a9f5a01ac7",
+      "signature": "743321a9f5a01ac7",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Morocco appoints first ambassador to Israel to deepen ties",
+      "source_count": 2,
+      "regions": [
+        "アフリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-14T22:54:23+00:00",
+      "updated_at": "2026-12-15T01:00:18.586557+00:00",
+      "sources": [
+        {
+          "source": "The Guardian World",
+          "title": "Morocco appoints first ambassador to Israel to deepen ties",
+          "url": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
+          "published_at": "2026-12-14T22:54:23+00:00"
+        },
+        {
+          "source": "BBC Africa",
+          "title": "Morocco appoints first ambassador to Israel after Eisenkot becomes PM",
+          "url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-14T22:17:46+00:00"
+        }
+      ]
+    },
+    {
+      "id": "fe7ee9ff8d1c62a3",
+      "signature": "fe7ee9ff8d1c62a3",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "World's oldest living person is a 116-year-old American woman",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-14T22:30:00+00:00",
+      "updated_at": "2026-12-15T01:00:18.586567+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "World's oldest living person is a 116-year-old American woman",
+          "url": "https://www.stltoday.com/life-entertainment/nation-world/article_5c7c5121-a14b-55cd-9fa3-6a775287afde.html",
+          "published_at": "2026-12-14T22:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "World's oldest living person is a 116-year-old American woman",
+          "url": "https://buffalonews.com/life-entertainment/nation-world/article_fc78736c-2556-581d-8476-c4d8dc3353aa.html",
+          "published_at": "2026-12-14T22:30:00+00:00"
+        }
+      ]
+    },
+    {
       "id": "869985392926a6eb",
       "signature": "869985392926a6eb",
       "labels": [
@@ -1434,7 +1418,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T21:40:00+00:00",
-      "updated_at": "2026-12-14T21:49:38.929095+00:00",
+      "updated_at": "2026-12-15T01:00:18.586577+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1473,7 +1457,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T21:38:19+00:00",
-      "updated_at": "2026-12-14T21:49:38.929108+00:00",
+      "updated_at": "2026-12-15T01:00:18.586588+00:00",
       "sources": [
         {
           "source": "The Philadelphia Inquirer",
@@ -1511,7 +1495,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T21:30:00+00:00",
-      "updated_at": "2026-12-14T21:49:38.929122+00:00",
+      "updated_at": "2026-12-15T01:00:18.586598+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1549,7 +1533,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T20:30:08+00:00",
-      "updated_at": "2026-12-14T21:49:38.929135+00:00",
+      "updated_at": "2026-12-15T01:00:18.586608+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1587,7 +1571,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T20:30:00+00:00",
-      "updated_at": "2026-12-14T21:49:38.929148+00:00",
+      "updated_at": "2026-12-15T01:00:18.586617+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1600,349 +1584,6 @@
           "title": "New $2,000 charitable tax deduction for 2026: Who qualifies?",
           "url": "https://buffalonews.com/news/nation-world/business/personal-finance/article_6624a756-bfff-53ef-a024-13f520ae2122.html",
           "published_at": "2026-12-14T20:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "1659fd999c339785",
-      "signature": "1659fd999c339785",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Billionaire Warren Buffett leaves money for his family and all the longtime employees at his HQ",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-14T20:10:27+00:00",
-      "updated_at": "2026-12-14T21:49:38.929162+00:00",
-      "sources": [
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Billionaire Warren Buffett leaves money for his family and all the longtime employees at his HQ",
-          "url": "https://www.inquirer.com/business/warren-buffett-berkshire-hathaway-will-inheritance-philanthropy-20261214.html",
-          "published_at": "2026-12-14T20:10:27+00:00"
-        },
-        {
-          "source": "Bangor Daily News",
-          "title": "Billionaire Warren Buffett’s will sets aside money for all the longtime employees at his HQ",
-          "url": "https://www.bangordailynews.com/2026/12/14/nation/billionaire-warren-buffetts-will-sets-aside-money-for-all-the-longtime-employees-at-his-hq/",
-          "published_at": "2026-12-14T16:25:10+00:00"
-        }
-      ]
-    },
-    {
-      "id": "3904da153e361049",
-      "signature": "3904da153e361049",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Instagram, Facebook, WhatsApp restored after a widespread outage hit users",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-14T19:00:56+00:00",
-      "updated_at": "2026-12-14T21:49:38.929176+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Instagram, Facebook, WhatsApp restored after a widespread outage hit users",
-          "url": "https://www.aljazeera.com/economy/2026/12/14/instagram-facebook-whatsapp-restored-after-a-widespread-outage-hit-users?traffic_source=rss",
-          "published_at": "2026-12-14T19:00:56+00:00"
-        },
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Meta restores Instagram, Facebook, WhatsApp after global outage",
-          "url": "https://www.staradvertiser.com/2026/12/14/breaking-news/meta-restores-instagram-facebook-whatsapp-after-global-outage/",
-          "published_at": "2026-12-14T18:20:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "244e675addb9cd93",
-      "signature": "244e675addb9cd93",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Russia announces 3 holiday ceasefires in Ukraine, warning it will respond if Kyiv continues fighting",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-14T18:53:13+00:00",
-      "updated_at": "2026-12-14T21:49:38.929190+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "Russia announces 3 holiday ceasefires in Ukraine, warning it will respond if Kyiv continues fighting",
-          "url": "https://www.adn.com/nation-world/2026/12/14/russia-announces-3-holiday-ceasefires-in-ukraine-warning-it-will-respond-if-kyiv-continues-fighting/",
-          "published_at": "2026-12-14T18:53:13+00:00"
-        },
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Russia announces 3 holiday ceasefires in Ukraine, warning it will respond if Kyiv fights on",
-          "url": "https://www.inquirer.com/news/nation-world/russia-ukraine-war-holiday-ceasefires-20261214.html",
-          "published_at": "2026-12-14T18:17:27+00:00"
-        }
-      ]
-    },
-    {
-      "id": "efc23063eea52a13",
-      "signature": "efc23063eea52a13",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Supreme Court declines to hear challenges to laws requiring Ten Commandments in public schools",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-14T18:48:49+00:00",
-      "updated_at": "2026-12-14T21:49:38.929206+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "Supreme Court declines to hear challenges to laws requiring Ten Commandments in public schools",
-          "url": "https://www.adn.com/nation-world/2026/12/14/supreme-court-declines-to-hear-challenges-to-laws-requiring-ten-commandments-in-public-schools/",
-          "published_at": "2026-12-14T18:48:49+00:00"
-        },
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Supreme Court rebuffs challenges to laws in 2 states requiring Ten Commandments in public schools",
-          "url": "https://www.inquirer.com/politics/nation/supreme-court-ten-commandments-schools-20261214.html",
-          "published_at": "2026-12-14T18:34:41+00:00"
-        }
-      ]
-    },
-    {
-      "id": "cc41a1e27aee01b8",
-      "signature": "cc41a1e27aee01b8",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Jake Dickert tried to rule two kingdoms. Wake Forest kicked him off its throne",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-14T18:30:00+00:00",
-      "updated_at": "2026-12-14T21:49:38.929219+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Jake Dickert tried to rule two kingdoms. Wake Forest kicked him off its throne",
-          "url": "https://www.stltoday.com/sports/college/football/article_3f8c7f41-fe3a-5405-9b6e-d71260c8b46c.html",
-          "published_at": "2026-12-14T18:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Jake Dickert tried to rule two kingdoms. Wake Forest kicked him off its throne",
-          "url": "https://buffalonews.com/sports/college/football/article_969bb594-aa39-5a1b-984a-5dca6cf5896a.html",
-          "published_at": "2026-12-14T18:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "d6c08a42f98c9901",
-      "signature": "d6c08a42f98c9901",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Lee Majors, 'Fall Guy' and 'Six Million Dollar Man' star, dies at 87",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-14T17:54:00+00:00",
-      "updated_at": "2026-12-14T21:49:38.929233+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Lee Majors, 'Fall Guy' and 'Six Million Dollar Man' star, dies at 87",
-          "url": "https://www.stltoday.com/life-entertainment/nation-world/movies-tv/article_4befc834-6919-50c5-8f89-d1f7022819cc.html",
-          "published_at": "2026-12-14T17:54:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Lee Majors, 'Fall Guy' and 'Six Million Dollar Man' star, dies at 87",
-          "url": "https://buffalonews.com/life-entertainment/nation-world/movies-tv/article_b62da577-4526-5a7c-86eb-e0a62c57bfa6.html",
-          "published_at": "2026-12-14T17:54:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "9a7afd3bb7c8db57",
-      "signature": "9a7afd3bb7c8db57",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Survey: 62% of Gen Z report a holiday spending spiral, more than 3 times the rate of Boomers",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-14T17:30:08+00:00",
-      "updated_at": "2026-12-14T21:49:38.929246+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Survey: 62% of Gen Z report a holiday spending spiral, more than 3 times the rate of Boomers",
-          "url": "https://www.stltoday.com/news/nation-world/business/personal-finance/article_b6129893-4e6b-5fe4-a9c1-99feceb55048.html",
-          "published_at": "2026-12-14T17:30:08+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Survey: 62% of Gen Z report a holiday spending spiral, more than 3 times the rate of Boomers",
-          "url": "https://buffalonews.com/news/nation-world/business/personal-finance/article_17d689ae-6e47-5c6d-8dd8-8dd6368a0a8c.html",
-          "published_at": "2026-12-14T17:30:08+00:00"
-        }
-      ]
-    },
-    {
-      "id": "96322d7630feae49",
-      "signature": "96322d7630feae49",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "The best and worst Christmas rom-coms of 2026",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-14T17:30:00+00:00",
-      "updated_at": "2026-12-14T21:49:38.929258+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "The best and worst Christmas rom-coms of 2026",
-          "url": "https://www.stltoday.com/life-entertainment/nation-world/movies-tv/article_9cf51d16-eb92-56f7-b881-b6f9da46b4fc.html",
-          "published_at": "2026-12-14T17:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "The best and worst Christmas rom-coms of 2026",
-          "url": "https://buffalonews.com/life-entertainment/nation-world/movies-tv/article_14791698-727b-5ac6-b42c-81eff0228a5f.html",
-          "published_at": "2026-12-14T17:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "1361dd3d9b9f0c38",
-      "signature": "1361dd3d9b9f0c38",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Creatine is no longer just for bodybuilders. Why has it become popular?",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-14T17:00:08+00:00",
-      "updated_at": "2026-12-14T21:49:38.929270+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Creatine is no longer just for bodybuilders. Why has it become popular?",
-          "url": "https://www.stltoday.com/life-entertainment/nation-world/wellness/article_bbf5ecbd-23e6-5f56-b598-939290ab9cae.html",
-          "published_at": "2026-12-14T17:00:08+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Creatine is no longer just for bodybuilders. Why has it become popular?",
-          "url": "https://buffalonews.com/life-entertainment/nation-world/wellness/article_48ae0816-1b40-5f6a-a46d-128d2253e81f.html",
-          "published_at": "2026-12-14T17:00:08+00:00"
         }
       ]
     },
@@ -1969,7 +1610,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T16:03:02+00:00",
-      "updated_at": "2026-12-14T21:49:38.929288+00:00",
+      "updated_at": "2026-12-15T01:00:18.586630+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1988,6 +1629,51 @@
           "title": "Israel’s Eisenkot to establish inquiry into October 7 attack failures",
           "url": "https://www.aljazeera.com/news/2026/12/13/israels-eisenkot-to-establish-inquiry-into-october-7-attack-failures?traffic_source=rss",
           "published_at": "2026-12-13T14:13:37+00:00"
+        }
+      ]
+    },
+    {
+      "id": "892c226e4a68cc08",
+      "signature": "892c226e4a68cc08",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+      "source_count": 2,
+      "regions": [
+        "アジア",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-14T15:03:43+00:00",
+      "updated_at": "2026-12-15T01:00:18.586643+00:00",
+      "sources": [
+        {
+          "source": "BBC Asia",
+          "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+          "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-14T15:03:43+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "China earthquake kills at least 61: Why Gansu region is so vulnerable",
+          "url": "https://www.aljazeera.com/news/2026/12/14/china-earthquake-kills-at-least-61-why-gansu-region-is-so-vulnerable?traffic_source=rss",
+          "published_at": "2026-12-14T09:53:22+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Earthquake in northwest China kills at least 61 people",
+          "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss",
+          "published_at": "2026-12-14T03:02:15+00:00"
         }
       ]
     },
@@ -2014,7 +1700,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T05:17:58+00:00",
-      "updated_at": "2026-12-14T21:49:38.929301+00:00",
+      "updated_at": "2026-12-15T01:00:18.586652+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -2027,6 +1713,44 @@
           "title": "Trump to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago next week",
           "url": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week?traffic_source=rss",
           "published_at": "2026-12-14T00:05:57+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d5fa80a449df1a1d",
+      "signature": "d5fa80a449df1a1d",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Former Canadian Prime Minister and G20 pioneer Paul Martin dies at 88",
+      "source_count": 2,
+      "regions": [
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-14T01:27:34+00:00",
+      "updated_at": "2026-12-15T01:00:18.586662+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Former Canadian Prime Minister and G20 pioneer Paul Martin dies at 88",
+          "url": "https://www.aljazeera.com/news/2026/12/14/former-canadian-prime-minister-and-g20-pioneer-paul-martin-dies-at-88?traffic_source=rss",
+          "published_at": "2026-12-14T01:27:34+00:00"
+        },
+        {
+          "source": "The Guardian World",
+          "title": "Paul Martin, former Canadian PM and ‘father of G20’, dies aged 88",
+          "url": "https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88",
+          "published_at": "2026-12-14T01:24:02+00:00"
         }
       ]
     },
@@ -2053,7 +1777,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T00:38:55+00:00",
-      "updated_at": "2026-12-14T21:49:38.929314+00:00",
+      "updated_at": "2026-12-15T01:00:18.586672+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -2066,45 +1790,6 @@
           "title": "A year on from Bondi shooting, a divided Australia looks for hope",
           "url": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-13T19:02:42+00:00"
-        }
-      ]
-    },
-    {
-      "id": "abd0fc050de13fa2",
-      "signature": "abd0fc050de13fa2",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Gaza doctors deliver baby after Israeli strike kills pregnant mother",
-      "source_count": 2,
-      "regions": [
-        "世界",
-        "中東"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-12T14:58:44+00:00",
-      "updated_at": "2026-12-14T21:49:38.929327+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Gaza doctors deliver baby after Israeli strike kills pregnant mother",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/gaza-doctors-deliver-baby-after-israeli-strike-kills-pregnant-mother?traffic_source=rss",
-          "published_at": "2026-12-12T14:58:44+00:00"
-        },
-        {
-          "source": "BBC Middle East",
-          "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-          "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-12T12:44:39+00:00"
         }
       ]
     }
