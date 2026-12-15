@@ -1,6 +1,6 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-15T13:13:41.384169+00:00",
+  "generated_at": "2026-12-15T16:24:51.449917+00:00",
   "api_usage": {
     "date": "2026-12-15",
     "calls": 24,
@@ -8,6 +8,81 @@
   },
   "count": 47,
   "drafts": [
+    {
+      "id": "cc3a4c6bdecacef5",
+      "signature": "cc3a4c6bdecacef5",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "2026 Photos of the Year Opening Reception",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [
+        "Yemen"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-15T15:34:03+00:00",
+      "updated_at": "2026-12-15T16:24:51.449441+00:00",
+      "sources": [
+        {
+          "source": "Portland Press Herald",
+          "title": "2026 Photos of the Year Opening Reception",
+          "url": "https://www.pressherald.com/2026/12/15/2026-photos-of-the-year-opening-reception/",
+          "published_at": "2026-12-15T15:34:03+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "2026: The year in pictures",
+          "url": "https://www.aljazeera.com/gallery/2026/12/13/2026-the-year-in-pictures?traffic_source=rss",
+          "published_at": "2026-12-13T08:05:08+00:00"
+        }
+      ]
+    },
+    {
+      "id": "2683b87ae5a9d217",
+      "signature": "2683b87ae5a9d217",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Once a year, millions of marine worms rise from American Samoa’s reefs. Locals eat them like caviar",
+      "source_count": 1,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [
+        "Samoa"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-15T13:15:09+00:00",
+      "updated_at": "2026-12-15T16:24:51.449474+00:00",
+      "sources": [
+        {
+          "source": "Bangor Daily News",
+          "title": "Once a year, millions of marine worms rise from American Samoa’s reefs. Locals eat them like caviar",
+          "url": "https://www.bangordailynews.com/2026/12/15/nation/once-a-year-millions-of-marine-worms-rise-from-american-samoas-reefs-locals-eat-them-like-caviar/",
+          "published_at": "2026-12-15T13:15:09+00:00"
+        }
+      ]
+    },
     {
       "id": "b15b2a74c66c7156",
       "signature": "b15b2a74c66c7156",
@@ -32,7 +107,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T11:37:02+00:00",
-      "updated_at": "2026-12-15T13:13:41.383643+00:00",
+      "updated_at": "2026-12-15T16:24:51.449485+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -66,7 +141,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T08:00:12+00:00",
-      "updated_at": "2026-12-15T13:13:41.383673+00:00",
+      "updated_at": "2026-12-15T16:24:51.449495+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -100,7 +175,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T06:15:15+00:00",
-      "updated_at": "2026-12-15T13:13:41.383692+00:00",
+      "updated_at": "2026-12-15T16:24:51.449509+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -147,7 +222,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T02:22:15+00:00",
-      "updated_at": "2026-12-15T13:13:41.383704+00:00",
+      "updated_at": "2026-12-15T16:24:51.449520+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -188,7 +263,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T02:03:09+00:00",
-      "updated_at": "2026-12-15T13:13:41.383716+00:00",
+      "updated_at": "2026-12-15T16:24:51.449529+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -229,7 +304,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T00:33:48+00:00",
-      "updated_at": "2026-12-15T13:13:41.383726+00:00",
+      "updated_at": "2026-12-15T16:24:51.449541+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -270,7 +345,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T21:30:34+00:00",
-      "updated_at": "2026-12-15T13:13:41.383742+00:00",
+      "updated_at": "2026-12-15T16:24:51.449552+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -316,7 +391,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T21:26:00+00:00",
-      "updated_at": "2026-12-15T13:13:41.383754+00:00",
+      "updated_at": "2026-12-15T16:24:51.449561+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -357,7 +432,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T20:17:31+00:00",
-      "updated_at": "2026-12-15T13:13:41.383763+00:00",
+      "updated_at": "2026-12-15T16:24:51.449569+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -397,7 +472,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T18:51:56+00:00",
-      "updated_at": "2026-12-15T13:13:41.383772+00:00",
+      "updated_at": "2026-12-15T16:24:51.449577+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -436,7 +511,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T17:53:53+00:00",
-      "updated_at": "2026-12-15T13:13:41.383782+00:00",
+      "updated_at": "2026-12-15T16:24:51.449585+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -478,7 +553,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T16:42:25+00:00",
-      "updated_at": "2026-12-15T13:13:41.383791+00:00",
+      "updated_at": "2026-12-15T16:24:51.449593+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -523,7 +598,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T13:56:38+00:00",
-      "updated_at": "2026-12-15T13:13:41.383803+00:00",
+      "updated_at": "2026-12-15T16:24:51.449603+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -571,7 +646,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T12:23:52+00:00",
-      "updated_at": "2026-12-15T13:13:41.383812+00:00",
+      "updated_at": "2026-12-15T16:24:51.449612+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -614,7 +689,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T11:48:32+00:00",
-      "updated_at": "2026-12-15T13:13:41.383820+00:00",
+      "updated_at": "2026-12-15T16:24:51.449620+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -654,7 +729,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T07:58:46+00:00",
-      "updated_at": "2026-12-15T13:13:41.383829+00:00",
+      "updated_at": "2026-12-15T16:24:51.449628+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -696,7 +771,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T00:00:00+00:00",
-      "updated_at": "2026-12-15T13:13:41.383837+00:00",
+      "updated_at": "2026-12-15T16:24:51.449635+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -736,7 +811,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T18:35:22+00:00",
-      "updated_at": "2026-12-15T13:13:41.383858+00:00",
+      "updated_at": "2026-12-15T16:24:51.449642+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -777,7 +852,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T16:41:14+00:00",
-      "updated_at": "2026-12-15T13:13:41.383868+00:00",
+      "updated_at": "2026-12-15T16:24:51.449650+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -819,7 +894,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T13:54:56+00:00",
-      "updated_at": "2026-12-15T13:13:41.383877+00:00",
+      "updated_at": "2026-12-15T16:24:51.449657+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -858,47 +933,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T10:53:09+00:00",
-      "updated_at": "2026-12-15T13:13:41.383885+00:00",
+      "updated_at": "2026-12-15T16:24:51.449664+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Araghchi visits Libya, Niger: Why is Iran courting Tripoli and the Sahel?",
           "url": "https://www.aljazeera.com/news/2026/12/13/araghchi-visits-libya-niger-why-is-iran-courting-tripoli-and-the-sahel?traffic_source=rss",
           "published_at": "2026-12-13T10:53:09+00:00"
-        }
-      ]
-    },
-    {
-      "id": "bb989d71c188331e",
-      "signature": "bb989d71c188331e",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "2026: The year in pictures",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Yemen"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-13T08:05:08+00:00",
-      "updated_at": "2026-12-15T13:13:41.383893+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "2026: The year in pictures",
-          "url": "https://www.aljazeera.com/gallery/2026/12/13/2026-the-year-in-pictures?traffic_source=rss",
-          "published_at": "2026-12-13T08:05:08+00:00"
         }
       ]
     },
@@ -930,7 +971,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T06:28:21+00:00",
-      "updated_at": "2026-12-15T13:13:41.383901+00:00",
+      "updated_at": "2026-12-15T16:24:51.449672+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -971,7 +1012,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T06:25:30+00:00",
-      "updated_at": "2026-12-15T13:13:41.383909+00:00",
+      "updated_at": "2026-12-15T16:24:51.449679+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1012,7 +1053,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T00:00:00+00:00",
-      "updated_at": "2026-12-15T13:13:41.383917+00:00",
+      "updated_at": "2026-12-15T16:24:51.449687+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1053,53 +1094,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T16:27:37+00:00",
-      "updated_at": "2026-12-15T13:13:41.383925+00:00",
+      "updated_at": "2026-12-15T16:24:51.449694+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Four killed in drone attack on coastguard HQ in Yemen’s Aden: Authorities",
           "url": "https://www.aljazeera.com/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities?traffic_source=rss",
           "published_at": "2026-12-12T16:27:37+00:00"
-        }
-      ]
-    },
-    {
-      "id": "355a230ec7a3cc23",
-      "signature": "355a230ec7a3cc23",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "ヒズボラとレバノン政府の間の緊張が高まっている理由とは",
-      "summary_ja": "ヒズボラとレバノン政府の間の緊張の高まりにより、レバノン全土で抗議活動が発生していると報じられている。この対立の激化がどのような経緯や背景で行われているのかについて関心が集まっている。現時点では大規模な衝突や詳細な被害状況についての具体的な言及はない。",
-      "check": {
-        "agreed": [
-          "ヒズボラとレバノン政府の間で緊張が高まっている",
-          "レバノン国内で抗議活動が発生している"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "緊張が激化した具体的な引き金となった出来事",
-          "抗議活動の規模や参加者数、政府側の対応詳細"
-        ]
-      },
-      "title": "Why are tensions between Hezbollah and Lebanon’s government escalating?",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Lebanon"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-12T15:05:46+00:00",
-      "updated_at": "2026-12-15T13:13:41.383934+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Why are tensions between Hezbollah and Lebanon’s government escalating?",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/why-are-tensions-between-hezbollah-and-lebanons-government-escalating?traffic_source=rss",
-          "published_at": "2026-12-12T15:05:46+00:00"
         }
       ]
     },
@@ -1134,7 +1135,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T17:03:26+00:00",
-      "updated_at": "2026-12-15T13:13:41.383943+00:00",
+      "updated_at": "2026-12-15T16:24:51.449702+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1174,7 +1175,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T07:29:54+00:00",
-      "updated_at": "2026-12-15T13:13:41.383951+00:00",
+      "updated_at": "2026-12-15T16:24:51.449710+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1215,55 +1216,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:18:59+00:00",
-      "updated_at": "2026-12-15T13:13:41.383959+00:00",
+      "updated_at": "2026-12-15T16:24:51.449717+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
           "title": "Bodies fed to crocodiles by Ecuadorean drug gang, say officials",
           "url": "https://www.bbc.co.uk/news/articles/cx4gnymjrg78o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-10T10:18:59+00:00"
-        }
-      ]
-    },
-    {
-      "id": "1dd7ac5f4db0894a",
-      "signature": "1dd7ac5f4db0894a",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "セネガルのデモ隊、移民船の悲劇を受けEUビザの取得手続き緩和を要求",
-      "summary_ja": "セネガルで移民船に関する悲劇が発生した後、抗議デモが起きた。デモ参加者らはセネガル政府に対し、欧州連合（EU）に対して圧力をかけるよう求めた。その目的は、EUのビザ取得手続きを透明かつアクセスしやすいものにさせることである。",
-      "check": {
-        "agreed": [
-          "セネガルで移民船に関連する悲劇が起きたこと",
-          "抗議デモが発生したこと",
-          "デモ参加者がセネガル政府に対しEUのビザ手続きの透明化やアクセス改善を求めるよう要求したこと"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "移民船の悲劇の具体的な日時や被害者数",
-          "デモの規模や参加者数",
-          "セネガル政府の具体的な対応"
-        ]
-      },
-      "title": "Senegal protesters demand easier access to EU visas after migrant boat tragedy",
-      "source_count": 1,
-      "regions": [
-        "ヨーロッパ"
-      ],
-      "countries": [
-        "Senegal"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-09T16:47:57+00:00",
-      "updated_at": "2026-12-15T13:13:41.383967+00:00",
-      "sources": [
-        {
-          "source": "BBC Europe",
-          "title": "Senegal protesters demand easier access to EU visas after migrant boat tragedy",
-          "url": "https://www.bbc.co.uk/news/articles/crly59jz31y0o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-09T16:47:57+00:00"
         }
       ]
     },
@@ -1301,13 +1260,65 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T10:33:42+00:00",
-      "updated_at": "2026-12-15T13:13:41.383976+00:00",
+      "updated_at": "2026-12-15T16:24:51.449724+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
           "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
           "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-09T10:33:42+00:00"
+        }
+      ]
+    },
+    {
+      "id": "a1def0af22c02e61",
+      "signature": "a1def0af22c02e61",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Venezuela announces presidential pardon for over 1,000 political prisoners",
+      "source_count": 4,
+      "regions": [
+        "アメリカ",
+        "世界",
+        "中南米"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-15T13:52:00+00:00",
+      "updated_at": "2026-12-15T16:24:51.449751+00:00",
+      "sources": [
+        {
+          "source": "The Guardian World",
+          "title": "Venezuela announces presidential pardon for over 1,000 political prisoners",
+          "url": "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon",
+          "published_at": "2026-12-15T13:52:00+00:00"
+        },
+        {
+          "source": "Anchorage Daily News",
+          "title": "Venezuela begins releasing prisoners after president announces pardons for more than 1,000 people",
+          "url": "https://www.adn.com/nation-world/2026/12/15/venezuela-begins-releasing-prisoners-after-president-announces-pardons-for-more-than-1000-people/",
+          "published_at": "2026-12-15T11:55:01+00:00"
+        },
+        {
+          "source": "BBC Latin America",
+          "title": "Venezuela pardons more than 1,000 people detained over political protests",
+          "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-15T11:21:45+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Delcy Rodriguez announces Venezuela’s ‘largest’ presidential pardon",
+          "url": "https://www.aljazeera.com/news/2026/12/15/delcy-rodriguez-announces-venezuelas-largest-presidential-pardon?traffic_source=rss",
+          "published_at": "2026-12-15T00:41:35+00:00"
         }
       ]
     },
@@ -1334,7 +1345,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T09:57:54+00:00",
-      "updated_at": "2026-12-15T13:13:41.383995+00:00",
+      "updated_at": "2026-12-15T16:24:51.449768+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1363,6 +1374,84 @@
       ]
     },
     {
+      "id": "6aa57157edff3cf2",
+      "signature": "6aa57157edff3cf2",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Oklahoma town’s police force quits after 70-year-old is Tasered",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-15T16:00:00+00:00",
+      "updated_at": "2026-12-15T16:24:51.449779+00:00",
+      "sources": [
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Oklahoma town’s police force quits after 70-year-old is Tasered",
+          "url": "https://www.staradvertiser.com/2026/12/15/breaking-news/oklahoma-towns-police-force-quits-after-70-year-old-is-tasered/",
+          "published_at": "2026-12-15T16:00:00+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Entire police department resigns after 70-year-old woman is tasered",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/entire-police-department-resigns-after-70-year-old-woman-is-tasered?traffic_source=rss",
+          "published_at": "2026-12-15T03:37:37+00:00"
+        }
+      ]
+    },
+    {
+      "id": "16ea8f2c5bf25773",
+      "signature": "16ea8f2c5bf25773",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Brazil Indigenous chief and ‘Guardian of the Amazon’ dies",
+      "source_count": 2,
+      "regions": [
+        "世界",
+        "中南米"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-15T13:59:00+00:00",
+      "updated_at": "2026-12-15T16:24:51.449789+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Brazil Indigenous chief and ‘Guardian of the Amazon’ dies",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/brazil-indigenous-chief-and-guardian-of-the-amazon-dies?traffic_source=rss",
+          "published_at": "2026-12-15T13:59:00+00:00"
+        },
+        {
+          "source": "BBC Latin America",
+          "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
+          "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-15T04:14:31+00:00"
+        }
+      ]
+    },
+    {
       "id": "0845cbdbd16dd970",
       "signature": "0845cbdbd16dd970",
       "labels": [
@@ -1384,7 +1473,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-15T13:01:49+00:00",
-      "updated_at": "2026-12-15T13:13:41.384008+00:00",
+      "updated_at": "2026-12-15T16:24:51.449799+00:00",
       "sources": [
         {
           "source": "The Oregonian",
@@ -1422,7 +1511,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-15T13:00:00+00:00",
-      "updated_at": "2026-12-15T13:13:41.384020+00:00",
+      "updated_at": "2026-12-15T16:24:51.449808+00:00",
       "sources": [
         {
           "source": "Cleveland.com",
@@ -1460,7 +1549,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-15T12:30:00+00:00",
-      "updated_at": "2026-12-15T13:13:41.384031+00:00",
+      "updated_at": "2026-12-15T16:24:51.449818+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1473,45 +1562,6 @@
           "title": "Shipping gifts for Christmas? Deadlines are days away",
           "url": "https://buffalonews.com/news/nation-world/article_88f1be1a-e4bd-5c2c-9420-f53f20ef5f86.html",
           "published_at": "2026-12-15T12:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "bd938d6ca850ae2a",
-      "signature": "bd938d6ca850ae2a",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Venezuela begins releasing prisoners after president announces pardons for more than 1,000 people",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "中南米"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-15T11:55:01+00:00",
-      "updated_at": "2026-12-15T13:13:41.384042+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "Venezuela begins releasing prisoners after president announces pardons for more than 1,000 people",
-          "url": "https://www.adn.com/nation-world/2026/12/15/venezuela-begins-releasing-prisoners-after-president-announces-pardons-for-more-than-1000-people/",
-          "published_at": "2026-12-15T11:55:01+00:00"
-        },
-        {
-          "source": "BBC Latin America",
-          "title": "Venezuela pardons more than 1,000 people detained over political protests",
-          "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-15T11:21:45+00:00"
         }
       ]
     },
@@ -1538,7 +1588,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-15T11:34:51+00:00",
-      "updated_at": "2026-12-15T13:13:41.384053+00:00",
+      "updated_at": "2026-12-15T16:24:51.449827+00:00",
       "sources": [
         {
           "source": "The Philadelphia Inquirer",
@@ -1551,44 +1601,6 @@
           "title": "G20 summit opens with leaders divided on Ukraine war, international trade",
           "url": "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade?traffic_source=rss",
           "published_at": "2026-12-15T05:57:44+00:00"
-        }
-      ]
-    },
-    {
-      "id": "23a013a59bb4d9c1",
-      "signature": "23a013a59bb4d9c1",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Dr. Barton Goldsmith: The holidays — Include those you love",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-15T10:00:00+00:00",
-      "updated_at": "2026-12-15T13:13:41.384064+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Dr. Barton Goldsmith: The holidays — Include those you love",
-          "url": "https://www.stltoday.com/life-entertainment/article_5f9e04bc-809b-5891-9f14-9d9d31e15871.html",
-          "published_at": "2026-12-15T10:00:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Dr. Barton Goldsmith: The holidays — Include those you love",
-          "url": "https://buffalonews.com/life-entertainment/article_023a3e07-ad8a-55d2-9c7b-d34dd0a9d81a.html",
-          "published_at": "2026-12-15T10:00:00+00:00"
         }
       ]
     },
@@ -1615,7 +1627,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T22:54:23+00:00",
-      "updated_at": "2026-12-15T13:13:41.384075+00:00",
+      "updated_at": "2026-12-15T16:24:51.449836+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1654,7 +1666,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T18:07:22+00:00",
-      "updated_at": "2026-12-15T13:13:41.384087+00:00",
+      "updated_at": "2026-12-15T16:24:51.449845+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1693,7 +1705,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T16:03:02+00:00",
-      "updated_at": "2026-12-15T13:13:41.384101+00:00",
+      "updated_at": "2026-12-15T16:24:51.449859+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1738,7 +1750,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T15:03:43+00:00",
-      "updated_at": "2026-12-15T13:13:41.384119+00:00",
+      "updated_at": "2026-12-15T16:24:51.449870+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1783,7 +1795,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T14:16:43+00:00",
-      "updated_at": "2026-12-15T13:13:41.384133+00:00",
+      "updated_at": "2026-12-15T16:24:51.449883+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1828,7 +1840,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T05:17:58+00:00",
-      "updated_at": "2026-12-15T13:13:41.384145+00:00",
+      "updated_at": "2026-12-15T16:24:51.449897+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1866,7 +1878,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T01:27:34+00:00",
-      "updated_at": "2026-12-15T13:13:41.384156+00:00",
+      "updated_at": "2026-12-15T16:24:51.449906+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1905,7 +1917,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T00:38:55+00:00",
-      "updated_at": "2026-12-15T13:13:41.384166+00:00",
+      "updated_at": "2026-12-15T16:24:51.449915+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
