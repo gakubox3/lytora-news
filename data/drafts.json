@@ -1,13 +1,81 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-15T07:27:44.947412+00:00",
+  "generated_at": "2026-12-15T10:29:40.036574+00:00",
   "api_usage": {
     "date": "2026-12-15",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 47,
+  "count": 48,
   "drafts": [
+    {
+      "id": "b15b2a74c66c7156",
+      "signature": "b15b2a74c66c7156",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Ethiopian migrants drown crossing Zambia's Zambezi River",
+      "source_count": 1,
+      "regions": [
+        "アフリカ"
+      ],
+      "countries": [
+        "Zambia"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-15T09:15:53+00:00",
+      "updated_at": "2026-12-15T10:29:40.035804+00:00",
+      "sources": [
+        {
+          "source": "BBC Africa",
+          "title": "Ethiopian migrants drown crossing Zambia's Zambezi River",
+          "url": "https://www.bbc.co.uk/news/articles/cj3vgql02452o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-15T09:15:53+00:00"
+        }
+      ]
+    },
+    {
+      "id": "983afe131c9c7051",
+      "signature": "983afe131c9c7051",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "How is embattled Hezbollah’s regional role evolving as protests hit Beirut?",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Yemen"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-15T08:00:12+00:00",
+      "updated_at": "2026-12-15T10:29:40.035839+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "How is embattled Hezbollah’s regional role evolving as protests hit Beirut?",
+          "url": "https://www.aljazeera.com/features/2026/12/15/how-is-embattled-hezbollahs-regional-role-evolving-as-protests-hit-beirut?traffic_source=rss",
+          "published_at": "2026-12-15T08:00:12+00:00"
+        }
+      ]
+    },
     {
       "id": "7ba6853224429d71",
       "signature": "7ba6853224429d71",
@@ -32,7 +100,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T06:15:15+00:00",
-      "updated_at": "2026-12-15T07:27:41.129776+00:00",
+      "updated_at": "2026-12-15T10:29:40.035864+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -79,7 +147,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T02:22:15+00:00",
-      "updated_at": "2026-12-15T07:27:44.946797+00:00",
+      "updated_at": "2026-12-15T10:29:40.035880+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -120,7 +188,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T02:03:09+00:00",
-      "updated_at": "2026-12-15T07:27:44.946832+00:00",
+      "updated_at": "2026-12-15T10:29:40.035897+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -161,7 +229,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T00:33:48+00:00",
-      "updated_at": "2026-12-15T07:27:44.946848+00:00",
+      "updated_at": "2026-12-15T10:29:40.035911+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -202,7 +270,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T21:30:34+00:00",
-      "updated_at": "2026-12-15T07:27:44.946866+00:00",
+      "updated_at": "2026-12-15T10:29:40.035934+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -248,7 +316,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T21:26:00+00:00",
-      "updated_at": "2026-12-15T07:27:44.946880+00:00",
+      "updated_at": "2026-12-15T10:29:40.035951+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -289,7 +357,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T20:17:31+00:00",
-      "updated_at": "2026-12-15T07:27:44.946891+00:00",
+      "updated_at": "2026-12-15T10:29:40.035966+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -329,7 +397,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T18:51:56+00:00",
-      "updated_at": "2026-12-15T07:27:44.946905+00:00",
+      "updated_at": "2026-12-15T10:29:40.035979+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -368,7 +436,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T17:53:53+00:00",
-      "updated_at": "2026-12-15T07:27:44.946917+00:00",
+      "updated_at": "2026-12-15T10:29:40.035993+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -410,7 +478,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T16:42:25+00:00",
-      "updated_at": "2026-12-15T07:27:44.946928+00:00",
+      "updated_at": "2026-12-15T10:29:40.036006+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -455,7 +523,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T13:56:38+00:00",
-      "updated_at": "2026-12-15T07:27:44.946942+00:00",
+      "updated_at": "2026-12-15T10:29:40.036024+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -503,7 +571,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T12:23:52+00:00",
-      "updated_at": "2026-12-15T07:27:44.946953+00:00",
+      "updated_at": "2026-12-15T10:29:40.036038+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -546,7 +614,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T11:48:32+00:00",
-      "updated_at": "2026-12-15T07:27:44.946963+00:00",
+      "updated_at": "2026-12-15T10:29:40.036050+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -586,7 +654,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T07:58:46+00:00",
-      "updated_at": "2026-12-15T07:27:44.946973+00:00",
+      "updated_at": "2026-12-15T10:29:40.036061+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -628,7 +696,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T00:00:00+00:00",
-      "updated_at": "2026-12-15T07:27:44.946984+00:00",
+      "updated_at": "2026-12-15T10:29:40.036073+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -668,7 +736,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T18:35:22+00:00",
-      "updated_at": "2026-12-15T07:27:44.946994+00:00",
+      "updated_at": "2026-12-15T10:29:40.036085+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -709,7 +777,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T16:41:14+00:00",
-      "updated_at": "2026-12-15T07:27:44.947005+00:00",
+      "updated_at": "2026-12-15T10:29:40.036097+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -751,7 +819,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T13:54:56+00:00",
-      "updated_at": "2026-12-15T07:27:44.947016+00:00",
+      "updated_at": "2026-12-15T10:29:40.036109+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -790,7 +858,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T10:53:09+00:00",
-      "updated_at": "2026-12-15T07:27:44.947026+00:00",
+      "updated_at": "2026-12-15T10:29:40.036121+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -824,7 +892,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T08:05:08+00:00",
-      "updated_at": "2026-12-15T07:27:44.947037+00:00",
+      "updated_at": "2026-12-15T10:29:40.036132+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -862,7 +930,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T06:28:21+00:00",
-      "updated_at": "2026-12-15T07:27:44.947047+00:00",
+      "updated_at": "2026-12-15T10:29:40.036143+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -903,7 +971,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T06:25:30+00:00",
-      "updated_at": "2026-12-15T07:27:44.947057+00:00",
+      "updated_at": "2026-12-15T10:29:40.036155+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -944,7 +1012,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T00:00:00+00:00",
-      "updated_at": "2026-12-15T07:27:44.947069+00:00",
+      "updated_at": "2026-12-15T10:29:40.036166+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -985,7 +1053,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T16:27:37+00:00",
-      "updated_at": "2026-12-15T07:27:44.947079+00:00",
+      "updated_at": "2026-12-15T10:29:40.036178+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1025,7 +1093,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T15:05:46+00:00",
-      "updated_at": "2026-12-15T07:27:44.947089+00:00",
+      "updated_at": "2026-12-15T10:29:40.036190+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1065,55 +1133,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T09:18:58+00:00",
-      "updated_at": "2026-12-15T07:27:44.947099+00:00",
+      "updated_at": "2026-12-15T10:29:40.036201+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Exclusive: The lawyer who fled Madagascar while fighting for her father",
           "url": "https://www.aljazeera.com/features/2026/12/12/exclusive-the-lawyer-who-fled-madagascar-while-fighting-for-her-father?traffic_source=rss",
           "published_at": "2026-12-12T09:18:58+00:00"
-        }
-      ]
-    },
-    {
-      "id": "446ec6cbb4438826",
-      "signature": "446ec6cbb4438826",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "フーシ派がタイズの通信を遮断：イエメンの包囲された都市で何が起きているのか？",
-      "summary_ja": "イエメンのタイズ市において通信が遮断され、包囲状態が続いている。政府軍は複数の戦線で攻撃を撃退したと主張している。包囲はこの報道時点で70日目に入っている。",
-      "check": {
-        "agreed": [
-          "フーシ派によってタイズの通信が遮断されたこと",
-          "タイズ市が包囲されていること",
-          "政府軍が複数戦線での攻撃を撃退したと述べていること",
-          "包囲が70日目に入っていること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "政府軍の主張する攻撃撃退の実際の戦況",
-          "通信遮断による市民生活や人道状況への具体的な影響"
-        ]
-      },
-      "title": "Houthis cut Taiz communications: What’s happening in Yemen’s besieged city?",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Yemen"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-12T09:13:31+00:00",
-      "updated_at": "2026-12-15T07:27:44.947109+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Houthis cut Taiz communications: What’s happening in Yemen’s besieged city?",
-          "url": "https://www.aljazeera.com/news/2026/12/12/houthis-cut-taiz-communications-whats-happening-in-yemens-besieged-city?traffic_source=rss",
-          "published_at": "2026-12-12T09:13:31+00:00"
         }
       ]
     },
@@ -1148,7 +1174,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T17:03:26+00:00",
-      "updated_at": "2026-12-15T07:27:44.947119+00:00",
+      "updated_at": "2026-12-15T10:29:40.036213+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1188,7 +1214,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T07:29:54+00:00",
-      "updated_at": "2026-12-15T07:27:44.947129+00:00",
+      "updated_at": "2026-12-15T10:29:40.036225+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1229,7 +1255,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:18:59+00:00",
-      "updated_at": "2026-12-15T07:27:44.947139+00:00",
+      "updated_at": "2026-12-15T10:29:40.036236+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1271,7 +1297,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T16:47:57+00:00",
-      "updated_at": "2026-12-15T07:27:44.947149+00:00",
+      "updated_at": "2026-12-15T10:29:40.036248+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1315,64 +1341,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T10:33:42+00:00",
-      "updated_at": "2026-12-15T07:27:44.947158+00:00",
+      "updated_at": "2026-12-15T10:29:40.036259+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
           "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
           "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-09T10:33:42+00:00"
-        }
-      ]
-    },
-    {
-      "id": "662239003fc2dda0",
-      "signature": "662239003fc2dda0",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Judge dismisses classified leak case against ex-FBI director James Comey",
-      "source_count": 4,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-15T00:43:24+00:00",
-      "updated_at": "2026-12-15T07:27:44.947183+00:00",
-      "sources": [
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Judge dismisses classified leak case against ex-FBI director James Comey",
-          "url": "https://www.inquirer.com/politics/nation/comey-trump-classified-leak-justice-20261214.html",
-          "published_at": "2026-12-15T00:43:24+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Judge tosses Trump’s classified leak case against ex-FBI head James Comey",
-          "url": "https://www.aljazeera.com/news/2026/12/14/judge-tosses-trumps-classified-leak-case-against-ex-fbi-head-james-comey?traffic_source=rss",
-          "published_at": "2026-12-14T23:33:57+00:00"
-        },
-        {
-          "source": "Las Vegas Review-Journal",
-          "title": "Judge dismisses classified leak case against ex-FBI director James Comey",
-          "url": "https://www.reviewjournal.com/news/politics-and-government/judge-dismisses-classified-leak-case-against-ex-fbi-director-james-comey-3927005/",
-          "published_at": "2026-12-14T21:41:11+00:00"
-        },
-        {
-          "source": "Anchorage Daily News",
-          "title": "Federal judge dismisses classified leak case against former FBI director James Comey",
-          "url": "https://www.adn.com/nation-world/2026/12/14/federal-judge-dismisses-classified-leak-case-against-former-fbi-director-james-comey/",
-          "published_at": "2026-12-14T21:38:16+00:00"
         }
       ]
     },
@@ -1399,7 +1374,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T09:57:54+00:00",
-      "updated_at": "2026-12-15T07:27:44.947207+00:00",
+      "updated_at": "2026-12-15T10:29:40.036286+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1428,6 +1403,100 @@
       ]
     },
     {
+      "id": "8cb7395bf4715bcd",
+      "signature": "8cb7395bf4715bcd",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Scoreboard – December 15, 2026",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-15T10:05:49+00:00",
+      "updated_at": "2026-12-15T10:29:40.036318+00:00",
+      "sources": [
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Scoreboard – December 15, 2026",
+          "url": "https://www.staradvertiser.com/2026/12/15/sports/scoreboard-december-15-2026/",
+          "published_at": "2026-12-15T10:05:49+00:00"
+        },
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Editorial cartoon for Tuesday, December 15, 2026",
+          "url": "https://www.staradvertiser.com/2026/12/15/editorial/editorial-cartoons/editorial-cartoon-for-tuesday-december-15-2026/",
+          "published_at": "2026-12-15T10:05:00+00:00"
+        },
+        {
+          "source": "The Post and Courier",
+          "title": "Dear Abby for December 15, 2026",
+          "url": "https://www.postandcourier.com/features/dear-abby-for-december-15-2026/article_252ac989-369b-437e-8c63-d333450c8343.html",
+          "published_at": "2026-12-15T05:00:00+00:00"
+        },
+        {
+          "source": "The Post and Courier",
+          "title": "Deaths and Funerals for Tuesday, December 15, 2026",
+          "url": "https://www.postandcourier.com/news/obituaries/deaths-and-funerals-for-tuesday-december-15-2026/article_b33c80e7-b332-4bab-aa5b-0cf608c0d1d1.html",
+          "published_at": "2026-12-15T05:00:00+00:00"
+        },
+        {
+          "source": "The Post and Courier",
+          "title": "Deaths Summary for Tuesday, December 15, 2026",
+          "url": "https://www.postandcourier.com/news/obituaries/deaths-summary-for-tuesday-december-15-2026/article_f8d6d90a-6803-4311-9b9f-f82fba3789de.html",
+          "published_at": "2026-12-15T05:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "23a013a59bb4d9c1",
+      "signature": "23a013a59bb4d9c1",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Dr. Barton Goldsmith: The holidays — Include those you love",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-15T10:00:00+00:00",
+      "updated_at": "2026-12-15T10:29:40.036335+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Dr. Barton Goldsmith: The holidays — Include those you love",
+          "url": "https://www.stltoday.com/life-entertainment/article_5f9e04bc-809b-5891-9f14-9d9d31e15871.html",
+          "published_at": "2026-12-15T10:00:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Dr. Barton Goldsmith: The holidays — Include those you love",
+          "url": "https://buffalonews.com/life-entertainment/article_023a3e07-ad8a-55d2-9c7b-d34dd0a9d81a.html",
+          "published_at": "2026-12-15T10:00:00+00:00"
+        }
+      ]
+    },
+    {
       "id": "6f54b51a95ddae57",
       "signature": "6f54b51a95ddae57",
       "labels": [
@@ -1450,7 +1519,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-15T05:57:44+00:00",
-      "updated_at": "2026-12-15T07:27:44.947222+00:00",
+      "updated_at": "2026-12-15T10:29:40.036352+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1488,7 +1557,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-15T05:00:00+00:00",
-      "updated_at": "2026-12-15T07:27:44.947243+00:00",
+      "updated_at": "2026-12-15T10:29:40.036375+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1538,7 +1607,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-15T05:00:00+00:00",
-      "updated_at": "2026-12-15T07:27:44.947255+00:00",
+      "updated_at": "2026-12-15T10:29:40.036391+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1551,6 +1620,45 @@
           "title": "Go away with ... Todd Owyoung",
           "url": "https://buffalonews.com/life-entertainment/nation-world/travel/article_d369dacc-17ec-572f-8af5-34ca6f67ad42.html",
           "published_at": "2026-12-15T05:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "af42dcc062ae919b",
+      "signature": "af42dcc062ae919b",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Judge dismisses classified leak case against ex-FBI director James Comey",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-15T00:43:24+00:00",
+      "updated_at": "2026-12-15T10:29:40.036406+00:00",
+      "sources": [
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Judge dismisses classified leak case against ex-FBI director James Comey",
+          "url": "https://www.inquirer.com/politics/nation/comey-trump-classified-leak-justice-20261214.html",
+          "published_at": "2026-12-15T00:43:24+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Judge tosses Trump’s classified leak case against ex-FBI head James Comey",
+          "url": "https://www.aljazeera.com/news/2026/12/14/judge-tosses-trumps-classified-leak-case-against-ex-fbi-head-james-comey?traffic_source=rss",
+          "published_at": "2026-12-14T23:33:57+00:00"
         }
       ]
     },
@@ -1577,7 +1685,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T22:54:23+00:00",
-      "updated_at": "2026-12-15T07:27:44.947270+00:00",
+      "updated_at": "2026-12-15T10:29:40.036422+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1594,8 +1702,8 @@
       ]
     },
     {
-      "id": "fe7ee9ff8d1c62a3",
-      "signature": "fe7ee9ff8d1c62a3",
+      "id": "b6c2f72711b536f0",
+      "signature": "b6c2f72711b536f0",
       "labels": [
         "複数社一致"
       ],
@@ -1607,142 +1715,28 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "World's oldest living person is a 116-year-old American woman",
+      "title": "Satellite images reveal scale of Serbia blast damage",
       "source_count": 2,
       "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-14T22:30:00+00:00",
-      "updated_at": "2026-12-15T07:27:44.947283+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "World's oldest living person is a 116-year-old American woman",
-          "url": "https://www.stltoday.com/life-entertainment/nation-world/article_5c7c5121-a14b-55cd-9fa3-6a775287afde.html",
-          "published_at": "2026-12-14T22:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "World's oldest living person is a 116-year-old American woman",
-          "url": "https://buffalonews.com/life-entertainment/nation-world/article_fc78736c-2556-581d-8476-c4d8dc3353aa.html",
-          "published_at": "2026-12-14T22:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "869985392926a6eb",
-      "signature": "869985392926a6eb",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Teen pleads not guilty to murder of Chinese immigrant",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-14T21:40:00+00:00",
-      "updated_at": "2026-12-15T07:27:44.947296+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Teen pleads not guilty to murder of Chinese immigrant",
-          "url": "https://www.stltoday.com/news/nation-world/article_264cfbd6-41d6-59b0-a885-fd61225a392a.html",
-          "published_at": "2026-12-14T21:40:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Teen pleads not guilty to murder of Chinese immigrant",
-          "url": "https://buffalonews.com/news/nation-world/article_f46aea9d-aefa-5e88-a926-afc76ca36dc8.html",
-          "published_at": "2026-12-14T21:40:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "13f5a2c21c5198fd",
-      "signature": "13f5a2c21c5198fd",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "What to know about the 2028 Democratic National Convention in Philadelphia",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
+        "ヨーロッパ",
         "世界"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-14T21:38:19+00:00",
-      "updated_at": "2026-12-15T07:27:44.947308+00:00",
+      "latest_at": "2026-12-14T18:07:22+00:00",
+      "updated_at": "2026-12-15T10:29:40.036438+00:00",
       "sources": [
         {
-          "source": "The Philadelphia Inquirer",
-          "title": "What to know about the 2028 Democratic National Convention in Philadelphia",
-          "url": "https://www.inquirer.com/politics/dnc-2028-philadelphia-democratic-national-convention-dates-history-20261214.html",
-          "published_at": "2026-12-14T21:38:19+00:00"
+          "source": "BBC Europe",
+          "title": "Satellite images reveal scale of Serbia blast damage",
+          "url": "https://www.bbc.co.uk/news/videos/cw8084m18ry3o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-14T18:07:22+00:00"
         },
         {
           "source": "Al Jazeera English",
-          "title": "Democrats announce Philadelphia as pick for 2028 presidential convention",
-          "url": "https://www.aljazeera.com/news/2026/12/14/democrats-announce-philadelphia-as-pick-for-2028-presidential-convention?traffic_source=rss",
-          "published_at": "2026-12-14T00:50:50+00:00"
-        }
-      ]
-    },
-    {
-      "id": "b2b1e25a54ea88d8",
-      "signature": "b2b1e25a54ea88d8",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "College football coaching hire grades: Some schools nailed it. Others may regret it",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-14T21:30:00+00:00",
-      "updated_at": "2026-12-15T07:27:44.947321+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "College football coaching hire grades: Some schools nailed it. Others may regret it",
-          "url": "https://www.stltoday.com/sports/college/football/article_6ea23d82-3b99-5047-9bab-94093ac9f50c.html",
-          "published_at": "2026-12-14T21:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "College football coaching hire grades: Some schools nailed it. Others may regret it",
-          "url": "https://buffalonews.com/sports/college/football/article_7b49982f-0ba2-5c21-9a1f-fc78511c97a5.html",
-          "published_at": "2026-12-14T21:30:00+00:00"
+          "title": "Satellite images show devastation of Serbia blast",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/satellite-images-show-devastation-of-serbia-blast?traffic_source=rss",
+          "published_at": "2026-12-14T00:23:46+00:00"
         }
       ]
     },
@@ -1769,7 +1763,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T16:03:02+00:00",
-      "updated_at": "2026-12-15T07:27:44.947355+00:00",
+      "updated_at": "2026-12-15T10:29:40.036459+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1814,7 +1808,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T15:03:43+00:00",
-      "updated_at": "2026-12-15T07:27:44.947372+00:00",
+      "updated_at": "2026-12-15T10:29:40.036485+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1833,6 +1827,51 @@
           "title": "Earthquake in northwest China kills at least 61 people",
           "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss",
           "published_at": "2026-12-14T03:02:15+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b38d9222338143b9",
+      "signature": "b38d9222338143b9",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Serbia blast is latest at a European arms factory: What’s going on?",
+      "source_count": 2,
+      "regions": [
+        "ヨーロッパ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-14T14:16:43+00:00",
+      "updated_at": "2026-12-15T10:29:40.036506+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Serbia blast is latest at a European arms factory: What’s going on?",
+          "url": "https://www.aljazeera.com/news/2026/12/14/serbia-blast-is-latest-at-a-european-arms-factory-whats-going-on?traffic_source=rss",
+          "published_at": "2026-12-14T14:16:43+00:00"
+        },
+        {
+          "source": "BBC Europe",
+          "title": "What we know about the deadly Serbia factory blast",
+          "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-13T20:26:25+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Prva Iskra explosives factory blast: What drives Serbia’s arms trade?",
+          "url": "https://www.aljazeera.com/news/2026/12/13/prva-iskra-explosives-factory-blast-what-drives-serbias-arms-trade?traffic_source=rss",
+          "published_at": "2026-12-13T19:38:50+00:00"
         }
       ]
     },
@@ -1859,7 +1898,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T05:17:58+00:00",
-      "updated_at": "2026-12-15T07:27:44.947384+00:00",
+      "updated_at": "2026-12-15T10:29:40.036521+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1897,7 +1936,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T01:27:34+00:00",
-      "updated_at": "2026-12-15T07:27:44.947397+00:00",
+      "updated_at": "2026-12-15T10:29:40.036536+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1936,7 +1975,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T00:38:55+00:00",
-      "updated_at": "2026-12-15T07:27:44.947409+00:00",
+      "updated_at": "2026-12-15T10:29:40.036570+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
