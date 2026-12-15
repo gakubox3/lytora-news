@@ -1,54 +1,13 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-15T19:01:12.753584+00:00",
+  "generated_at": "2026-12-15T21:56:59.181907+00:00",
   "api_usage": {
     "date": "2026-12-15",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 51,
+  "count": 49,
   "drafts": [
-    {
-      "id": "cc3a4c6bdecacef5",
-      "signature": "cc3a4c6bdecacef5",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "2026 Photos of the Year Opening Reception",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [
-        "Yemen"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-15T15:34:03+00:00",
-      "updated_at": "2026-12-15T19:01:12.752876+00:00",
-      "sources": [
-        {
-          "source": "Portland Press Herald",
-          "title": "2026 Photos of the Year Opening Reception",
-          "url": "https://www.pressherald.com/2026/12/15/2026-photos-of-the-year-opening-reception/",
-          "published_at": "2026-12-15T15:34:03+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "2026: The year in pictures",
-          "url": "https://www.aljazeera.com/gallery/2026/12/13/2026-the-year-in-pictures?traffic_source=rss",
-          "published_at": "2026-12-13T08:05:08+00:00"
-        }
-      ]
-    },
     {
       "id": "e1f35ba115feb064",
       "signature": "e1f35ba115feb064",
@@ -73,7 +32,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T17:32:59+00:00",
-      "updated_at": "2026-12-15T19:01:12.752907+00:00",
+      "updated_at": "2026-12-15T21:56:59.181364+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -107,47 +66,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T17:05:20+00:00",
-      "updated_at": "2026-12-15T19:01:12.752923+00:00",
+      "updated_at": "2026-12-15T21:56:59.181389+00:00",
       "sources": [
         {
           "source": "Bangor Daily News",
           "title": "Maine man gets life in prison for murdering his ex’s 3-year-old daughter",
           "url": "https://www.bangordailynews.com/2026/12/15/midcoast/midcoast-police-courts/edgecomb-maine-sentencing-tyler-witham-jordan/",
           "published_at": "2026-12-15T17:05:20+00:00"
-        }
-      ]
-    },
-    {
-      "id": "2683b87ae5a9d217",
-      "signature": "2683b87ae5a9d217",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Once a year, millions of marine worms rise from American Samoa’s reefs. Locals eat them like caviar",
-      "source_count": 1,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [
-        "Samoa"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-15T13:15:09+00:00",
-      "updated_at": "2026-12-15T19:01:12.752937+00:00",
-      "sources": [
-        {
-          "source": "Bangor Daily News",
-          "title": "Once a year, millions of marine worms rise from American Samoa’s reefs. Locals eat them like caviar",
-          "url": "https://www.bangordailynews.com/2026/12/15/nation/once-a-year-millions-of-marine-worms-rise-from-american-samoas-reefs-locals-eat-them-like-caviar/",
-          "published_at": "2026-12-15T13:15:09+00:00"
         }
       ]
     },
@@ -175,7 +100,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T11:37:02+00:00",
-      "updated_at": "2026-12-15T19:01:12.752950+00:00",
+      "updated_at": "2026-12-15T21:56:59.181401+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -209,7 +134,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T08:00:12+00:00",
-      "updated_at": "2026-12-15T19:01:12.752963+00:00",
+      "updated_at": "2026-12-15T21:56:59.181412+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -243,7 +168,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T06:15:15+00:00",
-      "updated_at": "2026-12-15T19:01:12.752982+00:00",
+      "updated_at": "2026-12-15T21:56:59.181426+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -290,7 +215,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T02:22:15+00:00",
-      "updated_at": "2026-12-15T19:01:12.752997+00:00",
+      "updated_at": "2026-12-15T21:56:59.181436+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -331,7 +256,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T02:03:09+00:00",
-      "updated_at": "2026-12-15T19:01:12.753010+00:00",
+      "updated_at": "2026-12-15T21:56:59.181448+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -372,7 +297,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T00:33:48+00:00",
-      "updated_at": "2026-12-15T19:01:12.753022+00:00",
+      "updated_at": "2026-12-15T21:56:59.181459+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -413,7 +338,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T21:30:34+00:00",
-      "updated_at": "2026-12-15T19:01:12.753039+00:00",
+      "updated_at": "2026-12-15T21:56:59.181473+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -459,7 +384,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T21:26:00+00:00",
-      "updated_at": "2026-12-15T19:01:12.753051+00:00",
+      "updated_at": "2026-12-15T21:56:59.181482+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -500,7 +425,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T20:17:31+00:00",
-      "updated_at": "2026-12-15T19:01:12.753064+00:00",
+      "updated_at": "2026-12-15T21:56:59.181491+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -540,7 +465,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T18:51:56+00:00",
-      "updated_at": "2026-12-15T19:01:12.753074+00:00",
+      "updated_at": "2026-12-15T21:56:59.181499+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -579,7 +504,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T17:53:53+00:00",
-      "updated_at": "2026-12-15T19:01:12.753086+00:00",
+      "updated_at": "2026-12-15T21:56:59.181508+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -621,7 +546,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T16:42:25+00:00",
-      "updated_at": "2026-12-15T19:01:12.753097+00:00",
+      "updated_at": "2026-12-15T21:56:59.181517+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -666,7 +591,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T13:56:38+00:00",
-      "updated_at": "2026-12-15T19:01:12.753111+00:00",
+      "updated_at": "2026-12-15T21:56:59.181528+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -714,7 +639,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T12:23:52+00:00",
-      "updated_at": "2026-12-15T19:01:12.753124+00:00",
+      "updated_at": "2026-12-15T21:56:59.181537+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -757,7 +682,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T11:48:32+00:00",
-      "updated_at": "2026-12-15T19:01:12.753135+00:00",
+      "updated_at": "2026-12-15T21:56:59.181546+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -797,7 +722,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T07:58:46+00:00",
-      "updated_at": "2026-12-15T19:01:12.753145+00:00",
+      "updated_at": "2026-12-15T21:56:59.181555+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -839,7 +764,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T00:00:00+00:00",
-      "updated_at": "2026-12-15T19:01:12.753156+00:00",
+      "updated_at": "2026-12-15T21:56:59.181563+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -879,7 +804,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T18:35:22+00:00",
-      "updated_at": "2026-12-15T19:01:12.753167+00:00",
+      "updated_at": "2026-12-15T21:56:59.181571+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -920,7 +845,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T16:41:14+00:00",
-      "updated_at": "2026-12-15T19:01:12.753178+00:00",
+      "updated_at": "2026-12-15T21:56:59.181579+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -962,7 +887,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T13:54:56+00:00",
-      "updated_at": "2026-12-15T19:01:12.753189+00:00",
+      "updated_at": "2026-12-15T21:56:59.181587+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1001,13 +926,47 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T10:53:09+00:00",
-      "updated_at": "2026-12-15T19:01:12.753200+00:00",
+      "updated_at": "2026-12-15T21:56:59.181595+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Araghchi visits Libya, Niger: Why is Iran courting Tripoli and the Sahel?",
           "url": "https://www.aljazeera.com/news/2026/12/13/araghchi-visits-libya-niger-why-is-iran-courting-tripoli-and-the-sahel?traffic_source=rss",
           "published_at": "2026-12-13T10:53:09+00:00"
+        }
+      ]
+    },
+    {
+      "id": "bb989d71c188331e",
+      "signature": "bb989d71c188331e",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "2026: The year in pictures",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Yemen"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-13T08:05:08+00:00",
+      "updated_at": "2026-12-15T21:56:59.181603+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "2026: The year in pictures",
+          "url": "https://www.aljazeera.com/gallery/2026/12/13/2026-the-year-in-pictures?traffic_source=rss",
+          "published_at": "2026-12-13T08:05:08+00:00"
         }
       ]
     },
@@ -1039,7 +998,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T06:28:21+00:00",
-      "updated_at": "2026-12-15T19:01:12.753210+00:00",
+      "updated_at": "2026-12-15T21:56:59.181610+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1080,7 +1039,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T06:25:30+00:00",
-      "updated_at": "2026-12-15T19:01:12.753221+00:00",
+      "updated_at": "2026-12-15T21:56:59.181619+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1121,7 +1080,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T00:00:00+00:00",
-      "updated_at": "2026-12-15T19:01:12.753231+00:00",
+      "updated_at": "2026-12-15T21:56:59.181627+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1162,7 +1121,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T17:03:26+00:00",
-      "updated_at": "2026-12-15T19:01:12.753242+00:00",
+      "updated_at": "2026-12-15T21:56:59.181635+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1202,7 +1161,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T07:29:54+00:00",
-      "updated_at": "2026-12-15T19:01:12.753253+00:00",
+      "updated_at": "2026-12-15T21:56:59.181644+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1243,7 +1202,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:18:59+00:00",
-      "updated_at": "2026-12-15T19:01:12.753264+00:00",
+      "updated_at": "2026-12-15T21:56:59.181652+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1287,7 +1246,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T10:33:42+00:00",
-      "updated_at": "2026-12-15T19:01:12.753275+00:00",
+      "updated_at": "2026-12-15T21:56:59.181660+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1298,8 +1257,8 @@
       ]
     },
     {
-      "id": "656487970d7c669e",
-      "signature": "656487970d7c669e",
+      "id": "396eb611fa898d3f",
+      "signature": "396eb611fa898d3f",
       "labels": [
         "複数社一致"
       ],
@@ -1311,16 +1270,91 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Trump will sit for deposition starting Jan. 19 in $10B defamation lawsuit against BBC",
-      "source_count": 3,
+      "title": "Federal agent charged with murder in fatal shooting of Alex Pretti",
+      "source_count": 6,
       "regions": [
         "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-15T18:13:26+00:00",
-      "updated_at": "2026-12-15T19:01:12.753296+00:00",
+      "latest_at": "2026-12-15T21:15:00+00:00",
+      "updated_at": "2026-12-15T21:56:59.181688+00:00",
       "sources": [
+        {
+          "source": "The Forum of Fargo-Moorhead",
+          "title": "Federal agent charged with murder in fatal shooting of Alex Pretti",
+          "url": "https://www.inforum.com/news/minnesota/federal-agent-charged-with-murder-in-fatal-shooting-of-alex-pretti",
+          "published_at": "2026-12-15T21:15:00+00:00"
+        },
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Minnesota prosecutors charge agent with Pretti murder",
+          "url": "https://www.stltoday.com/news/nation-world/article_7010b983-c849-5dd4-9c73-e2d288eae34c.html",
+          "published_at": "2026-12-15T21:00:00+00:00"
+        },
+        {
+          "source": "The Forum of Fargo-Moorhead",
+          "title": "Watch live: Border Patrol agent charged with murder in Alex Pretti shooting",
+          "url": "https://www.inforum.com/news/minnesota/watch-live-border-patrol-agent-charged-with-murder-in-alex-pretti-shooting",
+          "published_at": "2026-12-15T20:45:06+00:00"
+        },
+        {
+          "source": "Anchorage Daily News",
+          "title": "Immigration officer charged with murder in shooting death of Alex Pretti in Minneapolis",
+          "url": "https://www.adn.com/nation-world/2026/12/15/immigration-officer-charged-in-the-shooting-death-of-alex-pretti-in-minneapolis/",
+          "published_at": "2026-12-15T20:03:35+00:00"
+        },
+        {
+          "source": "Las Vegas Review-Journal",
+          "title": "Immigration officer charged in the shooting death of Alex Pretti in Minneapolis",
+          "url": "https://www.reviewjournal.com/news/nation-and-world/immigration-officer-charged-in-the-shooting-death-of-alex-pretti-in-minneapolis-3927367/",
+          "published_at": "2026-12-15T20:01:49+00:00"
+        },
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Minnesota charges federal agent with murder in Alex Pretti’s death",
+          "url": "https://www.staradvertiser.com/2026/12/15/breaking-news/minnesota-charges-immigration-agent-with-murder-in-pretti-shooting/",
+          "published_at": "2026-12-15T19:50:00+00:00"
+        },
+        {
+          "source": "Bangor Daily News",
+          "title": "Immigration officer charged in the shooting death of Alex Pretti in Minneapolis",
+          "url": "https://www.bangordailynews.com/2026/12/15/nation/immigration-officer-charged-shooting-death-of-alex-pretti-minneapolis/",
+          "published_at": "2026-12-15T19:45:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "433ec901d0fb0127",
+      "signature": "433ec901d0fb0127",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Trump to sit for deposition in BBC defamation lawsuit starting January 19",
+      "source_count": 3,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-15T19:10:18+00:00",
+      "updated_at": "2026-12-15T21:56:59.181705+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Trump to sit for deposition in BBC defamation lawsuit starting January 19",
+          "url": "https://www.aljazeera.com/news/2026/12/15/trump-to-sit-for-deposition-in-bbc-defamation-lawsuit-starting-january-19?traffic_source=rss",
+          "published_at": "2026-12-15T19:10:18+00:00"
+        },
         {
           "source": "The Philadelphia Inquirer",
           "title": "Trump will sit for deposition starting Jan. 19 in $10B defamation lawsuit against BBC",
@@ -1332,18 +1366,12 @@
           "title": "Trump will sit for deposition starting Jan. 19 in $10B defamation lawsuit against BBC, lawyers say",
           "url": "https://www.reviewjournal.com/news/politics-and-government/trump-will-sit-for-deposition-starting-jan-19-in-10b-defamation-lawsuit-against-bbc-lawyers-say-3927302/",
           "published_at": "2026-12-15T17:07:43+00:00"
-        },
-        {
-          "source": "Bangor Daily News",
-          "title": "Trump will sit for deposition starting Jan. 19 in $10B defamation lawsuit against BBC, lawyers say",
-          "url": "https://www.bangordailynews.com/2026/12/15/nation/trump-will-sit-for-deposition-starting-jan-19-in-10b-defamation-lawsuit-against-bbc-lawyers-say/",
-          "published_at": "2026-12-15T16:23:28+00:00"
         }
       ]
     },
     {
-      "id": "39979fb9a3bc67a6",
-      "signature": "39979fb9a3bc67a6",
+      "id": "49e001eb2ba82e6f",
+      "signature": "49e001eb2ba82e6f",
       "labels": [
         "複数社一致"
       ],
@@ -1364,7 +1392,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T09:57:54+00:00",
-      "updated_at": "2026-12-15T19:01:12.753321+00:00",
+      "updated_at": "2026-12-15T21:56:59.181721+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1383,18 +1411,12 @@
           "title": "Somalia relaunches its national airline after a 35-year hiatus",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/somalia-relaunches-its-national-airline-after-a-35-year-hiatus?traffic_source=rss",
           "published_at": "2026-12-13T21:59:16+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Somalia relaunches national airline after 35-year absence from the skies",
-          "url": "https://www.aljazeera.com/news/2026/12/13/somalia-relaunches-national-airline-after-35-year-absence-from-the-skies?traffic_source=rss",
-          "published_at": "2026-12-13T16:58:28+00:00"
         }
       ]
     },
     {
-      "id": "1d2164be045994f0",
-      "signature": "1d2164be045994f0",
+      "id": "98e6abcb468829e5",
+      "signature": "98e6abcb468829e5",
       "labels": [
         "複数社一致"
       ],
@@ -1406,27 +1428,65 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Death Cab for Cutie to play 2027 Alaska State Fair",
+      "title": "The FDA just approved a blood test that can look for cancer in healthy people. Should you get one?",
       "source_count": 2,
       "regions": [
         "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-15T17:39:22+00:00",
-      "updated_at": "2026-12-15T19:01:12.753337+00:00",
+      "latest_at": "2026-12-15T21:42:28+00:00",
+      "updated_at": "2026-12-15T21:56:59.181732+00:00",
       "sources": [
         {
-          "source": "Anchorage Daily News",
-          "title": "Death Cab for Cutie to play 2027 Alaska State Fair",
-          "url": "https://www.adn.com/alaska-life/2026/12/15/death-cab-for-cutie-to-play-2027-alaska-state-fair/",
-          "published_at": "2026-12-15T17:39:22+00:00"
+          "source": "Las Vegas Review-Journal",
+          "title": "The FDA just approved a blood test that can look for cancer in healthy people. Should you get one?",
+          "url": "https://www.reviewjournal.com/life/health/the-fda-just-approved-a-blood-test-that-can-look-for-cancer-in-healthy-people-should-you-get-one-3927399/",
+          "published_at": "2026-12-15T21:42:28+00:00"
         },
         {
+          "source": "Bangor Daily News",
+          "title": "The FDA just approved a blood test that can look for cancer in healthy people. Should you get one?",
+          "url": "https://www.bangordailynews.com/2026/12/15/nation/the-fda-just-approved-a-blood-test-that-can-look-for-cancer-in-healthy-people-should-you-get-one/",
+          "published_at": "2026-12-15T18:30:37+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b6034863c37dc10d",
+      "signature": "b6034863c37dc10d",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "4-month-old girl killed by pet raccoon at Florida daycare",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-15T21:38:43+00:00",
+      "updated_at": "2026-12-15T21:56:59.181743+00:00",
+      "sources": [
+        {
           "source": "Tampa Bay Times",
-          "title": "2027 Florida State Fair: A look at its food lineup",
-          "url": "https://www.tampabay.com/food/2026/12/15/florida-state-fair-food-menu-lineup-2027/",
-          "published_at": "2026-12-15T13:00:00+00:00"
+          "title": "4-month-old girl killed by pet raccoon at Florida daycare",
+          "url": "https://www.tampabay.com/news/crime/2026/12/15/raccoon-kills-baby-florida-daycare-highlands-county/",
+          "published_at": "2026-12-15T21:38:43+00:00"
+        },
+        {
+          "source": "Bangor Daily News",
+          "title": "Florida couple arrested after a raccoon fatally mauls a 4-month-old girl at their daycare",
+          "url": "https://www.bangordailynews.com/2026/12/15/nation/florida-couple-arrested-after-a-raccoon-fatally-mauls-a-4-month-old-girl-at-their-daycare/",
+          "published_at": "2026-12-15T20:00:38+00:00"
         }
       ]
     },
@@ -1452,20 +1512,103 @@
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-15T17:38:11+00:00",
-      "updated_at": "2026-12-15T19:01:12.753352+00:00",
+      "latest_at": "2026-12-15T21:32:38+00:00",
+      "updated_at": "2026-12-15T21:56:59.181754+00:00",
       "sources": [
         {
           "source": "BBC Europe",
           "title": "Russia and Ukraine begin largest prisoner exchange of the war",
           "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-15T17:38:11+00:00"
+          "published_at": "2026-12-15T21:32:38+00:00"
         },
         {
           "source": "Al Jazeera English",
           "title": "Russia and Ukraine conduct largest prisoner swap of war",
           "url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war?traffic_source=rss",
           "published_at": "2026-12-15T16:18:17+00:00"
+        }
+      ]
+    },
+    {
+      "id": "7791a49feb43dae9",
+      "signature": "7791a49feb43dae9",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Trump administration abruptly halts disaster aid funds for Minnesota; governor calls it retribution",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-15T20:41:31+00:00",
+      "updated_at": "2026-12-15T21:56:59.181764+00:00",
+      "sources": [
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Trump administration abruptly halts disaster aid funds for Minnesota; governor calls it retribution",
+          "url": "https://www.inquirer.com/politics/minnesota-fema-aid-halt-trump-vought-fraud-claims-walz-retirbution-20261215.html",
+          "published_at": "2026-12-15T20:41:31+00:00"
+        },
+        {
+          "source": "Bangor Daily News",
+          "title": "Trump administration abruptly halts disaster aid funds for Minnesota; governor calls it retribution",
+          "url": "https://www.bangordailynews.com/2026/12/15/nation/trump-administration-abruptly-halts-disaster-aid-funds-for-minnesota-governor-calls-it-retribution/",
+          "published_at": "2026-12-15T19:46:01+00:00"
+        }
+      ]
+    },
+    {
+      "id": "489623cd3a792c0a",
+      "signature": "489623cd3a792c0a",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Trump to host new Israeli Prime Minister Gadi Eisenkot",
+      "source_count": 2,
+      "regions": [
+        "世界",
+        "中東"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-15T18:51:59+00:00",
+      "updated_at": "2026-12-15T21:56:59.181778+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Trump to host new Israeli Prime Minister Gadi Eisenkot",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-to-host-new-israeli-prime-minister-gadi-eisenkot?traffic_source=rss",
+          "published_at": "2026-12-15T18:51:59+00:00"
+        },
+        {
+          "source": "BBC Middle East",
+          "title": "Trump to host new Israeli PM in Florida next week",
+          "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-14T05:17:58+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Trump to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago next week",
+          "url": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week?traffic_source=rss",
+          "published_at": "2026-12-14T00:05:57+00:00"
         }
       ]
     },
@@ -1492,7 +1635,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-15T17:32:27+00:00",
-      "updated_at": "2026-12-15T19:01:12.753366+00:00",
+      "updated_at": "2026-12-15T21:56:59.181790+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1505,83 +1648,6 @@
           "title": "UN rights chief decries death toll of nearly 300 in Haiti anti-gang drive",
           "url": "https://www.aljazeera.com/news/2026/12/15/un-rights-chief-decries-death-toll-of-nearly-300-in-haiti-anti-gang-drive?traffic_source=rss",
           "published_at": "2026-12-15T16:54:51+00:00"
-        }
-      ]
-    },
-    {
-      "id": "44f2398c3dc627d6",
-      "signature": "44f2398c3dc627d6",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Need holiday cheer? There’s a free 24-hour phone hotline to request your favorite carols sung live.",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-15T16:53:40+00:00",
-      "updated_at": "2026-12-15T19:01:12.753380+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "Need holiday cheer? There’s a free 24-hour phone hotline to request your favorite carols sung live.",
-          "url": "https://www.adn.com/nation-world/2026/12/15/need-holiday-cheer-theres-a-free-24-hour-phone-hotline-to-request-your-favorite-carols-sung-live/",
-          "published_at": "2026-12-15T16:53:40+00:00"
-        },
-        {
-          "source": "Bangor Daily News",
-          "title": "Need holiday cheer? There’s a free 24-hour phone hotline to request your favorite carols sung live",
-          "url": "https://www.bangordailynews.com/2026/12/15/nation/need-holiday-cheer-theres-a-free-24-hour-phone-hotline-to-request-your-favorite-carols-sung-live/",
-          "published_at": "2026-12-15T16:43:11+00:00"
-        }
-      ]
-    },
-    {
-      "id": "6aa57157edff3cf2",
-      "signature": "6aa57157edff3cf2",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Oklahoma town’s police force quits after 70-year-old is Tasered",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-15T16:00:00+00:00",
-      "updated_at": "2026-12-15T19:01:12.753394+00:00",
-      "sources": [
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Oklahoma town’s police force quits after 70-year-old is Tasered",
-          "url": "https://www.staradvertiser.com/2026/12/15/breaking-news/oklahoma-towns-police-force-quits-after-70-year-old-is-tasered/",
-          "published_at": "2026-12-15T16:00:00+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Entire police department resigns after 70-year-old woman is tasered",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/entire-police-department-resigns-after-70-year-old-woman-is-tasered?traffic_source=rss",
-          "published_at": "2026-12-15T03:37:37+00:00"
         }
       ]
     },
@@ -1608,7 +1674,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-15T13:59:00+00:00",
-      "updated_at": "2026-12-15T19:01:12.753408+00:00",
+      "updated_at": "2026-12-15T21:56:59.181801+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1625,8 +1691,8 @@
       ]
     },
     {
-      "id": "3b3bf9221c4d6918",
-      "signature": "3b3bf9221c4d6918",
+      "id": "3e26b7a62e26acf8",
+      "signature": "3e26b7a62e26acf8",
       "labels": [
         "複数社一致"
       ],
@@ -1638,103 +1704,28 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Venezuela announces presidential pardon for over 1,000 political prisoners",
+      "title": "Venezuela announces presidential pardon for more than 1,000 political prisoners",
       "source_count": 2,
       "regions": [
-        "世界"
+        "世界",
+        "中南米"
       ],
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-15T13:52:00+00:00",
-      "updated_at": "2026-12-15T19:01:12.753423+00:00",
+      "updated_at": "2026-12-15T21:56:59.181812+00:00",
       "sources": [
         {
           "source": "The Guardian World",
-          "title": "Venezuela announces presidential pardon for over 1,000 political prisoners",
+          "title": "Venezuela announces presidential pardon for more than 1,000 political prisoners",
           "url": "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon",
           "published_at": "2026-12-15T13:52:00+00:00"
         },
         {
-          "source": "Al Jazeera English",
-          "title": "Delcy Rodriguez announces Venezuela’s ‘largest’ presidential pardon",
-          "url": "https://www.aljazeera.com/news/2026/12/15/delcy-rodriguez-announces-venezuelas-largest-presidential-pardon?traffic_source=rss",
-          "published_at": "2026-12-15T00:41:35+00:00"
-        }
-      ]
-    },
-    {
-      "id": "0845cbdbd16dd970",
-      "signature": "0845cbdbd16dd970",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Legendary singer moved to ICU after hospitalization",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-15T13:01:49+00:00",
-      "updated_at": "2026-12-15T19:01:12.753438+00:00",
-      "sources": [
-        {
-          "source": "The Oregonian",
-          "title": "Legendary singer moved to ICU after hospitalization",
-          "url": "https://www.oregonlive.com/trending/2026/12/legendary-singer-moved-to-icu-after-hospitalization.html",
-          "published_at": "2026-12-15T13:01:49+00:00"
-        },
-        {
-          "source": "MLive",
-          "title": "Legendary singer moved to ICU after hospitalization",
-          "url": "https://www.mlive.com/life/2026/12/legendary-singer-moved-to-icu-after-hospitalization.html",
-          "published_at": "2026-12-15T13:01:49+00:00"
-        }
-      ]
-    },
-    {
-      "id": "b73bd303a0a53de5",
-      "signature": "b73bd303a0a53de5",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "R&B star responds to claims he sexually abused young girl: ‘No basis in fact’",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-15T13:00:00+00:00",
-      "updated_at": "2026-12-15T19:01:12.753453+00:00",
-      "sources": [
-        {
-          "source": "Cleveland.com",
-          "title": "R&B star responds to claims he sexually abused young girl: ‘No basis in fact’",
-          "url": "https://www.cleveland.com/entertainment/2026/12/rb-star-responds-to-claims-he-sexually-abused-young-girl-no-basis-in-fact.html",
-          "published_at": "2026-12-15T13:00:00+00:00"
-        },
-        {
-          "source": "MassLive",
-          "title": "R&B star responds to claims he sexually abused young girl: ‘No basis in fact’",
-          "url": "https://www.masslive.com/entertainment/2026/12/rb-star-responds-to-claims-he-sexually-abused-young-girl-no-basis-in-fact.html",
-          "published_at": "2026-12-15T13:00:00+00:00"
+          "source": "BBC Latin America",
+          "title": "Venezuela pardons more than 1,000 people detained over political protests",
+          "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-15T11:21:45+00:00"
         }
       ]
     },
@@ -1761,7 +1752,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T22:54:23+00:00",
-      "updated_at": "2026-12-15T19:01:12.753468+00:00",
+      "updated_at": "2026-12-15T21:56:59.181822+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1800,7 +1791,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T18:07:22+00:00",
-      "updated_at": "2026-12-15T19:01:12.753482+00:00",
+      "updated_at": "2026-12-15T21:56:59.181833+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1839,7 +1830,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T16:03:02+00:00",
-      "updated_at": "2026-12-15T19:01:12.753496+00:00",
+      "updated_at": "2026-12-15T21:56:59.181845+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1878,7 +1869,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T15:03:43+00:00",
-      "updated_at": "2026-12-15T19:01:12.753514+00:00",
+      "updated_at": "2026-12-15T21:56:59.181869+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1923,7 +1914,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T14:16:43+00:00",
-      "updated_at": "2026-12-15T19:01:12.753532+00:00",
+      "updated_at": "2026-12-15T21:56:59.181883+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1942,45 +1933,6 @@
           "title": "Prva Iskra explosives factory blast: What drives Serbia’s arms trade?",
           "url": "https://www.aljazeera.com/news/2026/12/13/prva-iskra-explosives-factory-blast-what-drives-serbias-arms-trade?traffic_source=rss",
           "published_at": "2026-12-13T19:38:50+00:00"
-        }
-      ]
-    },
-    {
-      "id": "80d5e3771eae0bca",
-      "signature": "80d5e3771eae0bca",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Trump to host new Israeli PM in Florida next week",
-      "source_count": 2,
-      "regions": [
-        "世界",
-        "中東"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-14T05:17:58+00:00",
-      "updated_at": "2026-12-15T19:01:12.753546+00:00",
-      "sources": [
-        {
-          "source": "BBC Middle East",
-          "title": "Trump to host new Israeli PM in Florida next week",
-          "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-14T05:17:58+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Trump to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago next week",
-          "url": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week?traffic_source=rss",
-          "published_at": "2026-12-14T00:05:57+00:00"
         }
       ]
     },
@@ -2006,7 +1958,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T01:27:34+00:00",
-      "updated_at": "2026-12-15T19:01:12.753561+00:00",
+      "updated_at": "2026-12-15T21:56:59.181894+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -2045,7 +1997,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T00:38:55+00:00",
-      "updated_at": "2026-12-15T19:01:12.753580+00:00",
+      "updated_at": "2026-12-15T21:56:59.181905+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
