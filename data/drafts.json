@@ -1,13 +1,95 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-15T01:00:18.586674+00:00",
+  "generated_at": "2026-12-15T04:22:31.319820+00:00",
   "api_usage": {
     "date": "2026-12-15",
-    "calls": 13,
+    "calls": 21,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 44,
+  "count": 45,
   "drafts": [
+    {
+      "id": "08e55a4bb7be09ed",
+      "signature": "08e55a4bb7be09ed",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "新アイゼンコット政権下で初の攻撃、イスラエルがレバノンを空爆",
+      "summary_ja": "イスラエル軍がレバノンに対する空爆を実施した。この攻撃は、新アイゼンコット政権下での初のものとなる。イスラエル軍側の主張によると、この空爆の目的はレバノン東部における武器製造を阻止することであったとされる。",
+      "check": {
+        "agreed": [
+          "イスラエル軍がレバノンに対して攻撃を行ったこと",
+          "新アイゼンコット政権下での初めての攻撃であること",
+          "攻撃の目的が東レバノンでの武器製造阻止であるとイスラエル軍が主張していること"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "イスラエル軍の主張通りに武器製造拠点の停止につながったかどうか",
+          "実際の被害状況や現地の詳細な状況"
+        ]
+      },
+      "title": "Israel strikes Lebanon in first attack under new Eisenkot government",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Lebanon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-15T02:22:15+00:00",
+      "updated_at": "2026-12-15T04:22:24.573970+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Israel strikes Lebanon in first attack under new Eisenkot government",
+          "url": "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government?traffic_source=rss",
+          "published_at": "2026-12-15T02:22:15+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8ec572b6910cc844",
+      "signature": "8ec572b6910cc844",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "セネガルのファイ大統領、IMFからの融資を引き出すため議会を通さずに2027年予算を施行",
+      "summary_ja": "セネガルのファイ大統領が2027年の予算を法令で制定した。22億米ドルのIMF融資を引き出すため、再び議会をバイパスした形となっている。",
+      "check": {
+        "agreed": [
+          "ファイ大統領がセネガルの2027年予算を制定したこと",
+          "議会を通さずに（バイパスして）実行されたこと",
+          "IMFからの22億ドルの融資（ローン）を引き出すことが目的であること"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "今回の予算施行に対する議会や国民の具体的な反応",
+          "IMF側の最終的な融資実行の判断"
+        ]
+      },
+      "title": "Senegal’s Faye bypasses parliament to enact 2027 budget for IMF bailout",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Senegal"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-15T02:03:09+00:00",
+      "updated_at": "2026-12-15T04:22:25.792180+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Senegal’s Faye bypasses parliament to enact 2027 budget for IMF bailout",
+          "url": "https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout?traffic_source=rss",
+          "published_at": "2026-12-15T02:03:09+00:00"
+        }
+      ]
+    },
     {
       "id": "681520671c372f6d",
       "signature": "681520671c372f6d",
@@ -39,7 +121,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T00:33:48+00:00",
-      "updated_at": "2026-12-15T01:00:02.830061+00:00",
+      "updated_at": "2026-12-15T04:22:26.760791+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -80,7 +162,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T21:30:34+00:00",
-      "updated_at": "2026-12-15T01:00:10.159264+00:00",
+      "updated_at": "2026-12-15T04:22:26.760826+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -126,7 +208,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T21:26:00+00:00",
-      "updated_at": "2026-12-15T01:00:11.300811+00:00",
+      "updated_at": "2026-12-15T04:22:26.760844+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -167,7 +249,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T20:17:31+00:00",
-      "updated_at": "2026-12-15T01:00:12.170322+00:00",
+      "updated_at": "2026-12-15T04:22:26.760860+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -207,7 +289,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T18:51:56+00:00",
-      "updated_at": "2026-12-15T01:00:13.351823+00:00",
+      "updated_at": "2026-12-15T04:22:26.760877+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -246,7 +328,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T17:53:53+00:00",
-      "updated_at": "2026-12-15T01:00:16.168321+00:00",
+      "updated_at": "2026-12-15T04:22:26.760894+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -288,7 +370,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T16:42:25+00:00",
-      "updated_at": "2026-12-15T01:00:16.168351+00:00",
+      "updated_at": "2026-12-15T04:22:26.760909+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -302,15 +384,26 @@
       "id": "f04ef5d6fe32d978",
       "signature": "f04ef5d6fe32d978",
       "labels": [
-        "単独報道"
+        "単独報道",
+        "食い違いあり"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "ヒズボラ支持者らがレバノン中央銀行周辺の道路や出入り口を封鎖",
+      "summary_ja": "ヒズボラの支持者らが、ベイルートにあるレバノン中央銀行の出入り口および周辺の道路を封鎖した。この抗議活動は、親イラン組織であるヒズボラが武器に関する問題に関連して当局への圧力を維持するため、約2週間にわたって組織している集会の一環である。",
       "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
+        "agreed": [
+          "ヒズボラの支持者（または親イラン組織）が関与している点",
+          "レバノンの中央銀行が関連している点",
+          "中央銀行の出入り口や道路が封鎖された点",
+          "場所がベイルートである点"
+        ],
+        "discrepancies": [
+          "一方の報道では中央銀行の「出入り口の封鎖」とされ、もう一方の報道では「周辺の道路の封鎖」と表現されている"
+        ],
+        "unconfirmed": [
+          "抗議活動の具体的な規模や参加者数",
+          "当局側の具体的な対応や今後の見通し"
+        ]
       },
       "title": "Hezbollah supporters block access to Lebanon’s central bank",
       "source_count": 1,
@@ -322,7 +415,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T13:56:38+00:00",
-      "updated_at": "2026-12-15T01:00:18.586325+00:00",
+      "updated_at": "2026-12-15T04:22:26.760928+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -344,13 +437,21 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "ウガンダのサッカーの試合で判定をめぐり選手らがレフェリーを襲撃",
+      "summary_ja": "ウガンダで行われたサッカーの試合において、判定に関する争いをきっかけに選手とレフェリーの間で乱闘が発生した。報道によれば、レフェリーに対して選手らが攻撃を加えたとされている。この出来事は、試合中の判定への不満が原因であったと伝えられている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "ウガンダのサッカーの試合であること",
+          "判定をめぐる争いがあったこと",
+          "レフェリーと選手の間で衝突（乱闘・攻撃）が発生したこと"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "該当する試合の具体的なチーム名や大会名",
+          "選手やレフェリーの負傷状況",
+          "乱闘後の処分や試合の結末"
+        ]
       },
       "title": "Players attack referee at a Uganda match over a decision dispute",
       "source_count": 1,
@@ -362,7 +463,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T12:23:52+00:00",
-      "updated_at": "2026-12-15T01:00:18.586347+00:00",
+      "updated_at": "2026-12-15T04:22:27.871540+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -378,13 +479,22 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "イエメン各地で戦闘が激化、タイズの病院が被災",
+      "summary_ja": "イエメン各地で戦闘が激化し、タイズにあるアル・サウラ総合病院が攻撃を受けた。この攻撃により切断者支援センターなどが被害を受け、民間人に死傷者が出たと伝えられている。地元当局者は、これらの民間人の死傷および病院への攻撃について、フーシ派の攻撃によるものと非難している。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "イエメンのタイズで病院が攻撃を受けたこと",
+          "アル・サウラ総合病院内の切断者支援センターが被害を受けたこと",
+          "民間人の死傷者が出ていること",
+          "地元当局者がフーシ派の攻撃を非難していること",
+          "イエメン全土で戦闘が激化していること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "攻撃を実行した勢力に関するフーシ派側の主張や見解",
+          "死傷者の具体的な人数や被害の全容"
+        ]
       },
       "title": "Hospital struck in Taiz as fighting intensifies across Yemen",
       "source_count": 1,
@@ -396,7 +506,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T11:48:32+00:00",
-      "updated_at": "2026-12-15T01:00:18.586356+00:00",
+      "updated_at": "2026-12-15T04:22:29.060031+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -412,13 +522,19 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "世界チェス王者ジャヴォヒル・シンダロフ選手、ウズベキスタンで盛大な歓迎を受ける",
+      "summary_ja": "ジャヴォヒル・シンダロフ選手が世界チェス選手権で優勝を果たした。その後、タシケントにて盛大な歓迎を受けた。この記事は同選手が母国で迎えられた様子を伝えている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "ジャヴォヒル・シンダロフが世界チェス選手権で優勝したこと",
+          "ウズベキスタン（タシケント）で盛大な歓迎を受けたこと"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "歓迎の具体的な規模や出席者",
+          "優勝決定から帰国・歓迎までの詳細な経緯"
+        ]
       },
       "title": "World chess champion Sindarov given a grand welcome back in Uzbekistan",
       "source_count": 1,
@@ -430,7 +546,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T07:58:46+00:00",
-      "updated_at": "2026-12-15T01:00:18.586363+00:00",
+      "updated_at": "2026-12-15T04:22:30.326011+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -472,7 +588,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T00:00:00+00:00",
-      "updated_at": "2026-12-15T01:00:18.586370+00:00",
+      "updated_at": "2026-12-15T04:22:31.319282+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -512,7 +628,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T18:35:22+00:00",
-      "updated_at": "2026-12-15T01:00:18.586378+00:00",
+      "updated_at": "2026-12-15T04:22:31.319306+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -553,7 +669,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T16:41:14+00:00",
-      "updated_at": "2026-12-15T01:00:18.586385+00:00",
+      "updated_at": "2026-12-15T04:22:31.319322+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -595,7 +711,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T13:54:56+00:00",
-      "updated_at": "2026-12-15T01:00:18.586393+00:00",
+      "updated_at": "2026-12-15T04:22:31.319336+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -634,7 +750,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T10:53:09+00:00",
-      "updated_at": "2026-12-15T01:00:18.586401+00:00",
+      "updated_at": "2026-12-15T04:22:31.319376+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -668,7 +784,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T08:05:08+00:00",
-      "updated_at": "2026-12-15T01:00:18.586409+00:00",
+      "updated_at": "2026-12-15T04:22:31.319390+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -706,7 +822,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T06:28:21+00:00",
-      "updated_at": "2026-12-15T01:00:18.586415+00:00",
+      "updated_at": "2026-12-15T04:22:31.319403+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -747,7 +863,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T06:25:30+00:00",
-      "updated_at": "2026-12-15T01:00:18.586422+00:00",
+      "updated_at": "2026-12-15T04:22:31.319416+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -788,7 +904,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T00:00:00+00:00",
-      "updated_at": "2026-12-15T01:00:18.586429+00:00",
+      "updated_at": "2026-12-15T04:22:31.319430+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -829,7 +945,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T16:27:37+00:00",
-      "updated_at": "2026-12-15T01:00:18.586436+00:00",
+      "updated_at": "2026-12-15T04:22:31.319447+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -869,7 +985,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T15:05:46+00:00",
-      "updated_at": "2026-12-15T01:00:18.586443+00:00",
+      "updated_at": "2026-12-15T04:22:31.319459+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -909,7 +1025,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T09:18:58+00:00",
-      "updated_at": "2026-12-15T01:00:18.586449+00:00",
+      "updated_at": "2026-12-15T04:22:31.319471+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -951,55 +1067,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-12T09:13:31+00:00",
-      "updated_at": "2026-12-15T01:00:18.586457+00:00",
+      "updated_at": "2026-12-15T04:22:31.319483+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Houthis cut Taiz communications: What’s happening in Yemen’s besieged city?",
           "url": "https://www.aljazeera.com/news/2026/12/12/houthis-cut-taiz-communications-whats-happening-in-yemens-besieged-city?traffic_source=rss",
           "published_at": "2026-12-12T09:13:31+00:00"
-        }
-      ]
-    },
-    {
-      "id": "fa8f983b3c992442",
-      "signature": "fa8f983b3c992442",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "イラン関連の戦闘：フーシ派ミサイルがリヤドを標的とし、イエメンで戦闘が激化",
-      "summary_ja": "イエメンでの戦闘が激化し、包囲されたタイズへの圧力が強まる中、リヤド近郊でフーシ派の弾道ミサイルが迎撃されたと報じられている。この出来事はイラン戦争関連のライブブログで伝えられた。現時点では複数のメディア間での食い違いは報告されていないが、今後の詳細な被害状況などはまだ確認できていない。",
-      "check": {
-        "agreed": [
-          "フーシ派のミサイルがリヤド近郊を標的としたこと",
-          "リヤド近郊でミサイルが撃墜されたこと",
-          "イエメンでの戦闘が激化していること",
-          "包囲されたタイズへの圧力が強まっていること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "ミサイルの発射数や具体的な被害・負傷者の有無",
-          "迎撃の詳細な状況"
-        ]
-      },
-      "title": "Iran war live: Houthi missiles target Riyadh as Yemen fighting escalates",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Yemen"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-12T00:00:00+00:00",
-      "updated_at": "2026-12-15T01:00:18.586465+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Iran war live: Houthi missiles target Riyadh as Yemen fighting escalates",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates?traffic_source=rss",
-          "published_at": "2026-12-12T00:00:00+00:00"
         }
       ]
     },
@@ -1034,7 +1108,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T17:03:26+00:00",
-      "updated_at": "2026-12-15T01:00:18.586473+00:00",
+      "updated_at": "2026-12-15T04:22:31.319496+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1074,7 +1148,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T07:29:54+00:00",
-      "updated_at": "2026-12-15T01:00:18.586481+00:00",
+      "updated_at": "2026-12-15T04:22:31.319508+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1115,7 +1189,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:18:59+00:00",
-      "updated_at": "2026-12-15T01:00:18.586487+00:00",
+      "updated_at": "2026-12-15T04:22:31.319522+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1157,7 +1231,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T16:47:57+00:00",
-      "updated_at": "2026-12-15T01:00:18.586495+00:00",
+      "updated_at": "2026-12-15T04:22:31.319535+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1201,7 +1275,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T10:33:42+00:00",
-      "updated_at": "2026-12-15T01:00:18.586502+00:00",
+      "updated_at": "2026-12-15T04:22:31.319548+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1234,7 +1308,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-15T00:43:24+00:00",
-      "updated_at": "2026-12-15T01:00:18.586525+00:00",
+      "updated_at": "2026-12-15T04:22:31.319583+00:00",
       "sources": [
         {
           "source": "The Philadelphia Inquirer",
@@ -1291,7 +1365,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T09:57:54+00:00",
-      "updated_at": "2026-12-15T01:00:18.586545+00:00",
+      "updated_at": "2026-12-15T04:22:31.319613+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1342,7 +1416,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T22:54:23+00:00",
-      "updated_at": "2026-12-15T01:00:18.586557+00:00",
+      "updated_at": "2026-12-15T04:22:31.319632+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1380,7 +1454,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T22:30:00+00:00",
-      "updated_at": "2026-12-15T01:00:18.586567+00:00",
+      "updated_at": "2026-12-15T04:22:31.319648+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1418,7 +1492,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T21:40:00+00:00",
-      "updated_at": "2026-12-15T01:00:18.586577+00:00",
+      "updated_at": "2026-12-15T04:22:31.319664+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1457,7 +1531,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T21:38:19+00:00",
-      "updated_at": "2026-12-15T01:00:18.586588+00:00",
+      "updated_at": "2026-12-15T04:22:31.319679+00:00",
       "sources": [
         {
           "source": "The Philadelphia Inquirer",
@@ -1495,7 +1569,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T21:30:00+00:00",
-      "updated_at": "2026-12-15T01:00:18.586598+00:00",
+      "updated_at": "2026-12-15T04:22:31.319695+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1533,7 +1607,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T20:30:08+00:00",
-      "updated_at": "2026-12-15T01:00:18.586608+00:00",
+      "updated_at": "2026-12-15T04:22:31.319711+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1571,7 +1645,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T20:30:00+00:00",
-      "updated_at": "2026-12-15T01:00:18.586617+00:00",
+      "updated_at": "2026-12-15T04:22:31.319726+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1610,7 +1684,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T16:03:02+00:00",
-      "updated_at": "2026-12-15T01:00:18.586630+00:00",
+      "updated_at": "2026-12-15T04:22:31.319747+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1655,7 +1729,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T15:03:43+00:00",
-      "updated_at": "2026-12-15T01:00:18.586643+00:00",
+      "updated_at": "2026-12-15T04:22:31.319768+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1700,7 +1774,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T05:17:58+00:00",
-      "updated_at": "2026-12-15T01:00:18.586652+00:00",
+      "updated_at": "2026-12-15T04:22:31.319784+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1738,7 +1812,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T01:27:34+00:00",
-      "updated_at": "2026-12-15T01:00:18.586662+00:00",
+      "updated_at": "2026-12-15T04:22:31.319801+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1777,7 +1851,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T00:38:55+00:00",
-      "updated_at": "2026-12-15T01:00:18.586672+00:00",
+      "updated_at": "2026-12-15T04:22:31.319817+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
