@@ -1,13 +1,47 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-16T18:24:41.892451+00:00",
+  "generated_at": "2026-12-16T21:28:40.621000+00:00",
   "api_usage": {
     "date": "2026-12-16",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 45,
+  "count": 40,
   "drafts": [
+    {
+      "id": "c757eccaa495e4bb",
+      "signature": "c757eccaa495e4bb",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "'Injustice' and safety behind Senegal's Afcon final walk-off - Thiaw",
+      "source_count": 1,
+      "regions": [
+        "アフリカ"
+      ],
+      "countries": [
+        "Senegal"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-16T17:57:44+00:00",
+      "updated_at": "2026-12-16T21:28:40.620339+00:00",
+      "sources": [
+        {
+          "source": "BBC Africa",
+          "title": "'Injustice' and safety behind Senegal's Afcon final walk-off - Thiaw",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c962pyy8rz3ko?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-16T17:57:44+00:00"
+        }
+      ]
+    },
     {
       "id": "5a9da01ebbb33c87",
       "signature": "5a9da01ebbb33c87",
@@ -32,7 +66,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T14:25:59+00:00",
-      "updated_at": "2026-12-16T18:24:41.891910+00:00",
+      "updated_at": "2026-12-16T21:28:40.620375+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -66,7 +100,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T07:38:40+00:00",
-      "updated_at": "2026-12-16T18:24:41.891942+00:00",
+      "updated_at": "2026-12-16T21:28:40.620393+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -106,7 +140,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T22:40:47+00:00",
-      "updated_at": "2026-12-16T18:24:41.891955+00:00",
+      "updated_at": "2026-12-16T21:28:40.620409+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -146,7 +180,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T17:32:59+00:00",
-      "updated_at": "2026-12-16T18:24:41.891969+00:00",
+      "updated_at": "2026-12-16T21:28:40.620426+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -188,7 +222,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T11:37:02+00:00",
-      "updated_at": "2026-12-16T18:24:41.891980+00:00",
+      "updated_at": "2026-12-16T21:28:40.620441+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -229,7 +263,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T08:00:12+00:00",
-      "updated_at": "2026-12-16T18:24:41.891992+00:00",
+      "updated_at": "2026-12-16T21:28:40.620456+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -270,7 +304,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T06:15:15+00:00",
-      "updated_at": "2026-12-16T18:24:41.892008+00:00",
+      "updated_at": "2026-12-16T21:28:40.620481+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -317,7 +351,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T02:22:15+00:00",
-      "updated_at": "2026-12-16T18:24:41.892021+00:00",
+      "updated_at": "2026-12-16T21:28:40.620496+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -358,7 +392,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T02:03:09+00:00",
-      "updated_at": "2026-12-16T18:24:41.892032+00:00",
+      "updated_at": "2026-12-16T21:28:40.620511+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -399,7 +433,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T00:33:48+00:00",
-      "updated_at": "2026-12-16T18:24:41.892043+00:00",
+      "updated_at": "2026-12-16T21:28:40.620525+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -440,7 +474,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T21:30:34+00:00",
-      "updated_at": "2026-12-16T18:24:41.892057+00:00",
+      "updated_at": "2026-12-16T21:28:40.620543+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -486,7 +520,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T21:26:00+00:00",
-      "updated_at": "2026-12-16T18:24:41.892068+00:00",
+      "updated_at": "2026-12-16T21:28:40.620556+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -527,7 +561,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T20:17:31+00:00",
-      "updated_at": "2026-12-16T18:24:41.892076+00:00",
+      "updated_at": "2026-12-16T21:28:40.620569+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -567,7 +601,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T18:51:56+00:00",
-      "updated_at": "2026-12-16T18:24:41.892086+00:00",
+      "updated_at": "2026-12-16T21:28:40.620581+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -606,7 +640,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T17:53:53+00:00",
-      "updated_at": "2026-12-16T18:24:41.892096+00:00",
+      "updated_at": "2026-12-16T21:28:40.620593+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -648,7 +682,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T16:42:25+00:00",
-      "updated_at": "2026-12-16T18:24:41.892105+00:00",
+      "updated_at": "2026-12-16T21:28:40.620606+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -693,7 +727,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T13:56:38+00:00",
-      "updated_at": "2026-12-16T18:24:41.892117+00:00",
+      "updated_at": "2026-12-16T21:28:40.620622+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -741,7 +775,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T12:23:52+00:00",
-      "updated_at": "2026-12-16T18:24:41.892127+00:00",
+      "updated_at": "2026-12-16T21:28:40.620636+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -784,7 +818,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T11:48:32+00:00",
-      "updated_at": "2026-12-16T18:24:41.892136+00:00",
+      "updated_at": "2026-12-16T21:28:40.620648+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -824,7 +858,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T07:58:46+00:00",
-      "updated_at": "2026-12-16T18:24:41.892146+00:00",
+      "updated_at": "2026-12-16T21:28:40.620661+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -866,7 +900,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T00:00:00+00:00",
-      "updated_at": "2026-12-16T18:24:41.892155+00:00",
+      "updated_at": "2026-12-16T21:28:40.620672+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -906,54 +940,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T18:35:22+00:00",
-      "updated_at": "2026-12-16T18:24:41.892165+00:00",
+      "updated_at": "2026-12-16T21:28:40.620685+00:00",
       "sources": [
         {
           "source": "BBC Africa",
           "title": "Chawinga voted BBC Women's Footballer of the Year",
           "url": "https://www.bbc.co.uk/sport/articles/cqvg20mv2l7vo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-13T18:35:22+00:00"
-        }
-      ]
-    },
-    {
-      "id": "e14bc3359c3bb7cc",
-      "signature": "e14bc3359c3bb7cc",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "イランの外相がリビアを訪問、アフリカとの関係強化を図る",
-      "summary_ja": "イランのアッバス・アラグチ外相がリビアおよびニジェールを訪問していることが報じられた。テヘラン当局は、米国の海上封鎖に対処する中で新たな市場を求めており、今回の訪問はそのアフリカとの関係強化の一環とされている。Al Jazeera Englishによると、イランの外相によるリビア訪問は歴史的なものとされる。",
-      "check": {
-        "agreed": [
-          "イランの外相がリビアとニジェールを訪問していること",
-          "イラン側が新たな市場を求めていること",
-          "米国による海上封鎖が背景にあること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "今回の訪問によって具体的な経済的成果や合意が得られたかどうか",
-          "今後の両国間の外交関係の具体的な展開"
-        ]
-      },
-      "title": "Iran’s FM makes historic Libya visit in push for African ties",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Niger"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-13T16:41:14+00:00",
-      "updated_at": "2026-12-16T18:24:41.892174+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Iran’s FM makes historic Libya visit in push for African ties",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/irans-fm-makes-historic-libya-visit-in-push-for-african-ties?traffic_source=rss",
-          "published_at": "2026-12-13T16:41:14+00:00"
         }
       ]
     },
@@ -988,7 +981,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T17:03:26+00:00",
-      "updated_at": "2026-12-16T18:24:41.892182+00:00",
+      "updated_at": "2026-12-16T21:28:40.620697+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1028,7 +1021,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T07:29:54+00:00",
-      "updated_at": "2026-12-16T18:24:41.892191+00:00",
+      "updated_at": "2026-12-16T21:28:40.620709+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1069,7 +1062,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:18:59+00:00",
-      "updated_at": "2026-12-16T18:24:41.892200+00:00",
+      "updated_at": "2026-12-16T21:28:40.620721+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1113,7 +1106,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T10:33:42+00:00",
-      "updated_at": "2026-12-16T18:24:41.892208+00:00",
+      "updated_at": "2026-12-16T21:28:40.620732+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1147,7 +1140,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-16T16:29:15+00:00",
-      "updated_at": "2026-12-16T18:24:41.892236+00:00",
+      "updated_at": "2026-12-16T21:28:40.620764+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1182,8 +1175,8 @@
       ]
     },
     {
-      "id": "ba7b6f601f9de6e5",
-      "signature": "ba7b6f601f9de6e5",
+      "id": "47a7c1aefc0647bc",
+      "signature": "47a7c1aefc0647bc",
       "labels": [
         "複数社一致"
       ],
@@ -1195,28 +1188,66 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Two UN peacekeepers killed by Israeli artillery in southern Syria, Guterres says",
+      "title": "FBI says it’s investigating officer who shocked a 70-year-old woman with a Taser",
       "source_count": 2,
       "regions": [
         "アメリカ",
-        "中東"
+        "世界"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-16T18:08:21+00:00",
-      "updated_at": "2026-12-16T18:24:41.892250+00:00",
+      "latest_at": "2026-12-16T20:05:33+00:00",
+      "updated_at": "2026-12-16T21:28:40.620784+00:00",
       "sources": [
         {
-          "source": "BBC Middle East",
-          "title": "Two UN peacekeepers killed by Israeli artillery in southern Syria, Guterres says",
-          "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-16T18:08:21+00:00"
+          "source": "Bangor Daily News",
+          "title": "FBI says it’s investigating officer who shocked a 70-year-old woman with a Taser",
+          "url": "https://www.bangordailynews.com/2026/12/16/nation/fbi-says-its-investigating-officer-who-shocked-a-70-year-old-woman-with-a-taser/",
+          "published_at": "2026-12-16T20:05:33+00:00"
         },
         {
+          "source": "Al Jazeera English",
+          "title": "Entire police department resigns after 70-year-old woman is tasered",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/entire-police-department-resigns-after-70-year-old-woman-is-tasered?traffic_source=rss",
+          "published_at": "2026-12-15T03:37:37+00:00"
+        }
+      ]
+    },
+    {
+      "id": "0a1946f8b1ae554d",
+      "signature": "0a1946f8b1ae554d",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Women say estrogen patches remain hard to find. The ripple effect is hitting other menopause meds.",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-16T18:36:38+00:00",
+      "updated_at": "2026-12-16T21:28:40.620800+00:00",
+      "sources": [
+        {
           "source": "Anchorage Daily News",
-          "title": "Israeli artillery hits UN facility in Syria, killing 2 Nepalese peacekeepers",
-          "url": "https://www.adn.com/nation-world/2026/12/16/israeli-artillery-hits-un-facility-in-syria-killing-2-nepalese-peacekeepers/",
-          "published_at": "2026-12-16T17:43:36+00:00"
+          "title": "Women say estrogen patches remain hard to find. The ripple effect is hitting other menopause meds.",
+          "url": "https://www.adn.com/nation-world/2026/12/16/women-say-estrogen-patches-remain-hard-to-find-the-ripple-effect-is-hitting-other-menopause-meds/",
+          "published_at": "2026-12-16T18:36:38+00:00"
+        },
+        {
+          "source": "Bangor Daily News",
+          "title": "Women say estrogen patches remain hard to find. The ripple effect is hitting other menopause meds",
+          "url": "https://www.bangordailynews.com/2026/12/16/nation/women-say-estrogen-patches-remain-hard-to-find-the-ripple-effect-is-hitting-other-menopause-meds/",
+          "published_at": "2026-12-16T17:16:52+00:00"
         }
       ]
     },
@@ -1242,7 +1273,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-16T18:02:28+00:00",
-      "updated_at": "2026-12-16T18:24:41.892263+00:00",
+      "updated_at": "2026-12-16T21:28:40.620816+00:00",
       "sources": [
         {
           "source": "The Philadelphia Inquirer",
@@ -1281,7 +1312,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-16T17:45:34+00:00",
-      "updated_at": "2026-12-16T18:24:41.892274+00:00",
+      "updated_at": "2026-12-16T21:28:40.620832+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1319,7 +1350,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-16T17:37:07+00:00",
-      "updated_at": "2026-12-16T18:24:41.892286+00:00",
+      "updated_at": "2026-12-16T21:28:40.620849+00:00",
       "sources": [
         {
           "source": "Portland Press Herald",
@@ -1332,234 +1363,6 @@
           "title": "Maine takes its unemployment system offline after suspected cyberattack",
           "url": "https://www.bangordailynews.com/2026/12/16/politics/state-politics/maine-unemployment-system-offline-cyberattack-investigation/",
           "published_at": "2026-12-16T17:08:37+00:00"
-        }
-      ]
-    },
-    {
-      "id": "1898f477738285d9",
-      "signature": "1898f477738285d9",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "How to tell if a wellness ingredient is actually backed by science",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-16T15:00:09+00:00",
-      "updated_at": "2026-12-16T18:24:41.892298+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "How to tell if a wellness ingredient is actually backed by science",
-          "url": "https://www.stltoday.com/life-entertainment/nation-world/wellness/article_987e8940-b29f-5a1e-ad18-744ec7284b0c.html",
-          "published_at": "2026-12-16T15:00:09+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "How to tell if a wellness ingredient is actually backed by science",
-          "url": "https://buffalonews.com/life-entertainment/nation-world/wellness/article_32e17ad1-b4fe-5bed-a662-30fafbd937ee.html",
-          "published_at": "2026-12-16T15:00:09+00:00"
-        }
-      ]
-    },
-    {
-      "id": "c6c5efa1dcbee041",
-      "signature": "c6c5efa1dcbee041",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Are you holiday wishcycling? Here's how to tell",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-16T15:00:08+00:00",
-      "updated_at": "2026-12-16T18:24:41.892309+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Are you holiday wishcycling? Here's how to tell",
-          "url": "https://www.stltoday.com/news/nation-world/article_3aa65aad-584d-5f7d-b914-e759f205b9b5.html",
-          "published_at": "2026-12-16T15:00:08+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Are you holiday wishcycling? Here's how to tell",
-          "url": "https://buffalonews.com/news/nation-world/article_a4677c8d-16d0-5d3c-8d0d-1b227683fb0b.html",
-          "published_at": "2026-12-16T15:00:08+00:00"
-        }
-      ]
-    },
-    {
-      "id": "bda1c99d072e4588",
-      "signature": "bda1c99d072e4588",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Gulf shrimpers, tired of waiting for support, build new future | New Orleans Times-Picayune",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-16T14:45:00+00:00",
-      "updated_at": "2026-12-16T18:24:41.892323+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Gulf shrimpers, tired of waiting for support, build new future | New Orleans Times-Picayune",
-          "url": "https://www.stltoday.com/opinion/column/article_f1217789-ea01-5324-8a7c-3415d0c73d05.html",
-          "published_at": "2026-12-16T14:45:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Gulf shrimpers, tired of waiting for support, build new future | New Orleans Times-Picayune",
-          "url": "https://buffalonews.com/opinion/column/article_f579c2b1-be1b-52dd-8db8-ce6c7a93519e.html",
-          "published_at": "2026-12-16T14:45:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "f10fc16670da156c",
-      "signature": "f10fc16670da156c",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "IPOs are the new product drop. Here’s what to know before you buy",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-16T14:30:08+00:00",
-      "updated_at": "2026-12-16T18:24:41.892334+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "IPOs are the new product drop. Here’s what to know before you buy",
-          "url": "https://www.stltoday.com/news/nation-world/business/personal-finance/article_bc93c18b-dc22-55d7-b13b-f2d98260e52d.html",
-          "published_at": "2026-12-16T14:30:08+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "IPOs are the new product drop. Here’s what to know before you buy",
-          "url": "https://buffalonews.com/news/nation-world/business/personal-finance/article_59f8137c-6a09-5dc5-9e42-b97288d7e01c.html",
-          "published_at": "2026-12-16T14:30:08+00:00"
-        }
-      ]
-    },
-    {
-      "id": "4c42c3cd02f4febe",
-      "signature": "4c42c3cd02f4febe",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Bill Gates warns of cyberattacks 'every week' in 2027. How to prepare",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-16T14:30:00+00:00",
-      "updated_at": "2026-12-16T18:24:41.892344+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Bill Gates warns of cyberattacks 'every week' in 2027. How to prepare",
-          "url": "https://www.stltoday.com/life-entertainment/nation-world/technology/article_3ea56622-4452-59c9-82a4-7d742bfdb9d9.html",
-          "published_at": "2026-12-16T14:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Bill Gates warns of cyberattacks 'every week' in 2027. How to prepare",
-          "url": "https://buffalonews.com/life-entertainment/nation-world/technology/article_d7a670cd-fcad-51e4-bb1e-e9d472385aa0.html",
-          "published_at": "2026-12-16T14:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "3fb80b911e42613c",
-      "signature": "3fb80b911e42613c",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Roll back the federal cuts threatening health of our Great Lakes | Cleveland Plain Dealer",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-16T14:05:00+00:00",
-      "updated_at": "2026-12-16T18:24:41.892355+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Roll back the federal cuts threatening health of our Great Lakes | Cleveland Plain Dealer",
-          "url": "https://www.stltoday.com/opinion/column/article_c6270702-bf3f-563f-8102-52f68b961972.html",
-          "published_at": "2026-12-16T14:05:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Roll back the federal cuts threatening health of our Great Lakes | Cleveland Plain Dealer",
-          "url": "https://buffalonews.com/opinion/column/article_e1d021d6-1baf-5314-8d21-1d98d8f47588.html",
-          "published_at": "2026-12-16T14:05:00+00:00"
         }
       ]
     },
@@ -1586,7 +1389,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-16T11:44:47+00:00",
-      "updated_at": "2026-12-16T18:24:41.892366+00:00",
+      "updated_at": "2026-12-16T21:28:40.620865+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1634,7 +1437,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-16T06:00:47+00:00",
-      "updated_at": "2026-12-16T18:24:41.892379+00:00",
+      "updated_at": "2026-12-16T21:28:40.620881+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1673,7 +1476,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-16T05:09:41+00:00",
-      "updated_at": "2026-12-16T18:24:41.892399+00:00",
+      "updated_at": "2026-12-16T21:28:40.620907+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1730,7 +1533,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-15T17:32:27+00:00",
-      "updated_at": "2026-12-16T18:24:41.892411+00:00",
+      "updated_at": "2026-12-16T21:28:40.620929+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1776,7 +1579,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-15T13:59:00+00:00",
-      "updated_at": "2026-12-16T18:24:41.892425+00:00",
+      "updated_at": "2026-12-16T21:28:40.620945+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1826,7 +1629,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-15T13:52:00+00:00",
-      "updated_at": "2026-12-16T18:24:41.892437+00:00",
+      "updated_at": "2026-12-16T21:28:40.620962+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1865,7 +1668,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T22:54:23+00:00",
-      "updated_at": "2026-12-16T18:24:41.892449+00:00",
+      "updated_at": "2026-12-16T21:28:40.620978+00:00",
       "sources": [
         {
           "source": "The Guardian World",
