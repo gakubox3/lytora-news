@@ -1,6 +1,6 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-16T12:34:03.383590+00:00",
+  "generated_at": "2026-12-16T15:30:04.049786+00:00",
   "api_usage": {
     "date": "2026-12-16",
     "calls": 24,
@@ -8,6 +8,40 @@
   },
   "count": 46,
   "drafts": [
+    {
+      "id": "5a9da01ebbb33c87",
+      "signature": "5a9da01ebbb33c87",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Satellite images show Houthis digging ‘trenches’ around Bab al-Mandeb",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Yemen"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-16T14:25:59+00:00",
+      "updated_at": "2026-12-16T15:30:04.049197+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Satellite images show Houthis digging ‘trenches’ around Bab al-Mandeb",
+          "url": "https://www.aljazeera.com/news/2026/12/16/satellite-images-show-houthis-digging-trenches-around-bab-al-mandeb?traffic_source=rss",
+          "published_at": "2026-12-16T14:25:59+00:00"
+        }
+      ]
+    },
     {
       "id": "20745b8117fb77d9",
       "signature": "20745b8117fb77d9",
@@ -32,7 +66,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T07:38:40+00:00",
-      "updated_at": "2026-12-16T12:34:03.383124+00:00",
+      "updated_at": "2026-12-16T15:30:04.049226+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -72,7 +106,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T22:40:47+00:00",
-      "updated_at": "2026-12-16T12:34:03.383144+00:00",
+      "updated_at": "2026-12-16T15:30:04.049244+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -112,7 +146,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T17:32:59+00:00",
-      "updated_at": "2026-12-16T12:34:03.383156+00:00",
+      "updated_at": "2026-12-16T15:30:04.049257+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -154,7 +188,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T11:37:02+00:00",
-      "updated_at": "2026-12-16T12:34:03.383175+00:00",
+      "updated_at": "2026-12-16T15:30:04.049268+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -195,7 +229,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T08:00:12+00:00",
-      "updated_at": "2026-12-16T12:34:03.383186+00:00",
+      "updated_at": "2026-12-16T15:30:04.049279+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -236,7 +270,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T06:15:15+00:00",
-      "updated_at": "2026-12-16T12:34:03.383199+00:00",
+      "updated_at": "2026-12-16T15:30:04.049294+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -283,7 +317,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T02:22:15+00:00",
-      "updated_at": "2026-12-16T12:34:03.383209+00:00",
+      "updated_at": "2026-12-16T15:30:04.049306+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -324,7 +358,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T02:03:09+00:00",
-      "updated_at": "2026-12-16T12:34:03.383220+00:00",
+      "updated_at": "2026-12-16T15:30:04.049315+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -365,7 +399,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T00:33:48+00:00",
-      "updated_at": "2026-12-16T12:34:03.383228+00:00",
+      "updated_at": "2026-12-16T15:30:04.049324+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -406,7 +440,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T21:30:34+00:00",
-      "updated_at": "2026-12-16T12:34:03.383239+00:00",
+      "updated_at": "2026-12-16T15:30:04.049336+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -452,7 +486,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T21:26:00+00:00",
-      "updated_at": "2026-12-16T12:34:03.383247+00:00",
+      "updated_at": "2026-12-16T15:30:04.049344+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -493,7 +527,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T20:17:31+00:00",
-      "updated_at": "2026-12-16T12:34:03.383255+00:00",
+      "updated_at": "2026-12-16T15:30:04.049352+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -533,7 +567,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T18:51:56+00:00",
-      "updated_at": "2026-12-16T12:34:03.383263+00:00",
+      "updated_at": "2026-12-16T15:30:04.049360+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -572,7 +606,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T17:53:53+00:00",
-      "updated_at": "2026-12-16T12:34:03.383271+00:00",
+      "updated_at": "2026-12-16T15:30:04.049368+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -614,7 +648,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T16:42:25+00:00",
-      "updated_at": "2026-12-16T12:34:03.383279+00:00",
+      "updated_at": "2026-12-16T15:30:04.049376+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -659,7 +693,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T13:56:38+00:00",
-      "updated_at": "2026-12-16T12:34:03.383293+00:00",
+      "updated_at": "2026-12-16T15:30:04.049388+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -707,7 +741,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T12:23:52+00:00",
-      "updated_at": "2026-12-16T12:34:03.383302+00:00",
+      "updated_at": "2026-12-16T15:30:04.049397+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -750,7 +784,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T11:48:32+00:00",
-      "updated_at": "2026-12-16T12:34:03.383309+00:00",
+      "updated_at": "2026-12-16T15:30:04.049405+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -790,7 +824,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T07:58:46+00:00",
-      "updated_at": "2026-12-16T12:34:03.383316+00:00",
+      "updated_at": "2026-12-16T15:30:04.049413+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -832,7 +866,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T00:00:00+00:00",
-      "updated_at": "2026-12-16T12:34:03.383324+00:00",
+      "updated_at": "2026-12-16T15:30:04.049422+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -872,7 +906,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T18:35:22+00:00",
-      "updated_at": "2026-12-16T12:34:03.383331+00:00",
+      "updated_at": "2026-12-16T15:30:04.049430+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -913,7 +947,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T16:41:14+00:00",
-      "updated_at": "2026-12-16T12:34:03.383338+00:00",
+      "updated_at": "2026-12-16T15:30:04.049438+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -955,52 +989,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T13:54:56+00:00",
-      "updated_at": "2026-12-16T12:34:03.383345+00:00",
+      "updated_at": "2026-12-16T15:30:04.049447+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Houthi drone downed near Riyadh as fighting in Yemen’s Taiz intensifies",
           "url": "https://www.aljazeera.com/news/2026/12/13/houthi-drone-downed-near-riyadh-as-fighting-in-yemens-taiz-intensifies?traffic_source=rss",
           "published_at": "2026-12-13T13:54:56+00:00"
-        }
-      ]
-    },
-    {
-      "id": "65ccc43236cf378e",
-      "signature": "65ccc43236cf378e",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "アラグチ氏がリビアとニジェールを訪問：イランがトリポリやサヘル地域に接近する理由とは",
-      "summary_ja": "イランのアラグチ氏がリビアとニジェールを訪問したことが報じられている。専門家によれば、テヘランは西側諸国から距離を置くアフリカ諸国との間で、新たな市場の開拓や緊密な関係の構築を目指しているという。",
-      "check": {
-        "agreed": [
-          "アラグチ氏がリビアとニジェールを訪問したこと",
-          "イラン（テヘラン）が西側から距離を置くアフリカ諸国との関係強化や新市場の開拓を求めていると専門家が指摘していること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "訪問の具体的な成果や合意内容の詳細"
-        ]
-      },
-      "title": "Araghchi visits Libya, Niger: Why is Iran courting Tripoli and the Sahel?",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Niger"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-13T10:53:09+00:00",
-      "updated_at": "2026-12-16T12:34:03.383352+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Araghchi visits Libya, Niger: Why is Iran courting Tripoli and the Sahel?",
-          "url": "https://www.aljazeera.com/news/2026/12/13/araghchi-visits-libya-niger-why-is-iran-courting-tripoli-and-the-sahel?traffic_source=rss",
-          "published_at": "2026-12-13T10:53:09+00:00"
         }
       ]
     },
@@ -1035,7 +1030,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T17:03:26+00:00",
-      "updated_at": "2026-12-16T12:34:03.383360+00:00",
+      "updated_at": "2026-12-16T15:30:04.049455+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1075,7 +1070,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T07:29:54+00:00",
-      "updated_at": "2026-12-16T12:34:03.383367+00:00",
+      "updated_at": "2026-12-16T15:30:04.049463+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1116,7 +1111,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:18:59+00:00",
-      "updated_at": "2026-12-16T12:34:03.383374+00:00",
+      "updated_at": "2026-12-16T15:30:04.049471+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1160,13 +1155,286 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T10:33:42+00:00",
-      "updated_at": "2026-12-16T12:34:03.383382+00:00",
+      "updated_at": "2026-12-16T15:30:04.049479+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
           "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
           "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-09T10:33:42+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1898f477738285d9",
+      "signature": "1898f477738285d9",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "How to tell if a wellness ingredient is actually backed by science",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-16T15:00:09+00:00",
+      "updated_at": "2026-12-16T15:30:04.049492+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "How to tell if a wellness ingredient is actually backed by science",
+          "url": "https://www.stltoday.com/life-entertainment/nation-world/wellness/article_987e8940-b29f-5a1e-ad18-744ec7284b0c.html",
+          "published_at": "2026-12-16T15:00:09+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "How to tell if a wellness ingredient is actually backed by science",
+          "url": "https://buffalonews.com/life-entertainment/nation-world/wellness/article_32e17ad1-b4fe-5bed-a662-30fafbd937ee.html",
+          "published_at": "2026-12-16T15:00:09+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c6c5efa1dcbee041",
+      "signature": "c6c5efa1dcbee041",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Are you holiday wishcycling? Here's how to tell",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-16T15:00:08+00:00",
+      "updated_at": "2026-12-16T15:30:04.049503+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Are you holiday wishcycling? Here's how to tell",
+          "url": "https://www.stltoday.com/news/nation-world/article_3aa65aad-584d-5f7d-b914-e759f205b9b5.html",
+          "published_at": "2026-12-16T15:00:08+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Are you holiday wishcycling? Here's how to tell",
+          "url": "https://buffalonews.com/news/nation-world/article_a4677c8d-16d0-5d3c-8d0d-1b227683fb0b.html",
+          "published_at": "2026-12-16T15:00:08+00:00"
+        }
+      ]
+    },
+    {
+      "id": "bda1c99d072e4588",
+      "signature": "bda1c99d072e4588",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Gulf shrimpers, tired of waiting for support, build new future | New Orleans Times-Picayune",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-16T14:45:00+00:00",
+      "updated_at": "2026-12-16T15:30:04.049514+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Gulf shrimpers, tired of waiting for support, build new future | New Orleans Times-Picayune",
+          "url": "https://www.stltoday.com/opinion/column/article_f1217789-ea01-5324-8a7c-3415d0c73d05.html",
+          "published_at": "2026-12-16T14:45:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Gulf shrimpers, tired of waiting for support, build new future | New Orleans Times-Picayune",
+          "url": "https://buffalonews.com/opinion/column/article_f579c2b1-be1b-52dd-8db8-ce6c7a93519e.html",
+          "published_at": "2026-12-16T14:45:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "f10fc16670da156c",
+      "signature": "f10fc16670da156c",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "IPOs are the new product drop. Here’s what to know before you buy",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-16T14:30:08+00:00",
+      "updated_at": "2026-12-16T15:30:04.049525+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "IPOs are the new product drop. Here’s what to know before you buy",
+          "url": "https://www.stltoday.com/news/nation-world/business/personal-finance/article_bc93c18b-dc22-55d7-b13b-f2d98260e52d.html",
+          "published_at": "2026-12-16T14:30:08+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "IPOs are the new product drop. Here’s what to know before you buy",
+          "url": "https://buffalonews.com/news/nation-world/business/personal-finance/article_59f8137c-6a09-5dc5-9e42-b97288d7e01c.html",
+          "published_at": "2026-12-16T14:30:08+00:00"
+        }
+      ]
+    },
+    {
+      "id": "4c42c3cd02f4febe",
+      "signature": "4c42c3cd02f4febe",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Bill Gates warns of cyberattacks 'every week' in 2027. How to prepare",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-16T14:30:00+00:00",
+      "updated_at": "2026-12-16T15:30:04.049536+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Bill Gates warns of cyberattacks 'every week' in 2027. How to prepare",
+          "url": "https://www.stltoday.com/life-entertainment/nation-world/technology/article_3ea56622-4452-59c9-82a4-7d742bfdb9d9.html",
+          "published_at": "2026-12-16T14:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Bill Gates warns of cyberattacks 'every week' in 2027. How to prepare",
+          "url": "https://buffalonews.com/life-entertainment/nation-world/technology/article_d7a670cd-fcad-51e4-bb1e-e9d472385aa0.html",
+          "published_at": "2026-12-16T14:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "33154b4bfc1af4d9",
+      "signature": "33154b4bfc1af4d9",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+      "source_count": 2,
+      "regions": [
+        "ヨーロッパ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-16T14:22:58+00:00",
+      "updated_at": "2026-12-16T15:30:04.049551+00:00",
+      "sources": [
+        {
+          "source": "BBC Europe",
+          "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+          "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-16T14:22:58+00:00"
+        },
+        {
+          "source": "BBC Europe",
+          "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-15T21:32:38+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Russia and Ukraine conduct largest prisoner swap of war",
+          "url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war?traffic_source=rss",
+          "published_at": "2026-12-15T16:18:17+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3fb80b911e42613c",
+      "signature": "3fb80b911e42613c",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Roll back the federal cuts threatening health of our Great Lakes | Cleveland Plain Dealer",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-16T14:05:00+00:00",
+      "updated_at": "2026-12-16T15:30:04.049562+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Roll back the federal cuts threatening health of our Great Lakes | Cleveland Plain Dealer",
+          "url": "https://www.stltoday.com/opinion/column/article_c6270702-bf3f-563f-8102-52f68b961972.html",
+          "published_at": "2026-12-16T14:05:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Roll back the federal cuts threatening health of our Great Lakes | Cleveland Plain Dealer",
+          "url": "https://buffalonews.com/opinion/column/article_e1d021d6-1baf-5314-8d21-1d98d8f47588.html",
+          "published_at": "2026-12-16T14:05:00+00:00"
         }
       ]
     },
@@ -1192,7 +1460,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-16T12:00:00+00:00",
-      "updated_at": "2026-12-16T12:34:03.383393+00:00",
+      "updated_at": "2026-12-16T15:30:04.049580+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1230,7 +1498,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-16T11:59:02+00:00",
-      "updated_at": "2026-12-16T12:34:03.383404+00:00",
+      "updated_at": "2026-12-16T15:30:04.049597+00:00",
       "sources": [
         {
           "source": "The Philadelphia Inquirer",
@@ -1247,8 +1515,8 @@
       ]
     },
     {
-      "id": "33154b4bfc1af4d9",
-      "signature": "33154b4bfc1af4d9",
+      "id": "d6c758da440bf24d",
+      "signature": "d6c758da440bf24d",
       "labels": [
         "複数社一致"
       ],
@@ -1260,40 +1528,34 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "US envoys Kushner and Witkoff attend Russia-Ukraine prisoner swap",
+      "title": "'Agonising wait' for families of miners trapped in India's West Bengal",
       "source_count": 2,
       "regions": [
-        "ヨーロッパ",
+        "アジア",
         "世界"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-16T11:36:02+00:00",
-      "updated_at": "2026-12-16T12:34:03.383417+00:00",
+      "latest_at": "2026-12-16T11:44:47+00:00",
+      "updated_at": "2026-12-16T15:30:04.049615+00:00",
       "sources": [
         {
-          "source": "BBC Europe",
-          "title": "US envoys Kushner and Witkoff attend Russia-Ukraine prisoner swap",
-          "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-16T11:36:02+00:00"
-        },
-        {
-          "source": "BBC Europe",
-          "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-15T21:32:38+00:00"
+          "source": "BBC Asia",
+          "title": "'Agonising wait' for families of miners trapped in India's West Bengal",
+          "url": "https://www.bbc.co.uk/news/videos/ck7v2pg5jyq3o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-16T11:44:47+00:00"
         },
         {
           "source": "Al Jazeera English",
-          "title": "Russia and Ukraine conduct largest prisoner swap of war",
-          "url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war?traffic_source=rss",
-          "published_at": "2026-12-15T16:18:17+00:00"
+          "title": "Photos: Rescue teams race to save trapped coal miners in West Bengal, India",
+          "url": "https://www.aljazeera.com/gallery/2026/12/15/photos-rescue-teams-race-to-save-trapped-coal-miners-in-west-bengal-india?traffic_source=rss",
+          "published_at": "2026-12-15T09:46:54+00:00"
         }
       ]
     },
     {
-      "id": "a0d6b23f7a59e98e",
-      "signature": "a0d6b23f7a59e98e",
+      "id": "148e551e4d28a40e",
+      "signature": "148e551e4d28a40e",
       "labels": [
         "複数社一致"
       ],
@@ -1313,7 +1575,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-16T10:05:56+00:00",
-      "updated_at": "2026-12-16T12:34:03.383438+00:00",
+      "updated_at": "2026-12-16T15:30:04.049638+00:00",
       "sources": [
         {
           "source": "Honolulu Star-Advertiser",
@@ -1332,24 +1594,6 @@
           "title": "Today in history: December 16 (copy)",
           "url": "https://www.postandcourier.com/dupe-asset/today-in-history-december-16-copy/article_a30e4db2-ed63-4850-b575-4139603943b3.html",
           "published_at": "2026-12-16T10:00:00+00:00"
-        },
-        {
-          "source": "The Post and Courier",
-          "title": "Deaths and Funerals for Wednesday, December 16, 2026",
-          "url": "https://www.postandcourier.com/news/obituaries/deaths-and-funerals-for-wednesday-december-16-2026/article_88fb75c4-03f7-48b6-ab8c-cdd0816c0628.html",
-          "published_at": "2026-12-16T05:00:00+00:00"
-        },
-        {
-          "source": "The Post and Courier",
-          "title": "Deaths Summary for Wednesday, December 16, 2026",
-          "url": "https://www.postandcourier.com/news/obituaries/deaths-summary-for-wednesday-december-16-2026/article_3ec1fefa-6b7c-4269-b9b6-58d38dbe896b.html",
-          "published_at": "2026-12-16T05:00:00+00:00"
-        },
-        {
-          "source": "The Post and Courier",
-          "title": "Dear Abby for December 16, 2026",
-          "url": "https://www.postandcourier.com/features/dear-abby-for-december-16-2026/article_d53ba46e-4933-4e6c-8c4f-09b2e62694c1.html",
-          "published_at": "2026-12-16T05:00:00+00:00"
         }
       ]
     },
@@ -1376,7 +1620,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-16T09:00:00+00:00",
-      "updated_at": "2026-12-16T12:34:03.383452+00:00",
+      "updated_at": "2026-12-16T15:30:04.049661+00:00",
       "sources": [
         {
           "source": "The Post and Courier",
@@ -1395,236 +1639,6 @@
           "title": "US immigration agent who shot Alex Pretti charged with second-degree murder",
           "url": "https://www.aljazeera.com/news/2026/12/15/us-immigration-agent-who-shot-alex-pretti-charged-with-second-degree-murder?traffic_source=rss",
           "published_at": "2026-12-15T22:03:24+00:00"
-        }
-      ]
-    },
-    {
-      "id": "88656e893fdc3dd8",
-      "signature": "88656e893fdc3dd8",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Winter Weather Readiness: 7 Questions to Ask Before Powering Up the Snow Thrower",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-16T08:30:00+00:00",
-      "updated_at": "2026-12-16T12:34:03.383462+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Winter Weather Readiness: 7 Questions to Ask Before Powering Up the Snow Thrower",
-          "url": "https://www.stltoday.com/online_features/green_living/article_cf9434e2-8d67-59b3-9838-6277d9ff2f61.html",
-          "published_at": "2026-12-16T08:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Winter Weather Readiness: 7 Questions to Ask Before Powering Up the Snow Thrower",
-          "url": "https://buffalonews.com/online_features/green_living/article_cb6c7c25-05ec-5dde-b162-a824384c7f6b.html",
-          "published_at": "2026-12-16T08:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "29d79b513ffab8e9",
-      "signature": "29d79b513ffab8e9",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "9 Ways Older Adults Can Better Manage Their Medications",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-16T08:30:00+00:00",
-      "updated_at": "2026-12-16T12:34:03.383472+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "9 Ways Older Adults Can Better Manage Their Medications",
-          "url": "https://www.stltoday.com/online_features/health_and_wellness/article_28886795-0f11-5b06-b290-419e06acd5ec.html",
-          "published_at": "2026-12-16T08:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "9 Ways Older Adults Can Better Manage Their Medications",
-          "url": "https://buffalonews.com/online_features/health_and_wellness/article_bf86272e-e99f-5cdb-8eb0-f3cf99740a0a.html",
-          "published_at": "2026-12-16T08:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "2f64763aa3125b4c",
-      "signature": "2f64763aa3125b4c",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Seeing the Benefits of an Eye Exam",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-16T08:30:00+00:00",
-      "updated_at": "2026-12-16T12:34:03.383481+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Seeing the Benefits of an Eye Exam",
-          "url": "https://www.stltoday.com/online_features/health_and_wellness/article_5df9a608-c80f-5925-b230-7c7071bf94d7.html",
-          "published_at": "2026-12-16T08:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Seeing the Benefits of an Eye Exam",
-          "url": "https://buffalonews.com/online_features/health_and_wellness/article_09909243-0f50-55f8-bfd3-d1ab69a19101.html",
-          "published_at": "2026-12-16T08:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "af3d600d95132845",
-      "signature": "af3d600d95132845",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Before the Guests Arrive: A Holiday HVAC Maintenance Checklist",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-16T08:30:00+00:00",
-      "updated_at": "2026-12-16T12:34:03.383491+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Before the Guests Arrive: A Holiday HVAC Maintenance Checklist",
-          "url": "https://www.stltoday.com/online_features/health_and_wellness/article_c237e6bc-fb12-5947-bb54-7f2f7f3f7ddd.html",
-          "published_at": "2026-12-16T08:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Before the Guests Arrive: A Holiday HVAC Maintenance Checklist",
-          "url": "https://buffalonews.com/online_features/health_and_wellness/article_e06da998-8ab8-597c-adb9-83b259f8af1f.html",
-          "published_at": "2026-12-16T08:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "8aca04de61fb63a5",
-      "signature": "8aca04de61fb63a5",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Premier unveils plans for German 'remigration' office",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "ヨーロッパ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-16T07:32:00+00:00",
-      "updated_at": "2026-12-16T12:34:03.383501+00:00",
-      "sources": [
-        {
-          "source": "The Buffalo News",
-          "title": "Premier unveils plans for German 'remigration' office",
-          "url": "https://buffalonews.com/article_32193624-22bb-5cdd-9e69-ff1b726b71e9.html",
-          "published_at": "2026-12-16T07:32:00+00:00"
-        },
-        {
-          "source": "BBC Europe",
-          "title": "AfD premier plans office to organise 'remigration' from eastern German state",
-          "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-15T17:02:38+00:00"
-        }
-      ]
-    },
-    {
-      "id": "5c68a648b69a9066",
-      "signature": "5c68a648b69a9066",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Anthrax-infected hippo meat kills 5 people and sends 23 others to hospital in Kenya",
-      "source_count": 2,
-      "regions": [
-        "アフリカ",
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-16T07:06:36+00:00",
-      "updated_at": "2026-12-16T12:34:03.383512+00:00",
-      "sources": [
-        {
-          "source": "The Seattle Times",
-          "title": "Anthrax-infected hippo meat kills 5 people and sends 23 others to hospital in Kenya",
-          "url": "https://www.seattletimes.com/seattle-news/health/anthrax-infected-hippo-meat-kills-5-people-and-sends-23-others-to-hospital-in-kenya/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_seattle-news",
-          "published_at": "2026-12-16T07:06:36+00:00"
-        },
-        {
-          "source": "BBC Africa",
-          "title": "Five dead after eating anthrax-infected hippo meat in Kenya",
-          "url": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-16T05:41:11+00:00"
         }
       ]
     },
@@ -1660,7 +1674,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-16T06:00:47+00:00",
-      "updated_at": "2026-12-16T12:34:03.383522+00:00",
+      "updated_at": "2026-12-16T15:30:04.049679+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1699,7 +1713,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-16T05:09:41+00:00",
-      "updated_at": "2026-12-16T12:34:03.383538+00:00",
+      "updated_at": "2026-12-16T15:30:04.049706+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1756,7 +1770,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-15T17:32:27+00:00",
-      "updated_at": "2026-12-16T12:34:03.383548+00:00",
+      "updated_at": "2026-12-16T15:30:04.049724+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1802,7 +1816,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-15T13:59:00+00:00",
-      "updated_at": "2026-12-16T12:34:03.383558+00:00",
+      "updated_at": "2026-12-16T15:30:04.049746+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1852,7 +1866,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-15T13:52:00+00:00",
-      "updated_at": "2026-12-16T12:34:03.383568+00:00",
+      "updated_at": "2026-12-16T15:30:04.049764+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1891,7 +1905,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T22:54:23+00:00",
-      "updated_at": "2026-12-16T12:34:03.383578+00:00",
+      "updated_at": "2026-12-16T15:30:04.049782+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1904,45 +1918,6 @@
           "title": "Morocco appoints first ambassador to Israel after Eisenkot becomes PM",
           "url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-14T22:17:46+00:00"
-        }
-      ]
-    },
-    {
-      "id": "077725b000df4f55",
-      "signature": "077725b000df4f55",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-      "source_count": 2,
-      "regions": [
-        "世界",
-        "中東"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-14T16:03:02+00:00",
-      "updated_at": "2026-12-16T12:34:03.383588+00:00",
-      "sources": [
-        {
-          "source": "BBC Middle East",
-          "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-          "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-14T16:03:02+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Israeli cabinet approves state inquiry into October 7 attack failures",
-          "url": "https://www.aljazeera.com/news/2026/12/14/israeli-cabinet-approves-state-inquiry-into-october-7-attack-failures?traffic_source=rss",
-          "published_at": "2026-12-14T11:05:12+00:00"
         }
       ]
     }
