@@ -1,26 +1,72 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-15T21:56:59.181907+00:00",
+  "generated_at": "2026-12-16T00:49:55.658799+00:00",
   "api_usage": {
-    "date": "2026-12-15",
-    "calls": 24,
+    "date": "2026-12-16",
+    "calls": 8,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 49,
+  "count": 47,
   "drafts": [
+    {
+      "id": "e5d2fb54e0aa9228",
+      "signature": "e5d2fb54e0aa9228",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "トランプがG20で拡充したアジア・ヨーロッパ間の貿易回廊「TRIPP」とは何か",
+      "summary_ja": "カザフスタン、ウズベキスタン、トルコが、ロシアとイランを迂回する米国支援の回廊に加入した。これはトランプがG20で拡充したアジア・ヨーロッパ間の貿易回廊である「TRIPP」に関する報道である。",
+      "check": {
+        "agreed": [
+          "カザフスタン、ウズベキスタン、トルコが米国支援の回廊に加入したこと",
+          "当該の回廊がロシアとイランを迂回するものであること",
+          "トランプがG20でアジア・ヨーロッパ間の貿易回廊「TRIPP」を拡充したこと"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "「TRIPP」の具体的な運用体制や詳細な合意内容"
+        ]
+      },
+      "title": "What is TRIPP, the Asia-Europe trade corridor Trump expanded at the G20?",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Uzbekistan"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-15T22:40:47+00:00",
+      "updated_at": "2026-12-16T00:49:42.436028+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "What is TRIPP, the Asia-Europe trade corridor Trump expanded at the G20?",
+          "url": "https://www.aljazeera.com/news/2026/12/15/what-is-tripp-the-asia-europe-trade-corridor-trump-expanded-at-the-g20?traffic_source=rss",
+          "published_at": "2026-12-15T22:40:47+00:00"
+        }
+      ]
+    },
     {
       "id": "e1f35ba115feb064",
       "signature": "e1f35ba115feb064",
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "ウガンダ、元軍司令官を「破壊活動」の疑いで逮捕",
+      "summary_ja": "BBC Africaの報道によると、ウガンダで元軍司令官が「破壊活動」に関連して逮捕された。グレゴリー・ムギシャ・ムント氏は、今年行われた大統領選挙に出馬し、0.5%の得票率で4位となっていた。本件に関する逮捕の具体的な日時や経緯については言及されていない。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "グレゴリー・ムギシャ・ムント元軍司令官が「破壊活動」に関連して逮捕されたこと",
+          "同氏が今年の大統領選挙で0.5%の得票率で4位となったこと"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "逮捕された具体的な日時や場所",
+          "「破壊活動」とされた具体的な行為の内容"
+        ]
       },
       "title": "Uganda arrests former army commander for 'subversive activities'",
       "source_count": 1,
@@ -32,7 +78,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T17:32:59+00:00",
-      "updated_at": "2026-12-15T21:56:59.181364+00:00",
+      "updated_at": "2026-12-16T00:49:43.661506+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -43,52 +89,26 @@
       ]
     },
     {
-      "id": "8d7b7c072522b2e9",
-      "signature": "8d7b7c072522b2e9",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Maine man gets life in prison for murdering his ex’s 3-year-old daughter",
-      "source_count": 1,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [
-        "Jordan"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-15T17:05:20+00:00",
-      "updated_at": "2026-12-15T21:56:59.181389+00:00",
-      "sources": [
-        {
-          "source": "Bangor Daily News",
-          "title": "Maine man gets life in prison for murdering his ex’s 3-year-old daughter",
-          "url": "https://www.bangordailynews.com/2026/12/15/midcoast/midcoast-police-courts/edgecomb-maine-sentencing-tyler-witham-jordan/",
-          "published_at": "2026-12-15T17:05:20+00:00"
-        }
-      ]
-    },
-    {
       "id": "b15b2a74c66c7156",
       "signature": "b15b2a74c66c7156",
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "エチオピアからの移民、ザンビアのザンベジ川渡河中に溺死",
+      "summary_ja": "BBC Africaの報道によると、エチオピアからの移民がザンビアのザンベジ川を渡る際に溺死した。目的地は不明とされているが、ザンビアは南部アフリカへの主要な移民ルート上に位置している。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "エチオピアからの移民がザンビアのザンベジ川で溺死したこと",
+          "ザンビアが南部アフリカへの主要な移民ルート上にあること",
+          "目的地が不明であること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "犠牲者の正確な人数",
+          "事件が発生した具体的な日時や状況",
+          "移民たちの本来の目的地"
+        ]
       },
       "title": "Ethiopian migrants drown crossing Zambia's Zambezi River",
       "source_count": 1,
@@ -100,7 +120,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T11:37:02+00:00",
-      "updated_at": "2026-12-15T21:56:59.181401+00:00",
+      "updated_at": "2026-12-16T00:49:46.893498+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -116,13 +136,20 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "ベイルートで抗議活動が発生する中、苦境にあるヒズボラの地域的役割はどのように変化しているのか",
+      "summary_ja": "アナリストらによると、ヒズボラはイエメンやシリアで依然として活動を続けていると報じられている。一方で、情勢の変化に伴い、同組織の地域的な関係性も進化していると指摘されている。ベイルートでの抗議活動の発生と同時期における、ヒズボラの地域的な役割の変遷について分析されている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "ベイルートで抗議活動が発生していること",
+          "ヒズボラがイエメンやシリアで活動していること",
+          "ヒズボラの地域的関係性が進展や展開に応じて変化していること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "ベイルートでの抗議活動とヒズボラの地域的役割の変化との直接的な因果関係の詳細",
+          "アナリストらが指摘する具体的な地域関係の進化の内容"
+        ]
       },
       "title": "How is embattled Hezbollah’s regional role evolving as protests hit Beirut?",
       "source_count": 1,
@@ -134,7 +161,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T08:00:12+00:00",
-      "updated_at": "2026-12-15T21:56:59.181412+00:00",
+      "updated_at": "2026-12-16T00:49:51.378654+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -150,13 +177,20 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "コロンビア、キューバおよびニカラグアとの外交関係を断絶",
+      "summary_ja": "コロンビアのアルベルト・デ・ラ・エスプリエジャ大統領が、キューバおよびニカラグアとの外交関係を正式に断絶した。今回の措置は、両国との関係断絶を掲げた選挙公約を履行するものである。また、それに伴い両国の外交官に対して退去命令が出された。一連の動きは2026年12月15日までに報じられた。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "コロンビアがキューバとニカラグアとの外交関係を断絶したこと",
+          "コロンビアの大統領であるアベルルド・デ・ラ・エスプリエジャに関連する動きであること",
+          "外交官の退去命令が出されていること、および公約の履行であること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "外交官の退去期限や具体的な出国手続きの詳細は報じられていない",
+          "他国や両国からの公式な反応や今後の影響については言及されていない"
+        ]
       },
       "title": "Colombia severs diplomatic ties with Cuba and Nicaragua",
       "source_count": 1,
@@ -168,7 +202,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T06:15:15+00:00",
-      "updated_at": "2026-12-15T21:56:59.181426+00:00",
+      "updated_at": "2026-12-16T00:49:52.899799+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -215,7 +249,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T02:22:15+00:00",
-      "updated_at": "2026-12-15T21:56:59.181436+00:00",
+      "updated_at": "2026-12-16T00:49:54.165892+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -256,7 +290,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T02:03:09+00:00",
-      "updated_at": "2026-12-15T21:56:59.181448+00:00",
+      "updated_at": "2026-12-16T00:49:54.165928+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -297,7 +331,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T00:33:48+00:00",
-      "updated_at": "2026-12-15T21:56:59.181459+00:00",
+      "updated_at": "2026-12-16T00:49:54.165942+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -338,7 +372,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T21:30:34+00:00",
-      "updated_at": "2026-12-15T21:56:59.181473+00:00",
+      "updated_at": "2026-12-16T00:49:54.165957+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -384,7 +418,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T21:26:00+00:00",
-      "updated_at": "2026-12-15T21:56:59.181482+00:00",
+      "updated_at": "2026-12-16T00:49:54.165967+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -425,7 +459,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T20:17:31+00:00",
-      "updated_at": "2026-12-15T21:56:59.181491+00:00",
+      "updated_at": "2026-12-16T00:49:54.165975+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -465,7 +499,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T18:51:56+00:00",
-      "updated_at": "2026-12-15T21:56:59.181499+00:00",
+      "updated_at": "2026-12-16T00:49:54.165982+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -504,7 +538,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T17:53:53+00:00",
-      "updated_at": "2026-12-15T21:56:59.181508+00:00",
+      "updated_at": "2026-12-16T00:49:54.165991+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -546,7 +580,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T16:42:25+00:00",
-      "updated_at": "2026-12-15T21:56:59.181517+00:00",
+      "updated_at": "2026-12-16T00:49:54.165998+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -591,7 +625,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T13:56:38+00:00",
-      "updated_at": "2026-12-15T21:56:59.181528+00:00",
+      "updated_at": "2026-12-16T00:49:54.166010+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -639,7 +673,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T12:23:52+00:00",
-      "updated_at": "2026-12-15T21:56:59.181537+00:00",
+      "updated_at": "2026-12-16T00:49:54.166019+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -682,7 +716,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T11:48:32+00:00",
-      "updated_at": "2026-12-15T21:56:59.181546+00:00",
+      "updated_at": "2026-12-16T00:49:54.166027+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -722,7 +756,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T07:58:46+00:00",
-      "updated_at": "2026-12-15T21:56:59.181555+00:00",
+      "updated_at": "2026-12-16T00:49:54.166035+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -764,7 +798,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T00:00:00+00:00",
-      "updated_at": "2026-12-15T21:56:59.181563+00:00",
+      "updated_at": "2026-12-16T00:49:54.166043+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -804,7 +838,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T18:35:22+00:00",
-      "updated_at": "2026-12-15T21:56:59.181571+00:00",
+      "updated_at": "2026-12-16T00:49:54.166050+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -845,7 +879,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T16:41:14+00:00",
-      "updated_at": "2026-12-15T21:56:59.181579+00:00",
+      "updated_at": "2026-12-16T00:49:54.166058+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -887,7 +921,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T13:54:56+00:00",
-      "updated_at": "2026-12-15T21:56:59.181587+00:00",
+      "updated_at": "2026-12-16T00:49:54.166066+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -926,7 +960,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T10:53:09+00:00",
-      "updated_at": "2026-12-15T21:56:59.181595+00:00",
+      "updated_at": "2026-12-16T00:49:54.166074+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -942,13 +976,18 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "2026年：写真で振り返る1年",
+      "summary_ja": "ガザやイエメンなどにおける荒廃が、激化した紛争の1年を象徴していた。世界中で不平等に対する抗議活動も見られた。報道では、これらの出来事が写真を通じて回顧されている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "ガザやイエメンなどで荒廃や紛争の激化が見られた点",
+          "世界中で不平等に対する抗議活動があった点"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "写真ギャラリーに掲載されている具体的な被写体や枚数の詳細"
+        ]
       },
       "title": "2026: The year in pictures",
       "source_count": 1,
@@ -960,7 +999,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T08:05:08+00:00",
-      "updated_at": "2026-12-15T21:56:59.181603+00:00",
+      "updated_at": "2026-12-16T00:49:54.166082+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -998,7 +1037,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T06:28:21+00:00",
-      "updated_at": "2026-12-15T21:56:59.181610+00:00",
+      "updated_at": "2026-12-16T00:49:55.658491+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1039,7 +1078,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T06:25:30+00:00",
-      "updated_at": "2026-12-15T21:56:59.181619+00:00",
+      "updated_at": "2026-12-16T00:49:55.658522+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1080,7 +1119,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T00:00:00+00:00",
-      "updated_at": "2026-12-15T21:56:59.181627+00:00",
+      "updated_at": "2026-12-16T00:49:55.658533+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1121,7 +1160,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T17:03:26+00:00",
-      "updated_at": "2026-12-15T21:56:59.181635+00:00",
+      "updated_at": "2026-12-16T00:49:55.658543+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1161,7 +1200,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T07:29:54+00:00",
-      "updated_at": "2026-12-15T21:56:59.181644+00:00",
+      "updated_at": "2026-12-16T00:49:55.658551+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1202,7 +1241,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:18:59+00:00",
-      "updated_at": "2026-12-15T21:56:59.181652+00:00",
+      "updated_at": "2026-12-16T00:49:55.658559+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1246,7 +1285,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T10:33:42+00:00",
-      "updated_at": "2026-12-15T21:56:59.181660+00:00",
+      "updated_at": "2026-12-16T00:49:55.658567+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1257,8 +1296,8 @@
       ]
     },
     {
-      "id": "396eb611fa898d3f",
-      "signature": "396eb611fa898d3f",
+      "id": "acfa53dda5962ee2",
+      "signature": "acfa53dda5962ee2",
       "labels": [
         "複数社一致"
       ],
@@ -1271,20 +1310,27 @@
         "unconfirmed": []
       },
       "title": "Federal agent charged with murder in fatal shooting of Alex Pretti",
-      "source_count": 6,
+      "source_count": 7,
       "regions": [
-        "アメリカ"
+        "アメリカ",
+        "世界"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-15T21:15:00+00:00",
-      "updated_at": "2026-12-15T21:56:59.181688+00:00",
+      "latest_at": "2026-12-16T00:31:00+00:00",
+      "updated_at": "2026-12-16T00:49:55.658603+00:00",
       "sources": [
         {
           "source": "The Forum of Fargo-Moorhead",
           "title": "Federal agent charged with murder in fatal shooting of Alex Pretti",
           "url": "https://www.inforum.com/news/minnesota/federal-agent-charged-with-murder-in-fatal-shooting-of-alex-pretti",
-          "published_at": "2026-12-15T21:15:00+00:00"
+          "published_at": "2026-12-16T00:31:00+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "US immigration agent who shot Alex Pretti charged with second-degree murder",
+          "url": "https://www.aljazeera.com/news/2026/12/15/us-immigration-agent-who-shot-alex-pretti-charged-with-second-degree-murder?traffic_source=rss",
+          "published_at": "2026-12-15T22:03:24+00:00"
         },
         {
           "source": "St. Louis Post-Dispatch",
@@ -1325,8 +1371,8 @@
       ]
     },
     {
-      "id": "433ec901d0fb0127",
-      "signature": "433ec901d0fb0127",
+      "id": "4f039a2a87b9ed0b",
+      "signature": "4f039a2a87b9ed0b",
       "labels": [
         "複数社一致"
       ],
@@ -1338,117 +1384,65 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Trump to sit for deposition in BBC defamation lawsuit starting January 19",
-      "source_count": 3,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-15T19:10:18+00:00",
-      "updated_at": "2026-12-15T21:56:59.181705+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Trump to sit for deposition in BBC defamation lawsuit starting January 19",
-          "url": "https://www.aljazeera.com/news/2026/12/15/trump-to-sit-for-deposition-in-bbc-defamation-lawsuit-starting-january-19?traffic_source=rss",
-          "published_at": "2026-12-15T19:10:18+00:00"
-        },
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Trump will sit for deposition starting Jan. 19 in $10B defamation lawsuit against BBC",
-          "url": "https://www.inquirer.com/news/nation-world/trump-deposition-bbc-lawsuit-defamation-20261215.html",
-          "published_at": "2026-12-15T18:13:26+00:00"
-        },
-        {
-          "source": "Las Vegas Review-Journal",
-          "title": "Trump will sit for deposition starting Jan. 19 in $10B defamation lawsuit against BBC, lawyers say",
-          "url": "https://www.reviewjournal.com/news/politics-and-government/trump-will-sit-for-deposition-starting-jan-19-in-10b-defamation-lawsuit-against-bbc-lawyers-say-3927302/",
-          "published_at": "2026-12-15T17:07:43+00:00"
-        }
-      ]
-    },
-    {
-      "id": "49e001eb2ba82e6f",
-      "signature": "49e001eb2ba82e6f",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
-      "source_count": 3,
-      "regions": [
-        "アフリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-14T09:57:54+00:00",
-      "updated_at": "2026-12-15T21:56:59.181721+00:00",
-      "sources": [
-        {
-          "source": "The Guardian World",
-          "title": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
-          "url": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
-          "published_at": "2026-12-14T09:57:54+00:00"
-        },
-        {
-          "source": "BBC Africa",
-          "title": "Somalia's national airline takes off again after 35 years on the ground",
-          "url": "https://www.bbc.co.uk/news/articles/cq39gmrkx92do?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-14T05:18:43+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Somalia relaunches its national airline after a 35-year hiatus",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/somalia-relaunches-its-national-airline-after-a-35-year-hiatus?traffic_source=rss",
-          "published_at": "2026-12-13T21:59:16+00:00"
-        }
-      ]
-    },
-    {
-      "id": "98e6abcb468829e5",
-      "signature": "98e6abcb468829e5",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "The FDA just approved a blood test that can look for cancer in healthy people. Should you get one?",
+      "title": "Trump says he’s open to AI guardrail talks but rejects establishing broad global regulation",
       "source_count": 2,
       "regions": [
         "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-15T21:42:28+00:00",
-      "updated_at": "2026-12-15T21:56:59.181732+00:00",
+      "latest_at": "2026-12-16T00:42:00+00:00",
+      "updated_at": "2026-12-16T00:49:55.658617+00:00",
       "sources": [
         {
-          "source": "Las Vegas Review-Journal",
-          "title": "The FDA just approved a blood test that can look for cancer in healthy people. Should you get one?",
-          "url": "https://www.reviewjournal.com/life/health/the-fda-just-approved-a-blood-test-that-can-look-for-cancer-in-healthy-people-should-you-get-one-3927399/",
-          "published_at": "2026-12-15T21:42:28+00:00"
+          "source": "Anchorage Daily News",
+          "title": "Trump says he’s open to AI guardrail talks but rejects establishing broad global regulation",
+          "url": "https://www.adn.com/nation-world/2026/12/15/trump-says-hes-open-to-ai-guardrail-talks-but-rejects-establishing-broad-global-regulation/",
+          "published_at": "2026-12-16T00:42:00+00:00"
+        },
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "G20 leaders want AI guardrail talks but Trump rejects establishing broad global regulation",
+          "url": "https://www.inquirer.com/news/nation-world/g20-leaders-ai-global-regulation-trump-rejects-20261215.html",
+          "published_at": "2026-12-15T21:52:01+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ab7743d4f9ac0395",
+      "signature": "ab7743d4f9ac0395",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Susan Collins gives sentimental farewell speech on Senate floor",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-15T21:49:28+00:00",
+      "updated_at": "2026-12-16T00:49:55.658629+00:00",
+      "sources": [
+        {
+          "source": "Portland Press Herald",
+          "title": "Susan Collins gives sentimental farewell speech on Senate floor",
+          "url": "https://www.pressherald.com/2026/12/15/susan-collins-gives-sentimental-farewell-speech-on-senate-floor/",
+          "published_at": "2026-12-15T21:49:28+00:00"
         },
         {
           "source": "Bangor Daily News",
-          "title": "The FDA just approved a blood test that can look for cancer in healthy people. Should you get one?",
-          "url": "https://www.bangordailynews.com/2026/12/15/nation/the-fda-just-approved-a-blood-test-that-can-look-for-cancer-in-healthy-people-should-you-get-one/",
-          "published_at": "2026-12-15T18:30:37+00:00"
+          "title": "Watch live: Susan Collins gives farewell speech from Margaret Chase Smith’s desk",
+          "url": "https://www.bangordailynews.com/2026/12/15/politics/washington/watch-live-susan-collins-farewell-speech/",
+          "published_at": "2026-12-15T20:00:00+00:00"
         }
       ]
     },
@@ -1474,7 +1468,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-15T21:38:43+00:00",
-      "updated_at": "2026-12-15T21:56:59.181743+00:00",
+      "updated_at": "2026-12-16T00:49:55.658640+00:00",
       "sources": [
         {
           "source": "Tampa Bay Times",
@@ -1513,7 +1507,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-15T21:32:38+00:00",
-      "updated_at": "2026-12-15T21:56:59.181754+00:00",
+      "updated_at": "2026-12-16T00:49:55.658651+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1551,7 +1545,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-15T20:41:31+00:00",
-      "updated_at": "2026-12-15T21:56:59.181764+00:00",
+      "updated_at": "2026-12-16T00:49:55.658662+00:00",
       "sources": [
         {
           "source": "The Philadelphia Inquirer",
@@ -1590,7 +1584,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-15T18:51:59+00:00",
-      "updated_at": "2026-12-15T21:56:59.181778+00:00",
+      "updated_at": "2026-12-16T00:49:55.658677+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1635,7 +1629,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-15T17:32:27+00:00",
-      "updated_at": "2026-12-15T21:56:59.181790+00:00",
+      "updated_at": "2026-12-16T00:49:55.658706+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1674,7 +1668,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-15T13:59:00+00:00",
-      "updated_at": "2026-12-15T21:56:59.181801+00:00",
+      "updated_at": "2026-12-16T00:49:55.658717+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1713,7 +1707,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-15T13:52:00+00:00",
-      "updated_at": "2026-12-15T21:56:59.181812+00:00",
+      "updated_at": "2026-12-16T00:49:55.658728+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1752,7 +1746,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T22:54:23+00:00",
-      "updated_at": "2026-12-15T21:56:59.181822+00:00",
+      "updated_at": "2026-12-16T00:49:55.658739+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1791,7 +1785,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T18:07:22+00:00",
-      "updated_at": "2026-12-15T21:56:59.181833+00:00",
+      "updated_at": "2026-12-16T00:49:55.658750+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1830,7 +1824,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T16:03:02+00:00",
-      "updated_at": "2026-12-15T21:56:59.181845+00:00",
+      "updated_at": "2026-12-16T00:49:55.658761+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1869,7 +1863,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T15:03:43+00:00",
-      "updated_at": "2026-12-15T21:56:59.181869+00:00",
+      "updated_at": "2026-12-16T00:49:55.658775+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1892,8 +1886,8 @@
       ]
     },
     {
-      "id": "b38d9222338143b9",
-      "signature": "b38d9222338143b9",
+      "id": "d45305953f68332b",
+      "signature": "d45305953f68332b",
       "labels": [
         "複数社一致"
       ],
@@ -1905,34 +1899,28 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Serbia blast is latest at a European arms factory: What’s going on?",
+      "title": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
       "source_count": 2,
       "regions": [
-        "ヨーロッパ",
+        "アフリカ",
         "世界"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-14T14:16:43+00:00",
-      "updated_at": "2026-12-15T21:56:59.181883+00:00",
+      "latest_at": "2026-12-14T09:57:54+00:00",
+      "updated_at": "2026-12-16T00:49:55.658786+00:00",
       "sources": [
         {
-          "source": "Al Jazeera English",
-          "title": "Serbia blast is latest at a European arms factory: What’s going on?",
-          "url": "https://www.aljazeera.com/news/2026/12/14/serbia-blast-is-latest-at-a-european-arms-factory-whats-going-on?traffic_source=rss",
-          "published_at": "2026-12-14T14:16:43+00:00"
+          "source": "The Guardian World",
+          "title": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
+          "url": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
+          "published_at": "2026-12-14T09:57:54+00:00"
         },
         {
-          "source": "BBC Europe",
-          "title": "What we know about the deadly Serbia factory blast",
-          "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-13T20:26:25+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Prva Iskra explosives factory blast: What drives Serbia’s arms trade?",
-          "url": "https://www.aljazeera.com/news/2026/12/13/prva-iskra-explosives-factory-blast-what-drives-serbias-arms-trade?traffic_source=rss",
-          "published_at": "2026-12-13T19:38:50+00:00"
+          "source": "BBC Africa",
+          "title": "Somalia's national airline takes off again after 35 years on the ground",
+          "url": "https://www.bbc.co.uk/news/articles/cq39gmrkx92do?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-14T05:18:43+00:00"
         }
       ]
     },
@@ -1958,7 +1946,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T01:27:34+00:00",
-      "updated_at": "2026-12-15T21:56:59.181894+00:00",
+      "updated_at": "2026-12-16T00:49:55.658796+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1971,45 +1959,6 @@
           "title": "Paul Martin, former Canadian PM and ‘father of G20’, dies aged 88",
           "url": "https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88",
           "published_at": "2026-12-14T01:24:02+00:00"
-        }
-      ]
-    },
-    {
-      "id": "8ce657686a0af4da",
-      "signature": "8ce657686a0af4da",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Australia remembers Bondi Beach mass shooting a year after tragedy",
-      "source_count": 2,
-      "regions": [
-        "アジア",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-14T00:38:55+00:00",
-      "updated_at": "2026-12-15T21:56:59.181905+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Australia remembers Bondi Beach mass shooting a year after tragedy",
-          "url": "https://www.aljazeera.com/news/2026/12/14/australia-remembers-bondi-beach-mass-shooting-a-year-after-tragedy?traffic_source=rss",
-          "published_at": "2026-12-14T00:38:55+00:00"
-        },
-        {
-          "source": "BBC Asia",
-          "title": "A year on from Bondi shooting, a divided Australia looks for hope",
-          "url": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-13T19:02:42+00:00"
         }
       ]
     }
