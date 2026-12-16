@@ -1,13 +1,47 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-16T06:32:24.215174+00:00",
+  "generated_at": "2026-12-16T09:41:09.465261+00:00",
   "api_usage": {
     "date": "2026-12-16",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 41,
+  "count": 46,
   "drafts": [
+    {
+      "id": "20745b8117fb77d9",
+      "signature": "20745b8117fb77d9",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
+      "source_count": 1,
+      "regions": [
+        "アフリカ"
+      ],
+      "countries": [
+        "Rwanda"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-16T07:38:40+00:00",
+      "updated_at": "2026-12-16T09:41:09.464753+00:00",
+      "sources": [
+        {
+          "source": "BBC Africa",
+          "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
+          "url": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-16T07:38:40+00:00"
+        }
+      ]
+    },
     {
       "id": "e5d2fb54e0aa9228",
       "signature": "e5d2fb54e0aa9228",
@@ -38,7 +72,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T22:40:47+00:00",
-      "updated_at": "2026-12-16T06:32:15.520210+00:00",
+      "updated_at": "2026-12-16T09:41:09.464777+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -78,7 +112,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T17:32:59+00:00",
-      "updated_at": "2026-12-16T06:32:15.520245+00:00",
+      "updated_at": "2026-12-16T09:41:09.464791+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -120,7 +154,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T11:37:02+00:00",
-      "updated_at": "2026-12-16T06:32:15.520264+00:00",
+      "updated_at": "2026-12-16T09:41:09.464802+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -161,7 +195,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T08:00:12+00:00",
-      "updated_at": "2026-12-16T06:32:15.520281+00:00",
+      "updated_at": "2026-12-16T09:41:09.464814+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -202,7 +236,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T06:15:15+00:00",
-      "updated_at": "2026-12-16T06:32:15.520303+00:00",
+      "updated_at": "2026-12-16T09:41:09.464829+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -249,7 +283,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T02:22:15+00:00",
-      "updated_at": "2026-12-16T06:32:15.520319+00:00",
+      "updated_at": "2026-12-16T09:41:09.464841+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -290,7 +324,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T02:03:09+00:00",
-      "updated_at": "2026-12-16T06:32:15.520335+00:00",
+      "updated_at": "2026-12-16T09:41:09.464853+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -331,7 +365,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T00:33:48+00:00",
-      "updated_at": "2026-12-16T06:32:15.520351+00:00",
+      "updated_at": "2026-12-16T09:41:09.464862+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -372,7 +406,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T21:30:34+00:00",
-      "updated_at": "2026-12-16T06:32:15.520370+00:00",
+      "updated_at": "2026-12-16T09:41:09.464874+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -418,7 +452,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T21:26:00+00:00",
-      "updated_at": "2026-12-16T06:32:15.520383+00:00",
+      "updated_at": "2026-12-16T09:41:09.464883+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -459,7 +493,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T20:17:31+00:00",
-      "updated_at": "2026-12-16T06:32:15.520395+00:00",
+      "updated_at": "2026-12-16T09:41:09.464892+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -499,7 +533,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T18:51:56+00:00",
-      "updated_at": "2026-12-16T06:32:15.520407+00:00",
+      "updated_at": "2026-12-16T09:41:09.464900+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -538,7 +572,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T17:53:53+00:00",
-      "updated_at": "2026-12-16T06:32:15.520420+00:00",
+      "updated_at": "2026-12-16T09:41:09.464909+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -580,7 +614,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T16:42:25+00:00",
-      "updated_at": "2026-12-16T06:32:15.520432+00:00",
+      "updated_at": "2026-12-16T09:41:09.464918+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -625,7 +659,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T13:56:38+00:00",
-      "updated_at": "2026-12-16T06:32:15.520449+00:00",
+      "updated_at": "2026-12-16T09:41:09.464929+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -673,7 +707,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T12:23:52+00:00",
-      "updated_at": "2026-12-16T06:32:15.520463+00:00",
+      "updated_at": "2026-12-16T09:41:09.464939+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -716,7 +750,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T11:48:32+00:00",
-      "updated_at": "2026-12-16T06:32:15.520475+00:00",
+      "updated_at": "2026-12-16T09:41:09.464947+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -756,7 +790,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T07:58:46+00:00",
-      "updated_at": "2026-12-16T06:32:15.520487+00:00",
+      "updated_at": "2026-12-16T09:41:09.464956+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -798,7 +832,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T00:00:00+00:00",
-      "updated_at": "2026-12-16T06:32:15.520499+00:00",
+      "updated_at": "2026-12-16T09:41:09.464964+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -838,7 +872,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T18:35:22+00:00",
-      "updated_at": "2026-12-16T06:32:15.520512+00:00",
+      "updated_at": "2026-12-16T09:41:09.464972+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -879,7 +913,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T16:41:14+00:00",
-      "updated_at": "2026-12-16T06:32:15.520523+00:00",
+      "updated_at": "2026-12-16T09:41:09.464981+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -921,7 +955,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T13:54:56+00:00",
-      "updated_at": "2026-12-16T06:32:15.520535+00:00",
+      "updated_at": "2026-12-16T09:41:09.464991+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -960,7 +994,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T10:53:09+00:00",
-      "updated_at": "2026-12-16T06:32:15.520547+00:00",
+      "updated_at": "2026-12-16T09:41:09.464999+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -999,7 +1033,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T08:05:08+00:00",
-      "updated_at": "2026-12-16T06:32:15.520559+00:00",
+      "updated_at": "2026-12-16T09:41:09.465007+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1037,7 +1071,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T06:28:21+00:00",
-      "updated_at": "2026-12-16T06:32:15.520570+00:00",
+      "updated_at": "2026-12-16T09:41:09.465015+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1078,7 +1112,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T06:25:30+00:00",
-      "updated_at": "2026-12-16T06:32:15.520581+00:00",
+      "updated_at": "2026-12-16T09:41:09.465023+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1119,7 +1153,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T17:03:26+00:00",
-      "updated_at": "2026-12-16T06:32:15.520593+00:00",
+      "updated_at": "2026-12-16T09:41:09.465032+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1159,7 +1193,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T07:29:54+00:00",
-      "updated_at": "2026-12-16T06:32:15.520605+00:00",
+      "updated_at": "2026-12-16T09:41:09.465040+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1200,7 +1234,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:18:59+00:00",
-      "updated_at": "2026-12-16T06:32:15.520616+00:00",
+      "updated_at": "2026-12-16T09:41:09.465048+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1244,13 +1278,255 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T10:33:42+00:00",
-      "updated_at": "2026-12-16T06:32:15.520628+00:00",
+      "updated_at": "2026-12-16T09:41:09.465057+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
           "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
           "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-09T10:33:42+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1fc59e7054361509",
+      "signature": "1fc59e7054361509",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Border Patrol agent charged with murder in Alex Pretti killing",
+      "source_count": 3,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-16T09:00:00+00:00",
+      "updated_at": "2026-12-16T09:41:09.465076+00:00",
+      "sources": [
+        {
+          "source": "The Post and Courier",
+          "title": "Border Patrol agent charged with murder in Alex Pretti killing",
+          "url": "https://www.postandcourier.com/nation-world/news/border-patrol-agent-charged-with-murder-in-alex-pretti-killing/article_b3d87125-919c-4573-b47c-c70e8ff06e20.html",
+          "published_at": "2026-12-16T09:00:00+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "US Border Patrol agent charged with murder of Alex Pretti",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/us-border-patrol-agent-charged-with-murder-of-alex-pretti?traffic_source=rss",
+          "published_at": "2026-12-16T02:56:01+00:00"
+        },
+        {
+          "source": "The Forum of Fargo-Moorhead",
+          "title": "Federal agent charged with murder in fatal shooting of Alex Pretti",
+          "url": "https://www.inforum.com/news/minnesota/federal-agent-charged-with-murder-in-fatal-shooting-of-alex-pretti",
+          "published_at": "2026-12-16T00:31:00+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "US immigration agent who shot Alex Pretti charged with second-degree murder",
+          "url": "https://www.aljazeera.com/news/2026/12/15/us-immigration-agent-who-shot-alex-pretti-charged-with-second-degree-murder?traffic_source=rss",
+          "published_at": "2026-12-15T22:03:24+00:00"
+        }
+      ]
+    },
+    {
+      "id": "88656e893fdc3dd8",
+      "signature": "88656e893fdc3dd8",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Winter Weather Readiness: 7 Questions to Ask Before Powering Up the Snow Thrower",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-16T08:30:00+00:00",
+      "updated_at": "2026-12-16T09:41:09.465098+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Winter Weather Readiness: 7 Questions to Ask Before Powering Up the Snow Thrower",
+          "url": "https://www.stltoday.com/online_features/green_living/article_cf9434e2-8d67-59b3-9838-6277d9ff2f61.html",
+          "published_at": "2026-12-16T08:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Winter Weather Readiness: 7 Questions to Ask Before Powering Up the Snow Thrower",
+          "url": "https://buffalonews.com/online_features/green_living/article_cb6c7c25-05ec-5dde-b162-a824384c7f6b.html",
+          "published_at": "2026-12-16T08:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "29d79b513ffab8e9",
+      "signature": "29d79b513ffab8e9",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "9 Ways Older Adults Can Better Manage Their Medications",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-16T08:30:00+00:00",
+      "updated_at": "2026-12-16T09:41:09.465114+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "9 Ways Older Adults Can Better Manage Their Medications",
+          "url": "https://www.stltoday.com/online_features/health_and_wellness/article_28886795-0f11-5b06-b290-419e06acd5ec.html",
+          "published_at": "2026-12-16T08:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "9 Ways Older Adults Can Better Manage Their Medications",
+          "url": "https://buffalonews.com/online_features/health_and_wellness/article_bf86272e-e99f-5cdb-8eb0-f3cf99740a0a.html",
+          "published_at": "2026-12-16T08:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "2f64763aa3125b4c",
+      "signature": "2f64763aa3125b4c",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Seeing the Benefits of an Eye Exam",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-16T08:30:00+00:00",
+      "updated_at": "2026-12-16T09:41:09.465124+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Seeing the Benefits of an Eye Exam",
+          "url": "https://www.stltoday.com/online_features/health_and_wellness/article_5df9a608-c80f-5925-b230-7c7071bf94d7.html",
+          "published_at": "2026-12-16T08:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Seeing the Benefits of an Eye Exam",
+          "url": "https://buffalonews.com/online_features/health_and_wellness/article_09909243-0f50-55f8-bfd3-d1ab69a19101.html",
+          "published_at": "2026-12-16T08:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "af3d600d95132845",
+      "signature": "af3d600d95132845",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Before the Guests Arrive: A Holiday HVAC Maintenance Checklist",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-16T08:30:00+00:00",
+      "updated_at": "2026-12-16T09:41:09.465135+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Before the Guests Arrive: A Holiday HVAC Maintenance Checklist",
+          "url": "https://www.stltoday.com/online_features/health_and_wellness/article_c237e6bc-fb12-5947-bb54-7f2f7f3f7ddd.html",
+          "published_at": "2026-12-16T08:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Before the Guests Arrive: A Holiday HVAC Maintenance Checklist",
+          "url": "https://buffalonews.com/online_features/health_and_wellness/article_e06da998-8ab8-597c-adb9-83b259f8af1f.html",
+          "published_at": "2026-12-16T08:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8aca04de61fb63a5",
+      "signature": "8aca04de61fb63a5",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Premier unveils plans for German 'remigration' office",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
+        "ヨーロッパ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-16T07:32:00+00:00",
+      "updated_at": "2026-12-16T09:41:09.465146+00:00",
+      "sources": [
+        {
+          "source": "The Buffalo News",
+          "title": "Premier unveils plans for German 'remigration' office",
+          "url": "https://buffalonews.com/article_32193624-22bb-5cdd-9e69-ff1b726b71e9.html",
+          "published_at": "2026-12-16T07:32:00+00:00"
+        },
+        {
+          "source": "BBC Europe",
+          "title": "AfD premier plans office to organise 'remigration' from eastern German state",
+          "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-15T17:02:38+00:00"
         }
       ]
     },
@@ -1286,7 +1562,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-16T06:00:47+00:00",
-      "updated_at": "2026-12-16T06:32:15.520645+00:00",
+      "updated_at": "2026-12-16T09:41:09.465159+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1303,57 +1579,8 @@
       ]
     },
     {
-      "id": "27ec2967fa442f23",
-      "signature": "27ec2967fa442f23",
-      "labels": [
-        "複数社一致",
-        "食い違いあり"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "ミルウォーキーのモスク銃撃事件の犠牲者の葬儀に多数が参列",
-      "summary_ja": "ミルウォーキーのモスクで発生した標的型銃撃事件で犠牲となったデイビッド・「ダウド」・オルストン氏の葬儀が火曜日に執り行われた。この事件により、21歳の同氏が前週金曜日のミルウォーキー・イスラム・ダワ・センターでの襲撃で死亡した。コミュニティメンバーからは、他の人々を守った英雄として追悼されている。",
-      "check": {
-        "agreed": [
-          "ミルウォーキーのモスクで銃撃事件が発生したこと",
-          "犠牲者の名前がデイビッド・「ダウド」・オルストン（David \"Dawud\" Alston）氏であること",
-          "葬儀が火曜日に執り行われたこと"
-        ],
-        "discrepancies": [
-          "参列者の規模について、Wisconsin State Journalは「何千人も（Thousands）」と報じているのに対し、Bangor Daily Newsは「何百人も（Hundreds）」と報じている",
-          "被害者の年齢について、Bangor Daily Newsは21歳と報じているが、Wisconsin State Journalでは年齢についての言及がない"
-        ],
-        "unconfirmed": [
-          "事件の動機や加害者に関する詳細",
-          "正確な参列者の総数"
-        ]
-      },
-      "title": "Thousands attend funeral for victim in Milwaukee mosque shooting",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-16T02:58:00+00:00",
-      "updated_at": "2026-12-16T06:32:20.664749+00:00",
-      "sources": [
-        {
-          "source": "Wisconsin State Journal",
-          "title": "Thousands attend funeral for victim in Milwaukee mosque shooting",
-          "url": "https://madison.com/news/state-regional/crime-courts/article_f6eab9b5-4059-5b26-9c2e-9d08b2724230.html",
-          "published_at": "2026-12-16T02:58:00+00:00"
-        },
-        {
-          "source": "Bangor Daily News",
-          "title": "Hundreds pray at the funeral for the man killed in Milwaukee mosque shooting",
-          "url": "https://www.bangordailynews.com/2026/12/15/nation/hundreds-pray-at-the-funeral-for-the-man-killed-in-milwaukee-mosque-shooting/",
-          "published_at": "2026-12-15T21:44:16+00:00"
-        }
-      ]
-    },
-    {
-      "id": "316c16295ea538f1",
-      "signature": "316c16295ea538f1",
+      "id": "c777db051cbc67aa",
+      "signature": "c777db051cbc67aa",
       "labels": [
         "複数社一致"
       ],
@@ -1365,82 +1592,40 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "US Border Patrol agent charged with murder of Alex Pretti",
+      "title": "Modi in Brussels: What’s on the agenda as EU, India set to sign trade deal?",
       "source_count": 2,
       "regions": [
-        "アメリカ",
+        "アジア",
         "世界"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-16T02:56:01+00:00",
-      "updated_at": "2026-12-16T06:32:24.214965+00:00",
+      "latest_at": "2026-12-16T05:09:41+00:00",
+      "updated_at": "2026-12-16T09:41:09.465178+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
-          "title": "US Border Patrol agent charged with murder of Alex Pretti",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/us-border-patrol-agent-charged-with-murder-of-alex-pretti?traffic_source=rss",
-          "published_at": "2026-12-16T02:56:01+00:00"
+          "title": "Modi in Brussels: What’s on the agenda as EU, India set to sign trade deal?",
+          "url": "https://www.aljazeera.com/economy/2026/12/16/modi-in-brussels-whats-on-the-agenda-as-eu-india-set-to-sign-trade-deal?traffic_source=rss",
+          "published_at": "2026-12-16T05:09:41+00:00"
         },
         {
-          "source": "The Forum of Fargo-Moorhead",
-          "title": "Federal agent charged with murder in fatal shooting of Alex Pretti",
-          "url": "https://www.inforum.com/news/minnesota/federal-agent-charged-with-murder-in-fatal-shooting-of-alex-pretti",
-          "published_at": "2026-12-16T00:31:00+00:00"
+          "source": "BBC Asia",
+          "title": "India-US trade deal: What do both sides gain from the $500bn pact?",
+          "url": "https://www.bbc.co.uk/news/articles/cmge3ld1vvxdo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-16T00:42:39+00:00"
         },
         {
           "source": "Al Jazeera English",
-          "title": "US immigration agent who shot Alex Pretti charged with second-degree murder",
-          "url": "https://www.aljazeera.com/news/2026/12/15/us-immigration-agent-who-shot-alex-pretti-charged-with-second-degree-murder?traffic_source=rss",
-          "published_at": "2026-12-15T22:03:24+00:00"
-        }
-      ]
-    },
-    {
-      "id": "4f039a2a87b9ed0b",
-      "signature": "4f039a2a87b9ed0b",
-      "labels": [
-        "複数社一致",
-        "食い違いあり"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "トランプ氏、AIの規制緩和を主張しつつ対話には前向きな姿勢を示すも、大規模な国際的規制の導入は拒否",
-      "summary_ja": "G20サミットにおいて、複数の世界の指導者たちがAIに対するより強力なセーフガードを求めた。これに対しトランプ氏は規制を最小限に抑える姿勢を強く擁護し、幅広いグローバルな規制の確立には反対した。一方で、AIのガードレールに関する対話自体には応じる姿勢を示している。なお、英国のアンディ・バーナム首相は、来年のG20議長国就任時にAIの課題を議題の最上位に据える意向を示している。",
-      "check": {
-        "agreed": [
-          "トランプ氏がAIに関する幅広いグローバルな規制の確立を拒否したこと",
-          "トランプ氏がAIのガードレールに関する対話には前向きであること",
-          "G20サミットの場において、AIのセーフガードや規制が話題となったこと"
-        ],
-        "discrepancies": [
-          "英国のアンディ・バーナム首相に関する言及や発言の有無（The Philadelphia Inquirerのみに記載）"
-        ],
-        "unconfirmed": [
-          "英国が来年G20の議長国を引き継いだ際の具体的なアジェンダの全容",
-          "他のG20首脳陣によるAIに関する具体的な要求の詳細"
-        ]
-      },
-      "title": "Trump says he’s open to AI guardrail talks but rejects establishing broad global regulation",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-16T00:42:00+00:00",
-      "updated_at": "2026-12-16T06:32:24.215008+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "Trump says he’s open to AI guardrail talks but rejects establishing broad global regulation",
-          "url": "https://www.adn.com/nation-world/2026/12/15/trump-says-hes-open-to-ai-guardrail-talks-but-rejects-establishing-broad-global-regulation/",
-          "published_at": "2026-12-16T00:42:00+00:00"
+          "title": "India and US sign $500bn trade deal",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/india-and-us-sign-500bn-trade-deal?traffic_source=rss",
+          "published_at": "2026-12-15T04:58:19+00:00"
         },
         {
-          "source": "The Philadelphia Inquirer",
-          "title": "G20 leaders want AI guardrail talks but Trump rejects establishing broad global regulation",
-          "url": "https://www.inquirer.com/news/nation-world/g20-leaders-ai-global-regulation-trump-rejects-20261215.html",
-          "published_at": "2026-12-15T21:52:01+00:00"
+          "source": "Al Jazeera English",
+          "title": "US and India announce trade deal at G20 summit",
+          "url": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit?traffic_source=rss",
+          "published_at": "2026-12-14T21:47:25+00:00"
         }
       ]
     },
@@ -1474,7 +1659,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-15T21:32:38+00:00",
-      "updated_at": "2026-12-16T06:32:24.215031+00:00",
+      "updated_at": "2026-12-16T09:41:09.465191+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1519,7 +1704,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-15T17:32:27+00:00",
-      "updated_at": "2026-12-16T06:32:24.215051+00:00",
+      "updated_at": "2026-12-16T09:41:09.465203+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1565,7 +1750,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-15T13:59:00+00:00",
-      "updated_at": "2026-12-16T06:32:24.215091+00:00",
+      "updated_at": "2026-12-16T09:41:09.465214+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1615,7 +1800,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-15T13:52:00+00:00",
-      "updated_at": "2026-12-16T06:32:24.215114+00:00",
+      "updated_at": "2026-12-16T09:41:09.465226+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1654,7 +1839,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T22:54:23+00:00",
-      "updated_at": "2026-12-16T06:32:24.215133+00:00",
+      "updated_at": "2026-12-16T09:41:09.465237+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1693,7 +1878,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T16:03:02+00:00",
-      "updated_at": "2026-12-16T06:32:24.215151+00:00",
+      "updated_at": "2026-12-16T09:41:09.465248+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1732,7 +1917,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-14T15:03:43+00:00",
-      "updated_at": "2026-12-16T06:32:24.215168+00:00",
+      "updated_at": "2026-12-16T09:41:09.465258+00:00",
       "sources": [
         {
           "source": "BBC Asia",
