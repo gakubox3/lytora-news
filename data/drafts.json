@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-16T21:28:40.621000+00:00",
+  "generated_at": "2026-12-17T00:24:18.681622+00:00",
   "api_usage": {
-    "date": "2026-12-16",
-    "calls": 24,
+    "date": "2026-12-17",
+    "calls": 8,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 40,
+  "count": 41,
   "drafts": [
     {
       "id": "c757eccaa495e4bb",
@@ -14,13 +14,20 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "セネガルのアフリカ選手権決勝での途中退場、元監督ティアウ氏が「不公正」と安全への懸念を語る",
+      "summary_ja": "元セネガル監督のパペ・ティアウ氏は、アフリカ選手権2025の決勝戦でチームをピッチから引き揚げさせた理由について、「不公正」という感覚と選手たちの安全への懸念があったと述べている。この出来事に関する報道では、同氏がこれらの要因を退場の理由として挙げたことが伝えられている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "パペ・ティアウ氏がセネガルの元監督であること",
+          "アフリカ選手権2025の決勝戦でチームをピッチから引き揚げさせたこと",
+          "引き揚げの理由として「不公正」という感覚と選手たちの安全への懸念を挙げていること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "ピッチから引き揚げさせるに至った具体的な判定や状況の詳細",
+          "試合の最終的な結果やその後の処分について"
+        ]
       },
       "title": "'Injustice' and safety behind Senegal's Afcon final walk-off - Thiaw",
       "source_count": 1,
@@ -32,7 +39,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T17:57:44+00:00",
-      "updated_at": "2026-12-16T21:28:40.620339+00:00",
+      "updated_at": "2026-12-17T00:24:05.880470+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -48,13 +55,19 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "衛星画像が示す、バブ・エル・マンデブ周辺でのフーシ派による「壕」の掘削",
+      "summary_ja": "イエメン南西部の新たな要塞化の動きが観測された。この動きは、主要な海上交通路を制圧し、沖合深くの船舶を脅かす戦略を示唆していると報じられている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "衛星画像により、バブ・エル・マンデブ周辺での動きが確認されたこと",
+          "フーシ派が関連しているとされていること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "要塞化が実際にどのような戦略的意図を持つか",
+          "沖合の船舶に対する具体的な脅威の規模"
+        ]
       },
       "title": "Satellite images show Houthis digging ‘trenches’ around Bab al-Mandeb",
       "source_count": 1,
@@ -66,7 +79,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T14:25:59+00:00",
-      "updated_at": "2026-12-16T21:28:40.620375+00:00",
+      "updated_at": "2026-12-17T00:24:07.063642+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -82,13 +95,19 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "カガメ氏、ルワンダの新鉱業大臣に対するEUの制裁に反発",
+      "summary_ja": "ルワンダの新たな鉱業大臣に対する欧州連合（EU）の制裁をめぐり、カガメ氏が反発を示した。カガメ氏は制裁を一蹴し、「侮蔑」行為でありルワンダを罰しようとする試みであると述べた。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "EUがルワンダの新鉱業大臣に対して制裁を科したこと",
+          "カガメ氏がその制裁に対して反発し、批判的な見解を示したこと"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "EU側の制裁の具体的な理由や背景",
+          "新鉱業大臣およびルワンダ政府による今後の具体的な対応"
+        ]
       },
       "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
       "source_count": 1,
@@ -100,7 +119,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T07:38:40+00:00",
-      "updated_at": "2026-12-16T21:28:40.620393+00:00",
+      "updated_at": "2026-12-17T00:24:08.805722+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -140,7 +159,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T22:40:47+00:00",
-      "updated_at": "2026-12-16T21:28:40.620409+00:00",
+      "updated_at": "2026-12-17T00:24:10.781558+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -180,7 +199,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T17:32:59+00:00",
-      "updated_at": "2026-12-16T21:28:40.620426+00:00",
+      "updated_at": "2026-12-17T00:24:10.781590+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -222,7 +241,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T11:37:02+00:00",
-      "updated_at": "2026-12-16T21:28:40.620441+00:00",
+      "updated_at": "2026-12-17T00:24:10.781604+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -263,7 +282,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T08:00:12+00:00",
-      "updated_at": "2026-12-16T21:28:40.620456+00:00",
+      "updated_at": "2026-12-17T00:24:10.781615+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -304,7 +323,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T06:15:15+00:00",
-      "updated_at": "2026-12-16T21:28:40.620481+00:00",
+      "updated_at": "2026-12-17T00:24:10.781636+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -351,7 +370,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T02:22:15+00:00",
-      "updated_at": "2026-12-16T21:28:40.620496+00:00",
+      "updated_at": "2026-12-17T00:24:10.781649+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -392,7 +411,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T02:03:09+00:00",
-      "updated_at": "2026-12-16T21:28:40.620511+00:00",
+      "updated_at": "2026-12-17T00:24:10.781659+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -433,7 +452,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T00:33:48+00:00",
-      "updated_at": "2026-12-16T21:28:40.620525+00:00",
+      "updated_at": "2026-12-17T00:24:10.781668+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -474,7 +493,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T21:30:34+00:00",
-      "updated_at": "2026-12-16T21:28:40.620543+00:00",
+      "updated_at": "2026-12-17T00:24:10.781682+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -520,7 +539,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T21:26:00+00:00",
-      "updated_at": "2026-12-16T21:28:40.620556+00:00",
+      "updated_at": "2026-12-17T00:24:10.781692+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -561,7 +580,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T20:17:31+00:00",
-      "updated_at": "2026-12-16T21:28:40.620569+00:00",
+      "updated_at": "2026-12-17T00:24:10.781701+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -601,7 +620,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T18:51:56+00:00",
-      "updated_at": "2026-12-16T21:28:40.620581+00:00",
+      "updated_at": "2026-12-17T00:24:10.781710+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -640,7 +659,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T17:53:53+00:00",
-      "updated_at": "2026-12-16T21:28:40.620593+00:00",
+      "updated_at": "2026-12-17T00:24:10.781720+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -682,7 +701,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T16:42:25+00:00",
-      "updated_at": "2026-12-16T21:28:40.620606+00:00",
+      "updated_at": "2026-12-17T00:24:10.781731+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -727,7 +746,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T13:56:38+00:00",
-      "updated_at": "2026-12-16T21:28:40.620622+00:00",
+      "updated_at": "2026-12-17T00:24:10.781744+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -775,7 +794,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T12:23:52+00:00",
-      "updated_at": "2026-12-16T21:28:40.620636+00:00",
+      "updated_at": "2026-12-17T00:24:10.781755+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -818,7 +837,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T11:48:32+00:00",
-      "updated_at": "2026-12-16T21:28:40.620648+00:00",
+      "updated_at": "2026-12-17T00:24:10.781765+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -858,7 +877,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T07:58:46+00:00",
-      "updated_at": "2026-12-16T21:28:40.620661+00:00",
+      "updated_at": "2026-12-17T00:24:10.781775+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -900,7 +919,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T00:00:00+00:00",
-      "updated_at": "2026-12-16T21:28:40.620672+00:00",
+      "updated_at": "2026-12-17T00:24:10.781786+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -940,7 +959,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T18:35:22+00:00",
-      "updated_at": "2026-12-16T21:28:40.620685+00:00",
+      "updated_at": "2026-12-17T00:24:10.781796+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -981,7 +1000,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T17:03:26+00:00",
-      "updated_at": "2026-12-16T21:28:40.620697+00:00",
+      "updated_at": "2026-12-17T00:24:10.781807+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1021,7 +1040,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T07:29:54+00:00",
-      "updated_at": "2026-12-16T21:28:40.620709+00:00",
+      "updated_at": "2026-12-17T00:24:10.781816+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1062,7 +1081,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:18:59+00:00",
-      "updated_at": "2026-12-16T21:28:40.620721+00:00",
+      "updated_at": "2026-12-17T00:24:10.781827+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1106,7 +1125,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T10:33:42+00:00",
-      "updated_at": "2026-12-16T21:28:40.620732+00:00",
+      "updated_at": "2026-12-17T00:24:10.781836+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1117,8 +1136,147 @@
       ]
     },
     {
-      "id": "65cd3534b5d3188f",
-      "signature": "65cd3534b5d3188f",
+      "id": "1f60e2f762ef95b6",
+      "signature": "1f60e2f762ef95b6",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "グーグル、10億ドルの和解を受け学校などがAI機能をオフにできるようにすると発表",
+      "summary_ja": "連邦取引委員会（FTC）との間で10億ドルの和解が成立し、グーグルは学校や保護者がオンライン検索ツールからAIモードをオフにして利用できるようにすることに合意した。報道によれば、子ども向けグーグル検索にAI機能が「欺瞞的かつ不当に」統合され、親が無効化する手段が提供されていなかったとするFTCの申し立てが背景にある。今回の発表および和解により、教育向けツールへのAI導入に対する強い反発を受けて方針の大幅な転換を図る形となった。",
+      "check": {
+        "agreed": [
+          "グーグルが10億ドルの和解に同意したこと",
+          "学校や保護者がAI機能をオフ（またはオプトアウト）にできるようになること",
+          "連邦取引委員会（FTC）の訴えや申し立て、調査に関連する動きであること"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "和解が正式に成立した具体的な裁判所の最終判断の詳細",
+          "AI機能のオフ機能が具体的にいつからどのような仕様で提供されるのかのタイムライン"
+        ]
+      },
+      "title": "Google says it will let schools turn off its AI features following a $1B settlement",
+      "source_count": 3,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-16T22:18:34+00:00",
+      "updated_at": "2026-12-17T00:24:10.781857+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "Google says it will let schools turn off its AI features following a $1B settlement",
+          "url": "https://www.adn.com/business-economy/2026/12/16/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement/",
+          "published_at": "2026-12-16T22:18:34+00:00"
+        },
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Google to pay $1B, let schools opt out of AI mode",
+          "url": "https://www.staradvertiser.com/2026/12/16/breaking-news/google-to-pay-1b-let-schools-opt-out-of-ai-mode/",
+          "published_at": "2026-12-16T21:30:00+00:00"
+        },
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Google says it will let schools using its search tool opt out of AI following a $1B settlement",
+          "url": "https://www.inquirer.com/news/nation-world/google-ai-school-search-software-children-parents-ftc-20261216.html",
+          "published_at": "2026-12-16T20:50:49+00:00"
+        }
+      ]
+    },
+    {
+      "id": "57501540da0ac2d7",
+      "signature": "57501540da0ac2d7",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "カリフォルニア州警察、2億ドル相当の盗難Nvidia製チップを押収",
+      "summary_ja": "カリフォルニア州ロサンゼルス近郊において、警察が盗難されたトラックのトレーラーを押収し、さらに2台目のトレーラーを発見したと報じられている。この一連の摘発により、総額2億ドル相当を超えるNvidia製のマイクロチップが回収された。なお、1個あたりの価格は大きく変動し、単体で数十万ドルに達することもあると伝えられている。",
+      "check": {
+        "agreed": [
+          "カリフォルニア州の警察が2億ドル相当のNvidia製チップを発見または押収したこと",
+          "事件に関連してトラックのトレーラーが関与していること"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "チップが盗難された具体的な手口や犯行グループの詳細は報道に含まれていない",
+          "押収されたチップの正確な個数や特定の型番については言及されていない"
+        ]
+      },
+      "title": "California police nab more than $200M in stolen Nvidia chips",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-16T22:30:00+00:00",
+      "updated_at": "2026-12-17T00:24:12.301156+00:00",
+      "sources": [
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "California police nab more than $200M in stolen Nvidia chips",
+          "url": "https://www.staradvertiser.com/2026/12/16/breaking-news/california-police-nab-more-than-200m-in-stolen-nvidia-chips/",
+          "published_at": "2026-12-16T22:30:00+00:00"
+        },
+        {
+          "source": "Anchorage Daily News",
+          "title": "California police chase uncovers more than $200M worth of stolen Nvidia chips",
+          "url": "https://www.adn.com/nation-world/2026/12/16/california-police-chase-uncovers-more-than-200m-worth-of-stolen-nvidia-chips/",
+          "published_at": "2026-12-16T22:28:54+00:00"
+        }
+      ]
+    },
+    {
+      "id": "7c252923f1875319",
+      "signature": "7c252923f1875319",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "国立公園局、ビジターセンターなど公共建物内での銃器携帯を許可へ",
+      "summary_ja": "アメリカ国立公園局は、ビジターセンターをはじめとする公共の建物内において、訪問者が銃器を携帯することを許可すると発表した。この方針変更は即日発効し、国立公園における銃の権利の新たな拡大を示すものとなっている。また、今回の決定は、今年初めに米司法省法務官室が出した意見書と政策を一致させるためのものであると報じられている。",
+      "check": {
+        "agreed": [
+          "アメリカ国立公園局がビジターセンターなどの公共の建物内で銃の携帯を許可したこと",
+          "これが国立公園における銃の権利の新たな拡大を表していること"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "政策変更が全米のすべての国立公園で例外なく適用されるかどうか",
+          "司法省の意見書が発行された具体的な経緯や詳細な内容"
+        ]
+      },
+      "title": "National Park Service will now allow guns in visitor centers, other public building areas",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-16T22:12:16+00:00",
+      "updated_at": "2026-12-17T00:24:17.488245+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "National Park Service will now allow guns in visitor centers, other public building areas",
+          "url": "https://www.adn.com/nation-world/2026/12/16/national-park-service-will-now-allow-guns-in-visitor-centers-other-public-building-areas/",
+          "published_at": "2026-12-16T22:12:16+00:00"
+        },
+        {
+          "source": "Bangor Daily News",
+          "title": "National Park Service allows visitors to carry guns in visitor centers, other public building areas",
+          "url": "https://www.bangordailynews.com/2026/12/16/nation/national-park-service-allows-visitors-to-carry-guns-in-visitor-centers-other-public-building-areas/",
+          "published_at": "2026-12-16T20:34:56+00:00"
+        }
+      ]
+    },
+    {
+      "id": "885a552720d98d3e",
+      "signature": "885a552720d98d3e",
       "labels": [
         "複数社一致"
       ],
@@ -1130,47 +1288,65 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Russia, Ukraine conduct their biggest prisoner swap as US envoys watch",
-      "source_count": 3,
+      "title": "Aluminum fragments in loaves of bread trigger a recall in Vermont, 11 other states",
+      "source_count": 2,
       "regions": [
-        "アメリカ",
-        "ヨーロッパ",
-        "世界"
+        "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-16T16:29:15+00:00",
-      "updated_at": "2026-12-16T21:28:40.620764+00:00",
+      "latest_at": "2026-12-16T22:05:44+00:00",
+      "updated_at": "2026-12-17T00:24:18.681440+00:00",
       "sources": [
         {
-          "source": "Anchorage Daily News",
-          "title": "Russia, Ukraine conduct their biggest prisoner swap as US envoys watch",
-          "url": "https://www.adn.com/nation-world/2026/12/16/russia-ukraine-conduct-their-biggest-prisoner-swap-as-us-envoys-watch/",
-          "published_at": "2026-12-16T16:29:15+00:00"
+          "source": "VTDigger",
+          "title": "Aluminum fragments in loaves of bread trigger a recall in Vermont, 11 other states",
+          "url": "https://vtdigger.org/2026/12/16/aluminum-fragments-in-loaves-of-bread-trigger-a-recall-in-vermont-11-other-states/",
+          "published_at": "2026-12-16T22:05:44+00:00"
         },
         {
-          "source": "BBC Europe",
-          "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-          "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-16T14:22:58+00:00"
+          "source": "Bangor Daily News",
+          "title": "Aluminum fragments in bread from Lewiston bakery trigger a recall in 12 states",
+          "url": "https://www.bangordailynews.com/2026/12/16/state/state-health/aluminum-fragments-lewiston-bakery-recall/",
+          "published_at": "2026-12-16T20:23:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "cfeaae011ef59b8a",
+      "signature": "cfeaae011ef59b8a",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "NBA plans to approve Lauries' Las Vegas franchise next week",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-16T21:32:00+00:00",
+      "updated_at": "2026-12-17T00:24:18.681475+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "NBA plans to approve Lauries' Las Vegas franchise next week",
+          "url": "https://www.stltoday.com/sports/professional/nba/article_087a05bc-371d-4a80-b2c0-0e0ef26d1030.html",
+          "published_at": "2026-12-16T21:32:00+00:00"
         },
         {
-          "source": "Al Jazeera English",
-          "title": "Russia hits Ukraine with deadly attacks as biggest prisoner swap under way",
-          "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way?traffic_source=rss",
-          "published_at": "2026-12-16T09:11:53+00:00"
-        },
-        {
-          "source": "BBC Europe",
-          "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-15T21:32:38+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Russia and Ukraine conduct largest prisoner swap of war",
-          "url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war?traffic_source=rss",
-          "published_at": "2026-12-15T16:18:17+00:00"
+          "source": "Las Vegas Review-Journal",
+          "title": "NBA plans to approve Las Vegas franchise next week",
+          "url": "https://www.reviewjournal.com/sports/nba/nba-plans-expects-to-approve-las-vegas-franchise-next-week-3927825/",
+          "published_at": "2026-12-16T21:01:26+00:00"
         }
       ]
     },
@@ -1197,7 +1373,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-16T20:05:33+00:00",
-      "updated_at": "2026-12-16T21:28:40.620784+00:00",
+      "updated_at": "2026-12-17T00:24:18.681491+00:00",
       "sources": [
         {
           "source": "Bangor Daily News",
@@ -1210,82 +1386,6 @@
           "title": "Entire police department resigns after 70-year-old woman is tasered",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/entire-police-department-resigns-after-70-year-old-woman-is-tasered?traffic_source=rss",
           "published_at": "2026-12-15T03:37:37+00:00"
-        }
-      ]
-    },
-    {
-      "id": "0a1946f8b1ae554d",
-      "signature": "0a1946f8b1ae554d",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Women say estrogen patches remain hard to find. The ripple effect is hitting other menopause meds.",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-16T18:36:38+00:00",
-      "updated_at": "2026-12-16T21:28:40.620800+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "Women say estrogen patches remain hard to find. The ripple effect is hitting other menopause meds.",
-          "url": "https://www.adn.com/nation-world/2026/12/16/women-say-estrogen-patches-remain-hard-to-find-the-ripple-effect-is-hitting-other-menopause-meds/",
-          "published_at": "2026-12-16T18:36:38+00:00"
-        },
-        {
-          "source": "Bangor Daily News",
-          "title": "Women say estrogen patches remain hard to find. The ripple effect is hitting other menopause meds",
-          "url": "https://www.bangordailynews.com/2026/12/16/nation/women-say-estrogen-patches-remain-hard-to-find-the-ripple-effect-is-hitting-other-menopause-meds/",
-          "published_at": "2026-12-16T17:16:52+00:00"
-        }
-      ]
-    },
-    {
-      "id": "8388e60bb4b4b127",
-      "signature": "8388e60bb4b4b127",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Minnesota waits to see if the immigration officer charged in Alex Pretti's death turns himself in",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-16T18:02:28+00:00",
-      "updated_at": "2026-12-16T21:28:40.620816+00:00",
-      "sources": [
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Minnesota waits to see if the immigration officer charged in Alex Pretti's death turns himself in",
-          "url": "https://www.inquirer.com/news/nation-world/alex-pretti-death-border-patrol-officer-charged-jesus-ochoa-nationwide-warrant-20261216.html",
-          "published_at": "2026-12-16T18:02:28+00:00"
-        },
-        {
-          "source": "Bangor Daily News",
-          "title": "Minnesota waits to see if the immigration officer charged in Alex Pretti’s death turns himself in",
-          "url": "https://www.bangordailynews.com/2026/12/16/nation/minnesota-waits-to-see-if-the-immigration-officer-charged-in-alex-prettis-death-turns-himself-in/",
-          "published_at": "2026-12-16T17:13:28+00:00"
         }
       ]
     },
@@ -1312,7 +1412,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-16T17:45:34+00:00",
-      "updated_at": "2026-12-16T21:28:40.620832+00:00",
+      "updated_at": "2026-12-17T00:24:18.681507+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1329,8 +1429,8 @@
       ]
     },
     {
-      "id": "0f3e6d8f520ebb23",
-      "signature": "0f3e6d8f520ebb23",
+      "id": "33154b4bfc1af4d9",
+      "signature": "33154b4bfc1af4d9",
       "labels": [
         "複数社一致"
       ],
@@ -1342,27 +1442,34 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Cyberattack throws Maine unemployment system offline for several days",
+      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
       "source_count": 2,
       "regions": [
-        "アメリカ"
+        "ヨーロッパ",
+        "世界"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-16T17:37:07+00:00",
-      "updated_at": "2026-12-16T21:28:40.620849+00:00",
+      "latest_at": "2026-12-16T14:22:58+00:00",
+      "updated_at": "2026-12-17T00:24:18.681526+00:00",
       "sources": [
         {
-          "source": "Portland Press Herald",
-          "title": "Cyberattack throws Maine unemployment system offline for several days",
-          "url": "https://www.pressherald.com/2026/12/16/cyberattack-throws-maine-unemployment-system-offline-for-several-days-2/",
-          "published_at": "2026-12-16T17:37:07+00:00"
+          "source": "BBC Europe",
+          "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+          "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-16T14:22:58+00:00"
         },
         {
-          "source": "Bangor Daily News",
-          "title": "Maine takes its unemployment system offline after suspected cyberattack",
-          "url": "https://www.bangordailynews.com/2026/12/16/politics/state-politics/maine-unemployment-system-offline-cyberattack-investigation/",
-          "published_at": "2026-12-16T17:08:37+00:00"
+          "source": "BBC Europe",
+          "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-15T21:32:38+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Russia and Ukraine conduct largest prisoner swap of war",
+          "url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war?traffic_source=rss",
+          "published_at": "2026-12-15T16:18:17+00:00"
         }
       ]
     },
@@ -1389,7 +1496,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-16T11:44:47+00:00",
-      "updated_at": "2026-12-16T21:28:40.620865+00:00",
+      "updated_at": "2026-12-17T00:24:18.681541+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1437,7 +1544,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-16T06:00:47+00:00",
-      "updated_at": "2026-12-16T21:28:40.620881+00:00",
+      "updated_at": "2026-12-17T00:24:18.681555+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1454,8 +1561,8 @@
       ]
     },
     {
-      "id": "c777db051cbc67aa",
-      "signature": "c777db051cbc67aa",
+      "id": "358b488e9db61298",
+      "signature": "358b488e9db61298",
       "labels": [
         "複数社一致"
       ],
@@ -1476,7 +1583,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-16T05:09:41+00:00",
-      "updated_at": "2026-12-16T21:28:40.620907+00:00",
+      "updated_at": "2026-12-17T00:24:18.681575+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1495,12 +1602,6 @@
           "title": "India and US sign $500bn trade deal",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/india-and-us-sign-500bn-trade-deal?traffic_source=rss",
           "published_at": "2026-12-15T04:58:19+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "US and India announce trade deal at G20 summit",
-          "url": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit?traffic_source=rss",
-          "published_at": "2026-12-14T21:47:25+00:00"
         }
       ]
     },
@@ -1533,7 +1634,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-15T17:32:27+00:00",
-      "updated_at": "2026-12-16T21:28:40.620929+00:00",
+      "updated_at": "2026-12-17T00:24:18.681588+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1579,7 +1680,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-15T13:59:00+00:00",
-      "updated_at": "2026-12-16T21:28:40.620945+00:00",
+      "updated_at": "2026-12-17T00:24:18.681603+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1629,7 +1730,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-15T13:52:00+00:00",
-      "updated_at": "2026-12-16T21:28:40.620962+00:00",
+      "updated_at": "2026-12-17T00:24:18.681617+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1642,45 +1743,6 @@
           "title": "Venezuela pardons more than 1,000 people detained over political protests",
           "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-15T11:21:45+00:00"
-        }
-      ]
-    },
-    {
-      "id": "743321a9f5a01ac7",
-      "signature": "743321a9f5a01ac7",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Morocco appoints first ambassador to Israel to deepen ties",
-      "source_count": 2,
-      "regions": [
-        "アフリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-14T22:54:23+00:00",
-      "updated_at": "2026-12-16T21:28:40.620978+00:00",
-      "sources": [
-        {
-          "source": "The Guardian World",
-          "title": "Morocco appoints first ambassador to Israel to deepen ties",
-          "url": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
-          "published_at": "2026-12-14T22:54:23+00:00"
-        },
-        {
-          "source": "BBC Africa",
-          "title": "Morocco appoints first ambassador to Israel after Eisenkot becomes PM",
-          "url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-14T22:17:46+00:00"
         }
       ]
     }
