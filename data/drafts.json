@@ -1,84 +1,16 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-17T15:31:06.334367+00:00",
+  "generated_at": "2026-12-17T18:23:42.277110+00:00",
   "api_usage": {
     "date": "2026-12-17",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 37,
+  "count": 39,
   "drafts": [
     {
-      "id": "2eddcd5ba878e246",
-      "signature": "2eddcd5ba878e246",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "CAS throws out Morocco’s appeal over Senegal AFCON title decision",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Senegal"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-17T12:52:44+00:00",
-      "updated_at": "2026-12-17T15:31:06.333906+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "CAS throws out Morocco’s appeal over Senegal AFCON title decision",
-          "url": "https://www.aljazeera.com/sports/2026/12/17/cas-throws-out-moroccos-appeal-over-senegal-afcon-title-decision?traffic_source=rss",
-          "published_at": "2026-12-17T12:52:44+00:00"
-        }
-      ]
-    },
-    {
-      "id": "b1a5a27fbba3a4ba",
-      "signature": "b1a5a27fbba3a4ba",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Gaza girl, 8, finally got a bionic hand. Israel seized its battery",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Jordan"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-17T10:22:54+00:00",
-      "updated_at": "2026-12-17T15:31:06.333939+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Gaza girl, 8, finally got a bionic hand. Israel seized its battery",
-          "url": "https://www.aljazeera.com/news/2026/12/17/gaza-girl-8-finally-got-a-bionic-hand-israel-seized-its-battery?traffic_source=rss",
-          "published_at": "2026-12-17T10:22:54+00:00"
-        }
-      ]
-    },
-    {
-      "id": "a2d6c12b6869989d",
-      "signature": "a2d6c12b6869989d",
+      "id": "9871b8a4ab8903e9",
+      "signature": "9871b8a4ab8903e9",
       "labels": [
         "単独報道"
       ],
@@ -99,9 +31,15 @@
         "Nepal"
       ],
       "priority": true,
-      "latest_at": "2026-12-17T10:07:29+00:00",
-      "updated_at": "2026-12-17T15:31:06.333970+00:00",
+      "latest_at": "2026-12-17T17:37:09+00:00",
+      "updated_at": "2026-12-17T18:23:42.276513+00:00",
       "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss",
+          "published_at": "2026-12-17T17:37:09+00:00"
+        },
         {
           "source": "Al Jazeera English",
           "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
@@ -135,6 +73,176 @@
       ]
     },
     {
+      "id": "64043ad21ea8b0b3",
+      "signature": "64043ad21ea8b0b3",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "How Latvia’s drunk drivers are helping Ukraine fight Russia | Column",
+      "source_count": 1,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [
+        "Latvia"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-17T17:15:00+00:00",
+      "updated_at": "2026-12-17T18:23:42.276551+00:00",
+      "sources": [
+        {
+          "source": "Tampa Bay Times",
+          "title": "How Latvia’s drunk drivers are helping Ukraine fight Russia | Column",
+          "url": "https://www.tampabay.com/viewpoints/2026/12/17/ukraine-russia-war-latvia-drunk-drivers/",
+          "published_at": "2026-12-17T17:15:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "2f4fa3addb930933",
+      "signature": "2f4fa3addb930933",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Five countries first to receive cash from UN loss and damage climate fund",
+      "source_count": 1,
+      "regions": [
+        "アフリカ"
+      ],
+      "countries": [
+        "Armenia"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-17T16:38:34+00:00",
+      "updated_at": "2026-12-17T18:23:42.276569+00:00",
+      "sources": [
+        {
+          "source": "BBC Africa",
+          "title": "Five countries first to receive cash from UN loss and damage climate fund",
+          "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-17T16:38:34+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3e190de8eb8dba35",
+      "signature": "3e190de8eb8dba35",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Former Kosovo prime minister slaps lawmaker in parliament",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Kosovo"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-17T16:16:57+00:00",
+      "updated_at": "2026-12-17T18:23:42.276584+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Former Kosovo prime minister slaps lawmaker in parliament",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/former-kosovo-prime-minister-slaps-lawmaker-in-parliament?traffic_source=rss",
+          "published_at": "2026-12-17T16:16:57+00:00"
+        }
+      ]
+    },
+    {
+      "id": "2eddcd5ba878e246",
+      "signature": "2eddcd5ba878e246",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "CAS throws out Morocco’s appeal over Senegal AFCON title decision",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Senegal"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-17T12:52:44+00:00",
+      "updated_at": "2026-12-17T18:23:42.276596+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "CAS throws out Morocco’s appeal over Senegal AFCON title decision",
+          "url": "https://www.aljazeera.com/sports/2026/12/17/cas-throws-out-moroccos-appeal-over-senegal-afcon-title-decision?traffic_source=rss",
+          "published_at": "2026-12-17T12:52:44+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b1a5a27fbba3a4ba",
+      "signature": "b1a5a27fbba3a4ba",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Gaza girl, 8, finally got a bionic hand. Israel seized its battery",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Jordan"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-17T10:22:54+00:00",
+      "updated_at": "2026-12-17T18:23:42.276608+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Gaza girl, 8, finally got a bionic hand. Israel seized its battery",
+          "url": "https://www.aljazeera.com/news/2026/12/17/gaza-girl-8-finally-got-a-bionic-hand-israel-seized-its-battery?traffic_source=rss",
+          "published_at": "2026-12-17T10:22:54+00:00"
+        }
+      ]
+    },
+    {
       "id": "42685595c52b02b7",
       "signature": "42685595c52b02b7",
       "labels": [
@@ -158,7 +266,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T09:45:09+00:00",
-      "updated_at": "2026-12-17T15:31:06.333986+00:00",
+      "updated_at": "2026-12-17T18:23:42.276619+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -192,7 +300,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T08:09:15+00:00",
-      "updated_at": "2026-12-17T15:31:06.333997+00:00",
+      "updated_at": "2026-12-17T18:23:42.276633+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -226,7 +334,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T08:02:31+00:00",
-      "updated_at": "2026-12-17T15:31:06.334007+00:00",
+      "updated_at": "2026-12-17T18:23:42.276645+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -260,7 +368,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T05:40:54+00:00",
-      "updated_at": "2026-12-17T15:31:06.334016+00:00",
+      "updated_at": "2026-12-17T18:23:42.276655+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -301,7 +409,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T17:57:44+00:00",
-      "updated_at": "2026-12-17T15:31:06.334028+00:00",
+      "updated_at": "2026-12-17T18:23:42.276666+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -341,7 +449,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T14:25:59+00:00",
-      "updated_at": "2026-12-17T15:31:06.334039+00:00",
+      "updated_at": "2026-12-17T18:23:42.276679+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -381,7 +489,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T07:38:40+00:00",
-      "updated_at": "2026-12-17T15:31:06.334050+00:00",
+      "updated_at": "2026-12-17T18:23:42.276691+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -421,7 +529,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T22:40:47+00:00",
-      "updated_at": "2026-12-17T15:31:06.334058+00:00",
+      "updated_at": "2026-12-17T18:23:42.276702+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -461,7 +569,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T17:32:59+00:00",
-      "updated_at": "2026-12-17T15:31:06.334071+00:00",
+      "updated_at": "2026-12-17T18:23:42.276714+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -503,7 +611,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T11:37:02+00:00",
-      "updated_at": "2026-12-17T15:31:06.334080+00:00",
+      "updated_at": "2026-12-17T18:23:42.276724+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -544,7 +652,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T08:00:12+00:00",
-      "updated_at": "2026-12-17T15:31:06.334089+00:00",
+      "updated_at": "2026-12-17T18:23:42.276735+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -585,7 +693,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T06:15:15+00:00",
-      "updated_at": "2026-12-17T15:31:06.334102+00:00",
+      "updated_at": "2026-12-17T18:23:42.276752+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -632,7 +740,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T02:22:15+00:00",
-      "updated_at": "2026-12-17T15:31:06.334112+00:00",
+      "updated_at": "2026-12-17T18:23:42.276764+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -673,7 +781,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T02:03:09+00:00",
-      "updated_at": "2026-12-17T15:31:06.334120+00:00",
+      "updated_at": "2026-12-17T18:23:42.276775+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -714,7 +822,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T00:33:48+00:00",
-      "updated_at": "2026-12-17T15:31:06.334130+00:00",
+      "updated_at": "2026-12-17T18:23:42.276785+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -748,7 +856,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T21:30:34+00:00",
-      "updated_at": "2026-12-17T15:31:06.334140+00:00",
+      "updated_at": "2026-12-17T18:23:42.276802+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -788,7 +896,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T21:26:00+00:00",
-      "updated_at": "2026-12-17T15:31:06.334148+00:00",
+      "updated_at": "2026-12-17T18:23:42.276813+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -829,7 +937,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T20:17:31+00:00",
-      "updated_at": "2026-12-17T15:31:06.334156+00:00",
+      "updated_at": "2026-12-17T18:23:42.276824+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -869,7 +977,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T18:51:56+00:00",
-      "updated_at": "2026-12-17T15:31:06.334165+00:00",
+      "updated_at": "2026-12-17T18:23:42.276834+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -908,7 +1016,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T17:53:53+00:00",
-      "updated_at": "2026-12-17T15:31:06.334173+00:00",
+      "updated_at": "2026-12-17T18:23:42.276846+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -950,47 +1058,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T16:42:25+00:00",
-      "updated_at": "2026-12-17T15:31:06.334182+00:00",
+      "updated_at": "2026-12-17T18:23:42.276857+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "India says sailors missing after attack on UAE boat near Oman",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/india-says-sailors-missing-after-attack-on-uae-boat-near-oman?traffic_source=rss",
           "published_at": "2026-12-14T16:42:25+00:00"
-        }
-      ]
-    },
-    {
-      "id": "9fee93bb00f3d121",
-      "signature": "9fee93bb00f3d121",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Hezbollah supporters block access to Lebanon’s central bank",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Lebanon"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-14T13:56:38+00:00",
-      "updated_at": "2026-12-17T15:31:06.334190+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Hezbollah supporters block access to Lebanon’s central bank",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/hezbollah-supporters-block-access-to-lebanons-central-bank?traffic_source=rss",
-          "published_at": "2026-12-14T13:56:38+00:00"
         }
       ]
     },
@@ -1024,7 +1098,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T18:35:22+00:00",
-      "updated_at": "2026-12-17T15:31:06.334203+00:00",
+      "updated_at": "2026-12-17T18:23:42.276868+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1065,7 +1139,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T17:03:26+00:00",
-      "updated_at": "2026-12-17T15:31:06.334211+00:00",
+      "updated_at": "2026-12-17T18:23:42.276878+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1106,7 +1180,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:18:59+00:00",
-      "updated_at": "2026-12-17T15:31:06.334220+00:00",
+      "updated_at": "2026-12-17T18:23:42.276889+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1150,7 +1224,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T10:33:42+00:00",
-      "updated_at": "2026-12-17T15:31:06.334228+00:00",
+      "updated_at": "2026-12-17T18:23:42.276903+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1161,8 +1235,8 @@
       ]
     },
     {
-      "id": "28e5feaa95565d77",
-      "signature": "28e5feaa95565d77",
+      "id": "e173290429ea0bd0",
+      "signature": "e173290429ea0bd0",
       "labels": [
         "複数社一致"
       ],
@@ -1174,29 +1248,212 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Trump vetoes Epstein files bill, rejecting calls for transparency and daring Congress to override",
-      "source_count": 6,
+      "title": "Why did Donald Trump veto the Epstein files transparency bill?",
+      "source_count": 7,
       "regions": [
         "アメリカ",
         "世界"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-17T13:55:50+00:00",
-      "updated_at": "2026-12-17T15:31:06.334260+00:00",
+      "latest_at": "2026-12-17T18:09:44+00:00",
+      "updated_at": "2026-12-17T18:23:42.276958+00:00",
       "sources": [
         {
+          "source": "Al Jazeera English",
+          "title": "Why did Donald Trump veto the Epstein files transparency bill?",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_why-did-donald-trump-veto-the-epstein-files-bill-171226?traffic_source=rss",
+          "published_at": "2026-12-17T18:09:44+00:00"
+        },
+        {
+          "source": "Bangor Daily News",
+          "title": "In a final act, Susan Collins pushes override on Donald Trump’s Epstein veto",
+          "url": "https://www.bangordailynews.com/2026/12/17/politics/washington/maine-susan-collins-jeffrey-epstein-veto-override/",
+          "published_at": "2026-12-17T16:39:05+00:00"
+        },
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "House votes overwhelmingly to override Trump's veto of Epstein transparency bill. Senate comes next",
+          "url": "https://www.inquirer.com/politics/nation/trump-epstein-veto-override-20261217.html",
+          "published_at": "2026-12-17T16:28:52+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Democrats vow to override Trump’s veto of Epstein files bill",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_democrats-vow-to-override-trumps-epstein-bill-veto-171226?traffic_source=rss",
+          "published_at": "2026-12-17T16:27:32+00:00"
+        },
+        {
+          "source": "Anchorage Daily News",
+          "title": "House votes to override Trump’s veto of Epstein bill in stunning rebuke",
+          "url": "https://www.adn.com/nation-world/2026/12/17/house-votes-to-override-trumps-veto-of-epstein-bill-in-stunning-rebuke/",
+          "published_at": "2026-12-17T16:13:20+00:00"
+        },
+        {
+          "source": "Portland Press Herald",
+          "title": "Susan Collins supports overriding Trump veto of Epstein files bill",
+          "url": "https://www.pressherald.com/2026/12/17/susan-collins-supports-overriding-trump-veto-of-epstein-files-bill/",
+          "published_at": "2026-12-17T16:09:17+00:00"
+        },
+        {
+          "source": "Bangor Daily News",
+          "title": "House moves quickly to override Trump’s veto of the Epstein transparency bill",
+          "url": "https://www.bangordailynews.com/2026/12/17/nation/house-moves-quickly-to-override-trumps-veto-of-the-epstein-transparency-bill/",
+          "published_at": "2026-12-17T14:55:32+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "LIVE: US Congress debates overruling Trump veto against Epstein bill",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/live-trump-vows-repeated-vetoes-against-epstein-files-transparency-bills?traffic_source=rss",
+          "published_at": "2026-12-17T14:00:16+00:00"
+        },
+        {
           "source": "Las Vegas Review-Journal",
-          "title": "Trump vetoes Epstein files bill, rejecting calls for transparency and daring Congress to override",
+          "title": "House votes overwhelmingly to override Trump’s veto of Epstein transparency bill. Senate comes next",
           "url": "https://www.reviewjournal.com/news/politics-and-government/trump-vetoes-epstein-files-bill-rejecting-calls-for-transparency-and-daring-congress-to-override-3928178/",
           "published_at": "2026-12-17T13:55:50+00:00"
         },
         {
           "source": "Honolulu Star-Advertiser",
-          "title": "Trump vetoes bill requiring release of more Epstein files",
+          "title": "House votes to override Trump’s veto of Epstein files bill",
           "url": "https://www.staradvertiser.com/2026/12/17/breaking-news/trump-vetoes-bill-requiring-release-of-more-epstein-files/",
           "published_at": "2026-12-17T12:45:00+00:00"
         },
+        {
+          "source": "Al Jazeera English",
+          "title": "Trump defends decision to veto Epstein bill",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/trump-defends-decision-to-veto-epstein-bill?traffic_source=rss",
+          "published_at": "2026-12-17T08:37:10+00:00"
+        }
+      ]
+    },
+    {
+      "id": "db412aeaea638f68",
+      "signature": "db412aeaea638f68",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Commerce secretary says Alice Huang, Chinese businesswoman in Nvidia scandal, will soon be indicted",
+      "source_count": 4,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-17T17:04:39+00:00",
+      "updated_at": "2026-12-17T18:23:42.276987+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "Commerce secretary says Alice Huang, Chinese businesswoman in Nvidia scandal, will soon be indicted",
+          "url": "https://www.adn.com/business-economy/2026/12/17/commerce-secretary-says-alice-huang-chinese-businesswoman-in-nvidia-scandal-will-soon-be-indicted/",
+          "published_at": "2026-12-17T17:04:39+00:00"
+        },
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Lutnick says Alice Huang, Chinese businesswoman in Nvidia scandal, will soon be indicted",
+          "url": "https://www.inquirer.com/politics/nation/howard-lutnick-nvidia-congress-alice-huang-20261217.html",
+          "published_at": "2026-12-17T16:29:34+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Lutnick says indictment of Alice Huang ‘very soon’ amid Nvidia chip scandal",
+          "url": "https://www.aljazeera.com/economy/2026/12/17/lutnick-says-indictment-of-alice-huang-very-soon-amid-nvidia-chip-scandal?traffic_source=rss",
+          "published_at": "2026-12-17T15:30:49+00:00"
+        },
+        {
+          "source": "Las Vegas Review-Journal",
+          "title": "Lutnick says Chinese businesswoman in Nvidia scandal will soon be indicted",
+          "url": "https://www.reviewjournal.com/news/politics-and-government/lutnick-says-chinese-businesswoman-in-nvidia-scandal-will-soon-be-indicted-3928239/",
+          "published_at": "2026-12-17T15:11:15+00:00"
+        }
+      ]
+    },
+    {
+      "id": "0406140241a1a213",
+      "signature": "0406140241a1a213",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Philippine Senate convicts Sara Duterte in impeachment trial",
+      "source_count": 3,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-17T16:00:00+00:00",
+      "updated_at": "2026-12-17T18:23:42.277011+00:00",
+      "sources": [
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Philippine Senate convicts Sara Duterte in impeachment trial",
+          "url": "https://www.staradvertiser.com/2026/12/17/breaking-news/philippine-senate-convicts-sara-duterte-in-impeachment-trial/",
+          "published_at": "2026-12-17T16:00:00+00:00"
+        },
+        {
+          "source": "The Guardian World",
+          "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
+          "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
+          "published_at": "2026-12-17T15:09:39+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Philippine Senate votes to impeach VP Sarah Duterte",
+          "url": "https://www.aljazeera.com/news/2026/12/17/philippine-senate-votes-to-impeach-vp-sarah-duterte?traffic_source=rss",
+          "published_at": "2026-12-17T09:04:16+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Philippine Senate set to vote in impeachment trial of Sarah Duterte",
+          "url": "https://www.aljazeera.com/news/2026/12/16/philippine-senate-set-to-vote-on-impeaching-vice-president-sara-duterte?traffic_source=rss",
+          "published_at": "2026-12-16T23:58:38+00:00"
+        }
+      ]
+    },
+    {
+      "id": "0c9a44e74219c1d6",
+      "signature": "0c9a44e74219c1d6",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Trump vetoes Epstein bill requiring release of more files",
+      "source_count": 3,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-17T12:15:00+00:00",
+      "updated_at": "2026-12-17T18:23:42.277037+00:00",
+      "sources": [
         {
           "source": "St. Louis Post-Dispatch",
           "title": "Trump vetoes Epstein bill requiring release of more files",
@@ -1208,12 +1465,6 @@
           "title": "Trump vetoes Jeffrey Epstein files bill, rejecting bipartisan demands for more transparency",
           "url": "https://www.inquirer.com/politics/nation/trump-epstein-records-release-congress-20261217.html",
           "published_at": "2026-12-17T11:43:13+00:00"
-        },
-        {
-          "source": "Anchorage Daily News",
-          "title": "Trump vetoes Epstein files bill, rejecting calls for transparency and daring Congress to override",
-          "url": "https://www.adn.com/nation-world/2026/12/17/trump-vetoes-epstein-files-bill-rejecting-calls-for-transparency-and-daring-congress-to-override/",
-          "published_at": "2026-12-17T10:40:18+00:00"
         },
         {
           "source": "Al Jazeera English",
@@ -1230,8 +1481,8 @@
       ]
     },
     {
-      "id": "fc3bc1021238ddd3",
-      "signature": "fc3bc1021238ddd3",
+      "id": "a5cead8331a4f716",
+      "signature": "a5cead8331a4f716",
       "labels": [
         "複数社一致"
       ],
@@ -1243,34 +1494,27 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "House moves quickly to override Trump’s veto of the Epstein transparency bill",
+      "title": "Trump fires Tammy Bruce as his deputy UN ambassador, official says, following turmoil",
       "source_count": 2,
       "regions": [
-        "アメリカ",
-        "世界"
+        "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-17T14:55:32+00:00",
-      "updated_at": "2026-12-17T15:31:06.334278+00:00",
+      "latest_at": "2026-12-17T17:34:38+00:00",
+      "updated_at": "2026-12-17T18:23:42.277056+00:00",
       "sources": [
         {
-          "source": "Bangor Daily News",
-          "title": "House moves quickly to override Trump’s veto of the Epstein transparency bill",
-          "url": "https://www.bangordailynews.com/2026/12/17/nation/house-moves-quickly-to-override-trumps-veto-of-the-epstein-transparency-bill/",
-          "published_at": "2026-12-17T14:55:32+00:00"
+          "source": "Anchorage Daily News",
+          "title": "Trump fires Tammy Bruce as his deputy UN ambassador, official says, following turmoil",
+          "url": "https://www.adn.com/nation-world/2026/12/17/trump-fires-tammy-bruce-as-his-deputy-un-ambassador-official-says-following-turmoil/",
+          "published_at": "2026-12-17T17:34:38+00:00"
         },
         {
-          "source": "Al Jazeera English",
-          "title": "LIVE: US Congress debates overruling Trump veto against Epstein bill",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/live-trump-vows-repeated-vetoes-against-epstein-files-transparency-bills?traffic_source=rss",
-          "published_at": "2026-12-17T14:00:16+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Trump defends decision to veto Epstein bill",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/trump-defends-decision-to-veto-epstein-bill?traffic_source=rss",
-          "published_at": "2026-12-17T08:37:10+00:00"
+          "source": "The Philadelphia Inquirer",
+          "title": "Trump dismisses Tammy Bruce as deputy US ambassador at the UN after turmoil, official says",
+          "url": "https://www.inquirer.com/news/nation-world/tammy-bruce-un-ambassador-fired-20261217.html",
+          "published_at": "2026-12-17T16:35:48+00:00"
         }
       ]
     },
@@ -1296,7 +1540,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-17T12:25:27+00:00",
-      "updated_at": "2026-12-17T15:31:06.334294+00:00",
+      "updated_at": "2026-12-17T18:23:42.277075+00:00",
       "sources": [
         {
           "source": "Portland Press Herald",
@@ -1315,45 +1559,6 @@
           "title": "UMaine students will be evacuated to Husson amid bomb threat",
           "url": "https://www.bangordailynews.com/2026/12/17/bangor/bangor-police-courts/orono-maine-umaine-bomb-threat-alert/",
           "published_at": "2026-12-17T11:39:01+00:00"
-        }
-      ]
-    },
-    {
-      "id": "6608c2852cb47ed9",
-      "signature": "6608c2852cb47ed9",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "New York AG probes Nvidia board's knowledge of Huang affairs",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-17T09:00:00+00:00",
-      "updated_at": "2026-12-17T15:31:06.334309+00:00",
-      "sources": [
-        {
-          "source": "The Post and Courier",
-          "title": "New York AG probes Nvidia board's knowledge of Huang affairs",
-          "url": "https://www.postandcourier.com/nation-world/news/new-york-ag-probes-nvidia-boards-knowledge-of-huang-affairs/article_81bd6a53-4d9c-4269-b0ea-826f5d767e85.html",
-          "published_at": "2026-12-17T09:00:00+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "New York AG probes Nvidia board on CEO’s affair",
-          "url": "https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair?traffic_source=rss",
-          "published_at": "2026-12-16T19:24:52+00:00"
         }
       ]
     },
@@ -1390,7 +1595,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-16T17:45:34+00:00",
-      "updated_at": "2026-12-17T15:31:06.334323+00:00",
+      "updated_at": "2026-12-17T18:23:42.277090+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1403,63 +1608,6 @@
           "title": "Cuba announces pardons for 709 prisoners ahead of Christmas",
           "url": "https://www.aljazeera.com/news/2026/12/16/cuba-announces-pardons-for-709-prisoners-ahead-of-christmas?traffic_source=rss",
           "published_at": "2026-12-16T14:50:41+00:00"
-        }
-      ]
-    },
-    {
-      "id": "33154b4bfc1af4d9",
-      "signature": "33154b4bfc1af4d9",
-      "labels": [
-        "複数社一致",
-        "食い違いあり"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "ロシアとウクライナが戦争最大規模の捕虜交換を実施、米特使らも参加",
-      "summary_ja": "ロシアとウクライナの間で、開戦以来最大規模となる捕虜交換が実施された。交換はベラルーシで行われ、先月のアブダビでの協議で合意されていた。米国やアラブ首長国連邦（UAE）が仲介に関与し、米特使のクシュナー氏とウィトコフ氏も出席した。火曜日から水曜日にかけて大規模な捕虜の引き渡しが行われている。",
-      "check": {
-        "agreed": [
-          "ロシアとウクライナの間で開戦以来最大規模の捕虜交換が行われたこと",
-          "ベラルーシで実施されたこと",
-          "米国が関与（仲介や出席）していること"
-        ],
-        "discrepancies": [
-          "交換された人数について、BBCは「2,000人以上」としている一方、アルジャジーラは「双方から500人ずつ」と報じており数字に食い違いがある",
-          "実施日・期間について、アルジャジーラは12月15日に行われたと伝える一方、BBCは火曜日から水曜日にかけて行われたとしている",
-          "米特使らの参加やUAEの仲介の具体的な役割の範囲について報道ごとに言及のニュアンスが異なる"
-        ],
-        "unconfirmed": [
-          "今回の捕虜交換に含まれる個別の人物や部隊の正確な内訳",
-          "今後のさらなる捕虜交換の具体的なスケジュールや追加合意の有無"
-        ]
-      },
-      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-      "source_count": 2,
-      "regions": [
-        "ヨーロッパ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-16T14:22:58+00:00",
-      "updated_at": "2026-12-17T15:31:06.334339+00:00",
-      "sources": [
-        {
-          "source": "BBC Europe",
-          "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-          "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-16T14:22:58+00:00"
-        },
-        {
-          "source": "BBC Europe",
-          "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-15T21:32:38+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Russia and Ukraine conduct largest prisoner swap of war",
-          "url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war?traffic_source=rss",
-          "published_at": "2026-12-15T16:18:17+00:00"
         }
       ]
     },
@@ -1495,7 +1643,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-16T06:00:47+00:00",
-      "updated_at": "2026-12-17T15:31:06.334352+00:00",
+      "updated_at": "2026-12-17T18:23:42.277105+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1508,51 +1656,6 @@
           "title": "Man faces 29 manslaughter charges over 2010 New Zealand mine disaster",
           "url": "https://www.aljazeera.com/news/2026/12/16/man-faces-29-manslaughter-charges-over-2010-new-zealand-mine-disaster?traffic_source=rss",
           "published_at": "2026-12-16T04:44:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "56026bc0b0cb5210",
-      "signature": "56026bc0b0cb5210",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "国連人権高官、ハイチの反ギャング作戦における約300人の死亡を非難",
-      "summary_ja": "国連の人権トップが、ハイチにおける強力なギャングを非難する一方で、ギャング対策に用いられた戦術についての調査を求めている。エルサルバドル軍を含む反ギャング部隊が国際人権法を遵守していない可能性があると、国連高官は指摘している。この作戦に関連して約300人が死亡したと報じられている。",
-      "check": {
-        "agreed": [
-          "国連の人権高官がハイチの反ギャング作戦による約300人の死亡を非難している点",
-          "作戦やその戦術に関連して懸念や調査の必要性が示されている点"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "反ギャング部隊による国際人権法違反の具体的な実態",
-          "作戦における詳細な戦術や死者の内訳"
-        ]
-      },
-      "title": "UN decries Haiti raids that killed nearly 300 people",
-      "source_count": 2,
-      "regions": [
-        "世界",
-        "中南米"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-15T17:32:27+00:00",
-      "updated_at": "2026-12-17T15:31:06.334364+00:00",
-      "sources": [
-        {
-          "source": "BBC Latin America",
-          "title": "UN decries Haiti raids that killed nearly 300 people",
-          "url": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-15T17:32:27+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "UN rights chief decries death toll of nearly 300 in Haiti anti-gang drive",
-          "url": "https://www.aljazeera.com/news/2026/12/15/un-rights-chief-decries-death-toll-of-nearly-300-in-haiti-anti-gang-drive?traffic_source=rss",
-          "published_at": "2026-12-15T16:54:51+00:00"
         }
       ]
     }
