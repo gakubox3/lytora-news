@@ -1,13 +1,47 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-17T12:27:49.392885+00:00",
+  "generated_at": "2026-12-17T15:31:06.334367+00:00",
   "api_usage": {
     "date": "2026-12-17",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 40,
+  "count": 37,
   "drafts": [
+    {
+      "id": "2eddcd5ba878e246",
+      "signature": "2eddcd5ba878e246",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "CAS throws out Morocco’s appeal over Senegal AFCON title decision",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Senegal"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-17T12:52:44+00:00",
+      "updated_at": "2026-12-17T15:31:06.333906+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "CAS throws out Morocco’s appeal over Senegal AFCON title decision",
+          "url": "https://www.aljazeera.com/sports/2026/12/17/cas-throws-out-moroccos-appeal-over-senegal-afcon-title-decision?traffic_source=rss",
+          "published_at": "2026-12-17T12:52:44+00:00"
+        }
+      ]
+    },
     {
       "id": "b1a5a27fbba3a4ba",
       "signature": "b1a5a27fbba3a4ba",
@@ -32,7 +66,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T10:22:54+00:00",
-      "updated_at": "2026-12-17T12:27:49.392523+00:00",
+      "updated_at": "2026-12-17T15:31:06.333939+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -66,7 +100,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T10:07:29+00:00",
-      "updated_at": "2026-12-17T12:27:49.392557+00:00",
+      "updated_at": "2026-12-17T15:31:06.333970+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -124,7 +158,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T09:45:09+00:00",
-      "updated_at": "2026-12-17T12:27:49.392567+00:00",
+      "updated_at": "2026-12-17T15:31:06.333986+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -158,7 +192,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T08:09:15+00:00",
-      "updated_at": "2026-12-17T12:27:49.392577+00:00",
+      "updated_at": "2026-12-17T15:31:06.333997+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -192,7 +226,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T08:02:31+00:00",
-      "updated_at": "2026-12-17T12:27:49.392585+00:00",
+      "updated_at": "2026-12-17T15:31:06.334007+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -226,7 +260,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T05:40:54+00:00",
-      "updated_at": "2026-12-17T12:27:49.392592+00:00",
+      "updated_at": "2026-12-17T15:31:06.334016+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -267,7 +301,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T17:57:44+00:00",
-      "updated_at": "2026-12-17T12:27:49.392599+00:00",
+      "updated_at": "2026-12-17T15:31:06.334028+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -307,7 +341,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T14:25:59+00:00",
-      "updated_at": "2026-12-17T12:27:49.392610+00:00",
+      "updated_at": "2026-12-17T15:31:06.334039+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -347,7 +381,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T07:38:40+00:00",
-      "updated_at": "2026-12-17T12:27:49.392617+00:00",
+      "updated_at": "2026-12-17T15:31:06.334050+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -387,7 +421,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T22:40:47+00:00",
-      "updated_at": "2026-12-17T12:27:49.392625+00:00",
+      "updated_at": "2026-12-17T15:31:06.334058+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -427,7 +461,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T17:32:59+00:00",
-      "updated_at": "2026-12-17T12:27:49.392631+00:00",
+      "updated_at": "2026-12-17T15:31:06.334071+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -469,7 +503,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T11:37:02+00:00",
-      "updated_at": "2026-12-17T12:27:49.392639+00:00",
+      "updated_at": "2026-12-17T15:31:06.334080+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -510,7 +544,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T08:00:12+00:00",
-      "updated_at": "2026-12-17T12:27:49.392645+00:00",
+      "updated_at": "2026-12-17T15:31:06.334089+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -551,7 +585,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T06:15:15+00:00",
-      "updated_at": "2026-12-17T12:27:49.392655+00:00",
+      "updated_at": "2026-12-17T15:31:06.334102+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -598,7 +632,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T02:22:15+00:00",
-      "updated_at": "2026-12-17T12:27:49.392662+00:00",
+      "updated_at": "2026-12-17T15:31:06.334112+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -639,7 +673,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T02:03:09+00:00",
-      "updated_at": "2026-12-17T12:27:49.392668+00:00",
+      "updated_at": "2026-12-17T15:31:06.334120+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -680,7 +714,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T00:33:48+00:00",
-      "updated_at": "2026-12-17T12:27:49.392674+00:00",
+      "updated_at": "2026-12-17T15:31:06.334130+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -691,25 +725,18 @@
       ]
     },
     {
-      "id": "74cf9d76f09b9339",
-      "signature": "74cf9d76f09b9339",
+      "id": "2ffd6756271ca279",
+      "signature": "2ffd6756271ca279",
       "labels": [
         "単独報道"
       ],
-      "check_status": "gemini",
-      "headline_ja": "レバノンの裁判官がベイルート港爆発事故をめぐり前首相らを召喚",
-      "summary_ja": "レバノンの裁判官が、ベイルート港での大爆発事故に関して法的措置に動いたことが報じられた。担当のタレク・ビタル裁判官は、ハッサン・ディアブ前首相を含む数十人に対して召喚状を発行したとされる。この事故から約6年が経過する中、責任の所在を追及するための動きが進められている。",
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
       "check": {
-        "agreed": [
-          "レバノンの裁判官がベイルート港の爆発事故に関して召喚状を発行したこと",
-          "事故から約6年が経過していること",
-          "前首相を含む多数の人物が対象となっていること"
-        ],
+        "agreed": [],
         "discrepancies": [],
-        "unconfirmed": [
-          "実際に召喚された人物の正確な総数",
-          "今後、法的手続きがどのように進行するかについての詳細"
-        ]
+        "unconfirmed": []
       },
       "title": "Lebanon judge acts on Beirut port blast: Who could be held responsible?",
       "source_count": 1,
@@ -721,19 +748,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T21:30:34+00:00",
-      "updated_at": "2026-12-17T12:27:49.392684+00:00",
+      "updated_at": "2026-12-17T15:31:06.334140+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Lebanon judge acts on Beirut port blast: Who could be held responsible?",
           "url": "https://www.aljazeera.com/news/2026/12/14/lebanon-judge-acts-on-beirut-port-blast-who-could-be-held-responsible?traffic_source=rss",
           "published_at": "2026-12-14T21:30:34+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Lebanon judge summons former PM, dozens others over Beirut port blast",
-          "url": "https://www.aljazeera.com/news/2026/12/14/lebanon-judge-summons-former-pm-dozens-others-over-beirut-port-blast?traffic_source=rss",
-          "published_at": "2026-12-14T11:58:35+00:00"
         }
       ]
     },
@@ -767,7 +788,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T21:26:00+00:00",
-      "updated_at": "2026-12-17T12:27:49.392690+00:00",
+      "updated_at": "2026-12-17T15:31:06.334148+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -808,7 +829,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T20:17:31+00:00",
-      "updated_at": "2026-12-17T12:27:49.392696+00:00",
+      "updated_at": "2026-12-17T15:31:06.334156+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -848,7 +869,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T18:51:56+00:00",
-      "updated_at": "2026-12-17T12:27:49.392703+00:00",
+      "updated_at": "2026-12-17T15:31:06.334165+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -887,7 +908,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T17:53:53+00:00",
-      "updated_at": "2026-12-17T12:27:49.392710+00:00",
+      "updated_at": "2026-12-17T15:31:06.334173+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -929,7 +950,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T16:42:25+00:00",
-      "updated_at": "2026-12-17T12:27:49.392716+00:00",
+      "updated_at": "2026-12-17T15:31:06.334182+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -963,98 +984,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T13:56:38+00:00",
-      "updated_at": "2026-12-17T12:27:49.392722+00:00",
+      "updated_at": "2026-12-17T15:31:06.334190+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Hezbollah supporters block access to Lebanon’s central bank",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/hezbollah-supporters-block-access-to-lebanons-central-bank?traffic_source=rss",
           "published_at": "2026-12-14T13:56:38+00:00"
-        }
-      ]
-    },
-    {
-      "id": "2fefe1747bc8e41e",
-      "signature": "2fefe1747bc8e41e",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "ウガンダのサッカーの試合で判定をめぐり選手らがレフェリーを襲撃",
-      "summary_ja": "ウガンダで行われたサッカーの試合において、判定に関する争いをきっかけに選手とレフェリーの間で乱闘が発生した。報道によれば、レフェリーに対して選手らが攻撃を加えたとされている。この出来事は、試合中の判定への不満が原因であったと伝えられている。",
-      "check": {
-        "agreed": [
-          "ウガンダのサッカーの試合であること",
-          "判定をめぐる争いがあったこと",
-          "レフェリーと選手の間で衝突（乱闘・攻撃）が発生したこと"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "該当する試合の具体的なチーム名や大会名",
-          "選手やレフェリーの負傷状況",
-          "乱闘後の処分や試合の結末"
-        ]
-      },
-      "title": "Players attack referee at a Uganda match over a decision dispute",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Uganda"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-14T12:23:52+00:00",
-      "updated_at": "2026-12-17T12:27:49.392728+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Players attack referee at a Uganda match over a decision dispute",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/players-attack-referee-at-a-uganda-match-over-a-decision-dispute?traffic_source=rss",
-          "published_at": "2026-12-14T12:23:52+00:00"
-        }
-      ]
-    },
-    {
-      "id": "fa2ca3ed3edde774",
-      "signature": "fa2ca3ed3edde774",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "イエメン各地で戦闘が激化、タイズの病院が被災",
-      "summary_ja": "イエメン各地で戦闘が激化し、タイズにあるアル・サウラ総合病院が攻撃を受けた。この攻撃により切断者支援センターなどが被害を受け、民間人に死傷者が出たと伝えられている。地元当局者は、これらの民間人の死傷および病院への攻撃について、フーシ派の攻撃によるものと非難している。",
-      "check": {
-        "agreed": [
-          "イエメンのタイズで病院が攻撃を受けたこと",
-          "アル・サウラ総合病院内の切断者支援センターが被害を受けたこと",
-          "民間人の死傷者が出ていること",
-          "地元当局者がフーシ派の攻撃を非難していること",
-          "イエメン全土で戦闘が激化していること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "攻撃を実行した勢力に関するフーシ派側の主張や見解",
-          "死傷者の具体的な人数や被害の全容"
-        ]
-      },
-      "title": "Hospital struck in Taiz as fighting intensifies across Yemen",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Yemen"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-14T11:48:32+00:00",
-      "updated_at": "2026-12-17T12:27:49.392734+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Hospital struck in Taiz as fighting intensifies across Yemen",
-          "url": "https://www.aljazeera.com/news/2026/12/14/hospital-struck-in-taiz-as-fighting-intensifies-across-yemen?traffic_source=rss",
-          "published_at": "2026-12-14T11:48:32+00:00"
         }
       ]
     },
@@ -1088,7 +1024,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T18:35:22+00:00",
-      "updated_at": "2026-12-17T12:27:49.392740+00:00",
+      "updated_at": "2026-12-17T15:31:06.334203+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1129,7 +1065,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T17:03:26+00:00",
-      "updated_at": "2026-12-17T12:27:49.392748+00:00",
+      "updated_at": "2026-12-17T15:31:06.334211+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1170,7 +1106,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:18:59+00:00",
-      "updated_at": "2026-12-17T12:27:49.392754+00:00",
+      "updated_at": "2026-12-17T15:31:06.334220+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1214,7 +1150,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T10:33:42+00:00",
-      "updated_at": "2026-12-17T12:27:49.392770+00:00",
+      "updated_at": "2026-12-17T15:31:06.334228+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1225,8 +1161,8 @@
       ]
     },
     {
-      "id": "ed7bb1f412ce26b0",
-      "signature": "ed7bb1f412ce26b0",
+      "id": "28e5feaa95565d77",
+      "signature": "28e5feaa95565d77",
       "labels": [
         "複数社一致"
       ],
@@ -1238,17 +1174,29 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Trump vetoes Epstein bill requiring release of more files",
-      "source_count": 4,
+      "title": "Trump vetoes Epstein files bill, rejecting calls for transparency and daring Congress to override",
+      "source_count": 6,
       "regions": [
         "アメリカ",
         "世界"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-17T12:15:00+00:00",
-      "updated_at": "2026-12-17T12:27:49.392787+00:00",
+      "latest_at": "2026-12-17T13:55:50+00:00",
+      "updated_at": "2026-12-17T15:31:06.334260+00:00",
       "sources": [
+        {
+          "source": "Las Vegas Review-Journal",
+          "title": "Trump vetoes Epstein files bill, rejecting calls for transparency and daring Congress to override",
+          "url": "https://www.reviewjournal.com/news/politics-and-government/trump-vetoes-epstein-files-bill-rejecting-calls-for-transparency-and-daring-congress-to-override-3928178/",
+          "published_at": "2026-12-17T13:55:50+00:00"
+        },
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Trump vetoes bill requiring release of more Epstein files",
+          "url": "https://www.staradvertiser.com/2026/12/17/breaking-news/trump-vetoes-bill-requiring-release-of-more-epstein-files/",
+          "published_at": "2026-12-17T12:45:00+00:00"
+        },
         {
           "source": "St. Louis Post-Dispatch",
           "title": "Trump vetoes Epstein bill requiring release of more files",
@@ -1282,8 +1230,53 @@
       ]
     },
     {
-      "id": "9c4a0c787916485a",
-      "signature": "9c4a0c787916485a",
+      "id": "fc3bc1021238ddd3",
+      "signature": "fc3bc1021238ddd3",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "House moves quickly to override Trump’s veto of the Epstein transparency bill",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-17T14:55:32+00:00",
+      "updated_at": "2026-12-17T15:31:06.334278+00:00",
+      "sources": [
+        {
+          "source": "Bangor Daily News",
+          "title": "House moves quickly to override Trump’s veto of the Epstein transparency bill",
+          "url": "https://www.bangordailynews.com/2026/12/17/nation/house-moves-quickly-to-override-trumps-veto-of-the-epstein-transparency-bill/",
+          "published_at": "2026-12-17T14:55:32+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "LIVE: US Congress debates overruling Trump veto against Epstein bill",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/live-trump-vows-repeated-vetoes-against-epstein-files-transparency-bills?traffic_source=rss",
+          "published_at": "2026-12-17T14:00:16+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Trump defends decision to veto Epstein bill",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/trump-defends-decision-to-veto-epstein-bill?traffic_source=rss",
+          "published_at": "2026-12-17T08:37:10+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8cdb2fc77fc6e088",
+      "signature": "8cdb2fc77fc6e088",
       "labels": [
         "複数社一致"
       ],
@@ -1303,7 +1296,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-17T12:25:27+00:00",
-      "updated_at": "2026-12-17T12:27:49.392797+00:00",
+      "updated_at": "2026-12-17T15:31:06.334294+00:00",
       "sources": [
         {
           "source": "Portland Press Herald",
@@ -1312,110 +1305,16 @@
           "published_at": "2026-12-17T12:25:27+00:00"
         },
         {
+          "source": "Portland Press Herald",
+          "title": "‘Device of concern’ found at UMaine amid bomb threat",
+          "url": "https://www.pressherald.com/2026/12/17/bomb-threat-reported-at-umaine-2/",
+          "published_at": "2026-12-17T12:25:27+00:00"
+        },
+        {
           "source": "Bangor Daily News",
-          "title": "Bomb threat closes UMaine campus",
+          "title": "UMaine students will be evacuated to Husson amid bomb threat",
           "url": "https://www.bangordailynews.com/2026/12/17/bangor/bangor-police-courts/orono-maine-umaine-bomb-threat-alert/",
           "published_at": "2026-12-17T11:39:01+00:00"
-        }
-      ]
-    },
-    {
-      "id": "3dc7382106542d4b",
-      "signature": "3dc7382106542d4b",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Meet the 2026 All-Metro fall softball team",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-17T11:45:00+00:00",
-      "updated_at": "2026-12-17T12:27:49.392806+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Meet the 2026 All-Metro fall softball team",
-          "url": "https://www.stltoday.com/sports/high-school/all-metro/softball-fall/article_8fc4d154-dd40-42b3-bde0-26ec50f04ec4.html",
-          "published_at": "2026-12-17T11:45:00+00:00"
-        },
-        {
-          "source": "Las Vegas Review-Journal",
-          "title": "Meet the 2026 Nevada Preps All-Southern Nevada girls soccer team",
-          "url": "https://www.reviewjournal.com/nevada-preps/meet-the-2026-nevada-preps-all-southern-nevada-girls-soccer-team-3927947/",
-          "published_at": "2026-12-17T01:15:33+00:00"
-        }
-      ]
-    },
-    {
-      "id": "7c8cfe1c0db1247e",
-      "signature": "7c8cfe1c0db1247e",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Scoreboard – December 17, 2026",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-17T10:05:31+00:00",
-      "updated_at": "2026-12-17T12:27:49.392825+00:00",
-      "sources": [
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Scoreboard – December 17, 2026",
-          "url": "https://www.staradvertiser.com/2026/12/17/sports/scoreboard-december-17-2026/",
-          "published_at": "2026-12-17T10:05:31+00:00"
-        },
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Television and radio – December 17, 2026",
-          "url": "https://www.staradvertiser.com/2026/12/17/sports/television-and-radio-december-17-2026/",
-          "published_at": "2026-12-17T10:05:28+00:00"
-        },
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Editorial cartoon for Thursday, December 17, 2026",
-          "url": "https://www.staradvertiser.com/2026/12/17/editorial/editorial-cartoons/editorial-cartoon-for-thursday-december-17-2026/",
-          "published_at": "2026-12-17T10:05:00+00:00"
-        },
-        {
-          "source": "The Post and Courier",
-          "title": "Dear Abby for December 17, 2026",
-          "url": "https://www.postandcourier.com/features/dear-abby-for-december-17-2026/article_d41c1c5e-83a4-480c-9146-46d0902f4201.html",
-          "published_at": "2026-12-17T05:00:00+00:00"
-        },
-        {
-          "source": "The Post and Courier",
-          "title": "Deaths and Funerals for Thursday, December 17, 2026",
-          "url": "https://www.postandcourier.com/news/obituaries/deaths-and-funerals-for-thursday-december-17-2026/article_0c860b06-2543-4d80-9cb5-f5e8661ad035.html",
-          "published_at": "2026-12-17T05:00:00+00:00"
-        },
-        {
-          "source": "The Post and Courier",
-          "title": "Deaths Summary for Thurday, December 17, 2026",
-          "url": "https://www.postandcourier.com/news/obituaries/deaths-summary-for-thurday-december-17-2026/article_e8b8013a-b132-4612-946e-826366e1f94c.html",
-          "published_at": "2026-12-17T05:00:00+00:00"
         }
       ]
     },
@@ -1442,7 +1341,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-17T09:00:00+00:00",
-      "updated_at": "2026-12-17T12:27:49.392835+00:00",
+      "updated_at": "2026-12-17T15:31:06.334309+00:00",
       "sources": [
         {
           "source": "The Post and Courier",
@@ -1455,45 +1354,6 @@
           "title": "New York AG probes Nvidia board on CEO’s affair",
           "url": "https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair?traffic_source=rss",
           "published_at": "2026-12-16T19:24:52+00:00"
-        }
-      ]
-    },
-    {
-      "id": "2db246a653482343",
-      "signature": "2db246a653482343",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "US plans to end deportation protections for Sudanese nationals",
-      "source_count": 2,
-      "regions": [
-        "アフリカ",
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-17T02:00:21+00:00",
-      "updated_at": "2026-12-17T12:27:49.392844+00:00",
-      "sources": [
-        {
-          "source": "BBC Africa",
-          "title": "US plans to end deportation protections for Sudanese nationals",
-          "url": "https://www.bbc.co.uk/news/articles/cwe899ypnm4qo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-17T02:00:21+00:00"
-        },
-        {
-          "source": "Anchorage Daily News",
-          "title": "Trump administration is ending temporary deportation protections for Sudanese nationals",
-          "url": "https://www.adn.com/nation-world/2026/12/16/trump-administration-is-ending-temporary-deportation-protections-for-sudanese-nationals/",
-          "published_at": "2026-12-17T01:47:45+00:00"
         }
       ]
     },
@@ -1530,7 +1390,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-16T17:45:34+00:00",
-      "updated_at": "2026-12-17T12:27:49.392853+00:00",
+      "updated_at": "2026-12-17T15:31:06.334323+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1581,7 +1441,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-16T14:22:58+00:00",
-      "updated_at": "2026-12-17T12:27:49.392865+00:00",
+      "updated_at": "2026-12-17T15:31:06.334339+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1635,7 +1495,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-16T06:00:47+00:00",
-      "updated_at": "2026-12-17T12:27:49.392874+00:00",
+      "updated_at": "2026-12-17T15:31:06.334352+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1680,7 +1540,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-15T17:32:27+00:00",
-      "updated_at": "2026-12-17T12:27:49.392883+00:00",
+      "updated_at": "2026-12-17T15:31:06.334364+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
