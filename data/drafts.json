@@ -1,16 +1,16 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-17T09:33:56.836255+00:00",
+  "generated_at": "2026-12-17T12:27:49.392885+00:00",
   "api_usage": {
     "date": "2026-12-17",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 39,
+  "count": 40,
   "drafts": [
     {
-      "id": "03eb610fea156547",
-      "signature": "03eb610fea156547",
+      "id": "b1a5a27fbba3a4ba",
+      "signature": "b1a5a27fbba3a4ba",
       "labels": [
         "単独報道"
       ],
@@ -22,7 +22,41 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Nepal demands probe after Israeli attack kills UN peacekeepers in Syria",
+      "title": "Gaza girl, 8, finally got a bionic hand. Israel seized its battery",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Jordan"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-17T10:22:54+00:00",
+      "updated_at": "2026-12-17T12:27:49.392523+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Gaza girl, 8, finally got a bionic hand. Israel seized its battery",
+          "url": "https://www.aljazeera.com/news/2026/12/17/gaza-girl-8-finally-got-a-bionic-hand-israel-seized-its-battery?traffic_source=rss",
+          "published_at": "2026-12-17T10:22:54+00:00"
+        }
+      ]
+    },
+    {
+      "id": "a2d6c12b6869989d",
+      "signature": "a2d6c12b6869989d",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
       "source_count": 1,
       "regions": [
         "世界"
@@ -31,9 +65,15 @@
         "Nepal"
       ],
       "priority": true,
-      "latest_at": "2026-12-17T08:35:06+00:00",
-      "updated_at": "2026-12-17T09:33:56.835645+00:00",
+      "latest_at": "2026-12-17T10:07:29+00:00",
+      "updated_at": "2026-12-17T12:27:49.392557+00:00",
       "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
+          "url": "https://www.aljazeera.com/news/2026/12/17/strike-on-un-peacekeepers-why-are-israeli-troops-in-syria?traffic_source=rss",
+          "published_at": "2026-12-17T10:07:29+00:00"
+        },
         {
           "source": "Al Jazeera English",
           "title": "Nepal demands probe after Israeli attack kills UN peacekeepers in Syria",
@@ -61,6 +101,40 @@
       ]
     },
     {
+      "id": "42685595c52b02b7",
+      "signature": "42685595c52b02b7",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Uganda"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-17T09:45:09+00:00",
+      "updated_at": "2026-12-17T12:27:49.392567+00:00",
+      "sources": [
+        {
+          "source": "The Guardian World",
+          "title": "Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws",
+          "url": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws",
+          "published_at": "2026-12-17T09:45:09+00:00"
+        }
+      ]
+    },
+    {
       "id": "cbb0af631e3c284f",
       "signature": "cbb0af631e3c284f",
       "labels": [
@@ -84,7 +158,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T08:09:15+00:00",
-      "updated_at": "2026-12-17T09:33:56.835673+00:00",
+      "updated_at": "2026-12-17T12:27:49.392577+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -118,7 +192,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T08:02:31+00:00",
-      "updated_at": "2026-12-17T09:33:56.835690+00:00",
+      "updated_at": "2026-12-17T12:27:49.392585+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -152,7 +226,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T05:40:54+00:00",
-      "updated_at": "2026-12-17T09:33:56.835704+00:00",
+      "updated_at": "2026-12-17T12:27:49.392592+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -193,7 +267,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T17:57:44+00:00",
-      "updated_at": "2026-12-17T09:33:56.835720+00:00",
+      "updated_at": "2026-12-17T12:27:49.392599+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -233,7 +307,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T14:25:59+00:00",
-      "updated_at": "2026-12-17T09:33:56.835735+00:00",
+      "updated_at": "2026-12-17T12:27:49.392610+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -273,7 +347,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T07:38:40+00:00",
-      "updated_at": "2026-12-17T09:33:56.835750+00:00",
+      "updated_at": "2026-12-17T12:27:49.392617+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -313,7 +387,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T22:40:47+00:00",
-      "updated_at": "2026-12-17T09:33:56.835766+00:00",
+      "updated_at": "2026-12-17T12:27:49.392625+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -353,7 +427,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T17:32:59+00:00",
-      "updated_at": "2026-12-17T09:33:56.835780+00:00",
+      "updated_at": "2026-12-17T12:27:49.392631+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -395,7 +469,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T11:37:02+00:00",
-      "updated_at": "2026-12-17T09:33:56.835792+00:00",
+      "updated_at": "2026-12-17T12:27:49.392639+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -436,7 +510,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T08:00:12+00:00",
-      "updated_at": "2026-12-17T09:33:56.835804+00:00",
+      "updated_at": "2026-12-17T12:27:49.392645+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -477,7 +551,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T06:15:15+00:00",
-      "updated_at": "2026-12-17T09:33:56.835827+00:00",
+      "updated_at": "2026-12-17T12:27:49.392655+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -524,7 +598,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T02:22:15+00:00",
-      "updated_at": "2026-12-17T09:33:56.835841+00:00",
+      "updated_at": "2026-12-17T12:27:49.392662+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -565,7 +639,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T02:03:09+00:00",
-      "updated_at": "2026-12-17T09:33:56.835853+00:00",
+      "updated_at": "2026-12-17T12:27:49.392668+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -606,7 +680,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T00:33:48+00:00",
-      "updated_at": "2026-12-17T09:33:56.835864+00:00",
+      "updated_at": "2026-12-17T12:27:49.392674+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -647,7 +721,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T21:30:34+00:00",
-      "updated_at": "2026-12-17T09:33:56.835880+00:00",
+      "updated_at": "2026-12-17T12:27:49.392684+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -693,7 +767,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T21:26:00+00:00",
-      "updated_at": "2026-12-17T09:33:56.835892+00:00",
+      "updated_at": "2026-12-17T12:27:49.392690+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -734,7 +808,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T20:17:31+00:00",
-      "updated_at": "2026-12-17T09:33:56.835903+00:00",
+      "updated_at": "2026-12-17T12:27:49.392696+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -774,7 +848,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T18:51:56+00:00",
-      "updated_at": "2026-12-17T09:33:56.835914+00:00",
+      "updated_at": "2026-12-17T12:27:49.392703+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -813,7 +887,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T17:53:53+00:00",
-      "updated_at": "2026-12-17T09:33:56.835929+00:00",
+      "updated_at": "2026-12-17T12:27:49.392710+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -855,7 +929,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T16:42:25+00:00",
-      "updated_at": "2026-12-17T09:33:56.835940+00:00",
+      "updated_at": "2026-12-17T12:27:49.392716+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -866,29 +940,18 @@
       ]
     },
     {
-      "id": "f04ef5d6fe32d978",
-      "signature": "f04ef5d6fe32d978",
+      "id": "9fee93bb00f3d121",
+      "signature": "9fee93bb00f3d121",
       "labels": [
-        "単独報道",
-        "食い違いあり"
+        "単独報道"
       ],
-      "check_status": "gemini",
-      "headline_ja": "ヒズボラ支持者らがレバノン中央銀行周辺の道路や出入り口を封鎖",
-      "summary_ja": "ヒズボラの支持者らが、ベイルートにあるレバノン中央銀行の出入り口および周辺の道路を封鎖した。この抗議活動は、親イラン組織であるヒズボラが武器に関する問題に関連して当局への圧力を維持するため、約2週間にわたって組織している集会の一環である。",
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
       "check": {
-        "agreed": [
-          "ヒズボラの支持者（または親イラン組織）が関与している点",
-          "レバノンの中央銀行が関連している点",
-          "中央銀行の出入り口や道路が封鎖された点",
-          "場所がベイルートである点"
-        ],
-        "discrepancies": [
-          "一方の報道では中央銀行の「出入り口の封鎖」とされ、もう一方の報道では「周辺の道路の封鎖」と表現されている"
-        ],
-        "unconfirmed": [
-          "抗議活動の具体的な規模や参加者数",
-          "当局側の具体的な対応や今後の見通し"
-        ]
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
       },
       "title": "Hezbollah supporters block access to Lebanon’s central bank",
       "source_count": 1,
@@ -900,19 +963,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T13:56:38+00:00",
-      "updated_at": "2026-12-17T09:33:56.835956+00:00",
+      "updated_at": "2026-12-17T12:27:49.392722+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Hezbollah supporters block access to Lebanon’s central bank",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/hezbollah-supporters-block-access-to-lebanons-central-bank?traffic_source=rss",
           "published_at": "2026-12-14T13:56:38+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Pro-Hezbollah protesters block roads near Lebanon’s central bank",
-          "url": "https://www.aljazeera.com/news/2026/12/14/pro-hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss",
-          "published_at": "2026-12-14T09:20:39+00:00"
         }
       ]
     },
@@ -948,7 +1005,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T12:23:52+00:00",
-      "updated_at": "2026-12-17T09:33:56.835969+00:00",
+      "updated_at": "2026-12-17T12:27:49.392728+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -991,53 +1048,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T11:48:32+00:00",
-      "updated_at": "2026-12-17T09:33:56.835980+00:00",
+      "updated_at": "2026-12-17T12:27:49.392734+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Hospital struck in Taiz as fighting intensifies across Yemen",
           "url": "https://www.aljazeera.com/news/2026/12/14/hospital-struck-in-taiz-as-fighting-intensifies-across-yemen?traffic_source=rss",
           "published_at": "2026-12-14T11:48:32+00:00"
-        }
-      ]
-    },
-    {
-      "id": "fdfd14fdb0325103",
-      "signature": "fdfd14fdb0325103",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "世界チェス王者ジャヴォヒル・シンダロフ選手、ウズベキスタンで盛大な歓迎を受ける",
-      "summary_ja": "ジャヴォヒル・シンダロフ選手が世界チェス選手権で優勝を果たした。その後、タシケントにて盛大な歓迎を受けた。この記事は同選手が母国で迎えられた様子を伝えている。",
-      "check": {
-        "agreed": [
-          "ジャヴォヒル・シンダロフが世界チェス選手権で優勝したこと",
-          "ウズベキスタン（タシケント）で盛大な歓迎を受けたこと"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "歓迎の具体的な規模や出席者",
-          "優勝決定から帰国・歓迎までの詳細な経緯"
-        ]
-      },
-      "title": "World chess champion Sindarov given a grand welcome back in Uzbekistan",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Uzbekistan"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-14T07:58:46+00:00",
-      "updated_at": "2026-12-17T09:33:56.835992+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "World chess champion Sindarov given a grand welcome back in Uzbekistan",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/world-chess-champion-sindarov-given-a-grand-welcome-back-in-uzbekistan?traffic_source=rss",
-          "published_at": "2026-12-14T07:58:46+00:00"
         }
       ]
     },
@@ -1071,7 +1088,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T18:35:22+00:00",
-      "updated_at": "2026-12-17T09:33:56.836004+00:00",
+      "updated_at": "2026-12-17T12:27:49.392740+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1112,7 +1129,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T17:03:26+00:00",
-      "updated_at": "2026-12-17T09:33:56.836016+00:00",
+      "updated_at": "2026-12-17T12:27:49.392748+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1153,7 +1170,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:18:59+00:00",
-      "updated_at": "2026-12-17T09:33:56.836028+00:00",
+      "updated_at": "2026-12-17T12:27:49.392754+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1197,7 +1214,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T10:33:42+00:00",
-      "updated_at": "2026-12-17T09:33:56.836039+00:00",
+      "updated_at": "2026-12-17T12:27:49.392770+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1208,8 +1225,8 @@
       ]
     },
     {
-      "id": "5e9f17dad56dcaef",
-      "signature": "5e9f17dad56dcaef",
+      "id": "ed7bb1f412ce26b0",
+      "signature": "ed7bb1f412ce26b0",
       "labels": [
         "複数社一致"
       ],
@@ -1221,68 +1238,35 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "High-speed chase uncovers $200m in stolen Nvidia chips",
-      "source_count": 3,
+      "title": "Trump vetoes Epstein bill requiring release of more files",
+      "source_count": 4,
       "regions": [
         "アメリカ",
         "世界"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-17T09:20:46+00:00",
-      "updated_at": "2026-12-17T09:33:56.836085+00:00",
+      "latest_at": "2026-12-17T12:15:00+00:00",
+      "updated_at": "2026-12-17T12:27:49.392787+00:00",
       "sources": [
         {
-          "source": "Al Jazeera English",
-          "title": "High-speed chase uncovers $200m in stolen Nvidia chips",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/high-speed-chase-uncovers-200m-in-stolen-nvidia-chips?traffic_source=rss",
-          "published_at": "2026-12-17T09:20:46+00:00"
+          "source": "St. Louis Post-Dispatch",
+          "title": "Trump vetoes Epstein bill requiring release of more files",
+          "url": "https://www.stltoday.com/news/nation-world/government-politics/article_626aa30e-4983-5b67-aea4-805ec1fea791.html",
+          "published_at": "2026-12-17T12:15:00+00:00"
         },
         {
-          "source": "Al Jazeera English",
-          "title": "California police recover $200m in stolen Nvidia chips in freeway chase",
-          "url": "https://www.aljazeera.com/news/2026/12/17/california-police-recover-200m-in-stolen-nvidia-chips-in-freeway-chase?traffic_source=rss",
-          "published_at": "2026-12-17T05:01:19+00:00"
-        },
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "California police nab more than $200M in stolen Nvidia chips",
-          "url": "https://www.staradvertiser.com/2026/12/16/breaking-news/california-police-nab-more-than-200m-in-stolen-nvidia-chips/",
-          "published_at": "2026-12-16T22:30:00+00:00"
+          "source": "The Philadelphia Inquirer",
+          "title": "Trump vetoes Jeffrey Epstein files bill, rejecting bipartisan demands for more transparency",
+          "url": "https://www.inquirer.com/politics/nation/trump-epstein-records-release-congress-20261217.html",
+          "published_at": "2026-12-17T11:43:13+00:00"
         },
         {
           "source": "Anchorage Daily News",
-          "title": "California police chase uncovers more than $200M worth of stolen Nvidia chips",
-          "url": "https://www.adn.com/nation-world/2026/12/16/california-police-chase-uncovers-more-than-200m-worth-of-stolen-nvidia-chips/",
-          "published_at": "2026-12-16T22:28:54+00:00"
-        }
-      ]
-    },
-    {
-      "id": "057aafc2ea28e78c",
-      "signature": "057aafc2ea28e78c",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Trump vetoes Epstein files bill: What happens next?",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-17T09:22:55+00:00",
-      "updated_at": "2026-12-17T09:33:56.836108+00:00",
-      "sources": [
+          "title": "Trump vetoes Epstein files bill, rejecting calls for transparency and daring Congress to override",
+          "url": "https://www.adn.com/nation-world/2026/12/17/trump-vetoes-epstein-files-bill-rejecting-calls-for-transparency-and-daring-congress-to-override/",
+          "published_at": "2026-12-17T10:40:18+00:00"
+        },
         {
           "source": "Al Jazeera English",
           "title": "Trump vetoes Epstein files bill: What happens next?",
@@ -1290,16 +1274,148 @@
           "published_at": "2026-12-17T09:22:55+00:00"
         },
         {
-          "source": "The Philadelphia Inquirer",
-          "title": "Trump vetoes Jeffrey Epstein files bill, rejecting bipartisan demands for more transparency",
-          "url": "https://www.inquirer.com/politics/nation/trump-epstein-records-release-congress-20261217.html",
-          "published_at": "2026-12-17T05:20:33+00:00"
-        },
-        {
           "source": "Al Jazeera English",
           "title": "Trump vetoes Epstein Bill minutes before midnight deadline",
           "url": "https://www.aljazeera.com/news/2026/12/17/trump-vetos-epstein-bill?traffic_source=rss",
           "published_at": "2026-12-17T05:09:15+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9c4a0c787916485a",
+      "signature": "9c4a0c787916485a",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Bomb threat reported at UMaine",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-17T12:25:27+00:00",
+      "updated_at": "2026-12-17T12:27:49.392797+00:00",
+      "sources": [
+        {
+          "source": "Portland Press Herald",
+          "title": "Bomb threat reported at UMaine",
+          "url": "https://www.pressherald.com/2026/12/17/bomb-threat-reported-at-umaine/",
+          "published_at": "2026-12-17T12:25:27+00:00"
+        },
+        {
+          "source": "Bangor Daily News",
+          "title": "Bomb threat closes UMaine campus",
+          "url": "https://www.bangordailynews.com/2026/12/17/bangor/bangor-police-courts/orono-maine-umaine-bomb-threat-alert/",
+          "published_at": "2026-12-17T11:39:01+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3dc7382106542d4b",
+      "signature": "3dc7382106542d4b",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Meet the 2026 All-Metro fall softball team",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-17T11:45:00+00:00",
+      "updated_at": "2026-12-17T12:27:49.392806+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Meet the 2026 All-Metro fall softball team",
+          "url": "https://www.stltoday.com/sports/high-school/all-metro/softball-fall/article_8fc4d154-dd40-42b3-bde0-26ec50f04ec4.html",
+          "published_at": "2026-12-17T11:45:00+00:00"
+        },
+        {
+          "source": "Las Vegas Review-Journal",
+          "title": "Meet the 2026 Nevada Preps All-Southern Nevada girls soccer team",
+          "url": "https://www.reviewjournal.com/nevada-preps/meet-the-2026-nevada-preps-all-southern-nevada-girls-soccer-team-3927947/",
+          "published_at": "2026-12-17T01:15:33+00:00"
+        }
+      ]
+    },
+    {
+      "id": "7c8cfe1c0db1247e",
+      "signature": "7c8cfe1c0db1247e",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Scoreboard – December 17, 2026",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-17T10:05:31+00:00",
+      "updated_at": "2026-12-17T12:27:49.392825+00:00",
+      "sources": [
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Scoreboard – December 17, 2026",
+          "url": "https://www.staradvertiser.com/2026/12/17/sports/scoreboard-december-17-2026/",
+          "published_at": "2026-12-17T10:05:31+00:00"
+        },
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Television and radio – December 17, 2026",
+          "url": "https://www.staradvertiser.com/2026/12/17/sports/television-and-radio-december-17-2026/",
+          "published_at": "2026-12-17T10:05:28+00:00"
+        },
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Editorial cartoon for Thursday, December 17, 2026",
+          "url": "https://www.staradvertiser.com/2026/12/17/editorial/editorial-cartoons/editorial-cartoon-for-thursday-december-17-2026/",
+          "published_at": "2026-12-17T10:05:00+00:00"
+        },
+        {
+          "source": "The Post and Courier",
+          "title": "Dear Abby for December 17, 2026",
+          "url": "https://www.postandcourier.com/features/dear-abby-for-december-17-2026/article_d41c1c5e-83a4-480c-9146-46d0902f4201.html",
+          "published_at": "2026-12-17T05:00:00+00:00"
+        },
+        {
+          "source": "The Post and Courier",
+          "title": "Deaths and Funerals for Thursday, December 17, 2026",
+          "url": "https://www.postandcourier.com/news/obituaries/deaths-and-funerals-for-thursday-december-17-2026/article_0c860b06-2543-4d80-9cb5-f5e8661ad035.html",
+          "published_at": "2026-12-17T05:00:00+00:00"
+        },
+        {
+          "source": "The Post and Courier",
+          "title": "Deaths Summary for Thurday, December 17, 2026",
+          "url": "https://www.postandcourier.com/news/obituaries/deaths-summary-for-thurday-december-17-2026/article_e8b8013a-b132-4612-946e-826366e1f94c.html",
+          "published_at": "2026-12-17T05:00:00+00:00"
         }
       ]
     },
@@ -1326,7 +1442,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-17T09:00:00+00:00",
-      "updated_at": "2026-12-17T09:33:56.836125+00:00",
+      "updated_at": "2026-12-17T12:27:49.392835+00:00",
       "sources": [
         {
           "source": "The Post and Courier",
@@ -1339,56 +1455,6 @@
           "title": "New York AG probes Nvidia board on CEO’s affair",
           "url": "https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair?traffic_source=rss",
           "published_at": "2026-12-16T19:24:52+00:00"
-        }
-      ]
-    },
-    {
-      "id": "f5dc30c8a6fe35e2",
-      "signature": "f5dc30c8a6fe35e2",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Dear Abby for December 17, 2026",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-17T05:00:00+00:00",
-      "updated_at": "2026-12-17T09:33:56.836149+00:00",
-      "sources": [
-        {
-          "source": "The Post and Courier",
-          "title": "Dear Abby for December 17, 2026",
-          "url": "https://www.postandcourier.com/features/dear-abby-for-december-17-2026/article_d41c1c5e-83a4-480c-9146-46d0902f4201.html",
-          "published_at": "2026-12-17T05:00:00+00:00"
-        },
-        {
-          "source": "The Post and Courier",
-          "title": "Deaths and Funerals for Thursday, December 17, 2026",
-          "url": "https://www.postandcourier.com/news/obituaries/deaths-and-funerals-for-thursday-december-17-2026/article_0c860b06-2543-4d80-9cb5-f5e8661ad035.html",
-          "published_at": "2026-12-17T05:00:00+00:00"
-        },
-        {
-          "source": "The Post and Courier",
-          "title": "Deaths Summary for Thurday, December 17, 2026",
-          "url": "https://www.postandcourier.com/news/obituaries/deaths-summary-for-thurday-december-17-2026/article_e8b8013a-b132-4612-946e-826366e1f94c.html",
-          "published_at": "2026-12-17T05:00:00+00:00"
-        },
-        {
-          "source": "Wisconsin State Journal",
-          "title": "Local digest for Thursday, Dec. 17, 2026",
-          "url": "https://madison.com/article_10aad2a4-536d-4392-ace2-d36e69387845.html",
-          "published_at": "2026-12-16T22:49:00+00:00"
         }
       ]
     },
@@ -1415,7 +1481,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-17T02:00:21+00:00",
-      "updated_at": "2026-12-17T09:33:56.836166+00:00",
+      "updated_at": "2026-12-17T12:27:49.392844+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1464,7 +1530,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-16T17:45:34+00:00",
-      "updated_at": "2026-12-17T09:33:56.836181+00:00",
+      "updated_at": "2026-12-17T12:27:49.392853+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1515,7 +1581,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-16T14:22:58+00:00",
-      "updated_at": "2026-12-17T09:33:56.836203+00:00",
+      "updated_at": "2026-12-17T12:27:49.392865+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1569,7 +1635,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-16T06:00:47+00:00",
-      "updated_at": "2026-12-17T09:33:56.836219+00:00",
+      "updated_at": "2026-12-17T12:27:49.392874+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1614,7 +1680,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-15T17:32:27+00:00",
-      "updated_at": "2026-12-17T09:33:56.836235+00:00",
+      "updated_at": "2026-12-17T12:27:49.392883+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1627,56 +1693,6 @@
           "title": "UN rights chief decries death toll of nearly 300 in Haiti anti-gang drive",
           "url": "https://www.aljazeera.com/news/2026/12/15/un-rights-chief-decries-death-toll-of-nearly-300-in-haiti-anti-gang-drive?traffic_source=rss",
           "published_at": "2026-12-15T16:54:51+00:00"
-        }
-      ]
-    },
-    {
-      "id": "3e26b7a62e26acf8",
-      "signature": "3e26b7a62e26acf8",
-      "labels": [
-        "複数社一致",
-        "食い違いあり"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "ベネズエラ、政治犯ら1,000人超の大統領恩赦を発表",
-      "summary_ja": "ベネズエラで1,000人を超える政治犯や政治的抗議活動で拘束された人々を対象とした大統領恩赦が発表された。暫定指導者であるデルシー・ロドリゲス氏が月曜日の夜に発表し、釈放が開始される見通しとなった。人権擁護団体によれば、令状発布後の数時間で141人以上がすでに釈放されたことが確認されている。マルコ・ルビオ氏もこの解放を歓迎している。",
-      "check": {
-        "agreed": [
-          "ベネズエラで1,000人を超える政治囚・拘束者に対する大統領恩赦が発表されたこと",
-          "恩赦に基づく釈放が開始されたこと"
-        ],
-        "discrepancies": [
-          "デルシー・ロドリゲス氏の役職について、ガーディアン紙は「暫定大統領（interim president）」および「暫定リーダー」と報じているが、BBCの記事内では直接役職名が明記されていない",
-          "恩赦の対象者数について、ガーディアン紙は約1,200人と報じている一方、BBCは1,000人以上としている",
-          "釈放された人数について、BBCは141人以上が数時間以内に釈放されたと伝えているが、ガーディアン紙の記事本文では数に関する具体的な人数が一部異なる"
-        ],
-        "unconfirmed": [
-          "今後さらに何人の政治囚が実際に釈放されるのかという点",
-          "今回の恩赦の最終的な対象者全体の正確な内訳"
-        ]
-      },
-      "title": "Venezuela announces presidential pardon for more than 1,000 political prisoners",
-      "source_count": 2,
-      "regions": [
-        "世界",
-        "中南米"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-15T13:52:00+00:00",
-      "updated_at": "2026-12-17T09:33:56.836251+00:00",
-      "sources": [
-        {
-          "source": "The Guardian World",
-          "title": "Venezuela announces presidential pardon for more than 1,000 political prisoners",
-          "url": "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon",
-          "published_at": "2026-12-15T13:52:00+00:00"
-        },
-        {
-          "source": "BBC Latin America",
-          "title": "Venezuela pardons more than 1,000 people detained over political protests",
-          "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-15T11:21:45+00:00"
         }
       ]
     }
