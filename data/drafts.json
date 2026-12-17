@@ -1,13 +1,133 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-17T06:33:33.280987+00:00",
+  "generated_at": "2026-12-17T09:33:56.836255+00:00",
   "api_usage": {
     "date": "2026-12-17",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 35,
+  "count": 39,
   "drafts": [
+    {
+      "id": "03eb610fea156547",
+      "signature": "03eb610fea156547",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Nepal demands probe after Israeli attack kills UN peacekeepers in Syria",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Nepal"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-17T08:35:06+00:00",
+      "updated_at": "2026-12-17T09:33:56.835645+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Nepal demands probe after Israeli attack kills UN peacekeepers in Syria",
+          "url": "https://www.aljazeera.com/news/2026/12/17/nepal-demands-probe-after-israeli-attack-kills-un-peacekeepers-in-syria?traffic_source=rss",
+          "published_at": "2026-12-17T08:35:06+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Outrage after Israeli strike on UN facility in Syria kills four",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/outrage-after-israeli-strike-on-un-facility-in-syria-kills-four?traffic_source=rss",
+          "published_at": "2026-12-17T00:21:08+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Israeli strike kills four UN peacekeepers in Syria: What we know",
+          "url": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know?traffic_source=rss",
+          "published_at": "2026-12-16T20:08:52+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Live: Israeli shelling of UN position in Syria kills, wounds peacekeepers",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss",
+          "published_at": "2026-12-16T16:20:50+00:00"
+        }
+      ]
+    },
+    {
+      "id": "cbb0af631e3c284f",
+      "signature": "cbb0af631e3c284f",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Lebanon: Restoring sovereignty and securing justice",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Lebanon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-17T08:09:15+00:00",
+      "updated_at": "2026-12-17T09:33:56.835673+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Lebanon: Restoring sovereignty and securing justice",
+          "url": "https://www.aljazeera.com/opinions/2026/12/17/lebanon-restoring-sovereignty-and-securing-justice?traffic_source=rss",
+          "published_at": "2026-12-17T08:09:15+00:00"
+        }
+      ]
+    },
+    {
+      "id": "5d9f3d3b139250d6",
+      "signature": "5d9f3d3b139250d6",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "FIFA confirms all six host countries automatically qualify for the 2030 World Cup",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Uruguay"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-17T08:02:31+00:00",
+      "updated_at": "2026-12-17T09:33:56.835690+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "FIFA confirms all six host countries automatically qualify for the 2030 World Cup",
+          "url": "https://www.aljazeera.com/sports/2026/12/17/fifa-confirms-all-six-host-countries-automatically-qualify-for-the-2030-world-cup?traffic_source=rss",
+          "published_at": "2026-12-17T08:02:31+00:00"
+        }
+      ]
+    },
     {
       "id": "c7ad0e845bdbc025",
       "signature": "c7ad0e845bdbc025",
@@ -32,7 +152,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T05:40:54+00:00",
-      "updated_at": "2026-12-17T06:33:32.494141+00:00",
+      "updated_at": "2026-12-17T09:33:56.835704+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -73,7 +193,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T17:57:44+00:00",
-      "updated_at": "2026-12-17T06:33:33.280612+00:00",
+      "updated_at": "2026-12-17T09:33:56.835720+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -113,7 +233,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T14:25:59+00:00",
-      "updated_at": "2026-12-17T06:33:33.280645+00:00",
+      "updated_at": "2026-12-17T09:33:56.835735+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -146,17 +266,17 @@
       "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
       "source_count": 1,
       "regions": [
-        "アフリカ"
+        "ヨーロッパ"
       ],
       "countries": [
         "Rwanda"
       ],
       "priority": true,
       "latest_at": "2026-12-16T07:38:40+00:00",
-      "updated_at": "2026-12-17T06:33:33.280658+00:00",
+      "updated_at": "2026-12-17T09:33:56.835750+00:00",
       "sources": [
         {
-          "source": "BBC Africa",
+          "source": "BBC Europe",
           "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
           "url": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-16T07:38:40+00:00"
@@ -193,7 +313,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T22:40:47+00:00",
-      "updated_at": "2026-12-17T06:33:33.280670+00:00",
+      "updated_at": "2026-12-17T09:33:56.835766+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -233,7 +353,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T17:32:59+00:00",
-      "updated_at": "2026-12-17T06:33:33.280679+00:00",
+      "updated_at": "2026-12-17T09:33:56.835780+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -275,7 +395,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T11:37:02+00:00",
-      "updated_at": "2026-12-17T06:33:33.280687+00:00",
+      "updated_at": "2026-12-17T09:33:56.835792+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -316,7 +436,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T08:00:12+00:00",
-      "updated_at": "2026-12-17T06:33:33.280701+00:00",
+      "updated_at": "2026-12-17T09:33:56.835804+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -357,7 +477,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T06:15:15+00:00",
-      "updated_at": "2026-12-17T06:33:33.280714+00:00",
+      "updated_at": "2026-12-17T09:33:56.835827+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -404,7 +524,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T02:22:15+00:00",
-      "updated_at": "2026-12-17T06:33:33.280722+00:00",
+      "updated_at": "2026-12-17T09:33:56.835841+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -445,7 +565,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T02:03:09+00:00",
-      "updated_at": "2026-12-17T06:33:33.280730+00:00",
+      "updated_at": "2026-12-17T09:33:56.835853+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -486,7 +606,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T00:33:48+00:00",
-      "updated_at": "2026-12-17T06:33:33.280738+00:00",
+      "updated_at": "2026-12-17T09:33:56.835864+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -527,7 +647,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T21:30:34+00:00",
-      "updated_at": "2026-12-17T06:33:33.280750+00:00",
+      "updated_at": "2026-12-17T09:33:56.835880+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -573,7 +693,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T21:26:00+00:00",
-      "updated_at": "2026-12-17T06:33:33.280758+00:00",
+      "updated_at": "2026-12-17T09:33:56.835892+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -614,7 +734,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T20:17:31+00:00",
-      "updated_at": "2026-12-17T06:33:33.280767+00:00",
+      "updated_at": "2026-12-17T09:33:56.835903+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -654,7 +774,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T18:51:56+00:00",
-      "updated_at": "2026-12-17T06:33:33.280774+00:00",
+      "updated_at": "2026-12-17T09:33:56.835914+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -693,7 +813,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T17:53:53+00:00",
-      "updated_at": "2026-12-17T06:33:33.280781+00:00",
+      "updated_at": "2026-12-17T09:33:56.835929+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -735,7 +855,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T16:42:25+00:00",
-      "updated_at": "2026-12-17T06:33:33.280789+00:00",
+      "updated_at": "2026-12-17T09:33:56.835940+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -780,7 +900,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T13:56:38+00:00",
-      "updated_at": "2026-12-17T06:33:33.280799+00:00",
+      "updated_at": "2026-12-17T09:33:56.835956+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -828,7 +948,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T12:23:52+00:00",
-      "updated_at": "2026-12-17T06:33:33.280807+00:00",
+      "updated_at": "2026-12-17T09:33:56.835969+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -871,7 +991,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T11:48:32+00:00",
-      "updated_at": "2026-12-17T06:33:33.280814+00:00",
+      "updated_at": "2026-12-17T09:33:56.835980+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -911,7 +1031,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T07:58:46+00:00",
-      "updated_at": "2026-12-17T06:33:33.280822+00:00",
+      "updated_at": "2026-12-17T09:33:56.835992+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -951,7 +1071,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T18:35:22+00:00",
-      "updated_at": "2026-12-17T06:33:33.280829+00:00",
+      "updated_at": "2026-12-17T09:33:56.836004+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -992,7 +1112,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T17:03:26+00:00",
-      "updated_at": "2026-12-17T06:33:33.280837+00:00",
+      "updated_at": "2026-12-17T09:33:56.836016+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1033,7 +1153,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:18:59+00:00",
-      "updated_at": "2026-12-17T06:33:33.280845+00:00",
+      "updated_at": "2026-12-17T09:33:56.836028+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1077,7 +1197,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T10:33:42+00:00",
-      "updated_at": "2026-12-17T06:33:33.280853+00:00",
+      "updated_at": "2026-12-17T09:33:56.836039+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1088,8 +1208,8 @@
       ]
     },
     {
-      "id": "f67cfcfa17d26fc7",
-      "signature": "f67cfcfa17d26fc7",
+      "id": "5e9f17dad56dcaef",
+      "signature": "5e9f17dad56dcaef",
       "labels": [
         "複数社一致"
       ],
@@ -1101,7 +1221,7 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "California police recover $200m in stolen Nvidia chips in freeway chase",
+      "title": "High-speed chase uncovers $200m in stolen Nvidia chips",
       "source_count": 3,
       "regions": [
         "アメリカ",
@@ -1109,9 +1229,15 @@
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-17T05:01:19+00:00",
-      "updated_at": "2026-12-17T06:33:33.280868+00:00",
+      "latest_at": "2026-12-17T09:20:46+00:00",
+      "updated_at": "2026-12-17T09:33:56.836085+00:00",
       "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "High-speed chase uncovers $200m in stolen Nvidia chips",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/high-speed-chase-uncovers-200m-in-stolen-nvidia-chips?traffic_source=rss",
+          "published_at": "2026-12-17T09:20:46+00:00"
+        },
         {
           "source": "Al Jazeera English",
           "title": "California police recover $200m in stolen Nvidia chips in freeway chase",
@@ -1129,6 +1255,90 @@
           "title": "California police chase uncovers more than $200M worth of stolen Nvidia chips",
           "url": "https://www.adn.com/nation-world/2026/12/16/california-police-chase-uncovers-more-than-200m-worth-of-stolen-nvidia-chips/",
           "published_at": "2026-12-16T22:28:54+00:00"
+        }
+      ]
+    },
+    {
+      "id": "057aafc2ea28e78c",
+      "signature": "057aafc2ea28e78c",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Trump vetoes Epstein files bill: What happens next?",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-17T09:22:55+00:00",
+      "updated_at": "2026-12-17T09:33:56.836108+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Trump vetoes Epstein files bill: What happens next?",
+          "url": "https://www.aljazeera.com/news/2026/12/17/trump-vetoes-epstein-files-bill-what-happens-next?traffic_source=rss",
+          "published_at": "2026-12-17T09:22:55+00:00"
+        },
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Trump vetoes Jeffrey Epstein files bill, rejecting bipartisan demands for more transparency",
+          "url": "https://www.inquirer.com/politics/nation/trump-epstein-records-release-congress-20261217.html",
+          "published_at": "2026-12-17T05:20:33+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Trump vetoes Epstein Bill minutes before midnight deadline",
+          "url": "https://www.aljazeera.com/news/2026/12/17/trump-vetos-epstein-bill?traffic_source=rss",
+          "published_at": "2026-12-17T05:09:15+00:00"
+        }
+      ]
+    },
+    {
+      "id": "6608c2852cb47ed9",
+      "signature": "6608c2852cb47ed9",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "New York AG probes Nvidia board's knowledge of Huang affairs",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-17T09:00:00+00:00",
+      "updated_at": "2026-12-17T09:33:56.836125+00:00",
+      "sources": [
+        {
+          "source": "The Post and Courier",
+          "title": "New York AG probes Nvidia board's knowledge of Huang affairs",
+          "url": "https://www.postandcourier.com/nation-world/news/new-york-ag-probes-nvidia-boards-knowledge-of-huang-affairs/article_81bd6a53-4d9c-4269-b0ea-826f5d767e85.html",
+          "published_at": "2026-12-17T09:00:00+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "New York AG probes Nvidia board on CEO’s affair",
+          "url": "https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair?traffic_source=rss",
+          "published_at": "2026-12-16T19:24:52+00:00"
         }
       ]
     },
@@ -1154,7 +1364,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-17T05:00:00+00:00",
-      "updated_at": "2026-12-17T06:33:33.280887+00:00",
+      "updated_at": "2026-12-17T09:33:56.836149+00:00",
       "sources": [
         {
           "source": "The Post and Courier",
@@ -1183,48 +1393,41 @@
       ]
     },
     {
-      "id": "cfeaae011ef59b8a",
-      "signature": "cfeaae011ef59b8a",
+      "id": "2db246a653482343",
+      "signature": "2db246a653482343",
       "labels": [
-        "複数社一致",
-        "食い違いあり"
+        "複数社一致"
       ],
-      "check_status": "gemini",
-      "headline_ja": "NBA、来週にもラスベガスの新フランチャイズ承認へ",
-      "summary_ja": "複数の報道によると、NBAは来週にもラスベガスの新フランチャイズの承認を予定している。理事会がウォートン・ローリーおよびコランジェロのグループをオーナーとして承認するとみられている。ローリー夫妻はミズーリ州出身で、かつてブルースを所有していたほか、過去にはバンクーバーにあったグリズリーズを買収してセントルイスへ移転させようとした経緯がある。",
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
       "check": {
-        "agreed": [
-          "NBAが来週にもラスベガスのフランチャイズを承認する予定であること",
-          "ローリー夫妻（またはウォートン・ローリー/コランジェロ・グループ）が関与していること"
-        ],
-        "discrepancies": [
-          "St. Louis Post-Dispatchではローリー夫妻が中心として報じられている一方、Las Vegas Review-Journalではウォートン・ローリー／コランジェロのグループとしての所有が伝えられている"
-        ],
-        "unconfirmed": [
-          "承認決定が実際に来週下されるかどうか"
-        ]
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
       },
-      "title": "NBA plans to approve Lauries' Las Vegas franchise next week",
+      "title": "US plans to end deportation protections for Sudanese nationals",
       "source_count": 2,
       "regions": [
+        "アフリカ",
         "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-16T21:32:00+00:00",
-      "updated_at": "2026-12-17T06:33:33.280900+00:00",
+      "latest_at": "2026-12-17T02:00:21+00:00",
+      "updated_at": "2026-12-17T09:33:56.836166+00:00",
       "sources": [
         {
-          "source": "St. Louis Post-Dispatch",
-          "title": "NBA plans to approve Lauries' Las Vegas franchise next week",
-          "url": "https://www.stltoday.com/sports/professional/nba/article_087a05bc-371d-4a80-b2c0-0e0ef26d1030.html",
-          "published_at": "2026-12-16T21:32:00+00:00"
+          "source": "BBC Africa",
+          "title": "US plans to end deportation protections for Sudanese nationals",
+          "url": "https://www.bbc.co.uk/news/articles/cwe899ypnm4qo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-17T02:00:21+00:00"
         },
         {
-          "source": "Las Vegas Review-Journal",
-          "title": "NBA plans to approve Las Vegas franchise next week",
-          "url": "https://www.reviewjournal.com/sports/nba/nba-plans-expects-to-approve-las-vegas-franchise-next-week-3927825/",
-          "published_at": "2026-12-16T21:01:26+00:00"
+          "source": "Anchorage Daily News",
+          "title": "Trump administration is ending temporary deportation protections for Sudanese nationals",
+          "url": "https://www.adn.com/nation-world/2026/12/16/trump-administration-is-ending-temporary-deportation-protections-for-sudanese-nationals/",
+          "published_at": "2026-12-17T01:47:45+00:00"
         }
       ]
     },
@@ -1261,7 +1464,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-16T17:45:34+00:00",
-      "updated_at": "2026-12-17T06:33:33.280914+00:00",
+      "updated_at": "2026-12-17T09:33:56.836181+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1312,7 +1515,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-16T14:22:58+00:00",
-      "updated_at": "2026-12-17T06:33:33.280930+00:00",
+      "updated_at": "2026-12-17T09:33:56.836203+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1331,45 +1534,6 @@
           "title": "Russia and Ukraine conduct largest prisoner swap of war",
           "url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war?traffic_source=rss",
           "published_at": "2026-12-15T16:18:17+00:00"
-        }
-      ]
-    },
-    {
-      "id": "d6c758da440bf24d",
-      "signature": "d6c758da440bf24d",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "'Agonising wait' for families of miners trapped in India's West Bengal",
-      "source_count": 2,
-      "regions": [
-        "アジア",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-16T11:44:47+00:00",
-      "updated_at": "2026-12-17T06:33:33.280946+00:00",
-      "sources": [
-        {
-          "source": "BBC Asia",
-          "title": "'Agonising wait' for families of miners trapped in India's West Bengal",
-          "url": "https://www.bbc.co.uk/news/videos/ck7v2pg5jyq3o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-16T11:44:47+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Photos: Rescue teams race to save trapped coal miners in West Bengal, India",
-          "url": "https://www.aljazeera.com/gallery/2026/12/15/photos-rescue-teams-race-to-save-trapped-coal-miners-in-west-bengal-india?traffic_source=rss",
-          "published_at": "2026-12-15T09:46:54+00:00"
         }
       ]
     },
@@ -1405,7 +1569,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-16T06:00:47+00:00",
-      "updated_at": "2026-12-17T06:33:33.280958+00:00",
+      "updated_at": "2026-12-17T09:33:56.836219+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1450,7 +1614,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-15T17:32:27+00:00",
-      "updated_at": "2026-12-17T06:33:33.280970+00:00",
+      "updated_at": "2026-12-17T09:33:56.836235+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1500,7 +1664,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-15T13:52:00+00:00",
-      "updated_at": "2026-12-17T06:33:33.280983+00:00",
+      "updated_at": "2026-12-17T09:33:56.836251+00:00",
       "sources": [
         {
           "source": "The Guardian World",
