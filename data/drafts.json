@@ -1,13 +1,81 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-17T18:23:42.277110+00:00",
+  "generated_at": "2026-12-17T21:26:55.019264+00:00",
   "api_usage": {
     "date": "2026-12-17",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 39,
+  "count": 43,
   "drafts": [
+    {
+      "id": "c4580ede983bc23e",
+      "signature": "c4580ede983bc23e",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Police: Driver accused of crashing into Vegas home was 3x legal limit",
+      "source_count": 1,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [
+        "Guatemala"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-17T20:30:22+00:00",
+      "updated_at": "2026-12-17T21:26:55.018635+00:00",
+      "sources": [
+        {
+          "source": "Las Vegas Review-Journal",
+          "title": "Police: Driver accused of crashing into Vegas home was 3x legal limit",
+          "url": "https://www.reviewjournal.com/crime/police-driver-accused-of-crashing-into-vegas-home-was-3x-legal-limit-3928331/",
+          "published_at": "2026-12-17T20:30:22+00:00"
+        }
+      ]
+    },
+    {
+      "id": "261e033835e17101",
+      "signature": "261e033835e17101",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Food recalls for foreign objects like metal are infrequent, despite Maine bread recall",
+      "source_count": 1,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [
+        "Georgia"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-17T19:14:47+00:00",
+      "updated_at": "2026-12-17T21:26:55.018672+00:00",
+      "sources": [
+        {
+          "source": "Portland Press Herald",
+          "title": "Food recalls for foreign objects like metal are infrequent, despite Maine bread recall",
+          "url": "https://www.pressherald.com/2026/12/17/food-recalls-for-foreign-objects-like-metal-are-infrequent-despite-maine-bread-recall/",
+          "published_at": "2026-12-17T19:14:47+00:00"
+        }
+      ]
+    },
     {
       "id": "9871b8a4ab8903e9",
       "signature": "9871b8a4ab8903e9",
@@ -32,7 +100,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T17:37:09+00:00",
-      "updated_at": "2026-12-17T18:23:42.276513+00:00",
+      "updated_at": "2026-12-17T21:26:55.018712+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -96,7 +164,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T17:15:00+00:00",
-      "updated_at": "2026-12-17T18:23:42.276551+00:00",
+      "updated_at": "2026-12-17T21:26:55.018728+00:00",
       "sources": [
         {
           "source": "Tampa Bay Times",
@@ -130,7 +198,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T16:38:34+00:00",
-      "updated_at": "2026-12-17T18:23:42.276569+00:00",
+      "updated_at": "2026-12-17T21:26:55.018741+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -164,7 +232,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T16:16:57+00:00",
-      "updated_at": "2026-12-17T18:23:42.276584+00:00",
+      "updated_at": "2026-12-17T21:26:55.018752+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -198,7 +266,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T12:52:44+00:00",
-      "updated_at": "2026-12-17T18:23:42.276596+00:00",
+      "updated_at": "2026-12-17T21:26:55.018764+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -232,7 +300,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T10:22:54+00:00",
-      "updated_at": "2026-12-17T18:23:42.276608+00:00",
+      "updated_at": "2026-12-17T21:26:55.018778+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -266,7 +334,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T09:45:09+00:00",
-      "updated_at": "2026-12-17T18:23:42.276619+00:00",
+      "updated_at": "2026-12-17T21:26:55.018789+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -300,7 +368,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T08:09:15+00:00",
-      "updated_at": "2026-12-17T18:23:42.276633+00:00",
+      "updated_at": "2026-12-17T21:26:55.018799+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -334,7 +402,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T08:02:31+00:00",
-      "updated_at": "2026-12-17T18:23:42.276645+00:00",
+      "updated_at": "2026-12-17T21:26:55.018809+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -368,7 +436,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T05:40:54+00:00",
-      "updated_at": "2026-12-17T18:23:42.276655+00:00",
+      "updated_at": "2026-12-17T21:26:55.018818+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -409,7 +477,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T17:57:44+00:00",
-      "updated_at": "2026-12-17T18:23:42.276666+00:00",
+      "updated_at": "2026-12-17T21:26:55.018829+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -449,7 +517,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T14:25:59+00:00",
-      "updated_at": "2026-12-17T18:23:42.276679+00:00",
+      "updated_at": "2026-12-17T21:26:55.018841+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -489,7 +557,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T07:38:40+00:00",
-      "updated_at": "2026-12-17T18:23:42.276691+00:00",
+      "updated_at": "2026-12-17T21:26:55.018852+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -529,7 +597,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T22:40:47+00:00",
-      "updated_at": "2026-12-17T18:23:42.276702+00:00",
+      "updated_at": "2026-12-17T21:26:55.018862+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -569,7 +637,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T17:32:59+00:00",
-      "updated_at": "2026-12-17T18:23:42.276714+00:00",
+      "updated_at": "2026-12-17T21:26:55.018872+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -611,7 +679,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T11:37:02+00:00",
-      "updated_at": "2026-12-17T18:23:42.276724+00:00",
+      "updated_at": "2026-12-17T21:26:55.018882+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -652,7 +720,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T08:00:12+00:00",
-      "updated_at": "2026-12-17T18:23:42.276735+00:00",
+      "updated_at": "2026-12-17T21:26:55.018893+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -693,7 +761,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T06:15:15+00:00",
-      "updated_at": "2026-12-17T18:23:42.276752+00:00",
+      "updated_at": "2026-12-17T21:26:55.018908+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -740,7 +808,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T02:22:15+00:00",
-      "updated_at": "2026-12-17T18:23:42.276764+00:00",
+      "updated_at": "2026-12-17T21:26:55.018919+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -781,7 +849,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T02:03:09+00:00",
-      "updated_at": "2026-12-17T18:23:42.276775+00:00",
+      "updated_at": "2026-12-17T21:26:55.018928+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -822,7 +890,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T00:33:48+00:00",
-      "updated_at": "2026-12-17T18:23:42.276785+00:00",
+      "updated_at": "2026-12-17T21:26:55.018938+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -856,7 +924,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T21:30:34+00:00",
-      "updated_at": "2026-12-17T18:23:42.276802+00:00",
+      "updated_at": "2026-12-17T21:26:55.018950+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -896,7 +964,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T21:26:00+00:00",
-      "updated_at": "2026-12-17T18:23:42.276813+00:00",
+      "updated_at": "2026-12-17T21:26:55.018959+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -937,7 +1005,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T20:17:31+00:00",
-      "updated_at": "2026-12-17T18:23:42.276824+00:00",
+      "updated_at": "2026-12-17T21:26:55.018969+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -977,7 +1045,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T18:51:56+00:00",
-      "updated_at": "2026-12-17T18:23:42.276834+00:00",
+      "updated_at": "2026-12-17T21:26:55.018979+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1016,55 +1084,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T17:53:53+00:00",
-      "updated_at": "2026-12-17T18:23:42.276846+00:00",
+      "updated_at": "2026-12-17T21:26:55.018989+00:00",
       "sources": [
         {
           "source": "BBC Africa",
           "title": "Has Zambia's president gone from democratic darling to 'ruthless autocrat'?",
           "url": "https://www.bbc.co.uk/news/articles/crz9dln5z720o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-14T17:53:53+00:00"
-        }
-      ]
-    },
-    {
-      "id": "b401180c744261aa",
-      "signature": "b401180c744261aa",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "インド、オマーン近海でのUAE船攻撃後に乗組員が行方不明と発表",
-      "summary_ja": "インド外務省によると、オマーン沖でUAE船籍の船舶が攻撃を受けたものとみられている。この攻撃に関連して、インド人船員らが行方不明になっていると伝えられている。具体的な攻撃の実行者や詳細な被害状況については言及されていない。",
-      "check": {
-        "agreed": [
-          "UAE船籍の船舶がオマーン沖で攻撃を受けたこと",
-          "事件に関連して船員が行方不明となっていること",
-          "インドの外務省がこの件について見解を述べたこと"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "攻撃を実行した勢力や組織",
-          "行方不明となっている船員の本国籍や正確な人数",
-          "UAE船籍の船舶の具体的な被害の程度"
-        ]
-      },
-      "title": "India says sailors missing after attack on UAE boat near Oman",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Oman"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-14T16:42:25+00:00",
-      "updated_at": "2026-12-17T18:23:42.276857+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "India says sailors missing after attack on UAE boat near Oman",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/india-says-sailors-missing-after-attack-on-uae-boat-near-oman?traffic_source=rss",
-          "published_at": "2026-12-14T16:42:25+00:00"
         }
       ]
     },
@@ -1098,7 +1124,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T18:35:22+00:00",
-      "updated_at": "2026-12-17T18:23:42.276868+00:00",
+      "updated_at": "2026-12-17T21:26:55.018999+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1139,7 +1165,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T17:03:26+00:00",
-      "updated_at": "2026-12-17T18:23:42.276878+00:00",
+      "updated_at": "2026-12-17T21:26:55.019008+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1180,7 +1206,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:18:59+00:00",
-      "updated_at": "2026-12-17T18:23:42.276889+00:00",
+      "updated_at": "2026-12-17T21:26:55.019018+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1224,7 +1250,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T10:33:42+00:00",
-      "updated_at": "2026-12-17T18:23:42.276903+00:00",
+      "updated_at": "2026-12-17T21:26:55.019028+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1235,8 +1261,8 @@
       ]
     },
     {
-      "id": "e173290429ea0bd0",
-      "signature": "e173290429ea0bd0",
+      "id": "91ed37d11a66a5f6",
+      "signature": "91ed37d11a66a5f6",
       "labels": [
         "複数社一致"
       ],
@@ -1248,17 +1274,47 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Why did Donald Trump veto the Epstein files transparency bill?",
-      "source_count": 7,
+      "title": "Epstein records bill becomes law as a united Congress swiftly overrides Trump’s veto",
+      "source_count": 6,
       "regions": [
         "アメリカ",
         "世界"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-17T18:09:44+00:00",
-      "updated_at": "2026-12-17T18:23:42.276958+00:00",
+      "latest_at": "2026-12-17T21:20:44+00:00",
+      "updated_at": "2026-12-17T21:26:55.019091+00:00",
       "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "Epstein records bill becomes law as a united Congress swiftly overrides Trump’s veto",
+          "url": "https://www.adn.com/nation-world/2026/12/17/senate-joins-house-in-voting-to-override-trumps-veto-of-epstein-bill/",
+          "published_at": "2026-12-17T21:20:44+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Congress overrides Trump’s Epstein files veto: What happens next?",
+          "url": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss",
+          "published_at": "2026-12-17T20:26:51+00:00"
+        },
+        {
+          "source": "The Post and Courier",
+          "title": "SC congressional delegation unanimous on overriding Trump's veto of bill to release Epstein files",
+          "url": "https://www.postandcourier.com/politics/sc-delegation-trump-epstein-files-veto-override/article_3826b8d8-c450-4d99-b0ca-95bbe40c4994.html",
+          "published_at": "2026-12-17T20:00:00+00:00"
+        },
+        {
+          "source": "Bangor Daily News",
+          "title": "Epstein records bill becomes law as a united Congress swiftly overrides Trump’s veto",
+          "url": "https://www.bangordailynews.com/2026/12/17/politics/washington/epstein-records-bill-becomes-law/",
+          "published_at": "2026-12-17T19:22:00+00:00"
+        },
+        {
+          "source": "The Post and Courier",
+          "title": "Congress overrides Trump's veto of Epstein files bill in stunning rebuke",
+          "url": "https://www.postandcourier.com/aikenstandard/zz_print_only/congress-overrides-trumps-veto-of-epstein-files-bill-in-stunning-rebuke/article_2ce784f1-b75a-4a04-bb9e-dd8f9fbb44dd.html",
+          "published_at": "2026-12-17T19:16:00+00:00"
+        },
         {
           "source": "Al Jazeera English",
           "title": "Why did Donald Trump veto the Epstein files transparency bill?",
@@ -1273,7 +1329,7 @@
         },
         {
           "source": "The Philadelphia Inquirer",
-          "title": "House votes overwhelmingly to override Trump's veto of Epstein transparency bill. Senate comes next",
+          "title": "Epstein records bill becomes law as a united Congress swiftly overrides Trump’s veto",
           "url": "https://www.inquirer.com/politics/nation/trump-epstein-veto-override-20261217.html",
           "published_at": "2026-12-17T16:28:52+00:00"
         },
@@ -1296,85 +1352,28 @@
           "published_at": "2026-12-17T16:09:17+00:00"
         },
         {
-          "source": "Bangor Daily News",
-          "title": "House moves quickly to override Trump’s veto of the Epstein transparency bill",
-          "url": "https://www.bangordailynews.com/2026/12/17/nation/house-moves-quickly-to-override-trumps-veto-of-the-epstein-transparency-bill/",
-          "published_at": "2026-12-17T14:55:32+00:00"
-        },
-        {
           "source": "Al Jazeera English",
           "title": "LIVE: US Congress debates overruling Trump veto against Epstein bill",
           "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/live-trump-vows-repeated-vetoes-against-epstein-files-transparency-bills?traffic_source=rss",
           "published_at": "2026-12-17T14:00:16+00:00"
         },
         {
-          "source": "Las Vegas Review-Journal",
-          "title": "House votes overwhelmingly to override Trump’s veto of Epstein transparency bill. Senate comes next",
-          "url": "https://www.reviewjournal.com/news/politics-and-government/trump-vetoes-epstein-files-bill-rejecting-calls-for-transparency-and-daring-congress-to-override-3928178/",
-          "published_at": "2026-12-17T13:55:50+00:00"
-        },
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "House votes to override Trump’s veto of Epstein files bill",
-          "url": "https://www.staradvertiser.com/2026/12/17/breaking-news/trump-vetoes-bill-requiring-release-of-more-epstein-files/",
-          "published_at": "2026-12-17T12:45:00+00:00"
+          "source": "Al Jazeera English",
+          "title": "Trump vetoes Epstein files bill: What happens next?",
+          "url": "https://www.aljazeera.com/news/2026/12/17/trump-vetoes-epstein-files-bill-what-happens-next?traffic_source=rss",
+          "published_at": "2026-12-17T09:22:55+00:00"
         },
         {
           "source": "Al Jazeera English",
           "title": "Trump defends decision to veto Epstein bill",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/trump-defends-decision-to-veto-epstein-bill?traffic_source=rss",
           "published_at": "2026-12-17T08:37:10+00:00"
-        }
-      ]
-    },
-    {
-      "id": "db412aeaea638f68",
-      "signature": "db412aeaea638f68",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Commerce secretary says Alice Huang, Chinese businesswoman in Nvidia scandal, will soon be indicted",
-      "source_count": 4,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-17T17:04:39+00:00",
-      "updated_at": "2026-12-17T18:23:42.276987+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "Commerce secretary says Alice Huang, Chinese businesswoman in Nvidia scandal, will soon be indicted",
-          "url": "https://www.adn.com/business-economy/2026/12/17/commerce-secretary-says-alice-huang-chinese-businesswoman-in-nvidia-scandal-will-soon-be-indicted/",
-          "published_at": "2026-12-17T17:04:39+00:00"
-        },
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Lutnick says Alice Huang, Chinese businesswoman in Nvidia scandal, will soon be indicted",
-          "url": "https://www.inquirer.com/politics/nation/howard-lutnick-nvidia-congress-alice-huang-20261217.html",
-          "published_at": "2026-12-17T16:29:34+00:00"
         },
         {
           "source": "Al Jazeera English",
-          "title": "Lutnick says indictment of Alice Huang ‘very soon’ amid Nvidia chip scandal",
-          "url": "https://www.aljazeera.com/economy/2026/12/17/lutnick-says-indictment-of-alice-huang-very-soon-amid-nvidia-chip-scandal?traffic_source=rss",
-          "published_at": "2026-12-17T15:30:49+00:00"
-        },
-        {
-          "source": "Las Vegas Review-Journal",
-          "title": "Lutnick says Chinese businesswoman in Nvidia scandal will soon be indicted",
-          "url": "https://www.reviewjournal.com/news/politics-and-government/lutnick-says-chinese-businesswoman-in-nvidia-scandal-will-soon-be-indicted-3928239/",
-          "published_at": "2026-12-17T15:11:15+00:00"
+          "title": "Trump vetoes Epstein Bill minutes before midnight deadline",
+          "url": "https://www.aljazeera.com/news/2026/12/17/trump-vetos-epstein-bill?traffic_source=rss",
+          "published_at": "2026-12-17T05:09:15+00:00"
         }
       ]
     },
@@ -1401,7 +1400,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-17T16:00:00+00:00",
-      "updated_at": "2026-12-17T18:23:42.277011+00:00",
+      "updated_at": "2026-12-17T21:26:55.019116+00:00",
       "sources": [
         {
           "source": "Honolulu Star-Advertiser",
@@ -1430,8 +1429,8 @@
       ]
     },
     {
-      "id": "0c9a44e74219c1d6",
-      "signature": "0c9a44e74219c1d6",
+      "id": "1e993b335c4e5b0e",
+      "signature": "1e993b335c4e5b0e",
       "labels": [
         "複数社一致"
       ],
@@ -1443,40 +1442,180 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Trump vetoes Epstein bill requiring release of more files",
-      "source_count": 3,
+      "title": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
+      "source_count": 2,
       "regions": [
-        "アメリカ",
+        "世界",
+        "中東"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-17T20:39:15+00:00",
+      "updated_at": "2026-12-17T21:26:55.019132+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
+          "url": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
+          "published_at": "2026-12-17T20:39:15+00:00"
+        },
+        {
+          "source": "BBC Middle East",
+          "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+          "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-17T04:43:02+00:00"
+        }
+      ]
+    },
+    {
+      "id": "67651bba2f723447",
+      "signature": "67651bba2f723447",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "In a boon for U.S. automakers, Congress votes to ban Chinese vehicles for at least 15 years",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-17T20:24:25+00:00",
+      "updated_at": "2026-12-17T21:26:55.019148+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "In a boon for U.S. automakers, Congress votes to ban Chinese vehicles for at least 15 years",
+          "url": "https://www.adn.com/business-economy/2026/12/17/in-a-boon-for-us-automakers-congress-votes-to-ban-chinese-vehicles-for-at-least-15-years/",
+          "published_at": "2026-12-17T20:24:25+00:00"
+        },
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Congress votes to ban Chinese vehicles for at least 15 years. It’s a boon for U.S. automakers.",
+          "url": "https://www.inquirer.com/business/china-automakers-vehicles-ban-us-sale-manufacture-congress-unions-20261217.html",
+          "published_at": "2026-12-17T20:07:08+00:00"
+        }
+      ]
+    },
+    {
+      "id": "757525ae631a3cfe",
+      "signature": "757525ae631a3cfe",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Big Oil faces spending tightrope as cash piles grow",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-17T19:30:00+00:00",
+      "updated_at": "2026-12-17T21:26:55.019161+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Big Oil faces spending tightrope as cash piles grow",
+          "url": "https://www.stltoday.com/news/nation-world/business/article_1667a2ad-fde8-5727-b005-3c6c03f1e020.html",
+          "published_at": "2026-12-17T19:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Big Oil faces spending tightrope as cash piles grow",
+          "url": "https://buffalonews.com/news/nation-world/business/article_679c3c58-c16e-5f22-a90e-27feeaad03e1.html",
+          "published_at": "2026-12-17T19:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c809a4be3de62839",
+      "signature": "c809a4be3de62839",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
+      "source_count": 2,
+      "regions": [
         "世界"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-17T12:15:00+00:00",
-      "updated_at": "2026-12-17T18:23:42.277037+00:00",
+      "latest_at": "2026-12-17T19:21:42+00:00",
+      "updated_at": "2026-12-17T21:26:55.019188+00:00",
+      "sources": [
+        {
+          "source": "The Guardian World",
+          "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
+          "url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
+          "published_at": "2026-12-17T19:21:42+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "ICC issues arrest warrants for two Venezuelan officials over alleged crimes",
+          "url": "https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes?traffic_source=rss",
+          "published_at": "2026-12-17T16:51:48+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d0df58c83d7f92eb",
+      "signature": "d0df58c83d7f92eb",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Avast, homeowners! Protect your packages from porch pirates",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-17T18:30:11+00:00",
+      "updated_at": "2026-12-17T21:26:55.019203+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
-          "title": "Trump vetoes Epstein bill requiring release of more files",
-          "url": "https://www.stltoday.com/news/nation-world/government-politics/article_626aa30e-4983-5b67-aea4-805ec1fea791.html",
-          "published_at": "2026-12-17T12:15:00+00:00"
+          "title": "Avast, homeowners! Protect your packages from porch pirates",
+          "url": "https://www.stltoday.com/news/nation-world/article_0482b051-4a27-59e8-8ca7-cd9b0f83debc.html",
+          "published_at": "2026-12-17T18:30:11+00:00"
         },
         {
-          "source": "The Philadelphia Inquirer",
-          "title": "Trump vetoes Jeffrey Epstein files bill, rejecting bipartisan demands for more transparency",
-          "url": "https://www.inquirer.com/politics/nation/trump-epstein-records-release-congress-20261217.html",
-          "published_at": "2026-12-17T11:43:13+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Trump vetoes Epstein files bill: What happens next?",
-          "url": "https://www.aljazeera.com/news/2026/12/17/trump-vetoes-epstein-files-bill-what-happens-next?traffic_source=rss",
-          "published_at": "2026-12-17T09:22:55+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Trump vetoes Epstein Bill minutes before midnight deadline",
-          "url": "https://www.aljazeera.com/news/2026/12/17/trump-vetos-epstein-bill?traffic_source=rss",
-          "published_at": "2026-12-17T05:09:15+00:00"
+          "source": "The Buffalo News",
+          "title": "Avast, homeowners! Protect your packages from porch pirates",
+          "url": "https://buffalonews.com/news/nation-world/article_30c3b974-f391-5343-afa2-5a8d990e7f96.html",
+          "published_at": "2026-12-17T18:30:11+00:00"
         }
       ]
     },
@@ -1502,7 +1641,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-17T17:34:38+00:00",
-      "updated_at": "2026-12-17T18:23:42.277056+00:00",
+      "updated_at": "2026-12-17T21:26:55.019216+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1519,8 +1658,8 @@
       ]
     },
     {
-      "id": "8cdb2fc77fc6e088",
-      "signature": "8cdb2fc77fc6e088",
+      "id": "f507a191244b327a",
+      "signature": "f507a191244b327a",
       "labels": [
         "複数社一致"
       ],
@@ -1532,33 +1671,28 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Bomb threat reported at UMaine",
+      "title": "Commerce secretary says Alice Huang, Chinese businesswoman in Nvidia scandal, will soon be indicted",
       "source_count": 2,
       "regions": [
-        "アメリカ"
+        "アメリカ",
+        "世界"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-17T12:25:27+00:00",
-      "updated_at": "2026-12-17T18:23:42.277075+00:00",
+      "latest_at": "2026-12-17T17:04:39+00:00",
+      "updated_at": "2026-12-17T21:26:55.019231+00:00",
       "sources": [
         {
-          "source": "Portland Press Herald",
-          "title": "Bomb threat reported at UMaine",
-          "url": "https://www.pressherald.com/2026/12/17/bomb-threat-reported-at-umaine/",
-          "published_at": "2026-12-17T12:25:27+00:00"
+          "source": "Anchorage Daily News",
+          "title": "Commerce secretary says Alice Huang, Chinese businesswoman in Nvidia scandal, will soon be indicted",
+          "url": "https://www.adn.com/business-economy/2026/12/17/commerce-secretary-says-alice-huang-chinese-businesswoman-in-nvidia-scandal-will-soon-be-indicted/",
+          "published_at": "2026-12-17T17:04:39+00:00"
         },
         {
-          "source": "Portland Press Herald",
-          "title": "‘Device of concern’ found at UMaine amid bomb threat",
-          "url": "https://www.pressherald.com/2026/12/17/bomb-threat-reported-at-umaine-2/",
-          "published_at": "2026-12-17T12:25:27+00:00"
-        },
-        {
-          "source": "Bangor Daily News",
-          "title": "UMaine students will be evacuated to Husson amid bomb threat",
-          "url": "https://www.bangordailynews.com/2026/12/17/bangor/bangor-police-courts/orono-maine-umaine-bomb-threat-alert/",
-          "published_at": "2026-12-17T11:39:01+00:00"
+          "source": "Al Jazeera English",
+          "title": "Lutnick says indictment of Alice Huang ‘very soon’ amid Nvidia chip scandal",
+          "url": "https://www.aljazeera.com/economy/2026/12/17/lutnick-says-indictment-of-alice-huang-very-soon-amid-nvidia-chip-scandal?traffic_source=rss",
+          "published_at": "2026-12-17T15:30:49+00:00"
         }
       ]
     },
@@ -1595,7 +1729,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-16T17:45:34+00:00",
-      "updated_at": "2026-12-17T18:23:42.277090+00:00",
+      "updated_at": "2026-12-17T21:26:55.019246+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1643,7 +1777,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-16T06:00:47+00:00",
-      "updated_at": "2026-12-17T18:23:42.277105+00:00",
+      "updated_at": "2026-12-17T21:26:55.019261+00:00",
       "sources": [
         {
           "source": "BBC Asia",
