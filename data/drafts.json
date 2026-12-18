@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-18T00:23:12.400843+00:00",
+  "generated_at": "2026-12-18T03:34:27.420680+00:00",
   "api_usage": {
     "date": "2026-12-18",
-    "calls": 13,
+    "calls": 21,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 37,
+  "count": 38,
   "drafts": [
     {
       "id": "dcf487049a9ef0b4",
@@ -42,7 +42,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T23:59:52+00:00",
-      "updated_at": "2026-12-18T00:23:03.722022+00:00",
+      "updated_at": "2026-12-18T03:34:18.341505+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -55,6 +55,87 @@
           "title": "Five countries first to receive cash from UN loss and damage climate fund",
           "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-17T16:38:34+00:00"
+        }
+      ]
+    },
+    {
+      "id": "128182eecb672182",
+      "signature": "128182eecb672182",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "ジンバブエのダイヤモンド危機により、労働者が未払いとなり家族が苦境に",
+      "summary_ja": "ジンバブエのダイヤモンド危機が発生していると報じられている。未払い賃金や失業の問題が生じているという。これらが人々にどのような影響を与えているかが示されている。",
+      "check": {
+        "agreed": [
+          "ジンバブエでダイヤモンド危機が発生していること",
+          "未払い賃金や失業が発生していること",
+          "労働者やその家族が苦しい状況にあること"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "危機の具体的な原因や背景の詳細",
+          "影響を受けている正確な労働者の人数や範囲"
+        ]
+      },
+      "title": "Zimbabwe’s diamond crisis leaves workers unpaid and families struggling",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Zimbabwe"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-18T03:11:46+00:00",
+      "updated_at": "2026-12-18T03:34:18.341541+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Zimbabwe’s diamond crisis leaves workers unpaid and families struggling",
+          "url": "https://www.aljazeera.com/news/2026/12/18/zimbabwes-diamond-crisis-leaves-workers-unpaid-and-families-struggling?traffic_source=rss",
+          "published_at": "2026-12-18T03:11:46+00:00"
+        }
+      ]
+    },
+    {
+      "id": "2471c4d70d011b58",
+      "signature": "2471c4d70d011b58",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "ジョシュ・アレンがジョーダン・ラブとの差を示す、パッカーズ戦のフィルムレビュー",
+      "summary_ja": "ジョーダン・ラブは善戦しパッカーズで37得点を挙げた。しかしジョシュ・アレンがチームを引っ張り、40対37で勝利を収めた。パッカーズ戦の試合内容に関するフィルムレビューが行われた。",
+      "check": {
+        "agreed": [
+          "ジョーダン・ラブがパッカーズで37得点を挙げ、強い内容の試合をしたこと",
+          "ジョシュ・アレンがチームを引っ張ったこと",
+          "試合結果が40対37でビルズの勝利に終わったこと"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "ジョシュ・アレンとジョーダン・ラブの能力の差について"
+        ]
+      },
+      "title": "Josh Allen shows Jordan Love the difference between great and good | Packers film review",
+      "source_count": 1,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [
+        "Jordan"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-17T22:37:00+00:00",
+      "updated_at": "2026-12-18T03:34:19.607018+00:00",
+      "sources": [
+        {
+          "source": "Wisconsin State Journal",
+          "title": "Josh Allen shows Jordan Love the difference between great and good | Packers film review",
+          "url": "https://madison.com/sports/professional/nfl/packers/article_369d2d20-61e5-5968-921e-370b0081b9a4.html",
+          "published_at": "2026-12-17T22:37:00+00:00"
         }
       ]
     },
@@ -89,57 +170,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T20:30:22+00:00",
-      "updated_at": "2026-12-18T00:23:05.027993+00:00",
+      "updated_at": "2026-12-18T03:34:21.276905+00:00",
       "sources": [
         {
           "source": "Las Vegas Review-Journal",
           "title": "Police: Driver accused of crashing into Vegas home was 3x legal limit",
           "url": "https://www.reviewjournal.com/crime/police-driver-accused-of-crashing-into-vegas-home-was-3x-legal-limit-3928331/",
           "published_at": "2026-12-17T20:30:22+00:00"
-        }
-      ]
-    },
-    {
-      "id": "261e033835e17101",
-      "signature": "261e033835e17101",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "メイン州のパン回収にもかかわらず、金属などの異物混入による食品回収は稀である",
-      "summary_ja": "ジョージア州に拠点を置くフラワーズ・フーズ社が、メイン州ルイストンのシダー街にある施設で製造された複数ブランドのパンについて、内部からアルミニウムが発見されたため自主回収を実施した。対象となったブランドには、グレート・バリュー、ハンナフォード、デイブズ・キラー・ブレッド、カントリー・キッチングなどが含まれており、賞味期限は12月31日までのものが対象となっている。今回のメイン州でのパン回収事案があったものの、金属のような異物混入を理由とした食品の回収自体は頻繁には起きていないとされる。",
-      "check": {
-        "agreed": [
-          "フラワーズ・フーズ社が複数ブランドのパンの自主回収を行った点",
-          "回収の理由がアルミニウム（金属の異物）の発見である点",
-          "ルイストンのシダー街にある施設で製造された点",
-          "グレート・バリュー、ハンナフォード、デイブズ・キラー・ブレッド、カントリー・キッチンなどのブランドが対象に含まれている点",
-          "賞味期限が12月31日までのものが対象である点"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "アルミニウムが混入した具体的な経緯や原因",
-          "健康被害が実際に発生しているかどうか",
-          "回収対象となった商品の総数"
-        ]
-      },
-      "title": "Food recalls for foreign objects like metal are infrequent, despite Maine bread recall",
-      "source_count": 1,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [
-        "Georgia"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-17T19:14:47+00:00",
-      "updated_at": "2026-12-18T00:23:06.249429+00:00",
-      "sources": [
-        {
-          "source": "Portland Press Herald",
-          "title": "Food recalls for foreign objects like metal are infrequent, despite Maine bread recall",
-          "url": "https://www.pressherald.com/2026/12/17/food-recalls-for-foreign-objects-like-metal-are-infrequent-despite-maine-bread-recall/",
-          "published_at": "2026-12-17T19:14:47+00:00"
         }
       ]
     },
@@ -176,7 +213,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T17:37:09+00:00",
-      "updated_at": "2026-12-18T00:23:07.643298+00:00",
+      "updated_at": "2026-12-18T03:34:21.276963+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -245,7 +282,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T16:16:57+00:00",
-      "updated_at": "2026-12-18T00:23:09.636458+00:00",
+      "updated_at": "2026-12-18T03:34:21.276979+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -286,7 +323,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T12:52:44+00:00",
-      "updated_at": "2026-12-18T00:23:11.093199+00:00",
+      "updated_at": "2026-12-18T03:34:21.276992+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -302,13 +339,20 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "ガザの8歳の少女、義手を受け取るもイスラエル軍がバッテリーを押収",
+      "summary_ja": "8歳のシドラちゃんはヨルダンでの治療を受けるまでに8カ月待たされた。ついにバイオニック義手を受け取ったものの、バッテリーや充電器がない状態でガザに戻ったとされる。報道によれば、これらはイスラエル側に押収されたという。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "8歳のシドラという少女がガザからヨルダンで治療を受け、バイオニック義手を手に入れたこと",
+          "治療や義手の受領までに8カ月待たされたこと",
+          "バッテリーや充電器が持ち帰れなかったこと"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "バッテリーや充電器が押収された具体的な経緯や正確な理由",
+          "今後のバッテリー返却の見通し"
+        ]
       },
       "title": "Gaza girl, 8, finally got a bionic hand. Israel seized its battery",
       "source_count": 1,
@@ -320,7 +364,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T10:22:54+00:00",
-      "updated_at": "2026-12-18T00:23:12.400436+00:00",
+      "updated_at": "2026-12-18T03:34:21.277005+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -336,13 +380,20 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "ムベセニ大統領の息子、ウガンダの反同性愛法廃止を求める",
+      "summary_ja": "ウガンダの軍最高司令官であり大統領の息子であるムホージ・カイネルガバ氏が、同国の反同性愛法の廃止を求めたと報じられている。同氏はイエスから法律を撤廃するよう告げられたと主張しているという。しかし、批判派からは、この発言が大統領の野心を反映したものであるという見方が示されている。この突然の発言は、支持者と批判者の双方に驚きを与えている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "ムホージ・カイネルガバ氏がウガンダの反同性愛法の廃止を求めた点",
+          "カイネルガバ氏がヨウェリ・ムベセニ大統領の息子であり、軍の最高司令官かつ潜在的な大統領候補である点",
+          "同氏の発言に対し、批判派から大統領の野心を反映したものだという指摘が出ている点"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "イエスが同氏に法律の撤廃を告げたという主張の背景や詳細",
+          "この発言が今後のウガンダの政治や法改正にどのような影響を与えるかという点"
+        ]
       },
       "title": "Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws",
       "source_count": 1,
@@ -354,7 +405,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T09:45:09+00:00",
-      "updated_at": "2026-12-18T00:23:12.400469+00:00",
+      "updated_at": "2026-12-18T03:34:23.729177+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -370,13 +421,19 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "レバノン：主権の回復と正義の確保",
+      "summary_ja": "アル・ジャジーラ紙によると、イスラエルの違反行為に関する国連の報告書が公表されたという。この報告書は、責任追及への道を開くものであると報じられている。また、避難民となったレバノン人の安全な帰還に向けた取り組みとしても位置づけられている。記事では、主権の回復と正義の実現の必要性が論じられている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "イスラエルの違反行為に関する国連報告書が存在すること",
+          "当該報告書が責任追及や避難民の安全な帰還につながる必要があること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "国連報告書の具体的な内容や詳細なデータ",
+          "関係国や当事者による具体的な対応策"
+        ]
       },
       "title": "Lebanon: Restoring sovereignty and securing justice",
       "source_count": 1,
@@ -388,7 +445,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T08:09:15+00:00",
-      "updated_at": "2026-12-18T00:23:12.400480+00:00",
+      "updated_at": "2026-12-18T03:34:24.984328+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -404,11 +461,14 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "FIFA、2030年ワールドカップの全6開催国の自動出場を正式決定",
+      "summary_ja": "アルゼンチン、パラグアイ、ウルグアイの3か国は、それぞれ1試合のみの開催であるにもかかわらず、本大会への出場権を獲得した。FIFAはこの決定の中で、全6開催国が自動的に出場することを確認した。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "FIFAが2030年ワールドカップにおける全6開催国の自動出場を確認したこと",
+          "アルゼンチン、パラグアイ、ウルグアイの3か国がそれぞれ1試合のみを開催すること"
+        ],
         "discrepancies": [],
         "unconfirmed": []
       },
@@ -422,7 +482,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T08:02:31+00:00",
-      "updated_at": "2026-12-18T00:23:12.400490+00:00",
+      "updated_at": "2026-12-18T03:34:26.059452+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -456,7 +516,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T05:40:54+00:00",
-      "updated_at": "2026-12-18T00:23:12.400497+00:00",
+      "updated_at": "2026-12-18T03:34:27.420304+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -497,7 +557,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T17:57:44+00:00",
-      "updated_at": "2026-12-18T00:23:12.400505+00:00",
+      "updated_at": "2026-12-18T03:34:27.420336+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -537,7 +597,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T14:25:59+00:00",
-      "updated_at": "2026-12-18T00:23:12.400516+00:00",
+      "updated_at": "2026-12-18T03:34:27.420351+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -577,7 +637,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T07:38:40+00:00",
-      "updated_at": "2026-12-18T00:23:12.400524+00:00",
+      "updated_at": "2026-12-18T03:34:27.420363+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -617,7 +677,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T22:40:47+00:00",
-      "updated_at": "2026-12-18T00:23:12.400532+00:00",
+      "updated_at": "2026-12-18T03:34:27.420373+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -657,7 +717,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T17:32:59+00:00",
-      "updated_at": "2026-12-18T00:23:12.400541+00:00",
+      "updated_at": "2026-12-18T03:34:27.420383+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -699,7 +759,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T11:37:02+00:00",
-      "updated_at": "2026-12-18T00:23:12.400551+00:00",
+      "updated_at": "2026-12-18T03:34:27.420393+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -740,7 +800,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T08:00:12+00:00",
-      "updated_at": "2026-12-18T00:23:12.400560+00:00",
+      "updated_at": "2026-12-18T03:34:27.420406+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -781,7 +841,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T06:15:15+00:00",
-      "updated_at": "2026-12-18T00:23:12.400574+00:00",
+      "updated_at": "2026-12-18T03:34:27.420421+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -828,7 +888,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T02:22:15+00:00",
-      "updated_at": "2026-12-18T00:23:12.400583+00:00",
+      "updated_at": "2026-12-18T03:34:27.420432+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -869,7 +929,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T02:03:09+00:00",
-      "updated_at": "2026-12-18T00:23:12.400591+00:00",
+      "updated_at": "2026-12-18T03:34:27.420442+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -910,47 +970,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T00:33:48+00:00",
-      "updated_at": "2026-12-18T00:23:12.400600+00:00",
+      "updated_at": "2026-12-18T03:34:27.420451+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Houthis claim dozens killed in Saudi-led strike on prison",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/houthis-claim-dozens-killed-in-saudi-led-strike-on-prison?traffic_source=rss",
           "published_at": "2026-12-15T00:33:48+00:00"
-        }
-      ]
-    },
-    {
-      "id": "2ffd6756271ca279",
-      "signature": "2ffd6756271ca279",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Lebanon judge acts on Beirut port blast: Who could be held responsible?",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Lebanon"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-14T21:30:34+00:00",
-      "updated_at": "2026-12-18T00:23:12.400610+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Lebanon judge acts on Beirut port blast: Who could be held responsible?",
-          "url": "https://www.aljazeera.com/news/2026/12/14/lebanon-judge-acts-on-beirut-port-blast-who-could-be-held-responsible?traffic_source=rss",
-          "published_at": "2026-12-14T21:30:34+00:00"
         }
       ]
     },
@@ -983,7 +1009,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T17:53:53+00:00",
-      "updated_at": "2026-12-18T00:23:12.400618+00:00",
+      "updated_at": "2026-12-18T03:34:27.420462+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1023,7 +1049,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T18:35:22+00:00",
-      "updated_at": "2026-12-18T00:23:12.400628+00:00",
+      "updated_at": "2026-12-18T03:34:27.420473+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1064,7 +1090,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T17:03:26+00:00",
-      "updated_at": "2026-12-18T00:23:12.400637+00:00",
+      "updated_at": "2026-12-18T03:34:27.420482+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1105,7 +1131,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:18:59+00:00",
-      "updated_at": "2026-12-18T00:23:12.400646+00:00",
+      "updated_at": "2026-12-18T03:34:27.420492+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1149,7 +1175,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T10:33:42+00:00",
-      "updated_at": "2026-12-18T00:23:12.400654+00:00",
+      "updated_at": "2026-12-18T03:34:27.420502+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1160,8 +1186,8 @@
       ]
     },
     {
-      "id": "36c5da5718e68a79",
-      "signature": "36c5da5718e68a79",
+      "id": "ae170451563fb566",
+      "signature": "ae170451563fb566",
       "labels": [
         "複数社一致"
       ],
@@ -1173,17 +1199,23 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Alaska’s congressional delegation joins most lawmakers to override Trump’s veto of Epstein files bill",
-      "source_count": 4,
+      "title": "Republicans defy Trump and override veto to release Epstein files",
+      "source_count": 3,
       "regions": [
         "アメリカ",
         "世界"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-17T22:26:48+00:00",
-      "updated_at": "2026-12-18T00:23:12.400711+00:00",
+      "latest_at": "2026-12-18T01:01:40+00:00",
+      "updated_at": "2026-12-18T03:34:27.420546+00:00",
       "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Republicans defy Trump and override veto to release Epstein files",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/republicans-defy-trump-and-override-veto-to-release-epstein-files?traffic_source=rss",
+          "published_at": "2026-12-18T01:01:40+00:00"
+        },
         {
           "source": "Anchorage Daily News",
           "title": "Alaska’s congressional delegation joins most lawmakers to override Trump’s veto of Epstein files bill",
@@ -1203,28 +1235,10 @@
           "published_at": "2026-12-17T21:28:52+00:00"
         },
         {
-          "source": "Al Jazeera English",
-          "title": "Congress overrides Trump’s Epstein files veto: What happens next?",
-          "url": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss",
-          "published_at": "2026-12-17T20:26:51+00:00"
-        },
-        {
           "source": "The Post and Courier",
           "title": "SC congressional delegation unanimous on overriding Trump's veto of bill to release Epstein files",
           "url": "https://www.postandcourier.com/politics/sc-delegation-trump-epstein-files-veto-override/article_3826b8d8-c450-4d99-b0ca-95bbe40c4994.html",
           "published_at": "2026-12-17T20:00:00+00:00"
-        },
-        {
-          "source": "Bangor Daily News",
-          "title": "Epstein records bill becomes law as a united Congress swiftly overrides Trump’s veto",
-          "url": "https://www.bangordailynews.com/2026/12/17/politics/washington/epstein-records-bill-becomes-law/",
-          "published_at": "2026-12-17T19:22:00+00:00"
-        },
-        {
-          "source": "The Post and Courier",
-          "title": "Congress overrides Trump's veto of Epstein files bill in stunning rebuke",
-          "url": "https://www.postandcourier.com/aikenstandard/zz_print_only/congress-overrides-trumps-veto-of-epstein-files-bill-in-stunning-rebuke/article_2ce784f1-b75a-4a04-bb9e-dd8f9fbb44dd.html",
-          "published_at": "2026-12-17T19:16:00+00:00"
         },
         {
           "source": "Al Jazeera English",
@@ -1246,21 +1260,85 @@
         },
         {
           "source": "Al Jazeera English",
-          "title": "Trump vetoes Epstein files bill: What happens next?",
-          "url": "https://www.aljazeera.com/news/2026/12/17/trump-vetoes-epstein-files-bill-what-happens-next?traffic_source=rss",
-          "published_at": "2026-12-17T09:22:55+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
           "title": "Trump defends decision to veto Epstein bill",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/trump-defends-decision-to-veto-epstein-bill?traffic_source=rss",
           "published_at": "2026-12-17T08:37:10+00:00"
-        },
+        }
+      ]
+    },
+    {
+      "id": "a12f6cab16524f4c",
+      "signature": "a12f6cab16524f4c",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Egypt signs agreement with Board of Peace, Gaza body for police training",
+      "source_count": 2,
+      "regions": [
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-18T00:07:56+00:00",
+      "updated_at": "2026-12-18T03:34:27.420564+00:00",
+      "sources": [
         {
           "source": "Al Jazeera English",
-          "title": "Trump vetoes Epstein Bill minutes before midnight deadline",
-          "url": "https://www.aljazeera.com/news/2026/12/17/trump-vetos-epstein-bill?traffic_source=rss",
-          "published_at": "2026-12-17T05:09:15+00:00"
+          "title": "Egypt signs agreement with Board of Peace, Gaza body for police training",
+          "url": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss",
+          "published_at": "2026-12-18T00:07:56+00:00"
+        },
+        {
+          "source": "The Guardian World",
+          "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
+          "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
+          "published_at": "2026-12-17T21:58:47+00:00"
+        }
+      ]
+    },
+    {
+      "id": "0ba6bdd969d8d405",
+      "signature": "0ba6bdd969d8d405",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "TEN NOTES",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-17T23:44:00+00:00",
+      "updated_at": "2026-12-18T03:34:27.420578+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "TEN NOTES",
+          "url": "https://www.stltoday.com/article_a3581dba-28ef-5315-a642-6a724432b67e.html",
+          "published_at": "2026-12-17T23:44:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "TEN NOTES",
+          "url": "https://buffalonews.com/article_75e2c17b-90d7-5642-b0c7-12ca3c2ec2f8.html",
+          "published_at": "2026-12-17T23:44:00+00:00"
         }
       ]
     },
@@ -1286,7 +1364,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-17T23:23:00+00:00",
-      "updated_at": "2026-12-18T00:23:12.400729+00:00",
+      "updated_at": "2026-12-18T03:34:27.420591+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1299,6 +1377,44 @@
           "title": "Taking the Kids Advisory",
           "url": "https://buffalonews.com/life-entertainment/nation-world/travel/article_30cd857c-c7da-5a42-8736-1acd6f52a337.html",
           "published_at": "2026-12-17T23:23:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "7f46a1f9c47bd376",
+      "signature": "7f46a1f9c47bd376",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "The flying balloon house from ‘Up’ finally came true. Here’s how",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-17T22:30:00+00:00",
+      "updated_at": "2026-12-18T03:34:27.420605+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "The flying balloon house from ‘Up’ finally came true. Here’s how",
+          "url": "https://www.stltoday.com/life-entertainment/nation-world/article_b5e70a9a-0d35-5b9d-a25c-86242be82c78.html",
+          "published_at": "2026-12-17T22:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "The flying balloon house from ‘Up’ finally came true. Here’s how",
+          "url": "https://buffalonews.com/life-entertainment/nation-world/article_203301d9-82e4-5ecd-979b-1fbeb41e9d66.html",
+          "published_at": "2026-12-17T22:30:00+00:00"
         }
       ]
     },
@@ -1325,7 +1441,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-17T20:39:15+00:00",
-      "updated_at": "2026-12-18T00:23:12.400741+00:00",
+      "updated_at": "2026-12-18T03:34:27.420620+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1363,7 +1479,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-17T20:24:25+00:00",
-      "updated_at": "2026-12-18T00:23:12.400754+00:00",
+      "updated_at": "2026-12-18T03:34:27.420634+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1376,44 +1492,6 @@
           "title": "Congress votes to ban Chinese vehicles for at least 15 years. It’s a boon for U.S. automakers.",
           "url": "https://www.inquirer.com/business/china-automakers-vehicles-ban-us-sale-manufacture-congress-unions-20261217.html",
           "published_at": "2026-12-17T20:07:08+00:00"
-        }
-      ]
-    },
-    {
-      "id": "757525ae631a3cfe",
-      "signature": "757525ae631a3cfe",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Big Oil faces spending tightrope as cash piles grow",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-17T19:30:00+00:00",
-      "updated_at": "2026-12-18T00:23:12.400767+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Big Oil faces spending tightrope as cash piles grow",
-          "url": "https://www.stltoday.com/news/nation-world/business/article_1667a2ad-fde8-5727-b005-3c6c03f1e020.html",
-          "published_at": "2026-12-17T19:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Big Oil faces spending tightrope as cash piles grow",
-          "url": "https://buffalonews.com/news/nation-world/business/article_679c3c58-c16e-5f22-a90e-27feeaad03e1.html",
-          "published_at": "2026-12-17T19:30:00+00:00"
         }
       ]
     },
@@ -1439,7 +1517,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-17T19:21:42+00:00",
-      "updated_at": "2026-12-18T00:23:12.400780+00:00",
+      "updated_at": "2026-12-18T03:34:27.420647+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1452,44 +1530,6 @@
           "title": "ICC issues arrest warrants for two Venezuelan officials over alleged crimes",
           "url": "https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes?traffic_source=rss",
           "published_at": "2026-12-17T16:51:48+00:00"
-        }
-      ]
-    },
-    {
-      "id": "d0df58c83d7f92eb",
-      "signature": "d0df58c83d7f92eb",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Avast, homeowners! Protect your packages from porch pirates",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-17T18:30:11+00:00",
-      "updated_at": "2026-12-18T00:23:12.400793+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Avast, homeowners! Protect your packages from porch pirates",
-          "url": "https://www.stltoday.com/news/nation-world/article_0482b051-4a27-59e8-8ca7-cd9b0f83debc.html",
-          "published_at": "2026-12-17T18:30:11+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Avast, homeowners! Protect your packages from porch pirates",
-          "url": "https://buffalonews.com/news/nation-world/article_30c3b974-f391-5343-afa2-5a8d990e7f96.html",
-          "published_at": "2026-12-17T18:30:11+00:00"
         }
       ]
     },
@@ -1526,7 +1566,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-16T17:45:34+00:00",
-      "updated_at": "2026-12-18T00:23:12.400805+00:00",
+      "updated_at": "2026-12-18T03:34:27.420660+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1574,7 +1614,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-16T06:00:47+00:00",
-      "updated_at": "2026-12-18T00:23:12.400837+00:00",
+      "updated_at": "2026-12-18T03:34:27.420676+00:00",
       "sources": [
         {
           "source": "BBC Asia",
