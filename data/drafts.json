@@ -1,26 +1,83 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-17T21:26:55.019264+00:00",
+  "generated_at": "2026-12-18T00:23:12.400843+00:00",
   "api_usage": {
-    "date": "2026-12-17",
-    "calls": 24,
+    "date": "2026-12-18",
+    "calls": 8,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 43,
+  "count": 37,
   "drafts": [
+    {
+      "id": "dcf487049a9ef0b4",
+      "signature": "dcf487049a9ef0b4",
+      "labels": [
+        "複数社一致",
+        "食い違いあり"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "新気候基金、5カ国に対し8,400万ドルの第1陣を承認",
+      "summary_ja": "国連の気候変動に関する損失と損害のための基金から、アルメニア、ソマリア、ジャマイカ、コートジボワール、バヌアツの5カ国に対して初の資金が配分されることが決定した。選出は119カ国の中から行われ、承認された資金は8,400万ドル規模となっている。しかし、活動家らによれば、この支援額は需要の3％未満にしか満たないとされている。",
+      "check": {
+        "agreed": [
+          "対象となった5カ国がアルメニア、ソマリア、ジャマイカ、コートジボワール、バヌアツであること",
+          "新規の気候関連の基金（国連の損失と損害基金）から最初の資金が支給されること"
+        ],
+        "discrepancies": [
+          "Al Jazeera Englishは「8,400万ドルの第1陣」および「需要の3％未満」であると報じているが、BBC Africaの概要には具体的な金額や需要の割合についての記載がない"
+        ],
+        "unconfirmed": [
+          "資金を申請した総国数が119カ国であることの正確性（Al Jazeeraの概要には直接記載されていない）",
+          "基金の総需要額や具体的な拠出の背景に関する詳細"
+        ]
+      },
+      "title": "New climate fund approves first tranche of $84m for five countries",
+      "source_count": 2,
+      "regions": [
+        "アフリカ",
+        "世界"
+      ],
+      "countries": [
+        "Armenia"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-17T23:59:52+00:00",
+      "updated_at": "2026-12-18T00:23:03.722022+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "New climate fund approves first tranche of $84m for five countries",
+          "url": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss",
+          "published_at": "2026-12-17T23:59:52+00:00"
+        },
+        {
+          "source": "BBC Africa",
+          "title": "Five countries first to receive cash from UN loss and damage climate fund",
+          "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-17T16:38:34+00:00"
+        }
+      ]
+    },
     {
       "id": "c4580ede983bc23e",
       "signature": "c4580ede983bc23e",
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "ラスベガスの住宅に車で突っ込んだ容疑者の血中アルコール濃度が基準値の3倍だったと警察が発表",
+      "summary_ja": "警察の報告書によると、住宅に車で突入した事故に関連して、容疑者であるホセ・アントニオ・ハイロン・グスタボ容疑者のものとされるグアテマラの身分証とパスポートがSUV内から発見された。また、発表時点では容疑者が法定基準値の3倍のアルコール状態であったと指摘されている。これらの情報は警察の報告に基づき報じられている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "容疑者が車でラスベガスの住宅に衝突したこと",
+          "容疑者の血中アルコール濃度が法定基準値の3倍であったと警察が発表したこと",
+          "SUV内からグアテマラの身分証とパスポートが発見されたこと"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "容疑者が法的に有罪であるかどうか",
+          "事故の正確な発生経緯や被害の全容"
+        ]
       },
       "title": "Police: Driver accused of crashing into Vegas home was 3x legal limit",
       "source_count": 1,
@@ -32,7 +89,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T20:30:22+00:00",
-      "updated_at": "2026-12-17T21:26:55.018635+00:00",
+      "updated_at": "2026-12-18T00:23:05.027993+00:00",
       "sources": [
         {
           "source": "Las Vegas Review-Journal",
@@ -48,13 +105,23 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "メイン州のパン回収にもかかわらず、金属などの異物混入による食品回収は稀である",
+      "summary_ja": "ジョージア州に拠点を置くフラワーズ・フーズ社が、メイン州ルイストンのシダー街にある施設で製造された複数ブランドのパンについて、内部からアルミニウムが発見されたため自主回収を実施した。対象となったブランドには、グレート・バリュー、ハンナフォード、デイブズ・キラー・ブレッド、カントリー・キッチングなどが含まれており、賞味期限は12月31日までのものが対象となっている。今回のメイン州でのパン回収事案があったものの、金属のような異物混入を理由とした食品の回収自体は頻繁には起きていないとされる。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "フラワーズ・フーズ社が複数ブランドのパンの自主回収を行った点",
+          "回収の理由がアルミニウム（金属の異物）の発見である点",
+          "ルイストンのシダー街にある施設で製造された点",
+          "グレート・バリュー、ハンナフォード、デイブズ・キラー・ブレッド、カントリー・キッチンなどのブランドが対象に含まれている点",
+          "賞味期限が12月31日までのものが対象である点"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "アルミニウムが混入した具体的な経緯や原因",
+          "健康被害が実際に発生しているかどうか",
+          "回収対象となった商品の総数"
+        ]
       },
       "title": "Food recalls for foreign objects like metal are infrequent, despite Maine bread recall",
       "source_count": 1,
@@ -66,7 +133,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T19:14:47+00:00",
-      "updated_at": "2026-12-17T21:26:55.018672+00:00",
+      "updated_at": "2026-12-18T00:23:06.249429+00:00",
       "sources": [
         {
           "source": "Portland Press Herald",
@@ -82,13 +149,22 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "シリアでのイスラエル軍の攻撃により国連平和維持部隊の要員4名が死亡",
+      "summary_ja": "シリア南部においてイスラエル軍によるとされる砲撃などの攻撃があり、国連平和維持部隊（UNDOF）のネパール人要員4名が死亡した。この事態を受けてネパール政府が調査を要求しており、国連安全保障理事会でのUNDOFの任務に関する採決を控える中、イスラエル軍のシリア内での駐留や攻撃の意図をめぐり疑問と非難が上がっている。イスラエル軍側は平和維持部隊への攻撃について「意図的ではない」と説明し、国連側は調査中であることを確認している。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "イスラエル軍の攻撃により、シリアで国連平和維持部隊（UNDOF）の要員4名が死亡したこと",
+          "死亡した平和維持部隊の要員がネパール人であること",
+          "攻撃がシリア国内の国連施設または陣地に対して行われたこと",
+          "イスラエル軍側が攻撃について「意図的ではない」と述べていること",
+          "ネパール政府が調査を求めていること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "イスラエル軍がシリア国内の緩衝地帯内部に陣地を置く理由やその詳細な経緯",
+          "国連安全保障理事会の投票やイスラエル政府に対する今後の影響の全容"
+        ]
       },
       "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
       "source_count": 1,
@@ -100,7 +176,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T17:37:09+00:00",
-      "updated_at": "2026-12-17T21:26:55.018712+00:00",
+      "updated_at": "2026-12-18T00:23:07.643298+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -141,86 +217,23 @@
       ]
     },
     {
-      "id": "64043ad21ea8b0b3",
-      "signature": "64043ad21ea8b0b3",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "How Latvia’s drunk drivers are helping Ukraine fight Russia | Column",
-      "source_count": 1,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [
-        "Latvia"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-17T17:15:00+00:00",
-      "updated_at": "2026-12-17T21:26:55.018728+00:00",
-      "sources": [
-        {
-          "source": "Tampa Bay Times",
-          "title": "How Latvia’s drunk drivers are helping Ukraine fight Russia | Column",
-          "url": "https://www.tampabay.com/viewpoints/2026/12/17/ukraine-russia-war-latvia-drunk-drivers/",
-          "published_at": "2026-12-17T17:15:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "2f4fa3addb930933",
-      "signature": "2f4fa3addb930933",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Five countries first to receive cash from UN loss and damage climate fund",
-      "source_count": 1,
-      "regions": [
-        "アフリカ"
-      ],
-      "countries": [
-        "Armenia"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-17T16:38:34+00:00",
-      "updated_at": "2026-12-17T21:26:55.018741+00:00",
-      "sources": [
-        {
-          "source": "BBC Africa",
-          "title": "Five countries first to receive cash from UN loss and damage climate fund",
-          "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-17T16:38:34+00:00"
-        }
-      ]
-    },
-    {
       "id": "3e190de8eb8dba35",
       "signature": "3e190de8eb8dba35",
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "コソボの元首相が議会で与党議員を平手打ち",
+      "summary_ja": "報道によると、コソボのラムシュ・ハラディナイ元首相が、議会のセッション中に与党の議員に対して平手打ちを行ったとされる。この出来事は議会内で発生したと伝えられている。具体的な原因やその後の対応については言及されていない。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "コソボの元首相であるラムシュ・ハラディナイが議会で与党議員を平手打ちしたこと"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "暴力行為に至った詳細な動機や経緯",
+          "その後の処罰や議会への影響"
+        ]
       },
       "title": "Former Kosovo prime minister slaps lawmaker in parliament",
       "source_count": 1,
@@ -232,7 +245,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T16:16:57+00:00",
-      "updated_at": "2026-12-17T21:26:55.018752+00:00",
+      "updated_at": "2026-12-18T00:23:09.636458+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -248,13 +261,20 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "CAS、モロッコによるセネガルのAFCONタイトル決定に関する控訴を棄却",
+      "summary_ja": "モロッコは、2025年アフリカネイションズカップ（AFCON）のセネガルのタイトル復活を巡る紛争において、スポーツ仲裁裁判所（CAS）の仲裁人の公平性に異議を唱える申し立てを行った。しかし、CASはこのモロッコの控訴を退けた。モロッコ側のこの試みは失敗に終わった。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "モロッコがセネガルの2025年AFCONタイトル決定に関連して控訴または異議申し立てを行っていたこと",
+          "スポーツ仲裁裁判所（CAS）がモロッコの訴えを退け、棄却したこと",
+          "紛争の争点にセネガルのAFCONタイトル復活が含まれていること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "モロッコが控訴を棄却されたことに対して今後さらなる法的な措置をとるかどうか",
+          "この決定が今後の大会運営や両国のサッカー連盟にどのような具体的な影響を与えるか"
+        ]
       },
       "title": "CAS throws out Morocco’s appeal over Senegal AFCON title decision",
       "source_count": 1,
@@ -266,7 +286,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T12:52:44+00:00",
-      "updated_at": "2026-12-17T21:26:55.018764+00:00",
+      "updated_at": "2026-12-18T00:23:11.093199+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -300,7 +320,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T10:22:54+00:00",
-      "updated_at": "2026-12-17T21:26:55.018778+00:00",
+      "updated_at": "2026-12-18T00:23:12.400436+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -334,7 +354,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T09:45:09+00:00",
-      "updated_at": "2026-12-17T21:26:55.018789+00:00",
+      "updated_at": "2026-12-18T00:23:12.400469+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -368,7 +388,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T08:09:15+00:00",
-      "updated_at": "2026-12-17T21:26:55.018799+00:00",
+      "updated_at": "2026-12-18T00:23:12.400480+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -402,7 +422,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T08:02:31+00:00",
-      "updated_at": "2026-12-17T21:26:55.018809+00:00",
+      "updated_at": "2026-12-18T00:23:12.400490+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -436,7 +456,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T05:40:54+00:00",
-      "updated_at": "2026-12-17T21:26:55.018818+00:00",
+      "updated_at": "2026-12-18T00:23:12.400497+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -477,7 +497,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T17:57:44+00:00",
-      "updated_at": "2026-12-17T21:26:55.018829+00:00",
+      "updated_at": "2026-12-18T00:23:12.400505+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -517,7 +537,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T14:25:59+00:00",
-      "updated_at": "2026-12-17T21:26:55.018841+00:00",
+      "updated_at": "2026-12-18T00:23:12.400516+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -557,7 +577,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T07:38:40+00:00",
-      "updated_at": "2026-12-17T21:26:55.018852+00:00",
+      "updated_at": "2026-12-18T00:23:12.400524+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -597,7 +617,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T22:40:47+00:00",
-      "updated_at": "2026-12-17T21:26:55.018862+00:00",
+      "updated_at": "2026-12-18T00:23:12.400532+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -637,7 +657,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T17:32:59+00:00",
-      "updated_at": "2026-12-17T21:26:55.018872+00:00",
+      "updated_at": "2026-12-18T00:23:12.400541+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -679,7 +699,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T11:37:02+00:00",
-      "updated_at": "2026-12-17T21:26:55.018882+00:00",
+      "updated_at": "2026-12-18T00:23:12.400551+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -720,7 +740,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T08:00:12+00:00",
-      "updated_at": "2026-12-17T21:26:55.018893+00:00",
+      "updated_at": "2026-12-18T00:23:12.400560+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -761,7 +781,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T06:15:15+00:00",
-      "updated_at": "2026-12-17T21:26:55.018908+00:00",
+      "updated_at": "2026-12-18T00:23:12.400574+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -808,7 +828,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T02:22:15+00:00",
-      "updated_at": "2026-12-17T21:26:55.018919+00:00",
+      "updated_at": "2026-12-18T00:23:12.400583+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -849,7 +869,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T02:03:09+00:00",
-      "updated_at": "2026-12-17T21:26:55.018928+00:00",
+      "updated_at": "2026-12-18T00:23:12.400591+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -890,7 +910,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T00:33:48+00:00",
-      "updated_at": "2026-12-17T21:26:55.018938+00:00",
+      "updated_at": "2026-12-18T00:23:12.400600+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -924,134 +944,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T21:30:34+00:00",
-      "updated_at": "2026-12-17T21:26:55.018950+00:00",
+      "updated_at": "2026-12-18T00:23:12.400610+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Lebanon judge acts on Beirut port blast: Who could be held responsible?",
           "url": "https://www.aljazeera.com/news/2026/12/14/lebanon-judge-acts-on-beirut-port-blast-who-could-be-held-responsible?traffic_source=rss",
           "published_at": "2026-12-14T21:30:34+00:00"
-        }
-      ]
-    },
-    {
-      "id": "9b7db4e83b951985",
-      "signature": "9b7db4e83b951985",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "フーシ派はどのようにサウジアラビアへの攻撃を続けているのか",
-      "summary_ja": "イエメンのフーシ派がサウジアラビアに対して攻撃を行っている。その攻撃は頻度と激しさを増していると報じられている。",
-      "check": {
-        "agreed": [
-          "フーシ派がサウジアラビアを攻撃している点",
-          "攻撃の頻度と激しさが増している点"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "攻撃の具体的な手段や兵器の詳細",
-          "被害の規模や特定の攻撃日時"
-        ]
-      },
-      "title": "How do the Houthis keep attacking Saudi Arabia?",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Yemen"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-14T21:26:00+00:00",
-      "updated_at": "2026-12-17T21:26:55.018959+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "How do the Houthis keep attacking Saudi Arabia?",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/how-do-the-houthis-keep-attacking-saudi-arabia?traffic_source=rss",
-          "published_at": "2026-12-14T21:26:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "92f38fd72a4b7b68",
-      "signature": "92f38fd72a4b7b68",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "イエメン連合軍、タイズ戦線でフーシ派に対し多数の攻撃を開始",
-      "summary_ja": "イエメンのタイズ周辺において戦闘が激化していると報じられている。この地域はフーシ派によって包囲されている状態にある。アルジャジーラによれば、連合軍はタイズ戦線に沿ってフーシ派に対し数十回の攻撃を仕掛けたという。",
-      "check": {
-        "agreed": [
-          "イエメンのタイズ周辺で戦闘が行われていること",
-          "タイズがフーシ派に包囲されていること",
-          "連合軍がフーシ派に対して攻撃を行ったこと"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "攻撃の具体的な成果や被害の状況",
-          "今後の軍事作戦の展開"
-        ]
-      },
-      "title": "Yemen coalition launches dozens of attacks on Houthis along Taiz front",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Yemen"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-14T20:17:31+00:00",
-      "updated_at": "2026-12-17T21:26:55.018969+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Yemen coalition launches dozens of attacks on Houthis along Taiz front",
-          "url": "https://www.aljazeera.com/news/2026/12/14/yemen-coalition-launches-dozens-of-attacks-on-houthis-along-taiz-front?traffic_source=rss",
-          "published_at": "2026-12-14T20:17:31+00:00"
-        }
-      ]
-    },
-    {
-      "id": "b2b369655abd6002",
-      "signature": "b2b369655abd6002",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "OPEC事務局長、イランとイェメンの紛争による不安定化に対処可能と表明",
-      "summary_ja": "Al Jazeera Englishの報道によると、OPECのトップであるアル・ガイス事務局長が、イランおよびイェメンの紛争に起因する不安定な状況には対処できるとの見解を示した。また同組織は、2027年に石油需要が減少するという予測を一蹴したと伝えられている。この内容は2026年12月14日に公開された。",
-      "check": {
-        "agreed": [
-          "OPECのアル・ガイス事務局長がイランとイェメンの紛争に伴う不安定さに対処できると述べたこと",
-          "OPECが2027年の石油需要減少という予測を否定したこと"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "紛争による不安定化に対する具体的な対処手段",
-          "2027年の石油需要に関する予測の具体的な内容や発信元"
-        ]
-      },
-      "title": "OPEC can deal with instability from conflict in Iran and Yemen: Al Ghais",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Yemen"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-14T18:51:56+00:00",
-      "updated_at": "2026-12-17T21:26:55.018979+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "OPEC can deal with instability from conflict in Iran and Yemen: Al Ghais",
-          "url": "https://www.aljazeera.com/news/2026/12/14/opec-can-deal-with-instability-from-conflict-in-iran-and-yemen-al-ghais?traffic_source=rss",
-          "published_at": "2026-12-14T18:51:56+00:00"
         }
       ]
     },
@@ -1084,7 +983,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T17:53:53+00:00",
-      "updated_at": "2026-12-17T21:26:55.018989+00:00",
+      "updated_at": "2026-12-18T00:23:12.400618+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1124,7 +1023,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-13T18:35:22+00:00",
-      "updated_at": "2026-12-17T21:26:55.018999+00:00",
+      "updated_at": "2026-12-18T00:23:12.400628+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1165,7 +1064,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-11T17:03:26+00:00",
-      "updated_at": "2026-12-17T21:26:55.019008+00:00",
+      "updated_at": "2026-12-18T00:23:12.400637+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1206,7 +1105,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:18:59+00:00",
-      "updated_at": "2026-12-17T21:26:55.019018+00:00",
+      "updated_at": "2026-12-18T00:23:12.400646+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1250,7 +1149,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T10:33:42+00:00",
-      "updated_at": "2026-12-17T21:26:55.019028+00:00",
+      "updated_at": "2026-12-18T00:23:12.400654+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1261,8 +1160,8 @@
       ]
     },
     {
-      "id": "91ed37d11a66a5f6",
-      "signature": "91ed37d11a66a5f6",
+      "id": "36c5da5718e68a79",
+      "signature": "36c5da5718e68a79",
       "labels": [
         "複数社一致"
       ],
@@ -1274,22 +1173,34 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Epstein records bill becomes law as a united Congress swiftly overrides Trump’s veto",
-      "source_count": 6,
+      "title": "Alaska’s congressional delegation joins most lawmakers to override Trump’s veto of Epstein files bill",
+      "source_count": 4,
       "regions": [
         "アメリカ",
         "世界"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-17T21:20:44+00:00",
-      "updated_at": "2026-12-17T21:26:55.019091+00:00",
+      "latest_at": "2026-12-17T22:26:48+00:00",
+      "updated_at": "2026-12-18T00:23:12.400711+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
+          "title": "Alaska’s congressional delegation joins most lawmakers to override Trump’s veto of Epstein files bill",
+          "url": "https://www.adn.com/politics/2026/12/17/alaskas-congressional-delegation-joins-most-lawmakers-to-override-trumps-veto-of-epstein-files-bill/",
+          "published_at": "2026-12-17T22:26:48+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Trump blasts Congress for overriding his Epstein files bill",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-trump-reacts-congress-overrides-epstein-files-veto?traffic_source=rss",
+          "published_at": "2026-12-17T22:16:29+00:00"
+        },
+        {
+          "source": "Anchorage Daily News",
           "title": "Epstein records bill becomes law as a united Congress swiftly overrides Trump’s veto",
-          "url": "https://www.adn.com/nation-world/2026/12/17/senate-joins-house-in-voting-to-override-trumps-veto-of-epstein-bill/",
-          "published_at": "2026-12-17T21:20:44+00:00"
+          "url": "https://www.adn.com/nation-world/2026/12/17/epstein-records-bill-becomes-law-as-a-united-congress-swiftly-overrides-trumps-veto/",
+          "published_at": "2026-12-17T21:28:52+00:00"
         },
         {
           "source": "Al Jazeera English",
@@ -1322,34 +1233,10 @@
           "published_at": "2026-12-17T18:09:44+00:00"
         },
         {
-          "source": "Bangor Daily News",
-          "title": "In a final act, Susan Collins pushes override on Donald Trump’s Epstein veto",
-          "url": "https://www.bangordailynews.com/2026/12/17/politics/washington/maine-susan-collins-jeffrey-epstein-veto-override/",
-          "published_at": "2026-12-17T16:39:05+00:00"
-        },
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Epstein records bill becomes law as a united Congress swiftly overrides Trump’s veto",
-          "url": "https://www.inquirer.com/politics/nation/trump-epstein-veto-override-20261217.html",
-          "published_at": "2026-12-17T16:28:52+00:00"
-        },
-        {
           "source": "Al Jazeera English",
           "title": "Democrats vow to override Trump’s veto of Epstein files bill",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_democrats-vow-to-override-trumps-epstein-bill-veto-171226?traffic_source=rss",
           "published_at": "2026-12-17T16:27:32+00:00"
-        },
-        {
-          "source": "Anchorage Daily News",
-          "title": "House votes to override Trump’s veto of Epstein bill in stunning rebuke",
-          "url": "https://www.adn.com/nation-world/2026/12/17/house-votes-to-override-trumps-veto-of-epstein-bill-in-stunning-rebuke/",
-          "published_at": "2026-12-17T16:13:20+00:00"
-        },
-        {
-          "source": "Portland Press Herald",
-          "title": "Susan Collins supports overriding Trump veto of Epstein files bill",
-          "url": "https://www.pressherald.com/2026/12/17/susan-collins-supports-overriding-trump-veto-of-epstein-files-bill/",
-          "published_at": "2026-12-17T16:09:17+00:00"
         },
         {
           "source": "Al Jazeera English",
@@ -1378,8 +1265,8 @@
       ]
     },
     {
-      "id": "0406140241a1a213",
-      "signature": "0406140241a1a213",
+      "id": "abdb17575a575ff0",
+      "signature": "abdb17575a575ff0",
       "labels": [
         "複数社一致"
       ],
@@ -1391,40 +1278,27 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Philippine Senate convicts Sara Duterte in impeachment trial",
-      "source_count": 3,
+      "title": "Taking the Kids Advisory",
+      "source_count": 2,
       "regions": [
-        "アメリカ",
-        "世界"
+        "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-17T16:00:00+00:00",
-      "updated_at": "2026-12-17T21:26:55.019116+00:00",
+      "latest_at": "2026-12-17T23:23:00+00:00",
+      "updated_at": "2026-12-18T00:23:12.400729+00:00",
       "sources": [
         {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Philippine Senate convicts Sara Duterte in impeachment trial",
-          "url": "https://www.staradvertiser.com/2026/12/17/breaking-news/philippine-senate-convicts-sara-duterte-in-impeachment-trial/",
-          "published_at": "2026-12-17T16:00:00+00:00"
+          "source": "St. Louis Post-Dispatch",
+          "title": "Taking the Kids Advisory",
+          "url": "https://www.stltoday.com/life-entertainment/nation-world/travel/article_c1d91c0a-c50a-5796-bfbf-51536065c6e3.html",
+          "published_at": "2026-12-17T23:23:00+00:00"
         },
         {
-          "source": "The Guardian World",
-          "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
-          "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
-          "published_at": "2026-12-17T15:09:39+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Philippine Senate votes to impeach VP Sarah Duterte",
-          "url": "https://www.aljazeera.com/news/2026/12/17/philippine-senate-votes-to-impeach-vp-sarah-duterte?traffic_source=rss",
-          "published_at": "2026-12-17T09:04:16+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Philippine Senate set to vote in impeachment trial of Sarah Duterte",
-          "url": "https://www.aljazeera.com/news/2026/12/16/philippine-senate-set-to-vote-on-impeaching-vice-president-sara-duterte?traffic_source=rss",
-          "published_at": "2026-12-16T23:58:38+00:00"
+          "source": "The Buffalo News",
+          "title": "Taking the Kids Advisory",
+          "url": "https://buffalonews.com/life-entertainment/nation-world/travel/article_30cd857c-c7da-5a42-8736-1acd6f52a337.html",
+          "published_at": "2026-12-17T23:23:00+00:00"
         }
       ]
     },
@@ -1451,7 +1325,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-17T20:39:15+00:00",
-      "updated_at": "2026-12-17T21:26:55.019132+00:00",
+      "updated_at": "2026-12-18T00:23:12.400741+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1489,7 +1363,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-17T20:24:25+00:00",
-      "updated_at": "2026-12-17T21:26:55.019148+00:00",
+      "updated_at": "2026-12-18T00:23:12.400754+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1527,7 +1401,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-17T19:30:00+00:00",
-      "updated_at": "2026-12-17T21:26:55.019161+00:00",
+      "updated_at": "2026-12-18T00:23:12.400767+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1565,7 +1439,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-17T19:21:42+00:00",
-      "updated_at": "2026-12-17T21:26:55.019188+00:00",
+      "updated_at": "2026-12-18T00:23:12.400780+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1603,7 +1477,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-17T18:30:11+00:00",
-      "updated_at": "2026-12-17T21:26:55.019203+00:00",
+      "updated_at": "2026-12-18T00:23:12.400793+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1616,83 +1490,6 @@
           "title": "Avast, homeowners! Protect your packages from porch pirates",
           "url": "https://buffalonews.com/news/nation-world/article_30c3b974-f391-5343-afa2-5a8d990e7f96.html",
           "published_at": "2026-12-17T18:30:11+00:00"
-        }
-      ]
-    },
-    {
-      "id": "a5cead8331a4f716",
-      "signature": "a5cead8331a4f716",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Trump fires Tammy Bruce as his deputy UN ambassador, official says, following turmoil",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-17T17:34:38+00:00",
-      "updated_at": "2026-12-17T21:26:55.019216+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "Trump fires Tammy Bruce as his deputy UN ambassador, official says, following turmoil",
-          "url": "https://www.adn.com/nation-world/2026/12/17/trump-fires-tammy-bruce-as-his-deputy-un-ambassador-official-says-following-turmoil/",
-          "published_at": "2026-12-17T17:34:38+00:00"
-        },
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Trump dismisses Tammy Bruce as deputy US ambassador at the UN after turmoil, official says",
-          "url": "https://www.inquirer.com/news/nation-world/tammy-bruce-un-ambassador-fired-20261217.html",
-          "published_at": "2026-12-17T16:35:48+00:00"
-        }
-      ]
-    },
-    {
-      "id": "f507a191244b327a",
-      "signature": "f507a191244b327a",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Commerce secretary says Alice Huang, Chinese businesswoman in Nvidia scandal, will soon be indicted",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-17T17:04:39+00:00",
-      "updated_at": "2026-12-17T21:26:55.019231+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "Commerce secretary says Alice Huang, Chinese businesswoman in Nvidia scandal, will soon be indicted",
-          "url": "https://www.adn.com/business-economy/2026/12/17/commerce-secretary-says-alice-huang-chinese-businesswoman-in-nvidia-scandal-will-soon-be-indicted/",
-          "published_at": "2026-12-17T17:04:39+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Lutnick says indictment of Alice Huang ‘very soon’ amid Nvidia chip scandal",
-          "url": "https://www.aljazeera.com/economy/2026/12/17/lutnick-says-indictment-of-alice-huang-very-soon-amid-nvidia-chip-scandal?traffic_source=rss",
-          "published_at": "2026-12-17T15:30:49+00:00"
         }
       ]
     },
@@ -1729,7 +1526,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-16T17:45:34+00:00",
-      "updated_at": "2026-12-17T21:26:55.019246+00:00",
+      "updated_at": "2026-12-18T00:23:12.400805+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1777,7 +1574,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-16T06:00:47+00:00",
-      "updated_at": "2026-12-17T21:26:55.019261+00:00",
+      "updated_at": "2026-12-18T00:23:12.400837+00:00",
       "sources": [
         {
           "source": "BBC Asia",
