@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-18T03:34:27.420680+00:00",
+  "generated_at": "2026-12-18T06:29:05.829818+00:00",
   "api_usage": {
     "date": "2026-12-18",
-    "calls": 21,
+    "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 38,
+  "count": 31,
   "drafts": [
     {
       "id": "dcf487049a9ef0b4",
@@ -42,7 +42,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T23:59:52+00:00",
-      "updated_at": "2026-12-18T03:34:18.341505+00:00",
+      "updated_at": "2026-12-18T06:29:04.817933+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -89,7 +89,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T03:11:46+00:00",
-      "updated_at": "2026-12-18T03:34:18.341541+00:00",
+      "updated_at": "2026-12-18T06:29:04.817997+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -129,54 +129,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T22:37:00+00:00",
-      "updated_at": "2026-12-18T03:34:19.607018+00:00",
+      "updated_at": "2026-12-18T06:29:04.818019+00:00",
       "sources": [
         {
           "source": "Wisconsin State Journal",
           "title": "Josh Allen shows Jordan Love the difference between great and good | Packers film review",
           "url": "https://madison.com/sports/professional/nfl/packers/article_369d2d20-61e5-5968-921e-370b0081b9a4.html",
           "published_at": "2026-12-17T22:37:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "c4580ede983bc23e",
-      "signature": "c4580ede983bc23e",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "ラスベガスの住宅に車で突っ込んだ容疑者の血中アルコール濃度が基準値の3倍だったと警察が発表",
-      "summary_ja": "警察の報告書によると、住宅に車で突入した事故に関連して、容疑者であるホセ・アントニオ・ハイロン・グスタボ容疑者のものとされるグアテマラの身分証とパスポートがSUV内から発見された。また、発表時点では容疑者が法定基準値の3倍のアルコール状態であったと指摘されている。これらの情報は警察の報告に基づき報じられている。",
-      "check": {
-        "agreed": [
-          "容疑者が車でラスベガスの住宅に衝突したこと",
-          "容疑者の血中アルコール濃度が法定基準値の3倍であったと警察が発表したこと",
-          "SUV内からグアテマラの身分証とパスポートが発見されたこと"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "容疑者が法的に有罪であるかどうか",
-          "事故の正確な発生経緯や被害の全容"
-        ]
-      },
-      "title": "Police: Driver accused of crashing into Vegas home was 3x legal limit",
-      "source_count": 1,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [
-        "Guatemala"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-17T20:30:22+00:00",
-      "updated_at": "2026-12-18T03:34:21.276905+00:00",
-      "sources": [
-        {
-          "source": "Las Vegas Review-Journal",
-          "title": "Police: Driver accused of crashing into Vegas home was 3x legal limit",
-          "url": "https://www.reviewjournal.com/crime/police-driver-accused-of-crashing-into-vegas-home-was-3x-legal-limit-3928331/",
-          "published_at": "2026-12-17T20:30:22+00:00"
         }
       ]
     },
@@ -213,7 +172,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T17:37:09+00:00",
-      "updated_at": "2026-12-18T03:34:21.276963+00:00",
+      "updated_at": "2026-12-18T06:29:04.818065+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -282,7 +241,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T16:16:57+00:00",
-      "updated_at": "2026-12-18T03:34:21.276979+00:00",
+      "updated_at": "2026-12-18T06:29:04.818085+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -323,7 +282,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T12:52:44+00:00",
-      "updated_at": "2026-12-18T03:34:21.276992+00:00",
+      "updated_at": "2026-12-18T06:29:04.818100+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -364,7 +323,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T10:22:54+00:00",
-      "updated_at": "2026-12-18T03:34:21.277005+00:00",
+      "updated_at": "2026-12-18T06:29:04.818114+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -405,7 +364,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T09:45:09+00:00",
-      "updated_at": "2026-12-18T03:34:23.729177+00:00",
+      "updated_at": "2026-12-18T06:29:04.818130+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -445,7 +404,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T08:09:15+00:00",
-      "updated_at": "2026-12-18T03:34:24.984328+00:00",
+      "updated_at": "2026-12-18T06:29:04.818145+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -482,7 +441,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T08:02:31+00:00",
-      "updated_at": "2026-12-18T03:34:26.059452+00:00",
+      "updated_at": "2026-12-18T06:29:04.818158+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -498,13 +457,19 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "なぜフーシ派はイエメンの沿岸警備隊を標的にしているのか",
+      "summary_ja": "10年以上にわたる禁輸措置、海上封鎖、海軍による奇襲攻撃が行われてきたが、武装勢力の武器供給を断つには至っていない。この記事では、フーシ派がイエメンの沿岸警備隊を狙う理由について報じられている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "10年以上にわたり禁輸措置や海上封鎖、海軍の奇襲が行われてきた点",
+          "武装勢力の武器供給が断たれていない点",
+          "フーシ派がイエメンの沿岸警備隊を標的にしているという状況"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "沿岸警備隊を標的にする具体的な直接的動機や背景の詳細"
+        ]
       },
       "title": "Why are the Houthis targeting Yemen’s coastguard?",
       "source_count": 1,
@@ -516,7 +481,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T05:40:54+00:00",
-      "updated_at": "2026-12-18T03:34:27.420304+00:00",
+      "updated_at": "2026-12-18T06:29:04.818172+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -557,7 +522,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T17:57:44+00:00",
-      "updated_at": "2026-12-18T03:34:27.420336+00:00",
+      "updated_at": "2026-12-18T06:29:05.829428+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -597,7 +562,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T14:25:59+00:00",
-      "updated_at": "2026-12-18T03:34:27.420351+00:00",
+      "updated_at": "2026-12-18T06:29:05.829464+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -637,7 +602,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T07:38:40+00:00",
-      "updated_at": "2026-12-18T03:34:27.420363+00:00",
+      "updated_at": "2026-12-18T06:29:05.829482+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -677,7 +642,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T22:40:47+00:00",
-      "updated_at": "2026-12-18T03:34:27.420373+00:00",
+      "updated_at": "2026-12-18T06:29:05.829498+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -717,7 +682,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T17:32:59+00:00",
-      "updated_at": "2026-12-18T03:34:27.420383+00:00",
+      "updated_at": "2026-12-18T06:29:05.829513+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -759,7 +724,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T11:37:02+00:00",
-      "updated_at": "2026-12-18T03:34:27.420393+00:00",
+      "updated_at": "2026-12-18T06:29:05.829527+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -800,7 +765,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T08:00:12+00:00",
-      "updated_at": "2026-12-18T03:34:27.420406+00:00",
+      "updated_at": "2026-12-18T06:29:05.829542+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -841,7 +806,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T06:15:15+00:00",
-      "updated_at": "2026-12-18T03:34:27.420421+00:00",
+      "updated_at": "2026-12-18T06:29:05.829563+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -854,129 +819,6 @@
           "title": "Colombia cuts ties with Cuba and Nicaragua, orders diplomats to leave",
           "url": "https://www.aljazeera.com/news/2026/12/15/colombia-cuts-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave?traffic_source=rss",
           "published_at": "2026-12-15T04:33:19+00:00"
-        }
-      ]
-    },
-    {
-      "id": "08e55a4bb7be09ed",
-      "signature": "08e55a4bb7be09ed",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "新アイゼンコット政権下で初の攻撃、イスラエルがレバノンを空爆",
-      "summary_ja": "イスラエル軍がレバノンに対する空爆を実施した。この攻撃は、新アイゼンコット政権下での初のものとなる。イスラエル軍側の主張によると、この空爆の目的はレバノン東部における武器製造を阻止することであったとされる。",
-      "check": {
-        "agreed": [
-          "イスラエル軍がレバノンに対して攻撃を行ったこと",
-          "新アイゼンコット政権下での初めての攻撃であること",
-          "攻撃の目的が東レバノンでの武器製造阻止であるとイスラエル軍が主張していること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "イスラエル軍の主張通りに武器製造拠点の停止につながったかどうか",
-          "実際の被害状況や現地の詳細な状況"
-        ]
-      },
-      "title": "Israel strikes Lebanon in first attack under new Eisenkot government",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Lebanon"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-15T02:22:15+00:00",
-      "updated_at": "2026-12-18T03:34:27.420432+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Israel strikes Lebanon in first attack under new Eisenkot government",
-          "url": "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government?traffic_source=rss",
-          "published_at": "2026-12-15T02:22:15+00:00"
-        }
-      ]
-    },
-    {
-      "id": "8ec572b6910cc844",
-      "signature": "8ec572b6910cc844",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "セネガルのファイ大統領、IMFからの融資を引き出すため議会を通さずに2027年予算を施行",
-      "summary_ja": "セネガルのファイ大統領が2027年の予算を法令で制定した。22億米ドルのIMF融資を引き出すため、再び議会をバイパスした形となっている。",
-      "check": {
-        "agreed": [
-          "ファイ大統領がセネガルの2027年予算を制定したこと",
-          "議会を通さずに（バイパスして）実行されたこと",
-          "IMFからの22億ドルの融資（ローン）を引き出すことが目的であること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "今回の予算施行に対する議会や国民の具体的な反応",
-          "IMF側の最終的な融資実行の判断"
-        ]
-      },
-      "title": "Senegal’s Faye bypasses parliament to enact 2027 budget for IMF bailout",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Senegal"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-15T02:03:09+00:00",
-      "updated_at": "2026-12-18T03:34:27.420442+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Senegal’s Faye bypasses parliament to enact 2027 budget for IMF bailout",
-          "url": "https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout?traffic_source=rss",
-          "published_at": "2026-12-15T02:03:09+00:00"
-        }
-      ]
-    },
-    {
-      "id": "681520671c372f6d",
-      "signature": "681520671c372f6d",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "サウジアラビア主導連合軍による刑務所空爆で多数が死亡したとフーシ派が主張",
-      "summary_ja": "イエメンのサアダにある刑務所施設に対してサウジアラビア主導連合軍による空爆が行われたと報じられている。フーシ派が運営するメディアによって、その様子を示すとされる映像が公開された。フーシ派はこの攻撃により数十人が死亡したと主張している。",
-      "check": {
-        "agreed": [
-          "サウジアラビア主導連合軍による刑務所への攻撃があったとフーシ派が主張している点",
-          "対象となった施設がイエメンのサアダにある刑務所である点",
-          "フーシ派運営のメディアが関連する映像を公開している点"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "サウジアラビア主導連合軍による空爆が実際に存在したかどうか",
-          "数十人が死亡したという主張の真偽"
-        ]
-      },
-      "title": "Houthis claim dozens killed in Saudi-led strike on prison",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Yemen"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-15T00:33:48+00:00",
-      "updated_at": "2026-12-18T03:34:27.420451+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Houthis claim dozens killed in Saudi-led strike on prison",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/houthis-claim-dozens-killed-in-saudi-led-strike-on-prison?traffic_source=rss",
-          "published_at": "2026-12-15T00:33:48+00:00"
         }
       ]
     },
@@ -1009,94 +851,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T17:53:53+00:00",
-      "updated_at": "2026-12-18T03:34:27.420462+00:00",
+      "updated_at": "2026-12-18T06:29:05.829578+00:00",
       "sources": [
         {
           "source": "BBC Africa",
           "title": "Has Zambia's president gone from democratic darling to 'ruthless autocrat'?",
           "url": "https://www.bbc.co.uk/news/articles/crz9dln5z720o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-14T17:53:53+00:00"
-        }
-      ]
-    },
-    {
-      "id": "94ad056467efd336",
-      "signature": "94ad056467efd336",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "チャウィンガ選手がBBC女子年間最優秀選手に選出",
-      "summary_ja": "カンザスシティ・カレントおよびマラウイ代表のフォワードであるテムワ・チャウィンガ選手が、BBCワールドサービスの2026年女子年間最優秀サッカー選手に選出されたことが報じられている。この情報はBBC Africaによって2026年12月13日に公開された。",
-      "check": {
-        "agreed": [
-          "テムワ・チャウィンガ選手がBBC女子年間最優秀選手に選出されたこと",
-          "チャウィンガ選手がカンザスシティ・カレントおよびマラウイ代表のフォワードであること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "選出に至る詳細な投票結果や得票数",
-          "他メディアによる報道の有無"
-        ]
-      },
-      "title": "Chawinga voted BBC Women's Footballer of the Year",
-      "source_count": 1,
-      "regions": [
-        "アフリカ"
-      ],
-      "countries": [
-        "Malawi"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-13T18:35:22+00:00",
-      "updated_at": "2026-12-18T03:34:27.420473+00:00",
-      "sources": [
-        {
-          "source": "BBC Africa",
-          "title": "Chawinga voted BBC Women's Footballer of the Year",
-          "url": "https://www.bbc.co.uk/sport/articles/cqvg20mv2l7vo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-13T18:35:22+00:00"
-        }
-      ]
-    },
-    {
-      "id": "669bd601e63bfa70",
-      "signature": "669bd601e63bfa70",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "スリランカでの洪水発生後、サイクロンがモルディブを直撃",
-      "summary_ja": "サイクロン「カーニ」の接近に伴い、モルディブが国家非常事態を宣言したと報じられている。このサイクロンは、事前にスリランカで洪水を引き起こしていた。モルディブでは被害への警戒が強まっている。",
-      "check": {
-        "agreed": [
-          "サイクロンがスリランカで洪水を引き起こしたこと",
-          "サイクロンがモルディブを直撃したこと",
-          "モルディブが国家非常事態を宣言したこと"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "サイクロンの規模や具体的な被害の全容",
-          "スリランカにおける洪水の詳しい規模や影響範囲"
-        ]
-      },
-      "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
-      "source_count": 1,
-      "regions": [
-        "アジア"
-      ],
-      "countries": [
-        "Sri Lanka"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-11T17:03:26+00:00",
-      "updated_at": "2026-12-18T03:34:27.420482+00:00",
-      "sources": [
-        {
-          "source": "BBC Asia",
-          "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
-          "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-11T17:03:26+00:00"
         }
       ]
     },
@@ -1131,7 +892,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:18:59+00:00",
-      "updated_at": "2026-12-18T03:34:27.420492+00:00",
+      "updated_at": "2026-12-18T06:29:05.829592+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1175,7 +936,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T10:33:42+00:00",
-      "updated_at": "2026-12-18T03:34:27.420502+00:00",
+      "updated_at": "2026-12-18T06:29:05.829608+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1186,8 +947,8 @@
       ]
     },
     {
-      "id": "ae170451563fb566",
-      "signature": "ae170451563fb566",
+      "id": "628e147fc6b4552a",
+      "signature": "628e147fc6b4552a",
       "labels": [
         "複数社一致"
       ],
@@ -1200,7 +961,7 @@
         "unconfirmed": []
       },
       "title": "Republicans defy Trump and override veto to release Epstein files",
-      "source_count": 3,
+      "source_count": 2,
       "regions": [
         "アメリカ",
         "世界"
@@ -1208,7 +969,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-18T01:01:40+00:00",
-      "updated_at": "2026-12-18T03:34:27.420546+00:00",
+      "updated_at": "2026-12-18T06:29:05.829656+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1223,22 +984,10 @@
           "published_at": "2026-12-17T22:26:48+00:00"
         },
         {
-          "source": "Al Jazeera English",
-          "title": "Trump blasts Congress for overriding his Epstein files bill",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-trump-reacts-congress-overrides-epstein-files-veto?traffic_source=rss",
-          "published_at": "2026-12-17T22:16:29+00:00"
-        },
-        {
           "source": "Anchorage Daily News",
           "title": "Epstein records bill becomes law as a united Congress swiftly overrides Trump’s veto",
           "url": "https://www.adn.com/nation-world/2026/12/17/epstein-records-bill-becomes-law-as-a-united-congress-swiftly-overrides-trumps-veto/",
           "published_at": "2026-12-17T21:28:52+00:00"
-        },
-        {
-          "source": "The Post and Courier",
-          "title": "SC congressional delegation unanimous on overriding Trump's veto of bill to release Epstein files",
-          "url": "https://www.postandcourier.com/politics/sc-delegation-trump-epstein-files-veto-override/article_3826b8d8-c450-4d99-b0ca-95bbe40c4994.html",
-          "published_at": "2026-12-17T20:00:00+00:00"
         },
         {
           "source": "Al Jazeera English",
@@ -1288,7 +1037,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-18T00:07:56+00:00",
-      "updated_at": "2026-12-18T03:34:27.420564+00:00",
+      "updated_at": "2026-12-18T06:29:05.829679+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1326,7 +1075,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-17T23:44:00+00:00",
-      "updated_at": "2026-12-18T03:34:27.420578+00:00",
+      "updated_at": "2026-12-18T06:29:05.829698+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1364,7 +1113,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-17T23:23:00+00:00",
-      "updated_at": "2026-12-18T03:34:27.420591+00:00",
+      "updated_at": "2026-12-18T06:29:05.829716+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1402,7 +1151,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-17T22:30:00+00:00",
-      "updated_at": "2026-12-18T03:34:27.420605+00:00",
+      "updated_at": "2026-12-18T06:29:05.829735+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1441,7 +1190,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-17T20:39:15+00:00",
-      "updated_at": "2026-12-18T03:34:27.420620+00:00",
+      "updated_at": "2026-12-18T06:29:05.829755+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1454,44 +1203,6 @@
           "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
           "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-17T04:43:02+00:00"
-        }
-      ]
-    },
-    {
-      "id": "67651bba2f723447",
-      "signature": "67651bba2f723447",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "In a boon for U.S. automakers, Congress votes to ban Chinese vehicles for at least 15 years",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-17T20:24:25+00:00",
-      "updated_at": "2026-12-18T03:34:27.420634+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "In a boon for U.S. automakers, Congress votes to ban Chinese vehicles for at least 15 years",
-          "url": "https://www.adn.com/business-economy/2026/12/17/in-a-boon-for-us-automakers-congress-votes-to-ban-chinese-vehicles-for-at-least-15-years/",
-          "published_at": "2026-12-17T20:24:25+00:00"
-        },
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Congress votes to ban Chinese vehicles for at least 15 years. It’s a boon for U.S. automakers.",
-          "url": "https://www.inquirer.com/business/china-automakers-vehicles-ban-us-sale-manufacture-congress-unions-20261217.html",
-          "published_at": "2026-12-17T20:07:08+00:00"
         }
       ]
     },
@@ -1517,7 +1228,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-17T19:21:42+00:00",
-      "updated_at": "2026-12-18T03:34:27.420647+00:00",
+      "updated_at": "2026-12-18T06:29:05.829773+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1566,7 +1277,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-16T17:45:34+00:00",
-      "updated_at": "2026-12-18T03:34:27.420660+00:00",
+      "updated_at": "2026-12-18T06:29:05.829792+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1614,7 +1325,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-16T06:00:47+00:00",
-      "updated_at": "2026-12-18T03:34:27.420676+00:00",
+      "updated_at": "2026-12-18T06:29:05.829813+00:00",
       "sources": [
         {
           "source": "BBC Asia",
