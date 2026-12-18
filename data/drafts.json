@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-18T18:25:34.831966+00:00",
+  "generated_at": "2026-12-18T21:22:27.646982+00:00",
   "api_usage": {
     "date": "2026-12-18",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 31,
+  "count": 35,
   "drafts": [
     {
       "id": "dcf487049a9ef0b4",
@@ -42,7 +42,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T23:59:52+00:00",
-      "updated_at": "2026-12-18T18:25:34.831525+00:00",
+      "updated_at": "2026-12-18T21:22:27.646412+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -55,6 +55,142 @@
           "title": "Five countries first to receive cash from UN loss and damage climate fund",
           "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-17T16:38:34+00:00"
+        }
+      ]
+    },
+    {
+      "id": "0c85c4237c43b2e3",
+      "signature": "0c85c4237c43b2e3",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Lebanon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-18T20:06:01+00:00",
+      "updated_at": "2026-12-18T21:22:27.646444+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal",
+          "url": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss",
+          "published_at": "2026-12-18T20:06:01+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d175fe51df528c40",
+      "signature": "d175fe51df528c40",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+      "source_count": 1,
+      "regions": [
+        "中東"
+      ],
+      "countries": [
+        "Lebanon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-18T19:57:35+00:00",
+      "updated_at": "2026-12-18T21:22:27.646462+00:00",
+      "sources": [
+        {
+          "source": "BBC Middle East",
+          "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+          "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-18T19:57:35+00:00"
+        }
+      ]
+    },
+    {
+      "id": "5c982f877f6617a7",
+      "signature": "5c982f877f6617a7",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Georgia will have to change makeup of election boards after state Supreme Court ruling",
+      "source_count": 1,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [
+        "Georgia"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-18T19:37:15+00:00",
+      "updated_at": "2026-12-18T21:22:27.646478+00:00",
+      "sources": [
+        {
+          "source": "Bangor Daily News",
+          "title": "Georgia will have to change makeup of election boards after state Supreme Court ruling",
+          "url": "https://www.bangordailynews.com/2026/12/18/nation/georgia-will-have-to-change-makeup-of-election-boards-after-state-supreme-court-ruling/",
+          "published_at": "2026-12-18T19:37:15+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8cde5ad5a7d624af",
+      "signature": "8cde5ad5a7d624af",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Paraguay"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-18T19:23:13+00:00",
+      "updated_at": "2026-12-18T21:22:27.646492+00:00",
+      "sources": [
+        {
+          "source": "The Guardian World",
+          "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+          "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+          "published_at": "2026-12-18T19:23:13+00:00"
         }
       ]
     },
@@ -82,7 +218,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T17:58:54+00:00",
-      "updated_at": "2026-12-18T18:25:34.831561+00:00",
+      "updated_at": "2026-12-18T21:22:27.646505+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -116,47 +252,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T11:00:06+00:00",
-      "updated_at": "2026-12-18T18:25:34.831575+00:00",
+      "updated_at": "2026-12-18T21:22:27.646520+00:00",
       "sources": [
         {
           "source": "The Guardian World",
           "title": "RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it",
           "url": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-samoa-measles",
           "published_at": "2026-12-18T11:00:06+00:00"
-        }
-      ]
-    },
-    {
-      "id": "8d1c60b577ad2ff0",
-      "signature": "8d1c60b577ad2ff0",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "ARTS AND HUMANITIES: Gallery celebrates redemption and resilience",
-      "source_count": 1,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [
-        "Georgia"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-18T11:00:00+00:00",
-      "updated_at": "2026-12-18T18:25:34.831588+00:00",
-      "sources": [
-        {
-          "source": "The Post and Courier",
-          "title": "ARTS AND HUMANITIES: Gallery celebrates redemption and resilience",
-          "url": "https://www.postandcourier.com/aikenstandard/lifestyle/arts-and-humanities-gallery-celebrates-redemption-and-resilience/article_43a115dc-a13e-499c-ae3c-079ed6fcb681.html",
-          "published_at": "2026-12-18T11:00:00+00:00"
         }
       ]
     },
@@ -184,7 +286,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T09:34:04+00:00",
-      "updated_at": "2026-12-18T18:25:34.831599+00:00",
+      "updated_at": "2026-12-18T21:22:27.646536+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -225,86 +327,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T03:11:46+00:00",
-      "updated_at": "2026-12-18T18:25:34.831609+00:00",
+      "updated_at": "2026-12-18T21:22:27.646549+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Zimbabwe’s diamond crisis leaves workers unpaid and families struggling",
           "url": "https://www.aljazeera.com/news/2026/12/18/zimbabwes-diamond-crisis-leaves-workers-unpaid-and-families-struggling?traffic_source=rss",
           "published_at": "2026-12-18T03:11:46+00:00"
-        }
-      ]
-    },
-    {
-      "id": "9871b8a4ab8903e9",
-      "signature": "9871b8a4ab8903e9",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "シリアでのイスラエル軍の攻撃により国連平和維持部隊の要員4名が死亡",
-      "summary_ja": "シリア南部においてイスラエル軍によるとされる砲撃などの攻撃があり、国連平和維持部隊（UNDOF）のネパール人要員4名が死亡した。この事態を受けてネパール政府が調査を要求しており、国連安全保障理事会でのUNDOFの任務に関する採決を控える中、イスラエル軍のシリア内での駐留や攻撃の意図をめぐり疑問と非難が上がっている。イスラエル軍側は平和維持部隊への攻撃について「意図的ではない」と説明し、国連側は調査中であることを確認している。",
-      "check": {
-        "agreed": [
-          "イスラエル軍の攻撃により、シリアで国連平和維持部隊（UNDOF）の要員4名が死亡したこと",
-          "死亡した平和維持部隊の要員がネパール人であること",
-          "攻撃がシリア国内の国連施設または陣地に対して行われたこと",
-          "イスラエル軍側が攻撃について「意図的ではない」と述べていること",
-          "ネパール政府が調査を求めていること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "イスラエル軍がシリア国内の緩衝地帯内部に陣地を置く理由やその詳細な経緯",
-          "国連安全保障理事会の投票やイスラエル政府に対する今後の影響の全容"
-        ]
-      },
-      "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Nepal"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-17T17:37:09+00:00",
-      "updated_at": "2026-12-18T18:25:34.831639+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss",
-          "published_at": "2026-12-17T17:37:09+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
-          "url": "https://www.aljazeera.com/news/2026/12/17/strike-on-un-peacekeepers-why-are-israeli-troops-in-syria?traffic_source=rss",
-          "published_at": "2026-12-17T10:07:29+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Nepal demands probe after Israeli attack kills UN peacekeepers in Syria",
-          "url": "https://www.aljazeera.com/news/2026/12/17/nepal-demands-probe-after-israeli-attack-kills-un-peacekeepers-in-syria?traffic_source=rss",
-          "published_at": "2026-12-17T08:35:06+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Outrage after Israeli strike on UN facility in Syria kills four",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/outrage-after-israeli-strike-on-un-facility-in-syria-kills-four?traffic_source=rss",
-          "published_at": "2026-12-17T00:21:08+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Israeli strike kills four UN peacekeepers in Syria: What we know",
-          "url": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know?traffic_source=rss",
-          "published_at": "2026-12-16T20:08:52+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Live: Israeli shelling of UN position in Syria kills, wounds peacekeepers",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss",
-          "published_at": "2026-12-16T16:20:50+00:00"
         }
       ]
     },
@@ -337,7 +366,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T16:16:57+00:00",
-      "updated_at": "2026-12-18T18:25:34.831654+00:00",
+      "updated_at": "2026-12-18T21:22:27.646563+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -378,7 +407,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T12:52:44+00:00",
-      "updated_at": "2026-12-18T18:25:34.831664+00:00",
+      "updated_at": "2026-12-18T21:22:27.646575+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -419,7 +448,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T10:22:54+00:00",
-      "updated_at": "2026-12-18T18:25:34.831674+00:00",
+      "updated_at": "2026-12-18T21:22:27.646602+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -460,13 +489,47 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T09:45:09+00:00",
-      "updated_at": "2026-12-18T18:25:34.831683+00:00",
+      "updated_at": "2026-12-18T21:22:27.646619+00:00",
       "sources": [
         {
           "source": "The Guardian World",
           "title": "Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws",
           "url": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws",
           "published_at": "2026-12-17T09:45:09+00:00"
+        }
+      ]
+    },
+    {
+      "id": "a47c7176fb113b98",
+      "signature": "a47c7176fb113b98",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Nepal demands probe after Israeli attack kills UN peacekeepers in Syria",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Nepal"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-17T08:35:06+00:00",
+      "updated_at": "2026-12-18T21:22:27.646636+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Nepal demands probe after Israeli attack kills UN peacekeepers in Syria",
+          "url": "https://www.aljazeera.com/news/2026/12/17/nepal-demands-probe-after-israeli-attack-kills-un-peacekeepers-in-syria?traffic_source=rss",
+          "published_at": "2026-12-17T08:35:06+00:00"
         }
       ]
     },
@@ -500,7 +563,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T08:09:15+00:00",
-      "updated_at": "2026-12-18T18:25:34.831699+00:00",
+      "updated_at": "2026-12-18T21:22:27.646648+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -537,7 +600,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T08:02:31+00:00",
-      "updated_at": "2026-12-18T18:25:34.831731+00:00",
+      "updated_at": "2026-12-18T21:22:27.646660+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -577,7 +640,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T05:40:54+00:00",
-      "updated_at": "2026-12-18T18:25:34.831743+00:00",
+      "updated_at": "2026-12-18T21:22:27.646672+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -618,7 +681,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T17:57:44+00:00",
-      "updated_at": "2026-12-18T18:25:34.831753+00:00",
+      "updated_at": "2026-12-18T21:22:27.646684+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -658,7 +721,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T14:25:59+00:00",
-      "updated_at": "2026-12-18T18:25:34.831762+00:00",
+      "updated_at": "2026-12-18T21:22:27.646696+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -698,7 +761,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T07:38:40+00:00",
-      "updated_at": "2026-12-18T18:25:34.831771+00:00",
+      "updated_at": "2026-12-18T21:22:27.646708+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -738,7 +801,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T22:40:47+00:00",
-      "updated_at": "2026-12-18T18:25:34.831780+00:00",
+      "updated_at": "2026-12-18T21:22:27.646720+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -778,7 +841,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T17:32:59+00:00",
-      "updated_at": "2026-12-18T18:25:34.831789+00:00",
+      "updated_at": "2026-12-18T21:22:27.646732+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -820,7 +883,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T11:37:02+00:00",
-      "updated_at": "2026-12-18T18:25:34.831799+00:00",
+      "updated_at": "2026-12-18T21:22:27.646743+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -859,7 +922,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T17:53:53+00:00",
-      "updated_at": "2026-12-18T18:25:34.831809+00:00",
+      "updated_at": "2026-12-18T21:22:27.646759+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -900,7 +963,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:18:59+00:00",
-      "updated_at": "2026-12-18T18:25:34.831822+00:00",
+      "updated_at": "2026-12-18T21:22:27.646771+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -944,7 +1007,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T10:33:42+00:00",
-      "updated_at": "2026-12-18T18:25:34.831831+00:00",
+      "updated_at": "2026-12-18T21:22:27.646782+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -955,8 +1018,8 @@
       ]
     },
     {
-      "id": "33f61c4ee4723766",
-      "signature": "33f61c4ee4723766",
+      "id": "d214d702115e7402",
+      "signature": "d214d702115e7402",
       "labels": [
         "複数社一致"
       ],
@@ -968,7 +1031,7 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Senate passes 5-year farm bill to shore up food and agriculture support and Trump says he’ll sign it",
+      "title": "Senate passes 5-year farm bill to shore up food and agriculture support and Trump says he'll sign it",
       "source_count": 5,
       "regions": [
         "アメリカ",
@@ -976,9 +1039,15 @@
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-18T18:24:29+00:00",
-      "updated_at": "2026-12-18T18:25:34.831857+00:00",
+      "latest_at": "2026-12-18T20:05:56+00:00",
+      "updated_at": "2026-12-18T21:22:27.646817+00:00",
       "sources": [
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Senate passes 5-year farm bill to shore up food and agriculture support and Trump says he'll sign it",
+          "url": "https://www.inquirer.com/news/nation-world/senate-farm-bill-pass-trump-snap-changes-delay-ethanol-beef-20261218.html",
+          "published_at": "2026-12-18T20:05:56+00:00"
+        },
         {
           "source": "Portland Press Herald",
           "title": "Senate passes 5-year farm bill to shore up food and agriculture support and Trump says he’ll sign it",
@@ -1034,7 +1103,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-18T02:02:10+00:00",
-      "updated_at": "2026-12-18T18:25:34.831875+00:00",
+      "updated_at": "2026-12-18T21:22:27.646840+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1053,6 +1122,83 @@
           "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
           "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
           "published_at": "2026-12-17T21:58:47+00:00"
+        }
+      ]
+    },
+    {
+      "id": "40b32f03942453d9",
+      "signature": "40b32f03942453d9",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Luigi Mangione seeks to avoid life sentence for CEO killing",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-18T19:20:00+00:00",
+      "updated_at": "2026-12-18T21:22:27.646857+00:00",
+      "sources": [
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Luigi Mangione seeks to avoid life sentence for CEO killing",
+          "url": "https://www.staradvertiser.com/2026/12/18/breaking-news/luigi-mangione-seeks-to-avoid-life-sentence-for-ceo-killing/",
+          "published_at": "2026-12-18T19:20:00+00:00"
+        },
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Luigi Mangione arrives for sentencing in the killing of UnitedHealthcare's CEO",
+          "url": "https://www.inquirer.com/news/nation-world/luigi-mangione-sentencing-unitedhealthcare-ceo-killing-20261218.html",
+          "published_at": "2026-12-18T16:37:13+00:00"
+        }
+      ]
+    },
+    {
+      "id": "929585b135727332",
+      "signature": "929585b135727332",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "source_count": 2,
+      "regions": [
+        "ヨーロッパ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-18T18:22:59+00:00",
+      "updated_at": "2026-12-18T21:22:27.646874+00:00",
+      "sources": [
+        {
+          "source": "BBC Europe",
+          "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-18T18:22:59+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Ukraine strikes key bridge that connects Russia with Crimea",
+          "url": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss",
+          "published_at": "2026-12-18T10:34:43+00:00"
         }
       ]
     },
@@ -1079,7 +1225,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-18T16:24:32+00:00",
-      "updated_at": "2026-12-18T18:25:34.831888+00:00",
+      "updated_at": "2026-12-18T21:22:27.646891+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1092,45 +1238,6 @@
           "title": "Boat sinks off Italy’s Lampedusa killing at least 15 migrants",
           "url": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants?traffic_source=rss",
           "published_at": "2026-12-18T14:55:45+00:00"
-        }
-      ]
-    },
-    {
-      "id": "929585b135727332",
-      "signature": "929585b135727332",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "source_count": 2,
-      "regions": [
-        "ヨーロッパ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-18T15:16:26+00:00",
-      "updated_at": "2026-12-18T18:25:34.831900+00:00",
-      "sources": [
-        {
-          "source": "BBC Europe",
-          "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-18T15:16:26+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Ukraine strikes key bridge that connects Russia with Crimea",
-          "url": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss",
-          "published_at": "2026-12-18T10:34:43+00:00"
         }
       ]
     },
@@ -1157,7 +1264,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-18T08:59:27+00:00",
-      "updated_at": "2026-12-18T18:25:34.831921+00:00",
+      "updated_at": "2026-12-18T21:22:27.646923+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1214,7 +1321,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-18T07:49:13+00:00",
-      "updated_at": "2026-12-18T18:25:34.831939+00:00",
+      "updated_at": "2026-12-18T21:22:27.646945+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1259,7 +1366,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-17T22:13:02+00:00",
-      "updated_at": "2026-12-18T18:25:34.831951+00:00",
+      "updated_at": "2026-12-18T21:22:27.646962+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1297,7 +1404,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-17T19:21:42+00:00",
-      "updated_at": "2026-12-18T18:25:34.831963+00:00",
+      "updated_at": "2026-12-18T21:22:27.646978+00:00",
       "sources": [
         {
           "source": "The Guardian World",
