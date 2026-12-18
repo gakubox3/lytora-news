@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-18T15:28:22.147038+00:00",
+  "generated_at": "2026-12-18T18:25:34.831966+00:00",
   "api_usage": {
     "date": "2026-12-18",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 30,
+  "count": 31,
   "drafts": [
     {
       "id": "dcf487049a9ef0b4",
@@ -42,7 +42,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T23:59:52+00:00",
-      "updated_at": "2026-12-18T15:28:22.146548+00:00",
+      "updated_at": "2026-12-18T18:25:34.831525+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -55,6 +55,40 @@
           "title": "Five countries first to receive cash from UN loss and damage climate fund",
           "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-17T16:38:34+00:00"
+        }
+      ]
+    },
+    {
+      "id": "47b1b5a1c6ba05e6",
+      "signature": "47b1b5a1c6ba05e6",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Guardian publishes US government records on RFK Jr’s trip to Samoa",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Samoa"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-18T17:58:54+00:00",
+      "updated_at": "2026-12-18T18:25:34.831561+00:00",
+      "sources": [
+        {
+          "source": "The Guardian World",
+          "title": "Guardian publishes US government records on RFK Jr’s trip to Samoa",
+          "url": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip",
+          "published_at": "2026-12-18T17:58:54+00:00"
         }
       ]
     },
@@ -82,7 +116,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T11:00:06+00:00",
-      "updated_at": "2026-12-18T15:28:22.146576+00:00",
+      "updated_at": "2026-12-18T18:25:34.831575+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -116,7 +150,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T11:00:00+00:00",
-      "updated_at": "2026-12-18T15:28:22.146594+00:00",
+      "updated_at": "2026-12-18T18:25:34.831588+00:00",
       "sources": [
         {
           "source": "The Post and Courier",
@@ -150,7 +184,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T09:34:04+00:00",
-      "updated_at": "2026-12-18T15:28:22.146610+00:00",
+      "updated_at": "2026-12-18T18:25:34.831599+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -191,7 +225,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T03:11:46+00:00",
-      "updated_at": "2026-12-18T15:28:22.146624+00:00",
+      "updated_at": "2026-12-18T18:25:34.831609+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -234,7 +268,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T17:37:09+00:00",
-      "updated_at": "2026-12-18T15:28:22.146664+00:00",
+      "updated_at": "2026-12-18T18:25:34.831639+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -303,7 +337,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T16:16:57+00:00",
-      "updated_at": "2026-12-18T15:28:22.146680+00:00",
+      "updated_at": "2026-12-18T18:25:34.831654+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -344,7 +378,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T12:52:44+00:00",
-      "updated_at": "2026-12-18T15:28:22.146696+00:00",
+      "updated_at": "2026-12-18T18:25:34.831664+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -385,7 +419,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T10:22:54+00:00",
-      "updated_at": "2026-12-18T15:28:22.146709+00:00",
+      "updated_at": "2026-12-18T18:25:34.831674+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -426,7 +460,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T09:45:09+00:00",
-      "updated_at": "2026-12-18T15:28:22.146721+00:00",
+      "updated_at": "2026-12-18T18:25:34.831683+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -466,7 +500,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T08:09:15+00:00",
-      "updated_at": "2026-12-18T15:28:22.146733+00:00",
+      "updated_at": "2026-12-18T18:25:34.831699+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -503,7 +537,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T08:02:31+00:00",
-      "updated_at": "2026-12-18T15:28:22.146745+00:00",
+      "updated_at": "2026-12-18T18:25:34.831731+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -543,7 +577,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T05:40:54+00:00",
-      "updated_at": "2026-12-18T15:28:22.146757+00:00",
+      "updated_at": "2026-12-18T18:25:34.831743+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -584,7 +618,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T17:57:44+00:00",
-      "updated_at": "2026-12-18T15:28:22.146769+00:00",
+      "updated_at": "2026-12-18T18:25:34.831753+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -624,7 +658,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T14:25:59+00:00",
-      "updated_at": "2026-12-18T15:28:22.146781+00:00",
+      "updated_at": "2026-12-18T18:25:34.831762+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -664,7 +698,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T07:38:40+00:00",
-      "updated_at": "2026-12-18T15:28:22.146793+00:00",
+      "updated_at": "2026-12-18T18:25:34.831771+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -704,7 +738,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T22:40:47+00:00",
-      "updated_at": "2026-12-18T15:28:22.146805+00:00",
+      "updated_at": "2026-12-18T18:25:34.831780+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -744,7 +778,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T17:32:59+00:00",
-      "updated_at": "2026-12-18T15:28:22.146816+00:00",
+      "updated_at": "2026-12-18T18:25:34.831789+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -786,7 +820,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T11:37:02+00:00",
-      "updated_at": "2026-12-18T15:28:22.146828+00:00",
+      "updated_at": "2026-12-18T18:25:34.831799+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -825,7 +859,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T17:53:53+00:00",
-      "updated_at": "2026-12-18T15:28:22.146839+00:00",
+      "updated_at": "2026-12-18T18:25:34.831809+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -866,7 +900,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:18:59+00:00",
-      "updated_at": "2026-12-18T15:28:22.146855+00:00",
+      "updated_at": "2026-12-18T18:25:34.831822+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -910,13 +944,70 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T10:33:42+00:00",
-      "updated_at": "2026-12-18T15:28:22.146867+00:00",
+      "updated_at": "2026-12-18T18:25:34.831831+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
           "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
           "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-09T10:33:42+00:00"
+        }
+      ]
+    },
+    {
+      "id": "33f61c4ee4723766",
+      "signature": "33f61c4ee4723766",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Senate passes 5-year farm bill to shore up food and agriculture support and Trump says he’ll sign it",
+      "source_count": 5,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-18T18:24:29+00:00",
+      "updated_at": "2026-12-18T18:25:34.831857+00:00",
+      "sources": [
+        {
+          "source": "Portland Press Herald",
+          "title": "Senate passes 5-year farm bill to shore up food and agriculture support and Trump says he’ll sign it",
+          "url": "https://www.pressherald.com/2026/12/18/senate-passes-5-year-farm-bill-to-shore-up-food-and-agriculture-support-and-trump-says-hell-sign-it/",
+          "published_at": "2026-12-18T18:24:29+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "US farm bill passes Senate, heads to Trump for signature",
+          "url": "https://www.aljazeera.com/economy/2026/12/18/us-farm-bill-passes-senate-heads-to-trump-for-signature?traffic_source=rss",
+          "published_at": "2026-12-18T17:58:07+00:00"
+        },
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Senate passes 5-year farm bill to shore up food and agriculture support, sending it to Trump",
+          "url": "https://www.inquirer.com/politics/nation/senate-passes-farm-bill-20261218.html",
+          "published_at": "2026-12-18T16:39:47+00:00"
+        },
+        {
+          "source": "Anchorage Daily News",
+          "title": "Senate passes farm bill that delays changes to SNAP for 2 years, sends it to Trump",
+          "url": "https://www.adn.com/nation-world/2026/12/18/senate-passes-farm-bill-to-shore-up-food-and-agriculture-support-sending-it-to-trump/",
+          "published_at": "2026-12-18T16:12:46+00:00"
+        },
+        {
+          "source": "Bangor Daily News",
+          "title": "Senate nearing passage of 5-year farm bill to bolster food and agriculture support",
+          "url": "https://www.bangordailynews.com/2026/12/18/nation/senate-nearing-passage-of-5-year-farm-bill-to-bolster-food-and-agriculture-support/",
+          "published_at": "2026-12-18T15:14:27+00:00"
         }
       ]
     },
@@ -943,7 +1034,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-18T02:02:10+00:00",
-      "updated_at": "2026-12-18T15:28:22.146889+00:00",
+      "updated_at": "2026-12-18T18:25:34.831875+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -962,6 +1053,45 @@
           "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
           "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
           "published_at": "2026-12-17T21:58:47+00:00"
+        }
+      ]
+    },
+    {
+      "id": "7597d196359e8265",
+      "signature": "7597d196359e8265",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
+      "source_count": 2,
+      "regions": [
+        "ヨーロッパ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-18T16:24:32+00:00",
+      "updated_at": "2026-12-18T18:25:34.831888+00:00",
+      "sources": [
+        {
+          "source": "BBC Europe",
+          "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
+          "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-18T16:24:32+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Boat sinks off Italy’s Lampedusa killing at least 15 migrants",
+          "url": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants?traffic_source=rss",
+          "published_at": "2026-12-18T14:55:45+00:00"
         }
       ]
     },
@@ -988,7 +1118,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-18T15:16:26+00:00",
-      "updated_at": "2026-12-18T15:28:22.146907+00:00",
+      "updated_at": "2026-12-18T18:25:34.831900+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1001,57 +1131,6 @@
           "title": "Ukraine strikes key bridge that connects Russia with Crimea",
           "url": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss",
           "published_at": "2026-12-18T10:34:43+00:00"
-        }
-      ]
-    },
-    {
-      "id": "7bff14128fe91730",
-      "signature": "7bff14128fe91730",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Defying Trump, Republican Congress quickly overrides his Epstein veto",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-18T09:00:00+00:00",
-      "updated_at": "2026-12-18T15:28:22.146932+00:00",
-      "sources": [
-        {
-          "source": "The Post and Courier",
-          "title": "Defying Trump, Republican Congress quickly overrides his Epstein veto",
-          "url": "https://www.postandcourier.com/nation-world/news/defying-trump-republican-congress-quickly-overrides-his-epstein-veto/article_357dd4ba-76e2-4037-9be7-ae333a541b3f.html",
-          "published_at": "2026-12-18T09:00:00+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Congress overrides Trump’s Epstein files veto: What happens next?",
-          "url": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss",
-          "published_at": "2026-12-17T20:26:51+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Trump vetoes Epstein files bill: What happens next?",
-          "url": "https://www.aljazeera.com/news/2026/12/17/trump-vetoes-epstein-files-bill-what-happens-next?traffic_source=rss",
-          "published_at": "2026-12-17T09:22:55+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Trump vetoes Epstein Bill minutes before midnight deadline",
-          "url": "https://www.aljazeera.com/news/2026/12/17/trump-vetos-epstein-bill?traffic_source=rss",
-          "published_at": "2026-12-17T05:09:15+00:00"
         }
       ]
     },
@@ -1078,7 +1157,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-18T08:59:27+00:00",
-      "updated_at": "2026-12-18T15:28:22.146961+00:00",
+      "updated_at": "2026-12-18T18:25:34.831921+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1135,7 +1214,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-18T07:49:13+00:00",
-      "updated_at": "2026-12-18T15:28:22.146986+00:00",
+      "updated_at": "2026-12-18T18:25:34.831939+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1180,7 +1259,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-17T22:13:02+00:00",
-      "updated_at": "2026-12-18T15:28:22.147002+00:00",
+      "updated_at": "2026-12-18T18:25:34.831951+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1218,7 +1297,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-17T19:21:42+00:00",
-      "updated_at": "2026-12-18T15:28:22.147018+00:00",
+      "updated_at": "2026-12-18T18:25:34.831963+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1231,55 +1310,6 @@
           "title": "ICC issues arrest warrants for two Venezuelan officials over alleged crimes",
           "url": "https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes?traffic_source=rss",
           "published_at": "2026-12-17T16:51:48+00:00"
-        }
-      ]
-    },
-    {
-      "id": "0a4d5710f435cc61",
-      "signature": "0a4d5710f435cc61",
-      "labels": [
-        "複数社一致",
-        "食い違いあり"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "キューバ、クリスマス前に700人以上の囚人釈放・恩赦を発表",
-      "summary_ja": "キューバ当局がクリスマスを前に、健康状態や行動、罪状などを理由に700人以上の囚人を釈放・恩赦すると発表した。アルジャジーラは対象が709人と伝えている。一方、BBCラテンアメリカによると、これまでに釈放されたのは野党系メディアの報道ではごく一部にとどまっており、政治犯の一部が含まれているとされている。両メディアの報道を合わせると、大規模な恩赦の発表と、実際の釈放の進捗に関する現状が伝えられている。",
-      "check": {
-        "agreed": [
-          "キューバがクリスマスを前に700人以上の囚人の釈放または恩赦について発表したこと",
-          "政治犯の一部が含まれていることが報じられていること"
-        ],
-        "discrepancies": [
-          "アルジャジーラが対象数を709人と具体的に報じているのに対し、BBCラテンアメリカは700人以上としている点",
-          "BBCラテンアメリカが野党系メディアの報道として「これまでに釈放されたのはごく一部である」と言及している点"
-        ],
-        "unconfirmed": [
-          "実際に釈放される予定の総数に対する正確な進捗状況",
-          "釈放される政治犯の具体的な人数や詳細"
-        ]
-      },
-      "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
-      "source_count": 2,
-      "regions": [
-        "世界",
-        "中南米"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-16T17:45:34+00:00",
-      "updated_at": "2026-12-18T15:28:22.147033+00:00",
-      "sources": [
-        {
-          "source": "BBC Latin America",
-          "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
-          "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-16T17:45:34+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Cuba announces pardons for 709 prisoners ahead of Christmas",
-          "url": "https://www.aljazeera.com/news/2026/12/16/cuba-announces-pardons-for-709-prisoners-ahead-of-christmas?traffic_source=rss",
-          "published_at": "2026-12-16T14:50:41+00:00"
         }
       ]
     }
