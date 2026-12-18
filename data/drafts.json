@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-18T09:32:57.003531+00:00",
+  "generated_at": "2026-12-18T12:27:14.924669+00:00",
   "api_usage": {
     "date": "2026-12-18",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 33,
+  "count": 31,
   "drafts": [
     {
       "id": "dcf487049a9ef0b4",
@@ -42,7 +42,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T23:59:52+00:00",
-      "updated_at": "2026-12-18T09:32:57.003121+00:00",
+      "updated_at": "2026-12-18T12:27:14.924137+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -55,6 +55,108 @@
           "title": "Five countries first to receive cash from UN loss and damage climate fund",
           "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-17T16:38:34+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9243d2452dbe8aaf",
+      "signature": "9243d2452dbe8aaf",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Samoa"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-18T11:00:06+00:00",
+      "updated_at": "2026-12-18T12:27:14.924174+00:00",
+      "sources": [
+        {
+          "source": "The Guardian World",
+          "title": "RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it",
+          "url": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-samoa-measles",
+          "published_at": "2026-12-18T11:00:06+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8d1c60b577ad2ff0",
+      "signature": "8d1c60b577ad2ff0",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "ARTS AND HUMANITIES: Gallery celebrates redemption and resilience",
+      "source_count": 1,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [
+        "Georgia"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-18T11:00:00+00:00",
+      "updated_at": "2026-12-18T12:27:14.924191+00:00",
+      "sources": [
+        {
+          "source": "The Post and Courier",
+          "title": "ARTS AND HUMANITIES: Gallery celebrates redemption and resilience",
+          "url": "https://www.postandcourier.com/aikenstandard/lifestyle/arts-and-humanities-gallery-celebrates-redemption-and-resilience/article_43a115dc-a13e-499c-ae3c-079ed6fcb681.html",
+          "published_at": "2026-12-18T11:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9bdfb49ef4ed9d98",
+      "signature": "9bdfb49ef4ed9d98",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "In the country that renamed Christmas, what place is left for the Church?",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Uruguay"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-18T09:34:04+00:00",
+      "updated_at": "2026-12-18T12:27:14.924207+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "In the country that renamed Christmas, what place is left for the Church?",
+          "url": "https://www.aljazeera.com/features/longform/2026/12/18/in-the-country-that-renamed-christmas-what-place-is-left-for-the-church?traffic_source=rss",
+          "published_at": "2026-12-18T09:34:04+00:00"
         }
       ]
     },
@@ -89,53 +191,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T03:11:46+00:00",
-      "updated_at": "2026-12-18T09:32:57.003148+00:00",
+      "updated_at": "2026-12-18T12:27:14.924221+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Zimbabwe’s diamond crisis leaves workers unpaid and families struggling",
           "url": "https://www.aljazeera.com/news/2026/12/18/zimbabwes-diamond-crisis-leaves-workers-unpaid-and-families-struggling?traffic_source=rss",
           "published_at": "2026-12-18T03:11:46+00:00"
-        }
-      ]
-    },
-    {
-      "id": "2471c4d70d011b58",
-      "signature": "2471c4d70d011b58",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "ジョシュ・アレンがジョーダン・ラブとの差を示す、パッカーズ戦のフィルムレビュー",
-      "summary_ja": "ジョーダン・ラブは善戦しパッカーズで37得点を挙げた。しかしジョシュ・アレンがチームを引っ張り、40対37で勝利を収めた。パッカーズ戦の試合内容に関するフィルムレビューが行われた。",
-      "check": {
-        "agreed": [
-          "ジョーダン・ラブがパッカーズで37得点を挙げ、強い内容の試合をしたこと",
-          "ジョシュ・アレンがチームを引っ張ったこと",
-          "試合結果が40対37でビルズの勝利に終わったこと"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "ジョシュ・アレンとジョーダン・ラブの能力の差について"
-        ]
-      },
-      "title": "Josh Allen shows Jordan Love the difference between great and good | Packers film review",
-      "source_count": 1,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [
-        "Jordan"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-17T22:37:00+00:00",
-      "updated_at": "2026-12-18T09:32:57.003161+00:00",
-      "sources": [
-        {
-          "source": "Wisconsin State Journal",
-          "title": "Josh Allen shows Jordan Love the difference between great and good | Packers film review",
-          "url": "https://madison.com/sports/professional/nfl/packers/article_369d2d20-61e5-5968-921e-370b0081b9a4.html",
-          "published_at": "2026-12-17T22:37:00+00:00"
         }
       ]
     },
@@ -172,7 +234,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T17:37:09+00:00",
-      "updated_at": "2026-12-18T09:32:57.003191+00:00",
+      "updated_at": "2026-12-18T12:27:14.924262+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -241,7 +303,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T16:16:57+00:00",
-      "updated_at": "2026-12-18T09:32:57.003202+00:00",
+      "updated_at": "2026-12-18T12:27:14.924279+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -282,7 +344,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T12:52:44+00:00",
-      "updated_at": "2026-12-18T09:32:57.003211+00:00",
+      "updated_at": "2026-12-18T12:27:14.924295+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -323,7 +385,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T10:22:54+00:00",
-      "updated_at": "2026-12-18T09:32:57.003220+00:00",
+      "updated_at": "2026-12-18T12:27:14.924310+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -364,7 +426,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T09:45:09+00:00",
-      "updated_at": "2026-12-18T09:32:57.003230+00:00",
+      "updated_at": "2026-12-18T12:27:14.924323+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -404,7 +466,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T08:09:15+00:00",
-      "updated_at": "2026-12-18T09:32:57.003240+00:00",
+      "updated_at": "2026-12-18T12:27:14.924335+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -441,7 +503,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T08:02:31+00:00",
-      "updated_at": "2026-12-18T09:32:57.003248+00:00",
+      "updated_at": "2026-12-18T12:27:14.924347+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -481,7 +543,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T05:40:54+00:00",
-      "updated_at": "2026-12-18T09:32:57.003256+00:00",
+      "updated_at": "2026-12-18T12:27:14.924360+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -522,7 +584,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T17:57:44+00:00",
-      "updated_at": "2026-12-18T09:32:57.003265+00:00",
+      "updated_at": "2026-12-18T12:27:14.924373+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -562,7 +624,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T14:25:59+00:00",
-      "updated_at": "2026-12-18T09:32:57.003273+00:00",
+      "updated_at": "2026-12-18T12:27:14.924385+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -602,7 +664,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T07:38:40+00:00",
-      "updated_at": "2026-12-18T09:32:57.003281+00:00",
+      "updated_at": "2026-12-18T12:27:14.924397+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -642,7 +704,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T22:40:47+00:00",
-      "updated_at": "2026-12-18T09:32:57.003290+00:00",
+      "updated_at": "2026-12-18T12:27:14.924410+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -682,7 +744,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T17:32:59+00:00",
-      "updated_at": "2026-12-18T09:32:57.003297+00:00",
+      "updated_at": "2026-12-18T12:27:14.924422+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -724,54 +786,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T11:37:02+00:00",
-      "updated_at": "2026-12-18T09:32:57.003306+00:00",
+      "updated_at": "2026-12-18T12:27:14.924433+00:00",
       "sources": [
         {
           "source": "BBC Africa",
           "title": "Ethiopian migrants drown crossing Zambia's Zambezi River",
           "url": "https://www.bbc.co.uk/news/articles/cj3vgql02452o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-15T11:37:02+00:00"
-        }
-      ]
-    },
-    {
-      "id": "983afe131c9c7051",
-      "signature": "983afe131c9c7051",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "ベイルートで抗議活動が発生する中、苦境にあるヒズボラの地域的役割はどのように変化しているのか",
-      "summary_ja": "アナリストらによると、ヒズボラはイエメンやシリアで依然として活動を続けていると報じられている。一方で、情勢の変化に伴い、同組織の地域的な関係性も進化していると指摘されている。ベイルートでの抗議活動の発生と同時期における、ヒズボラの地域的な役割の変遷について分析されている。",
-      "check": {
-        "agreed": [
-          "ベイルートで抗議活動が発生していること",
-          "ヒズボラがイエメンやシリアで活動していること",
-          "ヒズボラの地域的関係性が進展や展開に応じて変化していること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "ベイルートでの抗議活動とヒズボラの地域的役割の変化との直接的な因果関係の詳細",
-          "アナリストらが指摘する具体的な地域関係の進化の内容"
-        ]
-      },
-      "title": "How is embattled Hezbollah’s regional role evolving as protests hit Beirut?",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Yemen"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-15T08:00:12+00:00",
-      "updated_at": "2026-12-18T09:32:57.003319+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "How is embattled Hezbollah’s regional role evolving as protests hit Beirut?",
-          "url": "https://www.aljazeera.com/features/2026/12/15/how-is-embattled-hezbollahs-regional-role-evolving-as-protests-hit-beirut?traffic_source=rss",
-          "published_at": "2026-12-15T08:00:12+00:00"
         }
       ]
     },
@@ -804,7 +825,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T17:53:53+00:00",
-      "updated_at": "2026-12-18T09:32:57.003327+00:00",
+      "updated_at": "2026-12-18T12:27:14.924450+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -845,7 +866,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:18:59+00:00",
-      "updated_at": "2026-12-18T09:32:57.003336+00:00",
+      "updated_at": "2026-12-18T12:27:14.924462+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -889,7 +910,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T10:33:42+00:00",
-      "updated_at": "2026-12-18T09:32:57.003344+00:00",
+      "updated_at": "2026-12-18T12:27:14.924474+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -922,7 +943,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-18T02:02:10+00:00",
-      "updated_at": "2026-12-18T09:32:57.003360+00:00",
+      "updated_at": "2026-12-18T12:27:14.924495+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -941,6 +962,45 @@
           "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
           "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
           "published_at": "2026-12-17T21:58:47+00:00"
+        }
+      ]
+    },
+    {
+      "id": "929585b135727332",
+      "signature": "929585b135727332",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+      "source_count": 2,
+      "regions": [
+        "ヨーロッパ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-18T10:55:10+00:00",
+      "updated_at": "2026-12-18T12:27:14.924512+00:00",
+      "sources": [
+        {
+          "source": "BBC Europe",
+          "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-18T10:55:10+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Ukraine strikes key bridge that connects Russia with Crimea",
+          "url": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss",
+          "published_at": "2026-12-18T10:34:43+00:00"
         }
       ]
     },
@@ -967,7 +1027,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-18T09:00:00+00:00",
-      "updated_at": "2026-12-18T09:32:57.003379+00:00",
+      "updated_at": "2026-12-18T12:27:14.924538+00:00",
       "sources": [
         {
           "source": "The Post and Courier",
@@ -1018,7 +1078,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-18T08:59:27+00:00",
-      "updated_at": "2026-12-18T09:32:57.003399+00:00",
+      "updated_at": "2026-12-18T12:27:14.924567+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1074,7 +1134,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-18T08:06:58+00:00",
-      "updated_at": "2026-12-18T09:32:57.003417+00:00",
+      "updated_at": "2026-12-18T12:27:14.924594+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1125,7 +1185,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-18T07:49:13+00:00",
-      "updated_at": "2026-12-18T09:32:57.003435+00:00",
+      "updated_at": "2026-12-18T12:27:14.924616+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1144,183 +1204,6 @@
           "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
           "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-17T04:43:02+00:00"
-        }
-      ]
-    },
-    {
-      "id": "9a34f84d62aaee39",
-      "signature": "9a34f84d62aaee39",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Republicans defy Trump and override veto to release Epstein files",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-18T01:01:40+00:00",
-      "updated_at": "2026-12-18T09:32:57.003459+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Republicans defy Trump and override veto to release Epstein files",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/republicans-defy-trump-and-override-veto-to-release-epstein-files?traffic_source=rss",
-          "published_at": "2026-12-18T01:01:40+00:00"
-        },
-        {
-          "source": "Anchorage Daily News",
-          "title": "Alaska’s congressional delegation joins most lawmakers to override Trump’s veto of Epstein files bill",
-          "url": "https://www.adn.com/politics/2026/12/17/alaskas-congressional-delegation-joins-most-lawmakers-to-override-trumps-veto-of-epstein-files-bill/",
-          "published_at": "2026-12-17T22:26:48+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Why did Donald Trump veto the Epstein files transparency bill?",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_why-did-donald-trump-veto-the-epstein-files-bill-171226?traffic_source=rss",
-          "published_at": "2026-12-17T18:09:44+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Democrats vow to override Trump’s veto of Epstein files bill",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_democrats-vow-to-override-trumps-epstein-bill-veto-171226?traffic_source=rss",
-          "published_at": "2026-12-17T16:27:32+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "LIVE: US Congress debates overruling Trump veto against Epstein bill",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/live-trump-vows-repeated-vetoes-against-epstein-files-transparency-bills?traffic_source=rss",
-          "published_at": "2026-12-17T14:00:16+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Trump defends decision to veto Epstein bill",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/trump-defends-decision-to-veto-epstein-bill?traffic_source=rss",
-          "published_at": "2026-12-17T08:37:10+00:00"
-        }
-      ]
-    },
-    {
-      "id": "0ba6bdd969d8d405",
-      "signature": "0ba6bdd969d8d405",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "TEN NOTES",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-17T23:44:00+00:00",
-      "updated_at": "2026-12-18T09:32:57.003471+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "TEN NOTES",
-          "url": "https://www.stltoday.com/article_a3581dba-28ef-5315-a642-6a724432b67e.html",
-          "published_at": "2026-12-17T23:44:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "TEN NOTES",
-          "url": "https://buffalonews.com/article_75e2c17b-90d7-5642-b0c7-12ca3c2ec2f8.html",
-          "published_at": "2026-12-17T23:44:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "abdb17575a575ff0",
-      "signature": "abdb17575a575ff0",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Taking the Kids Advisory",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-17T23:23:00+00:00",
-      "updated_at": "2026-12-18T09:32:57.003482+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Taking the Kids Advisory",
-          "url": "https://www.stltoday.com/life-entertainment/nation-world/travel/article_c1d91c0a-c50a-5796-bfbf-51536065c6e3.html",
-          "published_at": "2026-12-17T23:23:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Taking the Kids Advisory",
-          "url": "https://buffalonews.com/life-entertainment/nation-world/travel/article_30cd857c-c7da-5a42-8736-1acd6f52a337.html",
-          "published_at": "2026-12-17T23:23:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "7f46a1f9c47bd376",
-      "signature": "7f46a1f9c47bd376",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "The flying balloon house from ‘Up’ finally came true. Here’s how",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-17T22:30:00+00:00",
-      "updated_at": "2026-12-18T09:32:57.003493+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "The flying balloon house from ‘Up’ finally came true. Here’s how",
-          "url": "https://www.stltoday.com/life-entertainment/nation-world/article_b5e70a9a-0d35-5b9d-a25c-86242be82c78.html",
-          "published_at": "2026-12-17T22:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "The flying balloon house from ‘Up’ finally came true. Here’s how",
-          "url": "https://buffalonews.com/life-entertainment/nation-world/article_203301d9-82e4-5ecd-979b-1fbeb41e9d66.html",
-          "published_at": "2026-12-17T22:30:00+00:00"
         }
       ]
     },
@@ -1347,7 +1230,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-17T22:13:02+00:00",
-      "updated_at": "2026-12-18T09:32:57.003504+00:00",
+      "updated_at": "2026-12-18T12:27:14.924633+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1385,7 +1268,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-17T19:21:42+00:00",
-      "updated_at": "2026-12-18T09:32:57.003515+00:00",
+      "updated_at": "2026-12-18T12:27:14.924649+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1434,7 +1317,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-16T17:45:34+00:00",
-      "updated_at": "2026-12-18T09:32:57.003528+00:00",
+      "updated_at": "2026-12-18T12:27:14.924664+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
