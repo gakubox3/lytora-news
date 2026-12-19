@@ -1,60 +1,13 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-19T09:24:07.930172+00:00",
+  "generated_at": "2026-12-19T12:21:02.840755+00:00",
   "api_usage": {
     "date": "2026-12-19",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 40,
+  "count": 42,
   "drafts": [
-    {
-      "id": "41a4693c56ec85ed",
-      "signature": "41a4693c56ec85ed",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "ジョージアやユタではなくノートルダムがCFP全国タイトルの最も容易な道のりを持つ理由",
-      "summary_ja": "カレッジ・フットボール・プレーオフ（CFP）において、ノートルダムがジョージアやユタよりも最も容易な全国タイトルへの道のりを持つ理由について報じられている。プレーオフの第1位から第12位まで、どのチームも一筋縄ではいかないと指摘されている。複数メディアで同じ内容が伝えられている。",
-      "check": {
-        "agreed": [
-          "ノートルダムがジョージアやユタよりもCFP全国タイトルへの最も容易な道のりを持っているという主張",
-          "CFPの第1位から第12位までのチームに休息や簡単な道のりはないという見解",
-          "公開日時が2026年12月18日22:30:00+00:00で一致していること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "なぜノートルダムの道のりが他チームより容易であるとされるのかの具体的な詳細理由",
-          "各チームの対戦カードや選出の背景に関する詳細な事実関係"
-        ]
-      },
-      "title": "Why the easiest path to the CFP national title belongs to Notre Dame, not Georgia or Utah",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [
-        "Georgia"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-18T22:30:00+00:00",
-      "updated_at": "2026-12-19T09:24:07.929517+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Why the easiest path to the CFP national title belongs to Notre Dame, not Georgia or Utah",
-          "url": "https://www.stltoday.com/sports/college/football/article_190466f6-b904-5765-8320-939e4c40b872.html",
-          "published_at": "2026-12-18T22:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Why the easiest path to the CFP national title belongs to Notre Dame, not Georgia or Utah",
-          "url": "https://buffalonews.com/sports/college/football/article_39ee610c-b721-5a75-8cd8-a8cff3298006.html",
-          "published_at": "2026-12-18T22:30:00+00:00"
-        }
-      ]
-    },
     {
       "id": "dcf487049a9ef0b4",
       "signature": "dcf487049a9ef0b4",
@@ -89,7 +42,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T23:59:52+00:00",
-      "updated_at": "2026-12-19T09:24:07.929561+00:00",
+      "updated_at": "2026-12-19T12:21:02.840444+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -102,6 +55,74 @@
           "title": "Five countries first to receive cash from UN loss and damage climate fund",
           "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-17T16:38:34+00:00"
+        }
+      ]
+    },
+    {
+      "id": "2d6abb9c3fe466df",
+      "signature": "2d6abb9c3fe466df",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "UNIFIL’s 48 years in Lebanon: A history of the UN’s deadliest mission",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Lebanon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-19T11:20:58+00:00",
+      "updated_at": "2026-12-19T12:21:02.840461+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "UNIFIL’s 48 years in Lebanon: A history of the UN’s deadliest mission",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/unifils-48-years-in-lebanon-a-history-of-the-uns-deadliest-mission?traffic_source=rss",
+          "published_at": "2026-12-19T11:20:58+00:00"
+        }
+      ]
+    },
+    {
+      "id": "e93c3cf233d654a4",
+      "signature": "e93c3cf233d654a4",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Powerful floods leave 11 dead and more missing in Ecuador",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Ecuador"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-19T10:17:20+00:00",
+      "updated_at": "2026-12-19T12:21:02.840470+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Powerful floods leave 11 dead and more missing in Ecuador",
+          "url": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador?traffic_source=rss",
+          "published_at": "2026-12-19T10:17:20+00:00"
         }
       ]
     },
@@ -129,7 +150,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T07:16:03+00:00",
-      "updated_at": "2026-12-19T09:24:07.929582+00:00",
+      "updated_at": "2026-12-19T12:21:02.840478+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -172,7 +193,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T06:49:56+00:00",
-      "updated_at": "2026-12-19T09:24:07.929599+00:00",
+      "updated_at": "2026-12-19T12:21:02.840485+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -206,7 +227,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T03:16:04+00:00",
-      "updated_at": "2026-12-19T09:24:07.929615+00:00",
+      "updated_at": "2026-12-19T12:21:02.840492+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -244,7 +265,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T21:34:12+00:00",
-      "updated_at": "2026-12-19T09:24:07.929632+00:00",
+      "updated_at": "2026-12-19T12:21:02.840499+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -285,7 +306,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T20:06:01+00:00",
-      "updated_at": "2026-12-19T09:24:07.929647+00:00",
+      "updated_at": "2026-12-19T12:21:02.840508+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -326,7 +347,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T19:57:35+00:00",
-      "updated_at": "2026-12-19T09:24:07.929664+00:00",
+      "updated_at": "2026-12-19T12:21:02.840515+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -368,7 +389,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T17:58:54+00:00",
-      "updated_at": "2026-12-19T09:24:07.929679+00:00",
+      "updated_at": "2026-12-19T12:21:02.840521+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -409,7 +430,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T11:00:06+00:00",
-      "updated_at": "2026-12-19T09:24:07.929693+00:00",
+      "updated_at": "2026-12-19T12:21:02.840526+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -450,7 +471,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T09:34:04+00:00",
-      "updated_at": "2026-12-19T09:24:07.929705+00:00",
+      "updated_at": "2026-12-19T12:21:02.840532+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -491,7 +512,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T03:11:46+00:00",
-      "updated_at": "2026-12-19T09:24:07.929718+00:00",
+      "updated_at": "2026-12-19T12:21:02.840538+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -530,7 +551,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T16:16:57+00:00",
-      "updated_at": "2026-12-19T09:24:07.929731+00:00",
+      "updated_at": "2026-12-19T12:21:02.840544+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -571,7 +592,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T12:52:44+00:00",
-      "updated_at": "2026-12-19T09:24:07.929744+00:00",
+      "updated_at": "2026-12-19T12:21:02.840549+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -612,7 +633,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T10:22:54+00:00",
-      "updated_at": "2026-12-19T09:24:07.929756+00:00",
+      "updated_at": "2026-12-19T12:21:02.840555+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -653,7 +674,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T09:45:09+00:00",
-      "updated_at": "2026-12-19T09:24:07.929770+00:00",
+      "updated_at": "2026-12-19T12:21:02.840561+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -694,7 +715,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T08:35:06+00:00",
-      "updated_at": "2026-12-19T09:24:07.929783+00:00",
+      "updated_at": "2026-12-19T12:21:02.840567+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -734,7 +755,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T08:09:15+00:00",
-      "updated_at": "2026-12-19T09:24:07.929796+00:00",
+      "updated_at": "2026-12-19T12:21:02.840572+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -771,7 +792,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T08:02:31+00:00",
-      "updated_at": "2026-12-19T09:24:07.929809+00:00",
+      "updated_at": "2026-12-19T12:21:02.840577+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -811,7 +832,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T05:40:54+00:00",
-      "updated_at": "2026-12-19T09:24:07.929821+00:00",
+      "updated_at": "2026-12-19T12:21:02.840583+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -852,7 +873,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T17:57:44+00:00",
-      "updated_at": "2026-12-19T09:24:07.929834+00:00",
+      "updated_at": "2026-12-19T12:21:02.840589+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -892,7 +913,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T14:25:59+00:00",
-      "updated_at": "2026-12-19T09:24:07.929846+00:00",
+      "updated_at": "2026-12-19T12:21:02.840597+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -932,7 +953,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T07:38:40+00:00",
-      "updated_at": "2026-12-19T09:24:07.929858+00:00",
+      "updated_at": "2026-12-19T12:21:02.840603+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -972,7 +993,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T17:32:59+00:00",
-      "updated_at": "2026-12-19T09:24:07.929870+00:00",
+      "updated_at": "2026-12-19T12:21:02.840608+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1011,7 +1032,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T17:53:53+00:00",
-      "updated_at": "2026-12-19T09:24:07.929881+00:00",
+      "updated_at": "2026-12-19T12:21:02.840614+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1052,7 +1073,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:18:59+00:00",
-      "updated_at": "2026-12-19T09:24:07.929893+00:00",
+      "updated_at": "2026-12-19T12:21:02.840619+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1096,7 +1117,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T10:33:42+00:00",
-      "updated_at": "2026-12-19T09:24:07.929905+00:00",
+      "updated_at": "2026-12-19T12:21:02.840624+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1140,7 +1161,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-18T02:02:10+00:00",
-      "updated_at": "2026-12-19T09:24:07.929928+00:00",
+      "updated_at": "2026-12-19T12:21:02.840635+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1159,6 +1180,68 @@
           "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
           "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
           "published_at": "2026-12-17T21:58:47+00:00"
+        }
+      ]
+    },
+    {
+      "id": "a8a366427bfc0b4f",
+      "signature": "a8a366427bfc0b4f",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Television and radio – Dec. 19, 2026",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-19T10:05:47+00:00",
+      "updated_at": "2026-12-19T12:21:02.840653+00:00",
+      "sources": [
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Television and radio – Dec. 19, 2026",
+          "url": "https://www.staradvertiser.com/2026/12/19/sports/television-and-radio-dec-19-2026/",
+          "published_at": "2026-12-19T10:05:47+00:00"
+        },
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Scoreboard – Dec. 19, 2026",
+          "url": "https://www.staradvertiser.com/2026/12/19/sports/scoreboard-dec-19-2026/",
+          "published_at": "2026-12-19T10:05:26+00:00"
+        },
+        {
+          "source": "The Post and Courier",
+          "title": "Today in history: December 19",
+          "url": "https://www.postandcourier.com/to-edit/today-in-history-december-19/article_a2e2e22c-b814-4c24-acfd-59280db721bd.html",
+          "published_at": "2026-12-19T10:00:00+00:00"
+        },
+        {
+          "source": "The Post and Courier",
+          "title": "Deaths and Funerals for Saturday, December 19, 2026",
+          "url": "https://www.postandcourier.com/news/obituaries/deaths-and-funerals-for-saturday-december-19-2026/article_9ca2e98b-4ec3-47f1-8310-1de67218bff6.html",
+          "published_at": "2026-12-19T05:00:00+00:00"
+        },
+        {
+          "source": "The Post and Courier",
+          "title": "Deaths Summary for Saturday, December 19, 2026",
+          "url": "https://www.postandcourier.com/news/obituaries/deaths-summary-for-saturday-december-19-2026/article_3e56bfff-9f06-4a09-9d22-4901a6ce4a77.html",
+          "published_at": "2026-12-19T05:00:00+00:00"
+        },
+        {
+          "source": "The Post and Courier",
+          "title": "Dear Abby for December 19, 2026",
+          "url": "https://www.postandcourier.com/features/dear-abby-for-december-19-2026/article_60cf4fee-9ffe-4687-93dd-ce352a9b63f8.html",
+          "published_at": "2026-12-19T05:00:00+00:00"
         }
       ]
     },
@@ -1184,7 +1267,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T08:55:02+00:00",
-      "updated_at": "2026-12-19T09:24:07.929950+00:00",
+      "updated_at": "2026-12-19T12:21:02.840665+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1203,6 +1286,82 @@
           "title": "Trump threatens to pull US troops in meeting with South Korean leader",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss",
           "published_at": "2026-12-19T00:52:41+00:00"
+        }
+      ]
+    },
+    {
+      "id": "47314afd0baf1510",
+      "signature": "47314afd0baf1510",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Still Time For A Flu Shot: Pharmacists Answer Common Questions",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-19T08:30:00+00:00",
+      "updated_at": "2026-12-19T12:21:02.840674+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Still Time For A Flu Shot: Pharmacists Answer Common Questions",
+          "url": "https://www.stltoday.com/online_features/health_and_wellness/article_41dc2a06-3a14-5888-815f-c3b9b4220d9a.html",
+          "published_at": "2026-12-19T08:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Still Time For A Flu Shot: Pharmacists Answer Common Questions",
+          "url": "https://buffalonews.com/online_features/health_and_wellness/article_2dadbf86-59f3-58aa-a39e-2bd95ce29ddf.html",
+          "published_at": "2026-12-19T08:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "88656e893fdc3dd8",
+      "signature": "88656e893fdc3dd8",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Winter Weather Readiness: 7 Questions to Ask Before Powering Up the Snow Thrower",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-19T08:30:00+00:00",
+      "updated_at": "2026-12-19T12:21:02.840682+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Winter Weather Readiness: 7 Questions to Ask Before Powering Up the Snow Thrower",
+          "url": "https://www.stltoday.com/online_features/green_living/article_cf9434e2-8d67-59b3-9838-6277d9ff2f61.html",
+          "published_at": "2026-12-19T08:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Winter Weather Readiness: 7 Questions to Ask Before Powering Up the Snow Thrower",
+          "url": "https://buffalonews.com/online_features/green_living/article_cb6c7c25-05ec-5dde-b162-a824384c7f6b.html",
+          "published_at": "2026-12-19T08:30:00+00:00"
         }
       ]
     },
@@ -1228,7 +1387,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T08:30:00+00:00",
-      "updated_at": "2026-12-19T09:24:07.929989+00:00",
+      "updated_at": "2026-12-19T12:21:02.840689+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1267,7 +1426,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T05:13:33+00:00",
-      "updated_at": "2026-12-19T09:24:07.930008+00:00",
+      "updated_at": "2026-12-19T12:21:02.840697+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1306,7 +1465,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T01:08:07+00:00",
-      "updated_at": "2026-12-19T09:24:07.930025+00:00",
+      "updated_at": "2026-12-19T12:21:02.840705+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1345,7 +1504,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T01:00:00+00:00",
-      "updated_at": "2026-12-19T09:24:07.930042+00:00",
+      "updated_at": "2026-12-19T12:21:02.840714+00:00",
       "sources": [
         {
           "source": "Honolulu Star-Advertiser",
@@ -1384,7 +1543,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T00:43:17+00:00",
-      "updated_at": "2026-12-19T09:24:07.930058+00:00",
+      "updated_at": "2026-12-19T12:21:02.840721+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1397,44 +1556,6 @@
           "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
           "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-18T21:18:24+00:00"
-        }
-      ]
-    },
-    {
-      "id": "cf3bd83f6fbd168e",
-      "signature": "cf3bd83f6fbd168e",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "U.S. soldier convicted of wire fraud in case involving Polymarket bets on Maduro’s ouster",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-18T23:26:04+00:00",
-      "updated_at": "2026-12-19T09:24:07.930078+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "U.S. soldier convicted of wire fraud in case involving Polymarket bets on Maduro’s ouster",
-          "url": "https://www.adn.com/nation-world/2026/12/18/us-soldier-convicted-of-wire-fraud-in-case-involving-polymarket-bets-on-maduros-ouster/",
-          "published_at": "2026-12-18T23:26:04+00:00"
-        },
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Soldier convicted of fraud over bets on Maduro’s ouster",
-          "url": "https://www.staradvertiser.com/2026/12/18/breaking-news/soldier-convicted-of-fraud-over-bets-on-maduros-ouster/",
-          "published_at": "2026-12-18T23:00:00+00:00"
         }
       ]
     },
@@ -1461,7 +1582,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-18T16:24:32+00:00",
-      "updated_at": "2026-12-19T09:24:07.930095+00:00",
+      "updated_at": "2026-12-19T12:21:02.840729+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1500,7 +1621,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-18T08:59:27+00:00",
-      "updated_at": "2026-12-19T09:24:07.930116+00:00",
+      "updated_at": "2026-12-19T12:21:02.840738+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1519,51 +1640,6 @@
           "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
           "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-17T11:20:14+00:00"
-        }
-      ]
-    },
-    {
-      "id": "1939aacd75a3f99f",
-      "signature": "1939aacd75a3f99f",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "UN envoys demand accountability over Israeli killing of peacekeepers",
-      "source_count": 2,
-      "regions": [
-        "世界",
-        "中東"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-18T07:49:13+00:00",
-      "updated_at": "2026-12-19T09:24:07.930136+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "UN envoys demand accountability over Israeli killing of peacekeepers",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss",
-          "published_at": "2026-12-18T07:49:13+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
-          "url": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
-          "published_at": "2026-12-17T20:39:15+00:00"
-        },
-        {
-          "source": "BBC Middle East",
-          "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-          "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-17T04:43:02+00:00"
         }
       ]
     },
@@ -1590,7 +1666,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-17T22:13:02+00:00",
-      "updated_at": "2026-12-19T09:24:07.930153+00:00",
+      "updated_at": "2026-12-19T12:21:02.840746+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1628,7 +1704,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-17T19:21:42+00:00",
-      "updated_at": "2026-12-19T09:24:07.930169+00:00",
+      "updated_at": "2026-12-19T12:21:02.840754+00:00",
       "sources": [
         {
           "source": "The Guardian World",
