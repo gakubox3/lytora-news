@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-19T12:21:02.840755+00:00",
+  "generated_at": "2026-12-19T15:18:52.239302+00:00",
   "api_usage": {
     "date": "2026-12-19",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 42,
+  "count": 46,
   "drafts": [
     {
       "id": "dcf487049a9ef0b4",
@@ -42,7 +42,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T23:59:52+00:00",
-      "updated_at": "2026-12-19T12:21:02.840444+00:00",
+      "updated_at": "2026-12-19T15:18:52.238536+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -55,6 +55,40 @@
           "title": "Five countries first to receive cash from UN loss and damage climate fund",
           "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-17T16:38:34+00:00"
+        }
+      ]
+    },
+    {
+      "id": "dddc7da2d6eccc3f",
+      "signature": "dddc7da2d6eccc3f",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Nepal, Syria press Israel for accountability over peacekeepers’ deaths",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Nepal"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-19T13:41:45+00:00",
+      "updated_at": "2026-12-19T15:18:52.238579+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Nepal, Syria press Israel for accountability over peacekeepers’ deaths",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss",
+          "published_at": "2026-12-19T13:41:45+00:00"
         }
       ]
     },
@@ -82,7 +116,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T11:20:58+00:00",
-      "updated_at": "2026-12-19T12:21:02.840461+00:00",
+      "updated_at": "2026-12-19T15:18:52.238598+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -116,7 +150,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T10:17:20+00:00",
-      "updated_at": "2026-12-19T12:21:02.840470+00:00",
+      "updated_at": "2026-12-19T15:18:52.238615+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -150,7 +184,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T07:16:03+00:00",
-      "updated_at": "2026-12-19T12:21:02.840478+00:00",
+      "updated_at": "2026-12-19T15:18:52.238631+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -193,7 +227,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T06:49:56+00:00",
-      "updated_at": "2026-12-19T12:21:02.840485+00:00",
+      "updated_at": "2026-12-19T15:18:52.238665+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -227,7 +261,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T03:16:04+00:00",
-      "updated_at": "2026-12-19T12:21:02.840492+00:00",
+      "updated_at": "2026-12-19T15:18:52.238686+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -265,7 +299,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T21:34:12+00:00",
-      "updated_at": "2026-12-19T12:21:02.840499+00:00",
+      "updated_at": "2026-12-19T15:18:52.238703+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -306,7 +340,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T20:06:01+00:00",
-      "updated_at": "2026-12-19T12:21:02.840508+00:00",
+      "updated_at": "2026-12-19T15:18:52.238717+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -347,7 +381,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T19:57:35+00:00",
-      "updated_at": "2026-12-19T12:21:02.840515+00:00",
+      "updated_at": "2026-12-19T15:18:52.238731+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -389,7 +423,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T17:58:54+00:00",
-      "updated_at": "2026-12-19T12:21:02.840521+00:00",
+      "updated_at": "2026-12-19T15:18:52.238745+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -430,7 +464,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T11:00:06+00:00",
-      "updated_at": "2026-12-19T12:21:02.840526+00:00",
+      "updated_at": "2026-12-19T15:18:52.238758+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -471,7 +505,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T09:34:04+00:00",
-      "updated_at": "2026-12-19T12:21:02.840532+00:00",
+      "updated_at": "2026-12-19T15:18:52.238771+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -512,7 +546,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T03:11:46+00:00",
-      "updated_at": "2026-12-19T12:21:02.840538+00:00",
+      "updated_at": "2026-12-19T15:18:52.238784+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -551,7 +585,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T16:16:57+00:00",
-      "updated_at": "2026-12-19T12:21:02.840544+00:00",
+      "updated_at": "2026-12-19T15:18:52.238796+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -592,7 +626,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T12:52:44+00:00",
-      "updated_at": "2026-12-19T12:21:02.840549+00:00",
+      "updated_at": "2026-12-19T15:18:52.238808+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -633,7 +667,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T10:22:54+00:00",
-      "updated_at": "2026-12-19T12:21:02.840555+00:00",
+      "updated_at": "2026-12-19T15:18:52.238821+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -674,7 +708,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T09:45:09+00:00",
-      "updated_at": "2026-12-19T12:21:02.840561+00:00",
+      "updated_at": "2026-12-19T15:18:52.238833+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -715,7 +749,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T08:35:06+00:00",
-      "updated_at": "2026-12-19T12:21:02.840567+00:00",
+      "updated_at": "2026-12-19T15:18:52.238846+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -755,7 +789,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T08:09:15+00:00",
-      "updated_at": "2026-12-19T12:21:02.840572+00:00",
+      "updated_at": "2026-12-19T15:18:52.238859+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -792,7 +826,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T08:02:31+00:00",
-      "updated_at": "2026-12-19T12:21:02.840577+00:00",
+      "updated_at": "2026-12-19T15:18:52.238872+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -832,7 +866,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T05:40:54+00:00",
-      "updated_at": "2026-12-19T12:21:02.840583+00:00",
+      "updated_at": "2026-12-19T15:18:52.238885+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -873,7 +907,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T17:57:44+00:00",
-      "updated_at": "2026-12-19T12:21:02.840589+00:00",
+      "updated_at": "2026-12-19T15:18:52.238898+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -913,7 +947,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T14:25:59+00:00",
-      "updated_at": "2026-12-19T12:21:02.840597+00:00",
+      "updated_at": "2026-12-19T15:18:52.238911+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -953,7 +987,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T07:38:40+00:00",
-      "updated_at": "2026-12-19T12:21:02.840603+00:00",
+      "updated_at": "2026-12-19T15:18:52.238923+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -993,7 +1027,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T17:32:59+00:00",
-      "updated_at": "2026-12-19T12:21:02.840608+00:00",
+      "updated_at": "2026-12-19T15:18:52.238935+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1032,7 +1066,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T17:53:53+00:00",
-      "updated_at": "2026-12-19T12:21:02.840614+00:00",
+      "updated_at": "2026-12-19T15:18:52.238948+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1073,7 +1107,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:18:59+00:00",
-      "updated_at": "2026-12-19T12:21:02.840619+00:00",
+      "updated_at": "2026-12-19T15:18:52.238960+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1117,7 +1151,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T10:33:42+00:00",
-      "updated_at": "2026-12-19T12:21:02.840624+00:00",
+      "updated_at": "2026-12-19T15:18:52.238972+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1161,7 +1195,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-18T02:02:10+00:00",
-      "updated_at": "2026-12-19T12:21:02.840635+00:00",
+      "updated_at": "2026-12-19T15:18:52.239000+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1180,6 +1214,159 @@
           "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
           "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
           "published_at": "2026-12-17T21:58:47+00:00"
+        }
+      ]
+    },
+    {
+      "id": "5d55a096c32f7f5e",
+      "signature": "5d55a096c32f7f5e",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Visitors flock to newest national park, setting record",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-19T14:30:00+00:00",
+      "updated_at": "2026-12-19T15:18:52.239019+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Visitors flock to newest national park, setting record",
+          "url": "https://www.stltoday.com/life-entertainment/nation-world/travel/article_a6900148-63e8-5dcd-9c32-8ffc884f4a72.html",
+          "published_at": "2026-12-19T14:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Visitors flock to newest national park, setting record",
+          "url": "https://buffalonews.com/life-entertainment/nation-world/travel/article_c45e321d-3c39-57b0-a8d0-b77ef9b94126.html",
+          "published_at": "2026-12-19T14:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c7924a04de612ec1",
+      "signature": "c7924a04de612ec1",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Rubio lays groundwork to deport Somali refugees from U.S.",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-19T14:00:00+00:00",
+      "updated_at": "2026-12-19T15:18:52.239037+00:00",
+      "sources": [
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Rubio lays groundwork to deport Somali refugees from U.S.",
+          "url": "https://www.staradvertiser.com/2026/12/19/breaking-news/rubio-lays-groundwork-to-deport-somali-refugees-from-u-s/",
+          "published_at": "2026-12-19T14:00:00+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Rubio clears way to deport Somali refugees without permanent residence",
+          "url": "https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence?traffic_source=rss",
+          "published_at": "2026-12-19T04:57:37+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d6214043fa6c88a4",
+      "signature": "d6214043fa6c88a4",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Trump pushes states to adopt tougher criminal penalties, prosecute more minors as adults",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-19T13:30:00+00:00",
+      "updated_at": "2026-12-19T15:18:52.239054+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Trump pushes states to adopt tougher criminal penalties, prosecute more minors as adults",
+          "url": "https://www.stltoday.com/news/nation-world/government-politics/article_269e4644-f990-5831-9e94-ecb7d4a5d3a5.html",
+          "published_at": "2026-12-19T13:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Trump pushes states to adopt tougher criminal penalties, prosecute more minors as adults",
+          "url": "https://buffalonews.com/news/nation-world/government-politics/article_85359f2e-b22b-575e-b66f-ef8dc4891671.html",
+          "published_at": "2026-12-19T13:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "4759220e1f94df11",
+      "signature": "4759220e1f94df11",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "How the healthcare industry takes pay raises from workers",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-19T12:30:00+00:00",
+      "updated_at": "2026-12-19T15:18:52.239070+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "How the healthcare industry takes pay raises from workers",
+          "url": "https://www.stltoday.com/news/nation-world/business/economy/article_291e4ded-a970-595f-baec-34d095437d8d.html",
+          "published_at": "2026-12-19T12:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "How the healthcare industry takes pay raises from workers",
+          "url": "https://buffalonews.com/news/nation-world/business/economy/article_22dafce9-8243-582a-bef6-bc937b987e1c.html",
+          "published_at": "2026-12-19T12:30:00+00:00"
         }
       ]
     },
@@ -1205,7 +1392,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T10:05:47+00:00",
-      "updated_at": "2026-12-19T12:21:02.840653+00:00",
+      "updated_at": "2026-12-19T15:18:52.239103+00:00",
       "sources": [
         {
           "source": "Honolulu Star-Advertiser",
@@ -1267,7 +1454,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T08:55:02+00:00",
-      "updated_at": "2026-12-19T12:21:02.840665+00:00",
+      "updated_at": "2026-12-19T15:18:52.239126+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1311,7 +1498,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T08:30:00+00:00",
-      "updated_at": "2026-12-19T12:21:02.840674+00:00",
+      "updated_at": "2026-12-19T15:18:52.239143+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1349,7 +1536,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T08:30:00+00:00",
-      "updated_at": "2026-12-19T12:21:02.840682+00:00",
+      "updated_at": "2026-12-19T15:18:52.239159+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1387,7 +1574,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T08:30:00+00:00",
-      "updated_at": "2026-12-19T12:21:02.840689+00:00",
+      "updated_at": "2026-12-19T15:18:52.239175+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1426,7 +1613,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T05:13:33+00:00",
-      "updated_at": "2026-12-19T12:21:02.840697+00:00",
+      "updated_at": "2026-12-19T15:18:52.239190+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1465,7 +1652,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T01:08:07+00:00",
-      "updated_at": "2026-12-19T12:21:02.840705+00:00",
+      "updated_at": "2026-12-19T15:18:52.239206+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1478,45 +1665,6 @@
           "title": "At least 21 killed by mudslide in Peruvian Andes",
           "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-18T17:01:26+00:00"
-        }
-      ]
-    },
-    {
-      "id": "5d3de909ea9acde9",
-      "signature": "5d3de909ea9acde9",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Small importers gain path to $30B in Trump tariff refunds",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-19T01:00:00+00:00",
-      "updated_at": "2026-12-19T12:21:02.840714+00:00",
-      "sources": [
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Small importers gain path to $30B in Trump tariff refunds",
-          "url": "https://www.staradvertiser.com/2026/12/18/breaking-news/small-importers-gain-path-to-30b-in-trump-tariff-refunds/",
-          "published_at": "2026-12-19T01:00:00+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "US government to extend Trump tariff refunds to small importers",
-          "url": "https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss",
-          "published_at": "2026-12-18T22:14:40+00:00"
         }
       ]
     },
@@ -1543,7 +1691,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T00:43:17+00:00",
-      "updated_at": "2026-12-19T12:21:02.840721+00:00",
+      "updated_at": "2026-12-19T15:18:52.239222+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1582,7 +1730,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-18T16:24:32+00:00",
-      "updated_at": "2026-12-19T12:21:02.840729+00:00",
+      "updated_at": "2026-12-19T15:18:52.239237+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1621,7 +1769,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-18T08:59:27+00:00",
-      "updated_at": "2026-12-19T12:21:02.840738+00:00",
+      "updated_at": "2026-12-19T15:18:52.239262+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1666,7 +1814,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-17T22:13:02+00:00",
-      "updated_at": "2026-12-19T12:21:02.840746+00:00",
+      "updated_at": "2026-12-19T15:18:52.239278+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1704,7 +1852,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-17T19:21:42+00:00",
-      "updated_at": "2026-12-19T12:21:02.840754+00:00",
+      "updated_at": "2026-12-19T15:18:52.239298+00:00",
       "sources": [
         {
           "source": "The Guardian World",
