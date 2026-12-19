@@ -1,13 +1,60 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-19T03:27:46.463348+00:00",
+  "generated_at": "2026-12-19T06:24:59.583411+00:00",
   "api_usage": {
     "date": "2026-12-19",
-    "calls": 21,
+    "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
   "count": 40,
   "drafts": [
+    {
+      "id": "41a4693c56ec85ed",
+      "signature": "41a4693c56ec85ed",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "ジョージアやユタではなくノートルダムがCFP全国タイトルの最も容易な道のりを持つ理由",
+      "summary_ja": "カレッジ・フットボール・プレーオフ（CFP）において、ノートルダムがジョージアやユタよりも最も容易な全国タイトルへの道のりを持つ理由について報じられている。プレーオフの第1位から第12位まで、どのチームも一筋縄ではいかないと指摘されている。複数メディアで同じ内容が伝えられている。",
+      "check": {
+        "agreed": [
+          "ノートルダムがジョージアやユタよりもCFP全国タイトルへの最も容易な道のりを持っているという主張",
+          "CFPの第1位から第12位までのチームに休息や簡単な道のりはないという見解",
+          "公開日時が2026年12月18日22:30:00+00:00で一致していること"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "なぜノートルダムの道のりが他チームより容易であるとされるのかの具体的な詳細理由",
+          "各チームの対戦カードや選出の背景に関する詳細な事実関係"
+        ]
+      },
+      "title": "Why the easiest path to the CFP national title belongs to Notre Dame, not Georgia or Utah",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [
+        "Georgia"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-18T22:30:00+00:00",
+      "updated_at": "2026-12-19T06:24:58.363153+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Why the easiest path to the CFP national title belongs to Notre Dame, not Georgia or Utah",
+          "url": "https://www.stltoday.com/sports/college/football/article_190466f6-b904-5765-8320-939e4c40b872.html",
+          "published_at": "2026-12-18T22:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Why the easiest path to the CFP national title belongs to Notre Dame, not Georgia or Utah",
+          "url": "https://buffalonews.com/sports/college/football/article_39ee610c-b721-5a75-8cd8-a8cff3298006.html",
+          "published_at": "2026-12-18T22:30:00+00:00"
+        }
+      ]
+    },
     {
       "id": "dcf487049a9ef0b4",
       "signature": "dcf487049a9ef0b4",
@@ -42,7 +89,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T23:59:52+00:00",
-      "updated_at": "2026-12-19T03:27:37.895124+00:00",
+      "updated_at": "2026-12-19T06:24:59.582927+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -59,41 +106,79 @@
       ]
     },
     {
-      "id": "3dcb918dc8445273",
-      "signature": "3dcb918dc8445273",
+      "id": "8cde5ad5a7d624af",
+      "signature": "8cde5ad5a7d624af",
+      "labels": [
+        "単独報道",
+        "食い違いあり"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "エルニーニョ現象による被害でペルーにて地滑りにより多数の死者、パラグアイで避難民が発生",
+      "summary_ja": "ラテンアメリカにおいて歴史的なエルニーニョ現象が猛威を振るっており、気候現象に伴う影響が生じている。ペルーでは地滑りにより20人を超える死者が発生したと報じられている。また、パラグアイでは洪水により3万世帯以上が家を追われ避難を余儀なくされた。両国を含むラテンアメリカ諸国で気候現象による被害が深刻化している。",
+      "check": {
+        "agreed": [
+          "ラテンアメリカにおけるエルニーニョ現象が被害をもたらしている点",
+          "ペルーで地滑りが発生し多数の死者が出た点",
+          "パラグアイで洪水により3万世帯以上が家を追われた点"
+        ],
+        "discrepancies": [
+          "見出しではペルーの死者数が21人とされている一方、URL内では20人以上とされている点"
+        ],
+        "unconfirmed": [
+          "被害の最終的な総額や長期的な影響の全容"
+        ]
+      },
+      "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Paraguay"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-19T05:08:46+00:00",
+      "updated_at": "2026-12-19T06:24:59.582962+00:00",
+      "sources": [
+        {
+          "source": "The Guardian World",
+          "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+          "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+          "published_at": "2026-12-19T05:08:46+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b617d6647c4ec6c3",
+      "signature": "b617d6647c4ec6c3",
       "labels": [
         "単独報道"
       ],
-      "check_status": "gemini",
-      "headline_ja": "ジョージアやユタではなくノートルダムがCFP全国タイトルの最も平坦な道を進む理由",
-      "summary_ja": "カレッジフットボールプレーオフ（CFP）において、第1シードから第12シードまでどのチームも楽な道のりではないと報じられている。その中で、ジョージアやユタではなくノートルダムが最も簡単なCFP全国タイトルへの道筋を持っていると指摘されている。記事では、プレーオフの過酷さと各チームの状況について言及されている。",
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
       "check": {
-        "agreed": [
-          "ノートルダムがジョージアやユタと比較してCFP全国タイトルへ最も簡単な道を持っているとされている点",
-          "CFPの第1シードから第12シードまでのチームに簡単な道のりはないとされている点"
-        ],
+        "agreed": [],
         "discrepancies": [],
-        "unconfirmed": [
-          "ノートルダムが実際に他のチームと比較してどれほど有利であるのかという具体的な根拠の詳細"
-        ]
+        "unconfirmed": []
       },
-      "title": "Why the easiest path to the CFP national title belongs to Notre Dame, not Georgia or Utah",
+      "title": "Bolivian teachers clash with police at rally against education reforms",
       "source_count": 1,
       "regions": [
-        "アメリカ"
+        "世界"
       ],
       "countries": [
-        "Georgia"
+        "Bolivia"
       ],
       "priority": true,
-      "latest_at": "2026-12-18T22:30:00+00:00",
-      "updated_at": "2026-12-19T03:27:37.895158+00:00",
+      "latest_at": "2026-12-19T03:16:04+00:00",
+      "updated_at": "2026-12-19T06:24:59.582976+00:00",
       "sources": [
         {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Why the easiest path to the CFP national title belongs to Notre Dame, not Georgia or Utah",
-          "url": "https://www.stltoday.com/sports/college/football/article_190466f6-b904-5765-8320-939e4c40b872.html",
-          "published_at": "2026-12-18T22:30:00+00:00"
+          "source": "Al Jazeera English",
+          "title": "Bolivian teachers clash with police at rally against education reforms",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bolivian-teachers-clash-with-police-at-rally-against-education-reforms?traffic_source=rss",
+          "published_at": "2026-12-19T03:16:04+00:00"
         }
       ]
     },
@@ -125,7 +210,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T21:34:12+00:00",
-      "updated_at": "2026-12-19T03:27:37.895172+00:00",
+      "updated_at": "2026-12-19T06:24:59.582987+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -166,7 +251,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T20:06:01+00:00",
-      "updated_at": "2026-12-19T03:27:37.895183+00:00",
+      "updated_at": "2026-12-19T06:24:59.583000+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -207,56 +292,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T19:57:35+00:00",
-      "updated_at": "2026-12-19T03:27:37.895193+00:00",
+      "updated_at": "2026-12-19T06:24:59.583010+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
           "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
           "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-18T19:57:35+00:00"
-        }
-      ]
-    },
-    {
-      "id": "8cde5ad5a7d624af",
-      "signature": "8cde5ad5a7d624af",
-      "labels": [
-        "単独報道",
-        "食い違いあり"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "エルニーニョ現象による被害でペルーにて地滑りにより多数の死者、パラグアイで避難民が発生",
-      "summary_ja": "ラテンアメリカにおいて歴史的なエルニーニョ現象が猛威を振るっており、気候現象に伴う影響が生じている。ペルーでは地滑りにより20人を超える死者が発生したと報じられている。また、パラグアイでは洪水により3万世帯以上が家を追われ避難を余儀なくされた。両国を含むラテンアメリカ諸国で気候現象による被害が深刻化している。",
-      "check": {
-        "agreed": [
-          "ラテンアメリカにおけるエルニーニョ現象が被害をもたらしている点",
-          "ペルーで地滑りが発生し多数の死者が出た点",
-          "パラグアイで洪水により3万世帯以上が家を追われた点"
-        ],
-        "discrepancies": [
-          "見出しではペルーの死者数が21人とされている一方、URL内では20人以上とされている点"
-        ],
-        "unconfirmed": [
-          "被害の最終的な総額や長期的な影響の全容"
-        ]
-      },
-      "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Paraguay"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-18T19:23:13+00:00",
-      "updated_at": "2026-12-19T03:27:37.895203+00:00",
-      "sources": [
-        {
-          "source": "The Guardian World",
-          "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
-          "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
-          "published_at": "2026-12-18T19:23:13+00:00"
         }
       ]
     },
@@ -292,7 +334,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T17:58:54+00:00",
-      "updated_at": "2026-12-19T03:27:37.895215+00:00",
+      "updated_at": "2026-12-19T06:24:59.583023+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -333,7 +375,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T11:00:06+00:00",
-      "updated_at": "2026-12-19T03:27:38.906777+00:00",
+      "updated_at": "2026-12-19T06:24:59.583032+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -374,7 +416,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T09:34:04+00:00",
-      "updated_at": "2026-12-19T03:27:40.308518+00:00",
+      "updated_at": "2026-12-19T06:24:59.583042+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -415,7 +457,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T03:11:46+00:00",
-      "updated_at": "2026-12-19T03:27:41.221048+00:00",
+      "updated_at": "2026-12-19T06:24:59.583051+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -454,7 +496,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T16:16:57+00:00",
-      "updated_at": "2026-12-19T03:27:41.221081+00:00",
+      "updated_at": "2026-12-19T06:24:59.583060+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -495,7 +537,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T12:52:44+00:00",
-      "updated_at": "2026-12-19T03:27:41.221092+00:00",
+      "updated_at": "2026-12-19T06:24:59.583069+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -536,7 +578,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T10:22:54+00:00",
-      "updated_at": "2026-12-19T03:27:41.221103+00:00",
+      "updated_at": "2026-12-19T06:24:59.583078+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -577,7 +619,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T09:45:09+00:00",
-      "updated_at": "2026-12-19T03:27:41.221112+00:00",
+      "updated_at": "2026-12-19T06:24:59.583086+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -618,7 +660,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T08:35:06+00:00",
-      "updated_at": "2026-12-19T03:27:41.221122+00:00",
+      "updated_at": "2026-12-19T06:24:59.583094+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -658,7 +700,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T08:09:15+00:00",
-      "updated_at": "2026-12-19T03:27:42.205777+00:00",
+      "updated_at": "2026-12-19T06:24:59.583103+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -695,7 +737,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T08:02:31+00:00",
-      "updated_at": "2026-12-19T03:27:42.205813+00:00",
+      "updated_at": "2026-12-19T06:24:59.583112+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -735,7 +777,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T05:40:54+00:00",
-      "updated_at": "2026-12-19T03:27:42.205825+00:00",
+      "updated_at": "2026-12-19T06:24:59.583121+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -776,7 +818,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T17:57:44+00:00",
-      "updated_at": "2026-12-19T03:27:42.205835+00:00",
+      "updated_at": "2026-12-19T06:24:59.583130+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -816,7 +858,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T14:25:59+00:00",
-      "updated_at": "2026-12-19T03:27:42.205844+00:00",
+      "updated_at": "2026-12-19T06:24:59.583138+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -856,7 +898,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T07:38:40+00:00",
-      "updated_at": "2026-12-19T03:27:42.205854+00:00",
+      "updated_at": "2026-12-19T06:24:59.583148+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -896,7 +938,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T17:32:59+00:00",
-      "updated_at": "2026-12-19T03:27:42.205863+00:00",
+      "updated_at": "2026-12-19T06:24:59.583155+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -938,7 +980,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T11:37:02+00:00",
-      "updated_at": "2026-12-19T03:27:42.205872+00:00",
+      "updated_at": "2026-12-19T06:24:59.583163+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -977,7 +1019,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T17:53:53+00:00",
-      "updated_at": "2026-12-19T03:27:42.205881+00:00",
+      "updated_at": "2026-12-19T06:24:59.583171+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1018,7 +1060,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:18:59+00:00",
-      "updated_at": "2026-12-19T03:27:42.205890+00:00",
+      "updated_at": "2026-12-19T06:24:59.583179+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1062,7 +1104,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T10:33:42+00:00",
-      "updated_at": "2026-12-19T03:27:42.205900+00:00",
+      "updated_at": "2026-12-19T06:24:59.583188+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1104,7 +1146,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T00:22:17+00:00",
-      "updated_at": "2026-12-19T03:27:42.205936+00:00",
+      "updated_at": "2026-12-19T06:24:59.583241+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1184,7 +1226,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-18T02:02:10+00:00",
-      "updated_at": "2026-12-19T03:27:44.170770+00:00",
+      "updated_at": "2026-12-19T06:24:59.583262+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1203,6 +1245,45 @@
           "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
           "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
           "published_at": "2026-12-17T21:58:47+00:00"
+        }
+      ]
+    },
+    {
+      "id": "929585b135727332",
+      "signature": "929585b135727332",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "source_count": 2,
+      "regions": [
+        "ヨーロッパ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-19T05:13:33+00:00",
+      "updated_at": "2026-12-19T06:24:59.583276+00:00",
+      "sources": [
+        {
+          "source": "BBC Europe",
+          "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-19T05:13:33+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Ukraine strikes key bridge that connects Russia with Crimea",
+          "url": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss",
+          "published_at": "2026-12-18T10:34:43+00:00"
         }
       ]
     },
@@ -1229,7 +1310,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T01:08:07+00:00",
-      "updated_at": "2026-12-19T03:27:46.463171+00:00",
+      "updated_at": "2026-12-19T06:24:59.583289+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1268,7 +1349,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T01:00:00+00:00",
-      "updated_at": "2026-12-19T03:27:46.463207+00:00",
+      "updated_at": "2026-12-19T06:24:59.583302+00:00",
       "sources": [
         {
           "source": "Honolulu Star-Advertiser",
@@ -1307,7 +1388,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T00:43:17+00:00",
-      "updated_at": "2026-12-19T03:27:46.463221+00:00",
+      "updated_at": "2026-12-19T06:24:59.583313+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1345,7 +1426,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-18T23:26:04+00:00",
-      "updated_at": "2026-12-19T03:27:46.463235+00:00",
+      "updated_at": "2026-12-19T06:24:59.583325+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1383,7 +1464,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-18T22:50:16+00:00",
-      "updated_at": "2026-12-19T03:27:46.463248+00:00",
+      "updated_at": "2026-12-19T06:24:59.583337+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1396,84 +1477,6 @@
           "title": "What to know about Elizabeth Holmes and her fight to get her fraud conviction thrown out",
           "url": "https://www.bangordailynews.com/2026/12/18/nation/what-to-know-about-elizabeth-holmes-and-her-fight-to-get-her-fraud-conviction-thrown-out/",
           "published_at": "2026-12-18T21:26:29+00:00"
-        }
-      ]
-    },
-    {
-      "id": "929585b135727332",
-      "signature": "929585b135727332",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "source_count": 2,
-      "regions": [
-        "ヨーロッパ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-18T21:45:15+00:00",
-      "updated_at": "2026-12-19T03:27:46.463261+00:00",
-      "sources": [
-        {
-          "source": "BBC Europe",
-          "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-18T21:45:15+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Ukraine strikes key bridge that connects Russia with Crimea",
-          "url": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss",
-          "published_at": "2026-12-18T10:34:43+00:00"
-        }
-      ]
-    },
-    {
-      "id": "f005547c6621b56d",
-      "signature": "f005547c6621b56d",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Senate passes 5-year farm bill to shore up food and agriculture support and Trump says he'll sign it",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-18T20:05:56+00:00",
-      "updated_at": "2026-12-19T03:27:46.463273+00:00",
-      "sources": [
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Senate passes 5-year farm bill to shore up food and agriculture support and Trump says he'll sign it",
-          "url": "https://www.inquirer.com/news/nation-world/senate-farm-bill-pass-trump-snap-changes-delay-ethanol-beef-20261218.html",
-          "published_at": "2026-12-18T20:05:56+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "US farm bill passes Senate, heads to Trump for signature",
-          "url": "https://www.aljazeera.com/economy/2026/12/18/us-farm-bill-passes-senate-heads-to-trump-for-signature?traffic_source=rss",
-          "published_at": "2026-12-18T17:58:07+00:00"
         }
       ]
     },
@@ -1500,7 +1503,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-18T16:24:32+00:00",
-      "updated_at": "2026-12-19T03:27:46.463285+00:00",
+      "updated_at": "2026-12-19T06:24:59.583348+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1539,7 +1542,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-18T08:59:27+00:00",
-      "updated_at": "2026-12-19T03:27:46.463302+00:00",
+      "updated_at": "2026-12-19T06:24:59.583364+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1584,7 +1587,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-18T07:49:13+00:00",
-      "updated_at": "2026-12-19T03:27:46.463319+00:00",
+      "updated_at": "2026-12-19T06:24:59.583384+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1629,7 +1632,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-17T22:13:02+00:00",
-      "updated_at": "2026-12-19T03:27:46.463331+00:00",
+      "updated_at": "2026-12-19T06:24:59.583396+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1667,7 +1670,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-17T19:21:42+00:00",
-      "updated_at": "2026-12-19T03:27:46.463345+00:00",
+      "updated_at": "2026-12-19T06:24:59.583408+00:00",
       "sources": [
         {
           "source": "The Guardian World",
