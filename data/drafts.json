@@ -1,6 +1,6 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-19T15:18:52.239302+00:00",
+  "generated_at": "2026-12-19T18:16:51.375606+00:00",
   "api_usage": {
     "date": "2026-12-19",
     "calls": 24,
@@ -42,7 +42,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T23:59:52+00:00",
-      "updated_at": "2026-12-19T15:18:52.238536+00:00",
+      "updated_at": "2026-12-19T18:16:51.375123+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -55,6 +55,74 @@
           "title": "Five countries first to receive cash from UN loss and damage climate fund",
           "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-17T16:38:34+00:00"
+        }
+      ]
+    },
+    {
+      "id": "5f5c345307d43d8e",
+      "signature": "5f5c345307d43d8e",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Yemen"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-19T17:19:35+00:00",
+      "updated_at": "2026-12-19T18:16:51.375149+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
+          "published_at": "2026-12-19T17:19:35+00:00"
+        }
+      ]
+    },
+    {
+      "id": "dd149c6b316351f7",
+      "signature": "dd149c6b316351f7",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Lebanon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-19T15:45:05+00:00",
+      "updated_at": "2026-12-19T18:16:51.375160+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
+          "url": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
+          "published_at": "2026-12-19T15:45:05+00:00"
         }
       ]
     },
@@ -82,7 +150,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T13:41:45+00:00",
-      "updated_at": "2026-12-19T15:18:52.238579+00:00",
+      "updated_at": "2026-12-19T18:16:51.375170+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -116,7 +184,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T11:20:58+00:00",
-      "updated_at": "2026-12-19T15:18:52.238598+00:00",
+      "updated_at": "2026-12-19T18:16:51.375180+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -150,7 +218,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T10:17:20+00:00",
-      "updated_at": "2026-12-19T15:18:52.238615+00:00",
+      "updated_at": "2026-12-19T18:16:51.375189+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -184,7 +252,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T07:16:03+00:00",
-      "updated_at": "2026-12-19T15:18:52.238631+00:00",
+      "updated_at": "2026-12-19T18:16:51.375199+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -227,7 +295,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T06:49:56+00:00",
-      "updated_at": "2026-12-19T15:18:52.238665+00:00",
+      "updated_at": "2026-12-19T18:16:51.375211+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -261,7 +329,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T03:16:04+00:00",
-      "updated_at": "2026-12-19T15:18:52.238686+00:00",
+      "updated_at": "2026-12-19T18:16:51.375222+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -299,7 +367,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T21:34:12+00:00",
-      "updated_at": "2026-12-19T15:18:52.238703+00:00",
+      "updated_at": "2026-12-19T18:16:51.375230+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -340,7 +408,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T20:06:01+00:00",
-      "updated_at": "2026-12-19T15:18:52.238717+00:00",
+      "updated_at": "2026-12-19T18:16:51.375239+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -381,7 +449,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T19:57:35+00:00",
-      "updated_at": "2026-12-19T15:18:52.238731+00:00",
+      "updated_at": "2026-12-19T18:16:51.375247+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -423,7 +491,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T17:58:54+00:00",
-      "updated_at": "2026-12-19T15:18:52.238745+00:00",
+      "updated_at": "2026-12-19T18:16:51.375256+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -464,7 +532,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T11:00:06+00:00",
-      "updated_at": "2026-12-19T15:18:52.238758+00:00",
+      "updated_at": "2026-12-19T18:16:51.375264+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -505,7 +573,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T09:34:04+00:00",
-      "updated_at": "2026-12-19T15:18:52.238771+00:00",
+      "updated_at": "2026-12-19T18:16:51.375272+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -546,7 +614,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T03:11:46+00:00",
-      "updated_at": "2026-12-19T15:18:52.238784+00:00",
+      "updated_at": "2026-12-19T18:16:51.375280+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -585,7 +653,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T16:16:57+00:00",
-      "updated_at": "2026-12-19T15:18:52.238796+00:00",
+      "updated_at": "2026-12-19T18:16:51.375288+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -626,7 +694,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T12:52:44+00:00",
-      "updated_at": "2026-12-19T15:18:52.238808+00:00",
+      "updated_at": "2026-12-19T18:16:51.375309+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -667,7 +735,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T10:22:54+00:00",
-      "updated_at": "2026-12-19T15:18:52.238821+00:00",
+      "updated_at": "2026-12-19T18:16:51.375318+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -708,7 +776,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T09:45:09+00:00",
-      "updated_at": "2026-12-19T15:18:52.238833+00:00",
+      "updated_at": "2026-12-19T18:16:51.375326+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -749,7 +817,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T08:35:06+00:00",
-      "updated_at": "2026-12-19T15:18:52.238846+00:00",
+      "updated_at": "2026-12-19T18:16:51.375335+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -789,7 +857,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T08:09:15+00:00",
-      "updated_at": "2026-12-19T15:18:52.238859+00:00",
+      "updated_at": "2026-12-19T18:16:51.375343+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -826,7 +894,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T08:02:31+00:00",
-      "updated_at": "2026-12-19T15:18:52.238872+00:00",
+      "updated_at": "2026-12-19T18:16:51.375351+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -866,7 +934,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T05:40:54+00:00",
-      "updated_at": "2026-12-19T15:18:52.238885+00:00",
+      "updated_at": "2026-12-19T18:16:51.375360+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -907,53 +975,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T17:57:44+00:00",
-      "updated_at": "2026-12-19T15:18:52.238898+00:00",
+      "updated_at": "2026-12-19T18:16:51.375369+00:00",
       "sources": [
         {
           "source": "BBC Africa",
           "title": "'Injustice' and safety behind Senegal's Afcon final walk-off - Thiaw",
           "url": "https://www.bbc.co.uk/sport/football/articles/c962pyy8rz3ko?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-16T17:57:44+00:00"
-        }
-      ]
-    },
-    {
-      "id": "5a9da01ebbb33c87",
-      "signature": "5a9da01ebbb33c87",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "衛星画像が示す、バブ・エル・マンデブ周辺でのフーシ派による「壕」の掘削",
-      "summary_ja": "イエメン南西部の新たな要塞化の動きが観測された。この動きは、主要な海上交通路を制圧し、沖合深くの船舶を脅かす戦略を示唆していると報じられている。",
-      "check": {
-        "agreed": [
-          "衛星画像により、バブ・エル・マンデブ周辺での動きが確認されたこと",
-          "フーシ派が関連しているとされていること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "要塞化が実際にどのような戦略的意図を持つか",
-          "沖合の船舶に対する具体的な脅威の規模"
-        ]
-      },
-      "title": "Satellite images show Houthis digging ‘trenches’ around Bab al-Mandeb",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Yemen"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-16T14:25:59+00:00",
-      "updated_at": "2026-12-19T15:18:52.238911+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Satellite images show Houthis digging ‘trenches’ around Bab al-Mandeb",
-          "url": "https://www.aljazeera.com/news/2026/12/16/satellite-images-show-houthis-digging-trenches-around-bab-al-mandeb?traffic_source=rss",
-          "published_at": "2026-12-16T14:25:59+00:00"
         }
       ]
     },
@@ -987,7 +1015,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T07:38:40+00:00",
-      "updated_at": "2026-12-19T15:18:52.238923+00:00",
+      "updated_at": "2026-12-19T18:16:51.375377+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1027,7 +1055,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T17:32:59+00:00",
-      "updated_at": "2026-12-19T15:18:52.238935+00:00",
+      "updated_at": "2026-12-19T18:16:51.375385+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1066,98 +1094,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T17:53:53+00:00",
-      "updated_at": "2026-12-19T15:18:52.238948+00:00",
+      "updated_at": "2026-12-19T18:16:51.375394+00:00",
       "sources": [
         {
           "source": "BBC Africa",
           "title": "Has Zambia's president gone from democratic darling to 'ruthless autocrat'?",
           "url": "https://www.bbc.co.uk/news/articles/crz9dln5z720o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-14T17:53:53+00:00"
-        }
-      ]
-    },
-    {
-      "id": "c08ad3ee3b9cc2f4",
-      "signature": "c08ad3ee3b9cc2f4",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "エクアドルの麻薬ギャングが遺体をワニに与えていたと当局が発表",
-      "summary_ja": "エクアドル政府は、殺人率が急増したことを受けて、ギャングに対する長期的な治安作戦を開始した。報道によると、麻薬ギャングが遺体をワニに与えていたと当局が述べている。",
-      "check": {
-        "agreed": [
-          "エクアドル政府がギャングに対する治安作戦を開始した点",
-          "殺人率が急増した背景がある点",
-          "当局が、麻薬ギャングが遺体をワニに与えていたとしている点"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "ワニに与えられたとされる遺体の数や身元",
-          "治安作戦の具体的な成果や期間"
-        ]
-      },
-      "title": "Bodies fed to crocodiles by Ecuadorean drug gang, say officials",
-      "source_count": 1,
-      "regions": [
-        "中南米"
-      ],
-      "countries": [
-        "Ecuador"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-10T10:18:59+00:00",
-      "updated_at": "2026-12-19T15:18:52.238960+00:00",
-      "sources": [
-        {
-          "source": "BBC Latin America",
-          "title": "Bodies fed to crocodiles by Ecuadorean drug gang, say officials",
-          "url": "https://www.bbc.co.uk/news/articles/cx4gnymjrg78o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-10T10:18:59+00:00"
-        }
-      ]
-    },
-    {
-      "id": "dce873f57b11be87",
-      "signature": "dce873f57b11be87",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "サウジアラビア当局によると、フーシ派の発射体がリヤドの高層ビルに命中し少なくとも13人が負傷",
-      "summary_ja": "イエメンのイラン支援を受けるフーシ派反体制派が、火曜夜の攻撃の前にキングダム・タワーを攻撃する準備をしていると警告していたと報じられている。サウジアラビア当局によれば、フーシ派の発射体がリヤドの高層ビルに命中し、少なくとも13人が負傷したという。",
-      "check": {
-        "agreed": [
-          "イエメンのフーシ派反体制派が攻撃に関与していると報じられている",
-          "リヤドの高層ビルが攻撃を受けた",
-          "火曜日の夜に発生した",
-          "少なくとも13人が負傷したとサウジアラビア当局が述べている",
-          "フーシ派が攻撃前に警告を発していた"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "負傷者の詳細な容体や国籍",
-          "使用された発射体の詳細な種類",
-          "ビルへの具体的な被害の程度"
-        ]
-      },
-      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-      "source_count": 1,
-      "regions": [
-        "中東"
-      ],
-      "countries": [
-        "Yemen"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-09T10:33:42+00:00",
-      "updated_at": "2026-12-19T15:18:52.238972+00:00",
-      "sources": [
-        {
-          "source": "BBC Middle East",
-          "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-          "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-09T10:33:42+00:00"
         }
       ]
     },
@@ -1195,7 +1138,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-18T02:02:10+00:00",
-      "updated_at": "2026-12-19T15:18:52.239000+00:00",
+      "updated_at": "2026-12-19T18:16:51.375410+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1214,6 +1157,158 @@
           "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
           "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
           "published_at": "2026-12-17T21:58:47+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8a13279d2a91a7a6",
+      "signature": "8a13279d2a91a7a6",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "The iPod turns 25. Why music lovers are falling for it again",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-19T17:30:00+00:00",
+      "updated_at": "2026-12-19T18:16:51.375424+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "The iPod turns 25. Why music lovers are falling for it again",
+          "url": "https://www.stltoday.com/life-entertainment/nation-world/music/article_330e8f1a-cc1e-5201-8977-d43b2619394e.html",
+          "published_at": "2026-12-19T17:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "The iPod turns 25. Why music lovers are falling for it again",
+          "url": "https://buffalonews.com/life-entertainment/nation-world/music/article_be661903-6fd5-5af8-b49f-795cf46894f4.html",
+          "published_at": "2026-12-19T17:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "0a152db7f9a764ac",
+      "signature": "0a152db7f9a764ac",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Can you keep a package delivered to your house by mistake? What the law says",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-19T16:30:00+00:00",
+      "updated_at": "2026-12-19T18:16:51.375435+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Can you keep a package delivered to your house by mistake? What the law says",
+          "url": "https://www.stltoday.com/life-entertainment/nation-world/article_b1db8369-c9d5-5965-a552-90833e10ec24.html",
+          "published_at": "2026-12-19T16:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Can you keep a package delivered to your house by mistake? What the law says",
+          "url": "https://buffalonews.com/life-entertainment/nation-world/article_17eff2e9-0eea-541e-944b-f4bfeb487437.html",
+          "published_at": "2026-12-19T16:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "2b1727abfddf6752",
+      "signature": "2b1727abfddf6752",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "NBA teams facing the most pressure two months before trade deadline",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-19T16:02:00+00:00",
+      "updated_at": "2026-12-19T18:16:51.375445+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "NBA teams facing the most pressure two months before trade deadline",
+          "url": "https://www.stltoday.com/sports/professional/nba/article_62f32bae-920f-5a4f-9f7c-07bbb5cff840.html",
+          "published_at": "2026-12-19T16:02:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "NBA teams facing the most pressure two months before trade deadline",
+          "url": "https://buffalonews.com/sports/professional/nba/article_84dc50cd-6413-597f-8e5d-7946313a4859.html",
+          "published_at": "2026-12-19T16:02:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b6c6c5bfb94b9e67",
+      "signature": "b6c6c5bfb94b9e67",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "This year's college football coaching carousel has been slow. 2027 'could be colossal'",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-19T15:30:00+00:00",
+      "updated_at": "2026-12-19T18:16:51.375455+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "This year's college football coaching carousel has been slow. 2027 'could be colossal'",
+          "url": "https://www.stltoday.com/sports/college/football/article_05bfd07c-0a33-52c8-870d-831f6af5cbf8.html",
+          "published_at": "2026-12-19T15:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "This year's college football coaching carousel has been slow. 2027 'could be colossal'",
+          "url": "https://buffalonews.com/sports/college/football/article_e46ef3f1-d3a9-5218-ae3e-0cf0636b93d7.html",
+          "published_at": "2026-12-19T15:30:00+00:00"
         }
       ]
     },
@@ -1239,7 +1334,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T14:30:00+00:00",
-      "updated_at": "2026-12-19T15:18:52.239019+00:00",
+      "updated_at": "2026-12-19T18:16:51.375466+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1278,7 +1373,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T14:00:00+00:00",
-      "updated_at": "2026-12-19T15:18:52.239037+00:00",
+      "updated_at": "2026-12-19T18:16:51.375477+00:00",
       "sources": [
         {
           "source": "Honolulu Star-Advertiser",
@@ -1316,7 +1411,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T13:30:00+00:00",
-      "updated_at": "2026-12-19T15:18:52.239054+00:00",
+      "updated_at": "2026-12-19T18:16:51.375488+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1354,7 +1449,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T12:30:00+00:00",
-      "updated_at": "2026-12-19T15:18:52.239070+00:00",
+      "updated_at": "2026-12-19T18:16:51.375499+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1367,68 +1462,6 @@
           "title": "How the healthcare industry takes pay raises from workers",
           "url": "https://buffalonews.com/news/nation-world/business/economy/article_22dafce9-8243-582a-bef6-bc937b987e1c.html",
           "published_at": "2026-12-19T12:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "a8a366427bfc0b4f",
-      "signature": "a8a366427bfc0b4f",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Television and radio – Dec. 19, 2026",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-19T10:05:47+00:00",
-      "updated_at": "2026-12-19T15:18:52.239103+00:00",
-      "sources": [
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Television and radio – Dec. 19, 2026",
-          "url": "https://www.staradvertiser.com/2026/12/19/sports/television-and-radio-dec-19-2026/",
-          "published_at": "2026-12-19T10:05:47+00:00"
-        },
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Scoreboard – Dec. 19, 2026",
-          "url": "https://www.staradvertiser.com/2026/12/19/sports/scoreboard-dec-19-2026/",
-          "published_at": "2026-12-19T10:05:26+00:00"
-        },
-        {
-          "source": "The Post and Courier",
-          "title": "Today in history: December 19",
-          "url": "https://www.postandcourier.com/to-edit/today-in-history-december-19/article_a2e2e22c-b814-4c24-acfd-59280db721bd.html",
-          "published_at": "2026-12-19T10:00:00+00:00"
-        },
-        {
-          "source": "The Post and Courier",
-          "title": "Deaths and Funerals for Saturday, December 19, 2026",
-          "url": "https://www.postandcourier.com/news/obituaries/deaths-and-funerals-for-saturday-december-19-2026/article_9ca2e98b-4ec3-47f1-8310-1de67218bff6.html",
-          "published_at": "2026-12-19T05:00:00+00:00"
-        },
-        {
-          "source": "The Post and Courier",
-          "title": "Deaths Summary for Saturday, December 19, 2026",
-          "url": "https://www.postandcourier.com/news/obituaries/deaths-summary-for-saturday-december-19-2026/article_3e56bfff-9f06-4a09-9d22-4901a6ce4a77.html",
-          "published_at": "2026-12-19T05:00:00+00:00"
-        },
-        {
-          "source": "The Post and Courier",
-          "title": "Dear Abby for December 19, 2026",
-          "url": "https://www.postandcourier.com/features/dear-abby-for-december-19-2026/article_60cf4fee-9ffe-4687-93dd-ce352a9b63f8.html",
-          "published_at": "2026-12-19T05:00:00+00:00"
         }
       ]
     },
@@ -1454,7 +1487,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T08:55:02+00:00",
-      "updated_at": "2026-12-19T15:18:52.239126+00:00",
+      "updated_at": "2026-12-19T18:16:51.375513+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1498,7 +1531,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T08:30:00+00:00",
-      "updated_at": "2026-12-19T15:18:52.239143+00:00",
+      "updated_at": "2026-12-19T18:16:51.375524+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1536,7 +1569,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T08:30:00+00:00",
-      "updated_at": "2026-12-19T15:18:52.239159+00:00",
+      "updated_at": "2026-12-19T18:16:51.375535+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1574,7 +1607,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T08:30:00+00:00",
-      "updated_at": "2026-12-19T15:18:52.239175+00:00",
+      "updated_at": "2026-12-19T18:16:51.375546+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1613,7 +1646,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T05:13:33+00:00",
-      "updated_at": "2026-12-19T15:18:52.239190+00:00",
+      "updated_at": "2026-12-19T18:16:51.375557+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1652,7 +1685,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T01:08:07+00:00",
-      "updated_at": "2026-12-19T15:18:52.239206+00:00",
+      "updated_at": "2026-12-19T18:16:51.375568+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1691,7 +1724,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T00:43:17+00:00",
-      "updated_at": "2026-12-19T15:18:52.239222+00:00",
+      "updated_at": "2026-12-19T18:16:51.375582+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1730,7 +1763,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-18T16:24:32+00:00",
-      "updated_at": "2026-12-19T15:18:52.239237+00:00",
+      "updated_at": "2026-12-19T18:16:51.375593+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1743,90 +1776,6 @@
           "title": "Boat sinks off Italy’s Lampedusa killing at least 15 migrants",
           "url": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants?traffic_source=rss",
           "published_at": "2026-12-18T14:55:45+00:00"
-        }
-      ]
-    },
-    {
-      "id": "a8265b2d7a658814",
-      "signature": "a8265b2d7a658814",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Philippines’ ousted VP Sara Duterte calls impeachment ‘no surprise’",
-      "source_count": 2,
-      "regions": [
-        "アジア",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-18T08:59:27+00:00",
-      "updated_at": "2026-12-19T15:18:52.239262+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Philippines’ ousted VP Sara Duterte calls impeachment ‘no surprise’",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/philippines-ousted-vp-sara-duterte-calls-impeachment-no?traffic_source=rss",
-          "published_at": "2026-12-18T08:59:27+00:00"
-        },
-        {
-          "source": "BBC Asia",
-          "title": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
-          "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-18T07:05:36+00:00"
-        },
-        {
-          "source": "BBC Asia",
-          "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
-          "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-17T11:20:14+00:00"
-        }
-      ]
-    },
-    {
-      "id": "2821f35715853590",
-      "signature": "2821f35715853590",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
-      "source_count": 2,
-      "regions": [
-        "ヨーロッパ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-17T22:13:02+00:00",
-      "updated_at": "2026-12-19T15:18:52.239278+00:00",
-      "sources": [
-        {
-          "source": "BBC Europe",
-          "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
-          "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-17T22:13:02+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Police search Spain’s Vox party offices as part of EU probe into fraud",
-          "url": "https://www.aljazeera.com/news/2026/12/17/police-search-spains-vox-party-offices-as-part-of-eu-probe-into-fraud?traffic_source=rss",
-          "published_at": "2026-12-17T10:58:02+00:00"
         }
       ]
     },
@@ -1852,7 +1801,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-17T19:21:42+00:00",
-      "updated_at": "2026-12-19T15:18:52.239298+00:00",
+      "updated_at": "2026-12-19T18:16:51.375604+00:00",
       "sources": [
         {
           "source": "The Guardian World",
