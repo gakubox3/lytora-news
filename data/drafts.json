@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-19T18:16:51.375606+00:00",
+  "generated_at": "2026-12-19T21:17:53.183879+00:00",
   "api_usage": {
     "date": "2026-12-19",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 46,
+  "count": 50,
   "drafts": [
     {
       "id": "dcf487049a9ef0b4",
@@ -42,7 +42,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T23:59:52+00:00",
-      "updated_at": "2026-12-19T18:16:51.375123+00:00",
+      "updated_at": "2026-12-19T21:17:53.183336+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -59,8 +59,8 @@
       ]
     },
     {
-      "id": "5f5c345307d43d8e",
-      "signature": "5f5c345307d43d8e",
+      "id": "12448d21025b5f63",
+      "signature": "12448d21025b5f63",
       "labels": [
         "単独報道"
       ],
@@ -72,7 +72,7 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
+      "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
       "source_count": 1,
       "regions": [
         "世界"
@@ -81,14 +81,54 @@
         "Yemen"
       ],
       "priority": true,
-      "latest_at": "2026-12-19T17:19:35+00:00",
-      "updated_at": "2026-12-19T18:16:51.375149+00:00",
+      "latest_at": "2026-12-19T20:02:06+00:00",
+      "updated_at": "2026-12-19T21:17:53.183373+00:00",
       "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
+          "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
+          "published_at": "2026-12-19T20:02:06+00:00"
+        },
         {
           "source": "Al Jazeera English",
           "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
           "published_at": "2026-12-19T17:19:35+00:00"
+        }
+      ]
+    },
+    {
+      "id": "cbe8ef0e772cd0d0",
+      "signature": "cbe8ef0e772cd0d0",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Ecuador"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-19T18:33:08+00:00",
+      "updated_at": "2026-12-19T21:17:53.183387+00:00",
+      "sources": [
+        {
+          "source": "The Guardian World",
+          "title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
+          "url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
+          "published_at": "2026-12-19T18:33:08+00:00"
         }
       ]
     },
@@ -116,7 +156,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T15:45:05+00:00",
-      "updated_at": "2026-12-19T18:16:51.375160+00:00",
+      "updated_at": "2026-12-19T21:17:53.183398+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -150,7 +190,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T13:41:45+00:00",
-      "updated_at": "2026-12-19T18:16:51.375170+00:00",
+      "updated_at": "2026-12-19T21:17:53.183409+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -184,7 +224,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T11:20:58+00:00",
-      "updated_at": "2026-12-19T18:16:51.375180+00:00",
+      "updated_at": "2026-12-19T21:17:53.183420+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -218,7 +258,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T10:17:20+00:00",
-      "updated_at": "2026-12-19T18:16:51.375189+00:00",
+      "updated_at": "2026-12-19T21:17:53.183430+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -252,7 +292,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T07:16:03+00:00",
-      "updated_at": "2026-12-19T18:16:51.375199+00:00",
+      "updated_at": "2026-12-19T21:17:53.183443+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -295,7 +335,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T06:49:56+00:00",
-      "updated_at": "2026-12-19T18:16:51.375211+00:00",
+      "updated_at": "2026-12-19T21:17:53.183452+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -329,7 +369,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T03:16:04+00:00",
-      "updated_at": "2026-12-19T18:16:51.375222+00:00",
+      "updated_at": "2026-12-19T21:17:53.183463+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -367,7 +407,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T21:34:12+00:00",
-      "updated_at": "2026-12-19T18:16:51.375230+00:00",
+      "updated_at": "2026-12-19T21:17:53.183472+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -408,7 +448,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T20:06:01+00:00",
-      "updated_at": "2026-12-19T18:16:51.375239+00:00",
+      "updated_at": "2026-12-19T21:17:53.183481+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -449,7 +489,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T19:57:35+00:00",
-      "updated_at": "2026-12-19T18:16:51.375247+00:00",
+      "updated_at": "2026-12-19T21:17:53.183490+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -491,7 +531,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T17:58:54+00:00",
-      "updated_at": "2026-12-19T18:16:51.375256+00:00",
+      "updated_at": "2026-12-19T21:17:53.183500+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -532,7 +572,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T11:00:06+00:00",
-      "updated_at": "2026-12-19T18:16:51.375264+00:00",
+      "updated_at": "2026-12-19T21:17:53.183508+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -573,7 +613,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T09:34:04+00:00",
-      "updated_at": "2026-12-19T18:16:51.375272+00:00",
+      "updated_at": "2026-12-19T21:17:53.183517+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -614,7 +654,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T03:11:46+00:00",
-      "updated_at": "2026-12-19T18:16:51.375280+00:00",
+      "updated_at": "2026-12-19T21:17:53.183526+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -653,7 +693,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T16:16:57+00:00",
-      "updated_at": "2026-12-19T18:16:51.375288+00:00",
+      "updated_at": "2026-12-19T21:17:53.183535+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -694,7 +734,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T12:52:44+00:00",
-      "updated_at": "2026-12-19T18:16:51.375309+00:00",
+      "updated_at": "2026-12-19T21:17:53.183544+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -735,7 +775,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T10:22:54+00:00",
-      "updated_at": "2026-12-19T18:16:51.375318+00:00",
+      "updated_at": "2026-12-19T21:17:53.183553+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -776,7 +816,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T09:45:09+00:00",
-      "updated_at": "2026-12-19T18:16:51.375326+00:00",
+      "updated_at": "2026-12-19T21:17:53.183561+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -817,7 +857,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T08:35:06+00:00",
-      "updated_at": "2026-12-19T18:16:51.375335+00:00",
+      "updated_at": "2026-12-19T21:17:53.183570+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -857,7 +897,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T08:09:15+00:00",
-      "updated_at": "2026-12-19T18:16:51.375343+00:00",
+      "updated_at": "2026-12-19T21:17:53.183578+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -894,7 +934,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T08:02:31+00:00",
-      "updated_at": "2026-12-19T18:16:51.375351+00:00",
+      "updated_at": "2026-12-19T21:17:53.183586+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -934,7 +974,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T05:40:54+00:00",
-      "updated_at": "2026-12-19T18:16:51.375360+00:00",
+      "updated_at": "2026-12-19T21:17:53.183594+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -975,7 +1015,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T17:57:44+00:00",
-      "updated_at": "2026-12-19T18:16:51.375369+00:00",
+      "updated_at": "2026-12-19T21:17:53.183603+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1015,7 +1055,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T07:38:40+00:00",
-      "updated_at": "2026-12-19T18:16:51.375377+00:00",
+      "updated_at": "2026-12-19T21:17:53.183611+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1055,7 +1095,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T17:32:59+00:00",
-      "updated_at": "2026-12-19T18:16:51.375385+00:00",
+      "updated_at": "2026-12-19T21:17:53.183620+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1094,13 +1134,58 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T17:53:53+00:00",
-      "updated_at": "2026-12-19T18:16:51.375394+00:00",
+      "updated_at": "2026-12-19T21:17:53.183628+00:00",
       "sources": [
         {
           "source": "BBC Africa",
           "title": "Has Zambia's president gone from democratic darling to 'ruthless autocrat'?",
           "url": "https://www.bbc.co.uk/news/articles/crz9dln5z720o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-14T17:53:53+00:00"
+        }
+      ]
+    },
+    {
+      "id": "645394014278c0b5",
+      "signature": "645394014278c0b5",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Rubio lays groundwork to deport Somali refugees from US",
+      "source_count": 3,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-19T19:14:01+00:00",
+      "updated_at": "2026-12-19T21:17:53.183645+00:00",
+      "sources": [
+        {
+          "source": "The Forum of Fargo-Moorhead",
+          "title": "Rubio lays groundwork to deport Somali refugees from US",
+          "url": "https://www.inforum.com/news/national/rubio-lays-groundwork-to-deport-somali-refugees-from-us",
+          "published_at": "2026-12-19T19:14:01+00:00"
+        },
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Rubio lays groundwork to deport Somali refugees from U.S.",
+          "url": "https://www.staradvertiser.com/2026/12/19/breaking-news/rubio-lays-groundwork-to-deport-somali-refugees-from-u-s/",
+          "published_at": "2026-12-19T14:00:00+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Rubio clears way to deport Somali refugees without permanent residence",
+          "url": "https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence?traffic_source=rss",
+          "published_at": "2026-12-19T04:57:37+00:00"
         }
       ]
     },
@@ -1138,7 +1223,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-18T02:02:10+00:00",
-      "updated_at": "2026-12-19T18:16:51.375410+00:00",
+      "updated_at": "2026-12-19T21:17:53.183661+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1157,6 +1242,234 @@
           "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
           "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
           "published_at": "2026-12-17T21:58:47+00:00"
+        }
+      ]
+    },
+    {
+      "id": "536c60f936a03ee1",
+      "signature": "536c60f936a03ee1",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "When will MLB lockout talks get urgent? See ya in 2027",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-19T20:30:00+00:00",
+      "updated_at": "2026-12-19T21:17:53.183673+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "When will MLB lockout talks get urgent? See ya in 2027",
+          "url": "https://www.stltoday.com/sports/professional/mlb/article_19e9d367-5d44-53e0-af7a-a4a221a61191.html",
+          "published_at": "2026-12-19T20:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "When will MLB lockout talks get urgent? See ya in 2027",
+          "url": "https://buffalonews.com/sports/professional/mlb/article_36481ada-1644-58e3-80e3-0f89f21caa28.html",
+          "published_at": "2026-12-19T20:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "febee33d465d729e",
+      "signature": "febee33d465d729e",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "$25K for a hot chocolate? See the most extravagant cocoas around the US",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-19T19:30:00+00:00",
+      "updated_at": "2026-12-19T21:17:53.183685+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "$25K for a hot chocolate? See the most extravagant cocoas around the US",
+          "url": "https://www.stltoday.com/life-entertainment/nation-world/food-drink/article_d2deb2d8-3125-5293-a337-3eb26022472f.html",
+          "published_at": "2026-12-19T19:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "$25K for a hot chocolate? See the most extravagant cocoas around the US",
+          "url": "https://buffalonews.com/life-entertainment/nation-world/food-drink/article_b7e03a51-527d-57dd-8e80-75b7b601f857.html",
+          "published_at": "2026-12-19T19:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "49f13939a6506c8c",
+      "signature": "49f13939a6506c8c",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Trump’s DC National Guard mission is poised to rely on fewer Republican-run states for troops",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-19T19:26:51+00:00",
+      "updated_at": "2026-12-19T21:17:53.183696+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "Trump’s DC National Guard mission is poised to rely on fewer Republican-run states for troops",
+          "url": "https://www.adn.com/nation-world/2026/12/19/trumps-dc-national-guard-mission-is-poised-to-rely-on-fewer-republican-run-states-for-troops/",
+          "published_at": "2026-12-19T19:26:51+00:00"
+        },
+        {
+          "source": "Bangor Daily News",
+          "title": "Trump’s DC National Guard mission is poised to rely on fewer Republican-run states for troops",
+          "url": "https://www.bangordailynews.com/2026/12/19/nation/trumps-dc-national-guard-mission-is-poised-to-rely-on-fewer-republican-run-states-for-troops/",
+          "published_at": "2026-12-19T13:12:25+00:00"
+        }
+      ]
+    },
+    {
+      "id": "049dd19ccf813e85",
+      "signature": "049dd19ccf813e85",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "FAA officials privately push for AI to take over some air traffic duties",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-19T19:22:24+00:00",
+      "updated_at": "2026-12-19T21:17:53.183707+00:00",
+      "sources": [
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "FAA officials privately push for AI to take over some air traffic duties",
+          "url": "https://www.inquirer.com/wires/nyt/faa-ai-artificial-intelligence-air-traffic-control-bedford-duffy-wilbanks-20261219.html",
+          "published_at": "2026-12-19T19:22:24+00:00"
+        },
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "FAA officials privately push for AI to take over some air traffic duties",
+          "url": "https://www.staradvertiser.com/2026/12/19/breaking-news/faa-officials-privately-push-for-ai-to-take-over-some-air-traffic-duties/",
+          "published_at": "2026-12-19T16:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "958ba31f73c34f71",
+      "signature": "958ba31f73c34f71",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Massive storm threatens travel ahead of Christmas across eastern half of U.S.",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-19T19:20:01+00:00",
+      "updated_at": "2026-12-19T21:17:53.183717+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "Massive storm threatens travel ahead of Christmas across eastern half of U.S.",
+          "url": "https://www.adn.com/nation-world/2026/12/19/massive-storm-threatens-travel-ahead-of-christmas-across-eastern-half-of-us/",
+          "published_at": "2026-12-19T19:20:01+00:00"
+        },
+        {
+          "source": "Bangor Daily News",
+          "title": "A massive storm threatens travel ahead of Christmas across the Eastern half of the US",
+          "url": "https://www.bangordailynews.com/2026/12/19/nation/a-massive-storm-threatens-travel-ahead-of-christmas-across-the-eastern-half-of-the-us/",
+          "published_at": "2026-12-19T18:04:13+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b6247104817bfec1",
+      "signature": "b6247104817bfec1",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Federal ban on 7-OH, other kratom derivatives takes effect nationwide",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-19T18:30:00+00:00",
+      "updated_at": "2026-12-19T21:17:53.183728+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Federal ban on 7-OH, other kratom derivatives takes effect nationwide",
+          "url": "https://www.stltoday.com/news/nation-world/article_f23d4124-4833-513d-8205-c92edcd69a07.html",
+          "published_at": "2026-12-19T18:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Federal ban on 7-OH, other kratom derivatives takes effect nationwide",
+          "url": "https://buffalonews.com/news/nation-world/article_7dc7ff7e-fb09-5ab8-85bb-cbb5e6e63272.html",
+          "published_at": "2026-12-19T18:30:00+00:00"
         }
       ]
     },
@@ -1182,7 +1495,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T17:30:00+00:00",
-      "updated_at": "2026-12-19T18:16:51.375424+00:00",
+      "updated_at": "2026-12-19T21:17:53.183739+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1220,7 +1533,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T16:30:00+00:00",
-      "updated_at": "2026-12-19T18:16:51.375435+00:00",
+      "updated_at": "2026-12-19T21:17:53.183749+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1258,7 +1571,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T16:02:00+00:00",
-      "updated_at": "2026-12-19T18:16:51.375445+00:00",
+      "updated_at": "2026-12-19T21:17:53.183759+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1296,7 +1609,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T15:30:00+00:00",
-      "updated_at": "2026-12-19T18:16:51.375455+00:00",
+      "updated_at": "2026-12-19T21:17:53.183770+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1334,7 +1647,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T14:30:00+00:00",
-      "updated_at": "2026-12-19T18:16:51.375466+00:00",
+      "updated_at": "2026-12-19T21:17:53.183781+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1347,45 +1660,6 @@
           "title": "Visitors flock to newest national park, setting record",
           "url": "https://buffalonews.com/life-entertainment/nation-world/travel/article_c45e321d-3c39-57b0-a8d0-b77ef9b94126.html",
           "published_at": "2026-12-19T14:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "c7924a04de612ec1",
-      "signature": "c7924a04de612ec1",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Rubio lays groundwork to deport Somali refugees from U.S.",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-19T14:00:00+00:00",
-      "updated_at": "2026-12-19T18:16:51.375477+00:00",
-      "sources": [
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Rubio lays groundwork to deport Somali refugees from U.S.",
-          "url": "https://www.staradvertiser.com/2026/12/19/breaking-news/rubio-lays-groundwork-to-deport-somali-refugees-from-u-s/",
-          "published_at": "2026-12-19T14:00:00+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Rubio clears way to deport Somali refugees without permanent residence",
-          "url": "https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence?traffic_source=rss",
-          "published_at": "2026-12-19T04:57:37+00:00"
         }
       ]
     },
@@ -1411,7 +1685,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T13:30:00+00:00",
-      "updated_at": "2026-12-19T18:16:51.375488+00:00",
+      "updated_at": "2026-12-19T21:17:53.183792+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1449,7 +1723,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T12:30:00+00:00",
-      "updated_at": "2026-12-19T18:16:51.375499+00:00",
+      "updated_at": "2026-12-19T21:17:53.183802+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1487,7 +1761,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T08:55:02+00:00",
-      "updated_at": "2026-12-19T18:16:51.375513+00:00",
+      "updated_at": "2026-12-19T21:17:53.183817+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1506,120 +1780,6 @@
           "title": "Trump threatens to pull US troops in meeting with South Korean leader",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss",
           "published_at": "2026-12-19T00:52:41+00:00"
-        }
-      ]
-    },
-    {
-      "id": "47314afd0baf1510",
-      "signature": "47314afd0baf1510",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Still Time For A Flu Shot: Pharmacists Answer Common Questions",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-19T08:30:00+00:00",
-      "updated_at": "2026-12-19T18:16:51.375524+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Still Time For A Flu Shot: Pharmacists Answer Common Questions",
-          "url": "https://www.stltoday.com/online_features/health_and_wellness/article_41dc2a06-3a14-5888-815f-c3b9b4220d9a.html",
-          "published_at": "2026-12-19T08:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Still Time For A Flu Shot: Pharmacists Answer Common Questions",
-          "url": "https://buffalonews.com/online_features/health_and_wellness/article_2dadbf86-59f3-58aa-a39e-2bd95ce29ddf.html",
-          "published_at": "2026-12-19T08:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "88656e893fdc3dd8",
-      "signature": "88656e893fdc3dd8",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Winter Weather Readiness: 7 Questions to Ask Before Powering Up the Snow Thrower",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-19T08:30:00+00:00",
-      "updated_at": "2026-12-19T18:16:51.375535+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Winter Weather Readiness: 7 Questions to Ask Before Powering Up the Snow Thrower",
-          "url": "https://www.stltoday.com/online_features/green_living/article_cf9434e2-8d67-59b3-9838-6277d9ff2f61.html",
-          "published_at": "2026-12-19T08:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Winter Weather Readiness: 7 Questions to Ask Before Powering Up the Snow Thrower",
-          "url": "https://buffalonews.com/online_features/green_living/article_cb6c7c25-05ec-5dde-b162-a824384c7f6b.html",
-          "published_at": "2026-12-19T08:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "af3d600d95132845",
-      "signature": "af3d600d95132845",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Before the Guests Arrive: A Holiday HVAC Maintenance Checklist",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-19T08:30:00+00:00",
-      "updated_at": "2026-12-19T18:16:51.375546+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Before the Guests Arrive: A Holiday HVAC Maintenance Checklist",
-          "url": "https://www.stltoday.com/online_features/health_and_wellness/article_c237e6bc-fb12-5947-bb54-7f2f7f3f7ddd.html",
-          "published_at": "2026-12-19T08:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Before the Guests Arrive: A Holiday HVAC Maintenance Checklist",
-          "url": "https://buffalonews.com/online_features/health_and_wellness/article_e06da998-8ab8-597c-adb9-83b259f8af1f.html",
-          "published_at": "2026-12-19T08:30:00+00:00"
         }
       ]
     },
@@ -1646,7 +1806,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T05:13:33+00:00",
-      "updated_at": "2026-12-19T18:16:51.375557+00:00",
+      "updated_at": "2026-12-19T21:17:53.183829+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1685,7 +1845,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T01:08:07+00:00",
-      "updated_at": "2026-12-19T18:16:51.375568+00:00",
+      "updated_at": "2026-12-19T21:17:53.183840+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1724,7 +1884,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T00:43:17+00:00",
-      "updated_at": "2026-12-19T18:16:51.375582+00:00",
+      "updated_at": "2026-12-19T21:17:53.183851+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1763,7 +1923,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-18T16:24:32+00:00",
-      "updated_at": "2026-12-19T18:16:51.375593+00:00",
+      "updated_at": "2026-12-19T21:17:53.183861+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1801,7 +1961,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-17T19:21:42+00:00",
-      "updated_at": "2026-12-19T18:16:51.375604+00:00",
+      "updated_at": "2026-12-19T21:17:53.183875+00:00",
       "sources": [
         {
           "source": "The Guardian World",
