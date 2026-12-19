@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-18T21:22:27.646982+00:00",
+  "generated_at": "2026-12-19T00:21:59.771663+00:00",
   "api_usage": {
-    "date": "2026-12-18",
-    "calls": 24,
+    "date": "2026-12-19",
+    "calls": 8,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 35,
+  "count": 39,
   "drafts": [
     {
       "id": "dcf487049a9ef0b4",
@@ -42,7 +42,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T23:59:52+00:00",
-      "updated_at": "2026-12-18T21:22:27.646412+00:00",
+      "updated_at": "2026-12-19T00:21:52.984164+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -59,18 +59,102 @@
       ]
     },
     {
+      "id": "3dcb918dc8445273",
+      "signature": "3dcb918dc8445273",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "ジョージアやユタではなくノートルダムがCFP全国タイトルの最も平坦な道を進む理由",
+      "summary_ja": "カレッジフットボールプレーオフ（CFP）において、第1シードから第12シードまでどのチームも楽な道のりではないと報じられている。その中で、ジョージアやユタではなくノートルダムが最も簡単なCFP全国タイトルへの道筋を持っていると指摘されている。記事では、プレーオフの過酷さと各チームの状況について言及されている。",
+      "check": {
+        "agreed": [
+          "ノートルダムがジョージアやユタと比較してCFP全国タイトルへ最も簡単な道を持っているとされている点",
+          "CFPの第1シードから第12シードまでのチームに簡単な道のりはないとされている点"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "ノートルダムが実際に他のチームと比較してどれほど有利であるのかという具体的な根拠の詳細"
+        ]
+      },
+      "title": "Why the easiest path to the CFP national title belongs to Notre Dame, not Georgia or Utah",
+      "source_count": 1,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [
+        "Georgia"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-18T22:30:00+00:00",
+      "updated_at": "2026-12-19T00:21:52.984202+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Why the easiest path to the CFP national title belongs to Notre Dame, not Georgia or Utah",
+          "url": "https://www.stltoday.com/sports/college/football/article_190466f6-b904-5765-8320-939e4c40b872.html",
+          "published_at": "2026-12-18T22:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b5698f2424534232",
+      "signature": "b5698f2424534232",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "国連安全保障理事会、レバノンからの国連レバノン暫定駐留軍（UNIFIL）の撤退を承認",
+      "summary_ja": "国連安全保障理事会が、レバノンからの国連レバノン暫定駐留軍（UNIFIL）の撤退を定めた決議を承認したと報じられている。約50年の歴史を持つミッションの終了に向けた動きとなる。この内容はAl Jazeera Englishにより2026年12月18日に配信された。",
+      "check": {
+        "agreed": [
+          "国連安全保障理事会がUNIFILのレバノンからの撤退に関する決議を承認したこと"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "撤退の具体的なスケジュールや実施時期の詳細"
+        ]
+      },
+      "title": "UN approves UNIFIL withdrawal from Lebanon after nearly 50 years",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Lebanon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-18T21:34:12+00:00",
+      "updated_at": "2026-12-19T00:21:54.241507+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "UN approves UNIFIL withdrawal from Lebanon after nearly 50 years",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-clip-unifil-withdrawal-lebanon?traffic_source=rss",
+          "published_at": "2026-12-18T21:34:12+00:00"
+        }
+      ]
+    },
+    {
       "id": "0c85c4237c43b2e3",
       "signature": "0c85c4237c43b2e3",
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "レバノン、国連決議による平和維持軍の段階的撤退を慎重に歓迎",
+      "summary_ja": "レバノンは、国連決議による平和維持軍の段階的撤退について、安全保障上の空白を回避するのに役立つと首相が述べ、慎重に歓迎した。一方で、イスラエルからの恒久的な停戦合意が得られていないことについては残念だという姿勢を示している。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "レバノンが国連決議による平和維持軍の段階的撤退を慎重に歓迎した点",
+          "首相が、この合意が安全保障上の空白を回避するのに役立つと述べている点",
+          "イスラエルからの恒久的な停戦合意がないことについて不満を示している点"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "平和維持軍撤退の具体的なスケジュールや段階的プロセスの詳細",
+          "イスラエル側の公式な反応や見解"
+        ]
       },
       "title": "Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal",
       "source_count": 1,
@@ -82,7 +166,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T20:06:01+00:00",
-      "updated_at": "2026-12-18T21:22:27.646444+00:00",
+      "updated_at": "2026-12-19T00:21:55.150680+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -98,13 +182,20 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "国連平和維持軍、レバノンからの撤退を今後1年かけて段階的に実施へ",
+      "summary_ja": "国連安全保障理事会は、レバノンにおける平和維持ミッションの任務期間終了後も、同部隊が一部の活動を継続することを認める決議案の採択を行った。この決議により、今後1年間をかけて平和維持軍の撤退が段階的に進められる見通しである。今回の決定は、国連安保理の投票によって可決された。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "国連安全保障理事会がレバノンでの平和維持ミッションに関する決議を採択したこと",
+          "平和維持軍が任期終了後も一部の活動を継続することが認められること",
+          "今後1年間をかけて段階的な移行や撤退が行われること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "部隊が継続する具体的な活動内容の詳細",
+          "段階的撤退の具体的なスケジュールや節目"
+        ]
       },
       "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
       "source_count": 1,
@@ -116,7 +207,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T19:57:35+00:00",
-      "updated_at": "2026-12-18T21:22:27.646462+00:00",
+      "updated_at": "2026-12-19T00:21:56.226732+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -132,13 +223,21 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "ジョージア州最高裁の判決を受け、同州の選挙管理委員会の構成変更が不可避に",
+      "summary_ja": "ジョージア州最高裁が一部メンバーの任命方法を違憲と判断したため、州内の選挙を監督する委員会の再編が必要となった。今回の判決は、選挙陰謀論の絶えない激戦州における最新の展開となっている。なお、この最高裁の裁定が過去の決定に影響を及ぼすことはない。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "ジョージア州最高裁が判決を下したこと",
+          "一部メンバーの任命方法が違憲とされたこと",
+          "これにより州内の選挙管理委員会の構成変更・再編が必要になったこと",
+          "判決は過去の決定に影響しないこと"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "再編によって具体的にどのようなメンバー構成に変更されるのか",
+          "今後の選挙運営にどのような実質的影響を及ぼすのか"
+        ]
       },
       "title": "Georgia will have to change makeup of election boards after state Supreme Court ruling",
       "source_count": 1,
@@ -150,7 +249,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T19:37:15+00:00",
-      "updated_at": "2026-12-18T21:22:27.646478+00:00",
+      "updated_at": "2026-12-19T00:21:57.484153+00:00",
       "sources": [
         {
           "source": "Bangor Daily News",
@@ -164,15 +263,24 @@
       "id": "8cde5ad5a7d624af",
       "signature": "8cde5ad5a7d624af",
       "labels": [
-        "単独報道"
+        "単独報道",
+        "食い違いあり"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "エルニーニョ現象による被害でペルーにて地滑りにより多数の死者、パラグアイで避難民が発生",
+      "summary_ja": "ラテンアメリカにおいて歴史的なエルニーニョ現象が猛威を振るっており、気候現象に伴う影響が生じている。ペルーでは地滑りにより20人を超える死者が発生したと報じられている。また、パラグアイでは洪水により3万世帯以上が家を追われ避難を余儀なくされた。両国を含むラテンアメリカ諸国で気候現象による被害が深刻化している。",
       "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
+        "agreed": [
+          "ラテンアメリカにおけるエルニーニョ現象が被害をもたらしている点",
+          "ペルーで地滑りが発生し多数の死者が出た点",
+          "パラグアイで洪水により3万世帯以上が家を追われた点"
+        ],
+        "discrepancies": [
+          "見出しではペルーの死者数が21人とされている一方、URL内では20人以上とされている点"
+        ],
+        "unconfirmed": [
+          "被害の最終的な総額や長期的な影響の全容"
+        ]
       },
       "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
       "source_count": 1,
@@ -184,7 +292,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T19:23:13+00:00",
-      "updated_at": "2026-12-18T21:22:27.646492+00:00",
+      "updated_at": "2026-12-19T00:21:58.566430+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -218,7 +326,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T17:58:54+00:00",
-      "updated_at": "2026-12-18T21:22:27.646505+00:00",
+      "updated_at": "2026-12-19T00:21:59.771128+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -252,7 +360,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T11:00:06+00:00",
-      "updated_at": "2026-12-18T21:22:27.646520+00:00",
+      "updated_at": "2026-12-19T00:21:59.771159+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -286,7 +394,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T09:34:04+00:00",
-      "updated_at": "2026-12-18T21:22:27.646536+00:00",
+      "updated_at": "2026-12-19T00:21:59.771175+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -327,7 +435,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T03:11:46+00:00",
-      "updated_at": "2026-12-18T21:22:27.646549+00:00",
+      "updated_at": "2026-12-19T00:21:59.771189+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -366,7 +474,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T16:16:57+00:00",
-      "updated_at": "2026-12-18T21:22:27.646563+00:00",
+      "updated_at": "2026-12-19T00:21:59.771204+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -407,7 +515,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T12:52:44+00:00",
-      "updated_at": "2026-12-18T21:22:27.646575+00:00",
+      "updated_at": "2026-12-19T00:21:59.771218+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -448,7 +556,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T10:22:54+00:00",
-      "updated_at": "2026-12-18T21:22:27.646602+00:00",
+      "updated_at": "2026-12-19T00:21:59.771231+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -489,7 +597,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T09:45:09+00:00",
-      "updated_at": "2026-12-18T21:22:27.646619+00:00",
+      "updated_at": "2026-12-19T00:21:59.771243+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -523,7 +631,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T08:35:06+00:00",
-      "updated_at": "2026-12-18T21:22:27.646636+00:00",
+      "updated_at": "2026-12-19T00:21:59.771256+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -563,7 +671,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T08:09:15+00:00",
-      "updated_at": "2026-12-18T21:22:27.646648+00:00",
+      "updated_at": "2026-12-19T00:21:59.771268+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -600,7 +708,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T08:02:31+00:00",
-      "updated_at": "2026-12-18T21:22:27.646660+00:00",
+      "updated_at": "2026-12-19T00:21:59.771282+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -640,7 +748,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T05:40:54+00:00",
-      "updated_at": "2026-12-18T21:22:27.646672+00:00",
+      "updated_at": "2026-12-19T00:21:59.771294+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -681,7 +789,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T17:57:44+00:00",
-      "updated_at": "2026-12-18T21:22:27.646684+00:00",
+      "updated_at": "2026-12-19T00:21:59.771307+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -721,7 +829,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T14:25:59+00:00",
-      "updated_at": "2026-12-18T21:22:27.646696+00:00",
+      "updated_at": "2026-12-19T00:21:59.771320+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -761,7 +869,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T07:38:40+00:00",
-      "updated_at": "2026-12-18T21:22:27.646708+00:00",
+      "updated_at": "2026-12-19T00:21:59.771333+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -801,7 +909,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T22:40:47+00:00",
-      "updated_at": "2026-12-18T21:22:27.646720+00:00",
+      "updated_at": "2026-12-19T00:21:59.771346+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -841,7 +949,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T17:32:59+00:00",
-      "updated_at": "2026-12-18T21:22:27.646732+00:00",
+      "updated_at": "2026-12-19T00:21:59.771358+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -883,7 +991,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T11:37:02+00:00",
-      "updated_at": "2026-12-18T21:22:27.646743+00:00",
+      "updated_at": "2026-12-19T00:21:59.771370+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -922,7 +1030,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T17:53:53+00:00",
-      "updated_at": "2026-12-18T21:22:27.646759+00:00",
+      "updated_at": "2026-12-19T00:21:59.771383+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -963,7 +1071,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:18:59+00:00",
-      "updated_at": "2026-12-18T21:22:27.646771+00:00",
+      "updated_at": "2026-12-19T00:21:59.771395+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1007,7 +1115,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T10:33:42+00:00",
-      "updated_at": "2026-12-18T21:22:27.646782+00:00",
+      "updated_at": "2026-12-19T00:21:59.771408+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1018,8 +1126,71 @@
       ]
     },
     {
-      "id": "d214d702115e7402",
-      "signature": "d214d702115e7402",
+      "id": "cf36bd1660689eb7",
+      "signature": "cf36bd1660689eb7",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Luigi Mangione sentenced in the killing of UnitedHealthcare’s Brian Thompson",
+      "source_count": 5,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-18T21:51:33+00:00",
+      "updated_at": "2026-12-19T00:21:59.771448+00:00",
+      "sources": [
+        {
+          "source": "Las Vegas Review-Journal",
+          "title": "Luigi Mangione sentenced in the killing of UnitedHealthcare’s Brian Thompson",
+          "url": "https://www.reviewjournal.com/news/nation-and-world/luigi-mangione-sentenced-in-the-killing-of-unitedhealthcares-brian-thompson-3928879/",
+          "published_at": "2026-12-18T21:51:33+00:00"
+        },
+        {
+          "source": "Bangor Daily News",
+          "title": "Luigi Mangione gets more than 35 years in killing of UnitedHealthcare’s Brian Thompson",
+          "url": "https://www.bangordailynews.com/2026/12/18/nation/luigi-mangione-sentenced/",
+          "published_at": "2026-12-18T21:45:00+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Luigi Mangione sentenced to more than 35 years after health exec killing",
+          "url": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss",
+          "published_at": "2026-12-18T21:38:49+00:00"
+        },
+        {
+          "source": "Anchorage Daily News",
+          "title": "Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare CEO Brian Thompson",
+          "url": "https://www.adn.com/nation-world/2026/12/18/luigi-mangione-gets-more-than-35-years-in-prison-in-the-killing-of-unitedhealthcare-ceo-brian-thompson/",
+          "published_at": "2026-12-18T21:34:14+00:00"
+        },
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Luigi Mangione sentenced to more than 35 years in prison",
+          "url": "https://www.staradvertiser.com/2026/12/18/breaking-news/luigi-mangione-seeks-to-avoid-life-sentence-for-ceo-killing/",
+          "published_at": "2026-12-18T19:20:00+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Luigi Mangione to be sentenced for killing US health chief: What to expect",
+          "url": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-to-be-sentenced-for-killing-us-health-chief-what-to-expect?traffic_source=rss",
+          "published_at": "2026-12-18T04:54:09+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9e8bb57776ba7787",
+      "signature": "9e8bb57776ba7787",
       "labels": [
         "複数社一致"
       ],
@@ -1032,7 +1203,7 @@
         "unconfirmed": []
       },
       "title": "Senate passes 5-year farm bill to shore up food and agriculture support and Trump says he'll sign it",
-      "source_count": 5,
+      "source_count": 3,
       "regions": [
         "アメリカ",
         "世界"
@@ -1040,7 +1211,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-18T20:05:56+00:00",
-      "updated_at": "2026-12-18T21:22:27.646817+00:00",
+      "updated_at": "2026-12-19T00:21:59.771473+00:00",
       "sources": [
         {
           "source": "The Philadelphia Inquirer",
@@ -1059,24 +1230,6 @@
           "title": "US farm bill passes Senate, heads to Trump for signature",
           "url": "https://www.aljazeera.com/economy/2026/12/18/us-farm-bill-passes-senate-heads-to-trump-for-signature?traffic_source=rss",
           "published_at": "2026-12-18T17:58:07+00:00"
-        },
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Senate passes 5-year farm bill to shore up food and agriculture support, sending it to Trump",
-          "url": "https://www.inquirer.com/politics/nation/senate-passes-farm-bill-20261218.html",
-          "published_at": "2026-12-18T16:39:47+00:00"
-        },
-        {
-          "source": "Anchorage Daily News",
-          "title": "Senate passes farm bill that delays changes to SNAP for 2 years, sends it to Trump",
-          "url": "https://www.adn.com/nation-world/2026/12/18/senate-passes-farm-bill-to-shore-up-food-and-agriculture-support-sending-it-to-trump/",
-          "published_at": "2026-12-18T16:12:46+00:00"
-        },
-        {
-          "source": "Bangor Daily News",
-          "title": "Senate nearing passage of 5-year farm bill to bolster food and agriculture support",
-          "url": "https://www.bangordailynews.com/2026/12/18/nation/senate-nearing-passage-of-5-year-farm-bill-to-bolster-food-and-agriculture-support/",
-          "published_at": "2026-12-18T15:14:27+00:00"
         }
       ]
     },
@@ -1103,7 +1256,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-18T02:02:10+00:00",
-      "updated_at": "2026-12-18T21:22:27.646840+00:00",
+      "updated_at": "2026-12-19T00:21:59.771497+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1126,8 +1279,8 @@
       ]
     },
     {
-      "id": "40b32f03942453d9",
-      "signature": "40b32f03942453d9",
+      "id": "cf3bd83f6fbd168e",
+      "signature": "cf3bd83f6fbd168e",
       "labels": [
         "複数社一致"
       ],
@@ -1139,27 +1292,65 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Luigi Mangione seeks to avoid life sentence for CEO killing",
+      "title": "U.S. soldier convicted of wire fraud in case involving Polymarket bets on Maduro’s ouster",
       "source_count": 2,
       "regions": [
         "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-18T19:20:00+00:00",
-      "updated_at": "2026-12-18T21:22:27.646857+00:00",
+      "latest_at": "2026-12-18T23:26:04+00:00",
+      "updated_at": "2026-12-19T00:21:59.771515+00:00",
       "sources": [
         {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Luigi Mangione seeks to avoid life sentence for CEO killing",
-          "url": "https://www.staradvertiser.com/2026/12/18/breaking-news/luigi-mangione-seeks-to-avoid-life-sentence-for-ceo-killing/",
-          "published_at": "2026-12-18T19:20:00+00:00"
+          "source": "Anchorage Daily News",
+          "title": "U.S. soldier convicted of wire fraud in case involving Polymarket bets on Maduro’s ouster",
+          "url": "https://www.adn.com/nation-world/2026/12/18/us-soldier-convicted-of-wire-fraud-in-case-involving-polymarket-bets-on-maduros-ouster/",
+          "published_at": "2026-12-18T23:26:04+00:00"
         },
         {
-          "source": "The Philadelphia Inquirer",
-          "title": "Luigi Mangione arrives for sentencing in the killing of UnitedHealthcare's CEO",
-          "url": "https://www.inquirer.com/news/nation-world/luigi-mangione-sentencing-unitedhealthcare-ceo-killing-20261218.html",
-          "published_at": "2026-12-18T16:37:13+00:00"
+          "source": "Honolulu Star-Advertiser",
+          "title": "Soldier convicted of fraud over bets on Maduro’s ouster",
+          "url": "https://www.staradvertiser.com/2026/12/18/breaking-news/soldier-convicted-of-fraud-over-bets-on-maduros-ouster/",
+          "published_at": "2026-12-18T23:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "abf5ecd912e219d6",
+      "signature": "abf5ecd912e219d6",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "What to know about Elizabeth Holmes’ fight to get her fraud conviction thrown out",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-18T22:50:16+00:00",
+      "updated_at": "2026-12-19T00:21:59.771534+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "What to know about Elizabeth Holmes’ fight to get her fraud conviction thrown out",
+          "url": "https://www.adn.com/nation-world/2026/12/18/what-to-know-about-elizabeth-holmes-fight-to-get-her-fraud-conviction-thrown-out/",
+          "published_at": "2026-12-18T22:50:16+00:00"
+        },
+        {
+          "source": "Bangor Daily News",
+          "title": "What to know about Elizabeth Holmes and her fight to get her fraud conviction thrown out",
+          "url": "https://www.bangordailynews.com/2026/12/18/nation/what-to-know-about-elizabeth-holmes-and-her-fight-to-get-her-fraud-conviction-thrown-out/",
+          "published_at": "2026-12-18T21:26:29+00:00"
         }
       ]
     },
@@ -1185,14 +1376,14 @@
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-18T18:22:59+00:00",
-      "updated_at": "2026-12-18T21:22:27.646874+00:00",
+      "latest_at": "2026-12-18T21:45:15+00:00",
+      "updated_at": "2026-12-19T00:21:59.771553+00:00",
       "sources": [
         {
           "source": "BBC Europe",
           "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
           "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-18T18:22:59+00:00"
+          "published_at": "2026-12-18T21:45:15+00:00"
         },
         {
           "source": "Al Jazeera English",
@@ -1225,7 +1416,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-18T16:24:32+00:00",
-      "updated_at": "2026-12-18T21:22:27.646891+00:00",
+      "updated_at": "2026-12-19T00:21:59.771571+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1264,7 +1455,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-18T08:59:27+00:00",
-      "updated_at": "2026-12-18T21:22:27.646923+00:00",
+      "updated_at": "2026-12-19T00:21:59.771602+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1321,7 +1512,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-18T07:49:13+00:00",
-      "updated_at": "2026-12-18T21:22:27.646945+00:00",
+      "updated_at": "2026-12-19T00:21:59.771625+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1366,7 +1557,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-17T22:13:02+00:00",
-      "updated_at": "2026-12-18T21:22:27.646962+00:00",
+      "updated_at": "2026-12-19T00:21:59.771642+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1404,7 +1595,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-17T19:21:42+00:00",
-      "updated_at": "2026-12-18T21:22:27.646978+00:00",
+      "updated_at": "2026-12-19T00:21:59.771659+00:00",
       "sources": [
         {
           "source": "The Guardian World",
