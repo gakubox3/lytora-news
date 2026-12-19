@@ -1,6 +1,6 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-19T06:24:59.583411+00:00",
+  "generated_at": "2026-12-19T09:24:07.930172+00:00",
   "api_usage": {
     "date": "2026-12-19",
     "calls": 24,
@@ -39,7 +39,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T22:30:00+00:00",
-      "updated_at": "2026-12-19T06:24:58.363153+00:00",
+      "updated_at": "2026-12-19T09:24:07.929517+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -89,7 +89,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T23:59:52+00:00",
-      "updated_at": "2026-12-19T06:24:59.582927+00:00",
+      "updated_at": "2026-12-19T09:24:07.929561+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -102,6 +102,40 @@
           "title": "Five countries first to receive cash from UN loss and damage climate fund",
           "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-17T16:38:34+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1136352a9fb55b77",
+      "signature": "1136352a9fb55b77",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Thousands of Arab nomads expelled from Niger seek refuge in Nigeria",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Niger"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-19T07:16:03+00:00",
+      "updated_at": "2026-12-19T09:24:07.929582+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Thousands of Arab nomads expelled from Niger seek refuge in Nigeria",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/thousands-of-arab-nomads-expelled-from-niger-seek-refuge-in-nigeria?traffic_source=rss",
+          "published_at": "2026-12-19T07:16:03+00:00"
         }
       ]
     },
@@ -137,14 +171,14 @@
         "Paraguay"
       ],
       "priority": true,
-      "latest_at": "2026-12-19T05:08:46+00:00",
-      "updated_at": "2026-12-19T06:24:59.582962+00:00",
+      "latest_at": "2026-12-19T06:49:56+00:00",
+      "updated_at": "2026-12-19T09:24:07.929599+00:00",
       "sources": [
         {
           "source": "The Guardian World",
           "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
           "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
-          "published_at": "2026-12-19T05:08:46+00:00"
+          "published_at": "2026-12-19T06:49:56+00:00"
         }
       ]
     },
@@ -172,7 +206,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T03:16:04+00:00",
-      "updated_at": "2026-12-19T06:24:59.582976+00:00",
+      "updated_at": "2026-12-19T09:24:07.929615+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -210,7 +244,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T21:34:12+00:00",
-      "updated_at": "2026-12-19T06:24:59.582987+00:00",
+      "updated_at": "2026-12-19T09:24:07.929632+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -251,7 +285,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T20:06:01+00:00",
-      "updated_at": "2026-12-19T06:24:59.583000+00:00",
+      "updated_at": "2026-12-19T09:24:07.929647+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -292,7 +326,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T19:57:35+00:00",
-      "updated_at": "2026-12-19T06:24:59.583010+00:00",
+      "updated_at": "2026-12-19T09:24:07.929664+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -334,7 +368,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T17:58:54+00:00",
-      "updated_at": "2026-12-19T06:24:59.583023+00:00",
+      "updated_at": "2026-12-19T09:24:07.929679+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -375,7 +409,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T11:00:06+00:00",
-      "updated_at": "2026-12-19T06:24:59.583032+00:00",
+      "updated_at": "2026-12-19T09:24:07.929693+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -416,7 +450,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T09:34:04+00:00",
-      "updated_at": "2026-12-19T06:24:59.583042+00:00",
+      "updated_at": "2026-12-19T09:24:07.929705+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -457,7 +491,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T03:11:46+00:00",
-      "updated_at": "2026-12-19T06:24:59.583051+00:00",
+      "updated_at": "2026-12-19T09:24:07.929718+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -496,7 +530,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T16:16:57+00:00",
-      "updated_at": "2026-12-19T06:24:59.583060+00:00",
+      "updated_at": "2026-12-19T09:24:07.929731+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -537,7 +571,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T12:52:44+00:00",
-      "updated_at": "2026-12-19T06:24:59.583069+00:00",
+      "updated_at": "2026-12-19T09:24:07.929744+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -578,7 +612,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T10:22:54+00:00",
-      "updated_at": "2026-12-19T06:24:59.583078+00:00",
+      "updated_at": "2026-12-19T09:24:07.929756+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -619,7 +653,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T09:45:09+00:00",
-      "updated_at": "2026-12-19T06:24:59.583086+00:00",
+      "updated_at": "2026-12-19T09:24:07.929770+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -660,7 +694,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T08:35:06+00:00",
-      "updated_at": "2026-12-19T06:24:59.583094+00:00",
+      "updated_at": "2026-12-19T09:24:07.929783+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -700,7 +734,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T08:09:15+00:00",
-      "updated_at": "2026-12-19T06:24:59.583103+00:00",
+      "updated_at": "2026-12-19T09:24:07.929796+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -737,7 +771,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T08:02:31+00:00",
-      "updated_at": "2026-12-19T06:24:59.583112+00:00",
+      "updated_at": "2026-12-19T09:24:07.929809+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -777,7 +811,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T05:40:54+00:00",
-      "updated_at": "2026-12-19T06:24:59.583121+00:00",
+      "updated_at": "2026-12-19T09:24:07.929821+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -818,7 +852,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T17:57:44+00:00",
-      "updated_at": "2026-12-19T06:24:59.583130+00:00",
+      "updated_at": "2026-12-19T09:24:07.929834+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -858,7 +892,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T14:25:59+00:00",
-      "updated_at": "2026-12-19T06:24:59.583138+00:00",
+      "updated_at": "2026-12-19T09:24:07.929846+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -898,7 +932,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T07:38:40+00:00",
-      "updated_at": "2026-12-19T06:24:59.583148+00:00",
+      "updated_at": "2026-12-19T09:24:07.929858+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -938,55 +972,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T17:32:59+00:00",
-      "updated_at": "2026-12-19T06:24:59.583155+00:00",
+      "updated_at": "2026-12-19T09:24:07.929870+00:00",
       "sources": [
         {
           "source": "BBC Africa",
           "title": "Uganda arrests former army commander for 'subversive activities'",
           "url": "https://www.bbc.co.uk/news/articles/c6zxvj0npl0go?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-15T17:32:59+00:00"
-        }
-      ]
-    },
-    {
-      "id": "b15b2a74c66c7156",
-      "signature": "b15b2a74c66c7156",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "エチオピアからの移民、ザンビアのザンベジ川渡河中に溺死",
-      "summary_ja": "BBC Africaの報道によると、エチオピアからの移民がザンビアのザンベジ川を渡る際に溺死した。目的地は不明とされているが、ザンビアは南部アフリカへの主要な移民ルート上に位置している。",
-      "check": {
-        "agreed": [
-          "エチオピアからの移民がザンビアのザンベジ川で溺死したこと",
-          "ザンビアが南部アフリカへの主要な移民ルート上にあること",
-          "目的地が不明であること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "犠牲者の正確な人数",
-          "事件が発生した具体的な日時や状況",
-          "移民たちの本来の目的地"
-        ]
-      },
-      "title": "Ethiopian migrants drown crossing Zambia's Zambezi River",
-      "source_count": 1,
-      "regions": [
-        "アフリカ"
-      ],
-      "countries": [
-        "Zambia"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-15T11:37:02+00:00",
-      "updated_at": "2026-12-19T06:24:59.583163+00:00",
-      "sources": [
-        {
-          "source": "BBC Africa",
-          "title": "Ethiopian migrants drown crossing Zambia's Zambezi River",
-          "url": "https://www.bbc.co.uk/news/articles/cj3vgql02452o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-15T11:37:02+00:00"
         }
       ]
     },
@@ -1019,7 +1011,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T17:53:53+00:00",
-      "updated_at": "2026-12-19T06:24:59.583171+00:00",
+      "updated_at": "2026-12-19T09:24:07.929881+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1060,7 +1052,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:18:59+00:00",
-      "updated_at": "2026-12-19T06:24:59.583179+00:00",
+      "updated_at": "2026-12-19T09:24:07.929893+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1104,91 +1096,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T10:33:42+00:00",
-      "updated_at": "2026-12-19T06:24:59.583188+00:00",
+      "updated_at": "2026-12-19T09:24:07.929905+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
           "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
           "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-09T10:33:42+00:00"
-        }
-      ]
-    },
-    {
-      "id": "31f8ff719377d9f6",
-      "signature": "31f8ff719377d9f6",
-      "labels": [
-        "複数社一致",
-        "食い違いあり"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "ルイージ・マンジオーネ被告、UnitedHealthcare最高経営責任者の殺害で35年以上の実刑判決",
-      "summary_ja": "複数の報道によると、ルイージ・マンジオーネ被告はUnitedHealthcareのCEOであるブライアン・トンプソン氏を殺害した罪などで、連邦刑務所で35年以上の禁錮刑を言い渡された。被告はニューヨーク市のホテル外で同CEOを銃撃したことなどを認めており、裁判では遺族が証言を行った。また、マンジオーネ被告に対しては州レベルでの殺人事件の裁判も控えており、司法手続きが継続している。この事件を巡っては、米国の医療業界に対する世論の怒りについても議論が交わされている。",
-      "check": {
-        "agreed": [
-          "ルイージ・マンジオーネ被告がUnitedHealthcareのCEO（ブライアン・トンプソン氏）の殺害等に関連して35年以上の刑を言い渡されたこと（一部報道では求刑や今後の州裁判への言及も含まれる）",
-          "事件が数年前（ニューヨーク市のホテル外など）に発生したこと",
-          "マンジオーネ被告が関与を認めていること"
-        ],
-        "discrepancies": [
-          "Al Jazeeraの1記事において、当初は「Prosecutors seek life in prison（検察官は終身刑を求めている）」と報じられていた点と、他の記事での35年以上の判決という結果の差"
-        ],
-        "unconfirmed": [
-          "州の殺人事件における最終的な判決や刑期（25年から終身刑の可能性が言及されているが未確定）"
-        ]
-      },
-      "title": "Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
-      "source_count": 5,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-19T00:22:17+00:00",
-      "updated_at": "2026-12-19T06:24:59.583241+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss",
-          "published_at": "2026-12-19T00:22:17+00:00"
-        },
-        {
-          "source": "The Post and Courier",
-          "title": "Luigi Mangione gets over 35 years in health care CEO's killing",
-          "url": "https://www.postandcourier.com/nation-world/luigi-mangione-gets-over-35-years-in-health-care-ceos-killing/article_da67ca9c-11f9-4979-b071-596e3a4a83ac.html",
-          "published_at": "2026-12-18T21:52:00+00:00"
-        },
-        {
-          "source": "Las Vegas Review-Journal",
-          "title": "Luigi Mangione sentenced in the killing of UnitedHealthcare’s Brian Thompson",
-          "url": "https://www.reviewjournal.com/news/nation-and-world/luigi-mangione-sentenced-in-the-killing-of-unitedhealthcares-brian-thompson-3928879/",
-          "published_at": "2026-12-18T21:51:33+00:00"
-        },
-        {
-          "source": "Bangor Daily News",
-          "title": "Luigi Mangione gets more than 35 years in killing of UnitedHealthcare’s Brian Thompson",
-          "url": "https://www.bangordailynews.com/2026/12/18/nation/luigi-mangione-sentenced/",
-          "published_at": "2026-12-18T21:45:00+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Luigi Mangione sentenced to more than 35 years after health exec killing",
-          "url": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss",
-          "published_at": "2026-12-18T21:38:49+00:00"
-        },
-        {
-          "source": "Anchorage Daily News",
-          "title": "Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare CEO Brian Thompson",
-          "url": "https://www.adn.com/nation-world/2026/12/18/luigi-mangione-gets-more-than-35-years-in-prison-in-the-killing-of-unitedhealthcare-ceo-brian-thompson/",
-          "published_at": "2026-12-18T21:34:14+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Luigi Mangione to be sentenced for killing US health chief: What to expect",
-          "url": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-to-be-sentenced-for-killing-us-health-chief-what-to-expect?traffic_source=rss",
-          "published_at": "2026-12-18T04:54:09+00:00"
         }
       ]
     },
@@ -1226,7 +1140,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-18T02:02:10+00:00",
-      "updated_at": "2026-12-19T06:24:59.583262+00:00",
+      "updated_at": "2026-12-19T09:24:07.929928+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1245,6 +1159,88 @@
           "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
           "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
           "published_at": "2026-12-17T21:58:47+00:00"
+        }
+      ]
+    },
+    {
+      "id": "0b48b209dc67f06d",
+      "signature": "0b48b209dc67f06d",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Trump threatens to pull US troops from South Korea over trade deficit",
+      "source_count": 2,
+      "regions": [
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-19T08:55:02+00:00",
+      "updated_at": "2026-12-19T09:24:07.929950+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Trump threatens to pull US troops from South Korea over trade deficit",
+          "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
+          "published_at": "2026-12-19T08:55:02+00:00"
+        },
+        {
+          "source": "The Guardian World",
+          "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+          "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+          "published_at": "2026-12-19T01:17:07+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Trump threatens to pull US troops in meeting with South Korean leader",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss",
+          "published_at": "2026-12-19T00:52:41+00:00"
+        }
+      ]
+    },
+    {
+      "id": "af3d600d95132845",
+      "signature": "af3d600d95132845",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Before the Guests Arrive: A Holiday HVAC Maintenance Checklist",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-19T08:30:00+00:00",
+      "updated_at": "2026-12-19T09:24:07.929989+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Before the Guests Arrive: A Holiday HVAC Maintenance Checklist",
+          "url": "https://www.stltoday.com/online_features/health_and_wellness/article_c237e6bc-fb12-5947-bb54-7f2f7f3f7ddd.html",
+          "published_at": "2026-12-19T08:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Before the Guests Arrive: A Holiday HVAC Maintenance Checklist",
+          "url": "https://buffalonews.com/online_features/health_and_wellness/article_e06da998-8ab8-597c-adb9-83b259f8af1f.html",
+          "published_at": "2026-12-19T08:30:00+00:00"
         }
       ]
     },
@@ -1271,7 +1267,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T05:13:33+00:00",
-      "updated_at": "2026-12-19T06:24:59.583276+00:00",
+      "updated_at": "2026-12-19T09:24:07.930008+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1310,7 +1306,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T01:08:07+00:00",
-      "updated_at": "2026-12-19T06:24:59.583289+00:00",
+      "updated_at": "2026-12-19T09:24:07.930025+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1349,7 +1345,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T01:00:00+00:00",
-      "updated_at": "2026-12-19T06:24:59.583302+00:00",
+      "updated_at": "2026-12-19T09:24:07.930042+00:00",
       "sources": [
         {
           "source": "Honolulu Star-Advertiser",
@@ -1388,7 +1384,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T00:43:17+00:00",
-      "updated_at": "2026-12-19T06:24:59.583313+00:00",
+      "updated_at": "2026-12-19T09:24:07.930058+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1426,7 +1422,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-18T23:26:04+00:00",
-      "updated_at": "2026-12-19T06:24:59.583325+00:00",
+      "updated_at": "2026-12-19T09:24:07.930078+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1439,44 +1435,6 @@
           "title": "Soldier convicted of fraud over bets on Maduro’s ouster",
           "url": "https://www.staradvertiser.com/2026/12/18/breaking-news/soldier-convicted-of-fraud-over-bets-on-maduros-ouster/",
           "published_at": "2026-12-18T23:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "abf5ecd912e219d6",
-      "signature": "abf5ecd912e219d6",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "What to know about Elizabeth Holmes’ fight to get her fraud conviction thrown out",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-18T22:50:16+00:00",
-      "updated_at": "2026-12-19T06:24:59.583337+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "What to know about Elizabeth Holmes’ fight to get her fraud conviction thrown out",
-          "url": "https://www.adn.com/nation-world/2026/12/18/what-to-know-about-elizabeth-holmes-fight-to-get-her-fraud-conviction-thrown-out/",
-          "published_at": "2026-12-18T22:50:16+00:00"
-        },
-        {
-          "source": "Bangor Daily News",
-          "title": "What to know about Elizabeth Holmes and her fight to get her fraud conviction thrown out",
-          "url": "https://www.bangordailynews.com/2026/12/18/nation/what-to-know-about-elizabeth-holmes-and-her-fight-to-get-her-fraud-conviction-thrown-out/",
-          "published_at": "2026-12-18T21:26:29+00:00"
         }
       ]
     },
@@ -1503,7 +1461,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-18T16:24:32+00:00",
-      "updated_at": "2026-12-19T06:24:59.583348+00:00",
+      "updated_at": "2026-12-19T09:24:07.930095+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1542,7 +1500,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-18T08:59:27+00:00",
-      "updated_at": "2026-12-19T06:24:59.583364+00:00",
+      "updated_at": "2026-12-19T09:24:07.930116+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1587,7 +1545,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-18T07:49:13+00:00",
-      "updated_at": "2026-12-19T06:24:59.583384+00:00",
+      "updated_at": "2026-12-19T09:24:07.930136+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1632,7 +1590,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-17T22:13:02+00:00",
-      "updated_at": "2026-12-19T06:24:59.583396+00:00",
+      "updated_at": "2026-12-19T09:24:07.930153+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1670,7 +1628,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-17T19:21:42+00:00",
-      "updated_at": "2026-12-19T06:24:59.583408+00:00",
+      "updated_at": "2026-12-19T09:24:07.930169+00:00",
       "sources": [
         {
           "source": "The Guardian World",
