@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-19T00:21:59.771663+00:00",
+  "generated_at": "2026-12-19T03:27:46.463348+00:00",
   "api_usage": {
     "date": "2026-12-19",
-    "calls": 13,
+    "calls": 21,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 39,
+  "count": 40,
   "drafts": [
     {
       "id": "dcf487049a9ef0b4",
@@ -42,7 +42,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T23:59:52+00:00",
-      "updated_at": "2026-12-19T00:21:52.984164+00:00",
+      "updated_at": "2026-12-19T03:27:37.895124+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -87,7 +87,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T22:30:00+00:00",
-      "updated_at": "2026-12-19T00:21:52.984202+00:00",
+      "updated_at": "2026-12-19T03:27:37.895158+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -125,7 +125,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T21:34:12+00:00",
-      "updated_at": "2026-12-19T00:21:54.241507+00:00",
+      "updated_at": "2026-12-19T03:27:37.895172+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -166,7 +166,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T20:06:01+00:00",
-      "updated_at": "2026-12-19T00:21:55.150680+00:00",
+      "updated_at": "2026-12-19T03:27:37.895183+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -207,55 +207,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T19:57:35+00:00",
-      "updated_at": "2026-12-19T00:21:56.226732+00:00",
+      "updated_at": "2026-12-19T03:27:37.895193+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
           "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
           "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-18T19:57:35+00:00"
-        }
-      ]
-    },
-    {
-      "id": "5c982f877f6617a7",
-      "signature": "5c982f877f6617a7",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "ジョージア州最高裁の判決を受け、同州の選挙管理委員会の構成変更が不可避に",
-      "summary_ja": "ジョージア州最高裁が一部メンバーの任命方法を違憲と判断したため、州内の選挙を監督する委員会の再編が必要となった。今回の判決は、選挙陰謀論の絶えない激戦州における最新の展開となっている。なお、この最高裁の裁定が過去の決定に影響を及ぼすことはない。",
-      "check": {
-        "agreed": [
-          "ジョージア州最高裁が判決を下したこと",
-          "一部メンバーの任命方法が違憲とされたこと",
-          "これにより州内の選挙管理委員会の構成変更・再編が必要になったこと",
-          "判決は過去の決定に影響しないこと"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "再編によって具体的にどのようなメンバー構成に変更されるのか",
-          "今後の選挙運営にどのような実質的影響を及ぼすのか"
-        ]
-      },
-      "title": "Georgia will have to change makeup of election boards after state Supreme Court ruling",
-      "source_count": 1,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [
-        "Georgia"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-18T19:37:15+00:00",
-      "updated_at": "2026-12-19T00:21:57.484153+00:00",
-      "sources": [
-        {
-          "source": "Bangor Daily News",
-          "title": "Georgia will have to change makeup of election boards after state Supreme Court ruling",
-          "url": "https://www.bangordailynews.com/2026/12/18/nation/georgia-will-have-to-change-makeup-of-election-boards-after-state-supreme-court-ruling/",
-          "published_at": "2026-12-18T19:37:15+00:00"
         }
       ]
     },
@@ -292,7 +250,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T19:23:13+00:00",
-      "updated_at": "2026-12-19T00:21:58.566430+00:00",
+      "updated_at": "2026-12-19T03:27:37.895203+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -308,13 +266,21 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "ガーディアン紙、RFKジュニアのサモア渡航に関する米政府記録を公開",
+      "summary_ja": "ロバート・F・ケネディ・ジュニア氏の2019年のサモア渡航をめぐり、ガーディアン紙が米政府の記録を公開した。ケネディ氏は自身のサモア渡航とワクチンは無関係であると主張していたが、その証言が上院の調査対象となっている。同氏は当時、反ワクチン団体の代表および首席法務カウンセルを務めていた。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "ロバート・F・ケネディ・ジュニア氏が2019年5月から6月にかけてサモアに渡航したこと",
+          "ケネディ氏が当時、反ワクチン団体の会長および首席法務カウンセルを務めていたこと",
+          "サモア渡航に関する証言が上院の調査対象となっていること",
+          "ガーディアン紙が米政府の記録を公開したこと"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "上院の調査の最終的な結論や影響",
+          "公開された政府記録の詳細な内容"
+        ]
       },
       "title": "Guardian publishes US government records on RFK Jr’s trip to Samoa",
       "source_count": 1,
@@ -326,7 +292,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T17:58:54+00:00",
-      "updated_at": "2026-12-19T00:21:59.771128+00:00",
+      "updated_at": "2026-12-19T03:27:37.895215+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -342,13 +308,20 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "RFKジュニア氏、サモアでの悲劇を「自然実験」と発言し利用しようとしたと報じられる",
+      "summary_ja": "ロバート・F・ケネディ・ジュニア氏の2019年のサモアへの渡航に関する証言が上院で調査されている。入手された記録の調査によると、同氏はワクチンに関する不審な研究を行うためにサモアへ赴いたとされている。ケネディ氏はサモアでの悲劇が「自然実験」を生み出したと述べ、それを悪用しようとしたと報じられている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "ロバート・F・ケネディ・ジュニア氏が2019年にサモアを訪問したこと",
+          "ケネディ氏のサモア訪問や証言に関して上院で調査が行われていること",
+          "サモアでの出来事に関連して同氏の行動が問題視されていること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "ケネディ氏が実際にどのような研究や意図を持ってサモアを訪れたのかの全容",
+          "上院の調査における最終的な結論や影響"
+        ]
       },
       "title": "RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it",
       "source_count": 1,
@@ -360,7 +333,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T11:00:06+00:00",
-      "updated_at": "2026-12-19T00:21:59.771159+00:00",
+      "updated_at": "2026-12-19T03:27:38.906777+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -376,13 +349,20 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "クリスマスを改称した国において、教会にはどのような場所が残されているのか",
+      "summary_ja": "ウルグアイでは、公的な生活や個人の選択に対する教会の影響力が低下している一方で、教会は依然として社会的な役割を保持している。本記事では、クリスマスを改称した同国における教会の現状と位置づけについて報じている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "ウルグアイにおいて、公的生活や個人選択への教会の影響力が低下していること",
+          "影響力が低下する一方で、教会は依然として社会的な役割を保持していること",
+          "ウルグアイはクリスマスを改称した国であること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "クリスマスが具体的にどのような名称に変更されたのか",
+          "教会が保持しているとされる具体的な社会的人役割の内容"
+        ]
       },
       "title": "In the country that renamed Christmas, what place is left for the Church?",
       "source_count": 1,
@@ -394,7 +374,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T09:34:04+00:00",
-      "updated_at": "2026-12-19T00:21:59.771175+00:00",
+      "updated_at": "2026-12-19T03:27:40.308518+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -435,7 +415,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T03:11:46+00:00",
-      "updated_at": "2026-12-19T00:21:59.771189+00:00",
+      "updated_at": "2026-12-19T03:27:41.221048+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -474,7 +454,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T16:16:57+00:00",
-      "updated_at": "2026-12-19T00:21:59.771204+00:00",
+      "updated_at": "2026-12-19T03:27:41.221081+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -515,7 +495,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T12:52:44+00:00",
-      "updated_at": "2026-12-19T00:21:59.771218+00:00",
+      "updated_at": "2026-12-19T03:27:41.221092+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -556,7 +536,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T10:22:54+00:00",
-      "updated_at": "2026-12-19T00:21:59.771231+00:00",
+      "updated_at": "2026-12-19T03:27:41.221103+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -597,7 +577,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T09:45:09+00:00",
-      "updated_at": "2026-12-19T00:21:59.771243+00:00",
+      "updated_at": "2026-12-19T03:27:41.221112+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -613,13 +593,20 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "イスラエルのシリアにおける国連平和維持軍への攻撃でネパールが調査を要求",
+      "summary_ja": "シリアにおいてイスラエルの攻撃により国連平和維持軍の4人が死亡したと報じられている。この事態を受けて、ネパールが調査を求めている。この攻撃により、国連部隊の役割について新たな疑問が生じている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "イスラエルの攻撃により国連平和維持軍が死亡したこと",
+          "死亡した人数が4人であること",
+          "シリアでの出来事であること",
+          "ネパールが調査を求めていること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "国連部隊の役割に関する今後の具体的な変更や対応"
+        ]
       },
       "title": "Nepal demands probe after Israeli attack kills UN peacekeepers in Syria",
       "source_count": 1,
@@ -631,7 +618,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T08:35:06+00:00",
-      "updated_at": "2026-12-19T00:21:59.771256+00:00",
+      "updated_at": "2026-12-19T03:27:41.221122+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -671,7 +658,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T08:09:15+00:00",
-      "updated_at": "2026-12-19T00:21:59.771268+00:00",
+      "updated_at": "2026-12-19T03:27:42.205777+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -708,7 +695,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T08:02:31+00:00",
-      "updated_at": "2026-12-19T00:21:59.771282+00:00",
+      "updated_at": "2026-12-19T03:27:42.205813+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -748,7 +735,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T05:40:54+00:00",
-      "updated_at": "2026-12-19T00:21:59.771294+00:00",
+      "updated_at": "2026-12-19T03:27:42.205825+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -789,7 +776,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T17:57:44+00:00",
-      "updated_at": "2026-12-19T00:21:59.771307+00:00",
+      "updated_at": "2026-12-19T03:27:42.205835+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -829,7 +816,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T14:25:59+00:00",
-      "updated_at": "2026-12-19T00:21:59.771320+00:00",
+      "updated_at": "2026-12-19T03:27:42.205844+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -869,53 +856,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T07:38:40+00:00",
-      "updated_at": "2026-12-19T00:21:59.771333+00:00",
+      "updated_at": "2026-12-19T03:27:42.205854+00:00",
       "sources": [
         {
           "source": "BBC Europe",
           "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
           "url": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-16T07:38:40+00:00"
-        }
-      ]
-    },
-    {
-      "id": "e5d2fb54e0aa9228",
-      "signature": "e5d2fb54e0aa9228",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "トランプがG20で拡充したアジア・ヨーロッパ間の貿易回廊「TRIPP」とは何か",
-      "summary_ja": "カザフスタン、ウズベキスタン、トルコが、ロシアとイランを迂回する米国支援の回廊に加入した。これはトランプがG20で拡充したアジア・ヨーロッパ間の貿易回廊である「TRIPP」に関する報道である。",
-      "check": {
-        "agreed": [
-          "カザフスタン、ウズベキスタン、トルコが米国支援の回廊に加入したこと",
-          "当該の回廊がロシアとイランを迂回するものであること",
-          "トランプがG20でアジア・ヨーロッパ間の貿易回廊「TRIPP」を拡充したこと"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "「TRIPP」の具体的な運用体制や詳細な合意内容"
-        ]
-      },
-      "title": "What is TRIPP, the Asia-Europe trade corridor Trump expanded at the G20?",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Uzbekistan"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-15T22:40:47+00:00",
-      "updated_at": "2026-12-19T00:21:59.771346+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "What is TRIPP, the Asia-Europe trade corridor Trump expanded at the G20?",
-          "url": "https://www.aljazeera.com/news/2026/12/15/what-is-tripp-the-asia-europe-trade-corridor-trump-expanded-at-the-g20?traffic_source=rss",
-          "published_at": "2026-12-15T22:40:47+00:00"
         }
       ]
     },
@@ -949,7 +896,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T17:32:59+00:00",
-      "updated_at": "2026-12-19T00:21:59.771358+00:00",
+      "updated_at": "2026-12-19T03:27:42.205863+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -991,7 +938,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T11:37:02+00:00",
-      "updated_at": "2026-12-19T00:21:59.771370+00:00",
+      "updated_at": "2026-12-19T03:27:42.205872+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1030,7 +977,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T17:53:53+00:00",
-      "updated_at": "2026-12-19T00:21:59.771383+00:00",
+      "updated_at": "2026-12-19T03:27:42.205881+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1071,7 +1018,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-10T10:18:59+00:00",
-      "updated_at": "2026-12-19T00:21:59.771395+00:00",
+      "updated_at": "2026-12-19T03:27:42.205890+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1115,7 +1062,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-09T10:33:42+00:00",
-      "updated_at": "2026-12-19T00:21:59.771408+00:00",
+      "updated_at": "2026-12-19T03:27:42.205900+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1126,20 +1073,29 @@
       ]
     },
     {
-      "id": "cf36bd1660689eb7",
-      "signature": "cf36bd1660689eb7",
+      "id": "31f8ff719377d9f6",
+      "signature": "31f8ff719377d9f6",
       "labels": [
-        "複数社一致"
+        "複数社一致",
+        "食い違いあり"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "ルイージ・マンジオーネ被告、UnitedHealthcare最高経営責任者の殺害で35年以上の実刑判決",
+      "summary_ja": "複数の報道によると、ルイージ・マンジオーネ被告はUnitedHealthcareのCEOであるブライアン・トンプソン氏を殺害した罪などで、連邦刑務所で35年以上の禁錮刑を言い渡された。被告はニューヨーク市のホテル外で同CEOを銃撃したことなどを認めており、裁判では遺族が証言を行った。また、マンジオーネ被告に対しては州レベルでの殺人事件の裁判も控えており、司法手続きが継続している。この事件を巡っては、米国の医療業界に対する世論の怒りについても議論が交わされている。",
       "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
+        "agreed": [
+          "ルイージ・マンジオーネ被告がUnitedHealthcareのCEO（ブライアン・トンプソン氏）の殺害等に関連して35年以上の刑を言い渡されたこと（一部報道では求刑や今後の州裁判への言及も含まれる）",
+          "事件が数年前（ニューヨーク市のホテル外など）に発生したこと",
+          "マンジオーネ被告が関与を認めていること"
+        ],
+        "discrepancies": [
+          "Al Jazeeraの1記事において、当初は「Prosecutors seek life in prison（検察官は終身刑を求めている）」と報じられていた点と、他の記事での35年以上の判決という結果の差"
+        ],
+        "unconfirmed": [
+          "州の殺人事件における最終的な判決や刑期（25年から終身刑の可能性が言及されているが未確定）"
+        ]
       },
-      "title": "Luigi Mangione sentenced in the killing of UnitedHealthcare’s Brian Thompson",
+      "title": "Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
       "source_count": 5,
       "regions": [
         "アメリカ",
@@ -1147,9 +1103,21 @@
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-18T21:51:33+00:00",
-      "updated_at": "2026-12-19T00:21:59.771448+00:00",
+      "latest_at": "2026-12-19T00:22:17+00:00",
+      "updated_at": "2026-12-19T03:27:42.205936+00:00",
       "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss",
+          "published_at": "2026-12-19T00:22:17+00:00"
+        },
+        {
+          "source": "The Post and Courier",
+          "title": "Luigi Mangione gets over 35 years in health care CEO's killing",
+          "url": "https://www.postandcourier.com/nation-world/luigi-mangione-gets-over-35-years-in-health-care-ceos-killing/article_da67ca9c-11f9-4979-b071-596e3a4a83ac.html",
+          "published_at": "2026-12-18T21:52:00+00:00"
+        },
         {
           "source": "Las Vegas Review-Journal",
           "title": "Luigi Mangione sentenced in the killing of UnitedHealthcare’s Brian Thompson",
@@ -1175,12 +1143,6 @@
           "published_at": "2026-12-18T21:34:14+00:00"
         },
         {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Luigi Mangione sentenced to more than 35 years in prison",
-          "url": "https://www.staradvertiser.com/2026/12/18/breaking-news/luigi-mangione-seeks-to-avoid-life-sentence-for-ceo-killing/",
-          "published_at": "2026-12-18T19:20:00+00:00"
-        },
-        {
           "source": "Al Jazeera English",
           "title": "Luigi Mangione to be sentenced for killing US health chief: What to expect",
           "url": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-to-be-sentenced-for-killing-us-health-chief-what-to-expect?traffic_source=rss",
@@ -1189,63 +1151,29 @@
       ]
     },
     {
-      "id": "9e8bb57776ba7787",
-      "signature": "9e8bb57776ba7787",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Senate passes 5-year farm bill to shore up food and agriculture support and Trump says he'll sign it",
-      "source_count": 3,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-18T20:05:56+00:00",
-      "updated_at": "2026-12-19T00:21:59.771473+00:00",
-      "sources": [
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Senate passes 5-year farm bill to shore up food and agriculture support and Trump says he'll sign it",
-          "url": "https://www.inquirer.com/news/nation-world/senate-farm-bill-pass-trump-snap-changes-delay-ethanol-beef-20261218.html",
-          "published_at": "2026-12-18T20:05:56+00:00"
-        },
-        {
-          "source": "Portland Press Herald",
-          "title": "Senate passes 5-year farm bill to shore up food and agriculture support and Trump says he’ll sign it",
-          "url": "https://www.pressherald.com/2026/12/18/senate-passes-5-year-farm-bill-to-shore-up-food-and-agriculture-support-and-trump-says-hell-sign-it/",
-          "published_at": "2026-12-18T18:24:29+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "US farm bill passes Senate, heads to Trump for signature",
-          "url": "https://www.aljazeera.com/economy/2026/12/18/us-farm-bill-passes-senate-heads-to-trump-for-signature?traffic_source=rss",
-          "published_at": "2026-12-18T17:58:07+00:00"
-        }
-      ]
-    },
-    {
       "id": "a8d0bb4d43700f46",
       "signature": "a8d0bb4d43700f46",
       "labels": [
-        "複数社一致"
+        "複数社一致",
+        "食い違いあり"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "エジプトが平和評議会とガザの警察訓練で合意、新治安部隊の設立へ",
+      "summary_ja": "エジプトと平和評議会（およびガザの機関）の間で、ガザにおける新しい治安・警察部隊をエジプトで訓練するための合意が署名されたと報じられている。この計画では、ハマスの統治から移行する過程で新たな民間警察部隊がガザの統治を支援することを目指している。アルジャジーラによれば、約400人のパレスチナ人がエジプトでの訓練プログラムに参加する見込みとされている。ガーディアン紙は、これがトランプ氏の平和評議会や米国支援のパレスチナ行政機構に関連する取り組みであると伝えている。",
       "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
+        "agreed": [
+          "エジプトが平和評議会（またはガザの関連機関）との間で、ガザの新しい警察・治安部隊の訓練に関する合意に署名したこと",
+          "新部隊がハマス統治に代わるガザの新たな統治・セキュリティ体制の一部を担う民間部隊であること",
+          "訓練がエジプト国内で行われる予定であること"
+        ],
+        "discrepancies": [
+          "アルジャジーラが「約400人のパレスチナ人が訓練プログラムに参加予定（ニューヨーク・タイムズの報道）」と具体的な人数に言及している一方、BBCやガーディアンの概要には人数が記載されていない",
+          "ガーディアンの報道ではトランプ氏のボード・オブ・ピース（平和評議会）および米国支援のパレスチナ行政機構が署名に関わっている点や「木曜日にボードが発表した」という詳細が含まれているが、BBCやアルジャジーラではその詳細な背景の表現に差異がある"
+        ],
+        "unconfirmed": [
+          "訓練の具体的な開始時期や期間",
+          "合意に基づく具体的な人員の総数や派遣・選定プロセスの詳細"
+        ]
       },
       "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
       "source_count": 3,
@@ -1256,7 +1184,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-18T02:02:10+00:00",
-      "updated_at": "2026-12-19T00:21:59.771497+00:00",
+      "updated_at": "2026-12-19T03:27:44.170770+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1275,6 +1203,123 @@
           "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
           "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
           "published_at": "2026-12-17T21:58:47+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ea2cd17bf4c09ca0",
+      "signature": "ea2cd17bf4c09ca0",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Death toll from mudslide in Peruvian Andes rises to 21",
+      "source_count": 2,
+      "regions": [
+        "世界",
+        "中南米"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-19T01:08:07+00:00",
+      "updated_at": "2026-12-19T03:27:46.463171+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Death toll from mudslide in Peruvian Andes rises to 21",
+          "url": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21?traffic_source=rss",
+          "published_at": "2026-12-19T01:08:07+00:00"
+        },
+        {
+          "source": "BBC Latin America",
+          "title": "At least 21 killed by mudslide in Peruvian Andes",
+          "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-18T17:01:26+00:00"
+        }
+      ]
+    },
+    {
+      "id": "5d3de909ea9acde9",
+      "signature": "5d3de909ea9acde9",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Small importers gain path to $30B in Trump tariff refunds",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-19T01:00:00+00:00",
+      "updated_at": "2026-12-19T03:27:46.463207+00:00",
+      "sources": [
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Small importers gain path to $30B in Trump tariff refunds",
+          "url": "https://www.staradvertiser.com/2026/12/18/breaking-news/small-importers-gain-path-to-30b-in-trump-tariff-refunds/",
+          "published_at": "2026-12-19T01:00:00+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "US government to extend Trump tariff refunds to small importers",
+          "url": "https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss",
+          "published_at": "2026-12-18T22:14:40+00:00"
+        }
+      ]
+    },
+    {
+      "id": "592b816bdd09059f",
+      "signature": "592b816bdd09059f",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Chile firefighters, forestry workers get long jail terms for fatal arson",
+      "source_count": 2,
+      "regions": [
+        "世界",
+        "中南米"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-19T00:43:17+00:00",
+      "updated_at": "2026-12-19T03:27:46.463221+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Chile firefighters, forestry workers get long jail terms for fatal arson",
+          "url": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss",
+          "published_at": "2026-12-19T00:43:17+00:00"
+        },
+        {
+          "source": "BBC Latin America",
+          "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+          "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-18T21:18:24+00:00"
         }
       ]
     },
@@ -1300,7 +1345,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-18T23:26:04+00:00",
-      "updated_at": "2026-12-19T00:21:59.771515+00:00",
+      "updated_at": "2026-12-19T03:27:46.463235+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1338,7 +1383,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-18T22:50:16+00:00",
-      "updated_at": "2026-12-19T00:21:59.771534+00:00",
+      "updated_at": "2026-12-19T03:27:46.463248+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1377,7 +1422,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-18T21:45:15+00:00",
-      "updated_at": "2026-12-19T00:21:59.771553+00:00",
+      "updated_at": "2026-12-19T03:27:46.463261+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1390,6 +1435,45 @@
           "title": "Ukraine strikes key bridge that connects Russia with Crimea",
           "url": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss",
           "published_at": "2026-12-18T10:34:43+00:00"
+        }
+      ]
+    },
+    {
+      "id": "f005547c6621b56d",
+      "signature": "f005547c6621b56d",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Senate passes 5-year farm bill to shore up food and agriculture support and Trump says he'll sign it",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-18T20:05:56+00:00",
+      "updated_at": "2026-12-19T03:27:46.463273+00:00",
+      "sources": [
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Senate passes 5-year farm bill to shore up food and agriculture support and Trump says he'll sign it",
+          "url": "https://www.inquirer.com/news/nation-world/senate-farm-bill-pass-trump-snap-changes-delay-ethanol-beef-20261218.html",
+          "published_at": "2026-12-18T20:05:56+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "US farm bill passes Senate, heads to Trump for signature",
+          "url": "https://www.aljazeera.com/economy/2026/12/18/us-farm-bill-passes-senate-heads-to-trump-for-signature?traffic_source=rss",
+          "published_at": "2026-12-18T17:58:07+00:00"
         }
       ]
     },
@@ -1416,7 +1500,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-18T16:24:32+00:00",
-      "updated_at": "2026-12-19T00:21:59.771571+00:00",
+      "updated_at": "2026-12-19T03:27:46.463285+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1433,8 +1517,8 @@
       ]
     },
     {
-      "id": "cbbf1b71459c9fde",
-      "signature": "cbbf1b71459c9fde",
+      "id": "a8265b2d7a658814",
+      "signature": "a8265b2d7a658814",
       "labels": [
         "複数社一致"
       ],
@@ -1455,7 +1539,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-18T08:59:27+00:00",
-      "updated_at": "2026-12-19T00:21:59.771602+00:00",
+      "updated_at": "2026-12-19T03:27:46.463302+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1474,18 +1558,6 @@
           "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
           "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-17T11:20:14+00:00"
-        },
-        {
-          "source": "BBC Asia",
-          "title": "Why is Philippines vice-president Sara Duterte facing an impeachment vote?",
-          "url": "https://www.bbc.co.uk/news/videos/c6808zmgx77vo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-17T00:00:47+00:00"
-        },
-        {
-          "source": "BBC Asia",
-          "title": "Philippines vice-president Duterte faces a nail-biting impeachment vote. Will she survive?",
-          "url": "https://www.bbc.co.uk/news/articles/cw24e0pzply8o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-16T23:02:05+00:00"
         }
       ]
     },
@@ -1512,7 +1584,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-18T07:49:13+00:00",
-      "updated_at": "2026-12-19T00:21:59.771625+00:00",
+      "updated_at": "2026-12-19T03:27:46.463319+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1557,7 +1629,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-17T22:13:02+00:00",
-      "updated_at": "2026-12-19T00:21:59.771642+00:00",
+      "updated_at": "2026-12-19T03:27:46.463331+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1595,7 +1667,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-17T19:21:42+00:00",
-      "updated_at": "2026-12-19T00:21:59.771659+00:00",
+      "updated_at": "2026-12-19T03:27:46.463345+00:00",
       "sources": [
         {
           "source": "The Guardian World",
