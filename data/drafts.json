@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-19T21:17:53.183879+00:00",
+  "generated_at": "2026-12-20T00:14:56.632476+00:00",
   "api_usage": {
-    "date": "2026-12-19",
-    "calls": 24,
+    "date": "2026-12-20",
+    "calls": 8,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 50,
+  "count": 51,
   "drafts": [
     {
       "id": "dcf487049a9ef0b4",
@@ -42,7 +42,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T23:59:52+00:00",
-      "updated_at": "2026-12-19T21:17:53.183336+00:00",
+      "updated_at": "2026-12-20T00:14:49.783640+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -59,18 +59,65 @@
       ]
     },
     {
+      "id": "2ee77de44a584ed0",
+      "signature": "2ee77de44a584ed0",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "イラン戦争ライブ：戦闘再開なら「より大きな」リスクとテヘランが米国に警告",
+      "summary_ja": "イスラエル軍の攻撃によってネパール人平和維持要員4人が死亡した件に関し、シリアとネパールが説明責任を求めていると報じられている。これに関連し、テヘランから米国に対して戦闘が再開された場合のさらなるリスクに関する警告が発せられた。現時点ではアルジャジーラ・イングリッシュの単一メディアからの情報に基づいている。",
+      "check": {
+        "agreed": [
+          "イラン（テヘラン）が米国に対して戦闘再開時の「より大きな」リスクについて警告したこと",
+          "イスラエル軍のストライキによりネパール人平和維持要員4人が死亡したこと",
+          "シリアとネパールが当該ストライキについて説明責任を求めていること"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "提示された情報が単一のメディア報道に基づくため、他メディアとの間での食い違いや追加の検証は未確認である"
+        ]
+      },
+      "title": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Nepal"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-20T00:00:26+00:00",
+      "updated_at": "2026-12-20T00:14:49.783672+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
+          "published_at": "2026-12-20T00:00:26+00:00"
+        }
+      ]
+    },
+    {
       "id": "12448d21025b5f63",
       "signature": "12448d21025b5f63",
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "サウジアラビア主導連合軍の空爆がサナアを直撃、フーシ派はサウジ発電所への攻撃を主張",
+      "summary_ja": "戦闘が激化する中、イエメンの首都サナアにおいてサウジアラビア主導連合軍による空爆が行われたと報じられている。フーシ派系メディアによると、ガス施設などの地点が標的となった。一方でフーシ派側はサウジアラビアの発電所への攻撃を主張し、港からの退避を促している。これらの情報は各メディアの報道に基づくものであり、さらなる確認が求められる。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "サウジアラビア主導連合軍による空爆がイエメンの首都サナアで行われたこと",
+          "フーシ派がサウジアラビアの発電所等への攻撃を主張していること",
+          "戦闘が激化している状況であること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "サウジアラビアの発電所に対する攻撃が実際に実行されたかどうか",
+          "港の退避要請に対する実際の被害状況や影響の全容"
+        ]
       },
       "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
       "source_count": 1,
@@ -82,7 +129,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T20:02:06+00:00",
-      "updated_at": "2026-12-19T21:17:53.183373+00:00",
+      "updated_at": "2026-12-20T00:14:51.130189+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -104,13 +151,20 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "エルニーニョ現象による大雨でエクアドルにて少なくとも12人が死亡",
+      "summary_ja": "エクアドルにおいて、エルニーニョ現象に起因する記録的な大雨とそれに伴う洪水が発生した。沿岸部の町サン・ビセンテなどが甚大な被害を受け、コミュニティが破壊された。救助隊員らがサン・ビセンテなどで生存者の捜索にあたっている。大統領のダニエル・ノボアによると、マナビ州のサン・ビセンテでは金曜日に少なくとも9人が死亡した。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "エクアドルでエルニーニョ現象に関連する大雨・洪水が発生した点",
+          "サン・ビセンテを含む地域が被害を受けた点",
+          "少なくとも12人の死亡が報じられている点"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "行方不明者の正確な人数",
+          "被害を受けた他の地域の詳細な被害状況"
+        ]
       },
       "title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
       "source_count": 1,
@@ -122,7 +176,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T18:33:08+00:00",
-      "updated_at": "2026-12-19T21:17:53.183387+00:00",
+      "updated_at": "2026-12-20T00:14:52.491745+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -138,13 +192,21 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "イスラエルのレバノン南部への攻撃で2人死亡、国連平和維持部隊は撤退へ",
+      "summary_ja": "イスラエルによるレバノン南部への攻撃で2人が死亡したと報じられている。この攻撃は、イスラエルが領土を占領し続ける同地からの国連平和維持部隊の撤退準備が進められている中で発生した。媒体はこれらの状況を伝えているが、さらなる詳細や背景については今後の報道が待たれる。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "イスラエルの攻撃によりレバノン南部で2人が死亡したこと",
+          "国連平和維持部隊がレバノン南部からの撤退を準備していること",
+          "イスラエルがレバノン南部の領土を占領し続けていること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "攻撃の詳細な日時や状況",
+          "死亡した2人の身元や属性",
+          "国連平和維持部隊の撤退に関する詳細なスケジュールや理由"
+        ]
       },
       "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
       "source_count": 1,
@@ -156,7 +218,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T15:45:05+00:00",
-      "updated_at": "2026-12-19T21:17:53.183398+00:00",
+      "updated_at": "2026-12-20T00:14:53.622497+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -190,7 +252,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T13:41:45+00:00",
-      "updated_at": "2026-12-19T21:17:53.183409+00:00",
+      "updated_at": "2026-12-20T00:14:54.860942+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -206,13 +268,20 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "レバノンにおけるUNIFILの48年間：国連で最も死者の多い任務の歴史",
+      "summary_ja": "Al Jazeera Englishの報道によると、UNIFILがレバノンから撤退する予定であることが伝えられている。同メディアは、UNIFILの48年間にわたる活動の歴史を振り返っている。特に、その部隊に対する最も致命的な攻撃のいくつかに焦点を当てて報じている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "UNIFILがレバノンで48年間活動していたこと",
+          "UNIFILがレバノンから撤退する予定であること",
+          "UNIFILの任務が国連の中で最も死者の多い任務の一つである歴史を持つこと"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "撤退の具体的な時期や詳細な背景",
+          "過去の致命的な攻撃に関する具体的な事例や被害の規模"
+        ]
       },
       "title": "UNIFIL’s 48 years in Lebanon: A history of the UN’s deadliest mission",
       "source_count": 1,
@@ -224,7 +293,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T11:20:58+00:00",
-      "updated_at": "2026-12-19T21:17:53.183420+00:00",
+      "updated_at": "2026-12-20T00:14:55.487558+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -258,7 +327,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T10:17:20+00:00",
-      "updated_at": "2026-12-19T21:17:53.183430+00:00",
+      "updated_at": "2026-12-20T00:14:56.632010+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -292,7 +361,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T07:16:03+00:00",
-      "updated_at": "2026-12-19T21:17:53.183443+00:00",
+      "updated_at": "2026-12-20T00:14:56.632038+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -335,7 +404,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T06:49:56+00:00",
-      "updated_at": "2026-12-19T21:17:53.183452+00:00",
+      "updated_at": "2026-12-20T00:14:56.632047+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -369,7 +438,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T03:16:04+00:00",
-      "updated_at": "2026-12-19T21:17:53.183463+00:00",
+      "updated_at": "2026-12-20T00:14:56.632058+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -407,7 +476,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T21:34:12+00:00",
-      "updated_at": "2026-12-19T21:17:53.183472+00:00",
+      "updated_at": "2026-12-20T00:14:56.632065+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -448,7 +517,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T20:06:01+00:00",
-      "updated_at": "2026-12-19T21:17:53.183481+00:00",
+      "updated_at": "2026-12-20T00:14:56.632073+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -489,7 +558,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T19:57:35+00:00",
-      "updated_at": "2026-12-19T21:17:53.183490+00:00",
+      "updated_at": "2026-12-20T00:14:56.632080+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -531,7 +600,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T17:58:54+00:00",
-      "updated_at": "2026-12-19T21:17:53.183500+00:00",
+      "updated_at": "2026-12-20T00:14:56.632088+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -572,7 +641,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T11:00:06+00:00",
-      "updated_at": "2026-12-19T21:17:53.183508+00:00",
+      "updated_at": "2026-12-20T00:14:56.632095+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -613,7 +682,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T09:34:04+00:00",
-      "updated_at": "2026-12-19T21:17:53.183517+00:00",
+      "updated_at": "2026-12-20T00:14:56.632102+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -654,7 +723,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T03:11:46+00:00",
-      "updated_at": "2026-12-19T21:17:53.183526+00:00",
+      "updated_at": "2026-12-20T00:14:56.632109+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -693,7 +762,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T16:16:57+00:00",
-      "updated_at": "2026-12-19T21:17:53.183535+00:00",
+      "updated_at": "2026-12-20T00:14:56.632117+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -734,7 +803,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T12:52:44+00:00",
-      "updated_at": "2026-12-19T21:17:53.183544+00:00",
+      "updated_at": "2026-12-20T00:14:56.632126+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -775,7 +844,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T10:22:54+00:00",
-      "updated_at": "2026-12-19T21:17:53.183553+00:00",
+      "updated_at": "2026-12-20T00:14:56.632133+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -816,7 +885,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T09:45:09+00:00",
-      "updated_at": "2026-12-19T21:17:53.183561+00:00",
+      "updated_at": "2026-12-20T00:14:56.632140+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -857,7 +926,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T08:35:06+00:00",
-      "updated_at": "2026-12-19T21:17:53.183570+00:00",
+      "updated_at": "2026-12-20T00:14:56.632147+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -897,7 +966,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T08:09:15+00:00",
-      "updated_at": "2026-12-19T21:17:53.183578+00:00",
+      "updated_at": "2026-12-20T00:14:56.632154+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -934,7 +1003,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T08:02:31+00:00",
-      "updated_at": "2026-12-19T21:17:53.183586+00:00",
+      "updated_at": "2026-12-20T00:14:56.632162+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -974,7 +1043,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T05:40:54+00:00",
-      "updated_at": "2026-12-19T21:17:53.183594+00:00",
+      "updated_at": "2026-12-20T00:14:56.632170+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1015,7 +1084,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T17:57:44+00:00",
-      "updated_at": "2026-12-19T21:17:53.183603+00:00",
+      "updated_at": "2026-12-20T00:14:56.632177+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1055,7 +1124,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T07:38:40+00:00",
-      "updated_at": "2026-12-19T21:17:53.183611+00:00",
+      "updated_at": "2026-12-20T00:14:56.632186+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1095,7 +1164,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T17:32:59+00:00",
-      "updated_at": "2026-12-19T21:17:53.183620+00:00",
+      "updated_at": "2026-12-20T00:14:56.632193+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1134,7 +1203,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T17:53:53+00:00",
-      "updated_at": "2026-12-19T21:17:53.183628+00:00",
+      "updated_at": "2026-12-20T00:14:56.632202+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1167,7 +1236,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T19:14:01+00:00",
-      "updated_at": "2026-12-19T21:17:53.183645+00:00",
+      "updated_at": "2026-12-20T00:14:56.632221+00:00",
       "sources": [
         {
           "source": "The Forum of Fargo-Moorhead",
@@ -1223,7 +1292,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-18T02:02:10+00:00",
-      "updated_at": "2026-12-19T21:17:53.183661+00:00",
+      "updated_at": "2026-12-20T00:14:56.632236+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1267,7 +1336,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T20:30:00+00:00",
-      "updated_at": "2026-12-19T21:17:53.183673+00:00",
+      "updated_at": "2026-12-20T00:14:56.632249+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1305,7 +1374,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T19:30:00+00:00",
-      "updated_at": "2026-12-19T21:17:53.183685+00:00",
+      "updated_at": "2026-12-20T00:14:56.632260+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1343,7 +1412,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T19:26:51+00:00",
-      "updated_at": "2026-12-19T21:17:53.183696+00:00",
+      "updated_at": "2026-12-20T00:14:56.632271+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1381,7 +1450,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T19:22:24+00:00",
-      "updated_at": "2026-12-19T21:17:53.183707+00:00",
+      "updated_at": "2026-12-20T00:14:56.632282+00:00",
       "sources": [
         {
           "source": "The Philadelphia Inquirer",
@@ -1419,7 +1488,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T19:20:01+00:00",
-      "updated_at": "2026-12-19T21:17:53.183717+00:00",
+      "updated_at": "2026-12-20T00:14:56.632299+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1457,7 +1526,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T18:30:00+00:00",
-      "updated_at": "2026-12-19T21:17:53.183728+00:00",
+      "updated_at": "2026-12-20T00:14:56.632313+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1495,7 +1564,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T17:30:00+00:00",
-      "updated_at": "2026-12-19T21:17:53.183739+00:00",
+      "updated_at": "2026-12-20T00:14:56.632326+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1533,7 +1602,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T16:30:00+00:00",
-      "updated_at": "2026-12-19T21:17:53.183749+00:00",
+      "updated_at": "2026-12-20T00:14:56.632337+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1571,7 +1640,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T16:02:00+00:00",
-      "updated_at": "2026-12-19T21:17:53.183759+00:00",
+      "updated_at": "2026-12-20T00:14:56.632346+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1609,7 +1678,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T15:30:00+00:00",
-      "updated_at": "2026-12-19T21:17:53.183770+00:00",
+      "updated_at": "2026-12-20T00:14:56.632356+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1647,7 +1716,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T14:30:00+00:00",
-      "updated_at": "2026-12-19T21:17:53.183781+00:00",
+      "updated_at": "2026-12-20T00:14:56.632366+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1685,7 +1754,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T13:30:00+00:00",
-      "updated_at": "2026-12-19T21:17:53.183792+00:00",
+      "updated_at": "2026-12-20T00:14:56.632376+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1723,7 +1792,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T12:30:00+00:00",
-      "updated_at": "2026-12-19T21:17:53.183802+00:00",
+      "updated_at": "2026-12-20T00:14:56.632390+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1761,7 +1830,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T08:55:02+00:00",
-      "updated_at": "2026-12-19T21:17:53.183817+00:00",
+      "updated_at": "2026-12-20T00:14:56.632404+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1806,7 +1875,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T05:13:33+00:00",
-      "updated_at": "2026-12-19T21:17:53.183829+00:00",
+      "updated_at": "2026-12-20T00:14:56.632431+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1845,7 +1914,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T01:08:07+00:00",
-      "updated_at": "2026-12-19T21:17:53.183840+00:00",
+      "updated_at": "2026-12-20T00:14:56.632442+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1884,7 +1953,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T00:43:17+00:00",
-      "updated_at": "2026-12-19T21:17:53.183851+00:00",
+      "updated_at": "2026-12-20T00:14:56.632452+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1923,7 +1992,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-18T16:24:32+00:00",
-      "updated_at": "2026-12-19T21:17:53.183861+00:00",
+      "updated_at": "2026-12-20T00:14:56.632463+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1961,7 +2030,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-17T19:21:42+00:00",
-      "updated_at": "2026-12-19T21:17:53.183875+00:00",
+      "updated_at": "2026-12-20T00:14:56.632474+00:00",
       "sources": [
         {
           "source": "The Guardian World",
