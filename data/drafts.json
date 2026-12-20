@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-20T18:34:50.062300+00:00",
+  "generated_at": "2026-12-20T21:32:40.341481+00:00",
   "api_usage": {
     "date": "2026-12-20",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 39,
+  "count": 47,
   "drafts": [
     {
       "id": "dcf487049a9ef0b4",
@@ -42,7 +42,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T23:59:52+00:00",
-      "updated_at": "2026-12-20T18:34:50.061923+00:00",
+      "updated_at": "2026-12-20T21:32:40.340909+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -82,7 +82,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T16:39:47+00:00",
-      "updated_at": "2026-12-20T18:34:50.061946+00:00",
+      "updated_at": "2026-12-20T21:32:40.340945+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -116,7 +116,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T14:51:39+00:00",
-      "updated_at": "2026-12-20T18:34:50.061956+00:00",
+      "updated_at": "2026-12-20T21:32:40.340958+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -150,13 +150,47 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T14:00:00+00:00",
-      "updated_at": "2026-12-20T18:34:50.061965+00:00",
+      "updated_at": "2026-12-20T21:32:40.340970+00:00",
       "sources": [
         {
           "source": "The Seattle Times",
           "title": "How is a coach different from a therapist? | The therapist is in",
           "url": "https://www.seattletimes.com/seattle-news/mental-health/how-is-a-coach-different-from-a-therapist-the-therapist-is-in/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_seattle-news",
           "published_at": "2026-12-20T14:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "522499a750227ac4",
+      "signature": "522499a750227ac4",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Maldives says it has documents showing historic claim to Chagos Islands",
+      "source_count": 1,
+      "regions": [
+        "アフリカ"
+      ],
+      "countries": [
+        "Maldives"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-20T13:11:23+00:00",
+      "updated_at": "2026-12-20T21:32:40.340980+00:00",
+      "sources": [
+        {
+          "source": "BBC Africa",
+          "title": "Maldives says it has documents showing historic claim to Chagos Islands",
+          "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-20T13:11:23+00:00"
         }
       ]
     },
@@ -184,7 +218,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T11:22:57+00:00",
-      "updated_at": "2026-12-20T18:34:50.061974+00:00",
+      "updated_at": "2026-12-20T21:32:40.341002+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -218,7 +252,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T11:22:43+00:00",
-      "updated_at": "2026-12-20T18:34:50.061982+00:00",
+      "updated_at": "2026-12-20T21:32:40.341013+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -252,7 +286,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T10:01:03+00:00",
-      "updated_at": "2026-12-20T18:34:50.061991+00:00",
+      "updated_at": "2026-12-20T21:32:40.341024+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -286,7 +320,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T06:26:42+00:00",
-      "updated_at": "2026-12-20T18:34:50.062001+00:00",
+      "updated_at": "2026-12-20T21:32:40.341034+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -327,7 +361,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T06:00:59+00:00",
-      "updated_at": "2026-12-20T18:34:50.062009+00:00",
+      "updated_at": "2026-12-20T21:32:40.341043+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -368,7 +402,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T00:54:42+00:00",
-      "updated_at": "2026-12-20T18:34:50.062018+00:00",
+      "updated_at": "2026-12-20T21:32:40.341053+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -408,7 +442,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T00:00:26+00:00",
-      "updated_at": "2026-12-20T18:34:50.062026+00:00",
+      "updated_at": "2026-12-20T21:32:40.341063+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -449,7 +483,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T20:02:06+00:00",
-      "updated_at": "2026-12-20T18:34:50.062038+00:00",
+      "updated_at": "2026-12-20T21:32:40.341076+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -496,7 +530,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T18:33:08+00:00",
-      "updated_at": "2026-12-20T18:34:50.062047+00:00",
+      "updated_at": "2026-12-20T21:32:40.341086+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -538,7 +572,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T15:45:05+00:00",
-      "updated_at": "2026-12-20T18:34:50.062055+00:00",
+      "updated_at": "2026-12-20T21:32:40.341094+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -578,7 +612,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T13:41:45+00:00",
-      "updated_at": "2026-12-20T18:34:50.062063+00:00",
+      "updated_at": "2026-12-20T21:32:40.341103+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -619,7 +653,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T11:20:58+00:00",
-      "updated_at": "2026-12-20T18:34:50.062071+00:00",
+      "updated_at": "2026-12-20T21:32:40.341111+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -661,7 +695,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T10:17:20+00:00",
-      "updated_at": "2026-12-20T18:34:50.062079+00:00",
+      "updated_at": "2026-12-20T21:32:40.341120+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -701,7 +735,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T07:16:03+00:00",
-      "updated_at": "2026-12-20T18:34:50.062086+00:00",
+      "updated_at": "2026-12-20T21:32:40.341129+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -744,7 +778,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T06:49:56+00:00",
-      "updated_at": "2026-12-20T18:34:50.062094+00:00",
+      "updated_at": "2026-12-20T21:32:40.341138+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -786,7 +820,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T03:16:04+00:00",
-      "updated_at": "2026-12-20T18:34:50.062102+00:00",
+      "updated_at": "2026-12-20T21:32:40.341147+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -824,7 +858,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T21:34:12+00:00",
-      "updated_at": "2026-12-20T18:34:50.062110+00:00",
+      "updated_at": "2026-12-20T21:32:40.341156+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -865,7 +899,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T20:06:01+00:00",
-      "updated_at": "2026-12-20T18:34:50.062118+00:00",
+      "updated_at": "2026-12-20T21:32:40.341164+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -906,7 +940,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T19:57:35+00:00",
-      "updated_at": "2026-12-20T18:34:50.062127+00:00",
+      "updated_at": "2026-12-20T21:32:40.341174+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -948,7 +982,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T17:58:54+00:00",
-      "updated_at": "2026-12-20T18:34:50.062134+00:00",
+      "updated_at": "2026-12-20T21:32:40.341184+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -989,7 +1023,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T11:00:06+00:00",
-      "updated_at": "2026-12-20T18:34:50.062142+00:00",
+      "updated_at": "2026-12-20T21:32:40.341193+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1030,7 +1064,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T09:34:04+00:00",
-      "updated_at": "2026-12-20T18:34:50.062150+00:00",
+      "updated_at": "2026-12-20T21:32:40.341202+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1071,7 +1105,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T03:11:46+00:00",
-      "updated_at": "2026-12-20T18:34:50.062158+00:00",
+      "updated_at": "2026-12-20T21:32:40.341211+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1112,7 +1146,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T09:45:09+00:00",
-      "updated_at": "2026-12-20T18:34:50.062166+00:00",
+      "updated_at": "2026-12-20T21:32:40.341220+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1152,7 +1186,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T07:38:40+00:00",
-      "updated_at": "2026-12-20T18:34:50.062174+00:00",
+      "updated_at": "2026-12-20T21:32:40.341229+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1191,7 +1225,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T17:53:53+00:00",
-      "updated_at": "2026-12-20T18:34:50.062187+00:00",
+      "updated_at": "2026-12-20T21:32:40.341241+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1202,8 +1236,8 @@
       ]
     },
     {
-      "id": "242576812bbd81c1",
-      "signature": "242576812bbd81c1",
+      "id": "bc7f13bf61681e7f",
+      "signature": "bc7f13bf61681e7f",
       "labels": [
         "複数社一致"
       ],
@@ -1216,15 +1250,21 @@
         "unconfirmed": []
       },
       "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
-      "source_count": 3,
+      "source_count": 4,
       "regions": [
         "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-20T16:29:16+00:00",
-      "updated_at": "2026-12-20T18:34:50.062201+00:00",
+      "latest_at": "2026-12-20T21:19:32+00:00",
+      "updated_at": "2026-12-20T21:32:40.341263+00:00",
       "sources": [
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+          "url": "https://www.inquirer.com/news/nation-world/senate-pass-protect-college-sports-act-student-athletes-payment-foreign-players-coaches-boosters-20261220.html",
+          "published_at": "2026-12-20T21:19:32+00:00"
+        },
         {
           "source": "Tampa Bay Times",
           "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
@@ -1246,8 +1286,8 @@
       ]
     },
     {
-      "id": "8096bc1be580349a",
-      "signature": "8096bc1be580349a",
+      "id": "daf9309f03bdde96",
+      "signature": "daf9309f03bdde96",
       "labels": [
         "複数社一致"
       ],
@@ -1259,27 +1299,352 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "As prices soar, some Maine communities see spikes in General Assistance requests",
+      "title": "The winter solstice will be followed by a supermoon over Philly for the longest nights of the year",
+      "source_count": 3,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-20T21:01:00+00:00",
+      "updated_at": "2026-12-20T21:32:40.341280+00:00",
+      "sources": [
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "The winter solstice will be followed by a supermoon over Philly for the longest nights of the year",
+          "url": "https://www.inquirer.com/science/winter-solstice-2026-date-time-philadelphia-moon-20261220.html",
+          "published_at": "2026-12-20T21:01:00+00:00"
+        },
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Winter solstice brings longest night before Christmas supermoon",
+          "url": "https://www.stltoday.com/life-entertainment/nation-world/article_ccfb471a-d3bf-5a8b-8e5a-8f2c96e6891c.html",
+          "published_at": "2026-12-20T19:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Winter solstice brings longest night before Christmas supermoon",
+          "url": "https://buffalonews.com/life-entertainment/nation-world/article_13400205-d046-59b9-8979-2c1b631d1316.html",
+          "published_at": "2026-12-20T19:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "2d6cb82cb4bb95bd",
+      "signature": "2d6cb82cb4bb95bd",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Local New York governments sue Trump over Lake Ontario name change",
+      "source_count": 3,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-20T20:40:02+00:00",
+      "updated_at": "2026-12-20T21:32:40.341296+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Local New York governments sue Trump over Lake Ontario name change",
+          "url": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
+          "published_at": "2026-12-20T20:40:02+00:00"
+        },
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Upstate New York governments sue Trump over renaming Lake Ontario",
+          "url": "https://www.inquirer.com/news/nation-world/lake-ontario-rename-america-trump-lawsuit-rochester-ny-monroe-county-20261220.html",
+          "published_at": "2026-12-20T19:51:14+00:00"
+        },
+        {
+          "source": "Bangor Daily News",
+          "title": "Upstate New York governments sue Trump over renaming Lake Ontario",
+          "url": "https://www.bangordailynews.com/2026/12/20/nation/upstate-new-york-governments-sue-trump-over-renaming-lake-ontario/",
+          "published_at": "2026-12-20T16:13:57+00:00"
+        }
+      ]
+    },
+    {
+      "id": "40fc456e78dd382a",
+      "signature": "40fc456e78dd382a",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "U.S. military kills 4 in strike on alleged drug boat in Caribbean while 3 survive in eastern Pacific",
+      "source_count": 3,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-20T20:29:25+00:00",
+      "updated_at": "2026-12-20T21:32:40.341311+00:00",
+      "sources": [
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "U.S. military kills 4 in strike on alleged drug boat in Caribbean while 3 survive in eastern Pacific",
+          "url": "https://www.inquirer.com/news/nation-world/boat-strikes-alleged-drug-cartels-us-military-trump-20261220.html",
+          "published_at": "2026-12-20T20:29:25+00:00"
+        },
+        {
+          "source": "Anchorage Daily News",
+          "title": "US kills 4 in strike on alleged drug boat in Caribbean; 3 survive earlier Pacific attack",
+          "url": "https://www.adn.com/nation-world/2026/12/20/us-kills-4-in-strike-on-alleged-drug-boat-in-caribbean-3-survive-earlier-pacific-attack/",
+          "published_at": "2026-12-20T13:34:27+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "US strike on alleged drug boat in Caribbean kills four",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss",
+          "published_at": "2026-12-20T04:32:33+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c278b49432592c34",
+      "signature": "c278b49432592c34",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Defense bill fails to advance despite a 6-decade streak of passage in Congress",
       "source_count": 2,
       "regions": [
         "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-20T17:10:00+00:00",
-      "updated_at": "2026-12-20T18:34:50.062214+00:00",
+      "latest_at": "2026-12-20T21:24:38+00:00",
+      "updated_at": "2026-12-20T21:32:40.341323+00:00",
       "sources": [
         {
-          "source": "Bangor Daily News",
-          "title": "As prices soar, some Maine communities see spikes in General Assistance requests",
-          "url": "https://www.bangordailynews.com/2026/12/20/state/some-maine-communities-spikes-general-assistance-requests/",
-          "published_at": "2026-12-20T17:10:00+00:00"
+          "source": "Anchorage Daily News",
+          "title": "Defense bill fails to advance despite a 6-decade streak of passage in Congress",
+          "url": "https://www.adn.com/nation-world/2026/12/20/defense-bill-fails-to-advance-despite-a-6-decade-streak-of-passage-in-congress/",
+          "published_at": "2026-12-20T21:24:38+00:00"
         },
         {
-          "source": "Portland Press Herald",
-          "title": "As prices soar, some Maine communities see spikes in General Assistance requests",
-          "url": "https://www.pressherald.com/2026/12/20/as-prices-soar-some-maine-communities-see-spikes-in-general-assistance-requests/",
-          "published_at": "2026-12-20T09:00:00+00:00"
+          "source": "The Philadelphia Inquirer",
+          "title": "Defense bill fails to advance despite a 6-decade streak of passage in Congress",
+          "url": "https://www.inquirer.com/wires/ap/senate-fails-advance-defense-policy-bill-iran-war-20261220.html",
+          "published_at": "2026-12-20T20:38:01+00:00"
+        }
+      ]
+    },
+    {
+      "id": "eba9b0ef27ed7a5e",
+      "signature": "eba9b0ef27ed7a5e",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Senate confirms more than 100 Trump nominees in one of the Republican majority’s final acts",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-20T21:07:32+00:00",
+      "updated_at": "2026-12-20T21:32:40.341337+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "Senate confirms more than 100 Trump nominees in one of the Republican majority’s final acts",
+          "url": "https://www.adn.com/nation-world/2026/12/20/senate-confirms-more-than-100-trump-nominees-in-one-of-the-republican-majoritys-final-acts/",
+          "published_at": "2026-12-20T21:07:32+00:00"
+        },
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Senate confirms more than 100 Trump nominees in one of the Republican majority's final acts",
+          "url": "https://www.inquirer.com/politics/senate-confirm-trump-nominees-simple-majority-new-rules-20261220.html",
+          "published_at": "2026-12-20T18:49:15+00:00"
+        }
+      ]
+    },
+    {
+      "id": "35f33fb6033fffa0",
+      "signature": "35f33fb6033fffa0",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "The PCSA's international roster cap has been described as an 'act of discrimination'. What's in it?",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-20T20:45:00+00:00",
+      "updated_at": "2026-12-20T21:32:40.341349+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "The PCSA's international roster cap has been described as an 'act of discrimination'. What's in it?",
+          "url": "https://www.stltoday.com/sports/article_be164e42-5c26-56d6-b8ec-776feef39e24.html",
+          "published_at": "2026-12-20T20:45:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "The PCSA's international roster cap has been described as an 'act of discrimination'. What's in it?",
+          "url": "https://buffalonews.com/sports/article_2d4e86d5-ff09-56ab-8b85-a9643eb50de9.html",
+          "published_at": "2026-12-20T20:45:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "5e0c75c90a2e4fe8",
+      "signature": "5e0c75c90a2e4fe8",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Planned US data center gas plants surge 76%, report says",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-20T20:30:00+00:00",
+      "updated_at": "2026-12-20T21:32:40.341359+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Planned US data center gas plants surge 76%, report says",
+          "url": "https://www.stltoday.com/news/nation-world/business/article_ea5463c4-e8db-5239-9201-3d302f02c17f.html",
+          "published_at": "2026-12-20T20:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Planned US data center gas plants surge 76%, report says",
+          "url": "https://buffalonews.com/news/nation-world/business/article_5ed268f3-aca2-5810-83a5-10060b0378ce.html",
+          "published_at": "2026-12-20T20:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "770a62397bb5b130",
+      "signature": "770a62397bb5b130",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "NFL's 13 most disappointing players in 2026, including five QBs",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-20T18:30:00+00:00",
+      "updated_at": "2026-12-20T21:32:40.341370+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "NFL's 13 most disappointing players in 2026, including five QBs",
+          "url": "https://www.stltoday.com/sports/professional/nfl/article_cad4762e-b9da-5b1d-b587-36f1cd745edb.html",
+          "published_at": "2026-12-20T18:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "NFL's 13 most disappointing players in 2026, including five QBs",
+          "url": "https://buffalonews.com/sports/professional/nfl/article_5f87fc1f-2adc-57ce-b405-c0b5997d09b6.html",
+          "published_at": "2026-12-20T18:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "a4a266dc50661dec",
+      "signature": "a4a266dc50661dec",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Chile suspends Anglo American copper mine after toxic river spill",
+      "source_count": 2,
+      "regions": [
+        "世界",
+        "中南米"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-20T18:09:55+00:00",
+      "updated_at": "2026-12-20T21:32:40.341382+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Chile suspends Anglo American copper mine after toxic river spill",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss",
+          "published_at": "2026-12-20T18:09:55+00:00"
+        },
+        {
+          "source": "BBC Latin America",
+          "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+          "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-19T19:07:20+00:00"
         }
       ]
     },
@@ -1305,7 +1670,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-20T14:30:00+00:00",
-      "updated_at": "2026-12-20T18:34:50.062226+00:00",
+      "updated_at": "2026-12-20T21:32:40.341394+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1318,51 +1683,6 @@
           "title": "For angry Gen Z, only one thing seems certain: more trouble ahead",
           "url": "https://buffalonews.com/news/nation-world/article_ac7c5973-b86c-5adf-b167-9eb5fdc126c1.html",
           "published_at": "2026-12-20T14:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "957e4c176a260f08",
-      "signature": "957e4c176a260f08",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "US kills 4 in strike on alleged drug boat in Caribbean; 3 survive earlier Pacific attack",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-20T13:34:27+00:00",
-      "updated_at": "2026-12-20T18:34:50.062240+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "US kills 4 in strike on alleged drug boat in Caribbean; 3 survive earlier Pacific attack",
-          "url": "https://www.adn.com/nation-world/2026/12/20/us-kills-4-in-strike-on-alleged-drug-boat-in-caribbean-3-survive-earlier-pacific-attack/",
-          "published_at": "2026-12-20T13:34:27+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "US strike on alleged drug boat in Caribbean kills four",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss",
-          "published_at": "2026-12-20T04:32:33+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "US military strike on boat in the Caribbean kills three people",
-          "url": "https://www.aljazeera.com/news/2026/12/18/us-military-strike-on-boat-in-the-caribbean-kills-three-people?traffic_source=rss",
-          "published_at": "2026-12-18T07:23:53+00:00"
         }
       ]
     },
@@ -1389,7 +1709,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-20T13:05:44+00:00",
-      "updated_at": "2026-12-20T18:34:50.062253+00:00",
+      "updated_at": "2026-12-20T21:32:40.341423+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1433,7 +1753,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T08:55:02+00:00",
-      "updated_at": "2026-12-20T18:34:50.062267+00:00",
+      "updated_at": "2026-12-20T21:32:40.341439+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1478,7 +1798,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T01:08:07+00:00",
-      "updated_at": "2026-12-20T18:34:50.062277+00:00",
+      "updated_at": "2026-12-20T21:32:40.341453+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1517,7 +1837,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T00:43:17+00:00",
-      "updated_at": "2026-12-20T18:34:50.062288+00:00",
+      "updated_at": "2026-12-20T21:32:40.341464+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1556,7 +1876,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-18T16:24:32+00:00",
-      "updated_at": "2026-12-20T18:34:50.062298+00:00",
+      "updated_at": "2026-12-20T21:32:40.341476+00:00",
       "sources": [
         {
           "source": "BBC Europe",
