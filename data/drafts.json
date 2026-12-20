@@ -1,6 +1,6 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-20T15:27:23.759943+00:00",
+  "generated_at": "2026-12-20T18:34:50.062300+00:00",
   "api_usage": {
     "date": "2026-12-20",
     "calls": 24,
@@ -42,7 +42,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T23:59:52+00:00",
-      "updated_at": "2026-12-20T15:27:23.759380+00:00",
+      "updated_at": "2026-12-20T18:34:50.061923+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -55,6 +55,40 @@
           "title": "Five countries first to receive cash from UN loss and damage climate fund",
           "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-17T16:38:34+00:00"
+        }
+      ]
+    },
+    {
+      "id": "bc52c706d9b399db",
+      "signature": "bc52c706d9b399db",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Jordan executes nine convicted of ‘terrorist’ crimes",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Jordan"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-20T16:39:47+00:00",
+      "updated_at": "2026-12-20T18:34:50.061946+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Jordan executes nine convicted of ‘terrorist’ crimes",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jordan-executes-nine-convicted-of-terrorist-crimes?traffic_source=rss",
+          "published_at": "2026-12-20T16:39:47+00:00"
         }
       ]
     },
@@ -82,13 +116,47 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T14:51:39+00:00",
-      "updated_at": "2026-12-20T15:27:23.759411+00:00",
+      "updated_at": "2026-12-20T18:34:50.061956+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Nine Months of Lies",
           "url": "https://www.aljazeera.com/video/people-power/2026/12/20/nine-months-of-lies?traffic_source=rss",
           "published_at": "2026-12-20T14:51:39+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ec88b48d52f466a0",
+      "signature": "ec88b48d52f466a0",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "How is a coach different from a therapist? | The therapist is in",
+      "source_count": 1,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [
+        "Jordan"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-20T14:00:00+00:00",
+      "updated_at": "2026-12-20T18:34:50.061965+00:00",
+      "sources": [
+        {
+          "source": "The Seattle Times",
+          "title": "How is a coach different from a therapist? | The therapist is in",
+          "url": "https://www.seattletimes.com/seattle-news/mental-health/how-is-a-coach-different-from-a-therapist-the-therapist-is-in/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_seattle-news",
+          "published_at": "2026-12-20T14:00:00+00:00"
         }
       ]
     },
@@ -116,7 +184,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T11:22:57+00:00",
-      "updated_at": "2026-12-20T15:27:23.759429+00:00",
+      "updated_at": "2026-12-20T18:34:50.061974+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -150,7 +218,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T11:22:43+00:00",
-      "updated_at": "2026-12-20T15:27:23.759444+00:00",
+      "updated_at": "2026-12-20T18:34:50.061982+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -184,7 +252,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T10:01:03+00:00",
-      "updated_at": "2026-12-20T15:27:23.759459+00:00",
+      "updated_at": "2026-12-20T18:34:50.061991+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -218,7 +286,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T06:26:42+00:00",
-      "updated_at": "2026-12-20T15:27:23.759472+00:00",
+      "updated_at": "2026-12-20T18:34:50.062001+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -259,7 +327,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T06:00:59+00:00",
-      "updated_at": "2026-12-20T15:27:23.759486+00:00",
+      "updated_at": "2026-12-20T18:34:50.062009+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -300,7 +368,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T00:54:42+00:00",
-      "updated_at": "2026-12-20T15:27:23.759503+00:00",
+      "updated_at": "2026-12-20T18:34:50.062018+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -340,7 +408,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T00:00:26+00:00",
-      "updated_at": "2026-12-20T15:27:23.759517+00:00",
+      "updated_at": "2026-12-20T18:34:50.062026+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -381,7 +449,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T20:02:06+00:00",
-      "updated_at": "2026-12-20T15:27:23.759536+00:00",
+      "updated_at": "2026-12-20T18:34:50.062038+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -428,7 +496,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T18:33:08+00:00",
-      "updated_at": "2026-12-20T15:27:23.759549+00:00",
+      "updated_at": "2026-12-20T18:34:50.062047+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -470,7 +538,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T15:45:05+00:00",
-      "updated_at": "2026-12-20T15:27:23.759562+00:00",
+      "updated_at": "2026-12-20T18:34:50.062055+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -510,7 +578,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T13:41:45+00:00",
-      "updated_at": "2026-12-20T15:27:23.759573+00:00",
+      "updated_at": "2026-12-20T18:34:50.062063+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -551,7 +619,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T11:20:58+00:00",
-      "updated_at": "2026-12-20T15:27:23.759589+00:00",
+      "updated_at": "2026-12-20T18:34:50.062071+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -593,7 +661,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T10:17:20+00:00",
-      "updated_at": "2026-12-20T15:27:23.759601+00:00",
+      "updated_at": "2026-12-20T18:34:50.062079+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -633,7 +701,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T07:16:03+00:00",
-      "updated_at": "2026-12-20T15:27:23.759612+00:00",
+      "updated_at": "2026-12-20T18:34:50.062086+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -676,7 +744,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T06:49:56+00:00",
-      "updated_at": "2026-12-20T15:27:23.759623+00:00",
+      "updated_at": "2026-12-20T18:34:50.062094+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -718,7 +786,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T03:16:04+00:00",
-      "updated_at": "2026-12-20T15:27:23.759635+00:00",
+      "updated_at": "2026-12-20T18:34:50.062102+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -756,7 +824,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T21:34:12+00:00",
-      "updated_at": "2026-12-20T15:27:23.759646+00:00",
+      "updated_at": "2026-12-20T18:34:50.062110+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -797,7 +865,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T20:06:01+00:00",
-      "updated_at": "2026-12-20T15:27:23.759657+00:00",
+      "updated_at": "2026-12-20T18:34:50.062118+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -838,7 +906,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T19:57:35+00:00",
-      "updated_at": "2026-12-20T15:27:23.759669+00:00",
+      "updated_at": "2026-12-20T18:34:50.062127+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -880,7 +948,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T17:58:54+00:00",
-      "updated_at": "2026-12-20T15:27:23.759680+00:00",
+      "updated_at": "2026-12-20T18:34:50.062134+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -921,7 +989,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T11:00:06+00:00",
-      "updated_at": "2026-12-20T15:27:23.759693+00:00",
+      "updated_at": "2026-12-20T18:34:50.062142+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -962,7 +1030,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T09:34:04+00:00",
-      "updated_at": "2026-12-20T15:27:23.759705+00:00",
+      "updated_at": "2026-12-20T18:34:50.062150+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1003,93 +1071,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T03:11:46+00:00",
-      "updated_at": "2026-12-20T15:27:23.759717+00:00",
+      "updated_at": "2026-12-20T18:34:50.062158+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Zimbabwe’s diamond crisis leaves workers unpaid and families struggling",
           "url": "https://www.aljazeera.com/news/2026/12/18/zimbabwes-diamond-crisis-leaves-workers-unpaid-and-families-struggling?traffic_source=rss",
           "published_at": "2026-12-18T03:11:46+00:00"
-        }
-      ]
-    },
-    {
-      "id": "3e190de8eb8dba35",
-      "signature": "3e190de8eb8dba35",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "コソボの元首相が議会で与党議員を平手打ち",
-      "summary_ja": "報道によると、コソボのラムシュ・ハラディナイ元首相が、議会のセッション中に与党の議員に対して平手打ちを行ったとされる。この出来事は議会内で発生したと伝えられている。具体的な原因やその後の対応については言及されていない。",
-      "check": {
-        "agreed": [
-          "コソボの元首相であるラムシュ・ハラディナイが議会で与党議員を平手打ちしたこと"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "暴力行為に至った詳細な動機や経緯",
-          "その後の処罰や議会への影響"
-        ]
-      },
-      "title": "Former Kosovo prime minister slaps lawmaker in parliament",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Kosovo"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-17T16:16:57+00:00",
-      "updated_at": "2026-12-20T15:27:23.759728+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Former Kosovo prime minister slaps lawmaker in parliament",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/former-kosovo-prime-minister-slaps-lawmaker-in-parliament?traffic_source=rss",
-          "published_at": "2026-12-17T16:16:57+00:00"
-        }
-      ]
-    },
-    {
-      "id": "2eddcd5ba878e246",
-      "signature": "2eddcd5ba878e246",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "CAS、モロッコによるセネガルのAFCONタイトル決定に関する控訴を棄却",
-      "summary_ja": "モロッコは、2025年アフリカネイションズカップ（AFCON）のセネガルのタイトル復活を巡る紛争において、スポーツ仲裁裁判所（CAS）の仲裁人の公平性に異議を唱える申し立てを行った。しかし、CASはこのモロッコの控訴を退けた。モロッコ側のこの試みは失敗に終わった。",
-      "check": {
-        "agreed": [
-          "モロッコがセネガルの2025年AFCONタイトル決定に関連して控訴または異議申し立てを行っていたこと",
-          "スポーツ仲裁裁判所（CAS）がモロッコの訴えを退け、棄却したこと",
-          "紛争の争点にセネガルのAFCONタイトル復活が含まれていること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "モロッコが控訴を棄却されたことに対して今後さらなる法的な措置をとるかどうか",
-          "この決定が今後の大会運営や両国のサッカー連盟にどのような具体的な影響を与えるか"
-        ]
-      },
-      "title": "CAS throws out Morocco’s appeal over Senegal AFCON title decision",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Senegal"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-17T12:52:44+00:00",
-      "updated_at": "2026-12-20T15:27:23.759740+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "CAS throws out Morocco’s appeal over Senegal AFCON title decision",
-          "url": "https://www.aljazeera.com/sports/2026/12/17/cas-throws-out-moroccos-appeal-over-senegal-afcon-title-decision?traffic_source=rss",
-          "published_at": "2026-12-17T12:52:44+00:00"
         }
       ]
     },
@@ -1124,7 +1112,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T09:45:09+00:00",
-      "updated_at": "2026-12-20T15:27:23.759752+00:00",
+      "updated_at": "2026-12-20T18:34:50.062166+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1164,7 +1152,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T07:38:40+00:00",
-      "updated_at": "2026-12-20T15:27:23.759764+00:00",
+      "updated_at": "2026-12-20T18:34:50.062174+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1203,13 +1191,95 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T17:53:53+00:00",
-      "updated_at": "2026-12-20T15:27:23.759775+00:00",
+      "updated_at": "2026-12-20T18:34:50.062187+00:00",
       "sources": [
         {
           "source": "BBC Africa",
           "title": "Has Zambia's president gone from democratic darling to 'ruthless autocrat'?",
           "url": "https://www.bbc.co.uk/news/articles/crz9dln5z720o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-14T17:53:53+00:00"
+        }
+      ]
+    },
+    {
+      "id": "242576812bbd81c1",
+      "signature": "242576812bbd81c1",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+      "source_count": 3,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-20T16:29:16+00:00",
+      "updated_at": "2026-12-20T18:34:50.062201+00:00",
+      "sources": [
+        {
+          "source": "Tampa Bay Times",
+          "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+          "url": "https://www.tampabay.com/sports/2026/12/20/congress-approves-protect-college-sports-act-donald-trump-ted-cruz-maria-cantwell/",
+          "published_at": "2026-12-20T16:29:16+00:00"
+        },
+        {
+          "source": "Las Vegas Review-Journal",
+          "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+          "url": "https://www.reviewjournal.com/sports/congress-approves-sweeping-overhaul-of-college-sports-sending-it-to-trump-3929338/",
+          "published_at": "2026-12-20T16:05:00+00:00"
+        },
+        {
+          "source": "Anchorage Daily News",
+          "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+          "url": "https://www.adn.com/sports/national-sports/2026/12/20/congress-approves-sweeping-overhaul-of-college-sports-sending-it-to-trump/",
+          "published_at": "2026-12-20T13:16:55+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8096bc1be580349a",
+      "signature": "8096bc1be580349a",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "As prices soar, some Maine communities see spikes in General Assistance requests",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-20T17:10:00+00:00",
+      "updated_at": "2026-12-20T18:34:50.062214+00:00",
+      "sources": [
+        {
+          "source": "Bangor Daily News",
+          "title": "As prices soar, some Maine communities see spikes in General Assistance requests",
+          "url": "https://www.bangordailynews.com/2026/12/20/state/some-maine-communities-spikes-general-assistance-requests/",
+          "published_at": "2026-12-20T17:10:00+00:00"
+        },
+        {
+          "source": "Portland Press Herald",
+          "title": "As prices soar, some Maine communities see spikes in General Assistance requests",
+          "url": "https://www.pressherald.com/2026/12/20/as-prices-soar-some-maine-communities-see-spikes-in-general-assistance-requests/",
+          "published_at": "2026-12-20T09:00:00+00:00"
         }
       ]
     },
@@ -1235,7 +1305,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-20T14:30:00+00:00",
-      "updated_at": "2026-12-20T15:27:23.759792+00:00",
+      "updated_at": "2026-12-20T18:34:50.062226+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1274,7 +1344,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-20T13:34:27+00:00",
-      "updated_at": "2026-12-20T15:27:23.759813+00:00",
+      "updated_at": "2026-12-20T18:34:50.062240+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1293,44 +1363,6 @@
           "title": "US military strike on boat in the Caribbean kills three people",
           "url": "https://www.aljazeera.com/news/2026/12/18/us-military-strike-on-boat-in-the-caribbean-kills-three-people?traffic_source=rss",
           "published_at": "2026-12-18T07:23:53+00:00"
-        }
-      ]
-    },
-    {
-      "id": "8b3ba1377f5e1c1a",
-      "signature": "8b3ba1377f5e1c1a",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-20T13:16:55+00:00",
-      "updated_at": "2026-12-20T15:27:23.759830+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
-          "url": "https://www.adn.com/sports/national-sports/2026/12/20/congress-approves-sweeping-overhaul-of-college-sports-sending-it-to-trump/",
-          "published_at": "2026-12-20T13:16:55+00:00"
-        },
-        {
-          "source": "Bangor Daily News",
-          "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
-          "url": "https://www.bangordailynews.com/2026/12/20/nation/congress-approves-sweeping-overhaul-of-college-sports-sending-it-to-trump/",
-          "published_at": "2026-12-20T06:46:15+00:00"
         }
       ]
     },
@@ -1357,7 +1389,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-20T13:05:44+00:00",
-      "updated_at": "2026-12-20T15:27:23.759854+00:00",
+      "updated_at": "2026-12-20T18:34:50.062253+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1376,44 +1408,6 @@
           "title": "Ukraine strikes key bridge that connects Russia with Crimea",
           "url": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss",
           "published_at": "2026-12-18T10:34:43+00:00"
-        }
-      ]
-    },
-    {
-      "id": "b395584209b4fc16",
-      "signature": "b395584209b4fc16",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Mensah and Miami survive, top Castellanos and Texas Tech 35-33 in 2OT CFP classic",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-20T06:55:00+00:00",
-      "updated_at": "2026-12-20T15:27:23.759871+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "Mensah and Miami survive, top Castellanos and Texas Tech 35-33 in 2OT CFP classic",
-          "url": "https://www.adn.com/sports/national-sports/2026/12/20/mensah-and-miami-survive-top-castellanos-and-texas-tech-35-33-in-2ot-cfp-classic/",
-          "published_at": "2026-12-20T06:55:00+00:00"
-        },
-        {
-          "source": "Las Vegas Review-Journal",
-          "title": "Mensah, Miami survive Texas Tech in 2OT College Football Playoff classic",
-          "url": "https://www.reviewjournal.com/sports/football/mensah-miami-survive-texas-tech-in-2ot-college-football-playoff-classic-3929276/",
-          "published_at": "2026-12-20T06:20:33+00:00"
         }
       ]
     },
@@ -1439,7 +1433,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T08:55:02+00:00",
-      "updated_at": "2026-12-20T15:27:23.759891+00:00",
+      "updated_at": "2026-12-20T18:34:50.062267+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1484,7 +1478,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T01:08:07+00:00",
-      "updated_at": "2026-12-20T15:27:23.759909+00:00",
+      "updated_at": "2026-12-20T18:34:50.062277+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1523,7 +1517,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T00:43:17+00:00",
-      "updated_at": "2026-12-20T15:27:23.759924+00:00",
+      "updated_at": "2026-12-20T18:34:50.062288+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1562,7 +1556,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-18T16:24:32+00:00",
-      "updated_at": "2026-12-20T15:27:23.759940+00:00",
+      "updated_at": "2026-12-20T18:34:50.062298+00:00",
       "sources": [
         {
           "source": "BBC Europe",
