@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-20T12:20:47.707720+00:00",
+  "generated_at": "2026-12-20T15:27:23.759943+00:00",
   "api_usage": {
     "date": "2026-12-20",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 37,
+  "count": 39,
   "drafts": [
     {
       "id": "dcf487049a9ef0b4",
@@ -42,7 +42,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T23:59:52+00:00",
-      "updated_at": "2026-12-20T12:20:47.707226+00:00",
+      "updated_at": "2026-12-20T15:27:23.759380+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -55,6 +55,40 @@
           "title": "Five countries first to receive cash from UN loss and damage climate fund",
           "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-17T16:38:34+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3f2a76f9edf8fa95",
+      "signature": "3f2a76f9edf8fa95",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Nine Months of Lies",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Georgia"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-20T14:51:39+00:00",
+      "updated_at": "2026-12-20T15:27:23.759411+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Nine Months of Lies",
+          "url": "https://www.aljazeera.com/video/people-power/2026/12/20/nine-months-of-lies?traffic_source=rss",
+          "published_at": "2026-12-20T14:51:39+00:00"
         }
       ]
     },
@@ -82,7 +116,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T11:22:57+00:00",
-      "updated_at": "2026-12-20T12:20:47.707260+00:00",
+      "updated_at": "2026-12-20T15:27:23.759429+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -116,7 +150,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T11:22:43+00:00",
-      "updated_at": "2026-12-20T12:20:47.707273+00:00",
+      "updated_at": "2026-12-20T15:27:23.759444+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -150,7 +184,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T10:01:03+00:00",
-      "updated_at": "2026-12-20T12:20:47.707285+00:00",
+      "updated_at": "2026-12-20T15:27:23.759459+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -184,7 +218,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T06:26:42+00:00",
-      "updated_at": "2026-12-20T12:20:47.707297+00:00",
+      "updated_at": "2026-12-20T15:27:23.759472+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -225,7 +259,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T06:00:59+00:00",
-      "updated_at": "2026-12-20T12:20:47.707307+00:00",
+      "updated_at": "2026-12-20T15:27:23.759486+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -266,7 +300,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T00:54:42+00:00",
-      "updated_at": "2026-12-20T12:20:47.707319+00:00",
+      "updated_at": "2026-12-20T15:27:23.759503+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -306,7 +340,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T00:00:26+00:00",
-      "updated_at": "2026-12-20T12:20:47.707331+00:00",
+      "updated_at": "2026-12-20T15:27:23.759517+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -347,7 +381,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T20:02:06+00:00",
-      "updated_at": "2026-12-20T12:20:47.707345+00:00",
+      "updated_at": "2026-12-20T15:27:23.759536+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -394,7 +428,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T18:33:08+00:00",
-      "updated_at": "2026-12-20T12:20:47.707356+00:00",
+      "updated_at": "2026-12-20T15:27:23.759549+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -436,7 +470,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T15:45:05+00:00",
-      "updated_at": "2026-12-20T12:20:47.707365+00:00",
+      "updated_at": "2026-12-20T15:27:23.759562+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -476,7 +510,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T13:41:45+00:00",
-      "updated_at": "2026-12-20T12:20:47.707374+00:00",
+      "updated_at": "2026-12-20T15:27:23.759573+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -517,7 +551,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T11:20:58+00:00",
-      "updated_at": "2026-12-20T12:20:47.707383+00:00",
+      "updated_at": "2026-12-20T15:27:23.759589+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -559,7 +593,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T10:17:20+00:00",
-      "updated_at": "2026-12-20T12:20:47.707404+00:00",
+      "updated_at": "2026-12-20T15:27:23.759601+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -599,7 +633,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T07:16:03+00:00",
-      "updated_at": "2026-12-20T12:20:47.707413+00:00",
+      "updated_at": "2026-12-20T15:27:23.759612+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -642,7 +676,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T06:49:56+00:00",
-      "updated_at": "2026-12-20T12:20:47.707422+00:00",
+      "updated_at": "2026-12-20T15:27:23.759623+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -684,7 +718,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T03:16:04+00:00",
-      "updated_at": "2026-12-20T12:20:47.707432+00:00",
+      "updated_at": "2026-12-20T15:27:23.759635+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -722,7 +756,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T21:34:12+00:00",
-      "updated_at": "2026-12-20T12:20:47.707441+00:00",
+      "updated_at": "2026-12-20T15:27:23.759646+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -763,7 +797,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T20:06:01+00:00",
-      "updated_at": "2026-12-20T12:20:47.707450+00:00",
+      "updated_at": "2026-12-20T15:27:23.759657+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -804,7 +838,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T19:57:35+00:00",
-      "updated_at": "2026-12-20T12:20:47.707459+00:00",
+      "updated_at": "2026-12-20T15:27:23.759669+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -846,7 +880,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T17:58:54+00:00",
-      "updated_at": "2026-12-20T12:20:47.707469+00:00",
+      "updated_at": "2026-12-20T15:27:23.759680+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -887,7 +921,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T11:00:06+00:00",
-      "updated_at": "2026-12-20T12:20:47.707478+00:00",
+      "updated_at": "2026-12-20T15:27:23.759693+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -928,7 +962,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T09:34:04+00:00",
-      "updated_at": "2026-12-20T12:20:47.707487+00:00",
+      "updated_at": "2026-12-20T15:27:23.759705+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -969,7 +1003,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T03:11:46+00:00",
-      "updated_at": "2026-12-20T12:20:47.707496+00:00",
+      "updated_at": "2026-12-20T15:27:23.759717+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1008,7 +1042,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T16:16:57+00:00",
-      "updated_at": "2026-12-20T12:20:47.707505+00:00",
+      "updated_at": "2026-12-20T15:27:23.759728+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1049,54 +1083,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T12:52:44+00:00",
-      "updated_at": "2026-12-20T12:20:47.707514+00:00",
+      "updated_at": "2026-12-20T15:27:23.759740+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "CAS throws out Morocco’s appeal over Senegal AFCON title decision",
           "url": "https://www.aljazeera.com/sports/2026/12/17/cas-throws-out-moroccos-appeal-over-senegal-afcon-title-decision?traffic_source=rss",
           "published_at": "2026-12-17T12:52:44+00:00"
-        }
-      ]
-    },
-    {
-      "id": "b1a5a27fbba3a4ba",
-      "signature": "b1a5a27fbba3a4ba",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "ガザの8歳の少女、義手を受け取るもイスラエル軍がバッテリーを押収",
-      "summary_ja": "8歳のシドラちゃんはヨルダンでの治療を受けるまでに8カ月待たされた。ついにバイオニック義手を受け取ったものの、バッテリーや充電器がない状態でガザに戻ったとされる。報道によれば、これらはイスラエル側に押収されたという。",
-      "check": {
-        "agreed": [
-          "8歳のシドラという少女がガザからヨルダンで治療を受け、バイオニック義手を手に入れたこと",
-          "治療や義手の受領までに8カ月待たされたこと",
-          "バッテリーや充電器が持ち帰れなかったこと"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "バッテリーや充電器が押収された具体的な経緯や正確な理由",
-          "今後のバッテリー返却の見通し"
-        ]
-      },
-      "title": "Gaza girl, 8, finally got a bionic hand. Israel seized its battery",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Jordan"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-17T10:22:54+00:00",
-      "updated_at": "2026-12-20T12:20:47.707522+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Gaza girl, 8, finally got a bionic hand. Israel seized its battery",
-          "url": "https://www.aljazeera.com/news/2026/12/17/gaza-girl-8-finally-got-a-bionic-hand-israel-seized-its-battery?traffic_source=rss",
-          "published_at": "2026-12-17T10:22:54+00:00"
         }
       ]
     },
@@ -1131,7 +1124,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T09:45:09+00:00",
-      "updated_at": "2026-12-20T12:20:47.707531+00:00",
+      "updated_at": "2026-12-20T15:27:23.759752+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1171,7 +1164,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T07:38:40+00:00",
-      "updated_at": "2026-12-20T12:20:47.707540+00:00",
+      "updated_at": "2026-12-20T15:27:23.759764+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1210,7 +1203,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T17:53:53+00:00",
-      "updated_at": "2026-12-20T12:20:47.707549+00:00",
+      "updated_at": "2026-12-20T15:27:23.759775+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1221,64 +1214,8 @@
       ]
     },
     {
-      "id": "a8d0bb4d43700f46",
-      "signature": "a8d0bb4d43700f46",
-      "labels": [
-        "複数社一致",
-        "食い違いあり"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "エジプトが平和評議会とガザの警察訓練で合意、新治安部隊の設立へ",
-      "summary_ja": "エジプトと平和評議会（およびガザの機関）の間で、ガザにおける新しい治安・警察部隊をエジプトで訓練するための合意が署名されたと報じられている。この計画では、ハマスの統治から移行する過程で新たな民間警察部隊がガザの統治を支援することを目指している。アルジャジーラによれば、約400人のパレスチナ人がエジプトでの訓練プログラムに参加する見込みとされている。ガーディアン紙は、これがトランプ氏の平和評議会や米国支援のパレスチナ行政機構に関連する取り組みであると伝えている。",
-      "check": {
-        "agreed": [
-          "エジプトが平和評議会（またはガザの関連機関）との間で、ガザの新しい警察・治安部隊の訓練に関する合意に署名したこと",
-          "新部隊がハマス統治に代わるガザの新たな統治・セキュリティ体制の一部を担う民間部隊であること",
-          "訓練がエジプト国内で行われる予定であること"
-        ],
-        "discrepancies": [
-          "アルジャジーラが「約400人のパレスチナ人が訓練プログラムに参加予定（ニューヨーク・タイムズの報道）」と具体的な人数に言及している一方、BBCやガーディアンの概要には人数が記載されていない",
-          "ガーディアンの報道ではトランプ氏のボード・オブ・ピース（平和評議会）および米国支援のパレスチナ行政機構が署名に関わっている点や「木曜日にボードが発表した」という詳細が含まれているが、BBCやアルジャジーラではその詳細な背景の表現に差異がある"
-        ],
-        "unconfirmed": [
-          "訓練の具体的な開始時期や期間",
-          "合意に基づく具体的な人員の総数や派遣・選定プロセスの詳細"
-        ]
-      },
-      "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
-      "source_count": 3,
-      "regions": [
-        "世界",
-        "中東"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-18T02:02:10+00:00",
-      "updated_at": "2026-12-20T12:20:47.707566+00:00",
-      "sources": [
-        {
-          "source": "BBC Middle East",
-          "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
-          "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-18T02:02:10+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Egypt signs agreement with Board of Peace, Gaza body for police training",
-          "url": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss",
-          "published_at": "2026-12-18T00:07:56+00:00"
-        },
-        {
-          "source": "The Guardian World",
-          "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
-          "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
-          "published_at": "2026-12-17T21:58:47+00:00"
-        }
-      ]
-    },
-    {
-      "id": "b51388f81845c65a",
-      "signature": "b51388f81845c65a",
+      "id": "4ee9da7616ccc22c",
+      "signature": "4ee9da7616ccc22c",
       "labels": [
         "複数社一致"
       ],
@@ -1290,45 +1227,193 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Scoreboard – Dec. 20, 2026",
+      "title": "For angry Gen Z, only one thing seems certain: more trouble ahead",
       "source_count": 2,
       "regions": [
         "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-20T10:05:45+00:00",
-      "updated_at": "2026-12-20T12:20:47.707590+00:00",
+      "latest_at": "2026-12-20T14:30:00+00:00",
+      "updated_at": "2026-12-20T15:27:23.759792+00:00",
       "sources": [
         {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Scoreboard – Dec. 20, 2026",
-          "url": "https://www.staradvertiser.com/2026/12/20/sports/scoreboard-dec-20-2026/",
-          "published_at": "2026-12-20T10:05:45+00:00"
+          "source": "St. Louis Post-Dispatch",
+          "title": "For angry Gen Z, only one thing seems certain: more trouble ahead",
+          "url": "https://www.stltoday.com/news/nation-world/article_6d47abe7-7597-5531-b327-6101befbbae4.html",
+          "published_at": "2026-12-20T14:30:00+00:00"
         },
         {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Television and radio – Dec. 20, 2026",
-          "url": "https://www.staradvertiser.com/2026/12/20/sports/television-and-radio-dec-20-2026/",
-          "published_at": "2026-12-20T10:05:12+00:00"
+          "source": "The Buffalo News",
+          "title": "For angry Gen Z, only one thing seems certain: more trouble ahead",
+          "url": "https://buffalonews.com/news/nation-world/article_ac7c5973-b86c-5adf-b167-9eb5fdc126c1.html",
+          "published_at": "2026-12-20T14:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "957e4c176a260f08",
+      "signature": "957e4c176a260f08",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "US kills 4 in strike on alleged drug boat in Caribbean; 3 survive earlier Pacific attack",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-20T13:34:27+00:00",
+      "updated_at": "2026-12-20T15:27:23.759813+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "US kills 4 in strike on alleged drug boat in Caribbean; 3 survive earlier Pacific attack",
+          "url": "https://www.adn.com/nation-world/2026/12/20/us-kills-4-in-strike-on-alleged-drug-boat-in-caribbean-3-survive-earlier-pacific-attack/",
+          "published_at": "2026-12-20T13:34:27+00:00"
         },
         {
-          "source": "The Post and Courier",
-          "title": "Today in history: December 20",
-          "url": "https://www.postandcourier.com/to-edit/today-in-history-december-20/article_cd608a3f-91bc-4630-a1ba-e652d64e6c8e.html",
-          "published_at": "2026-12-20T10:00:00+00:00"
+          "source": "Al Jazeera English",
+          "title": "US strike on alleged drug boat in Caribbean kills four",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss",
+          "published_at": "2026-12-20T04:32:33+00:00"
         },
         {
-          "source": "The Post and Courier",
-          "title": "Dear Abby for December 20, 2026",
-          "url": "https://www.postandcourier.com/features/dear-abby-for-december-20-2026/article_5d13599d-7dd1-4c8e-a81a-dccba082b7c4.html",
-          "published_at": "2026-12-20T05:00:00+00:00"
+          "source": "Al Jazeera English",
+          "title": "US military strike on boat in the Caribbean kills three people",
+          "url": "https://www.aljazeera.com/news/2026/12/18/us-military-strike-on-boat-in-the-caribbean-kills-three-people?traffic_source=rss",
+          "published_at": "2026-12-18T07:23:53+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8b3ba1377f5e1c1a",
+      "signature": "8b3ba1377f5e1c1a",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-20T13:16:55+00:00",
+      "updated_at": "2026-12-20T15:27:23.759830+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+          "url": "https://www.adn.com/sports/national-sports/2026/12/20/congress-approves-sweeping-overhaul-of-college-sports-sending-it-to-trump/",
+          "published_at": "2026-12-20T13:16:55+00:00"
         },
         {
-          "source": "The Post and Courier",
-          "title": "Deaths and Funerals for Sunday, December 20, 2026",
-          "url": "https://www.postandcourier.com/news/obituaries/deaths-and-funerals-for-sunday-december-20-2026/article_1072ef1a-cad8-48fa-a755-aae94498d400.html",
-          "published_at": "2026-12-20T05:00:00+00:00"
+          "source": "Bangor Daily News",
+          "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+          "url": "https://www.bangordailynews.com/2026/12/20/nation/congress-approves-sweeping-overhaul-of-college-sports-sending-it-to-trump/",
+          "published_at": "2026-12-20T06:46:15+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ad32aafc363f233d",
+      "signature": "ad32aafc363f233d",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
+      "source_count": 2,
+      "regions": [
+        "ヨーロッパ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-20T13:05:44+00:00",
+      "updated_at": "2026-12-20T15:27:23.759854+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
+          "url": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss",
+          "published_at": "2026-12-20T13:05:44+00:00"
+        },
+        {
+          "source": "BBC Europe",
+          "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-19T05:13:33+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Ukraine strikes key bridge that connects Russia with Crimea",
+          "url": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss",
+          "published_at": "2026-12-18T10:34:43+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b395584209b4fc16",
+      "signature": "b395584209b4fc16",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Mensah and Miami survive, top Castellanos and Texas Tech 35-33 in 2OT CFP classic",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-20T06:55:00+00:00",
+      "updated_at": "2026-12-20T15:27:23.759871+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "Mensah and Miami survive, top Castellanos and Texas Tech 35-33 in 2OT CFP classic",
+          "url": "https://www.adn.com/sports/national-sports/2026/12/20/mensah-and-miami-survive-top-castellanos-and-texas-tech-35-33-in-2ot-cfp-classic/",
+          "published_at": "2026-12-20T06:55:00+00:00"
+        },
+        {
+          "source": "Las Vegas Review-Journal",
+          "title": "Mensah, Miami survive Texas Tech in 2OT College Football Playoff classic",
+          "url": "https://www.reviewjournal.com/sports/football/mensah-miami-survive-texas-tech-in-2ot-college-football-playoff-classic-3929276/",
+          "published_at": "2026-12-20T06:20:33+00:00"
         }
       ]
     },
@@ -1354,7 +1439,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T08:55:02+00:00",
-      "updated_at": "2026-12-20T12:20:47.707606+00:00",
+      "updated_at": "2026-12-20T15:27:23.759891+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1373,45 +1458,6 @@
           "title": "Trump threatens to pull US troops in meeting with South Korean leader",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss",
           "published_at": "2026-12-19T00:52:41+00:00"
-        }
-      ]
-    },
-    {
-      "id": "929585b135727332",
-      "signature": "929585b135727332",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "source_count": 2,
-      "regions": [
-        "ヨーロッパ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-19T05:13:33+00:00",
-      "updated_at": "2026-12-20T12:20:47.707650+00:00",
-      "sources": [
-        {
-          "source": "BBC Europe",
-          "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-19T05:13:33+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Ukraine strikes key bridge that connects Russia with Crimea",
-          "url": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss",
-          "published_at": "2026-12-18T10:34:43+00:00"
         }
       ]
     },
@@ -1438,7 +1484,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T01:08:07+00:00",
-      "updated_at": "2026-12-20T12:20:47.707679+00:00",
+      "updated_at": "2026-12-20T15:27:23.759909+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1477,7 +1523,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T00:43:17+00:00",
-      "updated_at": "2026-12-20T12:20:47.707698+00:00",
+      "updated_at": "2026-12-20T15:27:23.759924+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1516,7 +1562,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-18T16:24:32+00:00",
-      "updated_at": "2026-12-20T12:20:47.707716+00:00",
+      "updated_at": "2026-12-20T15:27:23.759940+00:00",
       "sources": [
         {
           "source": "BBC Europe",
