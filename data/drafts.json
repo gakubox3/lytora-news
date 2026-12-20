@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-20T06:26:12.213356+00:00",
+  "generated_at": "2026-12-20T09:24:32.824516+00:00",
   "api_usage": {
     "date": "2026-12-20",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 46,
+  "count": 39,
   "drafts": [
     {
       "id": "dcf487049a9ef0b4",
@@ -42,7 +42,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T23:59:52+00:00",
-      "updated_at": "2026-12-20T06:26:07.281789+00:00",
+      "updated_at": "2026-12-20T09:24:32.824162+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -55,6 +55,40 @@
           "title": "Five countries first to receive cash from UN loss and damage climate fund",
           "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-17T16:38:34+00:00"
+        }
+      ]
+    },
+    {
+      "id": "51b305c21626cb3f",
+      "signature": "51b305c21626cb3f",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Heavy rain triggers powerful mudslide in Ecuador",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Ecuador"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-20T06:26:42+00:00",
+      "updated_at": "2026-12-20T09:24:32.824184+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Heavy rain triggers powerful mudslide in Ecuador",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/heavy-rain-triggers-powerful-mudslide-in-ecuador?traffic_source=rss",
+          "published_at": "2026-12-20T06:26:42+00:00"
         }
       ]
     },
@@ -89,7 +123,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T06:00:59+00:00",
-      "updated_at": "2026-12-20T06:26:07.281825+00:00",
+      "updated_at": "2026-12-20T09:24:32.824195+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -130,7 +164,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T00:54:42+00:00",
-      "updated_at": "2026-12-20T06:26:12.212855+00:00",
+      "updated_at": "2026-12-20T09:24:32.824206+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -170,7 +204,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T00:00:26+00:00",
-      "updated_at": "2026-12-20T06:26:12.212891+00:00",
+      "updated_at": "2026-12-20T09:24:32.824216+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -211,7 +245,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T20:02:06+00:00",
-      "updated_at": "2026-12-20T06:26:12.212910+00:00",
+      "updated_at": "2026-12-20T09:24:32.824230+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -258,7 +292,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T18:33:08+00:00",
-      "updated_at": "2026-12-20T06:26:12.212925+00:00",
+      "updated_at": "2026-12-20T09:24:32.824239+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -300,7 +334,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T15:45:05+00:00",
-      "updated_at": "2026-12-20T06:26:12.212936+00:00",
+      "updated_at": "2026-12-20T09:24:32.824250+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -340,7 +374,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T13:41:45+00:00",
-      "updated_at": "2026-12-20T06:26:12.212948+00:00",
+      "updated_at": "2026-12-20T09:24:32.824258+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -381,7 +415,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T11:20:58+00:00",
-      "updated_at": "2026-12-20T06:26:12.212958+00:00",
+      "updated_at": "2026-12-20T09:24:32.824266+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -423,7 +457,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T10:17:20+00:00",
-      "updated_at": "2026-12-20T06:26:12.212967+00:00",
+      "updated_at": "2026-12-20T09:24:32.824274+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -463,7 +497,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T07:16:03+00:00",
-      "updated_at": "2026-12-20T06:26:12.212976+00:00",
+      "updated_at": "2026-12-20T09:24:32.824282+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -506,7 +540,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T06:49:56+00:00",
-      "updated_at": "2026-12-20T06:26:12.212985+00:00",
+      "updated_at": "2026-12-20T09:24:32.824289+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -548,7 +582,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T03:16:04+00:00",
-      "updated_at": "2026-12-20T06:26:12.212995+00:00",
+      "updated_at": "2026-12-20T09:24:32.824297+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -586,7 +620,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T21:34:12+00:00",
-      "updated_at": "2026-12-20T06:26:12.213004+00:00",
+      "updated_at": "2026-12-20T09:24:32.824304+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -627,7 +661,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T20:06:01+00:00",
-      "updated_at": "2026-12-20T06:26:12.213012+00:00",
+      "updated_at": "2026-12-20T09:24:32.824311+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -668,7 +702,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T19:57:35+00:00",
-      "updated_at": "2026-12-20T06:26:12.213021+00:00",
+      "updated_at": "2026-12-20T09:24:32.824319+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -710,7 +744,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T17:58:54+00:00",
-      "updated_at": "2026-12-20T06:26:12.213029+00:00",
+      "updated_at": "2026-12-20T09:24:32.824326+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -751,7 +785,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T11:00:06+00:00",
-      "updated_at": "2026-12-20T06:26:12.213039+00:00",
+      "updated_at": "2026-12-20T09:24:32.824334+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -792,7 +826,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T09:34:04+00:00",
-      "updated_at": "2026-12-20T06:26:12.213048+00:00",
+      "updated_at": "2026-12-20T09:24:32.824341+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -833,7 +867,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T03:11:46+00:00",
-      "updated_at": "2026-12-20T06:26:12.213056+00:00",
+      "updated_at": "2026-12-20T09:24:32.824348+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -872,7 +906,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T16:16:57+00:00",
-      "updated_at": "2026-12-20T06:26:12.213066+00:00",
+      "updated_at": "2026-12-20T09:24:32.824356+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -913,7 +947,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T12:52:44+00:00",
-      "updated_at": "2026-12-20T06:26:12.213075+00:00",
+      "updated_at": "2026-12-20T09:24:32.824363+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -954,7 +988,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T10:22:54+00:00",
-      "updated_at": "2026-12-20T06:26:12.213083+00:00",
+      "updated_at": "2026-12-20T09:24:32.824370+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -995,7 +1029,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T09:45:09+00:00",
-      "updated_at": "2026-12-20T06:26:12.213092+00:00",
+      "updated_at": "2026-12-20T09:24:32.824377+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1036,7 +1070,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T08:35:06+00:00",
-      "updated_at": "2026-12-20T06:26:12.213100+00:00",
+      "updated_at": "2026-12-20T09:24:32.824384+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1076,7 +1110,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T08:09:15+00:00",
-      "updated_at": "2026-12-20T06:26:12.213108+00:00",
+      "updated_at": "2026-12-20T09:24:32.824392+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1113,94 +1147,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T08:02:31+00:00",
-      "updated_at": "2026-12-20T06:26:12.213117+00:00",
+      "updated_at": "2026-12-20T09:24:32.824399+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "FIFA confirms all six host countries automatically qualify for the 2030 World Cup",
           "url": "https://www.aljazeera.com/sports/2026/12/17/fifa-confirms-all-six-host-countries-automatically-qualify-for-the-2030-world-cup?traffic_source=rss",
           "published_at": "2026-12-17T08:02:31+00:00"
-        }
-      ]
-    },
-    {
-      "id": "c7ad0e845bdbc025",
-      "signature": "c7ad0e845bdbc025",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "なぜフーシ派はイエメンの沿岸警備隊を標的にしているのか",
-      "summary_ja": "10年以上にわたる禁輸措置、海上封鎖、海軍による奇襲攻撃が行われてきたが、武装勢力の武器供給を断つには至っていない。この記事では、フーシ派がイエメンの沿岸警備隊を狙う理由について報じられている。",
-      "check": {
-        "agreed": [
-          "10年以上にわたり禁輸措置や海上封鎖、海軍の奇襲が行われてきた点",
-          "武装勢力の武器供給が断たれていない点",
-          "フーシ派がイエメンの沿岸警備隊を標的にしているという状況"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "沿岸警備隊を標的にする具体的な直接的動機や背景の詳細"
-        ]
-      },
-      "title": "Why are the Houthis targeting Yemen’s coastguard?",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Yemen"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-17T05:40:54+00:00",
-      "updated_at": "2026-12-20T06:26:12.213125+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Why are the Houthis targeting Yemen’s coastguard?",
-          "url": "https://www.aljazeera.com/news/2026/12/17/why-are-the-houthis-targeting-yemens-coastguard?traffic_source=rss",
-          "published_at": "2026-12-17T05:40:54+00:00"
-        }
-      ]
-    },
-    {
-      "id": "c757eccaa495e4bb",
-      "signature": "c757eccaa495e4bb",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "セネガルのアフリカ選手権決勝での途中退場、元監督ティアウ氏が「不公正」と安全への懸念を語る",
-      "summary_ja": "元セネガル監督のパペ・ティアウ氏は、アフリカ選手権2025の決勝戦でチームをピッチから引き揚げさせた理由について、「不公正」という感覚と選手たちの安全への懸念があったと述べている。この出来事に関する報道では、同氏がこれらの要因を退場の理由として挙げたことが伝えられている。",
-      "check": {
-        "agreed": [
-          "パペ・ティアウ氏がセネガルの元監督であること",
-          "アフリカ選手権2025の決勝戦でチームをピッチから引き揚げさせたこと",
-          "引き揚げの理由として「不公正」という感覚と選手たちの安全への懸念を挙げていること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "ピッチから引き揚げさせるに至った具体的な判定や状況の詳細",
-          "試合の最終的な結果やその後の処分について"
-        ]
-      },
-      "title": "'Injustice' and safety behind Senegal's Afcon final walk-off - Thiaw",
-      "source_count": 1,
-      "regions": [
-        "アフリカ"
-      ],
-      "countries": [
-        "Senegal"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-16T17:57:44+00:00",
-      "updated_at": "2026-12-20T06:26:12.213134+00:00",
-      "sources": [
-        {
-          "source": "BBC Africa",
-          "title": "'Injustice' and safety behind Senegal's Afcon final walk-off - Thiaw",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c962pyy8rz3ko?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-16T17:57:44+00:00"
         }
       ]
     },
@@ -1234,53 +1187,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T07:38:40+00:00",
-      "updated_at": "2026-12-20T06:26:12.213143+00:00",
+      "updated_at": "2026-12-20T09:24:32.824406+00:00",
       "sources": [
         {
           "source": "BBC Europe",
           "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
           "url": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-16T07:38:40+00:00"
-        }
-      ]
-    },
-    {
-      "id": "e1f35ba115feb064",
-      "signature": "e1f35ba115feb064",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "ウガンダ、元軍司令官を「破壊活動」の疑いで逮捕",
-      "summary_ja": "BBC Africaの報道によると、ウガンダで元軍司令官が「破壊活動」に関連して逮捕された。グレゴリー・ムギシャ・ムント氏は、今年行われた大統領選挙に出馬し、0.5%の得票率で4位となっていた。本件に関する逮捕の具体的な日時や経緯については言及されていない。",
-      "check": {
-        "agreed": [
-          "グレゴリー・ムギシャ・ムント元軍司令官が「破壊活動」に関連して逮捕されたこと",
-          "同氏が今年の大統領選挙で0.5%の得票率で4位となったこと"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "逮捕された具体的な日時や場所",
-          "「破壊活動」とされた具体的な行為の内容"
-        ]
-      },
-      "title": "Uganda arrests former army commander for 'subversive activities'",
-      "source_count": 1,
-      "regions": [
-        "アフリカ"
-      ],
-      "countries": [
-        "Uganda"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-15T17:32:59+00:00",
-      "updated_at": "2026-12-20T06:26:12.213151+00:00",
-      "sources": [
-        {
-          "source": "BBC Africa",
-          "title": "Uganda arrests former army commander for 'subversive activities'",
-          "url": "https://www.bbc.co.uk/news/articles/c6zxvj0npl0go?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-15T17:32:59+00:00"
         }
       ]
     },
@@ -1313,7 +1226,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T17:53:53+00:00",
-      "updated_at": "2026-12-20T06:26:12.213159+00:00",
+      "updated_at": "2026-12-20T09:24:32.824414+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1357,7 +1270,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-18T02:02:10+00:00",
-      "updated_at": "2026-12-20T06:26:12.213177+00:00",
+      "updated_at": "2026-12-20T09:24:32.824428+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1401,7 +1314,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-20T02:36:11+00:00",
-      "updated_at": "2026-12-20T06:26:12.213193+00:00",
+      "updated_at": "2026-12-20T09:24:32.824439+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1439,7 +1352,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T22:30:00+00:00",
-      "updated_at": "2026-12-20T06:26:12.213206+00:00",
+      "updated_at": "2026-12-20T09:24:32.824449+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1477,7 +1390,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T20:30:00+00:00",
-      "updated_at": "2026-12-20T06:26:12.213219+00:00",
+      "updated_at": "2026-12-20T09:24:32.824459+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1490,197 +1403,6 @@
           "title": "When will MLB lockout talks get urgent? See ya in 2027",
           "url": "https://buffalonews.com/sports/professional/mlb/article_36481ada-1644-58e3-80e3-0f89f21caa28.html",
           "published_at": "2026-12-19T20:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "febee33d465d729e",
-      "signature": "febee33d465d729e",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "$25K for a hot chocolate? See the most extravagant cocoas around the US",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-19T19:30:00+00:00",
-      "updated_at": "2026-12-20T06:26:12.213231+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "$25K for a hot chocolate? See the most extravagant cocoas around the US",
-          "url": "https://www.stltoday.com/life-entertainment/nation-world/food-drink/article_d2deb2d8-3125-5293-a337-3eb26022472f.html",
-          "published_at": "2026-12-19T19:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "$25K for a hot chocolate? See the most extravagant cocoas around the US",
-          "url": "https://buffalonews.com/life-entertainment/nation-world/food-drink/article_b7e03a51-527d-57dd-8e80-75b7b601f857.html",
-          "published_at": "2026-12-19T19:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "958ba31f73c34f71",
-      "signature": "958ba31f73c34f71",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Massive storm threatens travel ahead of Christmas across eastern half of U.S.",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-19T19:20:01+00:00",
-      "updated_at": "2026-12-20T06:26:12.213256+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "Massive storm threatens travel ahead of Christmas across eastern half of U.S.",
-          "url": "https://www.adn.com/nation-world/2026/12/19/massive-storm-threatens-travel-ahead-of-christmas-across-eastern-half-of-us/",
-          "published_at": "2026-12-19T19:20:01+00:00"
-        },
-        {
-          "source": "Bangor Daily News",
-          "title": "A massive storm threatens travel ahead of Christmas across the Eastern half of the US",
-          "url": "https://www.bangordailynews.com/2026/12/19/nation/a-massive-storm-threatens-travel-ahead-of-christmas-across-the-eastern-half-of-the-us/",
-          "published_at": "2026-12-19T18:04:13+00:00"
-        }
-      ]
-    },
-    {
-      "id": "e0b54792e710a87c",
-      "signature": "e0b54792e710a87c",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Rubio lays groundwork to deport Somali refugees from US",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-19T19:14:01+00:00",
-      "updated_at": "2026-12-20T06:26:12.213268+00:00",
-      "sources": [
-        {
-          "source": "The Forum of Fargo-Moorhead",
-          "title": "Rubio lays groundwork to deport Somali refugees from US",
-          "url": "https://www.inforum.com/news/national/rubio-lays-groundwork-to-deport-somali-refugees-from-us",
-          "published_at": "2026-12-19T19:14:01+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Rubio clears way to deport Somali refugees without permanent residence",
-          "url": "https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence?traffic_source=rss",
-          "published_at": "2026-12-19T04:57:37+00:00"
-        }
-      ]
-    },
-    {
-      "id": "b6247104817bfec1",
-      "signature": "b6247104817bfec1",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Federal ban on 7-OH, other kratom derivatives takes effect nationwide",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-19T18:30:00+00:00",
-      "updated_at": "2026-12-20T06:26:12.213279+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Federal ban on 7-OH, other kratom derivatives takes effect nationwide",
-          "url": "https://www.stltoday.com/news/nation-world/article_f23d4124-4833-513d-8205-c92edcd69a07.html",
-          "published_at": "2026-12-19T18:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Federal ban on 7-OH, other kratom derivatives takes effect nationwide",
-          "url": "https://buffalonews.com/news/nation-world/article_7dc7ff7e-fb09-5ab8-85bb-cbb5e6e63272.html",
-          "published_at": "2026-12-19T18:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "8a13279d2a91a7a6",
-      "signature": "8a13279d2a91a7a6",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "The iPod turns 25. Why music lovers are falling for it again",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-19T17:30:00+00:00",
-      "updated_at": "2026-12-20T06:26:12.213291+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "The iPod turns 25. Why music lovers are falling for it again",
-          "url": "https://www.stltoday.com/life-entertainment/nation-world/music/article_330e8f1a-cc1e-5201-8977-d43b2619394e.html",
-          "published_at": "2026-12-19T17:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "The iPod turns 25. Why music lovers are falling for it again",
-          "url": "https://buffalonews.com/life-entertainment/nation-world/music/article_be661903-6fd5-5af8-b49f-795cf46894f4.html",
-          "published_at": "2026-12-19T17:30:00+00:00"
         }
       ]
     },
@@ -1706,7 +1428,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T08:55:02+00:00",
-      "updated_at": "2026-12-20T06:26:12.213307+00:00",
+      "updated_at": "2026-12-20T09:24:32.824472+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1751,7 +1473,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T05:13:33+00:00",
-      "updated_at": "2026-12-20T06:26:12.213319+00:00",
+      "updated_at": "2026-12-20T09:24:32.824482+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1790,7 +1512,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T01:08:07+00:00",
-      "updated_at": "2026-12-20T06:26:12.213331+00:00",
+      "updated_at": "2026-12-20T09:24:32.824495+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1829,7 +1551,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T00:43:17+00:00",
-      "updated_at": "2026-12-20T06:26:12.213342+00:00",
+      "updated_at": "2026-12-20T09:24:32.824504+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1868,7 +1590,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-18T16:24:32+00:00",
-      "updated_at": "2026-12-20T06:26:12.213354+00:00",
+      "updated_at": "2026-12-20T09:24:32.824514+00:00",
       "sources": [
         {
           "source": "BBC Europe",
