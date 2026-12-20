@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-20T09:24:32.824516+00:00",
+  "generated_at": "2026-12-20T12:20:47.707720+00:00",
   "api_usage": {
     "date": "2026-12-20",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 39,
+  "count": 37,
   "drafts": [
     {
       "id": "dcf487049a9ef0b4",
@@ -42,7 +42,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T23:59:52+00:00",
-      "updated_at": "2026-12-20T09:24:32.824162+00:00",
+      "updated_at": "2026-12-20T12:20:47.707226+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -55,6 +55,108 @@
           "title": "Five countries first to receive cash from UN loss and damage climate fund",
           "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-17T16:38:34+00:00"
+        }
+      ]
+    },
+    {
+      "id": "f0298918b001daa7",
+      "signature": "f0298918b001daa7",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Lebanon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-20T11:22:57+00:00",
+      "updated_at": "2026-12-20T12:20:47.707260+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
+          "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss",
+          "published_at": "2026-12-20T11:22:57+00:00"
+        }
+      ]
+    },
+    {
+      "id": "96e01ab118f0f20b",
+      "signature": "96e01ab118f0f20b",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Weakened but not finished? Lebanon grapples with Hezbollah’s future",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Lebanon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-20T11:22:43+00:00",
+      "updated_at": "2026-12-20T12:20:47.707273+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Weakened but not finished? Lebanon grapples with Hezbollah’s future",
+          "url": "https://www.aljazeera.com/news/2026/12/20/weakened-but-not-finished-lebanon-grapples-with-hezbollahs-future?traffic_source=rss",
+          "published_at": "2026-12-20T11:22:43+00:00"
+        }
+      ]
+    },
+    {
+      "id": "12b4396b17a4062c",
+      "signature": "12b4396b17a4062c",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "War and poverty put pregnant women’s lives at risk in Yemen",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Yemen"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-20T10:01:03+00:00",
+      "updated_at": "2026-12-20T12:20:47.707285+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "War and poverty put pregnant women’s lives at risk in Yemen",
+          "url": "https://www.aljazeera.com/features/2026/12/20/war-and-poverty-put-pregnant-womens-lives-at-risk-in-yemen?traffic_source=rss",
+          "published_at": "2026-12-20T10:01:03+00:00"
         }
       ]
     },
@@ -82,7 +184,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T06:26:42+00:00",
-      "updated_at": "2026-12-20T09:24:32.824184+00:00",
+      "updated_at": "2026-12-20T12:20:47.707297+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -123,7 +225,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T06:00:59+00:00",
-      "updated_at": "2026-12-20T09:24:32.824195+00:00",
+      "updated_at": "2026-12-20T12:20:47.707307+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -164,7 +266,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T00:54:42+00:00",
-      "updated_at": "2026-12-20T09:24:32.824206+00:00",
+      "updated_at": "2026-12-20T12:20:47.707319+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -204,7 +306,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T00:00:26+00:00",
-      "updated_at": "2026-12-20T09:24:32.824216+00:00",
+      "updated_at": "2026-12-20T12:20:47.707331+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -245,7 +347,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T20:02:06+00:00",
-      "updated_at": "2026-12-20T09:24:32.824230+00:00",
+      "updated_at": "2026-12-20T12:20:47.707345+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -292,7 +394,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T18:33:08+00:00",
-      "updated_at": "2026-12-20T09:24:32.824239+00:00",
+      "updated_at": "2026-12-20T12:20:47.707356+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -334,7 +436,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T15:45:05+00:00",
-      "updated_at": "2026-12-20T09:24:32.824250+00:00",
+      "updated_at": "2026-12-20T12:20:47.707365+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -374,7 +476,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T13:41:45+00:00",
-      "updated_at": "2026-12-20T09:24:32.824258+00:00",
+      "updated_at": "2026-12-20T12:20:47.707374+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -415,7 +517,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T11:20:58+00:00",
-      "updated_at": "2026-12-20T09:24:32.824266+00:00",
+      "updated_at": "2026-12-20T12:20:47.707383+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -457,7 +559,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T10:17:20+00:00",
-      "updated_at": "2026-12-20T09:24:32.824274+00:00",
+      "updated_at": "2026-12-20T12:20:47.707404+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -497,7 +599,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T07:16:03+00:00",
-      "updated_at": "2026-12-20T09:24:32.824282+00:00",
+      "updated_at": "2026-12-20T12:20:47.707413+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -540,7 +642,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T06:49:56+00:00",
-      "updated_at": "2026-12-20T09:24:32.824289+00:00",
+      "updated_at": "2026-12-20T12:20:47.707422+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -582,7 +684,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T03:16:04+00:00",
-      "updated_at": "2026-12-20T09:24:32.824297+00:00",
+      "updated_at": "2026-12-20T12:20:47.707432+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -620,7 +722,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T21:34:12+00:00",
-      "updated_at": "2026-12-20T09:24:32.824304+00:00",
+      "updated_at": "2026-12-20T12:20:47.707441+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -661,7 +763,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T20:06:01+00:00",
-      "updated_at": "2026-12-20T09:24:32.824311+00:00",
+      "updated_at": "2026-12-20T12:20:47.707450+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -702,7 +804,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T19:57:35+00:00",
-      "updated_at": "2026-12-20T09:24:32.824319+00:00",
+      "updated_at": "2026-12-20T12:20:47.707459+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -744,7 +846,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T17:58:54+00:00",
-      "updated_at": "2026-12-20T09:24:32.824326+00:00",
+      "updated_at": "2026-12-20T12:20:47.707469+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -785,7 +887,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T11:00:06+00:00",
-      "updated_at": "2026-12-20T09:24:32.824334+00:00",
+      "updated_at": "2026-12-20T12:20:47.707478+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -826,7 +928,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T09:34:04+00:00",
-      "updated_at": "2026-12-20T09:24:32.824341+00:00",
+      "updated_at": "2026-12-20T12:20:47.707487+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -867,7 +969,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T03:11:46+00:00",
-      "updated_at": "2026-12-20T09:24:32.824348+00:00",
+      "updated_at": "2026-12-20T12:20:47.707496+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -906,7 +1008,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T16:16:57+00:00",
-      "updated_at": "2026-12-20T09:24:32.824356+00:00",
+      "updated_at": "2026-12-20T12:20:47.707505+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -947,7 +1049,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T12:52:44+00:00",
-      "updated_at": "2026-12-20T09:24:32.824363+00:00",
+      "updated_at": "2026-12-20T12:20:47.707514+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -988,7 +1090,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T10:22:54+00:00",
-      "updated_at": "2026-12-20T09:24:32.824370+00:00",
+      "updated_at": "2026-12-20T12:20:47.707522+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1029,131 +1131,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T09:45:09+00:00",
-      "updated_at": "2026-12-20T09:24:32.824377+00:00",
+      "updated_at": "2026-12-20T12:20:47.707531+00:00",
       "sources": [
         {
           "source": "The Guardian World",
           "title": "Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws",
           "url": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws",
           "published_at": "2026-12-17T09:45:09+00:00"
-        }
-      ]
-    },
-    {
-      "id": "a47c7176fb113b98",
-      "signature": "a47c7176fb113b98",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "イスラエルのシリアにおける国連平和維持軍への攻撃でネパールが調査を要求",
-      "summary_ja": "シリアにおいてイスラエルの攻撃により国連平和維持軍の4人が死亡したと報じられている。この事態を受けて、ネパールが調査を求めている。この攻撃により、国連部隊の役割について新たな疑問が生じている。",
-      "check": {
-        "agreed": [
-          "イスラエルの攻撃により国連平和維持軍が死亡したこと",
-          "死亡した人数が4人であること",
-          "シリアでの出来事であること",
-          "ネパールが調査を求めていること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "国連部隊の役割に関する今後の具体的な変更や対応"
-        ]
-      },
-      "title": "Nepal demands probe after Israeli attack kills UN peacekeepers in Syria",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Nepal"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-17T08:35:06+00:00",
-      "updated_at": "2026-12-20T09:24:32.824384+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Nepal demands probe after Israeli attack kills UN peacekeepers in Syria",
-          "url": "https://www.aljazeera.com/news/2026/12/17/nepal-demands-probe-after-israeli-attack-kills-un-peacekeepers-in-syria?traffic_source=rss",
-          "published_at": "2026-12-17T08:35:06+00:00"
-        }
-      ]
-    },
-    {
-      "id": "cbb0af631e3c284f",
-      "signature": "cbb0af631e3c284f",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "レバノン：主権の回復と正義の確保",
-      "summary_ja": "アル・ジャジーラ紙によると、イスラエルの違反行為に関する国連の報告書が公表されたという。この報告書は、責任追及への道を開くものであると報じられている。また、避難民となったレバノン人の安全な帰還に向けた取り組みとしても位置づけられている。記事では、主権の回復と正義の実現の必要性が論じられている。",
-      "check": {
-        "agreed": [
-          "イスラエルの違反行為に関する国連報告書が存在すること",
-          "当該報告書が責任追及や避難民の安全な帰還につながる必要があること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "国連報告書の具体的な内容や詳細なデータ",
-          "関係国や当事者による具体的な対応策"
-        ]
-      },
-      "title": "Lebanon: Restoring sovereignty and securing justice",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Lebanon"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-17T08:09:15+00:00",
-      "updated_at": "2026-12-20T09:24:32.824392+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Lebanon: Restoring sovereignty and securing justice",
-          "url": "https://www.aljazeera.com/opinions/2026/12/17/lebanon-restoring-sovereignty-and-securing-justice?traffic_source=rss",
-          "published_at": "2026-12-17T08:09:15+00:00"
-        }
-      ]
-    },
-    {
-      "id": "5d9f3d3b139250d6",
-      "signature": "5d9f3d3b139250d6",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "FIFA、2030年ワールドカップの全6開催国の自動出場を正式決定",
-      "summary_ja": "アルゼンチン、パラグアイ、ウルグアイの3か国は、それぞれ1試合のみの開催であるにもかかわらず、本大会への出場権を獲得した。FIFAはこの決定の中で、全6開催国が自動的に出場することを確認した。",
-      "check": {
-        "agreed": [
-          "FIFAが2030年ワールドカップにおける全6開催国の自動出場を確認したこと",
-          "アルゼンチン、パラグアイ、ウルグアイの3か国がそれぞれ1試合のみを開催すること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "FIFA confirms all six host countries automatically qualify for the 2030 World Cup",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Uruguay"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-17T08:02:31+00:00",
-      "updated_at": "2026-12-20T09:24:32.824399+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "FIFA confirms all six host countries automatically qualify for the 2030 World Cup",
-          "url": "https://www.aljazeera.com/sports/2026/12/17/fifa-confirms-all-six-host-countries-automatically-qualify-for-the-2030-world-cup?traffic_source=rss",
-          "published_at": "2026-12-17T08:02:31+00:00"
         }
       ]
     },
@@ -1187,7 +1171,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T07:38:40+00:00",
-      "updated_at": "2026-12-20T09:24:32.824406+00:00",
+      "updated_at": "2026-12-20T12:20:47.707540+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1226,7 +1210,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T17:53:53+00:00",
-      "updated_at": "2026-12-20T09:24:32.824414+00:00",
+      "updated_at": "2026-12-20T12:20:47.707549+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1270,7 +1254,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-18T02:02:10+00:00",
-      "updated_at": "2026-12-20T09:24:32.824428+00:00",
+      "updated_at": "2026-12-20T12:20:47.707566+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1293,8 +1277,8 @@
       ]
     },
     {
-      "id": "d313bb66bdb0d1ad",
-      "signature": "d313bb66bdb0d1ad",
+      "id": "b51388f81845c65a",
+      "signature": "b51388f81845c65a",
       "labels": [
         "複数社一致"
       ],
@@ -1306,103 +1290,45 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Manning and Wingo power No. 5 Texas over No. 12 Boise State 44-18 in CFP first round",
+      "title": "Scoreboard – Dec. 20, 2026",
       "source_count": 2,
       "regions": [
         "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-20T02:36:11+00:00",
-      "updated_at": "2026-12-20T09:24:32.824439+00:00",
+      "latest_at": "2026-12-20T10:05:45+00:00",
+      "updated_at": "2026-12-20T12:20:47.707590+00:00",
       "sources": [
         {
-          "source": "Anchorage Daily News",
-          "title": "Manning and Wingo power No. 5 Texas over No. 12 Boise State 44-18 in CFP first round",
-          "url": "https://www.adn.com/sports/national-sports/2026/12/19/manning-and-wingo-power-no-5-texas-over-no-12-boise-state-44-18-in-cfp-first-round/",
-          "published_at": "2026-12-20T02:36:11+00:00"
+          "source": "Honolulu Star-Advertiser",
+          "title": "Scoreboard – Dec. 20, 2026",
+          "url": "https://www.staradvertiser.com/2026/12/20/sports/scoreboard-dec-20-2026/",
+          "published_at": "2026-12-20T10:05:45+00:00"
         },
         {
-          "source": "Las Vegas Review-Journal",
-          "title": "Manning, Wingo power No. 5 Texas over No. 12 Boise State in CFP first round",
-          "url": "https://www.reviewjournal.com/sports/football/manning-wingo-power-no-5-texas-over-no-12-boise-state-in-cfp-first-round-3929230/",
-          "published_at": "2026-12-20T02:26:30+00:00"
-        }
-      ]
-    },
-    {
-      "id": "3df94d714311b47e",
-      "signature": "3df94d714311b47e",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Japan takes brewing to the stars with 'space beer​‌'",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-19T22:30:00+00:00",
-      "updated_at": "2026-12-20T09:24:32.824449+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Japan takes brewing to the stars with 'space beer​‌'",
-          "url": "https://www.stltoday.com/life-entertainment/nation-world/food-drink/article_c46819f7-ccac-51df-8b95-68b044ccf9d2.html",
-          "published_at": "2026-12-19T22:30:00+00:00"
+          "source": "Honolulu Star-Advertiser",
+          "title": "Television and radio – Dec. 20, 2026",
+          "url": "https://www.staradvertiser.com/2026/12/20/sports/television-and-radio-dec-20-2026/",
+          "published_at": "2026-12-20T10:05:12+00:00"
         },
         {
-          "source": "The Buffalo News",
-          "title": "Japan takes brewing to the stars with 'space beer​‌'",
-          "url": "https://buffalonews.com/life-entertainment/nation-world/food-drink/article_60f52ddb-7ad7-527e-8b3f-95b1266b48b8.html",
-          "published_at": "2026-12-19T22:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "536c60f936a03ee1",
-      "signature": "536c60f936a03ee1",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "When will MLB lockout talks get urgent? See ya in 2027",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-19T20:30:00+00:00",
-      "updated_at": "2026-12-20T09:24:32.824459+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "When will MLB lockout talks get urgent? See ya in 2027",
-          "url": "https://www.stltoday.com/sports/professional/mlb/article_19e9d367-5d44-53e0-af7a-a4a221a61191.html",
-          "published_at": "2026-12-19T20:30:00+00:00"
+          "source": "The Post and Courier",
+          "title": "Today in history: December 20",
+          "url": "https://www.postandcourier.com/to-edit/today-in-history-december-20/article_cd608a3f-91bc-4630-a1ba-e652d64e6c8e.html",
+          "published_at": "2026-12-20T10:00:00+00:00"
         },
         {
-          "source": "The Buffalo News",
-          "title": "When will MLB lockout talks get urgent? See ya in 2027",
-          "url": "https://buffalonews.com/sports/professional/mlb/article_36481ada-1644-58e3-80e3-0f89f21caa28.html",
-          "published_at": "2026-12-19T20:30:00+00:00"
+          "source": "The Post and Courier",
+          "title": "Dear Abby for December 20, 2026",
+          "url": "https://www.postandcourier.com/features/dear-abby-for-december-20-2026/article_5d13599d-7dd1-4c8e-a81a-dccba082b7c4.html",
+          "published_at": "2026-12-20T05:00:00+00:00"
+        },
+        {
+          "source": "The Post and Courier",
+          "title": "Deaths and Funerals for Sunday, December 20, 2026",
+          "url": "https://www.postandcourier.com/news/obituaries/deaths-and-funerals-for-sunday-december-20-2026/article_1072ef1a-cad8-48fa-a755-aae94498d400.html",
+          "published_at": "2026-12-20T05:00:00+00:00"
         }
       ]
     },
@@ -1428,7 +1354,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T08:55:02+00:00",
-      "updated_at": "2026-12-20T09:24:32.824472+00:00",
+      "updated_at": "2026-12-20T12:20:47.707606+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1473,7 +1399,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T05:13:33+00:00",
-      "updated_at": "2026-12-20T09:24:32.824482+00:00",
+      "updated_at": "2026-12-20T12:20:47.707650+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1512,7 +1438,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T01:08:07+00:00",
-      "updated_at": "2026-12-20T09:24:32.824495+00:00",
+      "updated_at": "2026-12-20T12:20:47.707679+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1551,7 +1477,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T00:43:17+00:00",
-      "updated_at": "2026-12-20T09:24:32.824504+00:00",
+      "updated_at": "2026-12-20T12:20:47.707698+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1590,7 +1516,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-18T16:24:32+00:00",
-      "updated_at": "2026-12-20T09:24:32.824514+00:00",
+      "updated_at": "2026-12-20T12:20:47.707716+00:00",
       "sources": [
         {
           "source": "BBC Europe",
