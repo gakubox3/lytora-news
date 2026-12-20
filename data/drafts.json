@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-20T00:14:56.632476+00:00",
+  "generated_at": "2026-12-20T03:25:53.469249+00:00",
   "api_usage": {
     "date": "2026-12-20",
-    "calls": 13,
+    "calls": 21,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 51,
+  "count": 49,
   "drafts": [
     {
       "id": "dcf487049a9ef0b4",
@@ -42,7 +42,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T23:59:52+00:00",
-      "updated_at": "2026-12-20T00:14:49.783640+00:00",
+      "updated_at": "2026-12-20T03:25:46.208847+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -55,6 +55,47 @@
           "title": "Five countries first to receive cash from UN loss and damage climate fund",
           "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-17T16:38:34+00:00"
+        }
+      ]
+    },
+    {
+      "id": "347a3c673702ad4e",
+      "signature": "347a3c673702ad4e",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "ヨルダン、教会での致命的な襲撃事件で3人の死刑執行へ、国営メディアが報じる",
+      "summary_ja": "ヨルダンにおいて、教会での致命的な襲撃事件に関連し、3人の男性が死刑に処される予定であると国営メディアが伝えている。対象となった男性らはヨルダン国籍の兄弟2人とその義理の兄弟であり、11月に死刑判決を受けていた。今回の報道は、これら3人の死刑執行に関するものである。",
+      "check": {
+        "agreed": [
+          "3人の男性が死刑に処される予定であること",
+          "3人の男性が2人の兄弟とその義理の兄弟であること",
+          "男性らが11月に死刑判決を受けていたこと",
+          "教会での致命的な襲撃事件に関するものであること"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "死刑が実際にいつ執行されるのかという具体的な日時"
+        ]
+      },
+      "title": "Jordan to execute three men for deadly church attack, state media say",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Jordan"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-20T00:54:42+00:00",
+      "updated_at": "2026-12-20T03:25:46.208886+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Jordan to execute three men for deadly church attack, state media say",
+          "url": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss",
+          "published_at": "2026-12-20T00:54:42+00:00"
         }
       ]
     },
@@ -88,7 +129,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T00:00:26+00:00",
-      "updated_at": "2026-12-20T00:14:49.783672+00:00",
+      "updated_at": "2026-12-20T03:25:47.402903+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -129,7 +170,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T20:02:06+00:00",
-      "updated_at": "2026-12-20T00:14:51.130189+00:00",
+      "updated_at": "2026-12-20T03:25:47.402948+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -176,7 +217,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T18:33:08+00:00",
-      "updated_at": "2026-12-20T00:14:52.491745+00:00",
+      "updated_at": "2026-12-20T03:25:47.402966+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -218,7 +259,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T15:45:05+00:00",
-      "updated_at": "2026-12-20T00:14:53.622497+00:00",
+      "updated_at": "2026-12-20T03:25:47.402993+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -234,13 +275,19 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "ネパールとシリア、平和維持軍の死亡をめぐりイスラエルに責任追及",
+      "summary_ja": "ネパールとシリアが、今週発生したネパール人平和維持軍4人の死亡に関してイスラエルに責任を求めていると報じられている。この出来事は両国によるイスラエルへの追及が行われているという内容で伝えられている。現時点で他のメディアとの照合は行っていない。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "ネパールとシリアがイスラエルに対して責任を求めていること",
+          "ネパール人の平和維持軍4人が今週死亡したこと"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "死亡の具体的な状況や背景",
+          "イスラエル側の対応や見解"
+        ]
       },
       "title": "Nepal, Syria press Israel for accountability over peacekeepers’ deaths",
       "source_count": 1,
@@ -252,7 +299,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T13:41:45+00:00",
-      "updated_at": "2026-12-20T00:14:54.860942+00:00",
+      "updated_at": "2026-12-20T03:25:47.403008+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -293,7 +340,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T11:20:58+00:00",
-      "updated_at": "2026-12-20T00:14:55.487558+00:00",
+      "updated_at": "2026-12-20T03:25:48.353028+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -309,13 +356,21 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "エクアドルで強力な洪水により11人が死亡、行方不明者も多数",
+      "summary_ja": "エクアドル西部で激しい洪水が発生し、これまでに11人の死亡が確認され、行方不明者も複数出ている。被害を受けた地域にはサン・ビセンテやマンタが含まれている。今回の洪水はエルニーニョに伴う嵐に関連していると報じられている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "エクアドル西部で強力な洪水が発生したこと",
+          "11人が死亡したこと",
+          "行方不明者が複数いること",
+          "サン・ビセンテやマンタの町が影響を受けていること",
+          "エルニーニョの嵐に関連していること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "行方不明者の具体的な正確な人数"
+        ]
       },
       "title": "Powerful floods leave 11 dead and more missing in Ecuador",
       "source_count": 1,
@@ -327,7 +382,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T10:17:20+00:00",
-      "updated_at": "2026-12-20T00:14:56.632010+00:00",
+      "updated_at": "2026-12-20T03:25:48.353060+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -343,13 +398,19 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "ニジェールから追放された数千人のアラブ系遊牧民がナイジェリアに避難",
+      "summary_ja": "ニジェールから追放された数千人のアラブ系遊牧民が、ナイジェリアへ避難を求めていることが報じられた。この出来事は、ニジェール国外への移動とナイジェリアへの流入という構図を示している。詳細な経緯や現地の状況については、今後のさらなる情報が待たれる。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "数千人のアラブ系遊牧民がニジェールから追放された",
+          "彼らがナイジェリアに避難を求めている"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "追放の具体的な理由や背景",
+          "ナイジェリア側での受け入れ態勢や具体的な支援の状況"
+        ]
       },
       "title": "Thousands of Arab nomads expelled from Niger seek refuge in Nigeria",
       "source_count": 1,
@@ -361,7 +422,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T07:16:03+00:00",
-      "updated_at": "2026-12-20T00:14:56.632038+00:00",
+      "updated_at": "2026-12-20T03:25:49.325781+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -404,7 +465,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T06:49:56+00:00",
-      "updated_at": "2026-12-20T00:14:56.632047+00:00",
+      "updated_at": "2026-12-20T03:25:50.373591+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -420,13 +481,21 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "ボリビアの教員、教育改革反対デモで警察と衝突",
+      "summary_ja": "ボリビアにおいて、都市部および地方の教員らが教育の分権化を伴う改革に反対する抗議集会を行った。その際、参加した教員らが警察と衝突する事態となった。デモ隊に対しては催涙ガスが使用されたと報じられている。現時点で伝えられているのは以上の内容である。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "ボリビアで教員らが抗議集会を行ったこと",
+          "抗議の対象が教育改革（教育の分権化）であること",
+          "教員らと警察が衝突し、催涙ガスが使用されたこと",
+          "都市部と地方の教員が参加していたこと"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "衝突による負傷者や逮捕者の有無",
+          "政府側の具体的な対応や今後の教育改革の行方"
+        ]
       },
       "title": "Bolivian teachers clash with police at rally against education reforms",
       "source_count": 1,
@@ -438,7 +507,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T03:16:04+00:00",
-      "updated_at": "2026-12-20T00:14:56.632058+00:00",
+      "updated_at": "2026-12-20T03:25:50.373626+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -476,7 +545,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T21:34:12+00:00",
-      "updated_at": "2026-12-20T00:14:56.632065+00:00",
+      "updated_at": "2026-12-20T03:25:51.549292+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -517,7 +586,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T20:06:01+00:00",
-      "updated_at": "2026-12-20T00:14:56.632073+00:00",
+      "updated_at": "2026-12-20T03:25:51.549325+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -558,7 +627,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T19:57:35+00:00",
-      "updated_at": "2026-12-20T00:14:56.632080+00:00",
+      "updated_at": "2026-12-20T03:25:51.549341+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -600,7 +669,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T17:58:54+00:00",
-      "updated_at": "2026-12-20T00:14:56.632088+00:00",
+      "updated_at": "2026-12-20T03:25:51.549356+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -641,7 +710,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T11:00:06+00:00",
-      "updated_at": "2026-12-20T00:14:56.632095+00:00",
+      "updated_at": "2026-12-20T03:25:51.549369+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -682,7 +751,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T09:34:04+00:00",
-      "updated_at": "2026-12-20T00:14:56.632102+00:00",
+      "updated_at": "2026-12-20T03:25:51.549383+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -723,7 +792,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T03:11:46+00:00",
-      "updated_at": "2026-12-20T00:14:56.632109+00:00",
+      "updated_at": "2026-12-20T03:25:51.549396+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -762,7 +831,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T16:16:57+00:00",
-      "updated_at": "2026-12-20T00:14:56.632117+00:00",
+      "updated_at": "2026-12-20T03:25:51.549410+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -803,7 +872,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T12:52:44+00:00",
-      "updated_at": "2026-12-20T00:14:56.632126+00:00",
+      "updated_at": "2026-12-20T03:25:51.549423+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -844,7 +913,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T10:22:54+00:00",
-      "updated_at": "2026-12-20T00:14:56.632133+00:00",
+      "updated_at": "2026-12-20T03:25:51.549435+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -885,7 +954,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T09:45:09+00:00",
-      "updated_at": "2026-12-20T00:14:56.632140+00:00",
+      "updated_at": "2026-12-20T03:25:51.549448+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -926,7 +995,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T08:35:06+00:00",
-      "updated_at": "2026-12-20T00:14:56.632147+00:00",
+      "updated_at": "2026-12-20T03:25:51.549461+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -966,7 +1035,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T08:09:15+00:00",
-      "updated_at": "2026-12-20T00:14:56.632154+00:00",
+      "updated_at": "2026-12-20T03:25:51.549475+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1003,7 +1072,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T08:02:31+00:00",
-      "updated_at": "2026-12-20T00:14:56.632162+00:00",
+      "updated_at": "2026-12-20T03:25:51.549488+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1043,7 +1112,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T05:40:54+00:00",
-      "updated_at": "2026-12-20T00:14:56.632170+00:00",
+      "updated_at": "2026-12-20T03:25:51.549502+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1084,7 +1153,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T17:57:44+00:00",
-      "updated_at": "2026-12-20T00:14:56.632177+00:00",
+      "updated_at": "2026-12-20T03:25:51.549515+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1124,7 +1193,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T07:38:40+00:00",
-      "updated_at": "2026-12-20T00:14:56.632186+00:00",
+      "updated_at": "2026-12-20T03:25:51.549527+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1164,7 +1233,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-15T17:32:59+00:00",
-      "updated_at": "2026-12-20T00:14:56.632193+00:00",
+      "updated_at": "2026-12-20T03:25:51.549540+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1203,7 +1272,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T17:53:53+00:00",
-      "updated_at": "2026-12-20T00:14:56.632202+00:00",
+      "updated_at": "2026-12-20T03:25:51.549552+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1217,15 +1286,25 @@
       "id": "645394014278c0b5",
       "signature": "645394014278c0b5",
       "labels": [
-        "複数社一致"
+        "複数社一致",
+        "食い違いあり"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "ルビオ国務長官、ソマリア難民の強制送還に向けた地ならしを進める",
+      "summary_ja": "米国のマルコ・ルビオ国務長官は、特別な人道支援ステータスで入国した数千人のソマリア難民について、外国政策に重大な悪影響をもたらすとして追放対象となると判断した。また、米国務省はグリーンカードを持たないソマリア難民を国家安全保障への潜在的脅威とみなしている。トランプ大統領は今年、ソマリア難民に対する批判的な言辞を強め、約7万6千人の移民が暮らすミネソタ州へ連邦移民捜査官を急増させた。一連の動きにより、永住権を持たないソマリア難民の強制送還に向けた道筋が整えられている。",
       "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
+        "agreed": [
+          "マルコ・ルビオがソマリア難民の強制送還に向けた手続きや地ならしを行っていること",
+          "対象となるソマリア難民は特別な法的地位や永住権（グリーンカード）を持たない人々に関連していること",
+          "米国務省またはルビオの判断により、追放や安全保障上の脅威に関する決定が下されたこと"
+        ],
+        "discrepancies": [
+          "The Forum紙がトランプ大統領による反ソマリア的な言辞の強化やミネソタ州への連邦移民捜査官の派遣に焦点を当てているのに対し、Honolulu Star-Advertiser紙やAl Jazeera紙はルビオ国務長官や国務省の決定（外国政策上の影響や国家安全保障の脅威の認定）に焦点を当てている点"
+        ],
+        "unconfirmed": [
+          "強制送還の対象となる具体的なソマリア難民の正確な人数",
+          "実際に送還手続きが開始された時期や個別の事例の詳細"
+        ]
       },
       "title": "Rubio lays groundwork to deport Somali refugees from US",
       "source_count": 3,
@@ -1236,7 +1315,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T19:14:01+00:00",
-      "updated_at": "2026-12-20T00:14:56.632221+00:00",
+      "updated_at": "2026-12-20T03:25:51.549578+00:00",
       "sources": [
         {
           "source": "The Forum of Fargo-Moorhead",
@@ -1292,7 +1371,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-18T02:02:10+00:00",
-      "updated_at": "2026-12-20T00:14:56.632236+00:00",
+      "updated_at": "2026-12-20T03:25:53.468931+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1311,6 +1390,44 @@
           "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
           "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
           "published_at": "2026-12-17T21:58:47+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d313bb66bdb0d1ad",
+      "signature": "d313bb66bdb0d1ad",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Manning and Wingo power No. 5 Texas over No. 12 Boise State 44-18 in CFP first round",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-20T02:36:11+00:00",
+      "updated_at": "2026-12-20T03:25:53.468980+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "Manning and Wingo power No. 5 Texas over No. 12 Boise State 44-18 in CFP first round",
+          "url": "https://www.adn.com/sports/national-sports/2026/12/19/manning-and-wingo-power-no-5-texas-over-no-12-boise-state-44-18-in-cfp-first-round/",
+          "published_at": "2026-12-20T02:36:11+00:00"
+        },
+        {
+          "source": "Las Vegas Review-Journal",
+          "title": "Manning, Wingo power No. 5 Texas over No. 12 Boise State in CFP first round",
+          "url": "https://www.reviewjournal.com/sports/football/manning-wingo-power-no-5-texas-over-no-12-boise-state-in-cfp-first-round-3929230/",
+          "published_at": "2026-12-20T02:26:30+00:00"
         }
       ]
     },
@@ -1336,7 +1453,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T20:30:00+00:00",
-      "updated_at": "2026-12-20T00:14:56.632249+00:00",
+      "updated_at": "2026-12-20T03:25:53.469000+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1374,7 +1491,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T19:30:00+00:00",
-      "updated_at": "2026-12-20T00:14:56.632260+00:00",
+      "updated_at": "2026-12-20T03:25:53.469019+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1387,44 +1504,6 @@
           "title": "$25K for a hot chocolate? See the most extravagant cocoas around the US",
           "url": "https://buffalonews.com/life-entertainment/nation-world/food-drink/article_b7e03a51-527d-57dd-8e80-75b7b601f857.html",
           "published_at": "2026-12-19T19:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "49f13939a6506c8c",
-      "signature": "49f13939a6506c8c",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Trump’s DC National Guard mission is poised to rely on fewer Republican-run states for troops",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-19T19:26:51+00:00",
-      "updated_at": "2026-12-20T00:14:56.632271+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "Trump’s DC National Guard mission is poised to rely on fewer Republican-run states for troops",
-          "url": "https://www.adn.com/nation-world/2026/12/19/trumps-dc-national-guard-mission-is-poised-to-rely-on-fewer-republican-run-states-for-troops/",
-          "published_at": "2026-12-19T19:26:51+00:00"
-        },
-        {
-          "source": "Bangor Daily News",
-          "title": "Trump’s DC National Guard mission is poised to rely on fewer Republican-run states for troops",
-          "url": "https://www.bangordailynews.com/2026/12/19/nation/trumps-dc-national-guard-mission-is-poised-to-rely-on-fewer-republican-run-states-for-troops/",
-          "published_at": "2026-12-19T13:12:25+00:00"
         }
       ]
     },
@@ -1450,7 +1529,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T19:22:24+00:00",
-      "updated_at": "2026-12-20T00:14:56.632282+00:00",
+      "updated_at": "2026-12-20T03:25:53.469037+00:00",
       "sources": [
         {
           "source": "The Philadelphia Inquirer",
@@ -1488,7 +1567,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T19:20:01+00:00",
-      "updated_at": "2026-12-20T00:14:56.632299+00:00",
+      "updated_at": "2026-12-20T03:25:53.469054+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1526,7 +1605,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T18:30:00+00:00",
-      "updated_at": "2026-12-20T00:14:56.632313+00:00",
+      "updated_at": "2026-12-20T03:25:53.469070+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1564,7 +1643,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T17:30:00+00:00",
-      "updated_at": "2026-12-20T00:14:56.632326+00:00",
+      "updated_at": "2026-12-20T03:25:53.469088+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1602,7 +1681,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T16:30:00+00:00",
-      "updated_at": "2026-12-20T00:14:56.632337+00:00",
+      "updated_at": "2026-12-20T03:25:53.469104+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1640,7 +1719,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T16:02:00+00:00",
-      "updated_at": "2026-12-20T00:14:56.632346+00:00",
+      "updated_at": "2026-12-20T03:25:53.469120+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1678,7 +1757,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T15:30:00+00:00",
-      "updated_at": "2026-12-20T00:14:56.632356+00:00",
+      "updated_at": "2026-12-20T03:25:53.469136+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1716,7 +1795,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T14:30:00+00:00",
-      "updated_at": "2026-12-20T00:14:56.632366+00:00",
+      "updated_at": "2026-12-20T03:25:53.469153+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1729,82 +1808,6 @@
           "title": "Visitors flock to newest national park, setting record",
           "url": "https://buffalonews.com/life-entertainment/nation-world/travel/article_c45e321d-3c39-57b0-a8d0-b77ef9b94126.html",
           "published_at": "2026-12-19T14:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "d6214043fa6c88a4",
-      "signature": "d6214043fa6c88a4",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Trump pushes states to adopt tougher criminal penalties, prosecute more minors as adults",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-19T13:30:00+00:00",
-      "updated_at": "2026-12-20T00:14:56.632376+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Trump pushes states to adopt tougher criminal penalties, prosecute more minors as adults",
-          "url": "https://www.stltoday.com/news/nation-world/government-politics/article_269e4644-f990-5831-9e94-ecb7d4a5d3a5.html",
-          "published_at": "2026-12-19T13:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Trump pushes states to adopt tougher criminal penalties, prosecute more minors as adults",
-          "url": "https://buffalonews.com/news/nation-world/government-politics/article_85359f2e-b22b-575e-b66f-ef8dc4891671.html",
-          "published_at": "2026-12-19T13:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "4759220e1f94df11",
-      "signature": "4759220e1f94df11",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "How the healthcare industry takes pay raises from workers",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-19T12:30:00+00:00",
-      "updated_at": "2026-12-20T00:14:56.632390+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "How the healthcare industry takes pay raises from workers",
-          "url": "https://www.stltoday.com/news/nation-world/business/economy/article_291e4ded-a970-595f-baec-34d095437d8d.html",
-          "published_at": "2026-12-19T12:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "How the healthcare industry takes pay raises from workers",
-          "url": "https://buffalonews.com/news/nation-world/business/economy/article_22dafce9-8243-582a-bef6-bc937b987e1c.html",
-          "published_at": "2026-12-19T12:30:00+00:00"
         }
       ]
     },
@@ -1830,7 +1833,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T08:55:02+00:00",
-      "updated_at": "2026-12-20T00:14:56.632404+00:00",
+      "updated_at": "2026-12-20T03:25:53.469176+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1875,7 +1878,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T05:13:33+00:00",
-      "updated_at": "2026-12-20T00:14:56.632431+00:00",
+      "updated_at": "2026-12-20T03:25:53.469194+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1914,7 +1917,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T01:08:07+00:00",
-      "updated_at": "2026-12-20T00:14:56.632442+00:00",
+      "updated_at": "2026-12-20T03:25:53.469211+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1953,7 +1956,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T00:43:17+00:00",
-      "updated_at": "2026-12-20T00:14:56.632452+00:00",
+      "updated_at": "2026-12-20T03:25:53.469227+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1992,7 +1995,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-18T16:24:32+00:00",
-      "updated_at": "2026-12-20T00:14:56.632463+00:00",
+      "updated_at": "2026-12-20T03:25:53.469245+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -2005,44 +2008,6 @@
           "title": "Boat sinks off Italy’s Lampedusa killing at least 15 migrants",
           "url": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants?traffic_source=rss",
           "published_at": "2026-12-18T14:55:45+00:00"
-        }
-      ]
-    },
-    {
-      "id": "c809a4be3de62839",
-      "signature": "c809a4be3de62839",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
-      "source_count": 2,
-      "regions": [
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-17T19:21:42+00:00",
-      "updated_at": "2026-12-20T00:14:56.632474+00:00",
-      "sources": [
-        {
-          "source": "The Guardian World",
-          "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
-          "url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
-          "published_at": "2026-12-17T19:21:42+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "ICC issues arrest warrants for two Venezuelan officials over alleged crimes",
-          "url": "https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes?traffic_source=rss",
-          "published_at": "2026-12-17T16:51:48+00:00"
         }
       ]
     }
