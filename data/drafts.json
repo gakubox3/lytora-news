@@ -1,13 +1,197 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-21T06:51:55.595506+00:00",
+  "generated_at": "2026-12-21T09:44:56.049248+00:00",
   "api_usage": {
     "date": "2026-12-21",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 51,
+  "count": 48,
   "drafts": [
+    {
+      "id": "620712b933972178",
+      "signature": "620712b933972178",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Jordan executes three men over deadly church shooting",
+      "source_count": 2,
+      "regions": [
+        "世界",
+        "中東"
+      ],
+      "countries": [
+        "Jordan"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-20T11:32:25+00:00",
+      "updated_at": "2026-12-21T09:44:56.048815+00:00",
+      "sources": [
+        {
+          "source": "BBC Middle East",
+          "title": "Jordan executes three men over deadly church shooting",
+          "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-20T11:32:25+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Jordan to execute three men for deadly church attack, state media say",
+          "url": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss",
+          "published_at": "2026-12-20T00:54:42+00:00"
+        }
+      ]
+    },
+    {
+      "id": "522499a750227ac4",
+      "signature": "522499a750227ac4",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "モルディブ、チャゴス諸島に対する歴史的権利を示す文書を保有していると表明",
+      "summary_ja": "モルディブ政府が、チャゴス諸島に対する歴史的権利を裏付ける主張をしていると報じられている。同政府は16世紀にさかのぼる文書を公開したとされる。この文書が当該地域の権利に関する主張を支持するものだと、政府側は述べている。",
+      "check": {
+        "agreed": [
+          "モルディブ政府がチャゴス諸島に対する歴史的権利を示す文書を保有していると主張している点",
+          "16世紀にさかのぼる文書が公開された点",
+          "公開された文書が歴史的権利の主張を裏付けるものであると政府がしている点"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "公開された16世紀の文書が法的な歴史的権利として妥当であるかどうか",
+          "この主張に対して他国や国際機関がどのような反応を示しているか"
+        ]
+      },
+      "title": "Maldives says it has documents showing historic claim to Chagos Islands",
+      "source_count": 1,
+      "regions": [
+        "アフリカ"
+      ],
+      "countries": [
+        "Maldives"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-21T09:18:33+00:00",
+      "updated_at": "2026-12-21T09:44:56.048838+00:00",
+      "sources": [
+        {
+          "source": "BBC Africa",
+          "title": "Maldives says it has documents showing historic claim to Chagos Islands",
+          "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-21T09:18:33+00:00"
+        }
+      ]
+    },
+    {
+      "id": "245eeef9bc742098",
+      "signature": "245eeef9bc742098",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Lebanon judge issues arrest warrant for ex-army chief over Beirut blast",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Lebanon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-21T08:28:59+00:00",
+      "updated_at": "2026-12-21T09:44:56.048850+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Lebanon judge issues arrest warrant for ex-army chief over Beirut blast",
+          "url": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast?traffic_source=rss",
+          "published_at": "2026-12-21T08:28:59+00:00"
+        }
+      ]
+    },
+    {
+      "id": "69f7b5ac3ff3b5ee",
+      "signature": "69f7b5ac3ff3b5ee",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Ship ablaze at Yemeni port after reported Saudi-led strike",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Yemen"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-21T08:24:17+00:00",
+      "updated_at": "2026-12-21T09:44:56.048860+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Ship ablaze at Yemeni port after reported Saudi-led strike",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/ship-ablaze-at-yemeni-port-after-reported-saudi-led-strike?traffic_source=rss",
+          "published_at": "2026-12-21T08:24:17+00:00"
+        }
+      ]
+    },
+    {
+      "id": "0c37cfcce1d6c068",
+      "signature": "0c37cfcce1d6c068",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "How Israel turned Jordan’s water scarcity into political dependency",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Jordan"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-21T07:58:14+00:00",
+      "updated_at": "2026-12-21T09:44:56.048868+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "How Israel turned Jordan’s water scarcity into political dependency",
+          "url": "https://www.aljazeera.com/opinions/2026/12/21/how-israel-turned-jordans-water-scarcity-into-political-dependency?traffic_source=rss",
+          "published_at": "2026-12-21T07:58:14+00:00"
+        }
+      ]
+    },
     {
       "id": "0149a61b12f2d4ff",
       "signature": "0149a61b12f2d4ff",
@@ -39,7 +223,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T05:20:53+00:00",
-      "updated_at": "2026-12-21T06:51:53.444934+00:00",
+      "updated_at": "2026-12-21T09:44:56.048876+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -80,7 +264,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T00:10:26+00:00",
-      "updated_at": "2026-12-21T06:51:54.627984+00:00",
+      "updated_at": "2026-12-21T09:44:56.048886+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -122,7 +306,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T23:32:15+00:00",
-      "updated_at": "2026-12-21T06:51:54.628016+00:00",
+      "updated_at": "2026-12-21T09:44:56.048897+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -162,7 +346,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T21:16:55+00:00",
-      "updated_at": "2026-12-21T06:51:54.628031+00:00",
+      "updated_at": "2026-12-21T09:44:56.048905+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -204,52 +388,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T21:04:00+00:00",
-      "updated_at": "2026-12-21T06:51:54.628043+00:00",
+      "updated_at": "2026-12-21T09:44:56.048913+00:00",
       "sources": [
         {
           "source": "Wisconsin State Journal",
           "title": "Jordan Love's legs, defense deliver as Packers put Dolphins away",
           "url": "https://madison.com/sports/professional/nfl/packers/article_5f7bc6cf-db5d-4b8e-81e1-6da83d031877.html",
           "published_at": "2026-12-20T21:04:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "92e5b90490cda435",
-      "signature": "92e5b90490cda435",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "マイアミ、テキサス、アイオワ、BYUが1回戦勝利でCFP準々決勝へ進出",
-      "summary_ja": "マイアミ、テキサス、アイオワ、BYUが1回戦で勝利を収め、CFP準々決勝への進出を果たしたと報じられている。残る8チームはジョージア、ユタ、ノートルダム、ウェイクフォレスト、テキサス、マイアミ、BYU、アイオワであると伝えられている。この記事の公開日時は2026年12月20日である。",
-      "check": {
-        "agreed": [
-          "マイアミ、テキサス、アイオワ、BYUが1回戦の勝利によりCFP準々決勝へ進出したこと",
-          "残る8チームにジョージア、ユタ、ノートルダム、ウェイクフォレスト、テキサス、マイアミ、BYU、アイオワが含まれていること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "報道内容が客観的な事実であるかどうか"
-        ]
-      },
-      "title": "Miami, Texas, Iowa, BYU advance to CFP quarterfinals after first-round victories",
-      "source_count": 1,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [
-        "Georgia"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-20T18:02:00+00:00",
-      "updated_at": "2026-12-21T06:51:54.628055+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "Miami, Texas, Iowa, BYU advance to CFP quarterfinals after first-round victories",
-          "url": "https://www.adn.com/sports/national-sports/2026/12/20/miami-texas-iowa-byu-advance-to-cfp-quarterfinals-after-first-round-victories/",
-          "published_at": "2026-12-20T18:02:00+00:00"
         }
       ]
     },
@@ -284,7 +429,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T16:39:47+00:00",
-      "updated_at": "2026-12-21T06:51:55.594896+00:00",
+      "updated_at": "2026-12-21T09:44:56.048921+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -325,54 +470,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T14:51:39+00:00",
-      "updated_at": "2026-12-21T06:51:55.594963+00:00",
+      "updated_at": "2026-12-21T09:44:56.048929+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Nine Months of Lies",
           "url": "https://www.aljazeera.com/video/people-power/2026/12/20/nine-months-of-lies?traffic_source=rss",
           "published_at": "2026-12-20T14:51:39+00:00"
-        }
-      ]
-    },
-    {
-      "id": "522499a750227ac4",
-      "signature": "522499a750227ac4",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "モルディブ、チャゴス諸島に対する歴史的権利を示す文書を保有していると表明",
-      "summary_ja": "モルディブ政府が、チャゴス諸島に対する歴史的権利を裏付ける主張をしていると報じられている。同政府は16世紀にさかのぼる文書を公開したとされる。この文書が当該地域の権利に関する主張を支持するものだと、政府側は述べている。",
-      "check": {
-        "agreed": [
-          "モルディブ政府がチャゴス諸島に対する歴史的権利を示す文書を保有していると主張している点",
-          "16世紀にさかのぼる文書が公開された点",
-          "公開された文書が歴史的権利の主張を裏付けるものであると政府がしている点"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "公開された16世紀の文書が法的な歴史的権利として妥当であるかどうか",
-          "この主張に対して他国や国際機関がどのような反応を示しているか"
-        ]
-      },
-      "title": "Maldives says it has documents showing historic claim to Chagos Islands",
-      "source_count": 1,
-      "regions": [
-        "アフリカ"
-      ],
-      "countries": [
-        "Maldives"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-20T13:11:23+00:00",
-      "updated_at": "2026-12-21T06:51:55.594977+00:00",
-      "sources": [
-        {
-          "source": "BBC Africa",
-          "title": "Maldives says it has documents showing historic claim to Chagos Islands",
-          "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-20T13:11:23+00:00"
         }
       ]
     },
@@ -407,7 +511,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T11:22:57+00:00",
-      "updated_at": "2026-12-21T06:51:55.594990+00:00",
+      "updated_at": "2026-12-21T09:44:56.048937+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -448,7 +552,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T11:22:43+00:00",
-      "updated_at": "2026-12-21T06:51:55.595001+00:00",
+      "updated_at": "2026-12-21T09:44:56.048944+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -488,7 +592,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T10:01:03+00:00",
-      "updated_at": "2026-12-21T06:51:55.595011+00:00",
+      "updated_at": "2026-12-21T09:44:56.048953+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -529,7 +633,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T06:26:42+00:00",
-      "updated_at": "2026-12-21T06:51:55.595021+00:00",
+      "updated_at": "2026-12-21T09:44:56.048960+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -570,54 +674,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T06:00:59+00:00",
-      "updated_at": "2026-12-21T06:51:55.595031+00:00",
+      "updated_at": "2026-12-21T09:44:56.048968+00:00",
       "sources": [
         {
           "source": "The Guardian World",
           "title": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
           "url": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
           "published_at": "2026-12-20T06:00:59+00:00"
-        }
-      ]
-    },
-    {
-      "id": "347a3c673702ad4e",
-      "signature": "347a3c673702ad4e",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "ヨルダン、教会での致命的な襲撃事件で3人の死刑執行へ、国営メディアが報じる",
-      "summary_ja": "ヨルダンにおいて、教会での致命的な襲撃事件に関連し、3人の男性が死刑に処される予定であると国営メディアが伝えている。対象となった男性らはヨルダン国籍の兄弟2人とその義理の兄弟であり、11月に死刑判決を受けていた。今回の報道は、これら3人の死刑執行に関するものである。",
-      "check": {
-        "agreed": [
-          "3人の男性が死刑に処される予定であること",
-          "3人の男性が2人の兄弟とその義理の兄弟であること",
-          "男性らが11月に死刑判決を受けていたこと",
-          "教会での致命的な襲撃事件に関するものであること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "死刑が実際にいつ執行されるのかという具体的な日時"
-        ]
-      },
-      "title": "Jordan to execute three men for deadly church attack, state media say",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Jordan"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-20T00:54:42+00:00",
-      "updated_at": "2026-12-21T06:51:55.595041+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Jordan to execute three men for deadly church attack, state media say",
-          "url": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss",
-          "published_at": "2026-12-20T00:54:42+00:00"
         }
       ]
     },
@@ -651,7 +714,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T00:00:26+00:00",
-      "updated_at": "2026-12-21T06:51:55.595052+00:00",
+      "updated_at": "2026-12-21T09:44:56.048976+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -692,7 +755,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T20:02:06+00:00",
-      "updated_at": "2026-12-21T06:51:55.595067+00:00",
+      "updated_at": "2026-12-21T09:44:56.048986+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -739,7 +802,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T18:33:08+00:00",
-      "updated_at": "2026-12-21T06:51:55.595078+00:00",
+      "updated_at": "2026-12-21T09:44:56.048995+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -781,7 +844,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T15:45:05+00:00",
-      "updated_at": "2026-12-21T06:51:55.595088+00:00",
+      "updated_at": "2026-12-21T09:44:56.049002+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -821,7 +884,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T13:41:45+00:00",
-      "updated_at": "2026-12-21T06:51:55.595097+00:00",
+      "updated_at": "2026-12-21T09:44:56.049009+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -862,7 +925,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T11:20:58+00:00",
-      "updated_at": "2026-12-21T06:51:55.595106+00:00",
+      "updated_at": "2026-12-21T09:44:56.049017+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -904,7 +967,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T10:17:20+00:00",
-      "updated_at": "2026-12-21T06:51:55.595116+00:00",
+      "updated_at": "2026-12-21T09:44:56.049024+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -944,7 +1007,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T07:16:03+00:00",
-      "updated_at": "2026-12-21T06:51:55.595125+00:00",
+      "updated_at": "2026-12-21T09:44:56.049031+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -987,7 +1050,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T06:49:56+00:00",
-      "updated_at": "2026-12-21T06:51:55.595135+00:00",
+      "updated_at": "2026-12-21T09:44:56.049038+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1029,7 +1092,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T03:16:04+00:00",
-      "updated_at": "2026-12-21T06:51:55.595146+00:00",
+      "updated_at": "2026-12-21T09:44:56.049047+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1067,7 +1130,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T21:34:12+00:00",
-      "updated_at": "2026-12-21T06:51:55.595155+00:00",
+      "updated_at": "2026-12-21T09:44:56.049054+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1108,7 +1171,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T20:06:01+00:00",
-      "updated_at": "2026-12-21T06:51:55.595165+00:00",
+      "updated_at": "2026-12-21T09:44:56.049061+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1149,7 +1212,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T19:57:35+00:00",
-      "updated_at": "2026-12-21T06:51:55.595175+00:00",
+      "updated_at": "2026-12-21T09:44:56.049069+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1191,7 +1254,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T17:58:54+00:00",
-      "updated_at": "2026-12-21T06:51:55.595186+00:00",
+      "updated_at": "2026-12-21T09:44:56.049077+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1232,7 +1295,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T11:00:06+00:00",
-      "updated_at": "2026-12-21T06:51:55.595196+00:00",
+      "updated_at": "2026-12-21T09:44:56.049084+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1273,7 +1336,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T09:34:04+00:00",
-      "updated_at": "2026-12-21T06:51:55.595206+00:00",
+      "updated_at": "2026-12-21T09:44:56.049091+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1307,7 +1370,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T16:38:34+00:00",
-      "updated_at": "2026-12-21T06:51:55.595216+00:00",
+      "updated_at": "2026-12-21T09:44:56.049098+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1348,7 +1411,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T09:45:09+00:00",
-      "updated_at": "2026-12-21T06:51:55.595225+00:00",
+      "updated_at": "2026-12-21T09:44:56.049106+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1387,13 +1450,58 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T17:53:53+00:00",
-      "updated_at": "2026-12-21T06:51:55.595235+00:00",
+      "updated_at": "2026-12-21T09:44:56.049113+00:00",
       "sources": [
         {
           "source": "BBC Africa",
           "title": "Has Zambia's president gone from democratic darling to 'ruthless autocrat'?",
           "url": "https://www.bbc.co.uk/news/articles/crz9dln5z720o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-14T17:53:53+00:00"
+        }
+      ]
+    },
+    {
+      "id": "021f5e8baf9efb9e",
+      "signature": "021f5e8baf9efb9e",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "AI chip export controls pass in Senate",
+      "source_count": 3,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-21T08:10:35+00:00",
+      "updated_at": "2026-12-21T09:44:56.049127+00:00",
+      "sources": [
+        {
+          "source": "The Buffalo News",
+          "title": "AI chip export controls pass in Senate",
+          "url": "https://buffalonews.com/article_cbb17a04-4a6e-50e7-a496-fefd0f716174.html",
+          "published_at": "2026-12-21T08:10:35+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "US Senate passes chip export controls amid Nvidia scandal",
+          "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
+          "published_at": "2026-12-21T01:46:28+00:00"
+        },
+        {
+          "source": "The Guardian World",
+          "title": "US Senate passes export-control bill amid Nvidia concerns",
+          "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+          "published_at": "2026-12-21T00:19:42+00:00"
         }
       ]
     },
@@ -1419,7 +1527,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-21T06:06:34+00:00",
-      "updated_at": "2026-12-21T06:51:55.595255+00:00",
+      "updated_at": "2026-12-21T09:44:56.049141+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1442,8 +1550,8 @@
       ]
     },
     {
-      "id": "251f227d0917ef6d",
-      "signature": "251f227d0917ef6d",
+      "id": "380ebc9a14385d15",
+      "signature": "380ebc9a14385d15",
       "labels": [
         "複数社一致"
       ],
@@ -1455,123 +1563,27 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "US Senate confirms more than 100 Trump nominees before GOP loses majority",
-      "source_count": 3,
+      "title": "China confirms three MERS cases to WHO",
+      "source_count": 2,
       "regions": [
-        "アメリカ",
         "世界"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-21T01:19:57+00:00",
-      "updated_at": "2026-12-21T06:51:55.595275+00:00",
+      "latest_at": "2026-12-21T07:58:16+00:00",
+      "updated_at": "2026-12-21T09:44:56.049151+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
-          "title": "US Senate confirms more than 100 Trump nominees before GOP loses majority",
-          "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority?traffic_source=rss",
-          "published_at": "2026-12-21T01:19:57+00:00"
+          "title": "China confirms three MERS cases to WHO",
+          "url": "https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who?traffic_source=rss",
+          "published_at": "2026-12-21T07:58:16+00:00"
         },
         {
-          "source": "Anchorage Daily News",
-          "title": "Senate confirms more than 100 Trump nominees in one of the Republican majority’s final acts",
-          "url": "https://www.adn.com/nation-world/2026/12/20/senate-confirms-more-than-100-trump-nominees-in-one-of-the-republican-majoritys-final-acts/",
-          "published_at": "2026-12-20T21:07:32+00:00"
-        },
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Senate confirms more than 100 Trump nominees in one of the Republican majority's final acts",
-          "url": "https://www.inquirer.com/politics/senate-confirm-trump-nominees-simple-majority-new-rules-20261220.html",
-          "published_at": "2026-12-20T18:49:15+00:00"
-        }
-      ]
-    },
-    {
-      "id": "356636847a346aa9",
-      "signature": "356636847a346aa9",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Upstate New York governments sue Trump over renaming Lake Ontario",
-      "source_count": 3,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-20T23:47:09+00:00",
-      "updated_at": "2026-12-21T06:51:55.595293+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "Upstate New York governments sue Trump over renaming Lake Ontario",
-          "url": "https://www.adn.com/nation-world/2026/12/20/upstate-new-york-governments-sue-trump-over-renaming-lake-ontario/",
-          "published_at": "2026-12-20T23:47:09+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Local New York governments sue Trump over Lake Ontario name change",
-          "url": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
-          "published_at": "2026-12-20T20:40:02+00:00"
-        },
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Upstate New York governments sue Trump over renaming Lake Ontario",
-          "url": "https://www.inquirer.com/news/nation-world/lake-ontario-rename-america-trump-lawsuit-rochester-ny-monroe-county-20261220.html",
-          "published_at": "2026-12-20T19:51:14+00:00"
-        }
-      ]
-    },
-    {
-      "id": "daf9309f03bdde96",
-      "signature": "daf9309f03bdde96",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "The winter solstice will be followed by a supermoon over Philly for the longest nights of the year",
-      "source_count": 3,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-20T21:01:00+00:00",
-      "updated_at": "2026-12-21T06:51:55.595310+00:00",
-      "sources": [
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "The winter solstice will be followed by a supermoon over Philly for the longest nights of the year",
-          "url": "https://www.inquirer.com/science/winter-solstice-2026-date-time-philadelphia-moon-20261220.html",
-          "published_at": "2026-12-20T21:01:00+00:00"
-        },
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Winter solstice brings longest night before Christmas supermoon",
-          "url": "https://www.stltoday.com/life-entertainment/nation-world/article_ccfb471a-d3bf-5a8b-8e5a-8f2c96e6891c.html",
-          "published_at": "2026-12-20T19:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Winter solstice brings longest night before Christmas supermoon",
-          "url": "https://buffalonews.com/life-entertainment/nation-world/article_13400205-d046-59b9-8979-2c1b631d1316.html",
-          "published_at": "2026-12-20T19:30:00+00:00"
+          "source": "The Guardian World",
+          "title": "China confirms first Mers virus cases since 2015, including one death",
+          "url": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death",
+          "published_at": "2026-12-21T05:58:56+00:00"
         }
       ]
     },
@@ -1597,7 +1609,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-21T04:51:16+00:00",
-      "updated_at": "2026-12-21T06:51:55.595324+00:00",
+      "updated_at": "2026-12-21T09:44:56.049161+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1614,8 +1626,8 @@
       ]
     },
     {
-      "id": "8e5c7cce0c3a105c",
-      "signature": "8e5c7cce0c3a105c",
+      "id": "769492c90f2bed96",
+      "signature": "769492c90f2bed96",
       "labels": [
         "複数社一致"
       ],
@@ -1627,159 +1639,7 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "US Senate passes chip export controls amid Nvidia scandal",
-      "source_count": 2,
-      "regions": [
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-21T01:46:28+00:00",
-      "updated_at": "2026-12-21T06:51:55.595338+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "US Senate passes chip export controls amid Nvidia scandal",
-          "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
-          "published_at": "2026-12-21T01:46:28+00:00"
-        },
-        {
-          "source": "The Guardian World",
-          "title": "US Senate passes export-control bill amid Nvidia concerns",
-          "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
-          "published_at": "2026-12-21T00:19:42+00:00"
-        }
-      ]
-    },
-    {
-      "id": "c278b49432592c34",
-      "signature": "c278b49432592c34",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Defense bill fails to advance despite a 6-decade streak of passage in Congress",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-20T21:24:38+00:00",
-      "updated_at": "2026-12-21T06:51:55.595351+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "Defense bill fails to advance despite a 6-decade streak of passage in Congress",
-          "url": "https://www.adn.com/nation-world/2026/12/20/defense-bill-fails-to-advance-despite-a-6-decade-streak-of-passage-in-congress/",
-          "published_at": "2026-12-20T21:24:38+00:00"
-        },
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Defense bill fails to advance despite a 6-decade streak of passage in Congress",
-          "url": "https://www.inquirer.com/wires/ap/senate-fails-advance-defense-policy-bill-iran-war-20261220.html",
-          "published_at": "2026-12-20T20:38:01+00:00"
-        }
-      ]
-    },
-    {
-      "id": "35f33fb6033fffa0",
-      "signature": "35f33fb6033fffa0",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "The PCSA's international roster cap has been described as an 'act of discrimination'. What's in it?",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-20T20:45:00+00:00",
-      "updated_at": "2026-12-21T06:51:55.595363+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "The PCSA's international roster cap has been described as an 'act of discrimination'. What's in it?",
-          "url": "https://www.stltoday.com/sports/article_be164e42-5c26-56d6-b8ec-776feef39e24.html",
-          "published_at": "2026-12-20T20:45:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "The PCSA's international roster cap has been described as an 'act of discrimination'. What's in it?",
-          "url": "https://buffalonews.com/sports/article_2d4e86d5-ff09-56ab-8b85-a9643eb50de9.html",
-          "published_at": "2026-12-20T20:45:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "5e0c75c90a2e4fe8",
-      "signature": "5e0c75c90a2e4fe8",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Planned US data center gas plants surge 76%, report says",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-20T20:30:00+00:00",
-      "updated_at": "2026-12-21T06:51:55.595378+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Planned US data center gas plants surge 76%, report says",
-          "url": "https://www.stltoday.com/news/nation-world/business/article_ea5463c4-e8db-5239-9201-3d302f02c17f.html",
-          "published_at": "2026-12-20T20:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Planned US data center gas plants surge 76%, report says",
-          "url": "https://buffalonews.com/news/nation-world/business/article_5ed268f3-aca2-5810-83a5-10060b0378ce.html",
-          "published_at": "2026-12-20T20:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "98ea10b1a903b67d",
-      "signature": "98ea10b1a903b67d",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "U.S. military kills 4 in strike on alleged drug boat in Caribbean while 3 survive in eastern Pacific",
+      "title": "US Senate confirms more than 100 Trump nominees before GOP loses majority",
       "source_count": 2,
       "regions": [
         "アメリカ",
@@ -1787,26 +1647,26 @@
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-20T20:29:25+00:00",
-      "updated_at": "2026-12-21T06:51:55.595391+00:00",
+      "latest_at": "2026-12-21T01:19:57+00:00",
+      "updated_at": "2026-12-21T09:44:56.049173+00:00",
       "sources": [
         {
-          "source": "The Philadelphia Inquirer",
-          "title": "U.S. military kills 4 in strike on alleged drug boat in Caribbean while 3 survive in eastern Pacific",
-          "url": "https://www.inquirer.com/news/nation-world/boat-strikes-alleged-drug-cartels-us-military-trump-20261220.html",
-          "published_at": "2026-12-20T20:29:25+00:00"
+          "source": "Al Jazeera English",
+          "title": "US Senate confirms more than 100 Trump nominees before GOP loses majority",
+          "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority?traffic_source=rss",
+          "published_at": "2026-12-21T01:19:57+00:00"
         },
         {
-          "source": "Al Jazeera English",
-          "title": "US strike on alleged drug boat in Caribbean kills four",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss",
-          "published_at": "2026-12-20T04:32:33+00:00"
+          "source": "Anchorage Daily News",
+          "title": "Senate confirms more than 100 Trump nominees in one of the Republican majority’s final acts",
+          "url": "https://www.adn.com/nation-world/2026/12/20/senate-confirms-more-than-100-trump-nominees-in-one-of-the-republican-majoritys-final-acts/",
+          "published_at": "2026-12-20T21:07:32+00:00"
         }
       ]
     },
     {
-      "id": "770a62397bb5b130",
-      "signature": "770a62397bb5b130",
+      "id": "68189f55b1ffb59e",
+      "signature": "68189f55b1ffb59e",
       "labels": [
         "複数社一致"
       ],
@@ -1818,27 +1678,66 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "NFL's 13 most disappointing players in 2026, including five QBs",
+      "title": "NYC hospital fires doctor after dozens of pregnant patients were prescribed drugs without consent",
       "source_count": 2,
       "regions": [
         "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-20T18:30:00+00:00",
-      "updated_at": "2026-12-21T06:51:55.595405+00:00",
+      "latest_at": "2026-12-21T01:14:03+00:00",
+      "updated_at": "2026-12-21T09:44:56.049183+00:00",
       "sources": [
         {
-          "source": "St. Louis Post-Dispatch",
-          "title": "NFL's 13 most disappointing players in 2026, including five QBs",
-          "url": "https://www.stltoday.com/sports/professional/nfl/article_cad4762e-b9da-5b1d-b587-36f1cd745edb.html",
-          "published_at": "2026-12-20T18:30:00+00:00"
+          "source": "The Seattle Times",
+          "title": "NYC hospital fires doctor after dozens of pregnant patients were prescribed drugs without consent",
+          "url": "https://www.seattletimes.com/seattle-news/health/nyc-hospital-fires-doctor-after-dozens-of-pregnant-patients-were-prescribed-drugs-without-consent/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_seattle-news",
+          "published_at": "2026-12-21T01:14:03+00:00"
         },
         {
-          "source": "The Buffalo News",
-          "title": "NFL's 13 most disappointing players in 2026, including five QBs",
-          "url": "https://buffalonews.com/sports/professional/nfl/article_5f87fc1f-2adc-57ce-b405-c0b5997d09b6.html",
-          "published_at": "2026-12-20T18:30:00+00:00"
+          "source": "Bangor Daily News",
+          "title": "NYC hospital fires doctor after dozens of pregnant patients were prescribed drugs without consent",
+          "url": "https://www.bangordailynews.com/2026/12/20/nation/nyc-hospital-fires-doctor-after-dozens-of-pregnant-patients-were-prescribed-drugs-without-consent/",
+          "published_at": "2026-12-21T01:13:36+00:00"
+        }
+      ]
+    },
+    {
+      "id": "14dbffaea09594d4",
+      "signature": "14dbffaea09594d4",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Upstate New York governments sue Trump over renaming Lake Ontario",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-20T23:47:09+00:00",
+      "updated_at": "2026-12-21T09:44:56.049193+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "Upstate New York governments sue Trump over renaming Lake Ontario",
+          "url": "https://www.adn.com/nation-world/2026/12/20/upstate-new-york-governments-sue-trump-over-renaming-lake-ontario/",
+          "published_at": "2026-12-20T23:47:09+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Local New York governments sue Trump over Lake Ontario name change",
+          "url": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
+          "published_at": "2026-12-20T20:40:02+00:00"
         }
       ]
     },
@@ -1865,7 +1764,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-20T18:09:55+00:00",
-      "updated_at": "2026-12-21T06:51:55.595419+00:00",
+      "updated_at": "2026-12-21T09:44:56.049203+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1904,7 +1803,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-20T13:05:44+00:00",
-      "updated_at": "2026-12-21T06:51:55.595432+00:00",
+      "updated_at": "2026-12-21T09:44:56.049213+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1942,7 +1841,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T08:55:02+00:00",
-      "updated_at": "2026-12-21T06:51:55.595449+00:00",
+      "updated_at": "2026-12-21T09:44:56.049226+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1987,7 +1886,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T01:08:07+00:00",
-      "updated_at": "2026-12-21T06:51:55.595462+00:00",
+      "updated_at": "2026-12-21T09:44:56.049236+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -2026,7 +1925,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T00:43:17+00:00",
-      "updated_at": "2026-12-21T06:51:55.595474+00:00",
+      "updated_at": "2026-12-21T09:44:56.049245+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -2039,45 +1938,6 @@
           "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
           "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-18T21:18:24+00:00"
-        }
-      ]
-    },
-    {
-      "id": "7597d196359e8265",
-      "signature": "7597d196359e8265",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
-      "source_count": 2,
-      "regions": [
-        "ヨーロッパ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-18T16:24:32+00:00",
-      "updated_at": "2026-12-21T06:51:55.595502+00:00",
-      "sources": [
-        {
-          "source": "BBC Europe",
-          "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
-          "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-18T16:24:32+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Boat sinks off Italy’s Lampedusa killing at least 15 migrants",
-          "url": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants?traffic_source=rss",
-          "published_at": "2026-12-18T14:55:45+00:00"
         }
       ]
     }
