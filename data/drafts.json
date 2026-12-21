@@ -1,63 +1,13 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-21T00:36:43.404285+00:00",
+  "generated_at": "2026-12-21T03:42:45.810577+00:00",
   "api_usage": {
     "date": "2026-12-21",
-    "calls": 12,
+    "calls": 20,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 51,
+  "count": 52,
   "drafts": [
-    {
-      "id": "dcf487049a9ef0b4",
-      "signature": "dcf487049a9ef0b4",
-      "labels": [
-        "複数社一致",
-        "食い違いあり"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "新気候基金、5カ国に対し8,400万ドルの第1陣を承認",
-      "summary_ja": "国連の気候変動に関する損失と損害のための基金から、アルメニア、ソマリア、ジャマイカ、コートジボワール、バヌアツの5カ国に対して初の資金が配分されることが決定した。選出は119カ国の中から行われ、承認された資金は8,400万ドル規模となっている。しかし、活動家らによれば、この支援額は需要の3％未満にしか満たないとされている。",
-      "check": {
-        "agreed": [
-          "対象となった5カ国がアルメニア、ソマリア、ジャマイカ、コートジボワール、バヌアツであること",
-          "新規の気候関連の基金（国連の損失と損害基金）から最初の資金が支給されること"
-        ],
-        "discrepancies": [
-          "Al Jazeera Englishは「8,400万ドルの第1陣」および「需要の3％未満」であると報じているが、BBC Africaの概要には具体的な金額や需要の割合についての記載がない"
-        ],
-        "unconfirmed": [
-          "資金を申請した総国数が119カ国であることの正確性（Al Jazeeraの概要には直接記載されていない）",
-          "基金の総需要額や具体的な拠出の背景に関する詳細"
-        ]
-      },
-      "title": "New climate fund approves first tranche of $84m for five countries",
-      "source_count": 2,
-      "regions": [
-        "アフリカ",
-        "世界"
-      ],
-      "countries": [
-        "Armenia"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-17T23:59:52+00:00",
-      "updated_at": "2026-12-21T00:36:34.287318+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "New climate fund approves first tranche of $84m for five countries",
-          "url": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss",
-          "published_at": "2026-12-17T23:59:52+00:00"
-        },
-        {
-          "source": "BBC Africa",
-          "title": "Five countries first to receive cash from UN loss and damage climate fund",
-          "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-17T16:38:34+00:00"
-        }
-      ]
-    },
     {
       "id": "39e99de966a97743",
       "signature": "39e99de966a97743",
@@ -89,7 +39,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T00:10:26+00:00",
-      "updated_at": "2026-12-21T00:36:34.287358+00:00",
+      "updated_at": "2026-12-21T03:42:24.741945+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -131,7 +81,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T23:32:15+00:00",
-      "updated_at": "2026-12-21T00:36:36.162535+00:00",
+      "updated_at": "2026-12-21T03:42:24.741989+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -171,7 +121,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T21:16:55+00:00",
-      "updated_at": "2026-12-21T00:36:37.309042+00:00",
+      "updated_at": "2026-12-21T03:42:24.742008+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -213,7 +163,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T21:04:00+00:00",
-      "updated_at": "2026-12-21T00:36:38.659477+00:00",
+      "updated_at": "2026-12-21T03:42:24.742025+00:00",
       "sources": [
         {
           "source": "Wisconsin State Journal",
@@ -254,7 +204,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T16:39:47+00:00",
-      "updated_at": "2026-12-21T00:36:40.417432+00:00",
+      "updated_at": "2026-12-21T03:42:24.742041+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -295,7 +245,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T14:51:39+00:00",
-      "updated_at": "2026-12-21T00:36:41.642070+00:00",
+      "updated_at": "2026-12-21T03:42:24.742055+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -311,13 +261,19 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "コーチとセラピストの違いとは？ | セラピストの視点",
+      "summary_ja": "セラピストのジョーダン・アラム氏によれば、コーチングやピアサポート、スピリチュアルなカウンセリングは、治療的な関係性における有益な補足となる可能性があるという。この記事では、セラピストの立場から両者の違いや関わり方について述べられている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "コーチングとセラピスト（または治療的関係）の異同について論じられている点",
+          "著者としてジョーダン・アラム（Jordan Alam）というセラピストが関わっている点"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "コーチングとセラピストの具体的な役割の違いについての詳細な定義",
+          "他の専門職との具体的な連携方法"
+        ]
       },
       "title": "How is a coach different from a therapist? | The therapist is in",
       "source_count": 1,
@@ -329,7 +285,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T14:00:00+00:00",
-      "updated_at": "2026-12-21T00:36:43.403707+00:00",
+      "updated_at": "2026-12-21T03:42:24.742068+00:00",
       "sources": [
         {
           "source": "The Seattle Times",
@@ -345,13 +301,20 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "モルディブ、チャゴス諸島に対する歴史的権利を示す文書を保有していると表明",
+      "summary_ja": "モルディブ政府が、チャゴス諸島に対する歴史的権利を裏付ける主張をしていると報じられている。同政府は16世紀にさかのぼる文書を公開したとされる。この文書が当該地域の権利に関する主張を支持するものだと、政府側は述べている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "モルディブ政府がチャゴス諸島に対する歴史的権利を示す文書を保有していると主張している点",
+          "16世紀にさかのぼる文書が公開された点",
+          "公開された文書が歴史的権利の主張を裏付けるものであると政府がしている点"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "公開された16世紀の文書が法的な歴史的権利として妥当であるかどうか",
+          "この主張に対して他国や国際機関がどのような反応を示しているか"
+        ]
       },
       "title": "Maldives says it has documents showing historic claim to Chagos Islands",
       "source_count": 1,
@@ -363,7 +326,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T13:11:23+00:00",
-      "updated_at": "2026-12-21T00:36:43.403736+00:00",
+      "updated_at": "2026-12-21T03:42:28.215155+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -379,13 +342,20 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "レバノンの権力闘争が激化する中、ヒズボラが政府庁舎近くで集会を開催",
+      "summary_ja": "レバノンの首都ベイルートの رياض الصلح 広場（リヤド・エル・ソルヒ広場）において、ヒズボラの支持者らが集会を行った。この集会は、ヒズボラの事務局長であるナイーム・カセム氏によるテレビ演説を前に実施されたものである。現在、レバノン国内では権力闘争が激化している状況にあると報じられている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "ヒズボラの支持者が政府庁舎近く（リヤド・エル・ソルヒ広場）で集会を行った点",
+          "ヒズボラの事務局長であるナイーム・カセム氏によるテレビ演説が予定されている（または行われる）点",
+          "レバノン国内で権力闘争が激化している点"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "ナイーム・カセム氏のテレビ演説の内容や具体的な発言",
+          "集会に参加した正確な人数や、その後の治安状況の推移"
+        ]
       },
       "title": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
       "source_count": 1,
@@ -397,7 +367,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T11:22:57+00:00",
-      "updated_at": "2026-12-21T00:36:43.403766+00:00",
+      "updated_at": "2026-12-21T03:42:31.484752+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -413,13 +383,20 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "弱体化したが消滅せず？レバノンが直面するヒズボラの将来",
+      "summary_ja": "レバノンにおいてヒズボラの将来を巡る議論が報じられている。支持派は、ヒズボラが国家の空白を埋めてきたと主張している。一方で批判派は、同組織が国家の取り組みを損ねてきたと主張している。レバノン国内では、このようにヒズボラの存在や役割に対する評価が分かれている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "レバノンにおいてヒズボラの将来や役割について議論や見解の対立が生じている点",
+          "支持派がヒズボラによる国家の空白の埋め合わせを主張している点",
+          "批判派がヒズボラによる国家の取り組みへの悪影響を主張している点"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "ヒズボラの具体的な組織の現状や今後の動向",
+          "レバノン国内における支持派と批判派それぞれの具体的な勢力図や今後の対応"
+        ]
       },
       "title": "Weakened but not finished? Lebanon grapples with Hezbollah’s future",
       "source_count": 1,
@@ -431,7 +408,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T11:22:43+00:00",
-      "updated_at": "2026-12-21T00:36:43.403777+00:00",
+      "updated_at": "2026-12-21T03:42:35.367534+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -447,13 +424,19 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "戦争と貧困がイエメンの妊婦の命を危険にさらす",
+      "summary_ja": "紛争の激化と経済的課題の継続に伴い、多くの女性が妊婦健診などのケアにアクセスできなくなっていると報じられている。戦争と貧困が原因で、妊婦の生活が危険にさらされている状態にあるという。記事では、こうした状況下で女性たちが医療を受けられない現状について伝えられている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "イエメンにおいて戦争と貧困が妊婦の命を危険にさらしている点",
+          "紛争の激化と経済的課題の継続により、多くの女性が十分なケアを受けられない点"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "影響を受けている具体的な妊婦の人数や地域",
+          "今後予定されている具体的な支援策の有無"
+        ]
       },
       "title": "War and poverty put pregnant women’s lives at risk in Yemen",
       "source_count": 1,
@@ -465,7 +448,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T10:01:03+00:00",
-      "updated_at": "2026-12-21T00:36:43.403786+00:00",
+      "updated_at": "2026-12-21T03:42:39.466394+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -481,13 +464,20 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "エクアドルで大雨による強力な土石流が発生",
+      "summary_ja": "エクアドルにおいて、激しい大雨により道路や家屋が流される土石流が発生したと報じられている。この災害を受け、救助隊員らは生存者の捜索にあたっている。現時点では人的・物的被害の具体的な規模に関する詳細な数字は報じられていない。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "エクアドルで大雨が発生したこと",
+          "強力な土石流が起きたこと",
+          "救助作業員が生存者の捜索を行っていること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "被害の正確な規模や死傷者数",
+          "土石流が発生した具体的な地域や日時"
+        ]
       },
       "title": "Heavy rain triggers powerful mudslide in Ecuador",
       "source_count": 1,
@@ -499,7 +489,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T06:26:42+00:00",
-      "updated_at": "2026-12-21T00:36:43.403795+00:00",
+      "updated_at": "2026-12-21T03:42:43.272843+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -540,7 +530,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T06:00:59+00:00",
-      "updated_at": "2026-12-21T00:36:43.403804+00:00",
+      "updated_at": "2026-12-21T03:42:45.809961+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -581,7 +571,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T00:54:42+00:00",
-      "updated_at": "2026-12-21T00:36:43.403815+00:00",
+      "updated_at": "2026-12-21T03:42:45.809998+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -621,7 +611,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T00:00:26+00:00",
-      "updated_at": "2026-12-21T00:36:43.403824+00:00",
+      "updated_at": "2026-12-21T03:42:45.810012+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -662,7 +652,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T20:02:06+00:00",
-      "updated_at": "2026-12-21T00:36:43.403840+00:00",
+      "updated_at": "2026-12-21T03:42:45.810031+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -709,7 +699,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T18:33:08+00:00",
-      "updated_at": "2026-12-21T00:36:43.403851+00:00",
+      "updated_at": "2026-12-21T03:42:45.810045+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -751,7 +741,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T15:45:05+00:00",
-      "updated_at": "2026-12-21T00:36:43.403860+00:00",
+      "updated_at": "2026-12-21T03:42:45.810057+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -791,7 +781,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T13:41:45+00:00",
-      "updated_at": "2026-12-21T00:36:43.403871+00:00",
+      "updated_at": "2026-12-21T03:42:45.810069+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -832,7 +822,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T11:20:58+00:00",
-      "updated_at": "2026-12-21T00:36:43.403880+00:00",
+      "updated_at": "2026-12-21T03:42:45.810083+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -874,7 +864,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T10:17:20+00:00",
-      "updated_at": "2026-12-21T00:36:43.403889+00:00",
+      "updated_at": "2026-12-21T03:42:45.810096+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -914,7 +904,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T07:16:03+00:00",
-      "updated_at": "2026-12-21T00:36:43.403898+00:00",
+      "updated_at": "2026-12-21T03:42:45.810108+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -957,7 +947,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T06:49:56+00:00",
-      "updated_at": "2026-12-21T00:36:43.403908+00:00",
+      "updated_at": "2026-12-21T03:42:45.810120+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -999,7 +989,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T03:16:04+00:00",
-      "updated_at": "2026-12-21T00:36:43.403918+00:00",
+      "updated_at": "2026-12-21T03:42:45.810133+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1037,7 +1027,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T21:34:12+00:00",
-      "updated_at": "2026-12-21T00:36:43.403930+00:00",
+      "updated_at": "2026-12-21T03:42:45.810145+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1078,7 +1068,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T20:06:01+00:00",
-      "updated_at": "2026-12-21T00:36:43.403940+00:00",
+      "updated_at": "2026-12-21T03:42:45.810157+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1119,7 +1109,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T19:57:35+00:00",
-      "updated_at": "2026-12-21T00:36:43.403950+00:00",
+      "updated_at": "2026-12-21T03:42:45.810169+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1161,7 +1151,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T17:58:54+00:00",
-      "updated_at": "2026-12-21T00:36:43.403960+00:00",
+      "updated_at": "2026-12-21T03:42:45.810181+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1202,7 +1192,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T11:00:06+00:00",
-      "updated_at": "2026-12-21T00:36:43.403970+00:00",
+      "updated_at": "2026-12-21T03:42:45.810192+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1243,7 +1233,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T09:34:04+00:00",
-      "updated_at": "2026-12-21T00:36:43.403979+00:00",
+      "updated_at": "2026-12-21T03:42:45.810204+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1284,13 +1274,47 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T03:11:46+00:00",
-      "updated_at": "2026-12-21T00:36:43.403989+00:00",
+      "updated_at": "2026-12-21T03:42:45.810216+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Zimbabwe’s diamond crisis leaves workers unpaid and families struggling",
           "url": "https://www.aljazeera.com/news/2026/12/18/zimbabwes-diamond-crisis-leaves-workers-unpaid-and-families-struggling?traffic_source=rss",
           "published_at": "2026-12-18T03:11:46+00:00"
+        }
+      ]
+    },
+    {
+      "id": "2f4fa3addb930933",
+      "signature": "2f4fa3addb930933",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Five countries first to receive cash from UN loss and damage climate fund",
+      "source_count": 1,
+      "regions": [
+        "アフリカ"
+      ],
+      "countries": [
+        "Armenia"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-17T16:38:34+00:00",
+      "updated_at": "2026-12-21T03:42:45.810229+00:00",
+      "sources": [
+        {
+          "source": "BBC Africa",
+          "title": "Five countries first to receive cash from UN loss and damage climate fund",
+          "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-17T16:38:34+00:00"
         }
       ]
     },
@@ -1325,7 +1349,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T09:45:09+00:00",
-      "updated_at": "2026-12-21T00:36:43.403999+00:00",
+      "updated_at": "2026-12-21T03:42:45.810241+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1365,7 +1389,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T07:38:40+00:00",
-      "updated_at": "2026-12-21T00:36:43.404008+00:00",
+      "updated_at": "2026-12-21T03:42:45.810253+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1404,7 +1428,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T17:53:53+00:00",
-      "updated_at": "2026-12-21T00:36:43.404031+00:00",
+      "updated_at": "2026-12-21T03:42:45.810265+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1437,7 +1461,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-20T23:47:09+00:00",
-      "updated_at": "2026-12-21T00:36:43.404056+00:00",
+      "updated_at": "2026-12-21T03:42:45.810294+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1466,8 +1490,53 @@
       ]
     },
     {
-      "id": "bc7f13bf61681e7f",
-      "signature": "bc7f13bf61681e7f",
+      "id": "251f227d0917ef6d",
+      "signature": "251f227d0917ef6d",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "US Senate confirms more than 100 Trump nominees before GOP loses majority",
+      "source_count": 3,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-21T01:19:57+00:00",
+      "updated_at": "2026-12-21T03:42:45.810318+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "US Senate confirms more than 100 Trump nominees before GOP loses majority",
+          "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority?traffic_source=rss",
+          "published_at": "2026-12-21T01:19:57+00:00"
+        },
+        {
+          "source": "Anchorage Daily News",
+          "title": "Senate confirms more than 100 Trump nominees in one of the Republican majority’s final acts",
+          "url": "https://www.adn.com/nation-world/2026/12/20/senate-confirms-more-than-100-trump-nominees-in-one-of-the-republican-majoritys-final-acts/",
+          "published_at": "2026-12-20T21:07:32+00:00"
+        },
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Senate confirms more than 100 Trump nominees in one of the Republican majority's final acts",
+          "url": "https://www.inquirer.com/politics/senate-confirm-trump-nominees-simple-majority-new-rules-20261220.html",
+          "published_at": "2026-12-20T18:49:15+00:00"
+        }
+      ]
+    },
+    {
+      "id": "fecaf6b726ced0dd",
+      "signature": "fecaf6b726ced0dd",
       "labels": [
         "複数社一致"
       ],
@@ -1480,14 +1549,14 @@
         "unconfirmed": []
       },
       "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
-      "source_count": 4,
+      "source_count": 3,
       "regions": [
         "アメリカ"
       ],
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-20T21:19:32+00:00",
-      "updated_at": "2026-12-21T00:36:43.404079+00:00",
+      "updated_at": "2026-12-21T03:42:45.810340+00:00",
       "sources": [
         {
           "source": "The Philadelphia Inquirer",
@@ -1506,12 +1575,6 @@
           "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
           "url": "https://www.reviewjournal.com/sports/congress-approves-sweeping-overhaul-of-college-sports-sending-it-to-trump-3929338/",
           "published_at": "2026-12-20T16:05:00+00:00"
-        },
-        {
-          "source": "Anchorage Daily News",
-          "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
-          "url": "https://www.adn.com/sports/national-sports/2026/12/20/congress-approves-sweeping-overhaul-of-college-sports-sending-it-to-trump/",
-          "published_at": "2026-12-20T13:16:55+00:00"
         }
       ]
     },
@@ -1537,7 +1600,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-20T21:01:00+00:00",
-      "updated_at": "2026-12-21T00:36:43.404097+00:00",
+      "updated_at": "2026-12-21T03:42:45.810360+00:00",
       "sources": [
         {
           "source": "The Philadelphia Inquirer",
@@ -1560,8 +1623,8 @@
       ]
     },
     {
-      "id": "40fc456e78dd382a",
-      "signature": "40fc456e78dd382a",
+      "id": "8e5c7cce0c3a105c",
+      "signature": "8e5c7cce0c3a105c",
       "labels": [
         "複数社一致"
       ],
@@ -1573,34 +1636,27 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "U.S. military kills 4 in strike on alleged drug boat in Caribbean while 3 survive in eastern Pacific",
-      "source_count": 3,
+      "title": "US Senate passes chip export controls amid Nvidia scandal",
+      "source_count": 2,
       "regions": [
-        "アメリカ",
         "世界"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-20T20:29:25+00:00",
-      "updated_at": "2026-12-21T00:36:43.404114+00:00",
+      "latest_at": "2026-12-21T01:46:28+00:00",
+      "updated_at": "2026-12-21T03:42:45.810378+00:00",
       "sources": [
         {
-          "source": "The Philadelphia Inquirer",
-          "title": "U.S. military kills 4 in strike on alleged drug boat in Caribbean while 3 survive in eastern Pacific",
-          "url": "https://www.inquirer.com/news/nation-world/boat-strikes-alleged-drug-cartels-us-military-trump-20261220.html",
-          "published_at": "2026-12-20T20:29:25+00:00"
-        },
-        {
-          "source": "Anchorage Daily News",
-          "title": "US kills 4 in strike on alleged drug boat in Caribbean; 3 survive earlier Pacific attack",
-          "url": "https://www.adn.com/nation-world/2026/12/20/us-kills-4-in-strike-on-alleged-drug-boat-in-caribbean-3-survive-earlier-pacific-attack/",
-          "published_at": "2026-12-20T13:34:27+00:00"
-        },
-        {
           "source": "Al Jazeera English",
-          "title": "US strike on alleged drug boat in Caribbean kills four",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss",
-          "published_at": "2026-12-20T04:32:33+00:00"
+          "title": "US Senate passes chip export controls amid Nvidia scandal",
+          "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
+          "published_at": "2026-12-21T01:46:28+00:00"
+        },
+        {
+          "source": "The Guardian World",
+          "title": "US Senate passes export-control bill amid Nvidia concerns",
+          "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+          "published_at": "2026-12-21T00:19:42+00:00"
         }
       ]
     },
@@ -1626,7 +1682,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-20T21:24:38+00:00",
-      "updated_at": "2026-12-21T00:36:43.404129+00:00",
+      "updated_at": "2026-12-21T03:42:45.810394+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1639,44 +1695,6 @@
           "title": "Defense bill fails to advance despite a 6-decade streak of passage in Congress",
           "url": "https://www.inquirer.com/wires/ap/senate-fails-advance-defense-policy-bill-iran-war-20261220.html",
           "published_at": "2026-12-20T20:38:01+00:00"
-        }
-      ]
-    },
-    {
-      "id": "eba9b0ef27ed7a5e",
-      "signature": "eba9b0ef27ed7a5e",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Senate confirms more than 100 Trump nominees in one of the Republican majority’s final acts",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-20T21:07:32+00:00",
-      "updated_at": "2026-12-21T00:36:43.404142+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "Senate confirms more than 100 Trump nominees in one of the Republican majority’s final acts",
-          "url": "https://www.adn.com/nation-world/2026/12/20/senate-confirms-more-than-100-trump-nominees-in-one-of-the-republican-majoritys-final-acts/",
-          "published_at": "2026-12-20T21:07:32+00:00"
-        },
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Senate confirms more than 100 Trump nominees in one of the Republican majority's final acts",
-          "url": "https://www.inquirer.com/politics/senate-confirm-trump-nominees-simple-majority-new-rules-20261220.html",
-          "published_at": "2026-12-20T18:49:15+00:00"
         }
       ]
     },
@@ -1702,7 +1720,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-20T20:45:00+00:00",
-      "updated_at": "2026-12-21T00:36:43.404154+00:00",
+      "updated_at": "2026-12-21T03:42:45.810409+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1740,7 +1758,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-20T20:30:00+00:00",
-      "updated_at": "2026-12-21T00:36:43.404166+00:00",
+      "updated_at": "2026-12-21T03:42:45.810425+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1753,6 +1771,45 @@
           "title": "Planned US data center gas plants surge 76%, report says",
           "url": "https://buffalonews.com/news/nation-world/business/article_5ed268f3-aca2-5810-83a5-10060b0378ce.html",
           "published_at": "2026-12-20T20:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "98ea10b1a903b67d",
+      "signature": "98ea10b1a903b67d",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "U.S. military kills 4 in strike on alleged drug boat in Caribbean while 3 survive in eastern Pacific",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-20T20:29:25+00:00",
+      "updated_at": "2026-12-21T03:42:45.810440+00:00",
+      "sources": [
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "U.S. military kills 4 in strike on alleged drug boat in Caribbean while 3 survive in eastern Pacific",
+          "url": "https://www.inquirer.com/news/nation-world/boat-strikes-alleged-drug-cartels-us-military-trump-20261220.html",
+          "published_at": "2026-12-20T20:29:25+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "US strike on alleged drug boat in Caribbean kills four",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss",
+          "published_at": "2026-12-20T04:32:33+00:00"
         }
       ]
     },
@@ -1778,7 +1835,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-20T18:30:00+00:00",
-      "updated_at": "2026-12-21T00:36:43.404178+00:00",
+      "updated_at": "2026-12-21T03:42:45.810455+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1817,7 +1874,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-20T18:09:55+00:00",
-      "updated_at": "2026-12-21T00:36:43.404192+00:00",
+      "updated_at": "2026-12-21T03:42:45.810472+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1855,7 +1912,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-20T14:30:00+00:00",
-      "updated_at": "2026-12-21T00:36:43.404205+00:00",
+      "updated_at": "2026-12-21T03:42:45.810488+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1872,8 +1929,8 @@
       ]
     },
     {
-      "id": "ad32aafc363f233d",
-      "signature": "ad32aafc363f233d",
+      "id": "25b4367341983b0e",
+      "signature": "25b4367341983b0e",
       "labels": [
         "複数社一致"
       ],
@@ -1894,7 +1951,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-20T13:05:44+00:00",
-      "updated_at": "2026-12-21T00:36:43.404221+00:00",
+      "updated_at": "2026-12-21T03:42:45.810504+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1907,12 +1964,6 @@
           "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
           "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-19T05:13:33+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Ukraine strikes key bridge that connects Russia with Crimea",
-          "url": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss",
-          "published_at": "2026-12-18T10:34:43+00:00"
         }
       ]
     },
@@ -1938,7 +1989,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T08:55:02+00:00",
-      "updated_at": "2026-12-21T00:36:43.404239+00:00",
+      "updated_at": "2026-12-21T03:42:45.810524+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1983,7 +2034,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T01:08:07+00:00",
-      "updated_at": "2026-12-21T00:36:43.404254+00:00",
+      "updated_at": "2026-12-21T03:42:45.810541+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -2022,7 +2073,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T00:43:17+00:00",
-      "updated_at": "2026-12-21T00:36:43.404270+00:00",
+      "updated_at": "2026-12-21T03:42:45.810556+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -2061,7 +2112,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-18T16:24:32+00:00",
-      "updated_at": "2026-12-21T00:36:43.404282+00:00",
+      "updated_at": "2026-12-21T03:42:45.810573+00:00",
       "sources": [
         {
           "source": "BBC Europe",
