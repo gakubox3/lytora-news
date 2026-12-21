@@ -1,13 +1,54 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-21T03:42:45.810577+00:00",
+  "generated_at": "2026-12-21T06:51:55.595506+00:00",
   "api_usage": {
     "date": "2026-12-21",
-    "calls": 20,
+    "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 52,
+  "count": 51,
   "drafts": [
+    {
+      "id": "0149a61b12f2d4ff",
+      "signature": "0149a61b12f2d4ff",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "エクアドルのエルニーニョ現象による洪水で死者が19人に増加",
+      "summary_ja": "エルニーニョ現象に関連する大雨により、エクアドルで洪水が発生し、死者が19人に増加したと報じられている。サンビセンテでは激しい雨により1人が行方不明となっている。また、住宅が泥や岩、がれきの下に埋もれていると伝えられている。",
+      "check": {
+        "agreed": [
+          "エクアドルでエルニーニョ現象に関連する洪水が発生している点",
+          "死者数が19人に増加した点",
+          "サンビセンテで激しい雨により住宅が泥やがれきに埋まり、行方不明者が1人出ている点"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "行方不明者の安否や捜索活動の具体的な進展",
+          "今後さらなる被害が拡大する可能性"
+        ]
+      },
+      "title": "Death toll rises to 19 in Ecuador floods linked to El Nino",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Ecuador"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-21T05:20:53+00:00",
+      "updated_at": "2026-12-21T06:51:53.444934+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Death toll rises to 19 in Ecuador floods linked to El Nino",
+          "url": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino?traffic_source=rss",
+          "published_at": "2026-12-21T05:20:53+00:00"
+        }
+      ]
+    },
     {
       "id": "39e99de966a97743",
       "signature": "39e99de966a97743",
@@ -39,7 +80,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T00:10:26+00:00",
-      "updated_at": "2026-12-21T03:42:24.741945+00:00",
+      "updated_at": "2026-12-21T06:51:54.627984+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -81,7 +122,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T23:32:15+00:00",
-      "updated_at": "2026-12-21T03:42:24.741989+00:00",
+      "updated_at": "2026-12-21T06:51:54.628016+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -121,7 +162,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T21:16:55+00:00",
-      "updated_at": "2026-12-21T03:42:24.742008+00:00",
+      "updated_at": "2026-12-21T06:51:54.628031+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -163,13 +204,52 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T21:04:00+00:00",
-      "updated_at": "2026-12-21T03:42:24.742025+00:00",
+      "updated_at": "2026-12-21T06:51:54.628043+00:00",
       "sources": [
         {
           "source": "Wisconsin State Journal",
           "title": "Jordan Love's legs, defense deliver as Packers put Dolphins away",
           "url": "https://madison.com/sports/professional/nfl/packers/article_5f7bc6cf-db5d-4b8e-81e1-6da83d031877.html",
           "published_at": "2026-12-20T21:04:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "92e5b90490cda435",
+      "signature": "92e5b90490cda435",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "マイアミ、テキサス、アイオワ、BYUが1回戦勝利でCFP準々決勝へ進出",
+      "summary_ja": "マイアミ、テキサス、アイオワ、BYUが1回戦で勝利を収め、CFP準々決勝への進出を果たしたと報じられている。残る8チームはジョージア、ユタ、ノートルダム、ウェイクフォレスト、テキサス、マイアミ、BYU、アイオワであると伝えられている。この記事の公開日時は2026年12月20日である。",
+      "check": {
+        "agreed": [
+          "マイアミ、テキサス、アイオワ、BYUが1回戦の勝利によりCFP準々決勝へ進出したこと",
+          "残る8チームにジョージア、ユタ、ノートルダム、ウェイクフォレスト、テキサス、マイアミ、BYU、アイオワが含まれていること"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "報道内容が客観的な事実であるかどうか"
+        ]
+      },
+      "title": "Miami, Texas, Iowa, BYU advance to CFP quarterfinals after first-round victories",
+      "source_count": 1,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [
+        "Georgia"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-20T18:02:00+00:00",
+      "updated_at": "2026-12-21T06:51:54.628055+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "Miami, Texas, Iowa, BYU advance to CFP quarterfinals after first-round victories",
+          "url": "https://www.adn.com/sports/national-sports/2026/12/20/miami-texas-iowa-byu-advance-to-cfp-quarterfinals-after-first-round-victories/",
+          "published_at": "2026-12-20T18:02:00+00:00"
         }
       ]
     },
@@ -204,7 +284,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T16:39:47+00:00",
-      "updated_at": "2026-12-21T03:42:24.742041+00:00",
+      "updated_at": "2026-12-21T06:51:55.594896+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -245,53 +325,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T14:51:39+00:00",
-      "updated_at": "2026-12-21T03:42:24.742055+00:00",
+      "updated_at": "2026-12-21T06:51:55.594963+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Nine Months of Lies",
           "url": "https://www.aljazeera.com/video/people-power/2026/12/20/nine-months-of-lies?traffic_source=rss",
           "published_at": "2026-12-20T14:51:39+00:00"
-        }
-      ]
-    },
-    {
-      "id": "ec88b48d52f466a0",
-      "signature": "ec88b48d52f466a0",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "コーチとセラピストの違いとは？ | セラピストの視点",
-      "summary_ja": "セラピストのジョーダン・アラム氏によれば、コーチングやピアサポート、スピリチュアルなカウンセリングは、治療的な関係性における有益な補足となる可能性があるという。この記事では、セラピストの立場から両者の違いや関わり方について述べられている。",
-      "check": {
-        "agreed": [
-          "コーチングとセラピスト（または治療的関係）の異同について論じられている点",
-          "著者としてジョーダン・アラム（Jordan Alam）というセラピストが関わっている点"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "コーチングとセラピストの具体的な役割の違いについての詳細な定義",
-          "他の専門職との具体的な連携方法"
-        ]
-      },
-      "title": "How is a coach different from a therapist? | The therapist is in",
-      "source_count": 1,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [
-        "Jordan"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-20T14:00:00+00:00",
-      "updated_at": "2026-12-21T03:42:24.742068+00:00",
-      "sources": [
-        {
-          "source": "The Seattle Times",
-          "title": "How is a coach different from a therapist? | The therapist is in",
-          "url": "https://www.seattletimes.com/seattle-news/mental-health/how-is-a-coach-different-from-a-therapist-the-therapist-is-in/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_seattle-news",
-          "published_at": "2026-12-20T14:00:00+00:00"
         }
       ]
     },
@@ -326,7 +366,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T13:11:23+00:00",
-      "updated_at": "2026-12-21T03:42:28.215155+00:00",
+      "updated_at": "2026-12-21T06:51:55.594977+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -367,7 +407,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T11:22:57+00:00",
-      "updated_at": "2026-12-21T03:42:31.484752+00:00",
+      "updated_at": "2026-12-21T06:51:55.594990+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -408,7 +448,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T11:22:43+00:00",
-      "updated_at": "2026-12-21T03:42:35.367534+00:00",
+      "updated_at": "2026-12-21T06:51:55.595001+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -448,7 +488,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T10:01:03+00:00",
-      "updated_at": "2026-12-21T03:42:39.466394+00:00",
+      "updated_at": "2026-12-21T06:51:55.595011+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -489,7 +529,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T06:26:42+00:00",
-      "updated_at": "2026-12-21T03:42:43.272843+00:00",
+      "updated_at": "2026-12-21T06:51:55.595021+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -530,7 +570,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T06:00:59+00:00",
-      "updated_at": "2026-12-21T03:42:45.809961+00:00",
+      "updated_at": "2026-12-21T06:51:55.595031+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -571,7 +611,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T00:54:42+00:00",
-      "updated_at": "2026-12-21T03:42:45.809998+00:00",
+      "updated_at": "2026-12-21T06:51:55.595041+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -611,7 +651,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T00:00:26+00:00",
-      "updated_at": "2026-12-21T03:42:45.810012+00:00",
+      "updated_at": "2026-12-21T06:51:55.595052+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -652,7 +692,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T20:02:06+00:00",
-      "updated_at": "2026-12-21T03:42:45.810031+00:00",
+      "updated_at": "2026-12-21T06:51:55.595067+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -699,7 +739,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T18:33:08+00:00",
-      "updated_at": "2026-12-21T03:42:45.810045+00:00",
+      "updated_at": "2026-12-21T06:51:55.595078+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -741,7 +781,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T15:45:05+00:00",
-      "updated_at": "2026-12-21T03:42:45.810057+00:00",
+      "updated_at": "2026-12-21T06:51:55.595088+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -781,7 +821,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T13:41:45+00:00",
-      "updated_at": "2026-12-21T03:42:45.810069+00:00",
+      "updated_at": "2026-12-21T06:51:55.595097+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -822,7 +862,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T11:20:58+00:00",
-      "updated_at": "2026-12-21T03:42:45.810083+00:00",
+      "updated_at": "2026-12-21T06:51:55.595106+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -864,7 +904,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T10:17:20+00:00",
-      "updated_at": "2026-12-21T03:42:45.810096+00:00",
+      "updated_at": "2026-12-21T06:51:55.595116+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -904,7 +944,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T07:16:03+00:00",
-      "updated_at": "2026-12-21T03:42:45.810108+00:00",
+      "updated_at": "2026-12-21T06:51:55.595125+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -947,7 +987,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T06:49:56+00:00",
-      "updated_at": "2026-12-21T03:42:45.810120+00:00",
+      "updated_at": "2026-12-21T06:51:55.595135+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -989,7 +1029,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T03:16:04+00:00",
-      "updated_at": "2026-12-21T03:42:45.810133+00:00",
+      "updated_at": "2026-12-21T06:51:55.595146+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1027,7 +1067,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T21:34:12+00:00",
-      "updated_at": "2026-12-21T03:42:45.810145+00:00",
+      "updated_at": "2026-12-21T06:51:55.595155+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1068,7 +1108,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T20:06:01+00:00",
-      "updated_at": "2026-12-21T03:42:45.810157+00:00",
+      "updated_at": "2026-12-21T06:51:55.595165+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1109,7 +1149,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T19:57:35+00:00",
-      "updated_at": "2026-12-21T03:42:45.810169+00:00",
+      "updated_at": "2026-12-21T06:51:55.595175+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1151,7 +1191,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T17:58:54+00:00",
-      "updated_at": "2026-12-21T03:42:45.810181+00:00",
+      "updated_at": "2026-12-21T06:51:55.595186+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1192,7 +1232,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T11:00:06+00:00",
-      "updated_at": "2026-12-21T03:42:45.810192+00:00",
+      "updated_at": "2026-12-21T06:51:55.595196+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1233,54 +1273,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T09:34:04+00:00",
-      "updated_at": "2026-12-21T03:42:45.810204+00:00",
+      "updated_at": "2026-12-21T06:51:55.595206+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "In the country that renamed Christmas, what place is left for the Church?",
           "url": "https://www.aljazeera.com/features/longform/2026/12/18/in-the-country-that-renamed-christmas-what-place-is-left-for-the-church?traffic_source=rss",
           "published_at": "2026-12-18T09:34:04+00:00"
-        }
-      ]
-    },
-    {
-      "id": "128182eecb672182",
-      "signature": "128182eecb672182",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "ジンバブエのダイヤモンド危機により、労働者が未払いとなり家族が苦境に",
-      "summary_ja": "ジンバブエのダイヤモンド危機が発生していると報じられている。未払い賃金や失業の問題が生じているという。これらが人々にどのような影響を与えているかが示されている。",
-      "check": {
-        "agreed": [
-          "ジンバブエでダイヤモンド危機が発生していること",
-          "未払い賃金や失業が発生していること",
-          "労働者やその家族が苦しい状況にあること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "危機の具体的な原因や背景の詳細",
-          "影響を受けている正確な労働者の人数や範囲"
-        ]
-      },
-      "title": "Zimbabwe’s diamond crisis leaves workers unpaid and families struggling",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Zimbabwe"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-18T03:11:46+00:00",
-      "updated_at": "2026-12-21T03:42:45.810216+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Zimbabwe’s diamond crisis leaves workers unpaid and families struggling",
-          "url": "https://www.aljazeera.com/news/2026/12/18/zimbabwes-diamond-crisis-leaves-workers-unpaid-and-families-struggling?traffic_source=rss",
-          "published_at": "2026-12-18T03:11:46+00:00"
         }
       ]
     },
@@ -1308,7 +1307,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T16:38:34+00:00",
-      "updated_at": "2026-12-21T03:42:45.810229+00:00",
+      "updated_at": "2026-12-21T06:51:55.595216+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1349,53 +1348,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T09:45:09+00:00",
-      "updated_at": "2026-12-21T03:42:45.810241+00:00",
+      "updated_at": "2026-12-21T06:51:55.595225+00:00",
       "sources": [
         {
           "source": "The Guardian World",
           "title": "Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws",
           "url": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws",
           "published_at": "2026-12-17T09:45:09+00:00"
-        }
-      ]
-    },
-    {
-      "id": "20745b8117fb77d9",
-      "signature": "20745b8117fb77d9",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "カガメ氏、ルワンダの新鉱業大臣に対するEUの制裁に反発",
-      "summary_ja": "ルワンダの新たな鉱業大臣に対する欧州連合（EU）の制裁をめぐり、カガメ氏が反発を示した。カガメ氏は制裁を一蹴し、「侮蔑」行為でありルワンダを罰しようとする試みであると述べた。",
-      "check": {
-        "agreed": [
-          "EUがルワンダの新鉱業大臣に対して制裁を科したこと",
-          "カガメ氏がその制裁に対して反発し、批判的な見解を示したこと"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "EU側の制裁の具体的な理由や背景",
-          "新鉱業大臣およびルワンダ政府による今後の具体的な対応"
-        ]
-      },
-      "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
-      "source_count": 1,
-      "regions": [
-        "ヨーロッパ"
-      ],
-      "countries": [
-        "Rwanda"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-16T07:38:40+00:00",
-      "updated_at": "2026-12-21T03:42:45.810253+00:00",
-      "sources": [
-        {
-          "source": "BBC Europe",
-          "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
-          "url": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-16T07:38:40+00:00"
         }
       ]
     },
@@ -1428,7 +1387,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T17:53:53+00:00",
-      "updated_at": "2026-12-21T03:42:45.810265+00:00",
+      "updated_at": "2026-12-21T06:51:55.595235+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1439,8 +1398,8 @@
       ]
     },
     {
-      "id": "4c1445a7af526565",
-      "signature": "4c1445a7af526565",
+      "id": "422a9aeff63e7ecd",
+      "signature": "422a9aeff63e7ecd",
       "labels": [
         "複数社一致"
       ],
@@ -1452,40 +1411,33 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Upstate New York governments sue Trump over renaming Lake Ontario",
-      "source_count": 4,
+      "title": "Frankie Valli, Four Seasons leader with enduring falsetto and ‘Jersey Boys’ inspiration, dies at 92",
+      "source_count": 3,
       "regions": [
-        "アメリカ",
-        "世界"
+        "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-20T23:47:09+00:00",
-      "updated_at": "2026-12-21T03:42:45.810294+00:00",
+      "latest_at": "2026-12-21T06:06:34+00:00",
+      "updated_at": "2026-12-21T06:51:55.595255+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
-          "title": "Upstate New York governments sue Trump over renaming Lake Ontario",
-          "url": "https://www.adn.com/nation-world/2026/12/20/upstate-new-york-governments-sue-trump-over-renaming-lake-ontario/",
-          "published_at": "2026-12-20T23:47:09+00:00"
+          "title": "Frankie Valli, Four Seasons leader with enduring falsetto and ‘Jersey Boys’ inspiration, dies at 92",
+          "url": "https://www.adn.com/arts/music/2026/12/20/frankie-valli-four-seasons-leader-with-enduring-falsetto-and-jersey-boys-inspiration-dies-at-92/",
+          "published_at": "2026-12-21T06:06:34+00:00"
         },
         {
-          "source": "Al Jazeera English",
-          "title": "Local New York governments sue Trump over Lake Ontario name change",
-          "url": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
-          "published_at": "2026-12-20T20:40:02+00:00"
+          "source": "Las Vegas Review-Journal",
+          "title": "Frankie Valli, Four Seasons leader and ‘Jersey Boys’ inspiration, dies at 92",
+          "url": "https://www.reviewjournal.com/news/nation-and-world/frankie-valli-four-seasons-leader-and-jersey-boys-inspiration-dies-at-92-3929582/",
+          "published_at": "2026-12-21T05:13:08+00:00"
         },
         {
-          "source": "The Philadelphia Inquirer",
-          "title": "Upstate New York governments sue Trump over renaming Lake Ontario",
-          "url": "https://www.inquirer.com/news/nation-world/lake-ontario-rename-america-trump-lawsuit-rochester-ny-monroe-county-20261220.html",
-          "published_at": "2026-12-20T19:51:14+00:00"
-        },
-        {
-          "source": "Bangor Daily News",
-          "title": "Upstate New York governments sue Trump over renaming Lake Ontario",
-          "url": "https://www.bangordailynews.com/2026/12/20/nation/upstate-new-york-governments-sue-trump-over-renaming-lake-ontario/",
-          "published_at": "2026-12-20T16:13:57+00:00"
+          "source": "Honolulu Star-Advertiser",
+          "title": "Frankie Valli, Four Seasons lead singer with soaring falsetto, dies at 92",
+          "url": "https://www.staradvertiser.com/2026/12/20/breaking-news/frankie-valli-four-seasons-lead-singer-with-soaring-falsetto-dies-at-92/",
+          "published_at": "2026-12-21T05:13:00+00:00"
         }
       ]
     },
@@ -1512,7 +1464,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-21T01:19:57+00:00",
-      "updated_at": "2026-12-21T03:42:45.810318+00:00",
+      "updated_at": "2026-12-21T06:51:55.595275+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1535,8 +1487,8 @@
       ]
     },
     {
-      "id": "fecaf6b726ced0dd",
-      "signature": "fecaf6b726ced0dd",
+      "id": "356636847a346aa9",
+      "signature": "356636847a346aa9",
       "labels": [
         "複数社一致"
       ],
@@ -1548,33 +1500,34 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+      "title": "Upstate New York governments sue Trump over renaming Lake Ontario",
       "source_count": 3,
       "regions": [
-        "アメリカ"
+        "アメリカ",
+        "世界"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-20T21:19:32+00:00",
-      "updated_at": "2026-12-21T03:42:45.810340+00:00",
+      "latest_at": "2026-12-20T23:47:09+00:00",
+      "updated_at": "2026-12-21T06:51:55.595293+00:00",
       "sources": [
         {
+          "source": "Anchorage Daily News",
+          "title": "Upstate New York governments sue Trump over renaming Lake Ontario",
+          "url": "https://www.adn.com/nation-world/2026/12/20/upstate-new-york-governments-sue-trump-over-renaming-lake-ontario/",
+          "published_at": "2026-12-20T23:47:09+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Local New York governments sue Trump over Lake Ontario name change",
+          "url": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
+          "published_at": "2026-12-20T20:40:02+00:00"
+        },
+        {
           "source": "The Philadelphia Inquirer",
-          "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
-          "url": "https://www.inquirer.com/news/nation-world/senate-pass-protect-college-sports-act-student-athletes-payment-foreign-players-coaches-boosters-20261220.html",
-          "published_at": "2026-12-20T21:19:32+00:00"
-        },
-        {
-          "source": "Tampa Bay Times",
-          "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
-          "url": "https://www.tampabay.com/sports/2026/12/20/congress-approves-protect-college-sports-act-donald-trump-ted-cruz-maria-cantwell/",
-          "published_at": "2026-12-20T16:29:16+00:00"
-        },
-        {
-          "source": "Las Vegas Review-Journal",
-          "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
-          "url": "https://www.reviewjournal.com/sports/congress-approves-sweeping-overhaul-of-college-sports-sending-it-to-trump-3929338/",
-          "published_at": "2026-12-20T16:05:00+00:00"
+          "title": "Upstate New York governments sue Trump over renaming Lake Ontario",
+          "url": "https://www.inquirer.com/news/nation-world/lake-ontario-rename-america-trump-lawsuit-rochester-ny-monroe-county-20261220.html",
+          "published_at": "2026-12-20T19:51:14+00:00"
         }
       ]
     },
@@ -1600,7 +1553,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-20T21:01:00+00:00",
-      "updated_at": "2026-12-21T03:42:45.810360+00:00",
+      "updated_at": "2026-12-21T06:51:55.595310+00:00",
       "sources": [
         {
           "source": "The Philadelphia Inquirer",
@@ -1619,6 +1572,44 @@
           "title": "Winter solstice brings longest night before Christmas supermoon",
           "url": "https://buffalonews.com/life-entertainment/nation-world/article_13400205-d046-59b9-8979-2c1b631d1316.html",
           "published_at": "2026-12-20T19:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "0071048ee7874dd8",
+      "signature": "0071048ee7874dd8",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "‘Extremely serious’: Anglo American mine still spilling contaminated water into Chile river, official says",
+      "source_count": 2,
+      "regions": [
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-21T04:51:16+00:00",
+      "updated_at": "2026-12-21T06:51:55.595324+00:00",
+      "sources": [
+        {
+          "source": "The Guardian World",
+          "title": "‘Extremely serious’: Anglo American mine still spilling contaminated water into Chile river, official says",
+          "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
+          "published_at": "2026-12-21T04:51:16+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Copper mine in Chile still spilling contaminated water into river",
+          "url": "https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river?traffic_source=rss",
+          "published_at": "2026-12-21T03:15:23+00:00"
         }
       ]
     },
@@ -1644,7 +1635,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-21T01:46:28+00:00",
-      "updated_at": "2026-12-21T03:42:45.810378+00:00",
+      "updated_at": "2026-12-21T06:51:55.595338+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1682,7 +1673,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-20T21:24:38+00:00",
-      "updated_at": "2026-12-21T03:42:45.810394+00:00",
+      "updated_at": "2026-12-21T06:51:55.595351+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1720,7 +1711,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-20T20:45:00+00:00",
-      "updated_at": "2026-12-21T03:42:45.810409+00:00",
+      "updated_at": "2026-12-21T06:51:55.595363+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1758,7 +1749,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-20T20:30:00+00:00",
-      "updated_at": "2026-12-21T03:42:45.810425+00:00",
+      "updated_at": "2026-12-21T06:51:55.595378+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1797,7 +1788,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-20T20:29:25+00:00",
-      "updated_at": "2026-12-21T03:42:45.810440+00:00",
+      "updated_at": "2026-12-21T06:51:55.595391+00:00",
       "sources": [
         {
           "source": "The Philadelphia Inquirer",
@@ -1835,7 +1826,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-20T18:30:00+00:00",
-      "updated_at": "2026-12-21T03:42:45.810455+00:00",
+      "updated_at": "2026-12-21T06:51:55.595405+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1874,7 +1865,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-20T18:09:55+00:00",
-      "updated_at": "2026-12-21T03:42:45.810472+00:00",
+      "updated_at": "2026-12-21T06:51:55.595419+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1887,44 +1878,6 @@
           "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
           "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-19T19:07:20+00:00"
-        }
-      ]
-    },
-    {
-      "id": "4ee9da7616ccc22c",
-      "signature": "4ee9da7616ccc22c",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "For angry Gen Z, only one thing seems certain: more trouble ahead",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-20T14:30:00+00:00",
-      "updated_at": "2026-12-21T03:42:45.810488+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "For angry Gen Z, only one thing seems certain: more trouble ahead",
-          "url": "https://www.stltoday.com/news/nation-world/article_6d47abe7-7597-5531-b327-6101befbbae4.html",
-          "published_at": "2026-12-20T14:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "For angry Gen Z, only one thing seems certain: more trouble ahead",
-          "url": "https://buffalonews.com/news/nation-world/article_ac7c5973-b86c-5adf-b167-9eb5fdc126c1.html",
-          "published_at": "2026-12-20T14:30:00+00:00"
         }
       ]
     },
@@ -1951,7 +1904,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-20T13:05:44+00:00",
-      "updated_at": "2026-12-21T03:42:45.810504+00:00",
+      "updated_at": "2026-12-21T06:51:55.595432+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1989,7 +1942,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T08:55:02+00:00",
-      "updated_at": "2026-12-21T03:42:45.810524+00:00",
+      "updated_at": "2026-12-21T06:51:55.595449+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -2034,7 +1987,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T01:08:07+00:00",
-      "updated_at": "2026-12-21T03:42:45.810541+00:00",
+      "updated_at": "2026-12-21T06:51:55.595462+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -2073,7 +2026,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T00:43:17+00:00",
-      "updated_at": "2026-12-21T03:42:45.810556+00:00",
+      "updated_at": "2026-12-21T06:51:55.595474+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -2112,7 +2065,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-18T16:24:32+00:00",
-      "updated_at": "2026-12-21T03:42:45.810573+00:00",
+      "updated_at": "2026-12-21T06:51:55.595502+00:00",
       "sources": [
         {
           "source": "BBC Europe",
