@@ -1,13 +1,54 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-21T18:25:30.798884+00:00",
+  "generated_at": "2026-12-21T21:28:17.853355+00:00",
   "api_usage": {
     "date": "2026-12-21",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 41,
+  "count": 43,
   "drafts": [
+    {
+      "id": "0a1c55f8d7153605",
+      "signature": "0a1c55f8d7153605",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Beirut port blast judge issues new arrest warrants for former senior officials",
+      "source_count": 2,
+      "regions": [
+        "世界",
+        "中東"
+      ],
+      "countries": [
+        "Lebanon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-21T17:38:19+00:00",
+      "updated_at": "2026-12-21T21:28:17.852718+00:00",
+      "sources": [
+        {
+          "source": "BBC Middle East",
+          "title": "Beirut port blast judge issues new arrest warrants for former senior officials",
+          "url": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-21T17:38:19+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Lebanon judge issues arrest warrant for ex-army chief over Beirut blast",
+          "url": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast?traffic_source=rss",
+          "published_at": "2026-12-21T08:28:59+00:00"
+        }
+      ]
+    },
     {
       "id": "620712b933972178",
       "signature": "620712b933972178",
@@ -33,7 +74,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T11:32:25+00:00",
-      "updated_at": "2026-12-21T18:25:30.798498+00:00",
+      "updated_at": "2026-12-21T21:28:17.852756+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -46,6 +87,40 @@
           "title": "Jordan to execute three men for deadly church attack, state media say",
           "url": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss",
           "published_at": "2026-12-20T00:54:42+00:00"
+        }
+      ]
+    },
+    {
+      "id": "0701d6bb333078b7",
+      "signature": "0701d6bb333078b7",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Two polar bears killed in Iceland after rare sighting in country",
+      "source_count": 1,
+      "regions": [
+        "ヨーロッパ"
+      ],
+      "countries": [
+        "Iceland"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-21T18:58:37+00:00",
+      "updated_at": "2026-12-21T21:28:17.852774+00:00",
+      "sources": [
+        {
+          "source": "BBC Europe",
+          "title": "Two polar bears killed in Iceland after rare sighting in country",
+          "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-21T18:58:37+00:00"
         }
       ]
     },
@@ -73,7 +148,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T11:59:08+00:00",
-      "updated_at": "2026-12-21T18:25:30.798528+00:00",
+      "updated_at": "2026-12-21T21:28:17.852792+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -107,7 +182,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T10:51:04+00:00",
-      "updated_at": "2026-12-21T18:25:30.798538+00:00",
+      "updated_at": "2026-12-21T21:28:17.852806+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -148,47 +223,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T09:18:33+00:00",
-      "updated_at": "2026-12-21T18:25:30.798548+00:00",
+      "updated_at": "2026-12-21T21:28:17.852822+00:00",
       "sources": [
         {
           "source": "BBC Africa",
           "title": "Maldives says it has documents showing historic claim to Chagos Islands",
           "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-21T09:18:33+00:00"
-        }
-      ]
-    },
-    {
-      "id": "245eeef9bc742098",
-      "signature": "245eeef9bc742098",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Lebanon judge issues arrest warrant for ex-army chief over Beirut blast",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Lebanon"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-21T08:28:59+00:00",
-      "updated_at": "2026-12-21T18:25:30.798557+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Lebanon judge issues arrest warrant for ex-army chief over Beirut blast",
-          "url": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast?traffic_source=rss",
-          "published_at": "2026-12-21T08:28:59+00:00"
         }
       ]
     },
@@ -216,7 +257,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T08:24:17+00:00",
-      "updated_at": "2026-12-21T18:25:30.798565+00:00",
+      "updated_at": "2026-12-21T21:28:17.852838+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -250,7 +291,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T07:58:14+00:00",
-      "updated_at": "2026-12-21T18:25:30.798574+00:00",
+      "updated_at": "2026-12-21T21:28:17.852854+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -291,7 +332,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T05:20:53+00:00",
-      "updated_at": "2026-12-21T18:25:30.798585+00:00",
+      "updated_at": "2026-12-21T21:28:17.852868+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -332,7 +373,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T00:10:26+00:00",
-      "updated_at": "2026-12-21T18:25:30.798594+00:00",
+      "updated_at": "2026-12-21T21:28:17.852881+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -374,7 +415,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T23:32:15+00:00",
-      "updated_at": "2026-12-21T18:25:30.798603+00:00",
+      "updated_at": "2026-12-21T21:28:17.852894+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -414,7 +455,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T21:16:55+00:00",
-      "updated_at": "2026-12-21T18:25:30.798611+00:00",
+      "updated_at": "2026-12-21T21:28:17.852907+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -455,7 +496,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T16:39:47+00:00",
-      "updated_at": "2026-12-21T18:25:30.798618+00:00",
+      "updated_at": "2026-12-21T21:28:17.852919+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -496,7 +537,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T14:51:39+00:00",
-      "updated_at": "2026-12-21T18:25:30.798626+00:00",
+      "updated_at": "2026-12-21T21:28:17.852931+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -537,7 +578,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T11:22:57+00:00",
-      "updated_at": "2026-12-21T18:25:30.798633+00:00",
+      "updated_at": "2026-12-21T21:28:17.852943+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -578,7 +619,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T11:22:43+00:00",
-      "updated_at": "2026-12-21T18:25:30.798640+00:00",
+      "updated_at": "2026-12-21T21:28:17.852956+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -618,7 +659,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T10:01:03+00:00",
-      "updated_at": "2026-12-21T18:25:30.798647+00:00",
+      "updated_at": "2026-12-21T21:28:17.852968+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -659,7 +700,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T06:26:42+00:00",
-      "updated_at": "2026-12-21T18:25:30.798654+00:00",
+      "updated_at": "2026-12-21T21:28:17.852981+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -700,7 +741,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T06:00:59+00:00",
-      "updated_at": "2026-12-21T18:25:30.798662+00:00",
+      "updated_at": "2026-12-21T21:28:17.852993+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -740,7 +781,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T00:00:26+00:00",
-      "updated_at": "2026-12-21T18:25:30.798668+00:00",
+      "updated_at": "2026-12-21T21:28:17.853004+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -781,7 +822,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T20:02:06+00:00",
-      "updated_at": "2026-12-21T18:25:30.798679+00:00",
+      "updated_at": "2026-12-21T21:28:17.853022+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -828,7 +869,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T18:33:08+00:00",
-      "updated_at": "2026-12-21T18:25:30.798688+00:00",
+      "updated_at": "2026-12-21T21:28:17.853035+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -870,7 +911,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T15:45:05+00:00",
-      "updated_at": "2026-12-21T18:25:30.798695+00:00",
+      "updated_at": "2026-12-21T21:28:17.853047+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -910,7 +951,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T13:41:45+00:00",
-      "updated_at": "2026-12-21T18:25:30.798702+00:00",
+      "updated_at": "2026-12-21T21:28:17.853058+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -951,7 +992,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T11:20:58+00:00",
-      "updated_at": "2026-12-21T18:25:30.798730+00:00",
+      "updated_at": "2026-12-21T21:28:17.853070+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -993,7 +1034,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T10:17:20+00:00",
-      "updated_at": "2026-12-21T18:25:30.798738+00:00",
+      "updated_at": "2026-12-21T21:28:17.853082+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1033,7 +1074,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T07:16:03+00:00",
-      "updated_at": "2026-12-21T18:25:30.798744+00:00",
+      "updated_at": "2026-12-21T21:28:17.853094+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1076,7 +1117,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T06:49:56+00:00",
-      "updated_at": "2026-12-21T18:25:30.798751+00:00",
+      "updated_at": "2026-12-21T21:28:17.853106+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1118,7 +1159,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T03:16:04+00:00",
-      "updated_at": "2026-12-21T18:25:30.798759+00:00",
+      "updated_at": "2026-12-21T21:28:17.853118+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1156,54 +1197,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T21:34:12+00:00",
-      "updated_at": "2026-12-21T18:25:30.798767+00:00",
+      "updated_at": "2026-12-21T21:28:17.853130+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "UN approves UNIFIL withdrawal from Lebanon after nearly 50 years",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-clip-unifil-withdrawal-lebanon?traffic_source=rss",
           "published_at": "2026-12-18T21:34:12+00:00"
-        }
-      ]
-    },
-    {
-      "id": "0c85c4237c43b2e3",
-      "signature": "0c85c4237c43b2e3",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "レバノン、国連決議による平和維持軍の段階的撤退を慎重に歓迎",
-      "summary_ja": "レバノンは、国連決議による平和維持軍の段階的撤退について、安全保障上の空白を回避するのに役立つと首相が述べ、慎重に歓迎した。一方で、イスラエルからの恒久的な停戦合意が得られていないことについては残念だという姿勢を示している。",
-      "check": {
-        "agreed": [
-          "レバノンが国連決議による平和維持軍の段階的撤退を慎重に歓迎した点",
-          "首相が、この合意が安全保障上の空白を回避するのに役立つと述べている点",
-          "イスラエルからの恒久的な停戦合意がないことについて不満を示している点"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "平和維持軍撤退の具体的なスケジュールや段階的プロセスの詳細",
-          "イスラエル側の公式な反応や見解"
-        ]
-      },
-      "title": "Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Lebanon"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-18T20:06:01+00:00",
-      "updated_at": "2026-12-21T18:25:30.798774+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal",
-          "url": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss",
-          "published_at": "2026-12-18T20:06:01+00:00"
         }
       ]
     },
@@ -1238,7 +1238,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T19:57:35+00:00",
-      "updated_at": "2026-12-21T18:25:30.798782+00:00",
+      "updated_at": "2026-12-21T21:28:17.853143+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1280,7 +1280,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T17:58:54+00:00",
-      "updated_at": "2026-12-21T18:25:30.798789+00:00",
+      "updated_at": "2026-12-21T21:28:17.853155+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1321,7 +1321,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T09:45:09+00:00",
-      "updated_at": "2026-12-21T18:25:30.798796+00:00",
+      "updated_at": "2026-12-21T21:28:17.853168+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1360,13 +1360,57 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T17:53:53+00:00",
-      "updated_at": "2026-12-21T18:25:30.798803+00:00",
+      "updated_at": "2026-12-21T21:28:17.853180+00:00",
       "sources": [
         {
           "source": "BBC Africa",
           "title": "Has Zambia's president gone from democratic darling to 'ruthless autocrat'?",
           "url": "https://www.bbc.co.uk/news/articles/crz9dln5z720o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-14T17:53:53+00:00"
+        }
+      ]
+    },
+    {
+      "id": "89e2dbf961ddc85e",
+      "signature": "89e2dbf961ddc85e",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Minnesota Gov.-elect Klobuchar names Democratic U.S. Rep. Kelly Morrison to replace her in the Senate",
+      "source_count": 3,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-21T20:22:55+00:00",
+      "updated_at": "2026-12-21T21:28:17.853203+00:00",
+      "sources": [
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Minnesota Gov.-elect Klobuchar names Democratic U.S. Rep. Kelly Morrison to replace her in the Senate",
+          "url": "https://www.inquirer.com/wires/ap/klobuchar-appoint-replacement-senate-seat-rep-kelly-morrison-minneapolis-gynecologist-20261221.html",
+          "published_at": "2026-12-21T20:22:55+00:00"
+        },
+        {
+          "source": "Anchorage Daily News",
+          "title": "Minnesota Gov.-elect Klobuchar names Democratic US Rep. Kelly Morrison to replace her in the Senate",
+          "url": "https://www.adn.com/nation-world/2026/12/21/minnesota-gov-elect-klobuchar-names-democratic-us-rep-kelly-morrison-to-replace-her-in-the-senate/",
+          "published_at": "2026-12-21T17:16:29+00:00"
+        },
+        {
+          "source": "The Forum of Fargo-Moorhead",
+          "title": "Gov.-elect Klobuchar names Rep. Kelly Morrison as her U.S. Senate successor",
+          "url": "https://www.inforum.com/news/minnesota/klobuchar-names-kelly-morrison-as-her-u-s-senate-successor",
+          "published_at": "2026-12-21T15:45:00+00:00"
         }
       ]
     },
@@ -1393,7 +1437,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-21T16:32:03+00:00",
-      "updated_at": "2026-12-21T18:25:30.798816+00:00",
+      "updated_at": "2026-12-21T21:28:17.853225+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1416,8 +1460,8 @@
       ]
     },
     {
-      "id": "04425fea2a2b97c4",
-      "signature": "04425fea2a2b97c4",
+      "id": "ad3fd5033d24c5ab",
+      "signature": "ad3fd5033d24c5ab",
       "labels": [
         "複数社一致"
       ],
@@ -1429,27 +1473,103 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Minnesota Gov.-elect Klobuchar names Democratic US Rep. Kelly Morrison to replace her in the Senate",
+      "title": "Egyptian music legend Mohamed Mounir dies at 72",
+      "source_count": 2,
+      "regions": [
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-21T20:50:13+00:00",
+      "updated_at": "2026-12-21T21:28:17.853243+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Egyptian music legend Mohamed Mounir dies at 72",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/egyptian-music-legend-mohamed-mounir-dies-at-72?traffic_source=rss",
+          "published_at": "2026-12-21T20:50:13+00:00"
+        },
+        {
+          "source": "The Guardian World",
+          "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
+          "url": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
+          "published_at": "2026-12-21T16:37:32+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ca085fc21323f5ff",
+      "signature": "ca085fc21323f5ff",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Trump administration shakes up national parks and wildlife service after deep staff cuts",
       "source_count": 2,
       "regions": [
         "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-21T17:16:29+00:00",
-      "updated_at": "2026-12-21T18:25:30.798827+00:00",
+      "latest_at": "2026-12-21T20:44:02+00:00",
+      "updated_at": "2026-12-21T21:28:17.853260+00:00",
+      "sources": [
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Trump administration shakes up national parks and wildlife service after deep staff cuts",
+          "url": "https://www.inquirer.com/news/nation-world/trump-administration-reorganize-national-parks-fish-wildlife-staff-cuts-consolidation-burgum-20261221.html",
+          "published_at": "2026-12-21T20:44:02+00:00"
+        },
+        {
+          "source": "Bangor Daily News",
+          "title": "Trump administration shakes up national parks and wildlife service after deep staff cuts",
+          "url": "https://www.bangordailynews.com/2026/12/21/nation/trump-administration-shakes-up-national-parks-and-wildlife-service-after-deep-staff-cuts/",
+          "published_at": "2026-12-21T20:29:24+00:00"
+        }
+      ]
+    },
+    {
+      "id": "73e345336a03779d",
+      "signature": "73e345336a03779d",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "‘Looksmaxxing’ streamer known as Clavicular pleads not guilty to rape of 17-year-old",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-21T16:57:44+00:00",
+      "updated_at": "2026-12-21T21:28:17.853282+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
-          "title": "Minnesota Gov.-elect Klobuchar names Democratic US Rep. Kelly Morrison to replace her in the Senate",
-          "url": "https://www.adn.com/nation-world/2026/12/21/minnesota-gov-elect-klobuchar-names-democratic-us-rep-kelly-morrison-to-replace-her-in-the-senate/",
-          "published_at": "2026-12-21T17:16:29+00:00"
+          "title": "‘Looksmaxxing’ streamer known as Clavicular pleads not guilty to rape of 17-year-old",
+          "url": "https://www.adn.com/nation-world/2026/12/21/looksmaxxing-streamer-known-as-clavicular-pleads-not-guilty-to-rape-of-17-year-old/",
+          "published_at": "2026-12-21T16:57:44+00:00"
         },
         {
-          "source": "The Forum of Fargo-Moorhead",
-          "title": "Gov.-elect Klobuchar names Rep. Kelly Morrison as her U.S. Senate successor",
-          "url": "https://www.inforum.com/news/minnesota/klobuchar-names-kelly-morrison-as-her-u-s-senate-successor",
-          "published_at": "2026-12-21T15:45:00+00:00"
+          "source": "Bangor Daily News",
+          "title": "‘Looksmaxxing’ streamer known as Clavicular pleads not guilty to rape of 17-year-old",
+          "url": "https://www.bangordailynews.com/2026/12/21/nation/looksmaxxing-streamer-known-as-clavicular-pleads-not-guilty-to-rape-of-17-year-old/",
+          "published_at": "2026-12-21T15:55:37+00:00"
         }
       ]
     },
@@ -1475,7 +1595,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-21T16:20:36+00:00",
-      "updated_at": "2026-12-21T18:25:30.798840+00:00",
+      "updated_at": "2026-12-21T21:28:17.853298+00:00",
       "sources": [
         {
           "source": "Las Vegas Review-Journal",
@@ -1514,7 +1634,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-21T10:43:05+00:00",
-      "updated_at": "2026-12-21T18:25:30.798851+00:00",
+      "updated_at": "2026-12-21T21:28:17.853319+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1558,7 +1678,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-21T07:58:16+00:00",
-      "updated_at": "2026-12-21T18:25:30.798862+00:00",
+      "updated_at": "2026-12-21T21:28:17.853336+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1596,7 +1716,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-21T01:46:28+00:00",
-      "updated_at": "2026-12-21T18:25:30.798871+00:00",
+      "updated_at": "2026-12-21T21:28:17.853352+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1609,50 +1729,6 @@
           "title": "US Senate passes export-control bill amid Nvidia concerns",
           "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
           "published_at": "2026-12-21T00:19:42+00:00"
-        }
-      ]
-    },
-    {
-      "id": "0b48b209dc67f06d",
-      "signature": "0b48b209dc67f06d",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Trump threatens to pull US troops from South Korea over trade deficit",
-      "source_count": 2,
-      "regions": [
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-19T08:55:02+00:00",
-      "updated_at": "2026-12-21T18:25:30.798882+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Trump threatens to pull US troops from South Korea over trade deficit",
-          "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
-          "published_at": "2026-12-19T08:55:02+00:00"
-        },
-        {
-          "source": "The Guardian World",
-          "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
-          "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
-          "published_at": "2026-12-19T01:17:07+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Trump threatens to pull US troops in meeting with South Korean leader",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss",
-          "published_at": "2026-12-19T00:52:41+00:00"
         }
       ]
     }
