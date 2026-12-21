@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-21T09:44:56.049248+00:00",
+  "generated_at": "2026-12-21T12:38:15.527454+00:00",
   "api_usage": {
     "date": "2026-12-21",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 48,
+  "count": 45,
   "drafts": [
     {
       "id": "620712b933972178",
@@ -33,7 +33,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T11:32:25+00:00",
-      "updated_at": "2026-12-21T09:44:56.048815+00:00",
+      "updated_at": "2026-12-21T12:38:15.526761+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -46,6 +46,74 @@
           "title": "Jordan to execute three men for deadly church attack, state media say",
           "url": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss",
           "published_at": "2026-12-20T00:54:42+00:00"
+        }
+      ]
+    },
+    {
+      "id": "945785dde50a39e1",
+      "signature": "945785dde50a39e1",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Thousands rally, one killed: Hezbollah protests in Lebanon raise alarm",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Lebanon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-21T11:59:08+00:00",
+      "updated_at": "2026-12-21T12:38:15.526797+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Thousands rally, one killed: Hezbollah protests in Lebanon raise alarm",
+          "url": "https://www.aljazeera.com/features/2026/12/21/thousands-rally-one-killed-hezbollah-protests-in-lebanon-raise-alarm?traffic_source=rss",
+          "published_at": "2026-12-21T11:59:08+00:00"
+        }
+      ]
+    },
+    {
+      "id": "4f36e4501e2cafe7",
+      "signature": "4f36e4501e2cafe7",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "France’s Macron to visit peacekeepers as tension rises in Lebanon",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Lebanon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-21T10:51:04+00:00",
+      "updated_at": "2026-12-21T12:38:15.526815+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "France’s Macron to visit peacekeepers as tension rises in Lebanon",
+          "url": "https://www.aljazeera.com/news/2026/12/21/frances-macron-to-visit-peacekeepers-as-tension-rises-in-lebanon?traffic_source=rss",
+          "published_at": "2026-12-21T10:51:04+00:00"
         }
       ]
     },
@@ -80,7 +148,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T09:18:33+00:00",
-      "updated_at": "2026-12-21T09:44:56.048838+00:00",
+      "updated_at": "2026-12-21T12:38:15.526831+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -114,7 +182,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T08:28:59+00:00",
-      "updated_at": "2026-12-21T09:44:56.048850+00:00",
+      "updated_at": "2026-12-21T12:38:15.526849+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -148,7 +216,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T08:24:17+00:00",
-      "updated_at": "2026-12-21T09:44:56.048860+00:00",
+      "updated_at": "2026-12-21T12:38:15.526863+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -182,7 +250,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T07:58:14+00:00",
-      "updated_at": "2026-12-21T09:44:56.048868+00:00",
+      "updated_at": "2026-12-21T12:38:15.526878+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -223,7 +291,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T05:20:53+00:00",
-      "updated_at": "2026-12-21T09:44:56.048876+00:00",
+      "updated_at": "2026-12-21T12:38:15.526894+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -264,7 +332,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T00:10:26+00:00",
-      "updated_at": "2026-12-21T09:44:56.048886+00:00",
+      "updated_at": "2026-12-21T12:38:15.526910+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -306,7 +374,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T23:32:15+00:00",
-      "updated_at": "2026-12-21T09:44:56.048897+00:00",
+      "updated_at": "2026-12-21T12:38:15.526924+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -346,55 +414,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T21:16:55+00:00",
-      "updated_at": "2026-12-21T09:44:56.048905+00:00",
+      "updated_at": "2026-12-21T12:38:15.526938+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "What will the end of the UN mission in Lebanon mean?",
           "url": "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss",
           "published_at": "2026-12-20T21:16:55+00:00"
-        }
-      ]
-    },
-    {
-      "id": "dfcb55fb62b8b02b",
-      "signature": "dfcb55fb62b8b02b",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "ジョーダン・ラブの足と守備の活躍により、パッカーズがドルフィンズを下す",
-      "summary_ja": "パッカーズは第4クォーターに強さを発揮し、ドルフィンズを引き離して勝利した。試合はランボー・フィールドで行われた。この勝利により、パッカーズのプレーオフ進出の望みがつながる形となった。",
-      "check": {
-        "agreed": [
-          "パッカーズがドルフィンズに勝利した",
-          "スコアは28-7であった",
-          "試合会場はランボー・フィールドである",
-          "試合日は日曜日（2026年12月20日の報道）である",
-          "パッカーズのプレーオフへの希望が維持された"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "相手チームの詳細なスタッツや試合展開の具体的なプロセス"
-        ]
-      },
-      "title": "Jordan Love's legs, defense deliver as Packers put Dolphins away",
-      "source_count": 1,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [
-        "Jordan"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-20T21:04:00+00:00",
-      "updated_at": "2026-12-21T09:44:56.048913+00:00",
-      "sources": [
-        {
-          "source": "Wisconsin State Journal",
-          "title": "Jordan Love's legs, defense deliver as Packers put Dolphins away",
-          "url": "https://madison.com/sports/professional/nfl/packers/article_5f7bc6cf-db5d-4b8e-81e1-6da83d031877.html",
-          "published_at": "2026-12-20T21:04:00+00:00"
         }
       ]
     },
@@ -429,7 +455,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T16:39:47+00:00",
-      "updated_at": "2026-12-21T09:44:56.048921+00:00",
+      "updated_at": "2026-12-21T12:38:15.526951+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -470,7 +496,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T14:51:39+00:00",
-      "updated_at": "2026-12-21T09:44:56.048929+00:00",
+      "updated_at": "2026-12-21T12:38:15.526964+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -511,7 +537,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T11:22:57+00:00",
-      "updated_at": "2026-12-21T09:44:56.048937+00:00",
+      "updated_at": "2026-12-21T12:38:15.526976+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -552,7 +578,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T11:22:43+00:00",
-      "updated_at": "2026-12-21T09:44:56.048944+00:00",
+      "updated_at": "2026-12-21T12:38:15.526988+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -592,7 +618,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T10:01:03+00:00",
-      "updated_at": "2026-12-21T09:44:56.048953+00:00",
+      "updated_at": "2026-12-21T12:38:15.526999+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -633,7 +659,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T06:26:42+00:00",
-      "updated_at": "2026-12-21T09:44:56.048960+00:00",
+      "updated_at": "2026-12-21T12:38:15.527011+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -674,7 +700,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T06:00:59+00:00",
-      "updated_at": "2026-12-21T09:44:56.048968+00:00",
+      "updated_at": "2026-12-21T12:38:15.527023+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -714,7 +740,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T00:00:26+00:00",
-      "updated_at": "2026-12-21T09:44:56.048976+00:00",
+      "updated_at": "2026-12-21T12:38:15.527036+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -755,7 +781,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T20:02:06+00:00",
-      "updated_at": "2026-12-21T09:44:56.048986+00:00",
+      "updated_at": "2026-12-21T12:38:15.527054+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -802,7 +828,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T18:33:08+00:00",
-      "updated_at": "2026-12-21T09:44:56.048995+00:00",
+      "updated_at": "2026-12-21T12:38:15.527067+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -844,7 +870,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T15:45:05+00:00",
-      "updated_at": "2026-12-21T09:44:56.049002+00:00",
+      "updated_at": "2026-12-21T12:38:15.527079+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -884,7 +910,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T13:41:45+00:00",
-      "updated_at": "2026-12-21T09:44:56.049009+00:00",
+      "updated_at": "2026-12-21T12:38:15.527091+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -925,7 +951,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T11:20:58+00:00",
-      "updated_at": "2026-12-21T09:44:56.049017+00:00",
+      "updated_at": "2026-12-21T12:38:15.527104+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -967,7 +993,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T10:17:20+00:00",
-      "updated_at": "2026-12-21T09:44:56.049024+00:00",
+      "updated_at": "2026-12-21T12:38:15.527116+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1007,7 +1033,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T07:16:03+00:00",
-      "updated_at": "2026-12-21T09:44:56.049031+00:00",
+      "updated_at": "2026-12-21T12:38:15.527128+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1050,7 +1076,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T06:49:56+00:00",
-      "updated_at": "2026-12-21T09:44:56.049038+00:00",
+      "updated_at": "2026-12-21T12:38:15.527141+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1092,7 +1118,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T03:16:04+00:00",
-      "updated_at": "2026-12-21T09:44:56.049047+00:00",
+      "updated_at": "2026-12-21T12:38:15.527153+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1130,7 +1156,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T21:34:12+00:00",
-      "updated_at": "2026-12-21T09:44:56.049054+00:00",
+      "updated_at": "2026-12-21T12:38:15.527166+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1171,7 +1197,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T20:06:01+00:00",
-      "updated_at": "2026-12-21T09:44:56.049061+00:00",
+      "updated_at": "2026-12-21T12:38:15.527178+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1212,7 +1238,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T19:57:35+00:00",
-      "updated_at": "2026-12-21T09:44:56.049069+00:00",
+      "updated_at": "2026-12-21T12:38:15.527190+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1254,7 +1280,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T17:58:54+00:00",
-      "updated_at": "2026-12-21T09:44:56.049077+00:00",
+      "updated_at": "2026-12-21T12:38:15.527202+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1295,54 +1321,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T11:00:06+00:00",
-      "updated_at": "2026-12-21T09:44:56.049084+00:00",
+      "updated_at": "2026-12-21T12:38:15.527214+00:00",
       "sources": [
         {
           "source": "The Guardian World",
           "title": "RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it",
           "url": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-samoa-measles",
           "published_at": "2026-12-18T11:00:06+00:00"
-        }
-      ]
-    },
-    {
-      "id": "9bdfb49ef4ed9d98",
-      "signature": "9bdfb49ef4ed9d98",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "クリスマスを改称した国において、教会にはどのような場所が残されているのか",
-      "summary_ja": "ウルグアイでは、公的な生活や個人の選択に対する教会の影響力が低下している一方で、教会は依然として社会的な役割を保持している。本記事では、クリスマスを改称した同国における教会の現状と位置づけについて報じている。",
-      "check": {
-        "agreed": [
-          "ウルグアイにおいて、公的生活や個人選択への教会の影響力が低下していること",
-          "影響力が低下する一方で、教会は依然として社会的な役割を保持していること",
-          "ウルグアイはクリスマスを改称した国であること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "クリスマスが具体的にどのような名称に変更されたのか",
-          "教会が保持しているとされる具体的な社会的人役割の内容"
-        ]
-      },
-      "title": "In the country that renamed Christmas, what place is left for the Church?",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Uruguay"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-18T09:34:04+00:00",
-      "updated_at": "2026-12-21T09:44:56.049091+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "In the country that renamed Christmas, what place is left for the Church?",
-          "url": "https://www.aljazeera.com/features/longform/2026/12/18/in-the-country-that-renamed-christmas-what-place-is-left-for-the-church?traffic_source=rss",
-          "published_at": "2026-12-18T09:34:04+00:00"
         }
       ]
     },
@@ -1370,7 +1355,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T16:38:34+00:00",
-      "updated_at": "2026-12-21T09:44:56.049098+00:00",
+      "updated_at": "2026-12-21T12:38:15.527226+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1411,7 +1396,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T09:45:09+00:00",
-      "updated_at": "2026-12-21T09:44:56.049106+00:00",
+      "updated_at": "2026-12-21T12:38:15.527238+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1450,13 +1435,69 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T17:53:53+00:00",
-      "updated_at": "2026-12-21T09:44:56.049113+00:00",
+      "updated_at": "2026-12-21T12:38:15.527249+00:00",
       "sources": [
         {
           "source": "BBC Africa",
           "title": "Has Zambia's president gone from democratic darling to 'ruthless autocrat'?",
           "url": "https://www.bbc.co.uk/news/articles/crz9dln5z720o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-14T17:53:53+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c334a6084f5f05ef",
+      "signature": "c334a6084f5f05ef",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Frankie Valli, Four Seasons singer who defined an era, dies at 92",
+      "source_count": 5,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-21T12:12:00+00:00",
+      "updated_at": "2026-12-21T12:38:15.527280+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Frankie Valli, Four Seasons singer who defined an era, dies at 92",
+          "url": "https://www.stltoday.com/life-entertainment/nation-world/music/article_63b46641-53c3-5306-b10b-673eecb8c7b9.html",
+          "published_at": "2026-12-21T12:12:00+00:00"
+        },
+        {
+          "source": "Anchorage Daily News",
+          "title": "Frankie Valli, Four Seasons leader with enduring falsetto and ‘Jersey Boys’ inspiration, dies at 92",
+          "url": "https://www.adn.com/arts/music/2026/12/20/frankie-valli-four-seasons-leader-with-enduring-falsetto-and-jersey-boys-inspiration-dies-at-92/",
+          "published_at": "2026-12-21T06:06:34+00:00"
+        },
+        {
+          "source": "Las Vegas Review-Journal",
+          "title": "Frankie Valli, Four Seasons leader and ‘Jersey Boys’ inspiration, dies at 92",
+          "url": "https://www.reviewjournal.com/news/nation-and-world/frankie-valli-four-seasons-leader-and-jersey-boys-inspiration-dies-at-92-3929582/",
+          "published_at": "2026-12-21T05:13:08+00:00"
+        },
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Frankie Valli, Four Seasons lead singer with soaring falsetto, dies at 92",
+          "url": "https://www.staradvertiser.com/2026/12/20/breaking-news/frankie-valli-four-seasons-lead-singer-with-soaring-falsetto-dies-at-92/",
+          "published_at": "2026-12-21T05:13:00+00:00"
+        },
+        {
+          "source": "Bangor Daily News",
+          "title": "Frankie Valli, Four Seasons leader with enduring falsetto and ‘Jersey Boys’ inspiration, dies at 92",
+          "url": "https://www.bangordailynews.com/2026/12/20/nation/frankie-valli-four-seasons-leader-with-enduring-falsetto-and-jersey-boys-inspiration-dies-at-92/",
+          "published_at": "2026-12-21T04:44:06+00:00"
         }
       ]
     },
@@ -1483,7 +1524,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-21T08:10:35+00:00",
-      "updated_at": "2026-12-21T09:44:56.049127+00:00",
+      "updated_at": "2026-12-21T12:38:15.527303+00:00",
       "sources": [
         {
           "source": "The Buffalo News",
@@ -1506,8 +1547,8 @@
       ]
     },
     {
-      "id": "422a9aeff63e7ecd",
-      "signature": "422a9aeff63e7ecd",
+      "id": "cc5d70e8e9ace0a4",
+      "signature": "cc5d70e8e9ace0a4",
       "labels": [
         "複数社一致"
       ],
@@ -1519,33 +1560,72 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Frankie Valli, Four Seasons leader with enduring falsetto and ‘Jersey Boys’ inspiration, dies at 92",
-      "source_count": 3,
+      "title": "In last-minute sprint before the holidays, Senate approves flurry of major bills",
+      "source_count": 2,
       "regions": [
         "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-21T06:06:34+00:00",
-      "updated_at": "2026-12-21T09:44:56.049141+00:00",
+      "latest_at": "2026-12-21T12:30:00+00:00",
+      "updated_at": "2026-12-21T12:38:15.527321+00:00",
       "sources": [
         {
-          "source": "Anchorage Daily News",
-          "title": "Frankie Valli, Four Seasons leader with enduring falsetto and ‘Jersey Boys’ inspiration, dies at 92",
-          "url": "https://www.adn.com/arts/music/2026/12/20/frankie-valli-four-seasons-leader-with-enduring-falsetto-and-jersey-boys-inspiration-dies-at-92/",
-          "published_at": "2026-12-21T06:06:34+00:00"
+          "source": "St. Louis Post-Dispatch",
+          "title": "In last-minute sprint before the holidays, Senate approves flurry of major bills",
+          "url": "https://www.stltoday.com/news/nation-world/government-politics/article_bba4c0a8-d13a-5ba8-a741-6b4ac3cc9ffc.html",
+          "published_at": "2026-12-21T12:30:00+00:00"
         },
         {
-          "source": "Las Vegas Review-Journal",
-          "title": "Frankie Valli, Four Seasons leader and ‘Jersey Boys’ inspiration, dies at 92",
-          "url": "https://www.reviewjournal.com/news/nation-and-world/frankie-valli-four-seasons-leader-and-jersey-boys-inspiration-dies-at-92-3929582/",
-          "published_at": "2026-12-21T05:13:08+00:00"
+          "source": "The Post and Courier",
+          "title": "In last-minute sprint before the holidays, Senate approves flurry of major bills",
+          "url": "https://www.postandcourier.com/nation-world/news/in-last-minute-sprint-before-the-holidays-senate-approves-flurry-of-major-bills/article_4afb3019-efdd-49d3-acc1-5048a944cc2b.html",
+          "published_at": "2026-12-21T09:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1b04b2b95ea8dc2c",
+      "signature": "1b04b2b95ea8dc2c",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
+      "source_count": 2,
+      "regions": [
+        "ヨーロッパ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-21T10:43:05+00:00",
+      "updated_at": "2026-12-21T12:38:15.527342+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
+          "url": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again?traffic_source=rss",
+          "published_at": "2026-12-21T10:43:05+00:00"
         },
         {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Frankie Valli, Four Seasons lead singer with soaring falsetto, dies at 92",
-          "url": "https://www.staradvertiser.com/2026/12/20/breaking-news/frankie-valli-four-seasons-lead-singer-with-soaring-falsetto-dies-at-92/",
-          "published_at": "2026-12-21T05:13:00+00:00"
+          "source": "Al Jazeera English",
+          "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
+          "url": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss",
+          "published_at": "2026-12-20T13:05:44+00:00"
+        },
+        {
+          "source": "BBC Europe",
+          "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-19T05:13:33+00:00"
         }
       ]
     },
@@ -1571,7 +1651,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-21T07:58:16+00:00",
-      "updated_at": "2026-12-21T09:44:56.049151+00:00",
+      "updated_at": "2026-12-21T12:38:15.527374+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1609,7 +1689,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-21T04:51:16+00:00",
-      "updated_at": "2026-12-21T09:44:56.049161+00:00",
+      "updated_at": "2026-12-21T12:38:15.527391+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1622,122 +1702,6 @@
           "title": "Copper mine in Chile still spilling contaminated water into river",
           "url": "https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river?traffic_source=rss",
           "published_at": "2026-12-21T03:15:23+00:00"
-        }
-      ]
-    },
-    {
-      "id": "769492c90f2bed96",
-      "signature": "769492c90f2bed96",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "US Senate confirms more than 100 Trump nominees before GOP loses majority",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-21T01:19:57+00:00",
-      "updated_at": "2026-12-21T09:44:56.049173+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "US Senate confirms more than 100 Trump nominees before GOP loses majority",
-          "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority?traffic_source=rss",
-          "published_at": "2026-12-21T01:19:57+00:00"
-        },
-        {
-          "source": "Anchorage Daily News",
-          "title": "Senate confirms more than 100 Trump nominees in one of the Republican majority’s final acts",
-          "url": "https://www.adn.com/nation-world/2026/12/20/senate-confirms-more-than-100-trump-nominees-in-one-of-the-republican-majoritys-final-acts/",
-          "published_at": "2026-12-20T21:07:32+00:00"
-        }
-      ]
-    },
-    {
-      "id": "68189f55b1ffb59e",
-      "signature": "68189f55b1ffb59e",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "NYC hospital fires doctor after dozens of pregnant patients were prescribed drugs without consent",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-21T01:14:03+00:00",
-      "updated_at": "2026-12-21T09:44:56.049183+00:00",
-      "sources": [
-        {
-          "source": "The Seattle Times",
-          "title": "NYC hospital fires doctor after dozens of pregnant patients were prescribed drugs without consent",
-          "url": "https://www.seattletimes.com/seattle-news/health/nyc-hospital-fires-doctor-after-dozens-of-pregnant-patients-were-prescribed-drugs-without-consent/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_seattle-news",
-          "published_at": "2026-12-21T01:14:03+00:00"
-        },
-        {
-          "source": "Bangor Daily News",
-          "title": "NYC hospital fires doctor after dozens of pregnant patients were prescribed drugs without consent",
-          "url": "https://www.bangordailynews.com/2026/12/20/nation/nyc-hospital-fires-doctor-after-dozens-of-pregnant-patients-were-prescribed-drugs-without-consent/",
-          "published_at": "2026-12-21T01:13:36+00:00"
-        }
-      ]
-    },
-    {
-      "id": "14dbffaea09594d4",
-      "signature": "14dbffaea09594d4",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Upstate New York governments sue Trump over renaming Lake Ontario",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-20T23:47:09+00:00",
-      "updated_at": "2026-12-21T09:44:56.049193+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "Upstate New York governments sue Trump over renaming Lake Ontario",
-          "url": "https://www.adn.com/nation-world/2026/12/20/upstate-new-york-governments-sue-trump-over-renaming-lake-ontario/",
-          "published_at": "2026-12-20T23:47:09+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Local New York governments sue Trump over Lake Ontario name change",
-          "url": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
-          "published_at": "2026-12-20T20:40:02+00:00"
         }
       ]
     },
@@ -1764,7 +1728,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-20T18:09:55+00:00",
-      "updated_at": "2026-12-21T09:44:56.049203+00:00",
+      "updated_at": "2026-12-21T12:38:15.527414+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1777,45 +1741,6 @@
           "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
           "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-19T19:07:20+00:00"
-        }
-      ]
-    },
-    {
-      "id": "25b4367341983b0e",
-      "signature": "25b4367341983b0e",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
-      "source_count": 2,
-      "regions": [
-        "ヨーロッパ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-20T13:05:44+00:00",
-      "updated_at": "2026-12-21T09:44:56.049213+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
-          "url": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss",
-          "published_at": "2026-12-20T13:05:44+00:00"
-        },
-        {
-          "source": "BBC Europe",
-          "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-19T05:13:33+00:00"
         }
       ]
     },
@@ -1841,7 +1766,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T08:55:02+00:00",
-      "updated_at": "2026-12-21T09:44:56.049226+00:00",
+      "updated_at": "2026-12-21T12:38:15.527434+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1860,45 +1785,6 @@
           "title": "Trump threatens to pull US troops in meeting with South Korean leader",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss",
           "published_at": "2026-12-19T00:52:41+00:00"
-        }
-      ]
-    },
-    {
-      "id": "ea2cd17bf4c09ca0",
-      "signature": "ea2cd17bf4c09ca0",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Death toll from mudslide in Peruvian Andes rises to 21",
-      "source_count": 2,
-      "regions": [
-        "世界",
-        "中南米"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-19T01:08:07+00:00",
-      "updated_at": "2026-12-21T09:44:56.049236+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Death toll from mudslide in Peruvian Andes rises to 21",
-          "url": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21?traffic_source=rss",
-          "published_at": "2026-12-19T01:08:07+00:00"
-        },
-        {
-          "source": "BBC Latin America",
-          "title": "At least 21 killed by mudslide in Peruvian Andes",
-          "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-18T17:01:26+00:00"
         }
       ]
     },
@@ -1925,7 +1811,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T00:43:17+00:00",
-      "updated_at": "2026-12-21T09:44:56.049245+00:00",
+      "updated_at": "2026-12-21T12:38:15.527451+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
