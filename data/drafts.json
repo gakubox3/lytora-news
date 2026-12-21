@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-20T21:32:40.341481+00:00",
+  "generated_at": "2026-12-21T00:36:43.404285+00:00",
   "api_usage": {
-    "date": "2026-12-20",
-    "calls": 24,
+    "date": "2026-12-21",
+    "calls": 8,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 47,
+  "count": 51,
   "drafts": [
     {
       "id": "dcf487049a9ef0b4",
@@ -42,7 +42,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T23:59:52+00:00",
-      "updated_at": "2026-12-20T21:32:40.340909+00:00",
+      "updated_at": "2026-12-21T00:36:34.287318+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -59,18 +59,190 @@
       ]
     },
     {
+      "id": "39e99de966a97743",
+      "signature": "39e99de966a97743",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "マハミド・アラブ人がニジェールからナイジェリアへ逃れる理由",
+      "summary_ja": "ナイジェリア北東部で避難生活を送る家族によると、彼らは家や生活基盤を捨てざるを得なくなったと主張している。マハミド・アラブ人がニジェールからナイジェリアへ避難している状況について报じられている。具体的な背景や経緯については言及されている。",
+      "check": {
+        "agreed": [
+          "マハミド・アラブ人がニジェールからナイジェリアへ逃れていること",
+          "家族がナイジェリア北東部で身を寄せていること",
+          "家や生活を放棄せざるを得なかった状況にあること"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "避難を余儀なくされた直接的かつ具体的な原因の全容",
+          "避難民の正確な人数や規模"
+        ]
+      },
+      "title": "Why Mahamid Arabs are fleeing Niger for Nigeria",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Niger"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-21T00:10:26+00:00",
+      "updated_at": "2026-12-21T00:36:34.287358+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Why Mahamid Arabs are fleeing Niger for Nigeria",
+          "url": "https://www.aljazeera.com/news/2026/12/21/why-mahamid-arabs-are-fleeing-niger-for-nigeria?traffic_source=rss",
+          "published_at": "2026-12-21T00:10:26+00:00"
+        }
+      ]
+    },
+    {
+      "id": "7a414de93cf96194",
+      "signature": "7a414de93cf96194",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "ヒズボラ抗議活動中の銃撃死を受けレバノン首相が反応",
+      "summary_ja": "レバノンの首都ベイルートにおいて、ヒズボラの支持者に向けて発砲が行われ、死者が発生したとされる。これを受け、ナワフ・サラム首相が国民の団結を呼びかけた。一連の出来事は抗議活動に関連して発生している。",
+      "check": {
+        "agreed": [
+          "レバノンで発生した事件である",
+          "ヒズボラの支持者に関連する抗議活動で銃撃により死亡者が出た",
+          "ナワフ・サラム首相が国民の団結を求めた"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "発砲者の身元や動機",
+          "死者および負傷者の正確な人数",
+          "事件の具体的な発生経緯"
+        ]
+      },
+      "title": "Lebanon’s PM reacts after shooting death at Hezbollah protest",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Lebanon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-20T23:32:15+00:00",
+      "updated_at": "2026-12-21T00:36:36.162535+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Lebanon’s PM reacts after shooting death at Hezbollah protest",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss",
+          "published_at": "2026-12-20T23:32:15+00:00"
+        }
+      ]
+    },
+    {
+      "id": "5b786316437b5abc",
+      "signature": "5b786316437b5abc",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "レバノンにおける国連ミッションの終了が意味するものとは",
+      "summary_ja": "国連平和維持部隊が段階的な撤退によりレバノンから離れることが報じられている。一方で、シリアにおける国連ミッションについては延長されたと伝えられている。このレバノンでのミッション終了が何をもたらすのかについて議論されている。",
+      "check": {
+        "agreed": [
+          "レバノンにおける国連ミッションが段階的な撤退により終了する予定であること",
+          "シリアにおける国連ミッションは延長されたこと"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "撤退の具体的なスケジュールや完了時期",
+          "ミッション終了に伴う具体的な影響や今後の安全保障上の体制"
+        ]
+      },
+      "title": "What will the end of the UN mission in Lebanon mean?",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Lebanon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-20T21:16:55+00:00",
+      "updated_at": "2026-12-21T00:36:37.309042+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "What will the end of the UN mission in Lebanon mean?",
+          "url": "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss",
+          "published_at": "2026-12-20T21:16:55+00:00"
+        }
+      ]
+    },
+    {
+      "id": "dfcb55fb62b8b02b",
+      "signature": "dfcb55fb62b8b02b",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "ジョーダン・ラブの足と守備の活躍により、パッカーズがドルフィンズを下す",
+      "summary_ja": "パッカーズは第4クォーターに強さを発揮し、ドルフィンズを引き離して勝利した。試合はランボー・フィールドで行われた。この勝利により、パッカーズのプレーオフ進出の望みがつながる形となった。",
+      "check": {
+        "agreed": [
+          "パッカーズがドルフィンズに勝利した",
+          "スコアは28-7であった",
+          "試合会場はランボー・フィールドである",
+          "試合日は日曜日（2026年12月20日の報道）である",
+          "パッカーズのプレーオフへの希望が維持された"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "相手チームの詳細なスタッツや試合展開の具体的なプロセス"
+        ]
+      },
+      "title": "Jordan Love's legs, defense deliver as Packers put Dolphins away",
+      "source_count": 1,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [
+        "Jordan"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-20T21:04:00+00:00",
+      "updated_at": "2026-12-21T00:36:38.659477+00:00",
+      "sources": [
+        {
+          "source": "Wisconsin State Journal",
+          "title": "Jordan Love's legs, defense deliver as Packers put Dolphins away",
+          "url": "https://madison.com/sports/professional/nfl/packers/article_5f7bc6cf-db5d-4b8e-81e1-6da83d031877.html",
+          "published_at": "2026-12-20T21:04:00+00:00"
+        }
+      ]
+    },
+    {
       "id": "bc52c706d9b399db",
       "signature": "bc52c706d9b399db",
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "ヨルダン、「テロ」犯罪で有罪判決を受けた9人を処刑",
+      "summary_ja": "ヨルダンにおいて、テロ関連の犯罪で有罪判決を受けた9人が処刑されたと報じられている。Al Jazeera Englishによると、死刑が執行されたのは計9人であるという。これ以外の詳細については伝えられていない。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "ヨルダンで9人が処刑されたこと",
+          "処刑された人々がテロ関連の犯罪で有罪判決を受けていたこと"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "処刑の具体的な日時や場所",
+          "有罪判決を受けた9人の身元や具体的な事件の内容",
+          "処刑の方法"
+        ]
       },
       "title": "Jordan executes nine convicted of ‘terrorist’ crimes",
       "source_count": 1,
@@ -82,7 +254,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T16:39:47+00:00",
-      "updated_at": "2026-12-20T21:32:40.340945+00:00",
+      "updated_at": "2026-12-21T00:36:40.417432+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -98,13 +270,20 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "9か月の嘘：ジョージアの代理出産の実態を調査",
+      "summary_ja": "Al Jazeera Englishの報道によると、ジョージアの代理出産をめぐる状況について調査が行われた。女性が搾取され、親たちが詐欺の被害に遭っていると伝えられている。この問題は「野生の西部」と表現されるような無法状態にあると報じられている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "ジョージアにおける代理出産に関する問題が調査されたこと",
+          "女性が搾取され、親が詐欺被害に遭っていると報じられていること",
+          "期間として「9か月」が言及されていること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "搾取や詐欺の具体的な手口や被害の規模",
+          "調査の対象となった具体的な組織や個人の詳細"
+        ]
       },
       "title": "Nine Months of Lies",
       "source_count": 1,
@@ -116,7 +295,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T14:51:39+00:00",
-      "updated_at": "2026-12-20T21:32:40.340958+00:00",
+      "updated_at": "2026-12-21T00:36:41.642070+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -150,7 +329,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T14:00:00+00:00",
-      "updated_at": "2026-12-20T21:32:40.340970+00:00",
+      "updated_at": "2026-12-21T00:36:43.403707+00:00",
       "sources": [
         {
           "source": "The Seattle Times",
@@ -184,7 +363,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T13:11:23+00:00",
-      "updated_at": "2026-12-20T21:32:40.340980+00:00",
+      "updated_at": "2026-12-21T00:36:43.403736+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -218,7 +397,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T11:22:57+00:00",
-      "updated_at": "2026-12-20T21:32:40.341002+00:00",
+      "updated_at": "2026-12-21T00:36:43.403766+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -252,7 +431,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T11:22:43+00:00",
-      "updated_at": "2026-12-20T21:32:40.341013+00:00",
+      "updated_at": "2026-12-21T00:36:43.403777+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -286,7 +465,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T10:01:03+00:00",
-      "updated_at": "2026-12-20T21:32:40.341024+00:00",
+      "updated_at": "2026-12-21T00:36:43.403786+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -320,7 +499,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T06:26:42+00:00",
-      "updated_at": "2026-12-20T21:32:40.341034+00:00",
+      "updated_at": "2026-12-21T00:36:43.403795+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -361,7 +540,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T06:00:59+00:00",
-      "updated_at": "2026-12-20T21:32:40.341043+00:00",
+      "updated_at": "2026-12-21T00:36:43.403804+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -402,7 +581,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T00:54:42+00:00",
-      "updated_at": "2026-12-20T21:32:40.341053+00:00",
+      "updated_at": "2026-12-21T00:36:43.403815+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -442,7 +621,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T00:00:26+00:00",
-      "updated_at": "2026-12-20T21:32:40.341063+00:00",
+      "updated_at": "2026-12-21T00:36:43.403824+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -483,7 +662,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T20:02:06+00:00",
-      "updated_at": "2026-12-20T21:32:40.341076+00:00",
+      "updated_at": "2026-12-21T00:36:43.403840+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -530,7 +709,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T18:33:08+00:00",
-      "updated_at": "2026-12-20T21:32:40.341086+00:00",
+      "updated_at": "2026-12-21T00:36:43.403851+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -572,7 +751,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T15:45:05+00:00",
-      "updated_at": "2026-12-20T21:32:40.341094+00:00",
+      "updated_at": "2026-12-21T00:36:43.403860+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -612,7 +791,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T13:41:45+00:00",
-      "updated_at": "2026-12-20T21:32:40.341103+00:00",
+      "updated_at": "2026-12-21T00:36:43.403871+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -653,7 +832,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T11:20:58+00:00",
-      "updated_at": "2026-12-20T21:32:40.341111+00:00",
+      "updated_at": "2026-12-21T00:36:43.403880+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -695,7 +874,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T10:17:20+00:00",
-      "updated_at": "2026-12-20T21:32:40.341120+00:00",
+      "updated_at": "2026-12-21T00:36:43.403889+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -735,7 +914,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T07:16:03+00:00",
-      "updated_at": "2026-12-20T21:32:40.341129+00:00",
+      "updated_at": "2026-12-21T00:36:43.403898+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -778,7 +957,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T06:49:56+00:00",
-      "updated_at": "2026-12-20T21:32:40.341138+00:00",
+      "updated_at": "2026-12-21T00:36:43.403908+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -820,7 +999,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T03:16:04+00:00",
-      "updated_at": "2026-12-20T21:32:40.341147+00:00",
+      "updated_at": "2026-12-21T00:36:43.403918+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -858,7 +1037,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T21:34:12+00:00",
-      "updated_at": "2026-12-20T21:32:40.341156+00:00",
+      "updated_at": "2026-12-21T00:36:43.403930+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -899,7 +1078,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T20:06:01+00:00",
-      "updated_at": "2026-12-20T21:32:40.341164+00:00",
+      "updated_at": "2026-12-21T00:36:43.403940+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -940,7 +1119,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T19:57:35+00:00",
-      "updated_at": "2026-12-20T21:32:40.341174+00:00",
+      "updated_at": "2026-12-21T00:36:43.403950+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -982,7 +1161,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T17:58:54+00:00",
-      "updated_at": "2026-12-20T21:32:40.341184+00:00",
+      "updated_at": "2026-12-21T00:36:43.403960+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1023,7 +1202,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T11:00:06+00:00",
-      "updated_at": "2026-12-20T21:32:40.341193+00:00",
+      "updated_at": "2026-12-21T00:36:43.403970+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1064,7 +1243,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T09:34:04+00:00",
-      "updated_at": "2026-12-20T21:32:40.341202+00:00",
+      "updated_at": "2026-12-21T00:36:43.403979+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1105,7 +1284,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T03:11:46+00:00",
-      "updated_at": "2026-12-20T21:32:40.341211+00:00",
+      "updated_at": "2026-12-21T00:36:43.403989+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1146,7 +1325,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T09:45:09+00:00",
-      "updated_at": "2026-12-20T21:32:40.341220+00:00",
+      "updated_at": "2026-12-21T00:36:43.403999+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1186,7 +1365,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-16T07:38:40+00:00",
-      "updated_at": "2026-12-20T21:32:40.341229+00:00",
+      "updated_at": "2026-12-21T00:36:43.404008+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1225,13 +1404,64 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T17:53:53+00:00",
-      "updated_at": "2026-12-20T21:32:40.341241+00:00",
+      "updated_at": "2026-12-21T00:36:43.404031+00:00",
       "sources": [
         {
           "source": "BBC Africa",
           "title": "Has Zambia's president gone from democratic darling to 'ruthless autocrat'?",
           "url": "https://www.bbc.co.uk/news/articles/crz9dln5z720o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-14T17:53:53+00:00"
+        }
+      ]
+    },
+    {
+      "id": "4c1445a7af526565",
+      "signature": "4c1445a7af526565",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Upstate New York governments sue Trump over renaming Lake Ontario",
+      "source_count": 4,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-20T23:47:09+00:00",
+      "updated_at": "2026-12-21T00:36:43.404056+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "Upstate New York governments sue Trump over renaming Lake Ontario",
+          "url": "https://www.adn.com/nation-world/2026/12/20/upstate-new-york-governments-sue-trump-over-renaming-lake-ontario/",
+          "published_at": "2026-12-20T23:47:09+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Local New York governments sue Trump over Lake Ontario name change",
+          "url": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
+          "published_at": "2026-12-20T20:40:02+00:00"
+        },
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Upstate New York governments sue Trump over renaming Lake Ontario",
+          "url": "https://www.inquirer.com/news/nation-world/lake-ontario-rename-america-trump-lawsuit-rochester-ny-monroe-county-20261220.html",
+          "published_at": "2026-12-20T19:51:14+00:00"
+        },
+        {
+          "source": "Bangor Daily News",
+          "title": "Upstate New York governments sue Trump over renaming Lake Ontario",
+          "url": "https://www.bangordailynews.com/2026/12/20/nation/upstate-new-york-governments-sue-trump-over-renaming-lake-ontario/",
+          "published_at": "2026-12-20T16:13:57+00:00"
         }
       ]
     },
@@ -1257,7 +1487,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-20T21:19:32+00:00",
-      "updated_at": "2026-12-20T21:32:40.341263+00:00",
+      "updated_at": "2026-12-21T00:36:43.404079+00:00",
       "sources": [
         {
           "source": "The Philadelphia Inquirer",
@@ -1307,7 +1537,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-20T21:01:00+00:00",
-      "updated_at": "2026-12-20T21:32:40.341280+00:00",
+      "updated_at": "2026-12-21T00:36:43.404097+00:00",
       "sources": [
         {
           "source": "The Philadelphia Inquirer",
@@ -1326,51 +1556,6 @@
           "title": "Winter solstice brings longest night before Christmas supermoon",
           "url": "https://buffalonews.com/life-entertainment/nation-world/article_13400205-d046-59b9-8979-2c1b631d1316.html",
           "published_at": "2026-12-20T19:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "2d6cb82cb4bb95bd",
-      "signature": "2d6cb82cb4bb95bd",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Local New York governments sue Trump over Lake Ontario name change",
-      "source_count": 3,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-20T20:40:02+00:00",
-      "updated_at": "2026-12-20T21:32:40.341296+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Local New York governments sue Trump over Lake Ontario name change",
-          "url": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
-          "published_at": "2026-12-20T20:40:02+00:00"
-        },
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Upstate New York governments sue Trump over renaming Lake Ontario",
-          "url": "https://www.inquirer.com/news/nation-world/lake-ontario-rename-america-trump-lawsuit-rochester-ny-monroe-county-20261220.html",
-          "published_at": "2026-12-20T19:51:14+00:00"
-        },
-        {
-          "source": "Bangor Daily News",
-          "title": "Upstate New York governments sue Trump over renaming Lake Ontario",
-          "url": "https://www.bangordailynews.com/2026/12/20/nation/upstate-new-york-governments-sue-trump-over-renaming-lake-ontario/",
-          "published_at": "2026-12-20T16:13:57+00:00"
         }
       ]
     },
@@ -1397,7 +1582,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-20T20:29:25+00:00",
-      "updated_at": "2026-12-20T21:32:40.341311+00:00",
+      "updated_at": "2026-12-21T00:36:43.404114+00:00",
       "sources": [
         {
           "source": "The Philadelphia Inquirer",
@@ -1441,7 +1626,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-20T21:24:38+00:00",
-      "updated_at": "2026-12-20T21:32:40.341323+00:00",
+      "updated_at": "2026-12-21T00:36:43.404129+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1479,7 +1664,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-20T21:07:32+00:00",
-      "updated_at": "2026-12-20T21:32:40.341337+00:00",
+      "updated_at": "2026-12-21T00:36:43.404142+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1517,7 +1702,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-20T20:45:00+00:00",
-      "updated_at": "2026-12-20T21:32:40.341349+00:00",
+      "updated_at": "2026-12-21T00:36:43.404154+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1555,7 +1740,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-20T20:30:00+00:00",
-      "updated_at": "2026-12-20T21:32:40.341359+00:00",
+      "updated_at": "2026-12-21T00:36:43.404166+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1593,7 +1778,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-20T18:30:00+00:00",
-      "updated_at": "2026-12-20T21:32:40.341370+00:00",
+      "updated_at": "2026-12-21T00:36:43.404178+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1632,7 +1817,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-20T18:09:55+00:00",
-      "updated_at": "2026-12-20T21:32:40.341382+00:00",
+      "updated_at": "2026-12-21T00:36:43.404192+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1670,7 +1855,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-20T14:30:00+00:00",
-      "updated_at": "2026-12-20T21:32:40.341394+00:00",
+      "updated_at": "2026-12-21T00:36:43.404205+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1709,7 +1894,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-20T13:05:44+00:00",
-      "updated_at": "2026-12-20T21:32:40.341423+00:00",
+      "updated_at": "2026-12-21T00:36:43.404221+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1753,7 +1938,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T08:55:02+00:00",
-      "updated_at": "2026-12-20T21:32:40.341439+00:00",
+      "updated_at": "2026-12-21T00:36:43.404239+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1798,7 +1983,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T01:08:07+00:00",
-      "updated_at": "2026-12-20T21:32:40.341453+00:00",
+      "updated_at": "2026-12-21T00:36:43.404254+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1837,7 +2022,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-19T00:43:17+00:00",
-      "updated_at": "2026-12-20T21:32:40.341464+00:00",
+      "updated_at": "2026-12-21T00:36:43.404270+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1876,7 +2061,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-18T16:24:32+00:00",
-      "updated_at": "2026-12-20T21:32:40.341476+00:00",
+      "updated_at": "2026-12-21T00:36:43.404282+00:00",
       "sources": [
         {
           "source": "BBC Europe",
