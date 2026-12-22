@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-22T12:39:04.041941+00:00",
+  "generated_at": "2026-12-22T15:35:49.531076+00:00",
   "api_usage": {
     "date": "2026-12-22",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 48,
+  "count": 49,
   "drafts": [
     {
       "id": "0a1c55f8d7153605",
@@ -39,7 +39,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T17:38:19+00:00",
-      "updated_at": "2026-12-22T12:39:04.041445+00:00",
+      "updated_at": "2026-12-22T15:35:49.530533+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -89,7 +89,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T11:32:25+00:00",
-      "updated_at": "2026-12-22T12:39:04.041484+00:00",
+      "updated_at": "2026-12-22T15:35:49.530567+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -102,6 +102,74 @@
           "title": "Jordan to execute three men for deadly church attack, state media say",
           "url": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss",
           "published_at": "2026-12-20T00:54:42+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d0c735eacd5b8183",
+      "signature": "d0c735eacd5b8183",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "US approves $12bn ballistic warning system sale to Saudi Arabia",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Yemen"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-22T15:06:08+00:00",
+      "updated_at": "2026-12-22T15:35:49.530582+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "US approves $12bn ballistic warning system sale to Saudi Arabia",
+          "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia?traffic_source=rss",
+          "published_at": "2026-12-22T15:06:08+00:00"
+        }
+      ]
+    },
+    {
+      "id": "5a08d144e9b9f1fb",
+      "signature": "5a08d144e9b9f1fb",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Ex-US ambassador who was spy for Cuba agrees to be stripped of citizenship",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Bolivia"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-22T14:18:33+00:00",
+      "updated_at": "2026-12-22T15:35:49.530594+00:00",
+      "sources": [
+        {
+          "source": "The Guardian World",
+          "title": "Ex-US ambassador who was spy for Cuba agrees to be stripped of citizenship",
+          "url": "https://www.theguardian.com/us-news/2026/dec/22/victor-manuel-rocha-ambassador-cuba-spy-citizenship",
+          "published_at": "2026-12-22T14:18:33+00:00"
         }
       ]
     },
@@ -129,7 +197,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T12:13:59+00:00",
-      "updated_at": "2026-12-22T12:39:04.041499+00:00",
+      "updated_at": "2026-12-22T15:35:49.530605+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -163,7 +231,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T11:56:52+00:00",
-      "updated_at": "2026-12-22T12:39:04.041510+00:00",
+      "updated_at": "2026-12-22T15:35:49.530617+00:00",
       "sources": [
         {
           "source": "The Philadelphia Inquirer",
@@ -197,7 +265,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T11:40:09+00:00",
-      "updated_at": "2026-12-22T12:39:04.041519+00:00",
+      "updated_at": "2026-12-22T15:35:49.530626+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -231,7 +299,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T11:17:23+00:00",
-      "updated_at": "2026-12-22T12:39:04.041531+00:00",
+      "updated_at": "2026-12-22T15:35:49.530638+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -265,7 +333,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T09:00:00+00:00",
-      "updated_at": "2026-12-22T12:39:04.041546+00:00",
+      "updated_at": "2026-12-22T15:35:49.530655+00:00",
       "sources": [
         {
           "source": "Portland Press Herald",
@@ -321,7 +389,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T05:05:02+00:00",
-      "updated_at": "2026-12-22T12:39:04.041561+00:00",
+      "updated_at": "2026-12-22T15:35:49.530668+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -334,48 +402,6 @@
           "title": "Death toll rises to 19 in Ecuador floods linked to El Nino",
           "url": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino?traffic_source=rss",
           "published_at": "2026-12-21T05:20:53+00:00"
-        }
-      ]
-    },
-    {
-      "id": "5aff2f4be0b9603f",
-      "signature": "5aff2f4be0b9603f",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "ナイキ、約20年にわたり関係を続けたロケッツのスター選手ケビン・デュラントとの契約を解消",
-      "summary_ja": "ナイキが、約20年にわたって関係を築いてきたロケッツのスター選手であるケビン・デュラントとの関係を終了したと報じられている。デュラントは2023年にナイキと生涯契約を結んでおり、マイケル・ジョーダンやレブロン・ジェームズに並ぶ形でその契約を獲得していた。今回の報道では、その長年のパートナーシップに終止符が打たれたことが伝えられている。",
-      "check": {
-        "agreed": [
-          "ナイキがケビン・デュラントとの関係を終了したこと",
-          "ケビン・デュラントがロケッツのスター選手であること",
-          "両者の関係が約20年間に及んでいたこと",
-          "デュラントが2023年にナイキと生涯契約を結び、マイケル・ジョーダンやレブロン・ジェームズに加わっていたこと"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "契約解消に至った具体的な理由や背景",
-          "今後の両者の動向や影響"
-        ]
-      },
-      "title": "Nike terminates relationship with Rockets star Kevin Durant after nearly 20 years together",
-      "source_count": 1,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [
-        "Jordan"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-22T02:42:00+00:00",
-      "updated_at": "2026-12-22T12:39:04.041574+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "Nike terminates relationship with Rockets star Kevin Durant after nearly 20 years together",
-          "url": "https://www.adn.com/sports/national-sports/2026/12/21/nike-terminates-relationship-with-rockets-star-kevin-durant-after-nearly-20-years-together/",
-          "published_at": "2026-12-22T02:42:00+00:00"
         }
       ]
     },
@@ -411,7 +437,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T18:58:37+00:00",
-      "updated_at": "2026-12-22T12:39:04.041584+00:00",
+      "updated_at": "2026-12-22T15:35:49.530691+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -453,7 +479,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T11:59:08+00:00",
-      "updated_at": "2026-12-22T12:39:04.041593+00:00",
+      "updated_at": "2026-12-22T15:35:49.530700+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -492,7 +518,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T10:51:04+00:00",
-      "updated_at": "2026-12-22T12:39:04.041601+00:00",
+      "updated_at": "2026-12-22T15:35:49.530709+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -533,7 +559,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T09:18:33+00:00",
-      "updated_at": "2026-12-22T12:39:04.041610+00:00",
+      "updated_at": "2026-12-22T15:35:49.530718+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -575,7 +601,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T08:24:17+00:00",
-      "updated_at": "2026-12-22T12:39:04.041618+00:00",
+      "updated_at": "2026-12-22T15:35:49.530726+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -616,7 +642,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T07:58:14+00:00",
-      "updated_at": "2026-12-22T12:39:04.041626+00:00",
+      "updated_at": "2026-12-22T15:35:49.530735+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -657,7 +683,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T00:10:26+00:00",
-      "updated_at": "2026-12-22T12:39:04.041634+00:00",
+      "updated_at": "2026-12-22T15:35:49.530743+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -699,7 +725,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T23:32:15+00:00",
-      "updated_at": "2026-12-22T12:39:04.041642+00:00",
+      "updated_at": "2026-12-22T15:35:49.530752+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -739,7 +765,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T21:16:55+00:00",
-      "updated_at": "2026-12-22T12:39:04.041651+00:00",
+      "updated_at": "2026-12-22T15:35:49.530761+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -780,7 +806,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T16:39:47+00:00",
-      "updated_at": "2026-12-22T12:39:04.041659+00:00",
+      "updated_at": "2026-12-22T15:35:49.530769+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -821,7 +847,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T14:51:39+00:00",
-      "updated_at": "2026-12-22T12:39:04.041667+00:00",
+      "updated_at": "2026-12-22T15:35:49.530777+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -862,7 +888,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T11:22:57+00:00",
-      "updated_at": "2026-12-22T12:39:04.041676+00:00",
+      "updated_at": "2026-12-22T15:35:49.530785+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -903,7 +929,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T11:22:43+00:00",
-      "updated_at": "2026-12-22T12:39:04.041685+00:00",
+      "updated_at": "2026-12-22T15:35:49.530793+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -943,7 +969,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T10:01:03+00:00",
-      "updated_at": "2026-12-22T12:39:04.041693+00:00",
+      "updated_at": "2026-12-22T15:35:49.530802+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -984,7 +1010,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T06:26:42+00:00",
-      "updated_at": "2026-12-22T12:39:04.041701+00:00",
+      "updated_at": "2026-12-22T15:35:49.530810+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1025,7 +1051,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T06:00:59+00:00",
-      "updated_at": "2026-12-22T12:39:04.041708+00:00",
+      "updated_at": "2026-12-22T15:35:49.530819+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1065,7 +1091,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T00:00:26+00:00",
-      "updated_at": "2026-12-22T12:39:04.041716+00:00",
+      "updated_at": "2026-12-22T15:35:49.530827+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1106,7 +1132,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T20:02:06+00:00",
-      "updated_at": "2026-12-22T12:39:04.041727+00:00",
+      "updated_at": "2026-12-22T15:35:49.530839+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1153,7 +1179,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T18:33:08+00:00",
-      "updated_at": "2026-12-22T12:39:04.041736+00:00",
+      "updated_at": "2026-12-22T15:35:49.530848+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1195,53 +1221,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T15:45:05+00:00",
-      "updated_at": "2026-12-22T12:39:04.041743+00:00",
+      "updated_at": "2026-12-22T15:35:49.530857+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
           "url": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
           "published_at": "2026-12-19T15:45:05+00:00"
-        }
-      ]
-    },
-    {
-      "id": "dddc7da2d6eccc3f",
-      "signature": "dddc7da2d6eccc3f",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "ネパールとシリア、平和維持軍の死亡をめぐりイスラエルに責任追及",
-      "summary_ja": "ネパールとシリアが、今週発生したネパール人平和維持軍4人の死亡に関してイスラエルに責任を求めていると報じられている。この出来事は両国によるイスラエルへの追及が行われているという内容で伝えられている。現時点で他のメディアとの照合は行っていない。",
-      "check": {
-        "agreed": [
-          "ネパールとシリアがイスラエルに対して責任を求めていること",
-          "ネパール人の平和維持軍4人が今週死亡したこと"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "死亡の具体的な状況や背景",
-          "イスラエル側の対応や見解"
-        ]
-      },
-      "title": "Nepal, Syria press Israel for accountability over peacekeepers’ deaths",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Nepal"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-19T13:41:45+00:00",
-      "updated_at": "2026-12-22T12:39:04.041751+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Nepal, Syria press Israel for accountability over peacekeepers’ deaths",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss",
-          "published_at": "2026-12-19T13:41:45+00:00"
         }
       ]
     },
@@ -1278,7 +1264,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T06:49:56+00:00",
-      "updated_at": "2026-12-22T12:39:04.041759+00:00",
+      "updated_at": "2026-12-22T15:35:49.530866+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1319,7 +1305,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T19:57:35+00:00",
-      "updated_at": "2026-12-22T12:39:04.041768+00:00",
+      "updated_at": "2026-12-22T15:35:49.530875+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1360,7 +1346,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T09:45:09+00:00",
-      "updated_at": "2026-12-22T12:39:04.041776+00:00",
+      "updated_at": "2026-12-22T15:35:49.530884+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1399,13 +1385,243 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T17:53:53+00:00",
-      "updated_at": "2026-12-22T12:39:04.041784+00:00",
+      "updated_at": "2026-12-22T15:35:49.530893+00:00",
       "sources": [
         {
           "source": "BBC Africa",
           "title": "Has Zambia's president gone from democratic darling to 'ruthless autocrat'?",
           "url": "https://www.bbc.co.uk/news/articles/crz9dln5z720o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-14T17:53:53+00:00"
+        }
+      ]
+    },
+    {
+      "id": "f654788061968c45",
+      "signature": "f654788061968c45",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Judges to deliver verdict in trial over Maradona's death",
+      "source_count": 2,
+      "regions": [
+        "世界",
+        "中南米"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-22T15:23:32+00:00",
+      "updated_at": "2026-12-22T15:35:49.530905+00:00",
+      "sources": [
+        {
+          "source": "BBC Latin America",
+          "title": "Judges to deliver verdict in trial over Maradona's death",
+          "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-22T15:23:32+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Argentina court to announce verdict in trial over Maradona’s 2020 death",
+          "url": "https://www.aljazeera.com/sports/2026/12/22/argentina-court-to-announce-verdict-in-trial-over-maradonas-2020-death?traffic_source=rss",
+          "published_at": "2026-12-22T09:56:59+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c19887777dd4118a",
+      "signature": "c19887777dd4118a",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Juma Xipaia on ‘Yanuni’ and the forest her children will inherit",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-22T15:00:11+00:00",
+      "updated_at": "2026-12-22T15:35:49.530916+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Juma Xipaia on ‘Yanuni’ and the forest her children will inherit",
+          "url": "https://www.stltoday.com/life-entertainment/nation-world/movies-tv/article_21328680-8d8d-57c2-8947-f06036407b35.html",
+          "published_at": "2026-12-22T15:00:11+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Juma Xipaia on ‘Yanuni’ and the forest her children will inherit",
+          "url": "https://buffalonews.com/life-entertainment/nation-world/movies-tv/article_fb98e340-ba87-5c68-8f60-851fa407ab05.html",
+          "published_at": "2026-12-22T15:00:11+00:00"
+        }
+      ]
+    },
+    {
+      "id": "2bd3d06cdd052bab",
+      "signature": "2bd3d06cdd052bab",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "What is a lien, and how can you get one removed from your home?",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-22T14:30:13+00:00",
+      "updated_at": "2026-12-22T15:35:49.530928+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "What is a lien, and how can you get one removed from your home?",
+          "url": "https://www.stltoday.com/news/nation-world/business/article_66836421-4633-5287-bf3d-acbd41d90f1c.html",
+          "published_at": "2026-12-22T14:30:13+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "What is a lien, and how can you get one removed from your home?",
+          "url": "https://buffalonews.com/news/nation-world/business/article_8b3a331b-b9fc-58aa-8c73-4f73a570ae80.html",
+          "published_at": "2026-12-22T14:30:13+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d1d3bff7a4037802",
+      "signature": "d1d3bff7a4037802",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Live in a high-risk area? Here’s how to get insurance",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-22T14:30:12+00:00",
+      "updated_at": "2026-12-22T15:35:49.530940+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Live in a high-risk area? Here’s how to get insurance",
+          "url": "https://www.stltoday.com/news/nation-world/business/personal-finance/article_441b39f5-aff0-51ed-ad6f-795af0211f43.html",
+          "published_at": "2026-12-22T14:30:12+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Live in a high-risk area? Here’s how to get insurance",
+          "url": "https://buffalonews.com/news/nation-world/business/personal-finance/article_ef7097b1-031b-58a1-a327-822c99a63b6a.html",
+          "published_at": "2026-12-22T14:30:12+00:00"
+        }
+      ]
+    },
+    {
+      "id": "0b02eb0c95d00a01",
+      "signature": "0b02eb0c95d00a01",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Popular toy may lead to burns, health risks this Christmas",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-22T14:30:00+00:00",
+      "updated_at": "2026-12-22T15:35:49.530950+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Popular toy may lead to burns, health risks this Christmas",
+          "url": "https://www.stltoday.com/life-entertainment/nation-world/article_3983d2ea-8527-5ae6-91ef-26aeed27d5ac.html",
+          "published_at": "2026-12-22T14:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Popular toy may lead to burns, health risks this Christmas",
+          "url": "https://buffalonews.com/life-entertainment/nation-world/article_d5f86fe1-d2bc-5f4c-8cf9-e0603b7b3389.html",
+          "published_at": "2026-12-22T14:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "7f85ffe58abe8360",
+      "signature": "7f85ffe58abe8360",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Death toll in Serbia blasts rises to 20 as Russia denies involvement",
+      "source_count": 2,
+      "regions": [
+        "ヨーロッパ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-22T12:58:29+00:00",
+      "updated_at": "2026-12-22T15:35:49.530962+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Death toll in Serbia blasts rises to 20 as Russia denies involvement",
+          "url": "https://www.aljazeera.com/news/2026/12/22/death-toll-in-serbia-blasts-rises-to-20-as-russia-denies-involvement?traffic_source=rss",
+          "published_at": "2026-12-22T12:58:29+00:00"
+        },
+        {
+          "source": "BBC Europe",
+          "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+          "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-22T12:57:35+00:00"
         }
       ]
     },
@@ -1432,7 +1648,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T11:52:13+00:00",
-      "updated_at": "2026-12-22T12:39:04.041795+00:00",
+      "updated_at": "2026-12-22T15:35:49.530978+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1445,44 +1661,6 @@
           "title": "India bans foreigners from joining anti-government protests",
           "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-22T07:46:08+00:00"
-        }
-      ]
-    },
-    {
-      "id": "9daabfb4e4792c50",
-      "signature": "9daabfb4e4792c50",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Appeals court dismisses Trump administration lawsuit to block Peltola win in Alaska Senate race",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-22T11:41:21+00:00",
-      "updated_at": "2026-12-22T12:39:04.041806+00:00",
-      "sources": [
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Appeals court dismisses Trump administration lawsuit to block Peltola win in Alaska Senate race",
-          "url": "https://www.inquirer.com/politics/nation/trump-administration-lawsuit-alaska-race-20261222.html",
-          "published_at": "2026-12-22T11:41:21+00:00"
-        },
-        {
-          "source": "Anchorage Daily News",
-          "title": "Appeals court dismisses Trump administration lawsuit to block Peltola win in Alaska Senate race",
-          "url": "https://www.adn.com/politics/2026/12/21/appeals-court-dismisses-trump-administration-lawsuit-to-block-peltola-win-in-alaska-senate-race/",
-          "published_at": "2026-12-22T02:14:40+00:00"
         }
       ]
     },
@@ -1508,7 +1686,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T08:30:00+00:00",
-      "updated_at": "2026-12-22T12:39:04.041817+00:00",
+      "updated_at": "2026-12-22T15:35:49.530989+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1546,7 +1724,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T08:30:00+00:00",
-      "updated_at": "2026-12-22T12:39:04.041830+00:00",
+      "updated_at": "2026-12-22T15:35:49.531000+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1584,7 +1762,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T08:30:00+00:00",
-      "updated_at": "2026-12-22T12:39:04.041840+00:00",
+      "updated_at": "2026-12-22T15:35:49.531011+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1623,7 +1801,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T07:42:20+00:00",
-      "updated_at": "2026-12-22T12:39:04.041850+00:00",
+      "updated_at": "2026-12-22T15:35:49.531024+00:00",
       "sources": [
         {
           "source": "The Buffalo News",
@@ -1636,158 +1814,6 @@
           "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
           "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
           "published_at": "2026-12-20T23:07:02+00:00"
-        }
-      ]
-    },
-    {
-      "id": "9f5aa7fa6f93f28c",
-      "signature": "9f5aa7fa6f93f28c",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Go away with ... Lindsay Weisberg",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-22T05:00:00+00:00",
-      "updated_at": "2026-12-22T12:39:04.041860+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Go away with ... Lindsay Weisberg",
-          "url": "https://www.stltoday.com/life-entertainment/nation-world/travel/article_dac2e98d-c44e-5c8e-aff7-f7770a71e2c4.html",
-          "published_at": "2026-12-22T05:00:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Go away with ... Lindsay Weisberg",
-          "url": "https://buffalonews.com/life-entertainment/nation-world/travel/article_e9fd2dee-a0c4-584b-b74c-68b9620e4dd8.html",
-          "published_at": "2026-12-22T05:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "f96926910a1eb3bb",
-      "signature": "f96926910a1eb3bb",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "CFP first round winners and losers: Miami wins thriller, Group of Six has no chance",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-22T04:30:00+00:00",
-      "updated_at": "2026-12-22T12:39:04.041871+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "CFP first round winners and losers: Miami wins thriller, Group of Six has no chance",
-          "url": "https://www.stltoday.com/sports/college/football/article_a956bcfd-9413-5912-87ba-b8e853323039.html",
-          "published_at": "2026-12-22T04:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "CFP first round winners and losers: Miami wins thriller, Group of Six has no chance",
-          "url": "https://buffalonews.com/sports/college/football/article_0a8e2d9c-02db-583a-ae24-06100fc1ab3f.html",
-          "published_at": "2026-12-22T04:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "f9e93c4cd023e39f",
-      "signature": "f9e93c4cd023e39f",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Judge orders release of woman arrested by ICE on the jet bridge at Seattle’s airport",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-22T01:21:36+00:00",
-      "updated_at": "2026-12-22T12:39:04.041881+00:00",
-      "sources": [
-        {
-          "source": "Bangor Daily News",
-          "title": "Judge orders release of woman arrested by ICE on the jet bridge at Seattle’s airport",
-          "url": "https://www.bangordailynews.com/2026/12/21/nation/judge-orders-release-of-woman-arrested-by-ice-on-the-jet-bridge-at-seattles-airport/",
-          "published_at": "2026-12-22T01:21:36+00:00"
-        },
-        {
-          "source": "The Seattle Times",
-          "title": "Judge orders release of woman arrested at Sea-Tac Airport last month",
-          "url": "https://www.seattletimes.com/seattle-news/judge-orders-release-of-woman-arrested-at-sea-tac-airport-last-month/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_seattle-news",
-          "published_at": "2026-12-22T00:15:36+00:00"
-        }
-      ]
-    },
-    {
-      "id": "5915404818654c7e",
-      "signature": "5915404818654c7e",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Frankie Valli, Four Seasons leader with enduring falsetto and ‘Jersey Boys’ inspiration, dies at 92",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-21T23:50:15+00:00",
-      "updated_at": "2026-12-22T12:39:04.041892+00:00",
-      "sources": [
-        {
-          "source": "Portland Press Herald",
-          "title": "Frankie Valli, Four Seasons leader with enduring falsetto and ‘Jersey Boys’ inspiration, dies at 92",
-          "url": "https://www.pressherald.com/2026/12/21/frankie-valli-four-seasons-leader-with-enduring-falsetto-and-jersey-boys-inspiration-dies-at-92/",
-          "published_at": "2026-12-21T23:50:15+00:00"
-        },
-        {
-          "source": "The Post and Courier",
-          "title": "Frankie Valli, Four Seasons lead singer with soaring falsetto, dies at 92",
-          "url": "https://www.postandcourier.com/nation-world/frankie-valli-four-seasons-lead-singer-with-soaring-falsetto-dies-at-92/article_aa7062dc-7b8b-4ca5-a069-7b06e1a93410.html",
-          "published_at": "2026-12-21T23:48:00+00:00"
         }
       ]
     },
@@ -1813,7 +1839,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-21T20:50:13+00:00",
-      "updated_at": "2026-12-22T12:39:04.041902+00:00",
+      "updated_at": "2026-12-22T15:35:49.531038+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1851,7 +1877,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-21T16:32:03+00:00",
-      "updated_at": "2026-12-22T12:39:04.041913+00:00",
+      "updated_at": "2026-12-22T15:35:49.531051+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1889,7 +1915,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-21T07:58:16+00:00",
-      "updated_at": "2026-12-22T12:39:04.041924+00:00",
+      "updated_at": "2026-12-22T15:35:49.531063+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1927,7 +1953,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-21T01:46:28+00:00",
-      "updated_at": "2026-12-22T12:39:04.041938+00:00",
+      "updated_at": "2026-12-22T15:35:49.531074+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
