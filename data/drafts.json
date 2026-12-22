@@ -1,9 +1,9 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-22T03:37:51.050843+00:00",
+  "generated_at": "2026-12-22T06:36:30.852546+00:00",
   "api_usage": {
     "date": "2026-12-22",
-    "calls": 21,
+    "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
   "count": 42,
@@ -39,7 +39,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T17:38:19+00:00",
-      "updated_at": "2026-12-22T03:37:36.919429+00:00",
+      "updated_at": "2026-12-22T06:36:20.444707+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -89,7 +89,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T11:32:25+00:00",
-      "updated_at": "2026-12-22T03:37:36.919464+00:00",
+      "updated_at": "2026-12-22T06:36:20.444751+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -102,6 +102,56 @@
           "title": "Jordan to execute three men for deadly church attack, state media say",
           "url": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss",
           "published_at": "2026-12-20T00:54:42+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ec752df43af34107",
+      "signature": "ec752df43af34107",
+      "labels": [
+        "単独報道",
+        "食い違いあり"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "エクアドルの洪水による死者が19人に増加し、捜索活動が継続",
+      "summary_ja": "エクアドルで発生したフラッシュ・フラッド（鉄砲水）および豪雨により、死者が19人に増加したと報じられている。この豪雨はエルニーニョに関連するものとされている。サン・ビセンテでは、1人が行方不明になっており、家屋が泥や岩、瓦礫に埋もれている。現在も被害を受けた地域で捜索活動が続けられている。",
+      "check": {
+        "agreed": [
+          "エクアドルで発生した洪水に関連して死者が19人に達したこと",
+          "被害地域で捜索活動が行われていること"
+        ],
+        "discrepancies": [
+          "公開日時が異なっている点（2026-12-21と2026-12-22）",
+          "一報ではエルニーニョとの関連やサン・ビセンテでの行方不明者・家屋の被害が具体的に報じられているが、もう一報ではフラッシュ・フラッドとしての死者増加に焦点が当てられている点"
+        ],
+        "unconfirmed": [
+          "19人以外のさらなる死傷者や行方不明者の正確な総数",
+          "災害による経済的損失の規模"
+        ]
+      },
+      "title": "Death toll rises to 19 as search for Ecuador flood victims continues",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Ecuador"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-22T05:05:02+00:00",
+      "updated_at": "2026-12-22T06:36:20.444778+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Death toll rises to 19 as search for Ecuador flood victims continues",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/death-toll-rises-to-19-as-search-for-ecuador-flood-victims-continues?traffic_source=rss",
+          "published_at": "2026-12-22T05:05:02+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Death toll rises to 19 in Ecuador floods linked to El Nino",
+          "url": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino?traffic_source=rss",
+          "published_at": "2026-12-21T05:20:53+00:00"
         }
       ]
     },
@@ -137,7 +187,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T02:42:00+00:00",
-      "updated_at": "2026-12-22T03:37:36.919482+00:00",
+      "updated_at": "2026-12-22T06:36:30.851901+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -179,7 +229,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T18:58:37+00:00",
-      "updated_at": "2026-12-22T03:37:41.121422+00:00",
+      "updated_at": "2026-12-22T06:36:30.851938+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -221,7 +271,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T11:59:08+00:00",
-      "updated_at": "2026-12-22T03:37:42.311841+00:00",
+      "updated_at": "2026-12-22T06:36:30.851957+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -260,7 +310,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T10:51:04+00:00",
-      "updated_at": "2026-12-22T03:37:42.311874+00:00",
+      "updated_at": "2026-12-22T06:36:30.851972+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -301,7 +351,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T09:18:33+00:00",
-      "updated_at": "2026-12-22T03:37:42.311888+00:00",
+      "updated_at": "2026-12-22T06:36:30.851990+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -343,7 +393,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T08:24:17+00:00",
-      "updated_at": "2026-12-22T03:37:42.311901+00:00",
+      "updated_at": "2026-12-22T06:36:30.852005+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -384,54 +434,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T07:58:14+00:00",
-      "updated_at": "2026-12-22T03:37:43.922368+00:00",
+      "updated_at": "2026-12-22T06:36:30.852021+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "How Israel turned Jordan’s water scarcity into political dependency",
           "url": "https://www.aljazeera.com/opinions/2026/12/21/how-israel-turned-jordans-water-scarcity-into-political-dependency?traffic_source=rss",
           "published_at": "2026-12-21T07:58:14+00:00"
-        }
-      ]
-    },
-    {
-      "id": "0149a61b12f2d4ff",
-      "signature": "0149a61b12f2d4ff",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "エクアドルのエルニーニョ現象による洪水で死者が19人に増加",
-      "summary_ja": "エルニーニョ現象に関連する大雨により、エクアドルで洪水が発生し、死者が19人に増加したと報じられている。サンビセンテでは激しい雨により1人が行方不明となっている。また、住宅が泥や岩、がれきの下に埋もれていると伝えられている。",
-      "check": {
-        "agreed": [
-          "エクアドルでエルニーニョ現象に関連する洪水が発生している点",
-          "死者数が19人に増加した点",
-          "サンビセンテで激しい雨により住宅が泥やがれきに埋まり、行方不明者が1人出ている点"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "行方不明者の安否や捜索活動の具体的な進展",
-          "今後さらなる被害が拡大する可能性"
-        ]
-      },
-      "title": "Death toll rises to 19 in Ecuador floods linked to El Nino",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Ecuador"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-21T05:20:53+00:00",
-      "updated_at": "2026-12-22T03:37:46.302727+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Death toll rises to 19 in Ecuador floods linked to El Nino",
-          "url": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino?traffic_source=rss",
-          "published_at": "2026-12-21T05:20:53+00:00"
         }
       ]
     },
@@ -466,7 +475,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T00:10:26+00:00",
-      "updated_at": "2026-12-22T03:37:46.302757+00:00",
+      "updated_at": "2026-12-22T06:36:30.852035+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -508,7 +517,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T23:32:15+00:00",
-      "updated_at": "2026-12-22T03:37:46.302770+00:00",
+      "updated_at": "2026-12-22T06:36:30.852048+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -548,7 +557,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T21:16:55+00:00",
-      "updated_at": "2026-12-22T03:37:46.302781+00:00",
+      "updated_at": "2026-12-22T06:36:30.852062+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -589,7 +598,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T16:39:47+00:00",
-      "updated_at": "2026-12-22T03:37:46.302791+00:00",
+      "updated_at": "2026-12-22T06:36:30.852074+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -630,7 +639,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T14:51:39+00:00",
-      "updated_at": "2026-12-22T03:37:46.302801+00:00",
+      "updated_at": "2026-12-22T06:36:30.852088+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -671,7 +680,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T11:22:57+00:00",
-      "updated_at": "2026-12-22T03:37:46.302810+00:00",
+      "updated_at": "2026-12-22T06:36:30.852101+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -712,7 +721,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T11:22:43+00:00",
-      "updated_at": "2026-12-22T03:37:46.302820+00:00",
+      "updated_at": "2026-12-22T06:36:30.852115+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -752,7 +761,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T10:01:03+00:00",
-      "updated_at": "2026-12-22T03:37:46.302829+00:00",
+      "updated_at": "2026-12-22T06:36:30.852130+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -793,7 +802,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T06:26:42+00:00",
-      "updated_at": "2026-12-22T03:37:46.302838+00:00",
+      "updated_at": "2026-12-22T06:36:30.852144+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -834,7 +843,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T06:00:59+00:00",
-      "updated_at": "2026-12-22T03:37:46.302848+00:00",
+      "updated_at": "2026-12-22T06:36:30.852157+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -874,7 +883,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T00:00:26+00:00",
-      "updated_at": "2026-12-22T03:37:46.302859+00:00",
+      "updated_at": "2026-12-22T06:36:30.852171+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -915,7 +924,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T20:02:06+00:00",
-      "updated_at": "2026-12-22T03:37:46.302874+00:00",
+      "updated_at": "2026-12-22T06:36:30.852191+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -962,7 +971,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T18:33:08+00:00",
-      "updated_at": "2026-12-22T03:37:46.302885+00:00",
+      "updated_at": "2026-12-22T06:36:30.852205+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1004,7 +1013,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T15:45:05+00:00",
-      "updated_at": "2026-12-22T03:37:46.302895+00:00",
+      "updated_at": "2026-12-22T06:36:30.852218+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1044,7 +1053,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T13:41:45+00:00",
-      "updated_at": "2026-12-22T03:37:46.302904+00:00",
+      "updated_at": "2026-12-22T06:36:30.852231+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1085,7 +1094,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T11:20:58+00:00",
-      "updated_at": "2026-12-22T03:37:46.302913+00:00",
+      "updated_at": "2026-12-22T06:36:30.852244+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1127,7 +1136,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T10:17:20+00:00",
-      "updated_at": "2026-12-22T03:37:46.302923+00:00",
+      "updated_at": "2026-12-22T06:36:30.852257+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1167,7 +1176,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T07:16:03+00:00",
-      "updated_at": "2026-12-22T03:37:46.302932+00:00",
+      "updated_at": "2026-12-22T06:36:30.852269+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1210,55 +1219,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T06:49:56+00:00",
-      "updated_at": "2026-12-22T03:37:46.302942+00:00",
+      "updated_at": "2026-12-22T06:36:30.852282+00:00",
       "sources": [
         {
           "source": "The Guardian World",
           "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
           "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
           "published_at": "2026-12-19T06:49:56+00:00"
-        }
-      ]
-    },
-    {
-      "id": "b617d6647c4ec6c3",
-      "signature": "b617d6647c4ec6c3",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "ボリビアの教員、教育改革反対デモで警察と衝突",
-      "summary_ja": "ボリビアにおいて、都市部および地方の教員らが教育の分権化を伴う改革に反対する抗議集会を行った。その際、参加した教員らが警察と衝突する事態となった。デモ隊に対しては催涙ガスが使用されたと報じられている。現時点で伝えられているのは以上の内容である。",
-      "check": {
-        "agreed": [
-          "ボリビアで教員らが抗議集会を行ったこと",
-          "抗議の対象が教育改革（教育の分権化）であること",
-          "教員らと警察が衝突し、催涙ガスが使用されたこと",
-          "都市部と地方の教員が参加していたこと"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "衝突による負傷者や逮捕者の有無",
-          "政府側の具体的な対応や今後の教育改革の行方"
-        ]
-      },
-      "title": "Bolivian teachers clash with police at rally against education reforms",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Bolivia"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-19T03:16:04+00:00",
-      "updated_at": "2026-12-22T03:37:46.302953+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Bolivian teachers clash with police at rally against education reforms",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bolivian-teachers-clash-with-police-at-rally-against-education-reforms?traffic_source=rss",
-          "published_at": "2026-12-19T03:16:04+00:00"
         }
       ]
     },
@@ -1293,7 +1260,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T19:57:35+00:00",
-      "updated_at": "2026-12-22T03:37:46.302963+00:00",
+      "updated_at": "2026-12-22T06:36:30.852295+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1334,7 +1301,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T09:45:09+00:00",
-      "updated_at": "2026-12-22T03:37:46.302972+00:00",
+      "updated_at": "2026-12-22T06:36:30.852308+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1373,7 +1340,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T17:53:53+00:00",
-      "updated_at": "2026-12-22T03:37:46.302983+00:00",
+      "updated_at": "2026-12-22T06:36:30.852320+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1416,7 +1383,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-21T22:13:01+00:00",
-      "updated_at": "2026-12-22T03:37:46.303026+00:00",
+      "updated_at": "2026-12-22T06:36:30.852366+00:00",
       "sources": [
         {
           "source": "The Philadelphia Inquirer",
@@ -1477,7 +1444,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-21T16:32:03+00:00",
-      "updated_at": "2026-12-22T03:37:48.166453+00:00",
+      "updated_at": "2026-12-22T06:36:30.852396+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1496,6 +1463,82 @@
           "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
           "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-19T19:07:20+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9f5aa7fa6f93f28c",
+      "signature": "9f5aa7fa6f93f28c",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Go away with ... Lindsay Weisberg",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-22T05:00:00+00:00",
+      "updated_at": "2026-12-22T06:36:30.852416+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Go away with ... Lindsay Weisberg",
+          "url": "https://www.stltoday.com/life-entertainment/nation-world/travel/article_dac2e98d-c44e-5c8e-aff7-f7770a71e2c4.html",
+          "published_at": "2026-12-22T05:00:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Go away with ... Lindsay Weisberg",
+          "url": "https://buffalonews.com/life-entertainment/nation-world/travel/article_e9fd2dee-a0c4-584b-b74c-68b9620e4dd8.html",
+          "published_at": "2026-12-22T05:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "f96926910a1eb3bb",
+      "signature": "f96926910a1eb3bb",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "CFP first round winners and losers: Miami wins thriller, Group of Six has no chance",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-22T04:30:00+00:00",
+      "updated_at": "2026-12-22T06:36:30.852436+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "CFP first round winners and losers: Miami wins thriller, Group of Six has no chance",
+          "url": "https://www.stltoday.com/sports/college/football/article_a956bcfd-9413-5912-87ba-b8e853323039.html",
+          "published_at": "2026-12-22T04:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "CFP first round winners and losers: Miami wins thriller, Group of Six has no chance",
+          "url": "https://buffalonews.com/sports/college/football/article_0a8e2d9c-02db-583a-ae24-06100fc1ab3f.html",
+          "published_at": "2026-12-22T04:30:00+00:00"
         }
       ]
     },
@@ -1521,7 +1564,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-21T23:50:15+00:00",
-      "updated_at": "2026-12-22T03:37:51.050740+00:00",
+      "updated_at": "2026-12-22T06:36:30.852457+00:00",
       "sources": [
         {
           "source": "Portland Press Herald",
@@ -1559,7 +1602,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-21T21:40:12+00:00",
-      "updated_at": "2026-12-22T03:37:51.050771+00:00",
+      "updated_at": "2026-12-22T06:36:30.852475+00:00",
       "sources": [
         {
           "source": "The Buffalo News",
@@ -1597,7 +1640,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-21T21:30:00+00:00",
-      "updated_at": "2026-12-22T03:37:51.050786+00:00",
+      "updated_at": "2026-12-22T06:36:30.852491+00:00",
       "sources": [
         {
           "source": "The Buffalo News",
@@ -1635,7 +1678,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-21T21:27:00+00:00",
-      "updated_at": "2026-12-22T03:37:51.050800+00:00",
+      "updated_at": "2026-12-22T06:36:30.852508+00:00",
       "sources": [
         {
           "source": "The Post and Courier",
@@ -1673,7 +1716,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-21T20:50:13+00:00",
-      "updated_at": "2026-12-22T03:37:51.050813+00:00",
+      "updated_at": "2026-12-22T06:36:30.852525+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1686,44 +1729,6 @@
           "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
           "url": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
           "published_at": "2026-12-21T16:37:32+00:00"
-        }
-      ]
-    },
-    {
-      "id": "ca085fc21323f5ff",
-      "signature": "ca085fc21323f5ff",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Trump administration shakes up national parks and wildlife service after deep staff cuts",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-21T20:44:02+00:00",
-      "updated_at": "2026-12-22T03:37:51.050826+00:00",
-      "sources": [
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Trump administration shakes up national parks and wildlife service after deep staff cuts",
-          "url": "https://www.inquirer.com/news/nation-world/trump-administration-reorganize-national-parks-fish-wildlife-staff-cuts-consolidation-burgum-20261221.html",
-          "published_at": "2026-12-21T20:44:02+00:00"
-        },
-        {
-          "source": "Bangor Daily News",
-          "title": "Trump administration shakes up national parks and wildlife service after deep staff cuts",
-          "url": "https://www.bangordailynews.com/2026/12/21/nation/trump-administration-shakes-up-national-parks-and-wildlife-service-after-deep-staff-cuts/",
-          "published_at": "2026-12-21T20:29:24+00:00"
         }
       ]
     },
@@ -1749,7 +1754,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-21T07:58:16+00:00",
-      "updated_at": "2026-12-22T03:37:51.050839+00:00",
+      "updated_at": "2026-12-22T06:36:30.852542+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
