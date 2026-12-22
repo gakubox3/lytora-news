@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-22T18:28:54.734473+00:00",
+  "generated_at": "2026-12-22T21:25:48.242591+00:00",
   "api_usage": {
     "date": "2026-12-22",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 52,
+  "count": 57,
   "drafts": [
     {
       "id": "0a1c55f8d7153605",
@@ -39,7 +39,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T17:38:19+00:00",
-      "updated_at": "2026-12-22T18:28:54.734116+00:00",
+      "updated_at": "2026-12-22T21:25:48.242175+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -89,7 +89,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T11:32:25+00:00",
-      "updated_at": "2026-12-22T18:28:54.734134+00:00",
+      "updated_at": "2026-12-22T21:25:48.242193+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -102,6 +102,40 @@
           "title": "Jordan to execute three men for deadly church attack, state media say",
           "url": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss",
           "published_at": "2026-12-20T00:54:42+00:00"
+        }
+      ]
+    },
+    {
+      "id": "0c4bdf2a67ef3c3e",
+      "signature": "0c4bdf2a67ef3c3e",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "France’s Macron proposes new multinational force in Lebanon",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Lebanon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-22T18:29:48+00:00",
+      "updated_at": "2026-12-22T21:25:48.242204+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "France’s Macron proposes new multinational force in Lebanon",
+          "url": "https://www.aljazeera.com/news/2026/12/22/frances-macron-proposes-new-multinational-force-in-lebanon?traffic_source=rss",
+          "published_at": "2026-12-22T18:29:48+00:00"
         }
       ]
     },
@@ -129,7 +163,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:38:10+00:00",
-      "updated_at": "2026-12-22T18:28:54.734144+00:00",
+      "updated_at": "2026-12-22T21:25:48.242211+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -163,7 +197,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:30:41+00:00",
-      "updated_at": "2026-12-22T18:28:54.734152+00:00",
+      "updated_at": "2026-12-22T21:25:48.242218+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -197,7 +231,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:11:51+00:00",
-      "updated_at": "2026-12-22T18:28:54.734159+00:00",
+      "updated_at": "2026-12-22T21:25:48.242227+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -231,7 +265,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T15:22:51+00:00",
-      "updated_at": "2026-12-22T18:28:54.734167+00:00",
+      "updated_at": "2026-12-22T21:25:48.242233+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -265,7 +299,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T15:06:08+00:00",
-      "updated_at": "2026-12-22T18:28:54.734174+00:00",
+      "updated_at": "2026-12-22T21:25:48.242241+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -299,7 +333,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T14:18:33+00:00",
-      "updated_at": "2026-12-22T18:28:54.734182+00:00",
+      "updated_at": "2026-12-22T21:25:48.242248+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -333,47 +367,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T12:13:59+00:00",
-      "updated_at": "2026-12-22T18:28:54.734188+00:00",
+      "updated_at": "2026-12-22T21:25:48.242254+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Enemies on Yemen’s battlefield, loving brothers on the phone",
           "url": "https://www.aljazeera.com/features/2026/12/22/enemies-on-yemens-battlefield-loving-brothers-on-the-phone?traffic_source=rss",
           "published_at": "2026-12-22T12:13:59+00:00"
-        }
-      ]
-    },
-    {
-      "id": "a7c8c238abbbe3ba",
-      "signature": "a7c8c238abbbe3ba",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Flock built a vast surveillance network. Its employees warned of the risks.",
-      "source_count": 1,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [
-        "Georgia"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-22T11:56:52+00:00",
-      "updated_at": "2026-12-22T18:28:54.734195+00:00",
-      "sources": [
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Flock built a vast surveillance network. Its employees warned of the risks.",
-          "url": "https://www.inquirer.com/news/nation-world/flock-camera-surveillance-network-20261222.html",
-          "published_at": "2026-12-22T11:56:52+00:00"
         }
       ]
     },
@@ -401,7 +401,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T11:17:23+00:00",
-      "updated_at": "2026-12-22T18:28:54.734200+00:00",
+      "updated_at": "2026-12-22T21:25:48.242259+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -445,7 +445,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T05:05:02+00:00",
-      "updated_at": "2026-12-22T18:28:54.734209+00:00",
+      "updated_at": "2026-12-22T21:25:48.242268+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -493,7 +493,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T18:58:37+00:00",
-      "updated_at": "2026-12-22T18:28:54.734216+00:00",
+      "updated_at": "2026-12-22T21:25:48.242275+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -535,7 +535,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T11:59:08+00:00",
-      "updated_at": "2026-12-22T18:28:54.734222+00:00",
+      "updated_at": "2026-12-22T21:25:48.242280+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -574,7 +574,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T10:51:04+00:00",
-      "updated_at": "2026-12-22T18:28:54.734227+00:00",
+      "updated_at": "2026-12-22T21:25:48.242286+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -615,7 +615,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T09:18:33+00:00",
-      "updated_at": "2026-12-22T18:28:54.734233+00:00",
+      "updated_at": "2026-12-22T21:25:48.242292+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -657,7 +657,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T08:24:17+00:00",
-      "updated_at": "2026-12-22T18:28:54.734238+00:00",
+      "updated_at": "2026-12-22T21:25:48.242297+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -698,7 +698,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T07:58:14+00:00",
-      "updated_at": "2026-12-22T18:28:54.734244+00:00",
+      "updated_at": "2026-12-22T21:25:48.242303+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -739,7 +739,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T00:10:26+00:00",
-      "updated_at": "2026-12-22T18:28:54.734249+00:00",
+      "updated_at": "2026-12-22T21:25:48.242308+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -781,7 +781,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T23:32:15+00:00",
-      "updated_at": "2026-12-22T18:28:54.734255+00:00",
+      "updated_at": "2026-12-22T21:25:48.242314+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -821,7 +821,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T21:16:55+00:00",
-      "updated_at": "2026-12-22T18:28:54.734260+00:00",
+      "updated_at": "2026-12-22T21:25:48.242319+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -862,7 +862,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T16:39:47+00:00",
-      "updated_at": "2026-12-22T18:28:54.734265+00:00",
+      "updated_at": "2026-12-22T21:25:48.242333+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -903,7 +903,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T14:51:39+00:00",
-      "updated_at": "2026-12-22T18:28:54.734270+00:00",
+      "updated_at": "2026-12-22T21:25:48.242338+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -944,7 +944,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T11:22:57+00:00",
-      "updated_at": "2026-12-22T18:28:54.734276+00:00",
+      "updated_at": "2026-12-22T21:25:48.242344+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -985,7 +985,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T11:22:43+00:00",
-      "updated_at": "2026-12-22T18:28:54.734281+00:00",
+      "updated_at": "2026-12-22T21:25:48.242349+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1025,7 +1025,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T10:01:03+00:00",
-      "updated_at": "2026-12-22T18:28:54.734286+00:00",
+      "updated_at": "2026-12-22T21:25:48.242354+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1066,7 +1066,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T06:26:42+00:00",
-      "updated_at": "2026-12-22T18:28:54.734291+00:00",
+      "updated_at": "2026-12-22T21:25:48.242360+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1107,7 +1107,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T06:00:59+00:00",
-      "updated_at": "2026-12-22T18:28:54.734297+00:00",
+      "updated_at": "2026-12-22T21:25:48.242366+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1147,47 +1147,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T00:00:26+00:00",
-      "updated_at": "2026-12-22T18:28:54.734302+00:00",
+      "updated_at": "2026-12-22T21:25:48.242371+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
           "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
           "published_at": "2026-12-20T00:00:26+00:00"
-        }
-      ]
-    },
-    {
-      "id": "323b6777f7b2e69a",
-      "signature": "323b6777f7b2e69a",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Yemen"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-19T20:02:06+00:00",
-      "updated_at": "2026-12-22T18:28:54.734307+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
-          "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
-          "published_at": "2026-12-19T20:02:06+00:00"
         }
       ]
     },
@@ -1222,7 +1188,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T18:33:08+00:00",
-      "updated_at": "2026-12-22T18:28:54.734312+00:00",
+      "updated_at": "2026-12-22T21:25:48.242377+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1265,7 +1231,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T06:49:56+00:00",
-      "updated_at": "2026-12-22T18:28:54.734318+00:00",
+      "updated_at": "2026-12-22T21:25:48.242382+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1306,7 +1272,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T19:57:35+00:00",
-      "updated_at": "2026-12-22T18:28:54.734323+00:00",
+      "updated_at": "2026-12-22T21:25:48.242388+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1347,7 +1313,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T09:45:09+00:00",
-      "updated_at": "2026-12-22T18:28:54.734329+00:00",
+      "updated_at": "2026-12-22T21:25:48.242393+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1386,13 +1352,57 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T17:53:53+00:00",
-      "updated_at": "2026-12-22T18:28:54.734334+00:00",
+      "updated_at": "2026-12-22T21:25:48.242399+00:00",
       "sources": [
         {
           "source": "BBC Africa",
           "title": "Has Zambia's president gone from democratic darling to 'ruthless autocrat'?",
           "url": "https://www.bbc.co.uk/news/articles/crz9dln5z720o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-14T17:53:53+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ce65920349886704",
+      "signature": "ce65920349886704",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Trump sells Red Cross HQ to his presidential library foundation",
+      "source_count": 3,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-22T19:15:00+00:00",
+      "updated_at": "2026-12-22T21:25:48.242410+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Trump sells Red Cross HQ to his presidential library foundation",
+          "url": "https://www.stltoday.com/news/nation-world/article_6e2597f9-1045-52a5-ad1c-3969d9a7e4e8.html",
+          "published_at": "2026-12-22T19:15:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Trump sells Red Cross HQ to his presidential library foundation",
+          "url": "https://buffalonews.com/news/nation-world/article_9f2ef1f3-e541-5376-828a-4691842bf840.html",
+          "published_at": "2026-12-22T19:15:00+00:00"
+        },
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Trump agrees to sell $111M Red Cross complex to his foundation for $25M",
+          "url": "https://www.staradvertiser.com/2026/12/22/breaking-news/trump-agrees-to-sell-red-cross-headquarters-to-his-foundation-at-steep-discount/",
+          "published_at": "2026-12-22T18:00:00+00:00"
         }
       ]
     },
@@ -1420,7 +1430,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T16:02:10+00:00",
-      "updated_at": "2026-12-22T18:28:54.734349+00:00",
+      "updated_at": "2026-12-22T21:25:48.242426+00:00",
       "sources": [
         {
           "source": "Las Vegas Review-Journal",
@@ -1455,6 +1465,349 @@
       ]
     },
     {
+      "id": "1746a85e88a90633",
+      "signature": "1746a85e88a90633",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "SpaceX scores its first double catch of Starship in Elon Musk’s drive for full rocket reusability",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-22T20:57:01+00:00",
+      "updated_at": "2026-12-22T21:25:48.242435+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "SpaceX scores its first double catch of Starship in Elon Musk’s drive for full rocket reusability",
+          "url": "https://www.adn.com/nation-world/2026/12/22/spacex-scores-its-first-double-catch-of-starship-in-elon-musks-drive-for-full-rocket-reusability/",
+          "published_at": "2026-12-22T20:57:01+00:00"
+        },
+        {
+          "source": "Bangor Daily News",
+          "title": "SpaceX scores its first double catch of Starship in Elon Musk’s drive for full rocket reusability",
+          "url": "https://www.bangordailynews.com/2026/12/22/nation/spacex-scores-its-first-double-catch-of-starship-in-elon-musks-drive-for-full-rocket-reusability/",
+          "published_at": "2026-12-22T19:46:29+00:00"
+        }
+      ]
+    },
+    {
+      "id": "f0fcc72c805efb56",
+      "signature": "f0fcc72c805efb56",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Congress cracks down on college coach buyouts. But are there loopholes?",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-22T20:30:00+00:00",
+      "updated_at": "2026-12-22T21:25:48.242442+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Congress cracks down on college coach buyouts. But are there loopholes?",
+          "url": "https://www.stltoday.com/sports/college/football/article_29f260fd-e470-587e-8fbe-53c2fc638480.html",
+          "published_at": "2026-12-22T20:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Congress cracks down on college coach buyouts. But are there loopholes?",
+          "url": "https://buffalonews.com/sports/college/football/article_49eee9b9-db12-5558-8112-b9e2002f0890.html",
+          "published_at": "2026-12-22T20:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "5202eb8e0ef9787a",
+      "signature": "5202eb8e0ef9787a",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "At least 23 killed after a landslide in Peru sweeps vehicles into a river",
+      "source_count": 2,
+      "regions": [
+        "世界",
+        "中南米"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-22T19:57:51+00:00",
+      "updated_at": "2026-12-22T21:25:48.242450+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "At least 23 killed after a landslide in Peru sweeps vehicles into a river",
+          "url": "https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river?traffic_source=rss",
+          "published_at": "2026-12-22T19:57:51+00:00"
+        },
+        {
+          "source": "BBC Latin America",
+          "title": "At least 23 killed in second deadly mudslide in Peru",
+          "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-22T18:26:43+00:00"
+        }
+      ]
+    },
+    {
+      "id": "dd9d95226d3f5868",
+      "signature": "dd9d95226d3f5868",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Mardi Gras 2027 hotel searches are up 25%, according to Hotels.com",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-22T19:30:07+00:00",
+      "updated_at": "2026-12-22T21:25:48.242457+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Mardi Gras 2027 hotel searches are up 25%, according to Hotels.com",
+          "url": "https://www.stltoday.com/life-entertainment/nation-world/travel/article_e1781200-b83f-5752-951a-13ab55aa2288.html",
+          "published_at": "2026-12-22T19:30:07+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Mardi Gras 2027 hotel searches are up 25%, according to Hotels.com",
+          "url": "https://buffalonews.com/life-entertainment/nation-world/travel/article_bdfdc31d-607f-58a1-926c-b0caab643d84.html",
+          "published_at": "2026-12-22T19:30:07+00:00"
+        }
+      ]
+    },
+    {
+      "id": "a335674b474c2a9c",
+      "signature": "a335674b474c2a9c",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Nearly 4 in 10 would let AI weapon alerts summon police unchecked",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-22T19:30:07+00:00",
+      "updated_at": "2026-12-22T21:25:48.242465+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Nearly 4 in 10 would let AI weapon alerts summon police unchecked",
+          "url": "https://www.stltoday.com/news/nation-world/business/employment/article_bbedb5ab-2d4a-5fe7-9876-ff4ab8b51f19.html",
+          "published_at": "2026-12-22T19:30:07+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Nearly 4 in 10 would let AI weapon alerts summon police unchecked",
+          "url": "https://buffalonews.com/news/nation-world/business/employment/article_c1d823c4-01a0-5f7b-827a-03c456883d12.html",
+          "published_at": "2026-12-22T19:30:07+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9c3c9d4681cc7bb3",
+      "signature": "9c3c9d4681cc7bb3",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "NFL power rankings Week 16: Bills close on No. 1 49ers, Panthers a rising threat",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-22T19:30:00+00:00",
+      "updated_at": "2026-12-22T21:25:48.242472+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "NFL power rankings Week 16: Bills close on No. 1 49ers, Panthers a rising threat",
+          "url": "https://www.stltoday.com/sports/professional/nfl/article_5b0b835b-dd31-540e-8f06-eb8b800529cf.html",
+          "published_at": "2026-12-22T19:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "NFL power rankings Week 16: Bills close on No. 1 49ers, Panthers a rising threat",
+          "url": "https://buffalonews.com/sports/professional/nfl/article_6a6d23f2-5f96-5a44-85c5-32ef60d313f7.html",
+          "published_at": "2026-12-22T19:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d4533d33af49a16a",
+      "signature": "d4533d33af49a16a",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Severe storms threaten to snarl holiday travel as Seattle faces lingering power outages",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-22T18:43:28+00:00",
+      "updated_at": "2026-12-22T21:25:48.242479+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "Severe storms threaten to snarl holiday travel as Seattle faces lingering power outages",
+          "url": "https://www.adn.com/nation-world/2026/12/22/severe-storms-threaten-to-snarl-holiday-travel-as-seattle-faces-lingering-power-outages/",
+          "published_at": "2026-12-22T18:43:28+00:00"
+        },
+        {
+          "source": "Bangor Daily News",
+          "title": "Severe storms threaten to snarl holiday travel as Seattle faces lingering power outages",
+          "url": "https://www.bangordailynews.com/2026/12/22/nation/severe-storms-threaten-to-snarl-holiday-travel-as-seattle-faces-lingering-power-outages/",
+          "published_at": "2026-12-22T17:05:41+00:00"
+        }
+      ]
+    },
+    {
+      "id": "31739df3c1c6cdee",
+      "signature": "31739df3c1c6cdee",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "The CDC says it will reverse the spread of measles. Here’s how.",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-22T18:33:23+00:00",
+      "updated_at": "2026-12-22T21:25:48.242487+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "The CDC says it will reverse the spread of measles. Here’s how.",
+          "url": "https://www.adn.com/nation-world/2026/12/22/the-cdc-says-it-will-reverse-the-spread-of-measles-heres-how/",
+          "published_at": "2026-12-22T18:33:23+00:00"
+        },
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "The CDC says it will reverse the spread of measles. Here’s how",
+          "url": "https://www.inquirer.com/news/nation-world/measles-cdc-plan-reverse-elimination-status-vaccines-erica-schwartz-robert-kennedy-20261222.html",
+          "published_at": "2026-12-22T17:29:41+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b88b04c700a7d530",
+      "signature": "b88b04c700a7d530",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Can new manager Roberto Martinez create 'arrogant' USMNT he needs to get into world's elite?",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-22T18:30:00+00:00",
+      "updated_at": "2026-12-22T21:25:48.242494+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Can new manager Roberto Martinez create 'arrogant' USMNT he needs to get into world's elite?",
+          "url": "https://www.stltoday.com/sports/professional/fifa/article_d1283eac-216e-5b5c-98e5-40e051027e22.html",
+          "published_at": "2026-12-22T18:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Can new manager Roberto Martinez create 'arrogant' USMNT he needs to get into world's elite?",
+          "url": "https://buffalonews.com/sports/professional/fifa/article_072d58b6-1abb-5809-bbb2-31de661289d7.html",
+          "published_at": "2026-12-22T18:30:00+00:00"
+        }
+      ]
+    },
+    {
       "id": "166336169553abaa",
       "signature": "166336169553abaa",
       "labels": [
@@ -1476,7 +1829,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T17:59:00+00:00",
-      "updated_at": "2026-12-22T18:28:54.734358+00:00",
+      "updated_at": "2026-12-22T21:25:48.242501+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1515,7 +1868,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T17:58:06+00:00",
-      "updated_at": "2026-12-22T18:28:54.734366+00:00",
+      "updated_at": "2026-12-22T21:25:48.242511+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1553,7 +1906,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T17:33:00+00:00",
-      "updated_at": "2026-12-22T18:28:54.734373+00:00",
+      "updated_at": "2026-12-22T21:25:48.242519+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1591,7 +1944,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T17:30:13+00:00",
-      "updated_at": "2026-12-22T18:28:54.734380+00:00",
+      "updated_at": "2026-12-22T21:25:48.242526+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1629,7 +1982,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T17:30:12+00:00",
-      "updated_at": "2026-12-22T18:28:54.734388+00:00",
+      "updated_at": "2026-12-22T21:25:48.242534+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1667,7 +2020,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T17:30:00+00:00",
-      "updated_at": "2026-12-22T18:28:54.734396+00:00",
+      "updated_at": "2026-12-22T21:25:48.242542+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1680,158 +2033,6 @@
           "title": "The best films of 2026: ‘The Odyssey’ tops an eclectic list of greats",
           "url": "https://buffalonews.com/life-entertainment/nation-world/movies-tv/article_01dc7b03-dfbc-54bd-a789-8742c89348a8.html",
           "published_at": "2026-12-22T17:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "c19887777dd4118a",
-      "signature": "c19887777dd4118a",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Juma Xipaia on ‘Yanuni’ and the forest her children will inherit",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-22T15:00:11+00:00",
-      "updated_at": "2026-12-22T18:28:54.734403+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Juma Xipaia on ‘Yanuni’ and the forest her children will inherit",
-          "url": "https://www.stltoday.com/life-entertainment/nation-world/movies-tv/article_21328680-8d8d-57c2-8947-f06036407b35.html",
-          "published_at": "2026-12-22T15:00:11+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Juma Xipaia on ‘Yanuni’ and the forest her children will inherit",
-          "url": "https://buffalonews.com/life-entertainment/nation-world/movies-tv/article_fb98e340-ba87-5c68-8f60-851fa407ab05.html",
-          "published_at": "2026-12-22T15:00:11+00:00"
-        }
-      ]
-    },
-    {
-      "id": "2bd3d06cdd052bab",
-      "signature": "2bd3d06cdd052bab",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "What is a lien, and how can you get one removed from your home?",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-22T14:30:13+00:00",
-      "updated_at": "2026-12-22T18:28:54.734410+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "What is a lien, and how can you get one removed from your home?",
-          "url": "https://www.stltoday.com/news/nation-world/business/article_66836421-4633-5287-bf3d-acbd41d90f1c.html",
-          "published_at": "2026-12-22T14:30:13+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "What is a lien, and how can you get one removed from your home?",
-          "url": "https://buffalonews.com/news/nation-world/business/article_8b3a331b-b9fc-58aa-8c73-4f73a570ae80.html",
-          "published_at": "2026-12-22T14:30:13+00:00"
-        }
-      ]
-    },
-    {
-      "id": "d1d3bff7a4037802",
-      "signature": "d1d3bff7a4037802",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Live in a high-risk area? Here’s how to get insurance",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-22T14:30:12+00:00",
-      "updated_at": "2026-12-22T18:28:54.734417+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Live in a high-risk area? Here’s how to get insurance",
-          "url": "https://www.stltoday.com/news/nation-world/business/personal-finance/article_441b39f5-aff0-51ed-ad6f-795af0211f43.html",
-          "published_at": "2026-12-22T14:30:12+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Live in a high-risk area? Here’s how to get insurance",
-          "url": "https://buffalonews.com/news/nation-world/business/personal-finance/article_ef7097b1-031b-58a1-a327-822c99a63b6a.html",
-          "published_at": "2026-12-22T14:30:12+00:00"
-        }
-      ]
-    },
-    {
-      "id": "0b02eb0c95d00a01",
-      "signature": "0b02eb0c95d00a01",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Popular toy may lead to burns, health risks this Christmas",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-22T14:30:00+00:00",
-      "updated_at": "2026-12-22T18:28:54.734424+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Popular toy may lead to burns, health risks this Christmas",
-          "url": "https://www.stltoday.com/life-entertainment/nation-world/article_3983d2ea-8527-5ae6-91ef-26aeed27d5ac.html",
-          "published_at": "2026-12-22T14:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Popular toy may lead to burns, health risks this Christmas",
-          "url": "https://buffalonews.com/life-entertainment/nation-world/article_d5f86fe1-d2bc-5f4c-8cf9-e0603b7b3389.html",
-          "published_at": "2026-12-22T14:30:00+00:00"
         }
       ]
     },
@@ -1858,7 +2059,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T12:58:29+00:00",
-      "updated_at": "2026-12-22T18:28:54.734434+00:00",
+      "updated_at": "2026-12-22T21:25:48.242549+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1897,7 +2098,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T11:52:13+00:00",
-      "updated_at": "2026-12-22T18:28:54.734443+00:00",
+      "updated_at": "2026-12-22T21:25:48.242557+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1935,7 +2136,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-21T20:50:13+00:00",
-      "updated_at": "2026-12-22T18:28:54.734450+00:00",
+      "updated_at": "2026-12-22T21:25:48.242565+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1973,7 +2174,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-21T16:32:03+00:00",
-      "updated_at": "2026-12-22T18:28:54.734457+00:00",
+      "updated_at": "2026-12-22T21:25:48.242572+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -2011,7 +2212,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-21T07:58:16+00:00",
-      "updated_at": "2026-12-22T18:28:54.734464+00:00",
+      "updated_at": "2026-12-22T21:25:48.242580+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -2049,7 +2250,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-21T01:46:28+00:00",
-      "updated_at": "2026-12-22T18:28:54.734471+00:00",
+      "updated_at": "2026-12-22T21:25:48.242589+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
