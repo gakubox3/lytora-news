@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-22T00:26:39.083751+00:00",
+  "generated_at": "2026-12-22T03:37:51.050843+00:00",
   "api_usage": {
     "date": "2026-12-22",
-    "calls": 13,
+    "calls": 21,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 39,
+  "count": 42,
   "drafts": [
     {
       "id": "0a1c55f8d7153605",
@@ -39,7 +39,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T17:38:19+00:00",
-      "updated_at": "2026-12-22T00:26:27.112254+00:00",
+      "updated_at": "2026-12-22T03:37:36.919429+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -89,7 +89,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T11:32:25+00:00",
-      "updated_at": "2026-12-22T00:26:28.490715+00:00",
+      "updated_at": "2026-12-22T03:37:36.919464+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -106,18 +106,68 @@
       ]
     },
     {
+      "id": "5aff2f4be0b9603f",
+      "signature": "5aff2f4be0b9603f",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "ナイキ、約20年にわたり関係を続けたロケッツのスター選手ケビン・デュラントとの契約を解消",
+      "summary_ja": "ナイキが、約20年にわたって関係を築いてきたロケッツのスター選手であるケビン・デュラントとの関係を終了したと報じられている。デュラントは2023年にナイキと生涯契約を結んでおり、マイケル・ジョーダンやレブロン・ジェームズに並ぶ形でその契約を獲得していた。今回の報道では、その長年のパートナーシップに終止符が打たれたことが伝えられている。",
+      "check": {
+        "agreed": [
+          "ナイキがケビン・デュラントとの関係を終了したこと",
+          "ケビン・デュラントがロケッツのスター選手であること",
+          "両者の関係が約20年間に及んでいたこと",
+          "デュラントが2023年にナイキと生涯契約を結び、マイケル・ジョーダンやレブロン・ジェームズに加わっていたこと"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "契約解消に至った具体的な理由や背景",
+          "今後の両者の動向や影響"
+        ]
+      },
+      "title": "Nike terminates relationship with Rockets star Kevin Durant after nearly 20 years together",
+      "source_count": 1,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [
+        "Jordan"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-22T02:42:00+00:00",
+      "updated_at": "2026-12-22T03:37:36.919482+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "Nike terminates relationship with Rockets star Kevin Durant after nearly 20 years together",
+          "url": "https://www.adn.com/sports/national-sports/2026/12/21/nike-terminates-relationship-with-rockets-star-kevin-durant-after-nearly-20-years-together/",
+          "published_at": "2026-12-22T02:42:00+00:00"
+        }
+      ]
+    },
+    {
       "id": "0701d6bb333078b7",
       "signature": "0701d6bb333078b7",
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "アイスランドで珍しいシロクマの目撃情報、2頭が射殺される",
+      "summary_ja": "アイスランドにおいて珍しいシロクマが目撃され、2頭が射殺されたと報じられている。射殺された動物は母グマと子グマであると考えられている。警察によると、予測不可能な捕食者であるとして銃撃されたという。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "アイスランドでシロクマが目撃されたこと",
+          "2頭が射殺されたこと",
+          "2頭は母グマと子グマであると考えられていること",
+          "警察が「予測不可能な捕食者」として銃撃したと述べていること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "射殺された動物が確実に母グマと子グマであったかどうか",
+          "目撃された正確な日時や場所"
+        ]
       },
       "title": "Two polar bears killed in Iceland after rare sighting in country",
       "source_count": 1,
@@ -129,7 +179,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T18:58:37+00:00",
-      "updated_at": "2026-12-22T00:26:34.986786+00:00",
+      "updated_at": "2026-12-22T03:37:41.121422+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -171,7 +221,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T11:59:08+00:00",
-      "updated_at": "2026-12-22T00:26:35.525783+00:00",
+      "updated_at": "2026-12-22T03:37:42.311841+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -210,7 +260,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T10:51:04+00:00",
-      "updated_at": "2026-12-22T00:26:37.479639+00:00",
+      "updated_at": "2026-12-22T03:37:42.311874+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -251,7 +301,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T09:18:33+00:00",
-      "updated_at": "2026-12-22T00:26:38.574604+00:00",
+      "updated_at": "2026-12-22T03:37:42.311888+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -267,13 +317,21 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "サウジアラビア主導連合軍による空爆が報じられた後、イエメンの港で船舶が炎上",
+      "summary_ja": "イエメンにおいて、サウジアラビア主導連合軍によるフーシ派を標的とした空爆が報じられた後、1隻の船舶が炎上した。この事件はイエメンの港で発生したと伝えられている。現時点で具体的な被害状況やそのほかの詳細については報じられていない。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "イエメンの港で船舶が炎上したこと",
+          "サウジアラビア主導連合軍による空爆が報じられていること",
+          "空爆の標的がフーシ派であったと報じられていること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "実際にサウジアラビア主導連合軍による空爆があったかどうか",
+          "船舶の被害の全容や人的被害の有無",
+          "炎上した船舶の詳細な特定"
+        ]
       },
       "title": "Ship ablaze at Yemeni port after reported Saudi-led strike",
       "source_count": 1,
@@ -285,7 +343,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T08:24:17+00:00",
-      "updated_at": "2026-12-22T00:26:38.574675+00:00",
+      "updated_at": "2026-12-22T03:37:42.311901+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -301,13 +359,20 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "イスラエルがヨルダンの水不足を政治的依存へと変えた経緯",
+      "summary_ja": "数十年におよぶ水の流用や不平等な合意が、ヨルダンのもともとの水不足をさらに悪化させたと報じられている。これらは同国の政治的依存を生み出す結果となったとされる。報道では、こうした水に関する問題構造についての指摘がなされている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "イスラエルによる水の流用や不平等な合意が存在したこと",
+          "ヨルダンが本来の水不足に直面していること",
+          "それらがヨルダンの政治的依存につながっていること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "政治的依存の具体的なメカニズムや影響の全容",
+          "過去の合意における詳細な経緯や双方の主張"
+        ]
       },
       "title": "How Israel turned Jordan’s water scarcity into political dependency",
       "source_count": 1,
@@ -319,7 +384,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T07:58:14+00:00",
-      "updated_at": "2026-12-22T00:26:39.083089+00:00",
+      "updated_at": "2026-12-22T03:37:43.922368+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -360,7 +425,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T05:20:53+00:00",
-      "updated_at": "2026-12-22T00:26:39.083129+00:00",
+      "updated_at": "2026-12-22T03:37:46.302727+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -401,7 +466,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T00:10:26+00:00",
-      "updated_at": "2026-12-22T00:26:39.083153+00:00",
+      "updated_at": "2026-12-22T03:37:46.302757+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -443,7 +508,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T23:32:15+00:00",
-      "updated_at": "2026-12-22T00:26:39.083174+00:00",
+      "updated_at": "2026-12-22T03:37:46.302770+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -483,7 +548,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T21:16:55+00:00",
-      "updated_at": "2026-12-22T00:26:39.083192+00:00",
+      "updated_at": "2026-12-22T03:37:46.302781+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -524,7 +589,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T16:39:47+00:00",
-      "updated_at": "2026-12-22T00:26:39.083211+00:00",
+      "updated_at": "2026-12-22T03:37:46.302791+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -565,7 +630,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T14:51:39+00:00",
-      "updated_at": "2026-12-22T00:26:39.083229+00:00",
+      "updated_at": "2026-12-22T03:37:46.302801+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -606,7 +671,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T11:22:57+00:00",
-      "updated_at": "2026-12-22T00:26:39.083247+00:00",
+      "updated_at": "2026-12-22T03:37:46.302810+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -647,7 +712,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T11:22:43+00:00",
-      "updated_at": "2026-12-22T00:26:39.083266+00:00",
+      "updated_at": "2026-12-22T03:37:46.302820+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -687,7 +752,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T10:01:03+00:00",
-      "updated_at": "2026-12-22T00:26:39.083283+00:00",
+      "updated_at": "2026-12-22T03:37:46.302829+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -728,7 +793,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T06:26:42+00:00",
-      "updated_at": "2026-12-22T00:26:39.083301+00:00",
+      "updated_at": "2026-12-22T03:37:46.302838+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -769,7 +834,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T06:00:59+00:00",
-      "updated_at": "2026-12-22T00:26:39.083319+00:00",
+      "updated_at": "2026-12-22T03:37:46.302848+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -809,7 +874,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T00:00:26+00:00",
-      "updated_at": "2026-12-22T00:26:39.083338+00:00",
+      "updated_at": "2026-12-22T03:37:46.302859+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -850,7 +915,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T20:02:06+00:00",
-      "updated_at": "2026-12-22T00:26:39.083365+00:00",
+      "updated_at": "2026-12-22T03:37:46.302874+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -897,7 +962,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T18:33:08+00:00",
-      "updated_at": "2026-12-22T00:26:39.083385+00:00",
+      "updated_at": "2026-12-22T03:37:46.302885+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -939,7 +1004,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T15:45:05+00:00",
-      "updated_at": "2026-12-22T00:26:39.083403+00:00",
+      "updated_at": "2026-12-22T03:37:46.302895+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -979,7 +1044,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T13:41:45+00:00",
-      "updated_at": "2026-12-22T00:26:39.083418+00:00",
+      "updated_at": "2026-12-22T03:37:46.302904+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1020,7 +1085,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T11:20:58+00:00",
-      "updated_at": "2026-12-22T00:26:39.083432+00:00",
+      "updated_at": "2026-12-22T03:37:46.302913+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1062,7 +1127,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T10:17:20+00:00",
-      "updated_at": "2026-12-22T00:26:39.083446+00:00",
+      "updated_at": "2026-12-22T03:37:46.302923+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1102,7 +1167,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T07:16:03+00:00",
-      "updated_at": "2026-12-22T00:26:39.083461+00:00",
+      "updated_at": "2026-12-22T03:37:46.302932+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1145,7 +1210,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T06:49:56+00:00",
-      "updated_at": "2026-12-22T00:26:39.083475+00:00",
+      "updated_at": "2026-12-22T03:37:46.302942+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1187,7 +1252,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T03:16:04+00:00",
-      "updated_at": "2026-12-22T00:26:39.083491+00:00",
+      "updated_at": "2026-12-22T03:37:46.302953+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1228,7 +1293,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T19:57:35+00:00",
-      "updated_at": "2026-12-22T00:26:39.083505+00:00",
+      "updated_at": "2026-12-22T03:37:46.302963+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1269,7 +1334,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T09:45:09+00:00",
-      "updated_at": "2026-12-22T00:26:39.083519+00:00",
+      "updated_at": "2026-12-22T03:37:46.302972+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1308,7 +1373,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T17:53:53+00:00",
-      "updated_at": "2026-12-22T00:26:39.083534+00:00",
+      "updated_at": "2026-12-22T03:37:46.302983+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1322,15 +1387,25 @@
       "id": "d3dfbe9a269d0323",
       "signature": "d3dfbe9a269d0323",
       "labels": [
-        "複数社一致"
+        "複数社一致",
+        "食い違いあり"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "米議会がAIチップの輸出規制を強化する法案を可決、エヌビディアの公聴会等を受けた動き",
+      "summary_ja": "エヌビディアの公聴会や調査、スキャンダルなどを背景に、AIチップの輸出規制を強化する法案が米議会で審議され可決された。上院は週末のセッションで全会一致などで可決し、下院でも可決されてドナルド・トランプ大統領の署名による成立へ向かう段階となっている。この法案により、先進的なチップ輸出に対する議会の権限強化や、企業によるチップ追跡の新規則などが導入されるとされる。一連の法案は、中国による米国製先端技術へのアクセスを厳しく制限する目的で議員らが推進した。",
       "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
+        "agreed": [
+          "エヌビディアに関する公聴会や調査、スキャンダルなどが背景にあること",
+          "米議会（上院および下院）でAIチップの輸出規制を強化する法案が可決されたこと",
+          "中国による先進的な米国製チップへのアクセス制限が焦点となっていること"
+        ],
+        "discrepancies": [
+          "Al Jazeera EnglishやThe Guardian Worldの報道では上院通過が先行して報じられている一方、The Philadelphia InquirerやAnchorage Daily Newsでは下院での可決およびトランプ大統領への送付が報じられており、報道時点における法案の通過プロセスのタイミングに違いがある"
+        ],
+        "unconfirmed": [
+          "ドナルド・トランプ大統領が実際に法案に署名したかどうか",
+          "企業によるチップ追跡の具体的な新規則の詳細"
+        ]
       },
       "title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
       "source_count": 4,
@@ -1341,7 +1416,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-21T22:13:01+00:00",
-      "updated_at": "2026-12-22T00:26:39.083566+00:00",
+      "updated_at": "2026-12-22T03:37:46.303026+00:00",
       "sources": [
         {
           "source": "The Philadelphia Inquirer",
@@ -1373,15 +1448,25 @@
       "id": "dfa3496e5135064f",
       "signature": "dfa3496e5135064f",
       "labels": [
-        "複数社一致"
+        "複数社一致",
+        "食い違いあり"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "アングロ・アメリカンのチリの銅鉱山からの有害物質流出により、環境危機と操業停止命令が発生",
+      "summary_ja": "チリのアンデス山脈の融雪などを背景に、アングロ・アメリカンの銅鉱山から有害物質が川に流出した。この問題を受け、チリ大統領は模範的な制裁を要求し、同鉱山に対して操業の停止命令や一時的な停止措置が出された。鉱山側は排出を停止し、流出拡大の阻止に向けて作業を行っている。当局の環境監視機関は、首都東部にある鉱山に対して作業の停止を命じている。",
       "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
+        "agreed": [
+          "アングロ・アメリカンの銅鉱山（ロス・ブロンセス）に関連している",
+          "チリの川（マポチョ川など）への有害物質の流出が発生した",
+          "鉱山側が排出を停止し対応にあたっていること、または当局から操業停止の命令が出されたこと"
+        ],
+        "discrepancies": [
+          "操業停止の期間や具体的な命令主体について、10日間の停止（BBC）や、大統領による「模範的な制裁」の要求（The Guardian）など、詳細なニュアンスや時系列の表現に違いがある"
+        ],
+        "unconfirmed": [
+          "環境危機や流出による最終的な被害の全容",
+          "当局による制裁の最終的な処分内容"
+        ]
       },
       "title": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
       "source_count": 3,
@@ -1392,7 +1477,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-21T16:32:03+00:00",
-      "updated_at": "2026-12-22T00:26:39.083594+00:00",
+      "updated_at": "2026-12-22T03:37:48.166453+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1411,6 +1496,120 @@
           "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
           "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-19T19:07:20+00:00"
+        }
+      ]
+    },
+    {
+      "id": "5915404818654c7e",
+      "signature": "5915404818654c7e",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Frankie Valli, Four Seasons leader with enduring falsetto and ‘Jersey Boys’ inspiration, dies at 92",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-21T23:50:15+00:00",
+      "updated_at": "2026-12-22T03:37:51.050740+00:00",
+      "sources": [
+        {
+          "source": "Portland Press Herald",
+          "title": "Frankie Valli, Four Seasons leader with enduring falsetto and ‘Jersey Boys’ inspiration, dies at 92",
+          "url": "https://www.pressherald.com/2026/12/21/frankie-valli-four-seasons-leader-with-enduring-falsetto-and-jersey-boys-inspiration-dies-at-92/",
+          "published_at": "2026-12-21T23:50:15+00:00"
+        },
+        {
+          "source": "The Post and Courier",
+          "title": "Frankie Valli, Four Seasons lead singer with soaring falsetto, dies at 92",
+          "url": "https://www.postandcourier.com/nation-world/frankie-valli-four-seasons-lead-singer-with-soaring-falsetto-dies-at-92/article_aa7062dc-7b8b-4ca5-a069-7b06e1a93410.html",
+          "published_at": "2026-12-21T23:48:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ab59dfcf2bfad5a9",
+      "signature": "ab59dfcf2bfad5a9",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "The silent money struggle: Financial FOMO",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-21T21:40:12+00:00",
+      "updated_at": "2026-12-22T03:37:51.050771+00:00",
+      "sources": [
+        {
+          "source": "The Buffalo News",
+          "title": "The silent money struggle: Financial FOMO",
+          "url": "https://buffalonews.com/news/nation-world/business/personal-finance/article_1a9fe4b6-32fc-52df-bd30-1c2b4cbecdb1.html",
+          "published_at": "2026-12-21T21:40:12+00:00"
+        },
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "The silent money struggle: Financial FOMO",
+          "url": "https://www.stltoday.com/news/nation-world/business/personal-finance/article_92140baf-87b9-5754-b7f0-5db6ecb63ffe.html",
+          "published_at": "2026-12-21T21:40:12+00:00"
+        }
+      ]
+    },
+    {
+      "id": "4db71448d844551c",
+      "signature": "4db71448d844551c",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "GOP-led state first to sue over Epstein",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-21T21:30:00+00:00",
+      "updated_at": "2026-12-22T03:37:51.050786+00:00",
+      "sources": [
+        {
+          "source": "The Buffalo News",
+          "title": "GOP-led state first to sue over Epstein",
+          "url": "https://buffalonews.com/news/nation-world/article_457c0873-b1ee-5696-80eb-534031f652d4.html",
+          "published_at": "2026-12-21T21:30:00+00:00"
+        },
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "GOP-led state first to sue over Epstein",
+          "url": "https://www.stltoday.com/news/nation-world/article_4909a27f-0e04-5b1d-8802-99255731694e.html",
+          "published_at": "2026-12-21T21:30:00+00:00"
         }
       ]
     },
@@ -1436,7 +1635,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-21T21:27:00+00:00",
-      "updated_at": "2026-12-22T00:26:39.083616+00:00",
+      "updated_at": "2026-12-22T03:37:51.050800+00:00",
       "sources": [
         {
           "source": "The Post and Courier",
@@ -1474,7 +1673,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-21T20:50:13+00:00",
-      "updated_at": "2026-12-22T00:26:39.083636+00:00",
+      "updated_at": "2026-12-22T03:37:51.050813+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1512,7 +1711,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-21T20:44:02+00:00",
-      "updated_at": "2026-12-22T00:26:39.083678+00:00",
+      "updated_at": "2026-12-22T03:37:51.050826+00:00",
       "sources": [
         {
           "source": "The Philadelphia Inquirer",
@@ -1525,44 +1724,6 @@
           "title": "Trump administration shakes up national parks and wildlife service after deep staff cuts",
           "url": "https://www.bangordailynews.com/2026/12/21/nation/trump-administration-shakes-up-national-parks-and-wildlife-service-after-deep-staff-cuts/",
           "published_at": "2026-12-21T20:29:24+00:00"
-        }
-      ]
-    },
-    {
-      "id": "6008d7fa338d03b4",
-      "signature": "6008d7fa338d03b4",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Minnesota Gov.-elect Klobuchar names Democratic U.S. Rep. Kelly Morrison to replace her in the Senate",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-21T20:22:55+00:00",
-      "updated_at": "2026-12-22T00:26:39.083712+00:00",
-      "sources": [
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Minnesota Gov.-elect Klobuchar names Democratic U.S. Rep. Kelly Morrison to replace her in the Senate",
-          "url": "https://www.inquirer.com/wires/ap/klobuchar-appoint-replacement-senate-seat-rep-kelly-morrison-minneapolis-gynecologist-20261221.html",
-          "published_at": "2026-12-21T20:22:55+00:00"
-        },
-        {
-          "source": "Anchorage Daily News",
-          "title": "Minnesota Gov.-elect Klobuchar names Democratic US Rep. Kelly Morrison to replace her in the Senate",
-          "url": "https://www.adn.com/nation-world/2026/12/21/minnesota-gov-elect-klobuchar-names-democratic-us-rep-kelly-morrison-to-replace-her-in-the-senate/",
-          "published_at": "2026-12-21T17:16:29+00:00"
         }
       ]
     },
@@ -1588,7 +1749,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-21T07:58:16+00:00",
-      "updated_at": "2026-12-22T00:26:39.083743+00:00",
+      "updated_at": "2026-12-22T03:37:51.050839+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
