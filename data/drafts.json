@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-22T15:35:49.531076+00:00",
+  "generated_at": "2026-12-22T18:28:54.734473+00:00",
   "api_usage": {
     "date": "2026-12-22",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 49,
+  "count": 52,
   "drafts": [
     {
       "id": "0a1c55f8d7153605",
@@ -39,7 +39,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T17:38:19+00:00",
-      "updated_at": "2026-12-22T15:35:49.530533+00:00",
+      "updated_at": "2026-12-22T18:28:54.734116+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -89,7 +89,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T11:32:25+00:00",
-      "updated_at": "2026-12-22T15:35:49.530567+00:00",
+      "updated_at": "2026-12-22T18:28:54.734134+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -102,6 +102,142 @@
           "title": "Jordan to execute three men for deadly church attack, state media say",
           "url": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss",
           "published_at": "2026-12-20T00:54:42+00:00"
+        }
+      ]
+    },
+    {
+      "id": "e4415865a3db08a7",
+      "signature": "e4415865a3db08a7",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+      "source_count": 1,
+      "regions": [
+        "アフリカ"
+      ],
+      "countries": [
+        "Niger"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-22T17:38:10+00:00",
+      "updated_at": "2026-12-22T18:28:54.734144+00:00",
+      "sources": [
+        {
+          "source": "BBC Africa",
+          "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+          "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-22T17:38:10+00:00"
+        }
+      ]
+    },
+    {
+      "id": "cc53a91fdc9674e3",
+      "signature": "cc53a91fdc9674e3",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "India beat Sri Lanka by 5 wickets as Axar, Abhishek and Sooryavanshi shine",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Sri Lanka"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-22T17:30:41+00:00",
+      "updated_at": "2026-12-22T18:28:54.734152+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "India beat Sri Lanka by 5 wickets as Axar, Abhishek and Sooryavanshi shine",
+          "url": "https://www.aljazeera.com/sports/2026/12/22/india-beat-sri-lanka-by-5-wickets-as-axar-abhishek-and-sooryavanshi-shine?traffic_source=rss",
+          "published_at": "2026-12-22T17:30:41+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d89cfa83c8e67d79",
+      "signature": "d89cfa83c8e67d79",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Houthis and Yemen government trade blame after strike kills 17",
+      "source_count": 1,
+      "regions": [
+        "中東"
+      ],
+      "countries": [
+        "Yemen"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-22T17:11:51+00:00",
+      "updated_at": "2026-12-22T18:28:54.734159+00:00",
+      "sources": [
+        {
+          "source": "BBC Middle East",
+          "title": "Houthis and Yemen government trade blame after strike kills 17",
+          "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-22T17:11:51+00:00"
+        }
+      ]
+    },
+    {
+      "id": "f183ab2177ce3ab9",
+      "signature": "f183ab2177ce3ab9",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Senegal secures $2 billion IMF bailout amid unpaid Olympic wages",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Senegal"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-22T15:22:51+00:00",
+      "updated_at": "2026-12-22T18:28:54.734167+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Senegal secures $2 billion IMF bailout amid unpaid Olympic wages",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/senegal-secures-2-billion-imf-bailout-amid-unpaid-olympic-wages?traffic_source=rss",
+          "published_at": "2026-12-22T15:22:51+00:00"
         }
       ]
     },
@@ -129,7 +265,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T15:06:08+00:00",
-      "updated_at": "2026-12-22T15:35:49.530582+00:00",
+      "updated_at": "2026-12-22T18:28:54.734174+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -163,7 +299,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T14:18:33+00:00",
-      "updated_at": "2026-12-22T15:35:49.530594+00:00",
+      "updated_at": "2026-12-22T18:28:54.734182+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -197,7 +333,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T12:13:59+00:00",
-      "updated_at": "2026-12-22T15:35:49.530605+00:00",
+      "updated_at": "2026-12-22T18:28:54.734188+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -231,47 +367,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T11:56:52+00:00",
-      "updated_at": "2026-12-22T15:35:49.530617+00:00",
+      "updated_at": "2026-12-22T18:28:54.734195+00:00",
       "sources": [
         {
           "source": "The Philadelphia Inquirer",
           "title": "Flock built a vast surveillance network. Its employees warned of the risks.",
           "url": "https://www.inquirer.com/news/nation-world/flock-camera-surveillance-network-20261222.html",
           "published_at": "2026-12-22T11:56:52+00:00"
-        }
-      ]
-    },
-    {
-      "id": "e4415865a3db08a7",
-      "signature": "e4415865a3db08a7",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-      "source_count": 1,
-      "regions": [
-        "アフリカ"
-      ],
-      "countries": [
-        "Niger"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-22T11:40:09+00:00",
-      "updated_at": "2026-12-22T15:35:49.530626+00:00",
-      "sources": [
-        {
-          "source": "BBC Africa",
-          "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-          "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-22T11:40:09+00:00"
         }
       ]
     },
@@ -299,59 +401,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T11:17:23+00:00",
-      "updated_at": "2026-12-22T15:35:49.530638+00:00",
+      "updated_at": "2026-12-22T18:28:54.734200+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "India vs Sri Lanka LIVE: First T20 cricket international",
           "url": "https://www.aljazeera.com/sports/liveblog/2026/12/22/india-vs-sri-lanka-live-first-t20-cricket-international?traffic_source=rss",
           "published_at": "2026-12-22T11:17:23+00:00"
-        }
-      ]
-    },
-    {
-      "id": "e0b781271371075b",
-      "signature": "e0b781271371075b",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Photos of the Year: Off the Maine land",
-      "source_count": 1,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [
-        "Jordan"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-22T09:00:00+00:00",
-      "updated_at": "2026-12-22T15:35:49.530655+00:00",
-      "sources": [
-        {
-          "source": "Portland Press Herald",
-          "title": "Photos of the Year: Off the Maine land",
-          "url": "https://www.pressherald.com/2026/12/22/photos-of-the-year-off-the-maine-land/",
-          "published_at": "2026-12-22T09:00:00+00:00"
-        },
-        {
-          "source": "Portland Press Herald",
-          "title": "Photos of the Year: Maine’s midterm elections",
-          "url": "https://www.pressherald.com/2026/12/22/photos-of-the-year-maines-midterm-elections/",
-          "published_at": "2026-12-22T09:00:00+00:00"
-        },
-        {
-          "source": "Portland Press Herald",
-          "title": "Photos of the Year: Immigration enforcement in Maine",
-          "url": "https://www.pressherald.com/2026/12/22/photos-of-the-year-ice-in-maine/",
-          "published_at": "2026-12-22T09:00:00+00:00"
         }
       ]
     },
@@ -389,7 +445,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T05:05:02+00:00",
-      "updated_at": "2026-12-22T15:35:49.530668+00:00",
+      "updated_at": "2026-12-22T18:28:54.734209+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -437,7 +493,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T18:58:37+00:00",
-      "updated_at": "2026-12-22T15:35:49.530691+00:00",
+      "updated_at": "2026-12-22T18:28:54.734216+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -479,7 +535,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T11:59:08+00:00",
-      "updated_at": "2026-12-22T15:35:49.530700+00:00",
+      "updated_at": "2026-12-22T18:28:54.734222+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -518,7 +574,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T10:51:04+00:00",
-      "updated_at": "2026-12-22T15:35:49.530709+00:00",
+      "updated_at": "2026-12-22T18:28:54.734227+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -559,7 +615,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T09:18:33+00:00",
-      "updated_at": "2026-12-22T15:35:49.530718+00:00",
+      "updated_at": "2026-12-22T18:28:54.734233+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -601,7 +657,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T08:24:17+00:00",
-      "updated_at": "2026-12-22T15:35:49.530726+00:00",
+      "updated_at": "2026-12-22T18:28:54.734238+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -642,7 +698,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T07:58:14+00:00",
-      "updated_at": "2026-12-22T15:35:49.530735+00:00",
+      "updated_at": "2026-12-22T18:28:54.734244+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -683,7 +739,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T00:10:26+00:00",
-      "updated_at": "2026-12-22T15:35:49.530743+00:00",
+      "updated_at": "2026-12-22T18:28:54.734249+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -725,7 +781,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T23:32:15+00:00",
-      "updated_at": "2026-12-22T15:35:49.530752+00:00",
+      "updated_at": "2026-12-22T18:28:54.734255+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -765,7 +821,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T21:16:55+00:00",
-      "updated_at": "2026-12-22T15:35:49.530761+00:00",
+      "updated_at": "2026-12-22T18:28:54.734260+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -806,7 +862,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T16:39:47+00:00",
-      "updated_at": "2026-12-22T15:35:49.530769+00:00",
+      "updated_at": "2026-12-22T18:28:54.734265+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -847,7 +903,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T14:51:39+00:00",
-      "updated_at": "2026-12-22T15:35:49.530777+00:00",
+      "updated_at": "2026-12-22T18:28:54.734270+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -888,7 +944,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T11:22:57+00:00",
-      "updated_at": "2026-12-22T15:35:49.530785+00:00",
+      "updated_at": "2026-12-22T18:28:54.734276+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -929,7 +985,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T11:22:43+00:00",
-      "updated_at": "2026-12-22T15:35:49.530793+00:00",
+      "updated_at": "2026-12-22T18:28:54.734281+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -969,7 +1025,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T10:01:03+00:00",
-      "updated_at": "2026-12-22T15:35:49.530802+00:00",
+      "updated_at": "2026-12-22T18:28:54.734286+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1010,7 +1066,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T06:26:42+00:00",
-      "updated_at": "2026-12-22T15:35:49.530810+00:00",
+      "updated_at": "2026-12-22T18:28:54.734291+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1051,7 +1107,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T06:00:59+00:00",
-      "updated_at": "2026-12-22T15:35:49.530819+00:00",
+      "updated_at": "2026-12-22T18:28:54.734297+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1091,7 +1147,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T00:00:26+00:00",
-      "updated_at": "2026-12-22T15:35:49.530827+00:00",
+      "updated_at": "2026-12-22T18:28:54.734302+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1102,25 +1158,18 @@
       ]
     },
     {
-      "id": "12448d21025b5f63",
-      "signature": "12448d21025b5f63",
+      "id": "323b6777f7b2e69a",
+      "signature": "323b6777f7b2e69a",
       "labels": [
         "単独報道"
       ],
-      "check_status": "gemini",
-      "headline_ja": "サウジアラビア主導連合軍の空爆がサナアを直撃、フーシ派はサウジ発電所への攻撃を主張",
-      "summary_ja": "戦闘が激化する中、イエメンの首都サナアにおいてサウジアラビア主導連合軍による空爆が行われたと報じられている。フーシ派系メディアによると、ガス施設などの地点が標的となった。一方でフーシ派側はサウジアラビアの発電所への攻撃を主張し、港からの退避を促している。これらの情報は各メディアの報道に基づくものであり、さらなる確認が求められる。",
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
       "check": {
-        "agreed": [
-          "サウジアラビア主導連合軍による空爆がイエメンの首都サナアで行われたこと",
-          "フーシ派がサウジアラビアの発電所等への攻撃を主張していること",
-          "戦闘が激化している状況であること"
-        ],
+        "agreed": [],
         "discrepancies": [],
-        "unconfirmed": [
-          "サウジアラビアの発電所に対する攻撃が実際に実行されたかどうか",
-          "港の退避要請に対する実際の被害状況や影響の全容"
-        ]
+        "unconfirmed": []
       },
       "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
       "source_count": 1,
@@ -1132,19 +1181,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T20:02:06+00:00",
-      "updated_at": "2026-12-22T15:35:49.530839+00:00",
+      "updated_at": "2026-12-22T18:28:54.734307+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
           "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
           "published_at": "2026-12-19T20:02:06+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
-          "published_at": "2026-12-19T17:19:35+00:00"
         }
       ]
     },
@@ -1179,55 +1222,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T18:33:08+00:00",
-      "updated_at": "2026-12-22T15:35:49.530848+00:00",
+      "updated_at": "2026-12-22T18:28:54.734312+00:00",
       "sources": [
         {
           "source": "The Guardian World",
           "title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
           "url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
           "published_at": "2026-12-19T18:33:08+00:00"
-        }
-      ]
-    },
-    {
-      "id": "dd149c6b316351f7",
-      "signature": "dd149c6b316351f7",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "イスラエルのレバノン南部への攻撃で2人死亡、国連平和維持部隊は撤退へ",
-      "summary_ja": "イスラエルによるレバノン南部への攻撃で2人が死亡したと報じられている。この攻撃は、イスラエルが領土を占領し続ける同地からの国連平和維持部隊の撤退準備が進められている中で発生した。媒体はこれらの状況を伝えているが、さらなる詳細や背景については今後の報道が待たれる。",
-      "check": {
-        "agreed": [
-          "イスラエルの攻撃によりレバノン南部で2人が死亡したこと",
-          "国連平和維持部隊がレバノン南部からの撤退を準備していること",
-          "イスラエルがレバノン南部の領土を占領し続けていること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "攻撃の詳細な日時や状況",
-          "死亡した2人の身元や属性",
-          "国連平和維持部隊の撤退に関する詳細なスケジュールや理由"
-        ]
-      },
-      "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Lebanon"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-19T15:45:05+00:00",
-      "updated_at": "2026-12-22T15:35:49.530857+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
-          "url": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
-          "published_at": "2026-12-19T15:45:05+00:00"
         }
       ]
     },
@@ -1264,7 +1265,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T06:49:56+00:00",
-      "updated_at": "2026-12-22T15:35:49.530866+00:00",
+      "updated_at": "2026-12-22T18:28:54.734318+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1305,7 +1306,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T19:57:35+00:00",
-      "updated_at": "2026-12-22T15:35:49.530875+00:00",
+      "updated_at": "2026-12-22T18:28:54.734323+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1346,7 +1347,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T09:45:09+00:00",
-      "updated_at": "2026-12-22T15:35:49.530884+00:00",
+      "updated_at": "2026-12-22T18:28:54.734329+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1385,7 +1386,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T17:53:53+00:00",
-      "updated_at": "2026-12-22T15:35:49.530893+00:00",
+      "updated_at": "2026-12-22T18:28:54.734334+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1396,8 +1397,8 @@
       ]
     },
     {
-      "id": "f654788061968c45",
-      "signature": "f654788061968c45",
+      "id": "1e80a92b4278e57d",
+      "signature": "1e80a92b4278e57d",
       "labels": [
         "複数社一致"
       ],
@@ -1409,7 +1410,103 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Judges to deliver verdict in trial over Maradona's death",
+      "title": "Iran blames US for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi",
+      "source_count": 3,
+      "regions": [
+        "アメリカ",
+        "世界",
+        "中東"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-22T16:02:10+00:00",
+      "updated_at": "2026-12-22T18:28:54.734349+00:00",
+      "sources": [
+        {
+          "source": "Las Vegas Review-Journal",
+          "title": "Iran blames US for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi",
+          "url": "https://www.reviewjournal.com/news/politics-and-government/iran-blames-us-for-a-rare-drone-strike-in-iraq-that-killed-3-iranians-and-an-iraqi-3930246/",
+          "published_at": "2026-12-22T16:02:10+00:00"
+        },
+        {
+          "source": "BBC Middle East",
+          "title": "Iran blames US for deadly drone strike in Iraq",
+          "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-22T12:47:13+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Bodies of Iranians killed in drone strike arrive in Iran",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/bodies-of-iranians-killed-in-drone-strike-arrive-in-iran?traffic_source=rss",
+          "published_at": "2026-12-22T12:12:33+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
+          "url": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss",
+          "published_at": "2026-12-22T10:54:11+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
+          "published_at": "2026-12-22T00:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "166336169553abaa",
+      "signature": "166336169553abaa",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Tiger Woods faces deadline likely to reveal his PGA Tour plans for 2027",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-22T17:59:00+00:00",
+      "updated_at": "2026-12-22T18:28:54.734358+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Tiger Woods faces deadline likely to reveal his PGA Tour plans for 2027",
+          "url": "https://www.stltoday.com/sports/professional/pga/article_5e97306f-91f8-53b3-af33-d04f861cef5c.html",
+          "published_at": "2026-12-22T17:59:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Tiger Woods faces deadline likely to reveal his PGA Tour plans for 2027",
+          "url": "https://buffalonews.com/sports/professional/pga/article_aa3418fc-8a4f-547e-a6a1-2908a28987f9.html",
+          "published_at": "2026-12-22T17:59:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9de87a81c18bae2f",
+      "signature": "9de87a81c18bae2f",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Six members of Maradona's medical team guilty of contributing to his death",
       "source_count": 2,
       "regions": [
         "世界",
@@ -1417,20 +1514,172 @@
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-22T15:23:32+00:00",
-      "updated_at": "2026-12-22T15:35:49.530905+00:00",
+      "latest_at": "2026-12-22T17:58:06+00:00",
+      "updated_at": "2026-12-22T18:28:54.734366+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
-          "title": "Judges to deliver verdict in trial over Maradona's death",
+          "title": "Six members of Maradona's medical team guilty of contributing to his death",
           "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-22T15:23:32+00:00"
+          "published_at": "2026-12-22T17:58:06+00:00"
         },
         {
-          "source": "Al Jazeera English",
-          "title": "Argentina court to announce verdict in trial over Maradona’s 2020 death",
-          "url": "https://www.aljazeera.com/sports/2026/12/22/argentina-court-to-announce-verdict-in-trial-over-maradonas-2020-death?traffic_source=rss",
-          "published_at": "2026-12-22T09:56:59+00:00"
+          "source": "The Guardian World",
+          "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
+          "url": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death",
+          "published_at": "2026-12-22T15:57:53+00:00"
+        }
+      ]
+    },
+    {
+      "id": "e12a761eebdb1ff2",
+      "signature": "e12a761eebdb1ff2",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Kirk Ferentz doesn't need five-star recruits to make Iowa a CFP nightmare",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-22T17:33:00+00:00",
+      "updated_at": "2026-12-22T18:28:54.734373+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Kirk Ferentz doesn't need five-star recruits to make Iowa a CFP nightmare",
+          "url": "https://www.stltoday.com/sports/college/football/article_efb58370-1626-5629-a619-997d840a6d27.html",
+          "published_at": "2026-12-22T17:33:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Kirk Ferentz doesn't need five-star recruits to make Iowa a CFP nightmare",
+          "url": "https://buffalonews.com/sports/college/football/article_e181ee45-bb2d-5ad6-a7f5-587b4386337b.html",
+          "published_at": "2026-12-22T17:33:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d93f24ce27ec948e",
+      "signature": "d93f24ce27ec948e",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Are newer cars actually safer? What crash and fatality data show",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-22T17:30:13+00:00",
+      "updated_at": "2026-12-22T18:28:54.734380+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Are newer cars actually safer? What crash and fatality data show",
+          "url": "https://www.stltoday.com/news/nation-world/article_bb384470-d3d5-5a1b-8ec5-dc0b1334c0b6.html",
+          "published_at": "2026-12-22T17:30:13+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Are newer cars actually safer? What crash and fatality data show",
+          "url": "https://buffalonews.com/news/nation-world/article_7b1c8897-682a-5411-93ac-884994c44332.html",
+          "published_at": "2026-12-22T17:30:13+00:00"
+        }
+      ]
+    },
+    {
+      "id": "e1684d85809209e2",
+      "signature": "e1684d85809209e2",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "What is self-directed healthcare? And why everyone will be talking about it in 2027",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-22T17:30:12+00:00",
+      "updated_at": "2026-12-22T18:28:54.734388+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "What is self-directed healthcare? And why everyone will be talking about it in 2027",
+          "url": "https://www.stltoday.com/life-entertainment/nation-world/wellness/article_91f81b77-f7fd-568a-823f-160b29e61621.html",
+          "published_at": "2026-12-22T17:30:12+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "What is self-directed healthcare? And why everyone will be talking about it in 2027",
+          "url": "https://buffalonews.com/life-entertainment/nation-world/wellness/article_28760a17-cd41-54a3-bc4e-4c196b32879f.html",
+          "published_at": "2026-12-22T17:30:12+00:00"
+        }
+      ]
+    },
+    {
+      "id": "df560f6ffb7b848d",
+      "signature": "df560f6ffb7b848d",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "The best films of 2026: ‘The Odyssey’ tops an eclectic list of greats",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-22T17:30:00+00:00",
+      "updated_at": "2026-12-22T18:28:54.734396+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "The best films of 2026: ‘The Odyssey’ tops an eclectic list of greats",
+          "url": "https://www.stltoday.com/life-entertainment/nation-world/movies-tv/article_41b2367e-4c8c-57f1-94c6-7a451a7037a8.html",
+          "published_at": "2026-12-22T17:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "The best films of 2026: ‘The Odyssey’ tops an eclectic list of greats",
+          "url": "https://buffalonews.com/life-entertainment/nation-world/movies-tv/article_01dc7b03-dfbc-54bd-a789-8742c89348a8.html",
+          "published_at": "2026-12-22T17:30:00+00:00"
         }
       ]
     },
@@ -1456,7 +1705,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T15:00:11+00:00",
-      "updated_at": "2026-12-22T15:35:49.530916+00:00",
+      "updated_at": "2026-12-22T18:28:54.734403+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1494,7 +1743,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T14:30:13+00:00",
-      "updated_at": "2026-12-22T15:35:49.530928+00:00",
+      "updated_at": "2026-12-22T18:28:54.734410+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1532,7 +1781,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T14:30:12+00:00",
-      "updated_at": "2026-12-22T15:35:49.530940+00:00",
+      "updated_at": "2026-12-22T18:28:54.734417+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1570,7 +1819,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T14:30:00+00:00",
-      "updated_at": "2026-12-22T15:35:49.530950+00:00",
+      "updated_at": "2026-12-22T18:28:54.734424+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1609,7 +1858,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T12:58:29+00:00",
-      "updated_at": "2026-12-22T15:35:49.530962+00:00",
+      "updated_at": "2026-12-22T18:28:54.734434+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1648,7 +1897,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T11:52:13+00:00",
-      "updated_at": "2026-12-22T15:35:49.530978+00:00",
+      "updated_at": "2026-12-22T18:28:54.734443+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1661,159 +1910,6 @@
           "title": "India bans foreigners from joining anti-government protests",
           "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-22T07:46:08+00:00"
-        }
-      ]
-    },
-    {
-      "id": "88656e893fdc3dd8",
-      "signature": "88656e893fdc3dd8",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Winter Weather Readiness: 7 Questions to Ask Before Powering Up the Snow Thrower",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-22T08:30:00+00:00",
-      "updated_at": "2026-12-22T15:35:49.530989+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Winter Weather Readiness: 7 Questions to Ask Before Powering Up the Snow Thrower",
-          "url": "https://www.stltoday.com/online_features/green_living/article_cf9434e2-8d67-59b3-9838-6277d9ff2f61.html",
-          "published_at": "2026-12-22T08:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Winter Weather Readiness: 7 Questions to Ask Before Powering Up the Snow Thrower",
-          "url": "https://buffalonews.com/online_features/green_living/article_cb6c7c25-05ec-5dde-b162-a824384c7f6b.html",
-          "published_at": "2026-12-22T08:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "af3d600d95132845",
-      "signature": "af3d600d95132845",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Before the Guests Arrive: A Holiday HVAC Maintenance Checklist",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-22T08:30:00+00:00",
-      "updated_at": "2026-12-22T15:35:49.531000+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Before the Guests Arrive: A Holiday HVAC Maintenance Checklist",
-          "url": "https://www.stltoday.com/online_features/health_and_wellness/article_c237e6bc-fb12-5947-bb54-7f2f7f3f7ddd.html",
-          "published_at": "2026-12-22T08:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Before the Guests Arrive: A Holiday HVAC Maintenance Checklist",
-          "url": "https://buffalonews.com/online_features/health_and_wellness/article_e06da998-8ab8-597c-adb9-83b259f8af1f.html",
-          "published_at": "2026-12-22T08:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "47314afd0baf1510",
-      "signature": "47314afd0baf1510",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Still Time For A Flu Shot: Pharmacists Answer Common Questions",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-22T08:30:00+00:00",
-      "updated_at": "2026-12-22T15:35:49.531011+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Still Time For A Flu Shot: Pharmacists Answer Common Questions",
-          "url": "https://www.stltoday.com/online_features/health_and_wellness/article_41dc2a06-3a14-5888-815f-c3b9b4220d9a.html",
-          "published_at": "2026-12-22T08:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Still Time For A Flu Shot: Pharmacists Answer Common Questions",
-          "url": "https://buffalonews.com/online_features/health_and_wellness/article_2dadbf86-59f3-58aa-a39e-2bd95ce29ddf.html",
-          "published_at": "2026-12-22T08:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "b2e0663a678bec53",
-      "signature": "b2e0663a678bec53",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Rochester targets Trump's renaming of Lake Ontario",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-22T07:42:20+00:00",
-      "updated_at": "2026-12-22T15:35:49.531024+00:00",
-      "sources": [
-        {
-          "source": "The Buffalo News",
-          "title": "Rochester targets Trump's renaming of Lake Ontario",
-          "url": "https://buffalonews.com/article_9efb463b-3310-5c80-a3ac-be29a331edf7.html",
-          "published_at": "2026-12-22T07:42:20+00:00"
-        },
-        {
-          "source": "The Guardian World",
-          "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
-          "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
-          "published_at": "2026-12-20T23:07:02+00:00"
         }
       ]
     },
@@ -1839,7 +1935,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-21T20:50:13+00:00",
-      "updated_at": "2026-12-22T15:35:49.531038+00:00",
+      "updated_at": "2026-12-22T18:28:54.734450+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1877,7 +1973,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-21T16:32:03+00:00",
-      "updated_at": "2026-12-22T15:35:49.531051+00:00",
+      "updated_at": "2026-12-22T18:28:54.734457+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1915,7 +2011,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-21T07:58:16+00:00",
-      "updated_at": "2026-12-22T15:35:49.531063+00:00",
+      "updated_at": "2026-12-22T18:28:54.734464+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1953,7 +2049,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-21T01:46:28+00:00",
-      "updated_at": "2026-12-22T15:35:49.531074+00:00",
+      "updated_at": "2026-12-22T18:28:54.734471+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
