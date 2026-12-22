@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-22T09:38:40.843419+00:00",
+  "generated_at": "2026-12-22T12:39:04.041941+00:00",
   "api_usage": {
     "date": "2026-12-22",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 43,
+  "count": 48,
   "drafts": [
     {
       "id": "0a1c55f8d7153605",
@@ -39,7 +39,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T17:38:19+00:00",
-      "updated_at": "2026-12-22T09:38:40.842959+00:00",
+      "updated_at": "2026-12-22T12:39:04.041445+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -89,7 +89,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T11:32:25+00:00",
-      "updated_at": "2026-12-22T09:38:40.842989+00:00",
+      "updated_at": "2026-12-22T12:39:04.041484+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -102,6 +102,74 @@
           "title": "Jordan to execute three men for deadly church attack, state media say",
           "url": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss",
           "published_at": "2026-12-20T00:54:42+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b2468f2f53836d37",
+      "signature": "b2468f2f53836d37",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Enemies on Yemen’s battlefield, loving brothers on the phone",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Yemen"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-22T12:13:59+00:00",
+      "updated_at": "2026-12-22T12:39:04.041499+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Enemies on Yemen’s battlefield, loving brothers on the phone",
+          "url": "https://www.aljazeera.com/features/2026/12/22/enemies-on-yemens-battlefield-loving-brothers-on-the-phone?traffic_source=rss",
+          "published_at": "2026-12-22T12:13:59+00:00"
+        }
+      ]
+    },
+    {
+      "id": "a7c8c238abbbe3ba",
+      "signature": "a7c8c238abbbe3ba",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Flock built a vast surveillance network. Its employees warned of the risks.",
+      "source_count": 1,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [
+        "Georgia"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-22T11:56:52+00:00",
+      "updated_at": "2026-12-22T12:39:04.041510+00:00",
+      "sources": [
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Flock built a vast surveillance network. Its employees warned of the risks.",
+          "url": "https://www.inquirer.com/news/nation-world/flock-camera-surveillance-network-20261222.html",
+          "published_at": "2026-12-22T11:56:52+00:00"
         }
       ]
     },
@@ -128,14 +196,94 @@
         "Niger"
       ],
       "priority": true,
-      "latest_at": "2026-12-22T09:13:47+00:00",
-      "updated_at": "2026-12-22T09:38:40.843004+00:00",
+      "latest_at": "2026-12-22T11:40:09+00:00",
+      "updated_at": "2026-12-22T12:39:04.041519+00:00",
       "sources": [
         {
           "source": "BBC Africa",
           "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
           "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-22T09:13:47+00:00"
+          "published_at": "2026-12-22T11:40:09+00:00"
+        }
+      ]
+    },
+    {
+      "id": "daf50581f417ad8a",
+      "signature": "daf50581f417ad8a",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "India vs Sri Lanka LIVE: First T20 cricket international",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Sri Lanka"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-22T11:17:23+00:00",
+      "updated_at": "2026-12-22T12:39:04.041531+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "India vs Sri Lanka LIVE: First T20 cricket international",
+          "url": "https://www.aljazeera.com/sports/liveblog/2026/12/22/india-vs-sri-lanka-live-first-t20-cricket-international?traffic_source=rss",
+          "published_at": "2026-12-22T11:17:23+00:00"
+        }
+      ]
+    },
+    {
+      "id": "e0b781271371075b",
+      "signature": "e0b781271371075b",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Photos of the Year: Off the Maine land",
+      "source_count": 1,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [
+        "Jordan"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-22T09:00:00+00:00",
+      "updated_at": "2026-12-22T12:39:04.041546+00:00",
+      "sources": [
+        {
+          "source": "Portland Press Herald",
+          "title": "Photos of the Year: Off the Maine land",
+          "url": "https://www.pressherald.com/2026/12/22/photos-of-the-year-off-the-maine-land/",
+          "published_at": "2026-12-22T09:00:00+00:00"
+        },
+        {
+          "source": "Portland Press Herald",
+          "title": "Photos of the Year: Maine’s midterm elections",
+          "url": "https://www.pressherald.com/2026/12/22/photos-of-the-year-maines-midterm-elections/",
+          "published_at": "2026-12-22T09:00:00+00:00"
+        },
+        {
+          "source": "Portland Press Herald",
+          "title": "Photos of the Year: Immigration enforcement in Maine",
+          "url": "https://www.pressherald.com/2026/12/22/photos-of-the-year-ice-in-maine/",
+          "published_at": "2026-12-22T09:00:00+00:00"
         }
       ]
     },
@@ -173,7 +321,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T05:05:02+00:00",
-      "updated_at": "2026-12-22T09:38:40.843019+00:00",
+      "updated_at": "2026-12-22T12:39:04.041561+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -221,7 +369,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T02:42:00+00:00",
-      "updated_at": "2026-12-22T09:38:40.843033+00:00",
+      "updated_at": "2026-12-22T12:39:04.041574+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -263,7 +411,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T18:58:37+00:00",
-      "updated_at": "2026-12-22T09:38:40.843043+00:00",
+      "updated_at": "2026-12-22T12:39:04.041584+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -305,7 +453,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T11:59:08+00:00",
-      "updated_at": "2026-12-22T09:38:40.843053+00:00",
+      "updated_at": "2026-12-22T12:39:04.041593+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -344,7 +492,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T10:51:04+00:00",
-      "updated_at": "2026-12-22T09:38:40.843064+00:00",
+      "updated_at": "2026-12-22T12:39:04.041601+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -385,7 +533,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T09:18:33+00:00",
-      "updated_at": "2026-12-22T09:38:40.843072+00:00",
+      "updated_at": "2026-12-22T12:39:04.041610+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -427,7 +575,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T08:24:17+00:00",
-      "updated_at": "2026-12-22T09:38:40.843081+00:00",
+      "updated_at": "2026-12-22T12:39:04.041618+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -468,7 +616,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T07:58:14+00:00",
-      "updated_at": "2026-12-22T09:38:40.843089+00:00",
+      "updated_at": "2026-12-22T12:39:04.041626+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -509,7 +657,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T00:10:26+00:00",
-      "updated_at": "2026-12-22T09:38:40.843097+00:00",
+      "updated_at": "2026-12-22T12:39:04.041634+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -551,7 +699,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T23:32:15+00:00",
-      "updated_at": "2026-12-22T09:38:40.843106+00:00",
+      "updated_at": "2026-12-22T12:39:04.041642+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -591,7 +739,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T21:16:55+00:00",
-      "updated_at": "2026-12-22T09:38:40.843114+00:00",
+      "updated_at": "2026-12-22T12:39:04.041651+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -632,7 +780,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T16:39:47+00:00",
-      "updated_at": "2026-12-22T09:38:40.843122+00:00",
+      "updated_at": "2026-12-22T12:39:04.041659+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -673,7 +821,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T14:51:39+00:00",
-      "updated_at": "2026-12-22T09:38:40.843130+00:00",
+      "updated_at": "2026-12-22T12:39:04.041667+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -714,7 +862,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T11:22:57+00:00",
-      "updated_at": "2026-12-22T09:38:40.843138+00:00",
+      "updated_at": "2026-12-22T12:39:04.041676+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -755,7 +903,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T11:22:43+00:00",
-      "updated_at": "2026-12-22T09:38:40.843146+00:00",
+      "updated_at": "2026-12-22T12:39:04.041685+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -795,7 +943,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T10:01:03+00:00",
-      "updated_at": "2026-12-22T09:38:40.843153+00:00",
+      "updated_at": "2026-12-22T12:39:04.041693+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -836,7 +984,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T06:26:42+00:00",
-      "updated_at": "2026-12-22T09:38:40.843161+00:00",
+      "updated_at": "2026-12-22T12:39:04.041701+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -877,7 +1025,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T06:00:59+00:00",
-      "updated_at": "2026-12-22T09:38:40.843169+00:00",
+      "updated_at": "2026-12-22T12:39:04.041708+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -917,7 +1065,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T00:00:26+00:00",
-      "updated_at": "2026-12-22T09:38:40.843177+00:00",
+      "updated_at": "2026-12-22T12:39:04.041716+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -958,7 +1106,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T20:02:06+00:00",
-      "updated_at": "2026-12-22T09:38:40.843189+00:00",
+      "updated_at": "2026-12-22T12:39:04.041727+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1005,7 +1153,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T18:33:08+00:00",
-      "updated_at": "2026-12-22T09:38:40.843197+00:00",
+      "updated_at": "2026-12-22T12:39:04.041736+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1047,7 +1195,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T15:45:05+00:00",
-      "updated_at": "2026-12-22T09:38:40.843205+00:00",
+      "updated_at": "2026-12-22T12:39:04.041743+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1087,96 +1235,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T13:41:45+00:00",
-      "updated_at": "2026-12-22T09:38:40.843213+00:00",
+      "updated_at": "2026-12-22T12:39:04.041751+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Nepal, Syria press Israel for accountability over peacekeepers’ deaths",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss",
           "published_at": "2026-12-19T13:41:45+00:00"
-        }
-      ]
-    },
-    {
-      "id": "2d6abb9c3fe466df",
-      "signature": "2d6abb9c3fe466df",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "レバノンにおけるUNIFILの48年間：国連で最も死者の多い任務の歴史",
-      "summary_ja": "Al Jazeera Englishの報道によると、UNIFILがレバノンから撤退する予定であることが伝えられている。同メディアは、UNIFILの48年間にわたる活動の歴史を振り返っている。特に、その部隊に対する最も致命的な攻撃のいくつかに焦点を当てて報じている。",
-      "check": {
-        "agreed": [
-          "UNIFILがレバノンで48年間活動していたこと",
-          "UNIFILがレバノンから撤退する予定であること",
-          "UNIFILの任務が国連の中で最も死者の多い任務の一つである歴史を持つこと"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "撤退の具体的な時期や詳細な背景",
-          "過去の致命的な攻撃に関する具体的な事例や被害の規模"
-        ]
-      },
-      "title": "UNIFIL’s 48 years in Lebanon: A history of the UN’s deadliest mission",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Lebanon"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-19T11:20:58+00:00",
-      "updated_at": "2026-12-22T09:38:40.843222+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "UNIFIL’s 48 years in Lebanon: A history of the UN’s deadliest mission",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/unifils-48-years-in-lebanon-a-history-of-the-uns-deadliest-mission?traffic_source=rss",
-          "published_at": "2026-12-19T11:20:58+00:00"
-        }
-      ]
-    },
-    {
-      "id": "e93c3cf233d654a4",
-      "signature": "e93c3cf233d654a4",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "エクアドルで強力な洪水により11人が死亡、行方不明者も多数",
-      "summary_ja": "エクアドル西部で激しい洪水が発生し、これまでに11人の死亡が確認され、行方不明者も複数出ている。被害を受けた地域にはサン・ビセンテやマンタが含まれている。今回の洪水はエルニーニョに伴う嵐に関連していると報じられている。",
-      "check": {
-        "agreed": [
-          "エクアドル西部で強力な洪水が発生したこと",
-          "11人が死亡したこと",
-          "行方不明者が複数いること",
-          "サン・ビセンテやマンタの町が影響を受けていること",
-          "エルニーニョの嵐に関連していること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "行方不明者の具体的な正確な人数"
-        ]
-      },
-      "title": "Powerful floods leave 11 dead and more missing in Ecuador",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Ecuador"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-19T10:17:20+00:00",
-      "updated_at": "2026-12-22T09:38:40.843230+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Powerful floods leave 11 dead and more missing in Ecuador",
-          "url": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador?traffic_source=rss",
-          "published_at": "2026-12-19T10:17:20+00:00"
         }
       ]
     },
@@ -1213,7 +1278,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T06:49:56+00:00",
-      "updated_at": "2026-12-22T09:38:40.843238+00:00",
+      "updated_at": "2026-12-22T12:39:04.041759+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1254,7 +1319,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T19:57:35+00:00",
-      "updated_at": "2026-12-22T09:38:40.843247+00:00",
+      "updated_at": "2026-12-22T12:39:04.041768+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1295,7 +1360,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T09:45:09+00:00",
-      "updated_at": "2026-12-22T09:38:40.843255+00:00",
+      "updated_at": "2026-12-22T12:39:04.041776+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1334,7 +1399,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T17:53:53+00:00",
-      "updated_at": "2026-12-22T09:38:40.843264+00:00",
+      "updated_at": "2026-12-22T12:39:04.041784+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1345,118 +1410,79 @@
       ]
     },
     {
-      "id": "d3dfbe9a269d0323",
-      "signature": "d3dfbe9a269d0323",
+      "id": "3d17327045df980e",
+      "signature": "3d17327045df980e",
       "labels": [
-        "複数社一致",
-        "食い違いあり"
+        "複数社一致"
       ],
-      "check_status": "gemini",
-      "headline_ja": "米議会がAIチップの輸出規制を強化する法案を可決、エヌビディアの公聴会等を受けた動き",
-      "summary_ja": "エヌビディアの公聴会や調査、スキャンダルなどを背景に、AIチップの輸出規制を強化する法案が米議会で審議され可決された。上院は週末のセッションで全会一致などで可決し、下院でも可決されてドナルド・トランプ大統領の署名による成立へ向かう段階となっている。この法案により、先進的なチップ輸出に対する議会の権限強化や、企業によるチップ追跡の新規則などが導入されるとされる。一連の法案は、中国による米国製先端技術へのアクセスを厳しく制限する目的で議員らが推進した。",
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
       "check": {
-        "agreed": [
-          "エヌビディアに関する公聴会や調査、スキャンダルなどが背景にあること",
-          "米議会（上院および下院）でAIチップの輸出規制を強化する法案が可決されたこと",
-          "中国による先進的な米国製チップへのアクセス制限が焦点となっていること"
-        ],
-        "discrepancies": [
-          "Al Jazeera EnglishやThe Guardian Worldの報道では上院通過が先行して報じられている一方、The Philadelphia InquirerやAnchorage Daily Newsでは下院での可決およびトランプ大統領への送付が報じられており、報道時点における法案の通過プロセスのタイミングに違いがある"
-        ],
-        "unconfirmed": [
-          "ドナルド・トランプ大統領が実際に法案に署名したかどうか",
-          "企業によるチップ追跡の具体的な新規則の詳細"
-        ]
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
       },
-      "title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
-      "source_count": 4,
+      "title": "India bans ‘overseas citizens’, foreigners from antigovernment protests",
+      "source_count": 2,
       "regions": [
-        "アメリカ",
+        "アジア",
         "世界"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-21T22:13:01+00:00",
-      "updated_at": "2026-12-22T09:38:40.843283+00:00",
+      "latest_at": "2026-12-22T11:52:13+00:00",
+      "updated_at": "2026-12-22T12:39:04.041795+00:00",
       "sources": [
         {
-          "source": "The Philadelphia Inquirer",
-          "title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
-          "url": "https://www.inquirer.com/news/nation-world/house-unanimous-vote-export-control-advanced-computer-chips-nvidia-huang-lutnick-trump-20261221.html",
-          "published_at": "2026-12-21T22:13:01+00:00"
-        },
-        {
-          "source": "Anchorage Daily News",
-          "title": "House passes bill to tighten AI chip export controls in aftermath of Nvidia hearings",
-          "url": "https://www.adn.com/nation-world/2026/12/21/house-passes-bill-to-tighten-ai-chip-export-controls-in-aftermath-of-nvidia-hearings/",
-          "published_at": "2026-12-21T22:00:36+00:00"
-        },
-        {
           "source": "Al Jazeera English",
-          "title": "US Senate passes chip export controls amid Nvidia scandal",
-          "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
-          "published_at": "2026-12-21T01:46:28+00:00"
+          "title": "India bans ‘overseas citizens’, foreigners from antigovernment protests",
+          "url": "https://www.aljazeera.com/news/2026/12/22/india-bans-overseas-citizens-foreigners-from-antigovernment-protests?traffic_source=rss",
+          "published_at": "2026-12-22T11:52:13+00:00"
         },
         {
-          "source": "The Guardian World",
-          "title": "US Senate passes export-control bill amid Nvidia concerns",
-          "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
-          "published_at": "2026-12-21T00:19:42+00:00"
+          "source": "BBC Asia",
+          "title": "India bans foreigners from joining anti-government protests",
+          "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-22T07:46:08+00:00"
         }
       ]
     },
     {
-      "id": "dfa3496e5135064f",
-      "signature": "dfa3496e5135064f",
+      "id": "9daabfb4e4792c50",
+      "signature": "9daabfb4e4792c50",
       "labels": [
-        "複数社一致",
-        "食い違いあり"
+        "複数社一致"
       ],
-      "check_status": "gemini",
-      "headline_ja": "アングロ・アメリカンのチリの銅鉱山からの有害物質流出により、環境危機と操業停止命令が発生",
-      "summary_ja": "チリのアンデス山脈の融雪などを背景に、アングロ・アメリカンの銅鉱山から有害物質が川に流出した。この問題を受け、チリ大統領は模範的な制裁を要求し、同鉱山に対して操業の停止命令や一時的な停止措置が出された。鉱山側は排出を停止し、流出拡大の阻止に向けて作業を行っている。当局の環境監視機関は、首都東部にある鉱山に対して作業の停止を命じている。",
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
       "check": {
-        "agreed": [
-          "アングロ・アメリカンの銅鉱山（ロス・ブロンセス）に関連している",
-          "チリの川（マポチョ川など）への有害物質の流出が発生した",
-          "鉱山側が排出を停止し対応にあたっていること、または当局から操業停止の命令が出されたこと"
-        ],
-        "discrepancies": [
-          "操業停止の期間や具体的な命令主体について、10日間の停止（BBC）や、大統領による「模範的な制裁」の要求（The Guardian）など、詳細なニュアンスや時系列の表現に違いがある"
-        ],
-        "unconfirmed": [
-          "環境危機や流出による最終的な被害の全容",
-          "当局による制裁の最終的な処分内容"
-        ]
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
       },
-      "title": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
-      "source_count": 3,
+      "title": "Appeals court dismisses Trump administration lawsuit to block Peltola win in Alaska Senate race",
+      "source_count": 2,
       "regions": [
-        "世界",
-        "中南米"
+        "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-21T16:32:03+00:00",
-      "updated_at": "2026-12-22T09:38:40.843299+00:00",
+      "latest_at": "2026-12-22T11:41:21+00:00",
+      "updated_at": "2026-12-22T12:39:04.041806+00:00",
       "sources": [
         {
-          "source": "The Guardian World",
-          "title": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
-          "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
-          "published_at": "2026-12-21T16:32:03+00:00"
+          "source": "The Philadelphia Inquirer",
+          "title": "Appeals court dismisses Trump administration lawsuit to block Peltola win in Alaska Senate race",
+          "url": "https://www.inquirer.com/politics/nation/trump-administration-lawsuit-alaska-race-20261222.html",
+          "published_at": "2026-12-22T11:41:21+00:00"
         },
         {
-          "source": "Al Jazeera English",
-          "title": "Chile suspends Anglo American copper mine after toxic river spill",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss",
-          "published_at": "2026-12-20T18:09:55+00:00"
-        },
-        {
-          "source": "BBC Latin America",
-          "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
-          "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-19T19:07:20+00:00"
+          "source": "Anchorage Daily News",
+          "title": "Appeals court dismisses Trump administration lawsuit to block Peltola win in Alaska Senate race",
+          "url": "https://www.adn.com/politics/2026/12/21/appeals-court-dismisses-trump-administration-lawsuit-to-block-peltola-win-in-alaska-senate-race/",
+          "published_at": "2026-12-22T02:14:40+00:00"
         }
       ]
     },
@@ -1482,7 +1508,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T08:30:00+00:00",
-      "updated_at": "2026-12-22T09:38:40.843311+00:00",
+      "updated_at": "2026-12-22T12:39:04.041817+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1520,7 +1546,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T08:30:00+00:00",
-      "updated_at": "2026-12-22T09:38:40.843326+00:00",
+      "updated_at": "2026-12-22T12:39:04.041830+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1558,7 +1584,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T08:30:00+00:00",
-      "updated_at": "2026-12-22T09:38:40.843349+00:00",
+      "updated_at": "2026-12-22T12:39:04.041840+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1597,7 +1623,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T07:42:20+00:00",
-      "updated_at": "2026-12-22T09:38:40.843360+00:00",
+      "updated_at": "2026-12-22T12:39:04.041850+00:00",
       "sources": [
         {
           "source": "The Buffalo News",
@@ -1635,7 +1661,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T05:00:00+00:00",
-      "updated_at": "2026-12-22T09:38:40.843371+00:00",
+      "updated_at": "2026-12-22T12:39:04.041860+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1673,7 +1699,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T04:30:00+00:00",
-      "updated_at": "2026-12-22T09:38:40.843381+00:00",
+      "updated_at": "2026-12-22T12:39:04.041871+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1686,6 +1712,44 @@
           "title": "CFP first round winners and losers: Miami wins thriller, Group of Six has no chance",
           "url": "https://buffalonews.com/sports/college/football/article_0a8e2d9c-02db-583a-ae24-06100fc1ab3f.html",
           "published_at": "2026-12-22T04:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "f9e93c4cd023e39f",
+      "signature": "f9e93c4cd023e39f",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Judge orders release of woman arrested by ICE on the jet bridge at Seattle’s airport",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-22T01:21:36+00:00",
+      "updated_at": "2026-12-22T12:39:04.041881+00:00",
+      "sources": [
+        {
+          "source": "Bangor Daily News",
+          "title": "Judge orders release of woman arrested by ICE on the jet bridge at Seattle’s airport",
+          "url": "https://www.bangordailynews.com/2026/12/21/nation/judge-orders-release-of-woman-arrested-by-ice-on-the-jet-bridge-at-seattles-airport/",
+          "published_at": "2026-12-22T01:21:36+00:00"
+        },
+        {
+          "source": "The Seattle Times",
+          "title": "Judge orders release of woman arrested at Sea-Tac Airport last month",
+          "url": "https://www.seattletimes.com/seattle-news/judge-orders-release-of-woman-arrested-at-sea-tac-airport-last-month/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_seattle-news",
+          "published_at": "2026-12-22T00:15:36+00:00"
         }
       ]
     },
@@ -1711,7 +1775,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-21T23:50:15+00:00",
-      "updated_at": "2026-12-22T09:38:40.843392+00:00",
+      "updated_at": "2026-12-22T12:39:04.041892+00:00",
       "sources": [
         {
           "source": "Portland Press Herald",
@@ -1749,7 +1813,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-21T20:50:13+00:00",
-      "updated_at": "2026-12-22T09:38:40.843403+00:00",
+      "updated_at": "2026-12-22T12:39:04.041902+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1762,6 +1826,44 @@
           "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
           "url": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
           "published_at": "2026-12-21T16:37:32+00:00"
+        }
+      ]
+    },
+    {
+      "id": "47676d68c687abf9",
+      "signature": "47676d68c687abf9",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
+      "source_count": 2,
+      "regions": [
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-21T16:32:03+00:00",
+      "updated_at": "2026-12-22T12:39:04.041913+00:00",
+      "sources": [
+        {
+          "source": "The Guardian World",
+          "title": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
+          "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
+          "published_at": "2026-12-21T16:32:03+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Chile suspends Anglo American copper mine after toxic river spill",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss",
+          "published_at": "2026-12-20T18:09:55+00:00"
         }
       ]
     },
@@ -1787,7 +1889,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-21T07:58:16+00:00",
-      "updated_at": "2026-12-22T09:38:40.843417+00:00",
+      "updated_at": "2026-12-22T12:39:04.041924+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1800,6 +1902,44 @@
           "title": "China confirms first Mers virus cases since 2015, including one death",
           "url": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death",
           "published_at": "2026-12-21T05:58:56+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8e5c7cce0c3a105c",
+      "signature": "8e5c7cce0c3a105c",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "US Senate passes chip export controls amid Nvidia scandal",
+      "source_count": 2,
+      "regions": [
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-21T01:46:28+00:00",
+      "updated_at": "2026-12-22T12:39:04.041938+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "US Senate passes chip export controls amid Nvidia scandal",
+          "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
+          "published_at": "2026-12-21T01:46:28+00:00"
+        },
+        {
+          "source": "The Guardian World",
+          "title": "US Senate passes export-control bill amid Nvidia concerns",
+          "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+          "published_at": "2026-12-21T00:19:42+00:00"
         }
       ]
     }
