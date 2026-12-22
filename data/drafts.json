@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-21T21:28:17.853355+00:00",
+  "generated_at": "2026-12-22T00:26:39.083751+00:00",
   "api_usage": {
-    "date": "2026-12-21",
-    "calls": 24,
+    "date": "2026-12-22",
+    "calls": 8,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 43,
+  "count": 39,
   "drafts": [
     {
       "id": "0a1c55f8d7153605",
@@ -14,13 +14,19 @@
       "labels": [
         "複数社一致"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "ベイルート港爆発事故をめぐり、レバノンの判事が元高官らに対して新たな逮捕状を発付",
+      "summary_ja": "レバノンのベイルート港爆発事故を調査する判事が、元軍最高幹部や元高官らに対して新たな逮捕状を発付したと報じられている。BBCによれば、これまでに元首相を含む30人が判事への出頭を要請されているという。アルジャジーラによれば、この捜査は2020年の港湾爆発に関するものである。両メディアの報道内容におおむね大きな矛盾はない。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "レバノンの判事がベイルート港爆発事故に関して元高官らに逮捕状を発付したこと",
+          "2020年の爆発事故に関連する捜査であること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "逮捕状の発付対象となった正確な人数や具体的な氏名の一致",
+          "召喚された30人のなかに今回の逮捕状の対象者がどのように含まれているか"
+        ]
       },
       "title": "Beirut port blast judge issues new arrest warrants for former senior officials",
       "source_count": 2,
@@ -33,7 +39,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T17:38:19+00:00",
-      "updated_at": "2026-12-21T21:28:17.852718+00:00",
+      "updated_at": "2026-12-22T00:26:27.112254+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -53,15 +59,24 @@
       "id": "620712b933972178",
       "signature": "620712b933972178",
       "labels": [
-        "複数社一致"
+        "複数社一致",
+        "食い違いあり"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "ヨルダン、教会銃撃事件で3人の死刑を執行",
+      "summary_ja": "ヨルダンで起きた致命的な教会襲撃事件に関連し、国営メディア等によると、3人の男らが死刑に処される予定、あるいは執行されたと報じられている。BBCによればこの3人は他の6人と共に処刑され、同国では過去10年近くで最大規模の集団執行となった。一方、アルジャジーラは、11月に死刑判決を受けたヨルダン人の兄弟2人とその義理の兄弟である3人について、死刑が執行される予定であると伝えていた。両社の報道時点や執行の状況に関する記述には一部時間の経過や段階の違いが見受けられる。",
       "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
+        "agreed": [
+          "ヨルダンで起きた致命的な教会での襲撃・銃撃事件に関連している点",
+          "対象となった男が3人である点"
+        ],
+        "discrepancies": [
+          "公開時点における状態（Al Jazeeraが執行予定と報じたのに対し、BBCは執行されたと報じている）",
+          "BBCが報じた他の6人との同時執行および過去10年で最大規模という詳細について、Al Jazeeraの概要には記載がない"
+        ],
+        "unconfirmed": [
+          "事件の詳細な経緯や犠牲者の人数など、提供された概要以外の詳細な事実関係"
+        ]
       },
       "title": "Jordan executes three men over deadly church shooting",
       "source_count": 2,
@@ -74,7 +89,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T11:32:25+00:00",
-      "updated_at": "2026-12-21T21:28:17.852756+00:00",
+      "updated_at": "2026-12-22T00:26:28.490715+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -114,7 +129,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T18:58:37+00:00",
-      "updated_at": "2026-12-21T21:28:17.852774+00:00",
+      "updated_at": "2026-12-22T00:26:34.986786+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -130,13 +145,21 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "レバノンでヒズボラ関連の抗議デモが発生し数千人が結集、1人が死亡",
+      "summary_ja": "レバノンにおいて、ヒズボラに関連する抗議デモで数千人が集結し、1人が死亡する事態となった。この事態を受けて、政府はデモ参加者の死亡に関する調査を命令した。一方で、ヒズボラ側は宗派間対立への懸念を和らげる姿勢を示している。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "レバノンでヒズボラに関連する抗議デモに数千人が参加したこと",
+          "デモの中で1人が死亡したこと",
+          "政府が死亡に関する調査を命じたこと",
+          "ヒズボラが宗派間対立への懸念を和らげようとしたこと"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "死亡したプロテスト参加者の具体的な身元や死亡の経緯",
+          "政府による調査の具体的な進展や結果"
+        ]
       },
       "title": "Thousands rally, one killed: Hezbollah protests in Lebanon raise alarm",
       "source_count": 1,
@@ -148,7 +171,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T11:59:08+00:00",
-      "updated_at": "2026-12-21T21:28:17.852792+00:00",
+      "updated_at": "2026-12-22T00:26:35.525783+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -164,13 +187,18 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "フランスのマクロン大統領、レバノンの平和維持部隊を訪問へ",
+      "summary_ja": "フランスのマクロン大統領が、レバノンの平和維持部隊を訪問する予定であると報じられた。今回の訪問は、レバノン政府とヒズボラの間に緊張が高まる中で行われるものである。大統領は国連の部隊と面会する予定となっている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "フランスのマクロン大統領が平和維持部隊（国連の部隊）を訪問する予定であること",
+          "レバノン政府とヒズボラの間で緊張が高まっていること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "大統領の訪問による具体的な成果や今後の対応について"
+        ]
       },
       "title": "France’s Macron to visit peacekeepers as tension rises in Lebanon",
       "source_count": 1,
@@ -182,7 +210,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T10:51:04+00:00",
-      "updated_at": "2026-12-21T21:28:17.852806+00:00",
+      "updated_at": "2026-12-22T00:26:37.479639+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -223,7 +251,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T09:18:33+00:00",
-      "updated_at": "2026-12-21T21:28:17.852822+00:00",
+      "updated_at": "2026-12-22T00:26:38.574604+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -257,7 +285,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T08:24:17+00:00",
-      "updated_at": "2026-12-21T21:28:17.852838+00:00",
+      "updated_at": "2026-12-22T00:26:38.574675+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -291,7 +319,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T07:58:14+00:00",
-      "updated_at": "2026-12-21T21:28:17.852854+00:00",
+      "updated_at": "2026-12-22T00:26:39.083089+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -332,7 +360,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T05:20:53+00:00",
-      "updated_at": "2026-12-21T21:28:17.852868+00:00",
+      "updated_at": "2026-12-22T00:26:39.083129+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -373,7 +401,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T00:10:26+00:00",
-      "updated_at": "2026-12-21T21:28:17.852881+00:00",
+      "updated_at": "2026-12-22T00:26:39.083153+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -415,7 +443,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T23:32:15+00:00",
-      "updated_at": "2026-12-21T21:28:17.852894+00:00",
+      "updated_at": "2026-12-22T00:26:39.083174+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -455,7 +483,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T21:16:55+00:00",
-      "updated_at": "2026-12-21T21:28:17.852907+00:00",
+      "updated_at": "2026-12-22T00:26:39.083192+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -496,7 +524,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T16:39:47+00:00",
-      "updated_at": "2026-12-21T21:28:17.852919+00:00",
+      "updated_at": "2026-12-22T00:26:39.083211+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -537,7 +565,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T14:51:39+00:00",
-      "updated_at": "2026-12-21T21:28:17.852931+00:00",
+      "updated_at": "2026-12-22T00:26:39.083229+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -578,7 +606,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T11:22:57+00:00",
-      "updated_at": "2026-12-21T21:28:17.852943+00:00",
+      "updated_at": "2026-12-22T00:26:39.083247+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -619,7 +647,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T11:22:43+00:00",
-      "updated_at": "2026-12-21T21:28:17.852956+00:00",
+      "updated_at": "2026-12-22T00:26:39.083266+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -659,7 +687,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T10:01:03+00:00",
-      "updated_at": "2026-12-21T21:28:17.852968+00:00",
+      "updated_at": "2026-12-22T00:26:39.083283+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -700,7 +728,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T06:26:42+00:00",
-      "updated_at": "2026-12-21T21:28:17.852981+00:00",
+      "updated_at": "2026-12-22T00:26:39.083301+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -741,7 +769,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T06:00:59+00:00",
-      "updated_at": "2026-12-21T21:28:17.852993+00:00",
+      "updated_at": "2026-12-22T00:26:39.083319+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -781,7 +809,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T00:00:26+00:00",
-      "updated_at": "2026-12-21T21:28:17.853004+00:00",
+      "updated_at": "2026-12-22T00:26:39.083338+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -822,7 +850,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T20:02:06+00:00",
-      "updated_at": "2026-12-21T21:28:17.853022+00:00",
+      "updated_at": "2026-12-22T00:26:39.083365+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -869,7 +897,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T18:33:08+00:00",
-      "updated_at": "2026-12-21T21:28:17.853035+00:00",
+      "updated_at": "2026-12-22T00:26:39.083385+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -911,7 +939,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T15:45:05+00:00",
-      "updated_at": "2026-12-21T21:28:17.853047+00:00",
+      "updated_at": "2026-12-22T00:26:39.083403+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -951,7 +979,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T13:41:45+00:00",
-      "updated_at": "2026-12-21T21:28:17.853058+00:00",
+      "updated_at": "2026-12-22T00:26:39.083418+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -992,7 +1020,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T11:20:58+00:00",
-      "updated_at": "2026-12-21T21:28:17.853070+00:00",
+      "updated_at": "2026-12-22T00:26:39.083432+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1034,7 +1062,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T10:17:20+00:00",
-      "updated_at": "2026-12-21T21:28:17.853082+00:00",
+      "updated_at": "2026-12-22T00:26:39.083446+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1074,7 +1102,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T07:16:03+00:00",
-      "updated_at": "2026-12-21T21:28:17.853094+00:00",
+      "updated_at": "2026-12-22T00:26:39.083461+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1117,7 +1145,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T06:49:56+00:00",
-      "updated_at": "2026-12-21T21:28:17.853106+00:00",
+      "updated_at": "2026-12-22T00:26:39.083475+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1159,51 +1187,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T03:16:04+00:00",
-      "updated_at": "2026-12-21T21:28:17.853118+00:00",
+      "updated_at": "2026-12-22T00:26:39.083491+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Bolivian teachers clash with police at rally against education reforms",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bolivian-teachers-clash-with-police-at-rally-against-education-reforms?traffic_source=rss",
           "published_at": "2026-12-19T03:16:04+00:00"
-        }
-      ]
-    },
-    {
-      "id": "b5698f2424534232",
-      "signature": "b5698f2424534232",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "国連安全保障理事会、レバノンからの国連レバノン暫定駐留軍（UNIFIL）の撤退を承認",
-      "summary_ja": "国連安全保障理事会が、レバノンからの国連レバノン暫定駐留軍（UNIFIL）の撤退を定めた決議を承認したと報じられている。約50年の歴史を持つミッションの終了に向けた動きとなる。この内容はAl Jazeera Englishにより2026年12月18日に配信された。",
-      "check": {
-        "agreed": [
-          "国連安全保障理事会がUNIFILのレバノンからの撤退に関する決議を承認したこと"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "撤退の具体的なスケジュールや実施時期の詳細"
-        ]
-      },
-      "title": "UN approves UNIFIL withdrawal from Lebanon after nearly 50 years",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Lebanon"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-18T21:34:12+00:00",
-      "updated_at": "2026-12-21T21:28:17.853130+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "UN approves UNIFIL withdrawal from Lebanon after nearly 50 years",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-clip-unifil-withdrawal-lebanon?traffic_source=rss",
-          "published_at": "2026-12-18T21:34:12+00:00"
         }
       ]
     },
@@ -1238,55 +1228,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T19:57:35+00:00",
-      "updated_at": "2026-12-21T21:28:17.853143+00:00",
+      "updated_at": "2026-12-22T00:26:39.083505+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
           "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
           "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-18T19:57:35+00:00"
-        }
-      ]
-    },
-    {
-      "id": "47b1b5a1c6ba05e6",
-      "signature": "47b1b5a1c6ba05e6",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "ガーディアン紙、RFKジュニアのサモア渡航に関する米政府記録を公開",
-      "summary_ja": "ロバート・F・ケネディ・ジュニア氏の2019年のサモア渡航をめぐり、ガーディアン紙が米政府の記録を公開した。ケネディ氏は自身のサモア渡航とワクチンは無関係であると主張していたが、その証言が上院の調査対象となっている。同氏は当時、反ワクチン団体の代表および首席法務カウンセルを務めていた。",
-      "check": {
-        "agreed": [
-          "ロバート・F・ケネディ・ジュニア氏が2019年5月から6月にかけてサモアに渡航したこと",
-          "ケネディ氏が当時、反ワクチン団体の会長および首席法務カウンセルを務めていたこと",
-          "サモア渡航に関する証言が上院の調査対象となっていること",
-          "ガーディアン紙が米政府の記録を公開したこと"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "上院の調査の最終的な結論や影響",
-          "公開された政府記録の詳細な内容"
-        ]
-      },
-      "title": "Guardian publishes US government records on RFK Jr’s trip to Samoa",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Samoa"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-18T17:58:54+00:00",
-      "updated_at": "2026-12-21T21:28:17.853155+00:00",
-      "sources": [
-        {
-          "source": "The Guardian World",
-          "title": "Guardian publishes US government records on RFK Jr’s trip to Samoa",
-          "url": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip",
-          "published_at": "2026-12-18T17:58:54+00:00"
         }
       ]
     },
@@ -1321,7 +1269,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T09:45:09+00:00",
-      "updated_at": "2026-12-21T21:28:17.853168+00:00",
+      "updated_at": "2026-12-22T00:26:39.083519+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1360,7 +1308,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T17:53:53+00:00",
-      "updated_at": "2026-12-21T21:28:17.853180+00:00",
+      "updated_at": "2026-12-22T00:26:39.083534+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1371,8 +1319,8 @@
       ]
     },
     {
-      "id": "89e2dbf961ddc85e",
-      "signature": "89e2dbf961ddc85e",
+      "id": "d3dfbe9a269d0323",
+      "signature": "d3dfbe9a269d0323",
       "labels": [
         "複数社一致"
       ],
@@ -1384,33 +1332,40 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Minnesota Gov.-elect Klobuchar names Democratic U.S. Rep. Kelly Morrison to replace her in the Senate",
-      "source_count": 3,
+      "title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
+      "source_count": 4,
       "regions": [
-        "アメリカ"
+        "アメリカ",
+        "世界"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-21T20:22:55+00:00",
-      "updated_at": "2026-12-21T21:28:17.853203+00:00",
+      "latest_at": "2026-12-21T22:13:01+00:00",
+      "updated_at": "2026-12-22T00:26:39.083566+00:00",
       "sources": [
         {
           "source": "The Philadelphia Inquirer",
-          "title": "Minnesota Gov.-elect Klobuchar names Democratic U.S. Rep. Kelly Morrison to replace her in the Senate",
-          "url": "https://www.inquirer.com/wires/ap/klobuchar-appoint-replacement-senate-seat-rep-kelly-morrison-minneapolis-gynecologist-20261221.html",
-          "published_at": "2026-12-21T20:22:55+00:00"
+          "title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
+          "url": "https://www.inquirer.com/news/nation-world/house-unanimous-vote-export-control-advanced-computer-chips-nvidia-huang-lutnick-trump-20261221.html",
+          "published_at": "2026-12-21T22:13:01+00:00"
         },
         {
           "source": "Anchorage Daily News",
-          "title": "Minnesota Gov.-elect Klobuchar names Democratic US Rep. Kelly Morrison to replace her in the Senate",
-          "url": "https://www.adn.com/nation-world/2026/12/21/minnesota-gov-elect-klobuchar-names-democratic-us-rep-kelly-morrison-to-replace-her-in-the-senate/",
-          "published_at": "2026-12-21T17:16:29+00:00"
+          "title": "House passes bill to tighten AI chip export controls in aftermath of Nvidia hearings",
+          "url": "https://www.adn.com/nation-world/2026/12/21/house-passes-bill-to-tighten-ai-chip-export-controls-in-aftermath-of-nvidia-hearings/",
+          "published_at": "2026-12-21T22:00:36+00:00"
         },
         {
-          "source": "The Forum of Fargo-Moorhead",
-          "title": "Gov.-elect Klobuchar names Rep. Kelly Morrison as her U.S. Senate successor",
-          "url": "https://www.inforum.com/news/minnesota/klobuchar-names-kelly-morrison-as-her-u-s-senate-successor",
-          "published_at": "2026-12-21T15:45:00+00:00"
+          "source": "Al Jazeera English",
+          "title": "US Senate passes chip export controls amid Nvidia scandal",
+          "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
+          "published_at": "2026-12-21T01:46:28+00:00"
+        },
+        {
+          "source": "The Guardian World",
+          "title": "US Senate passes export-control bill amid Nvidia concerns",
+          "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+          "published_at": "2026-12-21T00:19:42+00:00"
         }
       ]
     },
@@ -1437,7 +1392,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-21T16:32:03+00:00",
-      "updated_at": "2026-12-21T21:28:17.853225+00:00",
+      "updated_at": "2026-12-22T00:26:39.083594+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1456,6 +1411,44 @@
           "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
           "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-19T19:07:20+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9423986daa60f823",
+      "signature": "9423986daa60f823",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Glance: Boston College suspends hockey program after hazing report",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-21T21:27:00+00:00",
+      "updated_at": "2026-12-22T00:26:39.083616+00:00",
+      "sources": [
+        {
+          "source": "The Post and Courier",
+          "title": "Glance: Boston College suspends hockey program after hazing report",
+          "url": "https://www.postandcourier.com/sports/glance-boston-college-suspends-hockey-program-after-hazing-report/article_4ebbe6dc-39ba-42bb-ac9c-218e88df97c0.html",
+          "published_at": "2026-12-21T21:27:00+00:00"
+        },
+        {
+          "source": "Bangor Daily News",
+          "title": "Boston College suspends men’s hockey program after hazing investigation",
+          "url": "https://www.bangordailynews.com/2026/12/21/sports/college-ice-hockey/boston-college-suspends-mens-hockey-program-hazing/",
+          "published_at": "2026-12-21T21:21:00+00:00"
         }
       ]
     },
@@ -1481,7 +1474,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-21T20:50:13+00:00",
-      "updated_at": "2026-12-21T21:28:17.853243+00:00",
+      "updated_at": "2026-12-22T00:26:39.083636+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1519,7 +1512,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-21T20:44:02+00:00",
-      "updated_at": "2026-12-21T21:28:17.853260+00:00",
+      "updated_at": "2026-12-22T00:26:39.083678+00:00",
       "sources": [
         {
           "source": "The Philadelphia Inquirer",
@@ -1536,8 +1529,8 @@
       ]
     },
     {
-      "id": "73e345336a03779d",
-      "signature": "73e345336a03779d",
+      "id": "6008d7fa338d03b4",
+      "signature": "6008d7fa338d03b4",
       "labels": [
         "複数社一致"
       ],
@@ -1549,110 +1542,27 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "‘Looksmaxxing’ streamer known as Clavicular pleads not guilty to rape of 17-year-old",
+      "title": "Minnesota Gov.-elect Klobuchar names Democratic U.S. Rep. Kelly Morrison to replace her in the Senate",
       "source_count": 2,
       "regions": [
         "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-21T16:57:44+00:00",
-      "updated_at": "2026-12-21T21:28:17.853282+00:00",
+      "latest_at": "2026-12-21T20:22:55+00:00",
+      "updated_at": "2026-12-22T00:26:39.083712+00:00",
       "sources": [
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Minnesota Gov.-elect Klobuchar names Democratic U.S. Rep. Kelly Morrison to replace her in the Senate",
+          "url": "https://www.inquirer.com/wires/ap/klobuchar-appoint-replacement-senate-seat-rep-kelly-morrison-minneapolis-gynecologist-20261221.html",
+          "published_at": "2026-12-21T20:22:55+00:00"
+        },
         {
           "source": "Anchorage Daily News",
-          "title": "‘Looksmaxxing’ streamer known as Clavicular pleads not guilty to rape of 17-year-old",
-          "url": "https://www.adn.com/nation-world/2026/12/21/looksmaxxing-streamer-known-as-clavicular-pleads-not-guilty-to-rape-of-17-year-old/",
-          "published_at": "2026-12-21T16:57:44+00:00"
-        },
-        {
-          "source": "Bangor Daily News",
-          "title": "‘Looksmaxxing’ streamer known as Clavicular pleads not guilty to rape of 17-year-old",
-          "url": "https://www.bangordailynews.com/2026/12/21/nation/looksmaxxing-streamer-known-as-clavicular-pleads-not-guilty-to-rape-of-17-year-old/",
-          "published_at": "2026-12-21T15:55:37+00:00"
-        }
-      ]
-    },
-    {
-      "id": "1f573abfc72de76d",
-      "signature": "1f573abfc72de76d",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Trump administration wants to pay some parents to stay at home with their children",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-21T16:20:36+00:00",
-      "updated_at": "2026-12-21T21:28:17.853298+00:00",
-      "sources": [
-        {
-          "source": "Las Vegas Review-Journal",
-          "title": "Trump administration wants to pay some parents to stay at home with their children",
-          "url": "https://www.reviewjournal.com/news/politics-and-government/trump-administration-wants-to-pay-some-parents-to-stay-at-home-with-their-children-3929840/",
-          "published_at": "2026-12-21T16:20:36+00:00"
-        },
-        {
-          "source": "Bangor Daily News",
-          "title": "Trump administration wants to pay some parents to stay at home with their children",
-          "url": "https://www.bangordailynews.com/2026/12/21/nation/trump-stay-at-home-parents-subsidies-childcare/",
-          "published_at": "2026-12-21T15:17:56+00:00"
-        }
-      ]
-    },
-    {
-      "id": "1b04b2b95ea8dc2c",
-      "signature": "1b04b2b95ea8dc2c",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
-      "source_count": 2,
-      "regions": [
-        "ヨーロッパ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-21T10:43:05+00:00",
-      "updated_at": "2026-12-21T21:28:17.853319+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
-          "url": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again?traffic_source=rss",
-          "published_at": "2026-12-21T10:43:05+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
-          "url": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss",
-          "published_at": "2026-12-20T13:05:44+00:00"
-        },
-        {
-          "source": "BBC Europe",
-          "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-19T05:13:33+00:00"
+          "title": "Minnesota Gov.-elect Klobuchar names Democratic US Rep. Kelly Morrison to replace her in the Senate",
+          "url": "https://www.adn.com/nation-world/2026/12/21/minnesota-gov-elect-klobuchar-names-democratic-us-rep-kelly-morrison-to-replace-her-in-the-senate/",
+          "published_at": "2026-12-21T17:16:29+00:00"
         }
       ]
     },
@@ -1678,7 +1588,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-21T07:58:16+00:00",
-      "updated_at": "2026-12-21T21:28:17.853336+00:00",
+      "updated_at": "2026-12-22T00:26:39.083743+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1691,44 +1601,6 @@
           "title": "China confirms first Mers virus cases since 2015, including one death",
           "url": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death",
           "published_at": "2026-12-21T05:58:56+00:00"
-        }
-      ]
-    },
-    {
-      "id": "8e5c7cce0c3a105c",
-      "signature": "8e5c7cce0c3a105c",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "US Senate passes chip export controls amid Nvidia scandal",
-      "source_count": 2,
-      "regions": [
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-21T01:46:28+00:00",
-      "updated_at": "2026-12-21T21:28:17.853352+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "US Senate passes chip export controls amid Nvidia scandal",
-          "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
-          "published_at": "2026-12-21T01:46:28+00:00"
-        },
-        {
-          "source": "The Guardian World",
-          "title": "US Senate passes export-control bill amid Nvidia concerns",
-          "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
-          "published_at": "2026-12-21T00:19:42+00:00"
         }
       ]
     }
