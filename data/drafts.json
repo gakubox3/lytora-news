@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-23T00:24:06.117782+00:00",
+  "generated_at": "2026-12-23T03:36:18.398983+00:00",
   "api_usage": {
     "date": "2026-12-23",
-    "calls": 13,
+    "calls": 21,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 52,
+  "count": 53,
   "drafts": [
     {
       "id": "0a1c55f8d7153605",
@@ -39,7 +39,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T17:38:19+00:00",
-      "updated_at": "2026-12-23T00:23:52.525498+00:00",
+      "updated_at": "2026-12-23T03:36:12.639647+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -56,52 +56,83 @@
       ]
     },
     {
-      "id": "620712b933972178",
-      "signature": "620712b933972178",
+      "id": "4aaf3d6e42eb595d",
+      "signature": "4aaf3d6e42eb595d",
       "labels": [
-        "複数社一致",
-        "食い違いあり"
+        "単独報道"
       ],
       "check_status": "gemini",
-      "headline_ja": "ヨルダン、教会銃撃事件で3人の死刑を執行",
-      "summary_ja": "ヨルダンで起きた致命的な教会襲撃事件に関連し、国営メディア等によると、3人の男らが死刑に処される予定、あるいは執行されたと報じられている。BBCによればこの3人は他の6人と共に処刑され、同国では過去10年近くで最大規模の集団執行となった。一方、アルジャジーラは、11月に死刑判決を受けたヨルダン人の兄弟2人とその義理の兄弟である3人について、死刑が執行される予定であると伝えていた。両社の報道時点や執行の状況に関する記述には一部時間の経過や段階の違いが見受けられる。",
+      "headline_ja": "レバノンの元首相ら50人以上がベイルート爆破をめぐり殺人罪で訴追",
+      "summary_ja": "2020年8月4日に起きたベイルートでの爆発により、220人以上が死亡し、数千人が負傷したほか、首都の広範囲が破壊された。この爆発をめぐり、レバノンの元首相を含む50人以上が殺人罪で訴追されたと報じられている。",
       "check": {
         "agreed": [
-          "ヨルダンで起きた致命的な教会での襲撃・銃撃事件に関連している点",
-          "対象となった男が3人である点"
+          "2020年8月4日にベイルートで爆発が発生したこと",
+          "この爆発により220人以上が死亡し、数千人が負傷し、首都の広範囲が破壊されたこと",
+          "レバノンの元首相を含む50人以上が殺人などの容疑で訴追されたこと"
         ],
-        "discrepancies": [
-          "公開時点における状態（Al Jazeeraが執行予定と報じたのに対し、BBCは執行されたと報じている）",
-          "BBCが報じた他の6人との同時執行および過去10年で最大規模という詳細について、Al Jazeeraの概要には記載がない"
-        ],
+        "discrepancies": [],
         "unconfirmed": [
-          "事件の詳細な経緯や犠牲者の人数など、提供された概要以外の詳細な事実関係"
+          "訴追された50人余りのうち、元首相以外の具体的な個人名や立場",
+          "今後の司法手続きや裁判のスケジュール"
         ]
       },
-      "title": "Jordan executes three men over deadly church shooting",
-      "source_count": 2,
+      "title": "Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast",
+      "source_count": 1,
       "regions": [
-        "世界",
-        "中東"
+        "世界"
       ],
       "countries": [
-        "Jordan"
+        "Lebanon"
       ],
       "priority": true,
-      "latest_at": "2026-12-20T11:32:25+00:00",
-      "updated_at": "2026-12-23T00:23:52.525537+00:00",
+      "latest_at": "2026-12-23T01:08:42+00:00",
+      "updated_at": "2026-12-23T03:36:12.639678+00:00",
       "sources": [
         {
-          "source": "BBC Middle East",
-          "title": "Jordan executes three men over deadly church shooting",
-          "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-20T11:32:25+00:00"
-        },
+          "source": "Al Jazeera English",
+          "title": "Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast",
+          "url": "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast?traffic_source=rss",
+          "published_at": "2026-12-23T01:08:42+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ecebdfa7bda2451f",
+      "signature": "ecebdfa7bda2451f",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "IMFがセネガル向け20億ドルの融資を承認、一方では五輪労働者が未払い状態",
+      "summary_ja": "国際通貨基金（IMF）がセネガルに対して20億ドルの融資を承認したと報じられている。しかしその一方で、セネガルの五輪労働者800人以上がいまだに給与を受け取っていない状態であるとされる。この状況はAl Jazeera Englishによって伝えられた。",
+      "check": {
+        "agreed": [
+          "IMFがセネガルに対して20億ドルの融資を承認したこと",
+          "セネガルの五輪労働者800人以上が報酬を受け取っていないこと"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "未払いが生じている具体的な理由や今後の支払い予定",
+          "融資資金の使途と五輪労働者の賃金問題との直接的な関連性"
+        ]
+      },
+      "title": "IMF approves $2bn loan for Senegal as Olympic workers await pay",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Senegal"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-23T00:33:28+00:00",
+      "updated_at": "2026-12-23T03:36:13.605056+00:00",
+      "sources": [
         {
           "source": "Al Jazeera English",
-          "title": "Jordan to execute three men for deadly church attack, state media say",
-          "url": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss",
-          "published_at": "2026-12-20T00:54:42+00:00"
+          "title": "IMF approves $2bn loan for Senegal as Olympic workers await pay",
+          "url": "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay?traffic_source=rss",
+          "published_at": "2026-12-23T00:33:28+00:00"
         }
       ]
     },
@@ -140,7 +171,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T23:47:46+00:00",
-      "updated_at": "2026-12-23T00:23:52.525552+00:00",
+      "updated_at": "2026-12-23T03:36:14.488036+00:00",
       "sources": [
         {
           "source": "Las Vegas Review-Journal",
@@ -181,7 +212,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T22:36:31+00:00",
-      "updated_at": "2026-12-23T00:23:53.801054+00:00",
+      "updated_at": "2026-12-23T03:36:14.488077+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -228,7 +259,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T21:09:00+00:00",
-      "updated_at": "2026-12-23T00:23:55.663011+00:00",
+      "updated_at": "2026-12-23T03:36:14.488094+00:00",
       "sources": [
         {
           "source": "Portland Press Herald",
@@ -271,7 +302,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T18:29:48+00:00",
-      "updated_at": "2026-12-23T00:23:57.525921+00:00",
+      "updated_at": "2026-12-23T03:36:14.488105+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -312,7 +343,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:38:10+00:00",
-      "updated_at": "2026-12-23T00:23:58.655612+00:00",
+      "updated_at": "2026-12-23T03:36:14.488119+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -354,7 +385,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:30:41+00:00",
-      "updated_at": "2026-12-23T00:24:04.391596+00:00",
+      "updated_at": "2026-12-23T03:36:14.488128+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -368,15 +399,23 @@
       "id": "d89cfa83c8e67d79",
       "signature": "d89cfa83c8e67d79",
       "labels": [
-        "単独報道"
+        "単独報道",
+        "食い違いあり"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "フーシ派とイエメン政府、17人が死亡した攻撃をめぐり責任を押し付け合う",
+      "summary_ja": "イエメンにおいて発生した攻撃により17人が死亡した。これを受け、フーシ派と政府の間で責任の所在を巡る対立が生じている。フーシ派側はサウジアラビア軍機による民間人キャンプへの爆撃だと主張している。一方、政府側はフーシ派による弾道ミサイルが当該エリアに着弾したと主張している。",
       "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
+        "agreed": [
+          "攻撃により17人が死亡したこと",
+          "フーシ派とイエメン政府が互いに相手の責任であると主張していること"
+        ],
+        "discrepancies": [
+          "攻撃の実行主体について、フーシ派はサウジアラビア軍機による爆撃とし、政府側はフーシ派の弾道ミサイルによるものと主張が対立している"
+        ],
+        "unconfirmed": [
+          "実際の攻撃の実行主体や使用された兵器の正確な詳細"
+        ]
       },
       "title": "Houthis and Yemen government trade blame after strike kills 17",
       "source_count": 1,
@@ -388,7 +427,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:11:51+00:00",
-      "updated_at": "2026-12-23T00:24:06.117347+00:00",
+      "updated_at": "2026-12-23T03:36:14.488137+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -404,13 +443,21 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "セネガル、未払いの五輪賃金問題の中で20億ドルのIMF支援を獲得",
+      "summary_ja": "セネガルが20億ドルのIMFによる救済金融を獲得したと報じられている。この動きは、数十億規模の負債危機によって引き起こされたものであると伝えられている。また、背景には未払いのオリンピック賃金に関する問題があるとされている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "セネガルが20億ドルのIMF支援を獲得したこと",
+          "数十億の負債危機に直面していること",
+          "未払いのオリンピック賃金に関する問題があること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "IMF支援の具体的な使途や執行スケジュール",
+          "未払い賃金の総額や対象となった労働者の正確な人数",
+          "負債危機の詳細な発生経緯"
+        ]
       },
       "title": "Senegal secures $2 billion IMF bailout amid unpaid Olympic wages",
       "source_count": 1,
@@ -422,7 +469,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T15:22:51+00:00",
-      "updated_at": "2026-12-23T00:24:06.117376+00:00",
+      "updated_at": "2026-12-23T03:36:15.535500+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -438,13 +485,22 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "元米大使でキューバのスパイだった男が国籍剥奪に同意",
+      "summary_ja": "元米大使で長年キューバのスパイとして活動していたヴィクター・マニュエル・ロシャが、アメリカ国籍の剥奪に同意したと報じられている。ロシャは2024年に有罪判決を受けており、これは米国務省の歴史上最も長期にわたる裏切り行為の一つとされる。今回の同意に伴い、彼はアメリカ国籍取得前にキューバ政府のために働き始めたという自身の宣誓供述を撤回したとされる。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "ヴィクター・マニュエル・ロシャ（76歳）が元米大使であること",
+          "キューバのスパイとして活動していたこと",
+          "2024年に有罪判決を受けていること",
+          "アメリカ国籍の剥奪に同意したこと",
+          "米国籍取得前にキューバのために働き始めたとする宣誓供述を撤回したこと"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "国籍剥奪の手続きが今後どのように進められるか",
+          "供述撤回による裁判や処罰への具体的な影響"
+        ]
       },
       "title": "Ex-US ambassador who was spy for Cuba agrees to be stripped of citizenship",
       "source_count": 1,
@@ -456,7 +512,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T14:18:33+00:00",
-      "updated_at": "2026-12-23T00:24:06.117386+00:00",
+      "updated_at": "2026-12-23T03:36:16.452634+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -472,13 +528,19 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "イエメンの戦場で敵同士、電話では愛し合う兄弟",
+      "summary_ja": "イエメンの戦争において敵対する陣営で戦っているにもかかわらず、2人の兄弟が家族としての絆を保ち続けていると報じられている。戦線の反対側にいながらも、電話を通じて連絡を取り合っているという。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "2人の兄弟がイエメンの戦争で敵味方に分かれて戦っている点",
+          "敵対する陣営にいながらも、電話で家族としての絆を維持している点"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "兄弟の具体的な所属陣営や氏名",
+          "電話でのやり取りの頻度や具体的な内容"
+        ]
       },
       "title": "Enemies on Yemen’s battlefield, loving brothers on the phone",
       "source_count": 1,
@@ -490,7 +552,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T12:13:59+00:00",
-      "updated_at": "2026-12-23T00:24:06.117394+00:00",
+      "updated_at": "2026-12-23T03:36:17.593540+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -524,7 +586,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T11:17:23+00:00",
-      "updated_at": "2026-12-23T00:24:06.117402+00:00",
+      "updated_at": "2026-12-23T03:36:18.398480+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -568,7 +630,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T05:05:02+00:00",
-      "updated_at": "2026-12-23T00:24:06.117415+00:00",
+      "updated_at": "2026-12-23T03:36:18.398516+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -616,7 +678,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T18:58:37+00:00",
-      "updated_at": "2026-12-23T00:24:06.117427+00:00",
+      "updated_at": "2026-12-23T03:36:18.398530+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -658,7 +720,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T11:59:08+00:00",
-      "updated_at": "2026-12-23T00:24:06.117435+00:00",
+      "updated_at": "2026-12-23T03:36:18.398540+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -697,7 +759,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T10:51:04+00:00",
-      "updated_at": "2026-12-23T00:24:06.117443+00:00",
+      "updated_at": "2026-12-23T03:36:18.398550+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -738,7 +800,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T09:18:33+00:00",
-      "updated_at": "2026-12-23T00:24:06.117451+00:00",
+      "updated_at": "2026-12-23T03:36:18.398560+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -780,7 +842,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T08:24:17+00:00",
-      "updated_at": "2026-12-23T00:24:06.117460+00:00",
+      "updated_at": "2026-12-23T03:36:18.398569+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -821,7 +883,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T07:58:14+00:00",
-      "updated_at": "2026-12-23T00:24:06.117468+00:00",
+      "updated_at": "2026-12-23T03:36:18.398578+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -862,7 +924,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T00:10:26+00:00",
-      "updated_at": "2026-12-23T00:24:06.117476+00:00",
+      "updated_at": "2026-12-23T03:36:18.398588+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -904,7 +966,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T23:32:15+00:00",
-      "updated_at": "2026-12-23T00:24:06.117484+00:00",
+      "updated_at": "2026-12-23T03:36:18.398598+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -944,7 +1006,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T21:16:55+00:00",
-      "updated_at": "2026-12-23T00:24:06.117492+00:00",
+      "updated_at": "2026-12-23T03:36:18.398607+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -985,7 +1047,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T16:39:47+00:00",
-      "updated_at": "2026-12-23T00:24:06.117499+00:00",
+      "updated_at": "2026-12-23T03:36:18.398616+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1026,13 +1088,47 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T14:51:39+00:00",
-      "updated_at": "2026-12-23T00:24:06.117507+00:00",
+      "updated_at": "2026-12-23T03:36:18.398625+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Nine Months of Lies",
           "url": "https://www.aljazeera.com/video/people-power/2026/12/20/nine-months-of-lies?traffic_source=rss",
           "published_at": "2026-12-20T14:51:39+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d9b38a2324d6306e",
+      "signature": "d9b38a2324d6306e",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Jordan executes three men over deadly church shooting",
+      "source_count": 1,
+      "regions": [
+        "中東"
+      ],
+      "countries": [
+        "Jordan"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-20T11:32:25+00:00",
+      "updated_at": "2026-12-23T03:36:18.398635+00:00",
+      "sources": [
+        {
+          "source": "BBC Middle East",
+          "title": "Jordan executes three men over deadly church shooting",
+          "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-20T11:32:25+00:00"
         }
       ]
     },
@@ -1067,7 +1163,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T11:22:57+00:00",
-      "updated_at": "2026-12-23T00:24:06.117515+00:00",
+      "updated_at": "2026-12-23T03:36:18.398643+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1108,7 +1204,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T11:22:43+00:00",
-      "updated_at": "2026-12-23T00:24:06.117523+00:00",
+      "updated_at": "2026-12-23T03:36:18.398652+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1148,7 +1244,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T10:01:03+00:00",
-      "updated_at": "2026-12-23T00:24:06.117531+00:00",
+      "updated_at": "2026-12-23T03:36:18.398662+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1189,7 +1285,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T06:26:42+00:00",
-      "updated_at": "2026-12-23T00:24:06.117539+00:00",
+      "updated_at": "2026-12-23T03:36:18.398670+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1230,53 +1326,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T06:00:59+00:00",
-      "updated_at": "2026-12-23T00:24:06.117547+00:00",
+      "updated_at": "2026-12-23T03:36:18.398680+00:00",
       "sources": [
         {
           "source": "The Guardian World",
           "title": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
           "url": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
           "published_at": "2026-12-20T06:00:59+00:00"
-        }
-      ]
-    },
-    {
-      "id": "2ee77de44a584ed0",
-      "signature": "2ee77de44a584ed0",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "イラン戦争ライブ：戦闘再開なら「より大きな」リスクとテヘランが米国に警告",
-      "summary_ja": "イスラエル軍の攻撃によってネパール人平和維持要員4人が死亡した件に関し、シリアとネパールが説明責任を求めていると報じられている。これに関連し、テヘランから米国に対して戦闘が再開された場合のさらなるリスクに関する警告が発せられた。現時点ではアルジャジーラ・イングリッシュの単一メディアからの情報に基づいている。",
-      "check": {
-        "agreed": [
-          "イラン（テヘラン）が米国に対して戦闘再開時の「より大きな」リスクについて警告したこと",
-          "イスラエル軍のストライキによりネパール人平和維持要員4人が死亡したこと",
-          "シリアとネパールが当該ストライキについて説明責任を求めていること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "提示された情報が単一のメディア報道に基づくため、他メディアとの間での食い違いや追加の検証は未確認である"
-        ]
-      },
-      "title": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Nepal"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-20T00:00:26+00:00",
-      "updated_at": "2026-12-23T00:24:06.117556+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
-          "published_at": "2026-12-20T00:00:26+00:00"
         }
       ]
     },
@@ -1311,7 +1367,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T18:33:08+00:00",
-      "updated_at": "2026-12-23T00:24:06.117564+00:00",
+      "updated_at": "2026-12-23T03:36:18.398689+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1354,7 +1410,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T06:49:56+00:00",
-      "updated_at": "2026-12-23T00:24:06.117572+00:00",
+      "updated_at": "2026-12-23T03:36:18.398699+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1395,7 +1451,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T19:57:35+00:00",
-      "updated_at": "2026-12-23T00:24:06.117582+00:00",
+      "updated_at": "2026-12-23T03:36:18.398708+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1436,7 +1492,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T09:45:09+00:00",
-      "updated_at": "2026-12-23T00:24:06.117589+00:00",
+      "updated_at": "2026-12-23T03:36:18.398716+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1475,7 +1531,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T17:53:53+00:00",
-      "updated_at": "2026-12-23T00:24:06.117597+00:00",
+      "updated_at": "2026-12-23T03:36:18.398725+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1486,8 +1542,8 @@
       ]
     },
     {
-      "id": "acd019b976683a73",
-      "signature": "acd019b976683a73",
+      "id": "63278d9a96685383",
+      "signature": "63278d9a96685383",
       "labels": [
         "複数社一致"
       ],
@@ -1499,46 +1555,250 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
-      "source_count": 2,
+      "title": "Clint Eastwood, actor and Oscar-winning director, dies at 96",
+      "source_count": 5,
       "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-23T02:23:49+00:00",
+      "updated_at": "2026-12-23T03:36:18.398748+00:00",
+      "sources": [
+        {
+          "source": "Tampa Bay Times",
+          "title": "Clint Eastwood, actor and Oscar-winning director, dies at 96",
+          "url": "https://www.tampabay.com/life-culture/arts/movies/2026/12/22/clint-eastwood-actor-oscar-winning-director-dies-96/",
+          "published_at": "2026-12-23T02:23:49+00:00"
+        },
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96",
+          "url": "https://www.staradvertiser.com/2026/12/22/breaking-news/clint-eastwood-famed-tough-guy-actor-and-oscar-winning-director-dies-at-96/",
+          "published_at": "2026-12-23T02:19:00+00:00"
+        },
+        {
+          "source": "Las Vegas Review-Journal",
+          "title": "Clint Eastwood, iconic movie star and Oscar-winning director, dies at 96",
+          "url": "https://www.reviewjournal.com/news/nation-and-world/clint-eastwood-iconic-movie-star-and-oscar-winning-director-dies-at-96-3930428/",
+          "published_at": "2026-12-23T02:10:42+00:00"
+        },
+        {
+          "source": "Bangor Daily News",
+          "title": "Clint Eastwood, iconic movie star and Oscar-winning director, dies at 96",
+          "url": "https://www.bangordailynews.com/2026/12/22/nation/clint-eastwood-dies-at-96/",
+          "published_at": "2026-12-23T02:10:00+00:00"
+        },
+        {
+          "source": "Anchorage Daily News",
+          "title": "Clint Eastwood, Hollywood giant and Oscar-winning director, dies at 96",
+          "url": "https://www.adn.com/arts/film-tv/2026/12/22/clint-eastwood-hollywood-giant-and-oscar-winning-director-dies-at-96/",
+          "published_at": "2026-12-23T02:06:34+00:00"
+        }
+      ]
+    },
+    {
+      "id": "26664d88b129b017",
+      "signature": "26664d88b129b017",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
+      "source_count": 3,
+      "regions": [
+        "アメリカ",
         "世界",
         "中東"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-23T00:00:00+00:00",
-      "updated_at": "2026-12-23T00:24:06.117621+00:00",
+      "latest_at": "2026-12-23T01:49:45+00:00",
+      "updated_at": "2026-12-23T03:36:18.398769+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
-          "title": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
+          "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
+          "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
+          "published_at": "2026-12-23T01:49:45+00:00"
+        },
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Trump says he and Israel's Eisenkot have ‘no immediate plan’ for new military action against Iran",
+          "url": "https://www.inquirer.com/news/nation-world/trump-israel-prime-minister-eisenkot-20261222.html",
+          "published_at": "2026-12-23T01:26:47+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Iran war live: Trump says US has ‘no immediate plan’ on Iran",
           "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
           "published_at": "2026-12-23T00:00:00+00:00"
         },
         {
           "source": "BBC Middle East",
-          "title": "Iran blames US for deadly drone strike in Iraq",
-          "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-22T12:47:13+00:00"
+          "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+          "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-22T22:17:03+00:00"
+        }
+      ]
+    },
+    {
+      "id": "5dd1465f64767c0a",
+      "signature": "5dd1465f64767c0a",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "DHS reportedly fires ICE agent who killed Biddeford man",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-23T02:05:37+00:00",
+      "updated_at": "2026-12-23T03:36:18.398781+00:00",
+      "sources": [
+        {
+          "source": "Portland Press Herald",
+          "title": "DHS reportedly fires ICE agent who killed Biddeford man",
+          "url": "https://www.pressherald.com/2026/12/22/dhs-reportedly-fires-ice-agent-who-killed-biddeford-man/",
+          "published_at": "2026-12-23T02:05:37+00:00"
         },
         {
-          "source": "Al Jazeera English",
-          "title": "Bodies of Iranians killed in drone strike arrive in Iran",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/bodies-of-iranians-killed-in-drone-strike-arrive-in-iran?traffic_source=rss",
-          "published_at": "2026-12-22T12:12:33+00:00"
+          "source": "Bangor Daily News",
+          "title": "ICE agent who fatally shot Biddeford man has been fired",
+          "url": "https://www.bangordailynews.com/2026/12/22/york/york-police-courts/ice-agent-who-fatally-shot-biddeford-man-fired/",
+          "published_at": "2026-12-23T01:49:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8171c286c0922982",
+      "signature": "8171c286c0922982",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Feds and 2 states sue Roblox, accusing the popular game of deceiving parents that it is safe for kids",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-23T01:29:44+00:00",
+      "updated_at": "2026-12-23T03:36:18.398793+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "Feds and 2 states sue Roblox, accusing the popular game of deceiving parents that it is safe for kids",
+          "url": "https://www.adn.com/business-economy/2026/12/22/feds-and-2-states-sue-roblox-accusing-the-popular-game-of-deceiving-parents-that-it-is-safe-for-kids/",
+          "published_at": "2026-12-23T01:29:44+00:00"
         },
         {
-          "source": "Al Jazeera English",
-          "title": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
-          "url": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss",
-          "published_at": "2026-12-22T10:54:11+00:00"
-        },
+          "source": "The Philadelphia Inquirer",
+          "title": "Feds, 2 states sue Roblox and accuse the popular game of deceiving parents that it is safe for kids",
+          "url": "https://www.inquirer.com/business/roblox-lawsuit-children-pennsylvania-ftc-20261222.html",
+          "published_at": "2026-12-22T22:34:37+00:00"
+        }
+      ]
+    },
+    {
+      "id": "04ee1aedf2c7e394",
+      "signature": "04ee1aedf2c7e394",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+      "source_count": 2,
+      "regions": [
+        "ヨーロッパ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-23T00:18:25+00:00",
+      "updated_at": "2026-12-23T03:36:18.398806+00:00",
+      "sources": [
         {
           "source": "Al Jazeera English",
-          "title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
-          "published_at": "2026-12-22T00:00:00+00:00"
+          "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+          "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
+          "published_at": "2026-12-23T00:18:25+00:00"
+        },
+        {
+          "source": "BBC Europe",
+          "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+          "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-22T21:32:03+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c3b4dfd52cadf928",
+      "signature": "c3b4dfd52cadf928",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Federal judge blocks Trump administration conditions for Title X grant funding",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-22T23:27:09+00:00",
+      "updated_at": "2026-12-23T03:36:18.398820+00:00",
+      "sources": [
+        {
+          "source": "The Seattle Times",
+          "title": "Federal judge blocks Trump administration conditions for Title X grant funding",
+          "url": "https://www.seattletimes.com/seattle-news/health/federal-judge-blocks-trump-administration-conditions-for-title-x-grant-funding/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_seattle-news",
+          "published_at": "2026-12-22T23:27:09+00:00"
+        },
+        {
+          "source": "Bangor Daily News",
+          "title": "Federal judge blocks Trump administration conditions for Title X grant funding",
+          "url": "https://www.bangordailynews.com/2026/12/22/nation/federal-judge-blocks-trump-administration-conditions-for-title-x-grant-funding/",
+          "published_at": "2026-12-22T23:26:23+00:00"
         }
       ]
     },
@@ -1564,7 +1824,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T21:00:00+00:00",
-      "updated_at": "2026-12-23T00:24:06.117635+00:00",
+      "updated_at": "2026-12-23T03:36:18.398833+00:00",
       "sources": [
         {
           "source": "Honolulu Star-Advertiser",
@@ -1577,44 +1837,6 @@
           "title": "U.S. ramps up planning for possible strikes on Cuba",
           "url": "https://www.inquirer.com/news/nation-world/us-military-plan-strike-cuba-raid-castro-drones-troops-guantanamo-20261222.html",
           "published_at": "2026-12-22T20:23:52+00:00"
-        }
-      ]
-    },
-    {
-      "id": "1746a85e88a90633",
-      "signature": "1746a85e88a90633",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "SpaceX scores its first double catch of Starship in Elon Musk’s drive for full rocket reusability",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-22T20:57:01+00:00",
-      "updated_at": "2026-12-23T00:24:06.117645+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "SpaceX scores its first double catch of Starship in Elon Musk’s drive for full rocket reusability",
-          "url": "https://www.adn.com/nation-world/2026/12/22/spacex-scores-its-first-double-catch-of-starship-in-elon-musks-drive-for-full-rocket-reusability/",
-          "published_at": "2026-12-22T20:57:01+00:00"
-        },
-        {
-          "source": "Bangor Daily News",
-          "title": "SpaceX scores its first double catch of Starship in Elon Musk’s drive for full rocket reusability",
-          "url": "https://www.bangordailynews.com/2026/12/22/nation/spacex-scores-its-first-double-catch-of-starship-in-elon-musks-drive-for-full-rocket-reusability/",
-          "published_at": "2026-12-22T19:46:29+00:00"
         }
       ]
     },
@@ -1640,7 +1862,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T20:30:00+00:00",
-      "updated_at": "2026-12-23T00:24:06.117656+00:00",
+      "updated_at": "2026-12-23T03:36:18.398844+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1679,7 +1901,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T19:57:51+00:00",
-      "updated_at": "2026-12-23T00:24:06.117667+00:00",
+      "updated_at": "2026-12-23T03:36:18.398857+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1692,158 +1914,6 @@
           "title": "At least 23 killed in second deadly mudslide in Peru",
           "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-22T18:26:43+00:00"
-        }
-      ]
-    },
-    {
-      "id": "dd9d95226d3f5868",
-      "signature": "dd9d95226d3f5868",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Mardi Gras 2027 hotel searches are up 25%, according to Hotels.com",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-22T19:30:07+00:00",
-      "updated_at": "2026-12-23T00:24:06.117678+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Mardi Gras 2027 hotel searches are up 25%, according to Hotels.com",
-          "url": "https://www.stltoday.com/life-entertainment/nation-world/travel/article_e1781200-b83f-5752-951a-13ab55aa2288.html",
-          "published_at": "2026-12-22T19:30:07+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Mardi Gras 2027 hotel searches are up 25%, according to Hotels.com",
-          "url": "https://buffalonews.com/life-entertainment/nation-world/travel/article_bdfdc31d-607f-58a1-926c-b0caab643d84.html",
-          "published_at": "2026-12-22T19:30:07+00:00"
-        }
-      ]
-    },
-    {
-      "id": "a335674b474c2a9c",
-      "signature": "a335674b474c2a9c",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Nearly 4 in 10 would let AI weapon alerts summon police unchecked",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-22T19:30:07+00:00",
-      "updated_at": "2026-12-23T00:24:06.117688+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Nearly 4 in 10 would let AI weapon alerts summon police unchecked",
-          "url": "https://www.stltoday.com/news/nation-world/business/employment/article_bbedb5ab-2d4a-5fe7-9876-ff4ab8b51f19.html",
-          "published_at": "2026-12-22T19:30:07+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Nearly 4 in 10 would let AI weapon alerts summon police unchecked",
-          "url": "https://buffalonews.com/news/nation-world/business/employment/article_c1d823c4-01a0-5f7b-827a-03c456883d12.html",
-          "published_at": "2026-12-22T19:30:07+00:00"
-        }
-      ]
-    },
-    {
-      "id": "9c3c9d4681cc7bb3",
-      "signature": "9c3c9d4681cc7bb3",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "NFL power rankings Week 16: Bills close on No. 1 49ers, Panthers a rising threat",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-22T19:30:00+00:00",
-      "updated_at": "2026-12-23T00:24:06.117696+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "NFL power rankings Week 16: Bills close on No. 1 49ers, Panthers a rising threat",
-          "url": "https://www.stltoday.com/sports/professional/nfl/article_5b0b835b-dd31-540e-8f06-eb8b800529cf.html",
-          "published_at": "2026-12-22T19:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "NFL power rankings Week 16: Bills close on No. 1 49ers, Panthers a rising threat",
-          "url": "https://buffalonews.com/sports/professional/nfl/article_6a6d23f2-5f96-5a44-85c5-32ef60d313f7.html",
-          "published_at": "2026-12-22T19:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "0d5a2486b2817667",
-      "signature": "0d5a2486b2817667",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Trump sells Red Cross HQ to his presidential library foundation",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-22T19:15:00+00:00",
-      "updated_at": "2026-12-23T00:24:06.117707+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Trump sells Red Cross HQ to his presidential library foundation",
-          "url": "https://www.stltoday.com/news/nation-world/article_6e2597f9-1045-52a5-ad1c-3969d9a7e4e8.html",
-          "published_at": "2026-12-22T19:15:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Trump sells Red Cross HQ to his presidential library foundation",
-          "url": "https://buffalonews.com/news/nation-world/article_9f2ef1f3-e541-5376-828a-4691842bf840.html",
-          "published_at": "2026-12-22T19:15:00+00:00"
         }
       ]
     },
@@ -1870,7 +1940,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T17:58:06+00:00",
-      "updated_at": "2026-12-23T00:24:06.117717+00:00",
+      "updated_at": "2026-12-23T03:36:18.398869+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1909,7 +1979,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T12:58:29+00:00",
-      "updated_at": "2026-12-23T00:24:06.117729+00:00",
+      "updated_at": "2026-12-23T03:36:18.398881+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1922,6 +1992,57 @@
           "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
           "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-22T12:57:35+00:00"
+        }
+      ]
+    },
+    {
+      "id": "eb9f8a41ebe3c794",
+      "signature": "eb9f8a41ebe3c794",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Iran blames US for deadly drone strike in Iraq",
+      "source_count": 2,
+      "regions": [
+        "世界",
+        "中東"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-22T12:47:13+00:00",
+      "updated_at": "2026-12-23T03:36:18.398917+00:00",
+      "sources": [
+        {
+          "source": "BBC Middle East",
+          "title": "Iran blames US for deadly drone strike in Iraq",
+          "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-22T12:47:13+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Bodies of Iranians killed in drone strike arrive in Iran",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/bodies-of-iranians-killed-in-drone-strike-arrive-in-iran?traffic_source=rss",
+          "published_at": "2026-12-22T12:12:33+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
+          "url": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss",
+          "published_at": "2026-12-22T10:54:11+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
+          "published_at": "2026-12-22T00:00:00+00:00"
         }
       ]
     },
@@ -1948,7 +2069,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T11:52:13+00:00",
-      "updated_at": "2026-12-23T00:24:06.117739+00:00",
+      "updated_at": "2026-12-23T03:36:18.398931+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1986,7 +2107,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-21T20:50:13+00:00",
-      "updated_at": "2026-12-23T00:24:06.117749+00:00",
+      "updated_at": "2026-12-23T03:36:18.398944+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1999,44 +2120,6 @@
           "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
           "url": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
           "published_at": "2026-12-21T16:37:32+00:00"
-        }
-      ]
-    },
-    {
-      "id": "47676d68c687abf9",
-      "signature": "47676d68c687abf9",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
-      "source_count": 2,
-      "regions": [
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-21T16:32:03+00:00",
-      "updated_at": "2026-12-23T00:24:06.117759+00:00",
-      "sources": [
-        {
-          "source": "The Guardian World",
-          "title": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
-          "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
-          "published_at": "2026-12-21T16:32:03+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Chile suspends Anglo American copper mine after toxic river spill",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss",
-          "published_at": "2026-12-20T18:09:55+00:00"
         }
       ]
     },
@@ -2062,7 +2145,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-21T07:58:16+00:00",
-      "updated_at": "2026-12-23T00:24:06.117769+00:00",
+      "updated_at": "2026-12-23T03:36:18.398957+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -2100,7 +2183,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-21T01:46:28+00:00",
-      "updated_at": "2026-12-23T00:24:06.117780+00:00",
+      "updated_at": "2026-12-23T03:36:18.398980+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
