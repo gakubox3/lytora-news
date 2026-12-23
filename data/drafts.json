@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-23T12:32:40.665511+00:00",
+  "generated_at": "2026-12-23T15:35:45.750999+00:00",
   "api_usage": {
     "date": "2026-12-23",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 46,
+  "count": 47,
   "drafts": [
     {
       "id": "0a1c55f8d7153605",
@@ -39,7 +39,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T17:38:19+00:00",
-      "updated_at": "2026-12-23T12:32:40.664857+00:00",
+      "updated_at": "2026-12-23T15:35:45.750468+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -52,6 +52,40 @@
           "title": "Lebanon judge issues arrest warrant for ex-army chief over Beirut blast",
           "url": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast?traffic_source=rss",
           "published_at": "2026-12-21T08:28:59+00:00"
+        }
+      ]
+    },
+    {
+      "id": "fe41074c4d835fe9",
+      "signature": "fe41074c4d835fe9",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Paraguay"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-23T14:57:51+00:00",
+      "updated_at": "2026-12-23T15:35:45.750498+00:00",
+      "sources": [
+        {
+          "source": "The Guardian World",
+          "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
+          "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+          "published_at": "2026-12-23T14:57:51+00:00"
         }
       ]
     },
@@ -79,7 +113,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T10:26:58+00:00",
-      "updated_at": "2026-12-23T12:32:40.664884+00:00",
+      "updated_at": "2026-12-23T15:35:45.750511+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -119,7 +153,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T06:07:12+00:00",
-      "updated_at": "2026-12-23T12:32:40.664901+00:00",
+      "updated_at": "2026-12-23T15:35:45.750524+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -153,7 +187,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T06:00:25+00:00",
-      "updated_at": "2026-12-23T12:32:40.664917+00:00",
+      "updated_at": "2026-12-23T15:35:45.750536+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -194,7 +228,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T01:08:42+00:00",
-      "updated_at": "2026-12-23T12:32:40.664932+00:00",
+      "updated_at": "2026-12-23T15:35:45.750546+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -234,7 +268,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T00:33:28+00:00",
-      "updated_at": "2026-12-23T12:32:40.664945+00:00",
+      "updated_at": "2026-12-23T15:35:45.750557+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -275,7 +309,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T22:36:31+00:00",
-      "updated_at": "2026-12-23T12:32:40.664966+00:00",
+      "updated_at": "2026-12-23T15:35:45.750574+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -324,7 +358,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T18:29:48+00:00",
-      "updated_at": "2026-12-23T12:32:40.664982+00:00",
+      "updated_at": "2026-12-23T15:35:45.750584+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -365,7 +399,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:38:10+00:00",
-      "updated_at": "2026-12-23T12:32:40.664996+00:00",
+      "updated_at": "2026-12-23T15:35:45.750593+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -407,7 +441,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:30:41+00:00",
-      "updated_at": "2026-12-23T12:32:40.665010+00:00",
+      "updated_at": "2026-12-23T15:35:45.750603+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -449,7 +483,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:11:51+00:00",
-      "updated_at": "2026-12-23T12:32:40.665022+00:00",
+      "updated_at": "2026-12-23T15:35:45.750612+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -491,7 +525,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T15:22:51+00:00",
-      "updated_at": "2026-12-23T12:32:40.665035+00:00",
+      "updated_at": "2026-12-23T15:35:45.750622+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -534,7 +568,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T14:18:33+00:00",
-      "updated_at": "2026-12-23T12:32:40.665046+00:00",
+      "updated_at": "2026-12-23T15:35:45.750631+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -574,7 +608,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T12:13:59+00:00",
-      "updated_at": "2026-12-23T12:32:40.665058+00:00",
+      "updated_at": "2026-12-23T15:35:45.750640+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -608,7 +642,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T11:17:23+00:00",
-      "updated_at": "2026-12-23T12:32:40.665070+00:00",
+      "updated_at": "2026-12-23T15:35:45.750649+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -652,7 +686,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T05:05:02+00:00",
-      "updated_at": "2026-12-23T12:32:40.665087+00:00",
+      "updated_at": "2026-12-23T15:35:45.750662+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -700,7 +734,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T18:58:37+00:00",
-      "updated_at": "2026-12-23T12:32:40.665100+00:00",
+      "updated_at": "2026-12-23T15:35:45.750672+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -742,7 +776,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T11:59:08+00:00",
-      "updated_at": "2026-12-23T12:32:40.665112+00:00",
+      "updated_at": "2026-12-23T15:35:45.750680+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -781,7 +815,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T10:51:04+00:00",
-      "updated_at": "2026-12-23T12:32:40.665123+00:00",
+      "updated_at": "2026-12-23T15:35:45.750689+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -822,7 +856,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T09:18:33+00:00",
-      "updated_at": "2026-12-23T12:32:40.665135+00:00",
+      "updated_at": "2026-12-23T15:35:45.750697+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -864,7 +898,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T08:24:17+00:00",
-      "updated_at": "2026-12-23T12:32:40.665146+00:00",
+      "updated_at": "2026-12-23T15:35:45.750706+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -905,7 +939,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T07:58:14+00:00",
-      "updated_at": "2026-12-23T12:32:40.665157+00:00",
+      "updated_at": "2026-12-23T15:35:45.750715+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -946,7 +980,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T00:10:26+00:00",
-      "updated_at": "2026-12-23T12:32:40.665168+00:00",
+      "updated_at": "2026-12-23T15:35:45.750724+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -988,7 +1022,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T23:32:15+00:00",
-      "updated_at": "2026-12-23T12:32:40.665179+00:00",
+      "updated_at": "2026-12-23T15:35:45.750732+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1028,7 +1062,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T21:16:55+00:00",
-      "updated_at": "2026-12-23T12:32:40.665190+00:00",
+      "updated_at": "2026-12-23T15:35:45.750741+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1069,54 +1103,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T16:39:47+00:00",
-      "updated_at": "2026-12-23T12:32:40.665200+00:00",
+      "updated_at": "2026-12-23T15:35:45.750749+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Jordan executes nine convicted of ‘terrorist’ crimes",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jordan-executes-nine-convicted-of-terrorist-crimes?traffic_source=rss",
           "published_at": "2026-12-20T16:39:47+00:00"
-        }
-      ]
-    },
-    {
-      "id": "3f2a76f9edf8fa95",
-      "signature": "3f2a76f9edf8fa95",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "9か月の嘘：ジョージアの代理出産の実態を調査",
-      "summary_ja": "Al Jazeera Englishの報道によると、ジョージアの代理出産をめぐる状況について調査が行われた。女性が搾取され、親たちが詐欺の被害に遭っていると伝えられている。この問題は「野生の西部」と表現されるような無法状態にあると報じられている。",
-      "check": {
-        "agreed": [
-          "ジョージアにおける代理出産に関する問題が調査されたこと",
-          "女性が搾取され、親が詐欺被害に遭っていると報じられていること",
-          "期間として「9か月」が言及されていること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "搾取や詐欺の具体的な手口や被害の規模",
-          "調査の対象となった具体的な組織や個人の詳細"
-        ]
-      },
-      "title": "Nine Months of Lies",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Georgia"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-20T14:51:39+00:00",
-      "updated_at": "2026-12-23T12:32:40.665211+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Nine Months of Lies",
-          "url": "https://www.aljazeera.com/video/people-power/2026/12/20/nine-months-of-lies?traffic_source=rss",
-          "published_at": "2026-12-20T14:51:39+00:00"
         }
       ]
     },
@@ -1144,7 +1137,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T11:32:25+00:00",
-      "updated_at": "2026-12-23T12:32:40.665222+00:00",
+      "updated_at": "2026-12-23T15:35:45.750758+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1185,7 +1178,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T06:00:59+00:00",
-      "updated_at": "2026-12-23T12:32:40.665233+00:00",
+      "updated_at": "2026-12-23T15:35:45.750766+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1226,7 +1219,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T18:33:08+00:00",
-      "updated_at": "2026-12-23T12:32:40.665244+00:00",
+      "updated_at": "2026-12-23T15:35:45.750777+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1269,7 +1262,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T06:49:56+00:00",
-      "updated_at": "2026-12-23T12:32:40.665255+00:00",
+      "updated_at": "2026-12-23T15:35:45.750786+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1310,7 +1303,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T09:45:09+00:00",
-      "updated_at": "2026-12-23T12:32:40.665267+00:00",
+      "updated_at": "2026-12-23T15:35:45.750795+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1349,7 +1342,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T17:53:53+00:00",
-      "updated_at": "2026-12-23T12:32:40.665278+00:00",
+      "updated_at": "2026-12-23T15:35:45.750814+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1360,8 +1353,198 @@
       ]
     },
     {
-      "id": "65ae48eaf878951e",
-      "signature": "65ae48eaf878951e",
+      "id": "8b9172e8c6abb739",
+      "signature": "8b9172e8c6abb739",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "AI’s next big leap is shrouded in Silicon Valley secrecy | Parmy Olson",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-23T14:45:00+00:00",
+      "updated_at": "2026-12-23T15:35:45.750827+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "AI’s next big leap is shrouded in Silicon Valley secrecy | Parmy Olson",
+          "url": "https://www.stltoday.com/opinion/column/article_b99df0fc-e41d-5176-830b-539457e05821.html",
+          "published_at": "2026-12-23T14:45:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "AI’s next big leap is shrouded in Silicon Valley secrecy | Parmy Olson",
+          "url": "https://buffalonews.com/opinion/column/article_aef409bd-f43d-588a-91d5-965503e3d0c3.html",
+          "published_at": "2026-12-23T14:45:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "a6f23cc7d96ff590",
+      "signature": "a6f23cc7d96ff590",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "What to say (and what to skip) when someone you know is losing weight",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-23T14:30:13+00:00",
+      "updated_at": "2026-12-23T15:35:45.750840+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "What to say (and what to skip) when someone you know is losing weight",
+          "url": "https://www.stltoday.com/life-entertainment/nation-world/article_e28c5735-074f-5099-af60-2625d5716d02.html",
+          "published_at": "2026-12-23T14:30:13+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "What to say (and what to skip) when someone you know is losing weight",
+          "url": "https://buffalonews.com/life-entertainment/nation-world/article_9c195f17-b458-520f-95f6-95c3766b9189.html",
+          "published_at": "2026-12-23T14:30:13+00:00"
+        }
+      ]
+    },
+    {
+      "id": "68e2a6ddef3121c2",
+      "signature": "68e2a6ddef3121c2",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Weighing the risk: Real talk about GLP-1s and possible vision loss",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-23T14:30:13+00:00",
+      "updated_at": "2026-12-23T15:35:45.750852+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Weighing the risk: Real talk about GLP-1s and possible vision loss",
+          "url": "https://www.stltoday.com/life-entertainment/nation-world/wellness/article_c38a5a90-4738-5057-885d-b82fa92ac6dc.html",
+          "published_at": "2026-12-23T14:30:13+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Weighing the risk: Real talk about GLP-1s and possible vision loss",
+          "url": "https://buffalonews.com/life-entertainment/nation-world/wellness/article_6266e134-fc13-5fca-8532-6bb3a67a2e98.html",
+          "published_at": "2026-12-23T14:30:13+00:00"
+        }
+      ]
+    },
+    {
+      "id": "48a411349a39ea07",
+      "signature": "48a411349a39ea07",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Deion Sanders backs college sports bill over HBCU funding. Critics fire back",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-23T14:30:00+00:00",
+      "updated_at": "2026-12-23T15:35:45.750864+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Deion Sanders backs college sports bill over HBCU funding. Critics fire back",
+          "url": "https://www.stltoday.com/sports/college/football/article_0621595b-c796-5a08-8309-7db815d53c36.html",
+          "published_at": "2026-12-23T14:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Deion Sanders backs college sports bill over HBCU funding. Critics fire back",
+          "url": "https://buffalonews.com/sports/college/football/article_46214a74-f8ee-58b4-a1bd-2e4d04e08ed2.html",
+          "published_at": "2026-12-23T14:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "99693f1fa6a5a109",
+      "signature": "99693f1fa6a5a109",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "US military kills two people in strike on alleged drug boat in Caribbean",
+      "source_count": 2,
+      "regions": [
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-23T13:35:13+00:00",
+      "updated_at": "2026-12-23T15:35:45.750879+00:00",
+      "sources": [
+        {
+          "source": "The Guardian World",
+          "title": "US military kills two people in strike on alleged drug boat in Caribbean",
+          "url": "https://www.theguardian.com/us-news/2026/dec/23/us-military-caribbean-drug-boat-strike-pentagon",
+          "published_at": "2026-12-23T13:35:13+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "US military kills two people in strike on alleged drug boat in Caribbean",
+          "url": "https://www.aljazeera.com/news/2026/12/23/us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-caribbean?traffic_source=rss",
+          "published_at": "2026-12-23T06:49:52+00:00"
+        }
+      ]
+    },
+    {
+      "id": "644014bd97e37948",
+      "signature": "644014bd97e37948",
       "labels": [
         "複数社一致"
       ],
@@ -1374,7 +1557,7 @@
         "unconfirmed": []
       },
       "title": "Why sale of the US Red Cross building to Trump foundation prompted backlash",
-      "source_count": 3,
+      "source_count": 2,
       "regions": [
         "アメリカ",
         "世界"
@@ -1382,7 +1565,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T11:45:11+00:00",
-      "updated_at": "2026-12-23T12:32:40.665299+00:00",
+      "updated_at": "2026-12-23T15:35:45.750890+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1395,126 +1578,6 @@
           "title": "Trump announces sale of Red Cross HQ in DC to his presidential library foundation",
           "url": "https://www.postandcourier.com/nation-world/news/trump-announces-sale-of-red-cross-hq-in-dc-to-his-presidential-library-foundation/article_b85ddc62-14a1-440a-825f-bd29a2388c74.html",
           "published_at": "2026-12-23T09:00:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Trump says administration has sold Red Cross HQ to his library for $25M",
-          "url": "https://buffalonews.com/article_b9824dc0-2be8-5c0c-9732-e9bfcf9ee4a3.html",
-          "published_at": "2026-12-23T06:52:12+00:00"
-        }
-      ]
-    },
-    {
-      "id": "a3f47288b54cf6c2",
-      "signature": "a3f47288b54cf6c2",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Five Things to Do Over Holiday Break with Your Child",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-23T08:30:00+00:00",
-      "updated_at": "2026-12-23T12:32:40.665315+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Five Things to Do Over Holiday Break with Your Child",
-          "url": "https://www.stltoday.com/online_features/community_cares/article_98d588d0-a7a1-5b19-98f3-ff999bf5af1f.html",
-          "published_at": "2026-12-23T08:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Five Things to Do Over Holiday Break with Your Child",
-          "url": "https://buffalonews.com/online_features/community_cares/article_9bd8a366-5827-5cad-bda8-1fb5decf0816.html",
-          "published_at": "2026-12-23T08:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "88656e893fdc3dd8",
-      "signature": "88656e893fdc3dd8",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Winter Weather Readiness: 7 Questions to Ask Before Powering Up the Snow Thrower",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-23T08:30:00+00:00",
-      "updated_at": "2026-12-23T12:32:40.665331+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Winter Weather Readiness: 7 Questions to Ask Before Powering Up the Snow Thrower",
-          "url": "https://www.stltoday.com/online_features/green_living/article_cf9434e2-8d67-59b3-9838-6277d9ff2f61.html",
-          "published_at": "2026-12-23T08:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Winter Weather Readiness: 7 Questions to Ask Before Powering Up the Snow Thrower",
-          "url": "https://buffalonews.com/online_features/green_living/article_cb6c7c25-05ec-5dde-b162-a824384c7f6b.html",
-          "published_at": "2026-12-23T08:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "af3d600d95132845",
-      "signature": "af3d600d95132845",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Before the Guests Arrive: A Holiday HVAC Maintenance Checklist",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-23T08:30:00+00:00",
-      "updated_at": "2026-12-23T12:32:40.665350+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Before the Guests Arrive: A Holiday HVAC Maintenance Checklist",
-          "url": "https://www.stltoday.com/online_features/health_and_wellness/article_c237e6bc-fb12-5947-bb54-7f2f7f3f7ddd.html",
-          "published_at": "2026-12-23T08:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Before the Guests Arrive: A Holiday HVAC Maintenance Checklist",
-          "url": "https://buffalonews.com/online_features/health_and_wellness/article_e06da998-8ab8-597c-adb9-83b259f8af1f.html",
-          "published_at": "2026-12-23T08:30:00+00:00"
         }
       ]
     },
@@ -1541,7 +1604,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T01:49:45+00:00",
-      "updated_at": "2026-12-23T12:32:40.665370+00:00",
+      "updated_at": "2026-12-23T15:35:45.750905+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1586,7 +1649,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T00:18:25+00:00",
-      "updated_at": "2026-12-23T12:32:40.665386+00:00",
+      "updated_at": "2026-12-23T15:35:45.750917+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1625,7 +1688,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T19:57:51+00:00",
-      "updated_at": "2026-12-23T12:32:40.665401+00:00",
+      "updated_at": "2026-12-23T15:35:45.750930+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1664,7 +1727,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T17:58:06+00:00",
-      "updated_at": "2026-12-23T12:32:40.665415+00:00",
+      "updated_at": "2026-12-23T15:35:45.750942+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1703,7 +1766,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T12:58:29+00:00",
-      "updated_at": "2026-12-23T12:32:40.665431+00:00",
+      "updated_at": "2026-12-23T15:35:45.750953+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1742,7 +1805,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T12:47:13+00:00",
-      "updated_at": "2026-12-23T12:32:40.665455+00:00",
+      "updated_at": "2026-12-23T15:35:45.750972+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1793,7 +1856,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T11:52:13+00:00",
-      "updated_at": "2026-12-23T12:32:40.665475+00:00",
+      "updated_at": "2026-12-23T15:35:45.750984+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1831,7 +1894,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-21T20:50:13+00:00",
-      "updated_at": "2026-12-23T12:32:40.665491+00:00",
+      "updated_at": "2026-12-23T15:35:45.750996+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1844,44 +1907,6 @@
           "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
           "url": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
           "published_at": "2026-12-21T16:37:32+00:00"
-        }
-      ]
-    },
-    {
-      "id": "380ebc9a14385d15",
-      "signature": "380ebc9a14385d15",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "China confirms three MERS cases to WHO",
-      "source_count": 2,
-      "regions": [
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-21T07:58:16+00:00",
-      "updated_at": "2026-12-23T12:32:40.665506+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "China confirms three MERS cases to WHO",
-          "url": "https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who?traffic_source=rss",
-          "published_at": "2026-12-21T07:58:16+00:00"
-        },
-        {
-          "source": "The Guardian World",
-          "title": "China confirms first Mers virus cases since 2015, including one death",
-          "url": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death",
-          "published_at": "2026-12-21T05:58:56+00:00"
         }
       ]
     }
