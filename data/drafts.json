@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-22T21:25:48.242591+00:00",
+  "generated_at": "2026-12-23T00:24:06.117782+00:00",
   "api_usage": {
-    "date": "2026-12-22",
-    "calls": 24,
+    "date": "2026-12-23",
+    "calls": 8,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 57,
+  "count": 52,
   "drafts": [
     {
       "id": "0a1c55f8d7153605",
@@ -39,7 +39,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T17:38:19+00:00",
-      "updated_at": "2026-12-22T21:25:48.242175+00:00",
+      "updated_at": "2026-12-23T00:23:52.525498+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -89,7 +89,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T11:32:25+00:00",
-      "updated_at": "2026-12-22T21:25:48.242193+00:00",
+      "updated_at": "2026-12-23T00:23:52.525537+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -106,18 +106,160 @@
       ]
     },
     {
+      "id": "860875adcdc6381f",
+      "signature": "860875adcdc6381f",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "警察：ラスベガスの致命的な事件で、男がホームレスの女性を繰り返し殴打",
+      "summary_ja": "ジョージア州出身の男が、ラスベガスの銀行の外で棒状の物体を使い、ホームレスの女性を暴行して死亡させたとして訴えられている。男は火曜日に出廷した。警察によると、監視カメラの映像には今回の暴行とみられる音声が記録されていたという。",
+      "check": {
+        "agreed": [
+          "ジョージア州出身の男が容疑者として関与している点",
+          "被害者がホームレスの女性である点",
+          "ラスベガスの銀行の外で発生した事件である点",
+          "棒状の物体が使用されたとされている点",
+          "男が火曜日に出廷した点",
+          "監視カメラの映像に暴行とみられる音声が捉えられていたと警察が明らかにしている点"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "事件の動機や背景",
+          "監視カメラに捉えられた音声や映像の具体的な内容",
+          "今後の裁判の行方や処罰に関する詳細"
+        ]
+      },
+      "title": "Police: Man repeatedly struck homeless woman in fatal Vegas attack",
+      "source_count": 1,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [
+        "Georgia"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-22T23:47:46+00:00",
+      "updated_at": "2026-12-23T00:23:52.525552+00:00",
+      "sources": [
+        {
+          "source": "Las Vegas Review-Journal",
+          "title": "Police: Man repeatedly struck homeless woman in fatal Vegas attack",
+          "url": "https://www.reviewjournal.com/crime/courts/police-man-repeatedly-struck-homeless-woman-in-fatal-vegas-attack-3930379/",
+          "published_at": "2026-12-22T23:47:46+00:00"
+        }
+      ]
+    },
+    {
+      "id": "43822979c1c92898",
+      "signature": "43822979c1c92898",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "米国、サウジアラビア向け120億ドルの弾道ミサイル警戒システムの売却を承認",
+      "summary_ja": "米国務省は、サウジアラビアに対する120億ドルの弾道ミサイル警戒システムの提案された売却について承認した。この売却により、米国の外交政策および国家安全保障の目標が前進すると国務省は述べている。サウジアラビアはイエメンを拠点とするフーシ派からの度重なる攻撃に対処しており、防空体制が課題となっている。",
+      "check": {
+        "agreed": [
+          "米国がサウジアラビア向けに120億ドルの弾道ミサイル警戒システムの売却を承認したこと",
+          "国務省が売却について米国の外交政策および国家安全保障の目標を前進させると述べていること",
+          "サウジアラビアがイエメンを拠点とするフーシ派からの攻撃に直面し、防空に関する疑問が生じていること"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "サウジアラビア側からの本件に関する公式な見解",
+          "システムの実際の引き渡し時期や運用開始予定"
+        ]
+      },
+      "title": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Yemen"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-22T22:36:31+00:00",
+      "updated_at": "2026-12-23T00:23:53.801054+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
+          "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss",
+          "published_at": "2026-12-22T22:36:31+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "US approves $12bn ballistic warning system sale to Saudi Arabia",
+          "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia?traffic_source=rss",
+          "published_at": "2026-12-22T15:06:08+00:00"
+        }
+      ]
+    },
+    {
+      "id": "edd57572568dd7a2",
+      "signature": "edd57572568dd7a2",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "アズール・アガベがレバノンにピザ店を開業予定",
+      "summary_ja": "レストラングループのアズール・アガベがキタリーのウォリングフォード・スクエアに4店舗目をオープンしたことが報じられている。同グループはこの冬、レバノンで新たにピザ店を立ち上げる計画であるという。また、オーナーらはヨーク郡にあるメキシコ料理店の3店舗にわたる事業拡大を完了したとされる。",
+      "check": {
+        "agreed": [
+          "アズール・アガベがキタリーのウォリングフォード・スクエアに4店舗目をオープンしたこと",
+          "同グループがレバノンでピザ店をこの冬に開業する計画であること",
+          "ヨーク郡におけるメキシコ料理店の店舗拡大に関する完了が言及されていること"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "ピザ店が実際にこの冬予定通りオープンするかどうか",
+          "展開されるメキシコ料理店の詳細な事業内容や規模"
+        ]
+      },
+      "title": "Azul Agave to open Lebanon pizzeria",
+      "source_count": 1,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [
+        "Lebanon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-22T21:09:00+00:00",
+      "updated_at": "2026-12-23T00:23:55.663011+00:00",
+      "sources": [
+        {
+          "source": "Portland Press Herald",
+          "title": "Azul Agave to open Lebanon pizzeria",
+          "url": "https://www.pressherald.com/2026/12/22/azul-agave-to-open-lebanon-pizzeria/",
+          "published_at": "2026-12-22T21:09:00+00:00"
+        }
+      ]
+    },
+    {
       "id": "0c4bdf2a67ef3c3e",
       "signature": "0c4bdf2a67ef3c3e",
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "フランスのマクロン大統領、レバノンにおける新たな多国籍軍の派遣を提案",
+      "summary_ja": "フランスのマクロン大統領がレバノンにおいて新たな多国籍軍の創設を提案したと報じられている。マクロン氏は国連平和維持ミッションの終了に際し、イスラエル軍の南部レバノンからの撤退を求めている。また、同氏はベイルートに対する支援を表明している。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "マクロン大統領がレバノンにおける新しい多国籍軍を提案したこと",
+          "マクロン大統領がイスラエル軍の南部レバノンからの撤退を求めていること",
+          "ベイルートへの支援を表明していること",
+          "国連平和維持ミッションの終了に関連していること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "多国籍軍の具体的な構成国や規模",
+          "イスラエル側の反応や撤退に関する具体的な合意の有無",
+          "国連平和維持ミッション終了の具体的な時期や経緯"
+        ]
       },
       "title": "France’s Macron proposes new multinational force in Lebanon",
       "source_count": 1,
@@ -129,7 +271,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T18:29:48+00:00",
-      "updated_at": "2026-12-22T21:25:48.242204+00:00",
+      "updated_at": "2026-12-23T00:23:57.525921+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -145,13 +287,20 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "ニジェールから追放されたアラブ人の流入を受け、ナイジェリアが国境検問所を閉鎖",
+      "summary_ja": "ナイジェリア当局によると、ニジェールから追放されたアラブ系移民が流入したことを受け、国境検問所が閉鎖されたという。また、ナイジェリア当局は、約1万3000人のアラブ系移民の移転の可能性についてチャドと協議を行っていると報じられている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "ニジェールから追放されたアラブ系移民が流入したこと",
+          "ナイジェリアが国境検問所を閉鎖したこと",
+          "ナイジェリア当局が約1万3000人のアラブ系移民の移転についてチャドと協議していること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "チャドとの協議における最終的な合意内容",
+          "閉鎖された国境検問所の具体的な場所や再開の時期"
+        ]
       },
       "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
       "source_count": 1,
@@ -163,7 +312,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:38:10+00:00",
-      "updated_at": "2026-12-22T21:25:48.242211+00:00",
+      "updated_at": "2026-12-23T00:23:58.655612+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -179,13 +328,21 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "アクサル、アビシェーク、ソールヤバンシが活躍し、インドがスリランカに5ウィケットで勝利",
+      "summary_ja": "インドがスリランカに対し5ウィケットで勝利したと報じられている。試合では、アビシェーク・シャルマがヴァイバフ・ソールヤバンシとの間で57ランのオープニングパートナーシップを組んだ後、チーム最高となる48得点を記録したとされる。また、アクサル・パテルが26失点ながら4ウィケットを獲得したと伝えられている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "インドがスリランカに5ウィケットで勝利した点",
+          "アビシェーク・シャルマがチーム最高となる48得点を記録した点",
+          "アビシェーク・シャルマとヴァイバフ・ソールヤバンシが57ランのオープニングパートナーシップを組んだ点",
+          "アクサル・パテルが4-26（4ウィケット、26失点）の成績を残した点"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "試合の具体的な開催地や大会名",
+          "両チームのその他の選手の成績や詳細な試合展開"
+        ]
       },
       "title": "India beat Sri Lanka by 5 wickets as Axar, Abhishek and Sooryavanshi shine",
       "source_count": 1,
@@ -197,7 +354,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:30:41+00:00",
-      "updated_at": "2026-12-22T21:25:48.242218+00:00",
+      "updated_at": "2026-12-23T00:24:04.391596+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -231,7 +388,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:11:51+00:00",
-      "updated_at": "2026-12-22T21:25:48.242227+00:00",
+      "updated_at": "2026-12-23T00:24:06.117347+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -265,47 +422,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T15:22:51+00:00",
-      "updated_at": "2026-12-22T21:25:48.242233+00:00",
+      "updated_at": "2026-12-23T00:24:06.117376+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Senegal secures $2 billion IMF bailout amid unpaid Olympic wages",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/senegal-secures-2-billion-imf-bailout-amid-unpaid-olympic-wages?traffic_source=rss",
           "published_at": "2026-12-22T15:22:51+00:00"
-        }
-      ]
-    },
-    {
-      "id": "d0c735eacd5b8183",
-      "signature": "d0c735eacd5b8183",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "US approves $12bn ballistic warning system sale to Saudi Arabia",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Yemen"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-22T15:06:08+00:00",
-      "updated_at": "2026-12-22T21:25:48.242241+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "US approves $12bn ballistic warning system sale to Saudi Arabia",
-          "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia?traffic_source=rss",
-          "published_at": "2026-12-22T15:06:08+00:00"
         }
       ]
     },
@@ -333,7 +456,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T14:18:33+00:00",
-      "updated_at": "2026-12-22T21:25:48.242248+00:00",
+      "updated_at": "2026-12-23T00:24:06.117386+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -367,7 +490,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T12:13:59+00:00",
-      "updated_at": "2026-12-22T21:25:48.242254+00:00",
+      "updated_at": "2026-12-23T00:24:06.117394+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -401,7 +524,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T11:17:23+00:00",
-      "updated_at": "2026-12-22T21:25:48.242259+00:00",
+      "updated_at": "2026-12-23T00:24:06.117402+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -445,7 +568,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T05:05:02+00:00",
-      "updated_at": "2026-12-22T21:25:48.242268+00:00",
+      "updated_at": "2026-12-23T00:24:06.117415+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -493,7 +616,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T18:58:37+00:00",
-      "updated_at": "2026-12-22T21:25:48.242275+00:00",
+      "updated_at": "2026-12-23T00:24:06.117427+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -535,7 +658,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T11:59:08+00:00",
-      "updated_at": "2026-12-22T21:25:48.242280+00:00",
+      "updated_at": "2026-12-23T00:24:06.117435+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -574,7 +697,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T10:51:04+00:00",
-      "updated_at": "2026-12-22T21:25:48.242286+00:00",
+      "updated_at": "2026-12-23T00:24:06.117443+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -615,7 +738,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T09:18:33+00:00",
-      "updated_at": "2026-12-22T21:25:48.242292+00:00",
+      "updated_at": "2026-12-23T00:24:06.117451+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -657,7 +780,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T08:24:17+00:00",
-      "updated_at": "2026-12-22T21:25:48.242297+00:00",
+      "updated_at": "2026-12-23T00:24:06.117460+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -698,7 +821,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T07:58:14+00:00",
-      "updated_at": "2026-12-22T21:25:48.242303+00:00",
+      "updated_at": "2026-12-23T00:24:06.117468+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -739,7 +862,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T00:10:26+00:00",
-      "updated_at": "2026-12-22T21:25:48.242308+00:00",
+      "updated_at": "2026-12-23T00:24:06.117476+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -781,7 +904,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T23:32:15+00:00",
-      "updated_at": "2026-12-22T21:25:48.242314+00:00",
+      "updated_at": "2026-12-23T00:24:06.117484+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -821,7 +944,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T21:16:55+00:00",
-      "updated_at": "2026-12-22T21:25:48.242319+00:00",
+      "updated_at": "2026-12-23T00:24:06.117492+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -862,7 +985,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T16:39:47+00:00",
-      "updated_at": "2026-12-22T21:25:48.242333+00:00",
+      "updated_at": "2026-12-23T00:24:06.117499+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -903,7 +1026,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T14:51:39+00:00",
-      "updated_at": "2026-12-22T21:25:48.242338+00:00",
+      "updated_at": "2026-12-23T00:24:06.117507+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -944,7 +1067,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T11:22:57+00:00",
-      "updated_at": "2026-12-22T21:25:48.242344+00:00",
+      "updated_at": "2026-12-23T00:24:06.117515+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -985,7 +1108,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T11:22:43+00:00",
-      "updated_at": "2026-12-22T21:25:48.242349+00:00",
+      "updated_at": "2026-12-23T00:24:06.117523+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1025,7 +1148,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T10:01:03+00:00",
-      "updated_at": "2026-12-22T21:25:48.242354+00:00",
+      "updated_at": "2026-12-23T00:24:06.117531+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1066,7 +1189,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T06:26:42+00:00",
-      "updated_at": "2026-12-22T21:25:48.242360+00:00",
+      "updated_at": "2026-12-23T00:24:06.117539+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1107,7 +1230,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T06:00:59+00:00",
-      "updated_at": "2026-12-22T21:25:48.242366+00:00",
+      "updated_at": "2026-12-23T00:24:06.117547+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1147,7 +1270,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T00:00:26+00:00",
-      "updated_at": "2026-12-22T21:25:48.242371+00:00",
+      "updated_at": "2026-12-23T00:24:06.117556+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1188,7 +1311,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T18:33:08+00:00",
-      "updated_at": "2026-12-22T21:25:48.242377+00:00",
+      "updated_at": "2026-12-23T00:24:06.117564+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1231,7 +1354,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T06:49:56+00:00",
-      "updated_at": "2026-12-22T21:25:48.242382+00:00",
+      "updated_at": "2026-12-23T00:24:06.117572+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1272,7 +1395,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T19:57:35+00:00",
-      "updated_at": "2026-12-22T21:25:48.242388+00:00",
+      "updated_at": "2026-12-23T00:24:06.117582+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1313,7 +1436,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T09:45:09+00:00",
-      "updated_at": "2026-12-22T21:25:48.242393+00:00",
+      "updated_at": "2026-12-23T00:24:06.117589+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1352,7 +1475,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T17:53:53+00:00",
-      "updated_at": "2026-12-22T21:25:48.242399+00:00",
+      "updated_at": "2026-12-23T00:24:06.117597+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1363,8 +1486,8 @@
       ]
     },
     {
-      "id": "ce65920349886704",
-      "signature": "ce65920349886704",
+      "id": "acd019b976683a73",
+      "signature": "acd019b976683a73",
       "labels": [
         "複数社一致"
       ],
@@ -1376,67 +1499,22 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Trump sells Red Cross HQ to his presidential library foundation",
-      "source_count": 3,
+      "title": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
+      "source_count": 2,
       "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-22T19:15:00+00:00",
-      "updated_at": "2026-12-22T21:25:48.242410+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Trump sells Red Cross HQ to his presidential library foundation",
-          "url": "https://www.stltoday.com/news/nation-world/article_6e2597f9-1045-52a5-ad1c-3969d9a7e4e8.html",
-          "published_at": "2026-12-22T19:15:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Trump sells Red Cross HQ to his presidential library foundation",
-          "url": "https://buffalonews.com/news/nation-world/article_9f2ef1f3-e541-5376-828a-4691842bf840.html",
-          "published_at": "2026-12-22T19:15:00+00:00"
-        },
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Trump agrees to sell $111M Red Cross complex to his foundation for $25M",
-          "url": "https://www.staradvertiser.com/2026/12/22/breaking-news/trump-agrees-to-sell-red-cross-headquarters-to-his-foundation-at-steep-discount/",
-          "published_at": "2026-12-22T18:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "1e80a92b4278e57d",
-      "signature": "1e80a92b4278e57d",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Iran blames US for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi",
-      "source_count": 3,
-      "regions": [
-        "アメリカ",
         "世界",
         "中東"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-22T16:02:10+00:00",
-      "updated_at": "2026-12-22T21:25:48.242426+00:00",
+      "latest_at": "2026-12-23T00:00:00+00:00",
+      "updated_at": "2026-12-23T00:24:06.117621+00:00",
       "sources": [
         {
-          "source": "Las Vegas Review-Journal",
-          "title": "Iran blames US for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi",
-          "url": "https://www.reviewjournal.com/news/politics-and-government/iran-blames-us-for-a-rare-drone-strike-in-iraq-that-killed-3-iranians-and-an-iraqi-3930246/",
-          "published_at": "2026-12-22T16:02:10+00:00"
+          "source": "Al Jazeera English",
+          "title": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
+          "published_at": "2026-12-23T00:00:00+00:00"
         },
         {
           "source": "BBC Middle East",
@@ -1465,6 +1543,44 @@
       ]
     },
     {
+      "id": "c44680227fc9513a",
+      "signature": "c44680227fc9513a",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "U.S. ramps up planning for possible strikes on Cuba",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-22T21:00:00+00:00",
+      "updated_at": "2026-12-23T00:24:06.117635+00:00",
+      "sources": [
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "U.S. ramps up planning for possible strikes on Cuba",
+          "url": "https://www.staradvertiser.com/2026/12/22/breaking-news/u-s-ramps-up-planning-for-possible-strikes-on-cuba/",
+          "published_at": "2026-12-22T21:00:00+00:00"
+        },
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "U.S. ramps up planning for possible strikes on Cuba",
+          "url": "https://www.inquirer.com/news/nation-world/us-military-plan-strike-cuba-raid-castro-drones-troops-guantanamo-20261222.html",
+          "published_at": "2026-12-22T20:23:52+00:00"
+        }
+      ]
+    },
+    {
       "id": "1746a85e88a90633",
       "signature": "1746a85e88a90633",
       "labels": [
@@ -1486,7 +1602,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T20:57:01+00:00",
-      "updated_at": "2026-12-22T21:25:48.242435+00:00",
+      "updated_at": "2026-12-23T00:24:06.117645+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1524,7 +1640,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T20:30:00+00:00",
-      "updated_at": "2026-12-22T21:25:48.242442+00:00",
+      "updated_at": "2026-12-23T00:24:06.117656+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1563,7 +1679,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T19:57:51+00:00",
-      "updated_at": "2026-12-22T21:25:48.242450+00:00",
+      "updated_at": "2026-12-23T00:24:06.117667+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1601,7 +1717,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T19:30:07+00:00",
-      "updated_at": "2026-12-22T21:25:48.242457+00:00",
+      "updated_at": "2026-12-23T00:24:06.117678+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1639,7 +1755,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T19:30:07+00:00",
-      "updated_at": "2026-12-22T21:25:48.242465+00:00",
+      "updated_at": "2026-12-23T00:24:06.117688+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1677,7 +1793,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T19:30:00+00:00",
-      "updated_at": "2026-12-22T21:25:48.242472+00:00",
+      "updated_at": "2026-12-23T00:24:06.117696+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1694,8 +1810,8 @@
       ]
     },
     {
-      "id": "d4533d33af49a16a",
-      "signature": "d4533d33af49a16a",
+      "id": "0d5a2486b2817667",
+      "signature": "0d5a2486b2817667",
       "labels": [
         "複数社一致"
       ],
@@ -1707,141 +1823,27 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Severe storms threaten to snarl holiday travel as Seattle faces lingering power outages",
+      "title": "Trump sells Red Cross HQ to his presidential library foundation",
       "source_count": 2,
       "regions": [
         "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-22T18:43:28+00:00",
-      "updated_at": "2026-12-22T21:25:48.242479+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "Severe storms threaten to snarl holiday travel as Seattle faces lingering power outages",
-          "url": "https://www.adn.com/nation-world/2026/12/22/severe-storms-threaten-to-snarl-holiday-travel-as-seattle-faces-lingering-power-outages/",
-          "published_at": "2026-12-22T18:43:28+00:00"
-        },
-        {
-          "source": "Bangor Daily News",
-          "title": "Severe storms threaten to snarl holiday travel as Seattle faces lingering power outages",
-          "url": "https://www.bangordailynews.com/2026/12/22/nation/severe-storms-threaten-to-snarl-holiday-travel-as-seattle-faces-lingering-power-outages/",
-          "published_at": "2026-12-22T17:05:41+00:00"
-        }
-      ]
-    },
-    {
-      "id": "31739df3c1c6cdee",
-      "signature": "31739df3c1c6cdee",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "The CDC says it will reverse the spread of measles. Here’s how.",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-22T18:33:23+00:00",
-      "updated_at": "2026-12-22T21:25:48.242487+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "The CDC says it will reverse the spread of measles. Here’s how.",
-          "url": "https://www.adn.com/nation-world/2026/12/22/the-cdc-says-it-will-reverse-the-spread-of-measles-heres-how/",
-          "published_at": "2026-12-22T18:33:23+00:00"
-        },
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "The CDC says it will reverse the spread of measles. Here’s how",
-          "url": "https://www.inquirer.com/news/nation-world/measles-cdc-plan-reverse-elimination-status-vaccines-erica-schwartz-robert-kennedy-20261222.html",
-          "published_at": "2026-12-22T17:29:41+00:00"
-        }
-      ]
-    },
-    {
-      "id": "b88b04c700a7d530",
-      "signature": "b88b04c700a7d530",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Can new manager Roberto Martinez create 'arrogant' USMNT he needs to get into world's elite?",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-22T18:30:00+00:00",
-      "updated_at": "2026-12-22T21:25:48.242494+00:00",
+      "latest_at": "2026-12-22T19:15:00+00:00",
+      "updated_at": "2026-12-23T00:24:06.117707+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
-          "title": "Can new manager Roberto Martinez create 'arrogant' USMNT he needs to get into world's elite?",
-          "url": "https://www.stltoday.com/sports/professional/fifa/article_d1283eac-216e-5b5c-98e5-40e051027e22.html",
-          "published_at": "2026-12-22T18:30:00+00:00"
+          "title": "Trump sells Red Cross HQ to his presidential library foundation",
+          "url": "https://www.stltoday.com/news/nation-world/article_6e2597f9-1045-52a5-ad1c-3969d9a7e4e8.html",
+          "published_at": "2026-12-22T19:15:00+00:00"
         },
         {
           "source": "The Buffalo News",
-          "title": "Can new manager Roberto Martinez create 'arrogant' USMNT he needs to get into world's elite?",
-          "url": "https://buffalonews.com/sports/professional/fifa/article_072d58b6-1abb-5809-bbb2-31de661289d7.html",
-          "published_at": "2026-12-22T18:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "166336169553abaa",
-      "signature": "166336169553abaa",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Tiger Woods faces deadline likely to reveal his PGA Tour plans for 2027",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-22T17:59:00+00:00",
-      "updated_at": "2026-12-22T21:25:48.242501+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Tiger Woods faces deadline likely to reveal his PGA Tour plans for 2027",
-          "url": "https://www.stltoday.com/sports/professional/pga/article_5e97306f-91f8-53b3-af33-d04f861cef5c.html",
-          "published_at": "2026-12-22T17:59:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Tiger Woods faces deadline likely to reveal his PGA Tour plans for 2027",
-          "url": "https://buffalonews.com/sports/professional/pga/article_aa3418fc-8a4f-547e-a6a1-2908a28987f9.html",
-          "published_at": "2026-12-22T17:59:00+00:00"
+          "title": "Trump sells Red Cross HQ to his presidential library foundation",
+          "url": "https://buffalonews.com/news/nation-world/article_9f2ef1f3-e541-5376-828a-4691842bf840.html",
+          "published_at": "2026-12-22T19:15:00+00:00"
         }
       ]
     },
@@ -1868,7 +1870,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T17:58:06+00:00",
-      "updated_at": "2026-12-22T21:25:48.242511+00:00",
+      "updated_at": "2026-12-23T00:24:06.117717+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1881,158 +1883,6 @@
           "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
           "url": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death",
           "published_at": "2026-12-22T15:57:53+00:00"
-        }
-      ]
-    },
-    {
-      "id": "e12a761eebdb1ff2",
-      "signature": "e12a761eebdb1ff2",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Kirk Ferentz doesn't need five-star recruits to make Iowa a CFP nightmare",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-22T17:33:00+00:00",
-      "updated_at": "2026-12-22T21:25:48.242519+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Kirk Ferentz doesn't need five-star recruits to make Iowa a CFP nightmare",
-          "url": "https://www.stltoday.com/sports/college/football/article_efb58370-1626-5629-a619-997d840a6d27.html",
-          "published_at": "2026-12-22T17:33:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Kirk Ferentz doesn't need five-star recruits to make Iowa a CFP nightmare",
-          "url": "https://buffalonews.com/sports/college/football/article_e181ee45-bb2d-5ad6-a7f5-587b4386337b.html",
-          "published_at": "2026-12-22T17:33:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "d93f24ce27ec948e",
-      "signature": "d93f24ce27ec948e",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Are newer cars actually safer? What crash and fatality data show",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-22T17:30:13+00:00",
-      "updated_at": "2026-12-22T21:25:48.242526+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Are newer cars actually safer? What crash and fatality data show",
-          "url": "https://www.stltoday.com/news/nation-world/article_bb384470-d3d5-5a1b-8ec5-dc0b1334c0b6.html",
-          "published_at": "2026-12-22T17:30:13+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Are newer cars actually safer? What crash and fatality data show",
-          "url": "https://buffalonews.com/news/nation-world/article_7b1c8897-682a-5411-93ac-884994c44332.html",
-          "published_at": "2026-12-22T17:30:13+00:00"
-        }
-      ]
-    },
-    {
-      "id": "e1684d85809209e2",
-      "signature": "e1684d85809209e2",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "What is self-directed healthcare? And why everyone will be talking about it in 2027",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-22T17:30:12+00:00",
-      "updated_at": "2026-12-22T21:25:48.242534+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "What is self-directed healthcare? And why everyone will be talking about it in 2027",
-          "url": "https://www.stltoday.com/life-entertainment/nation-world/wellness/article_91f81b77-f7fd-568a-823f-160b29e61621.html",
-          "published_at": "2026-12-22T17:30:12+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "What is self-directed healthcare? And why everyone will be talking about it in 2027",
-          "url": "https://buffalonews.com/life-entertainment/nation-world/wellness/article_28760a17-cd41-54a3-bc4e-4c196b32879f.html",
-          "published_at": "2026-12-22T17:30:12+00:00"
-        }
-      ]
-    },
-    {
-      "id": "df560f6ffb7b848d",
-      "signature": "df560f6ffb7b848d",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "The best films of 2026: ‘The Odyssey’ tops an eclectic list of greats",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-22T17:30:00+00:00",
-      "updated_at": "2026-12-22T21:25:48.242542+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "The best films of 2026: ‘The Odyssey’ tops an eclectic list of greats",
-          "url": "https://www.stltoday.com/life-entertainment/nation-world/movies-tv/article_41b2367e-4c8c-57f1-94c6-7a451a7037a8.html",
-          "published_at": "2026-12-22T17:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "The best films of 2026: ‘The Odyssey’ tops an eclectic list of greats",
-          "url": "https://buffalonews.com/life-entertainment/nation-world/movies-tv/article_01dc7b03-dfbc-54bd-a789-8742c89348a8.html",
-          "published_at": "2026-12-22T17:30:00+00:00"
         }
       ]
     },
@@ -2059,7 +1909,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T12:58:29+00:00",
-      "updated_at": "2026-12-22T21:25:48.242549+00:00",
+      "updated_at": "2026-12-23T00:24:06.117729+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -2098,7 +1948,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T11:52:13+00:00",
-      "updated_at": "2026-12-22T21:25:48.242557+00:00",
+      "updated_at": "2026-12-23T00:24:06.117739+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -2136,7 +1986,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-21T20:50:13+00:00",
-      "updated_at": "2026-12-22T21:25:48.242565+00:00",
+      "updated_at": "2026-12-23T00:24:06.117749+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -2174,7 +2024,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-21T16:32:03+00:00",
-      "updated_at": "2026-12-22T21:25:48.242572+00:00",
+      "updated_at": "2026-12-23T00:24:06.117759+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -2212,7 +2062,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-21T07:58:16+00:00",
-      "updated_at": "2026-12-22T21:25:48.242580+00:00",
+      "updated_at": "2026-12-23T00:24:06.117769+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -2250,7 +2100,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-21T01:46:28+00:00",
-      "updated_at": "2026-12-22T21:25:48.242589+00:00",
+      "updated_at": "2026-12-23T00:24:06.117780+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
