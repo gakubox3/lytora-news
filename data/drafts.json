@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-23T09:38:50.115927+00:00",
+  "generated_at": "2026-12-23T12:32:40.665511+00:00",
   "api_usage": {
     "date": "2026-12-23",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 54,
+  "count": 46,
   "drafts": [
     {
       "id": "0a1c55f8d7153605",
@@ -39,7 +39,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T17:38:19+00:00",
-      "updated_at": "2026-12-23T09:38:50.115334+00:00",
+      "updated_at": "2026-12-23T12:32:40.664857+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -52,6 +52,40 @@
           "title": "Lebanon judge issues arrest warrant for ex-army chief over Beirut blast",
           "url": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast?traffic_source=rss",
           "published_at": "2026-12-21T08:28:59+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d866401cec2054cb",
+      "signature": "d866401cec2054cb",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "First commercial flight departs from Rene Mouawad airport in Lebanon",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Lebanon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-23T10:26:58+00:00",
+      "updated_at": "2026-12-23T12:32:40.664884+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "First commercial flight departs from Rene Mouawad airport in Lebanon",
+          "url": "https://www.aljazeera.com/news/2026/12/23/first-commercial-flight-departs-from-rene-mouawad-airport-in-lebanon?traffic_source=rss",
+          "published_at": "2026-12-23T10:26:58+00:00"
         }
       ]
     },
@@ -85,7 +119,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T06:07:12+00:00",
-      "updated_at": "2026-12-23T09:38:50.115358+00:00",
+      "updated_at": "2026-12-23T12:32:40.664901+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -119,7 +153,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T06:00:25+00:00",
-      "updated_at": "2026-12-23T09:38:50.115371+00:00",
+      "updated_at": "2026-12-23T12:32:40.664917+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -160,7 +194,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T01:08:42+00:00",
-      "updated_at": "2026-12-23T09:38:50.115382+00:00",
+      "updated_at": "2026-12-23T12:32:40.664932+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -200,92 +234,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T00:33:28+00:00",
-      "updated_at": "2026-12-23T09:38:50.115393+00:00",
+      "updated_at": "2026-12-23T12:32:40.664945+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "IMF approves $2bn loan for Senegal as Olympic workers await pay",
           "url": "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay?traffic_source=rss",
           "published_at": "2026-12-23T00:33:28+00:00"
-        }
-      ]
-    },
-    {
-      "id": "87bacdd29459ca17",
-      "signature": "87bacdd29459ca17",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Can Savion Williams be the Packers’ alternative to Tucker Kraft? | Film review",
-      "source_count": 1,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [
-        "Jordan"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-23T00:23:00+00:00",
-      "updated_at": "2026-12-23T09:38:50.115403+00:00",
-      "sources": [
-        {
-          "source": "Wisconsin State Journal",
-          "title": "Can Savion Williams be the Packers’ alternative to Tucker Kraft? | Film review",
-          "url": "https://madison.com/sports/professional/nfl/packers/article_b15de4d0-45f1-570b-91f8-f303011e3bba.html",
-          "published_at": "2026-12-23T00:23:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "860875adcdc6381f",
-      "signature": "860875adcdc6381f",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "警察：ラスベガスの致命的な事件で、男がホームレスの女性を繰り返し殴打",
-      "summary_ja": "ジョージア州出身の男が、ラスベガスの銀行の外で棒状の物体を使い、ホームレスの女性を暴行して死亡させたとして訴えられている。男は火曜日に出廷した。警察によると、監視カメラの映像には今回の暴行とみられる音声が記録されていたという。",
-      "check": {
-        "agreed": [
-          "ジョージア州出身の男が容疑者として関与している点",
-          "被害者がホームレスの女性である点",
-          "ラスベガスの銀行の外で発生した事件である点",
-          "棒状の物体が使用されたとされている点",
-          "男が火曜日に出廷した点",
-          "監視カメラの映像に暴行とみられる音声が捉えられていたと警察が明らかにしている点"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "事件の動機や背景",
-          "監視カメラに捉えられた音声や映像の具体的な内容",
-          "今後の裁判の行方や処罰に関する詳細"
-        ]
-      },
-      "title": "Police: Man repeatedly struck homeless woman in fatal Vegas attack",
-      "source_count": 1,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [
-        "Georgia"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-22T23:47:46+00:00",
-      "updated_at": "2026-12-23T09:38:50.115414+00:00",
-      "sources": [
-        {
-          "source": "Las Vegas Review-Journal",
-          "title": "Police: Man repeatedly struck homeless woman in fatal Vegas attack",
-          "url": "https://www.reviewjournal.com/crime/courts/police-man-repeatedly-struck-homeless-woman-in-fatal-vegas-attack-3930379/",
-          "published_at": "2026-12-22T23:47:46+00:00"
         }
       ]
     },
@@ -320,7 +275,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T22:36:31+00:00",
-      "updated_at": "2026-12-23T09:38:50.115429+00:00",
+      "updated_at": "2026-12-23T12:32:40.664966+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -369,7 +324,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T18:29:48+00:00",
-      "updated_at": "2026-12-23T09:38:50.115439+00:00",
+      "updated_at": "2026-12-23T12:32:40.664982+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -410,7 +365,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:38:10+00:00",
-      "updated_at": "2026-12-23T09:38:50.115448+00:00",
+      "updated_at": "2026-12-23T12:32:40.664996+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -452,7 +407,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:30:41+00:00",
-      "updated_at": "2026-12-23T09:38:50.115457+00:00",
+      "updated_at": "2026-12-23T12:32:40.665010+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -494,7 +449,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:11:51+00:00",
-      "updated_at": "2026-12-23T09:38:50.115465+00:00",
+      "updated_at": "2026-12-23T12:32:40.665022+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -536,7 +491,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T15:22:51+00:00",
-      "updated_at": "2026-12-23T09:38:50.115474+00:00",
+      "updated_at": "2026-12-23T12:32:40.665035+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -579,7 +534,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T14:18:33+00:00",
-      "updated_at": "2026-12-23T09:38:50.115482+00:00",
+      "updated_at": "2026-12-23T12:32:40.665046+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -619,7 +574,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T12:13:59+00:00",
-      "updated_at": "2026-12-23T09:38:50.115490+00:00",
+      "updated_at": "2026-12-23T12:32:40.665058+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -653,7 +608,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T11:17:23+00:00",
-      "updated_at": "2026-12-23T09:38:50.115499+00:00",
+      "updated_at": "2026-12-23T12:32:40.665070+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -697,7 +652,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T05:05:02+00:00",
-      "updated_at": "2026-12-23T09:38:50.115511+00:00",
+      "updated_at": "2026-12-23T12:32:40.665087+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -745,7 +700,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T18:58:37+00:00",
-      "updated_at": "2026-12-23T09:38:50.115520+00:00",
+      "updated_at": "2026-12-23T12:32:40.665100+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -787,7 +742,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T11:59:08+00:00",
-      "updated_at": "2026-12-23T09:38:50.115528+00:00",
+      "updated_at": "2026-12-23T12:32:40.665112+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -826,7 +781,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T10:51:04+00:00",
-      "updated_at": "2026-12-23T09:38:50.115536+00:00",
+      "updated_at": "2026-12-23T12:32:40.665123+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -867,7 +822,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T09:18:33+00:00",
-      "updated_at": "2026-12-23T09:38:50.115544+00:00",
+      "updated_at": "2026-12-23T12:32:40.665135+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -909,7 +864,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T08:24:17+00:00",
-      "updated_at": "2026-12-23T09:38:50.115552+00:00",
+      "updated_at": "2026-12-23T12:32:40.665146+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -950,7 +905,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T07:58:14+00:00",
-      "updated_at": "2026-12-23T09:38:50.115559+00:00",
+      "updated_at": "2026-12-23T12:32:40.665157+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -991,7 +946,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T00:10:26+00:00",
-      "updated_at": "2026-12-23T09:38:50.115567+00:00",
+      "updated_at": "2026-12-23T12:32:40.665168+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1033,7 +988,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T23:32:15+00:00",
-      "updated_at": "2026-12-23T09:38:50.115575+00:00",
+      "updated_at": "2026-12-23T12:32:40.665179+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1073,7 +1028,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T21:16:55+00:00",
-      "updated_at": "2026-12-23T09:38:50.115582+00:00",
+      "updated_at": "2026-12-23T12:32:40.665190+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1114,7 +1069,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T16:39:47+00:00",
-      "updated_at": "2026-12-23T09:38:50.115590+00:00",
+      "updated_at": "2026-12-23T12:32:40.665200+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1155,7 +1110,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T14:51:39+00:00",
-      "updated_at": "2026-12-23T09:38:50.115599+00:00",
+      "updated_at": "2026-12-23T12:32:40.665211+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1189,135 +1144,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T11:32:25+00:00",
-      "updated_at": "2026-12-23T09:38:50.115606+00:00",
+      "updated_at": "2026-12-23T12:32:40.665222+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
           "title": "Jordan executes three men over deadly church shooting",
           "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-20T11:32:25+00:00"
-        }
-      ]
-    },
-    {
-      "id": "f0298918b001daa7",
-      "signature": "f0298918b001daa7",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "レバノンの権力闘争が激化する中、ヒズボラが政府庁舎近くで集会を開催",
-      "summary_ja": "レバノンの首都ベイルートの رياض الصلح 広場（リヤド・エル・ソルヒ広場）において、ヒズボラの支持者らが集会を行った。この集会は、ヒズボラの事務局長であるナイーム・カセム氏によるテレビ演説を前に実施されたものである。現在、レバノン国内では権力闘争が激化している状況にあると報じられている。",
-      "check": {
-        "agreed": [
-          "ヒズボラの支持者が政府庁舎近く（リヤド・エル・ソルヒ広場）で集会を行った点",
-          "ヒズボラの事務局長であるナイーム・カセム氏によるテレビ演説が予定されている（または行われる）点",
-          "レバノン国内で権力闘争が激化している点"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "ナイーム・カセム氏のテレビ演説の内容や具体的な発言",
-          "集会に参加した正確な人数や、その後の治安状況の推移"
-        ]
-      },
-      "title": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Lebanon"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-20T11:22:57+00:00",
-      "updated_at": "2026-12-23T09:38:50.115614+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
-          "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss",
-          "published_at": "2026-12-20T11:22:57+00:00"
-        }
-      ]
-    },
-    {
-      "id": "96e01ab118f0f20b",
-      "signature": "96e01ab118f0f20b",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "弱体化したが消滅せず？レバノンが直面するヒズボラの将来",
-      "summary_ja": "レバノンにおいてヒズボラの将来を巡る議論が報じられている。支持派は、ヒズボラが国家の空白を埋めてきたと主張している。一方で批判派は、同組織が国家の取り組みを損ねてきたと主張している。レバノン国内では、このようにヒズボラの存在や役割に対する評価が分かれている。",
-      "check": {
-        "agreed": [
-          "レバノンにおいてヒズボラの将来や役割について議論や見解の対立が生じている点",
-          "支持派がヒズボラによる国家の空白の埋め合わせを主張している点",
-          "批判派がヒズボラによる国家の取り組みへの悪影響を主張している点"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "ヒズボラの具体的な組織の現状や今後の動向",
-          "レバノン国内における支持派と批判派それぞれの具体的な勢力図や今後の対応"
-        ]
-      },
-      "title": "Weakened but not finished? Lebanon grapples with Hezbollah’s future",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Lebanon"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-20T11:22:43+00:00",
-      "updated_at": "2026-12-23T09:38:50.115622+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Weakened but not finished? Lebanon grapples with Hezbollah’s future",
-          "url": "https://www.aljazeera.com/news/2026/12/20/weakened-but-not-finished-lebanon-grapples-with-hezbollahs-future?traffic_source=rss",
-          "published_at": "2026-12-20T11:22:43+00:00"
-        }
-      ]
-    },
-    {
-      "id": "12b4396b17a4062c",
-      "signature": "12b4396b17a4062c",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "戦争と貧困がイエメンの妊婦の命を危険にさらす",
-      "summary_ja": "紛争の激化と経済的課題の継続に伴い、多くの女性が妊婦健診などのケアにアクセスできなくなっていると報じられている。戦争と貧困が原因で、妊婦の生活が危険にさらされている状態にあるという。記事では、こうした状況下で女性たちが医療を受けられない現状について伝えられている。",
-      "check": {
-        "agreed": [
-          "イエメンにおいて戦争と貧困が妊婦の命を危険にさらしている点",
-          "紛争の激化と経済的課題の継続により、多くの女性が十分なケアを受けられない点"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "影響を受けている具体的な妊婦の人数や地域",
-          "今後予定されている具体的な支援策の有無"
-        ]
-      },
-      "title": "War and poverty put pregnant women’s lives at risk in Yemen",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Yemen"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-20T10:01:03+00:00",
-      "updated_at": "2026-12-23T09:38:50.115629+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "War and poverty put pregnant women’s lives at risk in Yemen",
-          "url": "https://www.aljazeera.com/features/2026/12/20/war-and-poverty-put-pregnant-womens-lives-at-risk-in-yemen?traffic_source=rss",
-          "published_at": "2026-12-20T10:01:03+00:00"
         }
       ]
     },
@@ -1352,7 +1185,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T06:00:59+00:00",
-      "updated_at": "2026-12-23T09:38:50.115637+00:00",
+      "updated_at": "2026-12-23T12:32:40.665233+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1393,7 +1226,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T18:33:08+00:00",
-      "updated_at": "2026-12-23T09:38:50.115645+00:00",
+      "updated_at": "2026-12-23T12:32:40.665244+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1436,54 +1269,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T06:49:56+00:00",
-      "updated_at": "2026-12-23T09:38:50.115653+00:00",
+      "updated_at": "2026-12-23T12:32:40.665255+00:00",
       "sources": [
         {
           "source": "The Guardian World",
           "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
           "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
           "published_at": "2026-12-19T06:49:56+00:00"
-        }
-      ]
-    },
-    {
-      "id": "d175fe51df528c40",
-      "signature": "d175fe51df528c40",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "国連平和維持軍、レバノンからの撤退を今後1年かけて段階的に実施へ",
-      "summary_ja": "国連安全保障理事会は、レバノンにおける平和維持ミッションの任務期間終了後も、同部隊が一部の活動を継続することを認める決議案の採択を行った。この決議により、今後1年間をかけて平和維持軍の撤退が段階的に進められる見通しである。今回の決定は、国連安保理の投票によって可決された。",
-      "check": {
-        "agreed": [
-          "国連安全保障理事会がレバノンでの平和維持ミッションに関する決議を採択したこと",
-          "平和維持軍が任期終了後も一部の活動を継続することが認められること",
-          "今後1年間をかけて段階的な移行や撤退が行われること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "部隊が継続する具体的な活動内容の詳細",
-          "段階的撤退の具体的なスケジュールや節目"
-        ]
-      },
-      "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-      "source_count": 1,
-      "regions": [
-        "中東"
-      ],
-      "countries": [
-        "Lebanon"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-18T19:57:35+00:00",
-      "updated_at": "2026-12-23T09:38:50.115661+00:00",
-      "sources": [
-        {
-          "source": "BBC Middle East",
-          "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-          "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-18T19:57:35+00:00"
         }
       ]
     },
@@ -1518,7 +1310,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T09:45:09+00:00",
-      "updated_at": "2026-12-23T09:38:50.115672+00:00",
+      "updated_at": "2026-12-23T12:32:40.665267+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1557,7 +1349,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T17:53:53+00:00",
-      "updated_at": "2026-12-23T09:38:50.115700+00:00",
+      "updated_at": "2026-12-23T12:32:40.665278+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1568,8 +1360,8 @@
       ]
     },
     {
-      "id": "00818d3c8814215c",
-      "signature": "00818d3c8814215c",
+      "id": "65ae48eaf878951e",
+      "signature": "65ae48eaf878951e",
       "labels": [
         "複数社一致"
       ],
@@ -1581,149 +1373,23 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Clint Eastwood, Oscar-winning Hollywood director, dies aged 96",
-      "source_count": 8,
+      "title": "Why sale of the US Red Cross building to Trump foundation prompted backlash",
+      "source_count": 3,
       "regions": [
         "アメリカ",
         "世界"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-23T05:32:08+00:00",
-      "updated_at": "2026-12-23T09:38:50.115736+00:00",
+      "latest_at": "2026-12-23T11:45:11+00:00",
+      "updated_at": "2026-12-23T12:32:40.665299+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
-          "title": "Clint Eastwood, Oscar-winning Hollywood director, dies aged 96",
-          "url": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96?traffic_source=rss",
-          "published_at": "2026-12-23T05:32:08+00:00"
+          "title": "Why sale of the US Red Cross building to Trump foundation prompted backlash",
+          "url": "https://www.aljazeera.com/news/2026/12/23/why-sale-of-the-us-red-cross-building-to-trump-foundation-prompted-backlash?traffic_source=rss",
+          "published_at": "2026-12-23T11:45:11+00:00"
         },
-        {
-          "source": "Al Jazeera English",
-          "title": "Clint Eastwood dead at 96",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-clint-eastwood-dies-96-hollywood-actor-director?traffic_source=rss",
-          "published_at": "2026-12-23T04:34:14+00:00"
-        },
-        {
-          "source": "Portland Press Herald",
-          "title": "Clint Eastwood, tough-guy movie star and Oscar-winning director, dies at 96",
-          "url": "https://www.pressherald.com/2026/12/22/clint-eastwood-tough-guy-movie-star-and-oscar-winning-director-dies-at-96/",
-          "published_at": "2026-12-23T03:37:54+00:00"
-        },
-        {
-          "source": "Tampa Bay Times",
-          "title": "Clint Eastwood, actor and Oscar-winning director, dies at 96",
-          "url": "https://www.tampabay.com/life-culture/arts/movies/2026/12/22/clint-eastwood-actor-oscar-winning-director-dies-96/",
-          "published_at": "2026-12-23T02:23:49+00:00"
-        },
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Clint Eastwood, 'Dirty Harry' icon, Oscar-winning director, dies at 96",
-          "url": "https://www.stltoday.com/life-entertainment/nation-world/movies-tv/article_e93473a1-2730-5d49-9f43-7967d5772998.html",
-          "published_at": "2026-12-23T02:23:00+00:00"
-        },
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96",
-          "url": "https://www.staradvertiser.com/2026/12/22/breaking-news/clint-eastwood-famed-tough-guy-actor-and-oscar-winning-director-dies-at-96/",
-          "published_at": "2026-12-23T02:19:00+00:00"
-        },
-        {
-          "source": "Las Vegas Review-Journal",
-          "title": "Clint Eastwood, iconic movie star and Oscar-winning director, dies at 96",
-          "url": "https://www.reviewjournal.com/news/nation-and-world/clint-eastwood-iconic-movie-star-and-oscar-winning-director-dies-at-96-3930428/",
-          "published_at": "2026-12-23T02:10:42+00:00"
-        },
-        {
-          "source": "Bangor Daily News",
-          "title": "Clint Eastwood, iconic movie star and Oscar-winning director, dies at 96",
-          "url": "https://www.bangordailynews.com/2026/12/22/nation/clint-eastwood-dies-at-96/",
-          "published_at": "2026-12-23T02:10:00+00:00"
-        },
-        {
-          "source": "Anchorage Daily News",
-          "title": "Clint Eastwood, Hollywood giant and Oscar-winning director, dies at 96",
-          "url": "https://www.adn.com/arts/film-tv/2026/12/22/clint-eastwood-hollywood-giant-and-oscar-winning-director-dies-at-96/",
-          "published_at": "2026-12-23T02:06:34+00:00"
-        }
-      ]
-    },
-    {
-      "id": "26664d88b129b017",
-      "signature": "26664d88b129b017",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
-      "source_count": 3,
-      "regions": [
-        "アメリカ",
-        "世界",
-        "中東"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-23T01:49:45+00:00",
-      "updated_at": "2026-12-23T09:38:50.115756+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
-          "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
-          "published_at": "2026-12-23T01:49:45+00:00"
-        },
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Trump says he and Israel's Eisenkot have ‘no immediate plan’ for new military action against Iran",
-          "url": "https://www.inquirer.com/news/nation-world/trump-israel-prime-minister-eisenkot-20261222.html",
-          "published_at": "2026-12-23T01:26:47+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Iran war live: Trump says US has ‘no immediate plan’ on Iran",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
-          "published_at": "2026-12-23T00:00:00+00:00"
-        },
-        {
-          "source": "BBC Middle East",
-          "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
-          "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-22T22:17:03+00:00"
-        }
-      ]
-    },
-    {
-      "id": "3009e773b75f9aa1",
-      "signature": "3009e773b75f9aa1",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Trump announces sale of Red Cross HQ in DC to his presidential library foundation",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-23T09:00:00+00:00",
-      "updated_at": "2026-12-23T09:38:50.115769+00:00",
-      "sources": [
         {
           "source": "The Post and Courier",
           "title": "Trump announces sale of Red Cross HQ in DC to his presidential library foundation",
@@ -1760,7 +1426,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T08:30:00+00:00",
-      "updated_at": "2026-12-23T09:38:50.115781+00:00",
+      "updated_at": "2026-12-23T12:32:40.665315+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1798,7 +1464,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T08:30:00+00:00",
-      "updated_at": "2026-12-23T09:38:50.115791+00:00",
+      "updated_at": "2026-12-23T12:32:40.665331+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1836,7 +1502,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T08:30:00+00:00",
-      "updated_at": "2026-12-23T09:38:50.115802+00:00",
+      "updated_at": "2026-12-23T12:32:40.665350+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1853,8 +1519,8 @@
       ]
     },
     {
-      "id": "5dd1465f64767c0a",
-      "signature": "5dd1465f64767c0a",
+      "id": "ff3d6bf3b4f2ea92",
+      "signature": "ff3d6bf3b4f2ea92",
       "labels": [
         "複数社一致"
       ],
@@ -1866,27 +1532,34 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "DHS reportedly fires ICE agent who killed Biddeford man",
+      "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
       "source_count": 2,
       "regions": [
-        "アメリカ"
+        "世界",
+        "中東"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-23T02:05:37+00:00",
-      "updated_at": "2026-12-23T09:38:50.115813+00:00",
+      "latest_at": "2026-12-23T01:49:45+00:00",
+      "updated_at": "2026-12-23T12:32:40.665370+00:00",
       "sources": [
         {
-          "source": "Portland Press Herald",
-          "title": "DHS reportedly fires ICE agent who killed Biddeford man",
-          "url": "https://www.pressherald.com/2026/12/22/dhs-reportedly-fires-ice-agent-who-killed-biddeford-man/",
-          "published_at": "2026-12-23T02:05:37+00:00"
+          "source": "Al Jazeera English",
+          "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
+          "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
+          "published_at": "2026-12-23T01:49:45+00:00"
         },
         {
-          "source": "Bangor Daily News",
-          "title": "ICE agent who fatally shot Biddeford man has been fired",
-          "url": "https://www.bangordailynews.com/2026/12/22/york/york-police-courts/ice-agent-who-fatally-shot-biddeford-man-fired/",
-          "published_at": "2026-12-23T01:49:00+00:00"
+          "source": "Al Jazeera English",
+          "title": "Iran war live: Trump says US has ‘no immediate plan’ on Iran",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
+          "published_at": "2026-12-23T00:00:00+00:00"
+        },
+        {
+          "source": "BBC Middle East",
+          "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+          "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-22T22:17:03+00:00"
         }
       ]
     },
@@ -1913,7 +1586,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T00:18:25+00:00",
-      "updated_at": "2026-12-23T09:38:50.115825+00:00",
+      "updated_at": "2026-12-23T12:32:40.665386+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1926,44 +1599,6 @@
           "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
           "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-22T21:32:03+00:00"
-        }
-      ]
-    },
-    {
-      "id": "c3b4dfd52cadf928",
-      "signature": "c3b4dfd52cadf928",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Federal judge blocks Trump administration conditions for Title X grant funding",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-22T23:27:09+00:00",
-      "updated_at": "2026-12-23T09:38:50.115839+00:00",
-      "sources": [
-        {
-          "source": "The Seattle Times",
-          "title": "Federal judge blocks Trump administration conditions for Title X grant funding",
-          "url": "https://www.seattletimes.com/seattle-news/health/federal-judge-blocks-trump-administration-conditions-for-title-x-grant-funding/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_seattle-news",
-          "published_at": "2026-12-22T23:27:09+00:00"
-        },
-        {
-          "source": "Bangor Daily News",
-          "title": "Federal judge blocks Trump administration conditions for Title X grant funding",
-          "url": "https://www.bangordailynews.com/2026/12/22/nation/federal-judge-blocks-trump-administration-conditions-for-title-x-grant-funding/",
-          "published_at": "2026-12-22T23:26:23+00:00"
         }
       ]
     },
@@ -1990,7 +1625,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T19:57:51+00:00",
-      "updated_at": "2026-12-23T09:38:50.115850+00:00",
+      "updated_at": "2026-12-23T12:32:40.665401+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -2029,7 +1664,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T17:58:06+00:00",
-      "updated_at": "2026-12-23T09:38:50.115861+00:00",
+      "updated_at": "2026-12-23T12:32:40.665415+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -2068,7 +1703,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T12:58:29+00:00",
-      "updated_at": "2026-12-23T09:38:50.115875+00:00",
+      "updated_at": "2026-12-23T12:32:40.665431+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -2107,7 +1742,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T12:47:13+00:00",
-      "updated_at": "2026-12-23T09:38:50.115892+00:00",
+      "updated_at": "2026-12-23T12:32:40.665455+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -2158,7 +1793,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T11:52:13+00:00",
-      "updated_at": "2026-12-23T09:38:50.115903+00:00",
+      "updated_at": "2026-12-23T12:32:40.665475+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -2196,7 +1831,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-21T20:50:13+00:00",
-      "updated_at": "2026-12-23T09:38:50.115914+00:00",
+      "updated_at": "2026-12-23T12:32:40.665491+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -2234,7 +1869,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-21T07:58:16+00:00",
-      "updated_at": "2026-12-23T09:38:50.115925+00:00",
+      "updated_at": "2026-12-23T12:32:40.665506+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",

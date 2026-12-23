@@ -1,9 +1,22 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-23T09:38:50.014377+00:00",
+  "generated_at": "2026-12-23T12:32:40.537817+00:00",
   "count": 400,
-  "priority_count": 39,
+  "priority_count": 34,
   "articles": [
+    {
+      "id": "add7b9ddd4c287e7",
+      "title": "First commercial flight departs from Rene Mouawad airport in Lebanon",
+      "summary": "The airport becomes a second hub for international flights from Lebanon.",
+      "url": "https://www.aljazeera.com/news/2026/12/23/first-commercial-flight-departs-from-rene-mouawad-airport-in-lebanon?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "publisher": "Al Jazeera English",
+      "region": "世界",
+      "country": "Lebanon",
+      "priority": true,
+      "published_at": "2026-12-23T10:26:58+00:00",
+      "collected_at": "2026-12-23T12:31:16.520043+00:00"
+    },
     {
       "id": "7b640e3ffb5c858c",
       "title": "Hezbollah supporters step up protests, block many roads in Lebanon’s Beirut",
@@ -28,7 +41,7 @@
       "country": "Botswana",
       "priority": true,
       "published_at": "2026-12-23T06:00:25+00:00",
-      "collected_at": "2026-12-23T09:36:37.967908+00:00"
+      "collected_at": "2026-12-23T12:31:17.345573+00:00"
     },
     {
       "id": "0cd7a892e4540087",
@@ -55,32 +68,6 @@
       "priority": true,
       "published_at": "2026-12-23T00:33:28+00:00",
       "collected_at": "2026-12-23T03:34:46.090806+00:00"
-    },
-    {
-      "id": "43a3584d524f60f3",
-      "title": "Can Savion Williams be the Packers’ alternative to Tucker Kraft? | Film review",
-      "summary": "Savion Williams showed he can help fill Tucker Kraft's role in the passing game, while Jordan Love's legs give the Packers another edge on offense.",
-      "url": "https://madison.com/sports/professional/nfl/packers/article_b15de4d0-45f1-570b-91f8-f303011e3bba.html",
-      "source": "Wisconsin State Journal",
-      "publisher": "Wisconsin State Journal",
-      "region": "アメリカ",
-      "country": "Jordan",
-      "priority": true,
-      "published_at": "2026-12-23T00:23:00+00:00",
-      "collected_at": "2026-12-23T09:38:27.449458+00:00"
-    },
-    {
-      "id": "d0b5a8dca1025d91",
-      "title": "Police: Man repeatedly struck homeless woman in fatal Vegas attack",
-      "summary": "A Georgia man accused of fatally beating a homeless woman with a pole-like object outside a Las Vegas bank appeared in court Tuesday, as police revealed surveillance video captured sounds of the alleged attack.",
-      "url": "https://www.reviewjournal.com/crime/courts/police-man-repeatedly-struck-homeless-woman-in-fatal-vegas-attack-3930379/",
-      "source": "Las Vegas Review-Journal",
-      "publisher": "Las Vegas Review-Journal",
-      "region": "アメリカ",
-      "country": "Georgia",
-      "priority": true,
-      "published_at": "2026-12-22T23:47:46+00:00",
-      "collected_at": "2026-12-23T03:35:08.471499+00:00"
     },
     {
       "id": "e3d477130ec459cd",
@@ -171,7 +158,7 @@
       "country": "Bolivia",
       "priority": true,
       "published_at": "2026-12-22T14:18:33+00:00",
-      "collected_at": "2026-12-23T09:36:38.760813+00:00"
+      "collected_at": "2026-12-23T12:31:17.865031+00:00"
     },
     {
       "id": "14f4ed64a9c59225",
@@ -395,45 +382,6 @@
       "collected_at": "2026-12-22T15:33:34.460213+00:00"
     },
     {
-      "id": "99b8322a9bc989a3",
-      "title": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
-      "summary": "Supporters gather in Riad al-Solh Square before a televised address by Hezbollah Secretary-General Naim Qassem.",
-      "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "publisher": "Al Jazeera English",
-      "region": "世界",
-      "country": "Lebanon",
-      "priority": true,
-      "published_at": "2026-12-20T11:22:57+00:00",
-      "collected_at": "2026-12-20T12:19:15.848181+00:00"
-    },
-    {
-      "id": "a82272350f499e48",
-      "title": "Weakened but not finished? Lebanon grapples with Hezbollah’s future",
-      "summary": "Supporters say Hezbollah has filled the state's void, but critics argue the group has undermined state efforts.",
-      "url": "https://www.aljazeera.com/news/2026/12/20/weakened-but-not-finished-lebanon-grapples-with-hezbollahs-future?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "publisher": "Al Jazeera English",
-      "region": "世界",
-      "country": "Lebanon",
-      "priority": true,
-      "published_at": "2026-12-20T11:22:43+00:00",
-      "collected_at": "2026-12-20T12:19:15.967162+00:00"
-    },
-    {
-      "id": "6d2d1e128718e2c9",
-      "title": "War and poverty put pregnant women’s lives at risk in Yemen",
-      "summary": "As conflict intensifies and economic challenges persist, many women are unable to access prenatal care.",
-      "url": "https://www.aljazeera.com/features/2026/12/20/war-and-poverty-put-pregnant-womens-lives-at-risk-in-yemen?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "publisher": "Al Jazeera English",
-      "region": "世界",
-      "country": "Yemen",
-      "priority": true,
-      "published_at": "2026-12-20T10:01:03+00:00",
-      "collected_at": "2026-12-20T12:19:16.678056+00:00"
-    },
-    {
       "id": "c7111e515f5f2044",
       "title": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
       "summary": "The Indigenous minority has condemned researchers for publishing traditional knowledge without consent An academic paper that drew international headlines with its accounts of elephants self-medicating has been condemned by members of Kenya’s Indigenous Ogiek minority, who say their traditional knowledge was published without their collective consent. The study, published in the journal Scientific Reports in September, documented observations of how African elephants are thought to use dozens of medicinal plants to treat their ailments. The research was conducted on the middle and upper slopes of Mount Elgon, on Kenya’s border with Uganda, an area its authors note is “sparsely populated, pre",
@@ -473,19 +421,6 @@
       "collected_at": "2026-12-21T03:40:56.028556+00:00"
     },
     {
-      "id": "112950f810608be6",
-      "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-      "summary": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
-      "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Middle East",
-      "publisher": "BBC Middle East",
-      "region": "中東",
-      "country": "Lebanon",
-      "priority": true,
-      "published_at": "2026-12-18T19:57:35+00:00",
-      "collected_at": "2026-12-20T12:19:07.184120+00:00"
-    },
-    {
       "id": "0d9ce327a8cee5fb",
       "title": "Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws",
       "summary": "Gen Muhoozi Kainerugaba says Jesus told him to remove legislation but critics say it reflects presidential ambitions Uganda’s army chief and potential presidential candidate has surprised critics and supporters alike by calling for the repeal of the country’s controversial anti-gay laws . Gen Muhoozi Kainerugaba, the 52-year-old son of Uganda’s autocratic president, Yoweri Museveni, made the comments in a series of posts on his official X account this week, describing the Anti-Homosexuality Act (AHA) as impractical. Continue reading...",
@@ -512,6 +447,1163 @@
       "collected_at": "2026-12-21T03:40:41.719570+00:00"
     },
     {
+      "id": "158a99573ce06002",
+      "title": "Outcry as Mexican vampire author charged with inciting real-life murder",
+      "summary": "President questions arrest of Sergio Jesús Rodríguez over allegations one of his books inspired a reader to kill Mexican prosecutors have arrested and charged a horror author after alleging that a vampire novel he published more than a decade ago inspired a young man to murder a woman last year. Authorities in the western state of Jalisco arrested 59-year-old Sergio Jesús Rodríguez last Friday in the city of Guadalajara. On Monday, prosecutors formally charged him with “glorifying or inciting a crime”, known in Mexican law as apología del delito . Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/23/vampire-horror-author-charged-inciting-murder-sergio-jesus-rodriguez-mexico",
+      "source": "The Guardian World",
+      "publisher": "The Guardian World",
+      "region": "世界",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T12:13:29+00:00",
+      "collected_at": "2026-12-23T12:31:17.576487+00:00"
+    },
+    {
+      "id": "d3ba8ff83544b544",
+      "title": "Christmas storm will dump up to 4 inches of rain over Greater Bangor",
+      "summary": "Bangor also could see winds gust as high as 50 to 55 mph.",
+      "url": "https://www.bangordailynews.com/2026/12/23/weather/maine-christmas-eve-rain-wind-storm-flooding-power-outages/",
+      "source": "Bangor Daily News",
+      "publisher": "Bangor Daily News",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T12:03:40+00:00",
+      "collected_at": "2026-12-23T12:32:20.613211+00:00"
+    },
+    {
+      "id": "600c470e62ab5fe7",
+      "title": "5 questions with Madison Edgewood girls basketball’s Juju Thompson",
+      "summary": "Madison Edgewood girls basketball sophomore Juju Thompson shares her favorite way to celebrate a win, favorite college basketball player and more after her team’s defeat of Stevens Point.",
+      "url": "https://madison.com/sports/high-school/basketball/girls/article_9e893482-9269-4be7-95b0-7a1c07c45011.html",
+      "source": "Wisconsin State Journal",
+      "publisher": "Wisconsin State Journal",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T12:03:00+00:00",
+      "collected_at": "2026-12-23T12:32:22.819122+00:00"
+    },
+    {
+      "id": "140b70a8a1e41d29",
+      "title": "History suggests states can heavily regulate assault weapons",
+      "summary": "In the 19th century, most states heavily regulated Bowie knives, satisfying the Supreme Court's Second Amendment historical test for justifying weapons regulations.",
+      "url": "https://www.inquirer.com/history/guns-supreme-court-assault-weapons-bowie-knives-knives-19th-century-elena-kagain-amy-coney-barrett-20261223.html",
+      "source": "The Philadelphia Inquirer",
+      "publisher": "The Philadelphia Inquirer",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T12:01:00+00:00",
+      "collected_at": "2026-12-23T12:31:21.561274+00:00"
+    },
+    {
+      "id": "9811550074d0615e",
+      "title": "Messenger: St. Louis Archdiocese wins religious freedom concessions for jailed immigrants",
+      "summary": "“There is a temptation to forget about people who are incarcerated. The best I can hope for is to make them aware how much they are loved.”",
+      "url": "https://www.stltoday.com/news/local/column/tony-messenger/article_38969db3-c52c-448c-a23b-7f7eabc27c8b.html",
+      "source": "St. Louis Post-Dispatch",
+      "publisher": "St. Louis Post-Dispatch",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T12:00:00+00:00",
+      "collected_at": "2026-12-23T12:31:24.854790+00:00"
+    },
+    {
+      "id": "431f39726ecd0719",
+      "title": "Opinion: Missouri judges should know when a defendant is a victim of violence, coercion",
+      "summary": "For a child, the holidays are filled with little moments that feel like magic: the smell of cookies baking in the kitchen, the excitement of decorating a tree, and the familiar sounds of a favorite holiday song.",
+      "url": "https://www.stltoday.com/article_8551b342-5450-48c6-9bb6-a420344f2ab9.html",
+      "source": "St. Louis Post-Dispatch",
+      "publisher": "St. Louis Post-Dispatch",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T12:00:00+00:00",
+      "collected_at": "2026-12-23T12:31:24.935938+00:00"
+    },
+    {
+      "id": "8acf4666e65f649a",
+      "title": "Wentzville man charged with intentionally ramming truck into police SUV",
+      "summary": "Prosecutors have charged the driver of the truck, Paul Ellenbecker, 46, with one count of first-degree assault and first-degree property damage. Both are felonies.",
+      "url": "https://www.stltoday.com/article_a6332460-036f-4b0b-a809-683307285669.html",
+      "source": "St. Louis Post-Dispatch",
+      "publisher": "St. Louis Post-Dispatch",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T12:00:00+00:00",
+      "collected_at": "2026-12-23T12:31:25.059323+00:00"
+    },
+    {
+      "id": "ffbf822650874a1e",
+      "title": "CVPA students brighten St. Louis' holiday season with Christmas carols",
+      "summary": "As Christmas approaches, Central Visual and Performing Arts students are wrapping up their Christmas caroling adventures in St. Louis.",
+      "url": "https://www.stltoday.com/life-entertainment/local/music/article_eb4a4761-c2d8-447c-8d71-df7287e6faba.html",
+      "source": "St. Louis Post-Dispatch",
+      "publisher": "St. Louis Post-Dispatch",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T12:00:00+00:00",
+      "collected_at": "2026-12-23T12:31:25.139721+00:00"
+    },
+    {
+      "id": "7c69e86c64eaf0d1",
+      "title": "Redeeming Ameren's promised $150 voucher to Schnucks is difficult, some customers say",
+      "summary": "Several Ameren customers say they've been denied Schnucks vouchers, days after the electric company promised grocery money to some customers who lost power during a widespread outage on Thanksgiving.",
+      "url": "https://www.stltoday.com/news/local/business/article_7ba4bd64-ba44-407b-8c20-10666a868e00.html",
+      "source": "St. Louis Post-Dispatch",
+      "publisher": "St. Louis Post-Dispatch",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T12:00:00+00:00",
+      "collected_at": "2026-12-23T12:31:25.246802+00:00"
+    },
+    {
+      "id": "34d931fd1d3f1825",
+      "title": "Pair of near-extinct birds hatched at St. Louis Zoo released on Pacific island",
+      "summary": "Wildlife experts hope the zoo's two Guam kingfishers, also known as sihek, will help reestablish the species' population after near extinction.",
+      "url": "https://www.stltoday.com/news/local/metro/article_8b38ce59-d258-47f6-8578-d7521cb34837.html",
+      "source": "St. Louis Post-Dispatch",
+      "publisher": "St. Louis Post-Dispatch",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T12:00:00+00:00",
+      "collected_at": "2026-12-23T12:31:25.336988+00:00"
+    },
+    {
+      "id": "5fa1f25d5bc0c7de",
+      "title": "Dryden Finley makes most of 1st season with Chaminade: All-Metro boys swimmer of the year",
+      "summary": "Chaminade junior Dryden Finley is the Post-Dispatch All-Metro boys swimmer of the year.",
+      "url": "https://www.stltoday.com/sports/high-school/all-metro/boys-swimming/article_30b691a4-e74e-443d-8f87-bdee3d643402.html",
+      "source": "St. Louis Post-Dispatch",
+      "publisher": "St. Louis Post-Dispatch",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T12:00:00+00:00",
+      "collected_at": "2026-12-23T12:31:25.439963+00:00"
+    },
+    {
+      "id": "b88a22368cf07266",
+      "title": "Illegal slots expand to FastLane and truck stops, claiming veterans group sponsorship",
+      "summary": "The Post-Dispatch observed nearly 100 Torch slot machines in gas stations and liquor stores owned by regional chains. There are likely many more illegal slots.",
+      "url": "https://www.stltoday.com/news/local/government-politics/article_013108ba-7411-48ff-b2f7-cd93429b8da4.html",
+      "source": "St. Louis Post-Dispatch",
+      "publisher": "St. Louis Post-Dispatch",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T12:00:00+00:00",
+      "collected_at": "2026-12-23T12:31:25.555165+00:00"
+    },
+    {
+      "id": "29445c25a2411220",
+      "title": "8 years of Ron DeSantis as governor changed Florida. Here’s how",
+      "summary": "",
+      "url": "https://www.tampabay.com/news/florida-politics/2026/12/23/ron-desantis-alligator-alcatraz-hope-florida-coronavirus/",
+      "source": "Tampa Bay Times",
+      "publisher": "Tampa Bay Times",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T12:00:00+00:00",
+      "collected_at": "2026-12-23T12:31:28.064502+00:00"
+    },
+    {
+      "id": "01622f0b5fec2352",
+      "title": "This week in Buffalo food: At Ballyhoo and Cup of Communitea, Cheerios inspire new beverages",
+      "summary": "Put down the cereal milk. If you want to drink a bowl of Cheerios, try these two creative takes.",
+      "url": "https://buffalonews.com/article_341b3db2-4284-4908-bb99-96100b2de958.html",
+      "source": "The Buffalo News",
+      "publisher": "The Buffalo News",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T12:00:00+00:00",
+      "collected_at": "2026-12-23T12:32:16.795474+00:00"
+    },
+    {
+      "id": "6e0fd2d4b41ace30",
+      "title": "Keeping Kids Safe, One Drug Decision at a Time: Senator-elect Andrews Leads the Way",
+      "summary": "",
+      "url": "https://www.postandcourier.com/branded/keeping-kids-safe-one-drug-decision-at-a-time-senator-elect-andrews-leads-the-way/article_5bad8ed5-34f6-4c26-be3c-63dfc0174753.html",
+      "source": "The Post and Courier",
+      "publisher": "The Post and Courier",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T12:00:00+00:00",
+      "collected_at": "2026-12-23T12:32:19.026140+00:00"
+    },
+    {
+      "id": "18d85bb438203e6f",
+      "title": "Port: Have we forgotten how North Dakota got here?",
+      "summary": "We spent decades trying to attract people, businesses and investment. Now we're increasingly making it harder to accommodate the growth we once wanted.",
+      "url": "https://www.inforum.com/opinion/columns/north-dakota-population-growth-economic-development",
+      "source": "The Forum of Fargo-Moorhead",
+      "publisher": "The Forum of Fargo-Moorhead",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T12:00:00+00:00",
+      "collected_at": "2026-12-23T12:32:30.429967+00:00"
+    },
+    {
+      "id": "17fd5dd849e16511",
+      "title": "Greater Minnesota communities especially vulnerable after FEMA cutoff",
+      "summary": "Funding for disaster recovery and preparedness is in limbo as local officials scramble for answers from the agency after surprise announcement.",
+      "url": "https://www.inforum.com/news/minnesota/greater-minnesota-communities-especially-vulnerable-after-fema-cutoff",
+      "source": "The Forum of Fargo-Moorhead",
+      "publisher": "The Forum of Fargo-Moorhead",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T12:00:00+00:00",
+      "collected_at": "2026-12-23T12:32:30.551134+00:00"
+    },
+    {
+      "id": "0857fe3d25506761",
+      "title": "AP Interview: California’s Newsom says LA wildfires changed his approach to Trump",
+      "summary": "SACRAMENTO, Calif. (AP) — Last summer, California Gov. Gavin Newsom adopted an alter ego on social media, someone willing to mercilessly mock President Donald Trump and fight back against Republican criticism of his state. Looking back, he said the more confrontational style actually was born earlier, from a “low moment” during the Los Angeles wildfires […]",
+      "url": "https://www.bangordailynews.com/2026/12/23/nation/ap-interview-californias-newsom-says-la-wildfires-changed-his-approach-to-trump/",
+      "source": "Bangor Daily News",
+      "publisher": "Bangor Daily News",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T11:54:13+00:00",
+      "collected_at": "2026-12-23T12:32:20.878698+00:00"
+    },
+    {
+      "id": "0dc08937993e577b",
+      "title": "UW-Madison students have been passing down ownership of a bus company since 1991",
+      "summary": "The Better Bus, which shuttles UW-Madison students to and from the Twin Cities area in Minnesota over academic breaks, has been student-run since its establishment.",
+      "url": "https://madison.com/news/local/education/university/article_8f63926b-6fd0-485f-8a02-08178a58c5f5.html",
+      "source": "Wisconsin State Journal",
+      "publisher": "Wisconsin State Journal",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T11:50:00+00:00",
+      "collected_at": "2026-12-23T12:32:22.997224+00:00"
+    },
+    {
+      "id": "63b6d48baadf1476",
+      "title": "How Trump’s Red Cross deal conflicts with the history of the building",
+      "summary": "President Donald Trump wants to sell the Red Cross campus to his own library foundation, for a fraction of its value, to serve a nebulous purpose.",
+      "url": "https://www.inquirer.com/politics/nation/trump-red-cross-building-history-20261223.html",
+      "source": "The Philadelphia Inquirer",
+      "publisher": "The Philadelphia Inquirer",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T11:48:28+00:00",
+      "collected_at": "2026-12-23T12:31:21.639388+00:00"
+    },
+    {
+      "id": "4fa2e588a1182868",
+      "title": "Why sale of the US Red Cross building to Trump foundation prompted backlash",
+      "summary": "The government says the $25m deal is a cost-saving measure but critics question the sale to a private foundation.",
+      "url": "https://www.aljazeera.com/news/2026/12/23/why-sale-of-the-us-red-cross-building-to-trump-foundation-prompted-backlash?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "publisher": "Al Jazeera English",
+      "region": "世界",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T11:45:11+00:00",
+      "collected_at": "2026-12-23T12:31:16.274756+00:00"
+    },
+    {
+      "id": "b1f5800a9bd35127",
+      "title": "Opinion: Medicare for All is a recipe for 'financial ruin'? For whom?",
+      "summary": "Rarely does one encounter an argument against Medicare for All in which the author so unwittingly makes the case for it.",
+      "url": "https://www.stltoday.com/opinion/column/article_e8962ea2-29f7-4d4c-988d-9e23bf7a5c83.html",
+      "source": "St. Louis Post-Dispatch",
+      "publisher": "St. Louis Post-Dispatch",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T11:45:00+00:00",
+      "collected_at": "2026-12-23T12:31:25.646480+00:00"
+    },
+    {
+      "id": "78babbf7897eb54b",
+      "title": "A fleeting rainbow in Patagonia tops our 2026 Post-Dispatch Travel Photo Contest",
+      "summary": "More than 200 St. Louisans entered our contest. These are the winners.",
+      "url": "https://www.stltoday.com/life-entertainment/local/travel/article_b0143576-151c-497b-8ed7-09985d23fae9.html",
+      "source": "St. Louis Post-Dispatch",
+      "publisher": "St. Louis Post-Dispatch",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T11:45:00+00:00",
+      "collected_at": "2026-12-23T12:31:25.750880+00:00"
+    },
+    {
+      "id": "5064d3c77aa267b1",
+      "title": "Meet the 2026 All-Metro boys swimming and diving team",
+      "summary": "The 2026 Post-Dispatch All-Metro fall series continues with boys swimming and diving.",
+      "url": "https://www.stltoday.com/sports/high-school/all-metro/boys-swimming/article_2ae2d483-9939-4450-9078-3f95e256070e.html",
+      "source": "St. Louis Post-Dispatch",
+      "publisher": "St. Louis Post-Dispatch",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T11:45:00+00:00",
+      "collected_at": "2026-12-23T12:31:25.843005+00:00"
+    },
+    {
+      "id": "25addd8bda0b30a9",
+      "title": "Inside Elon Musk’s relationship with Jensen Huang",
+      "summary": "For Musk, the success of SpaceX, his rocket and artificial intelligence company, is highly dependent on Nvidia’s chips, which are necessary for his build-outs of data centers to power AI.",
+      "url": "https://www.inquirer.com/business/technology/elon-musk-jensen-huang-relationship-20261223.html",
+      "source": "The Philadelphia Inquirer",
+      "publisher": "The Philadelphia Inquirer",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T11:44:14+00:00",
+      "collected_at": "2026-12-23T12:31:21.725646+00:00"
+    },
+    {
+      "id": "ec2186dbc963b0cb",
+      "title": "Polzin: Long before Michigan and TCU, two Wisconsin guys were helping each other climb",
+      "summary": "Before Jake Dickert and Jason Eck landed two of college football’s most coveted jobs, one Wisconsin native twice helped the other find work.",
+      "url": "https://madison.com/sports/college/football/article_ee3b0b83-c4e9-4ff7-ac06-8eb830c3eb22.html",
+      "source": "Wisconsin State Journal",
+      "publisher": "Wisconsin State Journal",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T11:37:00+00:00",
+      "collected_at": "2026-12-23T12:32:23.154594+00:00"
+    },
+    {
+      "id": "40fb2916d76ae213",
+      "title": "Have yourself a mall-y Christmas",
+      "summary": "Malls were killed off by online retail. That’s the conventional wisdom, at least.",
+      "url": "https://www.inquirer.com/business/retail/christmas-shopping-malls-20261223.html",
+      "source": "The Philadelphia Inquirer",
+      "publisher": "The Philadelphia Inquirer",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T11:34:39+00:00",
+      "collected_at": "2026-12-23T12:31:21.904445+00:00"
+    },
+    {
+      "id": "242859a6d902be17",
+      "title": "A closer look into the surprise donor | Inquirer South Jersey",
+      "summary": "And a closed data center meeting led to a call for an investigation.",
+      "url": "https://www.inquirer.com/south-jersey/surprise-donor-mount-laurel-schools-investigation-data-center-meeting-20261223.html",
+      "source": "The Philadelphia Inquirer",
+      "publisher": "The Philadelphia Inquirer",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T11:30:00+00:00",
+      "collected_at": "2026-12-23T12:31:22.006584+00:00"
+    },
+    {
+      "id": "ef0812a174cee9fb",
+      "title": "The Editorial Board: Full accounting on lack of discipline for Buffalo police misconduct needed",
+      "summary": "Buffalo Common Council must follow through on its inquiry into why eight police officers faced no discipline despite sustained findings of time theft and misconduct.",
+      "url": "https://buffalonews.com/opinion/editorial/article_6ada2b8d-5e90-42dc-ab44-b6e8bc868211.html",
+      "source": "The Buffalo News",
+      "publisher": "The Buffalo News",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T11:30:00+00:00",
+      "collected_at": "2026-12-23T12:32:17.103930+00:00"
+    },
+    {
+      "id": "8b287fd26a509cf4",
+      "title": "Years of patience, hard work pay off. Now, Te’Cory Couch must show consistency",
+      "summary": "Defensive back Te’Cory Couch signed with the Buffalo Bills as an undrafted free agent in 2024. He made his first career start in Week 15 against the Chicago Bears.",
+      "url": "https://buffalonews.com/sports/professional/nfl/bills/article_084ef54c-7486-48a7-9825-e5064722c16e.html",
+      "source": "The Buffalo News",
+      "publisher": "The Buffalo News",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T11:30:00+00:00",
+      "collected_at": "2026-12-23T12:32:17.267744+00:00"
+    },
+    {
+      "id": "7ac27a3a664daf20",
+      "title": "Letter: Church continues to resist transparency",
+      "summary": "The entire problem of hundreds of children being abused for decades within Catholic institutions arose from the Church hiding dirty laundry.",
+      "url": "https://buffalonews.com/opinion/letters/article_0b878364-0a15-481e-acb4-9c1ff7fc5bec.html",
+      "source": "The Buffalo News",
+      "publisher": "The Buffalo News",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T11:15:00+00:00",
+      "collected_at": "2026-12-23T12:32:17.423454+00:00"
+    },
+    {
+      "id": "9ba33b440cf9388e",
+      "title": "Letter: Imported prescription drugs a lifeline",
+      "summary": "Importing prescription drugs from licensed international pharmacies is the only lifeline for seniors on limited incomes",
+      "url": "https://buffalonews.com/opinion/letters/article_24620a2c-3958-4754-83be-6086a39bb816.html",
+      "source": "The Buffalo News",
+      "publisher": "The Buffalo News",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T11:15:00+00:00",
+      "collected_at": "2026-12-23T12:32:17.572319+00:00"
+    },
+    {
+      "id": "01251ba8281b42c9",
+      "title": "Aiken Standard's top 10 stories of 2026: No. 9 -- Manufacturers make additional investments in Aiken County",
+      "summary": "Aiken County’s economic development victories in 2026 primarily resulted from existing industries making significant additional investments locally.",
+      "url": "https://www.postandcourier.com/aikenstandard/business/aiken-standard-top-10-stories-2026-manufacturers-additional-investment/article_b6b9ac0e-f057-45cf-8cf6-60536ec699a3.html",
+      "source": "The Post and Courier",
+      "publisher": "The Post and Courier",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T11:15:00+00:00",
+      "collected_at": "2026-12-23T12:32:19.102531+00:00"
+    },
+    {
+      "id": "bf3f8043784f4d2a",
+      "title": "Nouveau Hair & Wigs helps women with cancer and hair loss feel beautiful",
+      "summary": "Nouveau Hair & Wigs is a hair salon that is dedicated to helping women battling cancer and other hair loss with wigs, toppers and others way to help with hair that is loss.",
+      "url": "https://www.postandcourier.com/northaugusta/nouveau-hair-wigs-cancer-hair-loss-local/article_88164e5f-ff77-4656-b683-c4a160301f04.html",
+      "source": "The Post and Courier",
+      "publisher": "The Post and Courier",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T11:15:00+00:00",
+      "collected_at": "2026-12-23T12:32:19.173064+00:00"
+    },
+    {
+      "id": "cba35b35096853fe",
+      "title": "SRS brings holiday joy to local children and families",
+      "summary": "Savannah River Site employees once again demonstrated their commitment to surrounding communities by surpassing holiday giving goals in support of the U.S. Marine Corps Toys for Tots and The Salvation Army Angel Tree programs. Employees across SRS, including those with…",
+      "url": "https://www.postandcourier.com/aikenstandard/news/local/srs-brings-holiday-joy-to-local-children-and-families/article_44ff7d14-ebb7-4f5b-8894-628d76892f25.html",
+      "source": "The Post and Courier",
+      "publisher": "The Post and Courier",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T11:15:00+00:00",
+      "collected_at": "2026-12-23T12:32:19.288243+00:00"
+    },
+    {
+      "id": "66f93e6526d4c8a2",
+      "title": "An AP reporter describes the toll fentanyl has taken on New Mexico amid questions over DEA tactics",
+      "summary": "ESPANOLA, N.M. (AP) — Jim Mustian reported and co-wrote an Associated Press story that revealed the U.S. Drug Enforcement Administration permitted at least 1.4 million fentanyl pills to be distributed in New Mexico as part of an effort to build bigger federal prosecutions against traffickers. Mustian and AP journalist Joshua Goodman reviewed hundreds of government […]",
+      "url": "https://www.bangordailynews.com/2026/12/23/nation/an-ap-reporter-describes-the-toll-fentanyl-has-taken-on-new-mexico-amid-questions-over-dea-tactics/",
+      "source": "Bangor Daily News",
+      "publisher": "Bangor Daily News",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T11:12:14+00:00",
+      "collected_at": "2026-12-23T12:32:20.950912+00:00"
+    },
+    {
+      "id": "742f1be2c3351f3b",
+      "title": "Why Wisconsin linebacker Mason Posa has extra motivation against Oklahoma",
+      "summary": "Mason Posa grew up dreaming of playing for Oklahoma. The Sooners never offered him a scholarship, and the Wisconsin linebacker now gets to play against them.",
+      "url": "https://madison.com/sports/college/football/article_653a7c69-829e-5b4e-a601-c2877f1099c8.html",
+      "source": "Wisconsin State Journal",
+      "publisher": "Wisconsin State Journal",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T11:03:00+00:00",
+      "collected_at": "2026-12-23T12:32:23.323363+00:00"
+    },
+    {
+      "id": "1542fcd9e3f6961e",
+      "title": "Looking for a last-minute Christmas gift? A Coatesville yellow fire truck is up for auction.",
+      "summary": "If that's not your speed, maybe a baby grand piano is.",
+      "url": "https://www.inquirer.com/news/pennsylvania/fire-truck-bid-coatesville-20261223.html",
+      "source": "The Philadelphia Inquirer",
+      "publisher": "The Philadelphia Inquirer",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T11:01:00+00:00",
+      "collected_at": "2026-12-23T12:31:22.319439+00:00"
+    },
+    {
+      "id": "7b3d7d9e19c825da",
+      "title": "Author of John Wesley O'Toole mystery series speaks at North Augusta library",
+      "summary": "The Friends of the Nancy Carson Library held its annual holiday party on the evening of Dec. 10 at the library in North Augusta. Dr. William Rawlings, author and resident of Sandersville, Ga., was the guest.",
+      "url": "https://www.postandcourier.com/aikenstandard/news/local/author-of-john-wesley-otoole-mystery-series-speaks-at-north-augusta-library/article_659e3151-6175-405f-8008-f8be42565d28.html",
+      "source": "The Post and Courier",
+      "publisher": "The Post and Courier",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T11:01:00+00:00",
+      "collected_at": "2026-12-23T12:32:19.356219+00:00"
+    },
+    {
+      "id": "cdd1d9226d3c102e",
+      "title": "They’re 10 and 11 and love Florida birds. They think you should, too",
+      "summary": "",
+      "url": "https://www.tampabay.com/news/environment/2026/12/23/florida-bird-watching-birding-kids-club-pinellas/",
+      "source": "Tampa Bay Times",
+      "publisher": "Tampa Bay Times",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T11:00:01+00:00",
+      "collected_at": "2026-12-23T12:31:28.458832+00:00"
+    },
+    {
+      "id": "5af0def1f8a0a436",
+      "title": "Fears of out-of-control AI mount as lawmakers head home for holidays without acting",
+      "summary": "Industry warnings of the threat AI poses as lawmakers fail to act have helped spur growing public fears, though lawmakers say they are readying regulations soon.",
+      "url": "https://www.latimes.com/politics/story/2026-12-23/fears-of-out-of-control-ai-mount-as-lawmakers-head-home-without-acting",
+      "source": "Los Angeles Times",
+      "publisher": "Los Angeles Times",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T11:00:00+00:00",
+      "collected_at": "2026-12-23T12:31:18.523270+00:00"
+    },
+    {
+      "id": "04dfcd5c7ac87250",
+      "title": "Cameras caught 400,000 drivers speeding in L.A. County. Will motorists really pay?",
+      "summary": "Preliminary data show thousands of drivers are speeding on Southern California's streets every day. Will cameras slow them down?",
+      "url": "https://www.latimes.com/california/story/2026-12-23/la-speed-camera-citations",
+      "source": "Los Angeles Times",
+      "publisher": "Los Angeles Times",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T11:00:00+00:00",
+      "collected_at": "2026-12-23T12:31:18.648185+00:00"
+    },
+    {
+      "id": "797c26b10a6ebabf",
+      "title": "This California beach town is being swallowed by the ocean. Residents doubt it can be saved",
+      "summary": "A stretch of some 200 homes in South Orange County's Dana Point are being battered by El Niño-fueled storms. Hopes that more sand and support will come are eroding.",
+      "url": "https://www.latimes.com/california/story/2026-12-23/residents-fear-ocean-will-swallow-this-california-beach-town",
+      "source": "Los Angeles Times",
+      "publisher": "Los Angeles Times",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T11:00:00+00:00",
+      "collected_at": "2026-12-23T12:31:18.748786+00:00"
+    },
+    {
+      "id": "a81170dd30043a99",
+      "title": "Flock plans to delete police search logs. Will evidence of surveillance abuses be lost?",
+      "summary": "Privacy advocates are pushing cities to preserve records of how police officers used Flock Safety's automated license plate readers after the company announced it will no longer maintain many files that were created prior to 2025.",
+      "url": "https://www.latimes.com/california/story/2026-12-23/flock-safety-license-plate-reader-police-misconduct-records",
+      "source": "Los Angeles Times",
+      "publisher": "Los Angeles Times",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T11:00:00+00:00",
+      "collected_at": "2026-12-23T12:31:18.851887+00:00"
+    },
+    {
+      "id": "71368cd5e71ae358",
+      "title": "Arellano: Proudly Catholic and LGBTQ+, she lights the path for others",
+      "summary": "Yunuen Trujillo's message that a good Catholic could be out and faithful to Jesus proved a hit — until it wasn't.",
+      "url": "https://www.latimes.com/california/story/2026-12-23/lgbtq-catholics-yunuen-trujillo",
+      "source": "Los Angeles Times",
+      "publisher": "Los Angeles Times",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T11:00:00+00:00",
+      "collected_at": "2026-12-23T12:31:18.892491+00:00"
+    },
+    {
+      "id": "ceedf87e0758b4f7",
+      "title": "Commentary: 'Bloody Christmas': The LAPD scandal that became a turning point for the department",
+      "summary": "The Los Angeles Police Department scandal 75 years ago involved booze, broken bones, racism and allegations of a police cover-up.",
+      "url": "https://www.latimes.com/california/story/2026-12-23/bloody-christmas-lapd-scandal-that-became-turning-point-for-department",
+      "source": "Los Angeles Times",
+      "publisher": "Los Angeles Times",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T11:00:00+00:00",
+      "collected_at": "2026-12-23T12:31:18.922371+00:00"
+    },
+    {
+      "id": "0223aa9f330087ef",
+      "title": "'Like nothing we've seen before': Deep-sea robots collect shocking data on El Niño's potential climax",
+      "summary": "As as El Niño nears its peak, a fleet of deep-water drones deployed off the California coast paint a disturbing image of an ocean in turmoil.",
+      "url": "https://www.latimes.com/environment/story/2026-12-23/deep-sea-robots-shocking-el-nino-climax",
+      "source": "Los Angeles Times",
+      "publisher": "Los Angeles Times",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T11:00:00+00:00",
+      "collected_at": "2026-12-23T12:31:19.023147+00:00"
+    },
+    {
+      "id": "8a75b27d8d40f693",
+      "title": "Newsom's school choice quandary: Take Trump's money or pass",
+      "summary": "Gov. Gavin Newsom must decide whether California will participate in a new Trump program that would use tax credits to fund school choice. Critics predict the money will go primarily to private schools.",
+      "url": "https://www.latimes.com/california/story/2026-12-23/newsom-school-choice-trump-tax-credit",
+      "source": "Los Angeles Times",
+      "publisher": "Los Angeles Times",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T11:00:00+00:00",
+      "collected_at": "2026-12-23T12:31:19.057496+00:00"
+    },
+    {
+      "id": "f4ea7e6b1e7086c0",
+      "title": "Perfectly grilled lamb kebabs",
+      "summary": "For the tenderest lamb kebabs, shoulder meat is the best choice because its marbling keeps the meat juicy. Lean leg meat is a little trickier to grill as it can turn dry if over-cooked. Often the precut lamb stew meat at the supermarket butcher is a mixture of both. To get exactly what you want,",
+      "url": "https://www.staradvertiser.com/2026/12/23/food/perfectly-grilled-lamb-kebabs/",
+      "source": "Honolulu Star-Advertiser",
+      "publisher": "Honolulu Star-Advertiser",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T11:00:00+00:00",
+      "collected_at": "2026-12-23T12:31:32.264062+00:00"
+    },
+    {
+      "id": "021bcb1b6ab69779",
+      "title": "A perfect ‘pear-ing’ of flavors",
+      "summary": "Roasted fruit is an excellent, simple dessert, and, with pears, there are lots of possible variations and flavor combinations. Crushed fennel gives these a bright aromatic touch, and the zabaglione offers a welcome bit of creaminess. The sauce is fun to make: It’s just egg yolks, sugar and wine, whisked until thickened and fluffy over",
+      "url": "https://www.staradvertiser.com/2026/12/23/food/a-perfect-pear-ing-of-flavors/",
+      "source": "Honolulu Star-Advertiser",
+      "publisher": "Honolulu Star-Advertiser",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T11:00:00+00:00",
+      "collected_at": "2026-12-23T12:31:32.319421+00:00"
+    },
+    {
+      "id": "841af3c6780ed116",
+      "title": "A ginger tea cake steeped in tradition",
+      "summary": "In the Philippines, ginger is both spice and medicine, often administered as salabat, a simple tea of fresh ginger root. Here, tea is transformed into tea cake. Arlyn Osborne, in a recipe from Sugarcane: Sweet Recipes From My Half-Filipino Kitchen, begins by brewing a much stronger tea than you would ever drink. The goal is",
+      "url": "https://www.staradvertiser.com/2026/12/23/food/a-ginger-tea-cake-steeped-in-tradition/",
+      "source": "Honolulu Star-Advertiser",
+      "publisher": "Honolulu Star-Advertiser",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T11:00:00+00:00",
+      "collected_at": "2026-12-23T12:31:32.382492+00:00"
+    },
+    {
+      "id": "9a3ab905f78a2b61",
+      "title": "A little harissa goes a long way",
+      "summary": "For any ingredient lucky enough to float its way, harissa offers so much beyond the bright red tint it lends. A fruity concentrate of pureed peppers, garlic, spices and oil, this jammy paste deepens in flavor once it’s kissed by the heat of a broiler. This sheet pan shrimp dish, complete with roasted greens and",
+      "url": "https://www.staradvertiser.com/2026/12/23/food/a-little-harissa-goes-a-long-way/",
+      "source": "Honolulu Star-Advertiser",
+      "publisher": "Honolulu Star-Advertiser",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T11:00:00+00:00",
+      "collected_at": "2026-12-23T12:31:32.444207+00:00"
+    },
+    {
+      "id": "cc16b1042bec4557",
+      "title": "Vintage holiday twist",
+      "summary": "This recipe came to me in a dream. I was cutting gingerbread men into a pan of mochi (somewhat unsuccessfully) when I awoke. I decided to make it a reality. Halfway into testing this recipe it occurred to me that gingerbread might be an old-fashioned flavor. Sure, it still exists, but more as a building",
+      "url": "https://www.staradvertiser.com/2026/12/23/food/crave-little-foodie/vintage-holiday-twist/",
+      "source": "Honolulu Star-Advertiser",
+      "publisher": "Honolulu Star-Advertiser",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T11:00:00+00:00",
+      "collected_at": "2026-12-23T12:31:32.496085+00:00"
+    },
+    {
+      "id": "ae69717548a69f5a",
+      "title": "A sizzling, hot welcome",
+      "summary": "Vietnamese cuisine made a statement on Oahu this year, with a number of new restaurants opening across the island. From freshly made banh mi and comforting bowls of soup to creative Vietnamese coffee offerings, there’s been plenty to explore. Iron Pan is putting its own spin on Vietnamese cuisine with a lineup of sizzling skillets.",
+      "url": "https://www.staradvertiser.com/2026/12/23/food/hot-and-new/a-sizzling-hot-welcome/",
+      "source": "Honolulu Star-Advertiser",
+      "publisher": "Honolulu Star-Advertiser",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T11:00:00+00:00",
+      "collected_at": "2026-12-23T12:31:32.553195+00:00"
+    },
+    {
+      "id": "a5f51516163da076",
+      "title": "A dozen Christmas wishes",
+      "summary": "The holiday season is a time for reflection, gratitude and looking ahead for what’s to come. In the spirit of Christmas, we asked 12 of Hawaii’s restaurant owners, chefs, and food and beverage industry professionals to answer one simple question: As we look ahead to 2027, what’s one wish you’d like to share with Hawaii’s",
+      "url": "https://www.staradvertiser.com/2026/12/23/food/a-dozen-christmas-wishes/",
+      "source": "Honolulu Star-Advertiser",
+      "publisher": "Honolulu Star-Advertiser",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T11:00:00+00:00",
+      "collected_at": "2026-12-23T12:31:32.594969+00:00"
+    },
+    {
+      "id": "b61b0d71e2e2509e",
+      "title": "Beyond the bean",
+      "summary": "Ever wondered how tofu is made? Aloha Tofu (961 Akepo Lane) now offers factory tours, giving guests a chance to learn about the company’s history, explore its factory operations and make their own tofu. English-language tours are offered on the second Thursday of each month, while Japanese-language tours take place on the first Thursday. Guests",
+      "url": "https://www.staradvertiser.com/2026/12/23/food/beyond-the-bean-2/",
+      "source": "Honolulu Star-Advertiser",
+      "publisher": "Honolulu Star-Advertiser",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T11:00:00+00:00",
+      "collected_at": "2026-12-23T12:31:32.649205+00:00"
+    },
+    {
+      "id": "b682e15b892fc5a4",
+      "title": "Season’s ‘sweetings’",
+      "summary": "Keep your holiday celebrations on the sweet side with these must-have desserts. From delicious gifts to something to share, these treats are sure to spread holiday cheer. Have yourself a holly jolly Christmas with festive doughnuts from Little Vessels Donut Co. The Gingerbread Folk doughnut features the comforting spices of the season, while the peppermint",
+      "url": "https://www.staradvertiser.com/2026/12/23/food/chew-on-this/seasons-sweetings/",
+      "source": "Honolulu Star-Advertiser",
+      "publisher": "Honolulu Star-Advertiser",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T11:00:00+00:00",
+      "collected_at": "2026-12-23T12:31:32.712116+00:00"
+    },
+    {
+      "id": "4abe995a3ce4b014",
+      "title": "Tandoor on tour",
+      "summary": "After noticing a lack of Indian food options on the island, Manbir and Anne Grewal set out to bring North Indian cuisine to the local dining scene. “My favorite thing about the business is to be able to share my families’ recipes and see how much people enjoy them,” says Manbir. “It feels like we",
+      "url": "https://www.staradvertiser.com/2026/12/23/food/keep-on-truckin/tandoor-on-tour/",
+      "source": "Honolulu Star-Advertiser",
+      "publisher": "Honolulu Star-Advertiser",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T11:00:00+00:00",
+      "collected_at": "2026-12-23T12:31:32.776679+00:00"
+    },
+    {
+      "id": "7f5f74d94b621696",
+      "title": "Season of color",
+      "summary": "Bright colors are all around us during the holiday season. This festive substitute for a potato salad brings this spirit to the table, using kabocha, Okinawan sweet potato and breadfruit — plus a hint of curry. A diced red bell pepper garnish gives it all a nice crunch. And the sprinkling of chopped basil complements",
+      "url": "https://www.staradvertiser.com/2026/12/23/food/very-veggie/season-of-color/",
+      "source": "Honolulu Star-Advertiser",
+      "publisher": "Honolulu Star-Advertiser",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T11:00:00+00:00",
+      "collected_at": "2026-12-23T12:31:32.836701+00:00"
+    },
+    {
+      "id": "9a1c89ad4706773b",
+      "title": "Keiki eats",
+      "summary": "Looking for some exciting new bites to for your tiny eaters? Check out these kid-friendly eateries. Check out Highway Inn (multiple locations) from 3 p.m. to closing on Tuesdays for the keiki eat free deal. The dine-in only promotion is valid for one free keiki meal (keiki must be 10 and under) per paid adult",
+      "url": "https://www.staradvertiser.com/2026/12/23/food/cassidys-corner/keiki-eats/",
+      "source": "Honolulu Star-Advertiser",
+      "publisher": "Honolulu Star-Advertiser",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T11:00:00+00:00",
+      "collected_at": "2026-12-23T12:31:32.902962+00:00"
+    },
+    {
+      "id": "d32c8d17131b9d84",
+      "title": "My View: Holidays are always an emotional mixture of darkness and light",
+      "summary": "We can’t help but be reminded of what we have lost during past seasons, and the melody of a particular carol can bring back emotions we have tried to bury.",
+      "url": "https://buffalonews.com/opinion/article_0ea060b5-7c95-4597-9839-53dd27d6bd78.html",
+      "source": "The Buffalo News",
+      "publisher": "The Buffalo News",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T11:00:00+00:00",
+      "collected_at": "2026-12-23T12:32:17.715659+00:00"
+    },
+    {
+      "id": "b641435418ae5b5b",
+      "title": "What's going, what's planned and who's footing the bill for arenas in other NHL cities",
+      "summary": "The only new build currently under construction for an NHL team is Calgary's $1.2 billion Scotia Place, which will replace the Scotiabank Saddledome as the Flames' home next season.",
+      "url": "https://buffalonews.com/sports/professional/nhl/sabres/article_5665e538-a6d1-4385-82bd-522a2cb01910.html",
+      "source": "The Buffalo News",
+      "publisher": "The Buffalo News",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T11:00:00+00:00",
+      "collected_at": "2026-12-23T12:32:17.868611+00:00"
+    },
+    {
+      "id": "b5aaab3986880a02",
+      "title": "Father's final Christmas gift inspired decades of love and joy | Terry Dolan",
+      "summary": "",
+      "url": "https://madison.com/opinion/letters/article_92afb7a5-4c39-4c1d-916f-87ebe6d6dfe8.html",
+      "source": "Wisconsin State Journal",
+      "publisher": "Wisconsin State Journal",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T11:00:00+00:00",
+      "collected_at": "2026-12-23T12:32:23.510469+00:00"
+    },
+    {
+      "id": "2baf65ce659cfaad",
+      "title": "Christmas roof antics always delighted family's children | Ruth Meyers",
+      "summary": "",
+      "url": "https://madison.com/opinion/letters/article_62e54c35-375e-4138-92e3-4c4dbccd4be5.html",
+      "source": "Wisconsin State Journal",
+      "publisher": "Wisconsin State Journal",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T11:00:00+00:00",
+      "collected_at": "2026-12-23T12:32:23.666994+00:00"
+    },
+    {
+      "id": "dcf201682e5d1f01",
+      "title": "Christmastime wedding to POW will never be forgotten | Cheryl Heiliger",
+      "summary": "",
+      "url": "https://madison.com/opinion/letters/article_0b9b487d-e357-45b2-886e-369728af3063.html",
+      "source": "Wisconsin State Journal",
+      "publisher": "Wisconsin State Journal",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T11:00:00+00:00",
+      "collected_at": "2026-12-23T12:32:23.825597+00:00"
+    },
+    {
+      "id": "80cb0daddd16406d",
+      "title": "'A Christmas Carol' still has relevant lessons for today | Mark Kuechler",
+      "summary": "",
+      "url": "https://madison.com/opinion/letters/article_f8312979-66a7-455e-8876-279261b4b5ae.html",
+      "source": "Wisconsin State Journal",
+      "publisher": "Wisconsin State Journal",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T11:00:00+00:00",
+      "collected_at": "2026-12-23T12:32:23.985379+00:00"
+    },
+    {
+      "id": "ae2b9eec9625823f",
+      "title": "After 35 years as elected leader, Clay County Commissioner Kevin Campbell retires",
+      "summary": "Campbell has served on the Clay County Commission since 2003. Previously, he was an Oakport Township supervisor from 1991 to 2002.",
+      "url": "https://www.inforum.com/news/moorhead/after-35-years-as-elected-leader-clay-county-commissioner-kevin-campbell-retires",
+      "source": "The Forum of Fargo-Moorhead",
+      "publisher": "The Forum of Fargo-Moorhead",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T11:00:00+00:00",
+      "collected_at": "2026-12-23T12:32:31.323893+00:00"
+    },
+    {
+      "id": "351644e798c627e5",
+      "title": "Is AI teaching us humility or taking away how we learn it? | Column",
+      "summary": "",
+      "url": "https://www.tampabay.com/viewpoints/2026/12/23/ai-medicine-training-doctors-jama/",
+      "source": "Tampa Bay Times",
+      "publisher": "Tampa Bay Times",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T10:45:00+00:00",
+      "collected_at": "2026-12-23T12:31:28.576829+00:00"
+    },
+    {
+      "id": "341de9ddb98e768e",
+      "title": "West Fargo's Early Childhood Special Education program is 'always growing,' principal says",
+      "summary": "ECSE is a program most people likely aren't aware of unless they need it, but Principal Andree Hayes believes it is very impactful for young children with disabilities.",
+      "url": "https://www.inforum.com/news/west-fargo/west-fargos-early-childhood-special-education-program-is-always-growing-principal-says",
+      "source": "The Forum of Fargo-Moorhead",
+      "publisher": "The Forum of Fargo-Moorhead",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T10:45:00+00:00",
+      "collected_at": "2026-12-23T12:32:31.786756+00:00"
+    },
+    {
+      "id": "ae5c61698048ebb0",
+      "title": "Israeli attacks kill at least five people in Gaza",
+      "summary": "Muhammed Fathi al-Hafi, who was due to celebrate his engagement ceremony this week, among those killed.",
+      "url": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "publisher": "Al Jazeera English",
+      "region": "世界",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T10:39:05+00:00",
+      "collected_at": "2026-12-23T12:31:16.382745+00:00"
+    },
+    {
+      "id": "ab7ae91a8378648f",
+      "title": "Wisconsin volleyball's young core turns growing pains into Final Four run",
+      "summary": "Wisconsin volleyball's youthful roster grew through injuries and early challenges to reach the Final Four, setting the stage for a strong 2027 campaign.",
+      "url": "https://madison.com/sports/college/volleyball/article_bb8b5d92-3d49-5177-a72c-1cd51472de67.html",
+      "source": "Wisconsin State Journal",
+      "publisher": "Wisconsin State Journal",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T10:37:00+00:00",
+      "collected_at": "2026-12-23T12:32:24.123595+00:00"
+    },
+    {
+      "id": "cefdec11ce2502e3",
+      "title": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
+      "summary": "Campaigners say they fear for life of Jimmy Lai, who is serving 20-year sentence under Beijing-imposed national security law Campaigners and Conservative politicians have urged the UK government to respond to reports that a jailed Hong Kong media tycoon has been hospitalised. Jimmy Lai, a UK citizen who founded the pro-democracy Apple Daily newspaper, turned 79 in prison two weeks ago. His family and supporters have raised concerns about his health for some time. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital",
+      "source": "The Guardian World",
+      "publisher": "The Guardian World",
+      "region": "世界",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T10:30:22+00:00",
+      "collected_at": "2026-12-23T12:31:18.257401+00:00"
+    },
+    {
+      "id": "ef5a911fe2e7fefb",
+      "title": "Children killed in Pakistani attack on Afghanistan, says Taliban",
+      "summary": "A Pakistani attack in Afghanistan has killed 12 people, mostly women and children, according to the Taliban government.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/children-killed-in-pakistani-attack-on-afghanistan-says-taliban?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "publisher": "Al Jazeera English",
+      "region": "世界",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T10:27:45+00:00",
+      "collected_at": "2026-12-23T12:31:16.451001+00:00"
+    },
+    {
+      "id": "1c27be735308a14c",
+      "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+      "summary": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions China is reportedly considering new rare earth export restrictions, including a possible outright ban, in retaliation over US curbs on its access to advanced AI chips. China is also weighing whether to ​extend its controls to foreign-made chipmaking equipment containing Chinese rare earths, potentially giving it leverage over semiconductor manufacturers worldwide, including in the US. Rare earths are used in technology for a range of industries including carmaking, electronics, renewable energy and defence. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+      "source": "The Guardian World",
+      "publisher": "The Guardian World",
+      "region": "世界",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T10:23:24+00:00",
+      "collected_at": "2026-12-23T12:31:18.383720+00:00"
+    },
+    {
+      "id": "72e55f713dc36bac",
+      "title": "Florida rancher: Our future depends on the land we protect today | Column",
+      "summary": "",
+      "url": "https://www.tampabay.com/viewpoints/2026/12/23/florida-forever-ranch-land-easements-conservation/",
+      "source": "Tampa Bay Times",
+      "publisher": "Tampa Bay Times",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T10:20:00+00:00",
+      "collected_at": "2026-12-23T12:31:28.722958+00:00"
+    },
+    {
+      "id": "c41d11bd9cdb4275",
+      "title": "How Jalen Brown turned 3 practices into a memorable Wisconsin men's basketball debut",
+      "summary": "Three practices and a trip to Nashville were all Jalen Brown had to prepare for a collegiate debut that left his University of Wisconsin men's basketball teammates impressed.",
+      "url": "https://madison.com/sports/college/basketball/men/article_e72c99d6-35d9-505a-9fb7-1f2f16842c30.html",
+      "source": "Wisconsin State Journal",
+      "publisher": "Wisconsin State Journal",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T10:17:00+00:00",
+      "collected_at": "2026-12-23T12:32:24.259325+00:00"
+    },
+    {
+      "id": "94608cd0ce5f0f83",
+      "title": "Nobody high on cheese ever ran over a pedestrian | Column",
+      "summary": "",
+      "url": "https://www.tampabay.com/viewpoints/2026/12/23/nobody-high-cheese-ever-ran-over-pedestrian-column/",
+      "source": "Tampa Bay Times",
+      "publisher": "Tampa Bay Times",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T10:15:00+00:00",
+      "collected_at": "2026-12-23T12:31:29.144012+00:00"
+    },
+    {
+      "id": "fd61b2557bdfe55d",
+      "title": "Area churches offer Christmas Eve, Christmas services",
+      "summary": "Christmas Eve services",
+      "url": "https://www.postandcourier.com/aikenstandard/news/local/area-churches-offer-christmas-eve-christmas-services/article_b4bbb935-6f9f-43bc-99e0-9d3f20eaac84.html",
+      "source": "The Post and Courier",
+      "publisher": "The Post and Courier",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T10:15:00+00:00",
+      "collected_at": "2026-12-23T12:32:19.493470+00:00"
+    },
+    {
+      "id": "a79d57ef517b273a",
+      "title": "Are the US and Israel shifting strategy in the war on Iran?",
+      "summary": "Analysts say sanctions, assassinations and sabotage could become central to efforts to weaken Iran.",
+      "url": "https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "publisher": "Al Jazeera English",
+      "region": "世界",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T10:07:28+00:00",
+      "collected_at": "2026-12-23T12:31:16.673147+00:00"
+    },
+    {
+      "id": "1193e335946d5e16",
+      "title": "US backs Israel on Hamas: Key takeaways from Trump-Eisenkot meeting",
+      "summary": "The US president says he has ‘no immediate plan’ on the Iran war, as he meets the Israeli PM at his Mar-a-Lago estate.",
+      "url": "https://www.aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "publisher": "Al Jazeera English",
+      "region": "世界",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T10:06:54+00:00",
+      "collected_at": "2026-12-23T12:31:16.751329+00:00"
+    },
+    {
+      "id": "1f080c64ee7c8fa3",
+      "title": "Editorial: SC towns need to tighten their rules on credit card use",
+      "summary": "Months of unexamined charges on the South Congaree mayor’s credit card expose serious gaps in local oversight that the tiny Midlands town and lots of other SC governments need to address.",
+      "url": "https://www.postandcourier.com/opinion/editorials/sc-local-governments-tighten-credit-card-policies/article_f15eeeab-8e37-4827-af60-0832a8e084ca.html",
+      "source": "The Post and Courier",
+      "publisher": "The Post and Courier",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T10:05:00+00:00",
+      "collected_at": "2026-12-23T12:32:19.590678+00:00"
+    },
+    {
+      "id": "6ff81d3880aad3a4",
+      "title": "Why Wisconsin volleyball’s latest Final Four run meant so much to former Badgers",
+      "summary": "Wisconsin volleyball’s culture extends well beyond players’ college careers. Three former Badgers share what made watching the program’s latest Final Four run so special.",
+      "url": "https://madison.com/sports/college/volleyball/article_e4af35d1-fb52-58cc-9462-cb177be50e25.html",
+      "source": "Wisconsin State Journal",
+      "publisher": "Wisconsin State Journal",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T10:03:00+00:00",
+      "collected_at": "2026-12-23T12:32:24.398117+00:00"
+    },
+    {
+      "id": "afe9d6dab71af3a7",
+      "title": "5 Madison area high school boys sports stars of the week: Dec. 23 edition",
+      "summary": "A game-winning goal, dominant efforts in net on the ice and a pair of titles on the mat highlighted last week's top efforts. Vote for your favorite performance as Supernova.",
+      "url": "https://madison.com/sports/high-school/article_7cdc5045-275b-4b5a-b09c-76245de44fa2.html",
+      "source": "Wisconsin State Journal",
+      "publisher": "Wisconsin State Journal",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T10:03:00+00:00",
+      "collected_at": "2026-12-23T12:32:24.549309+00:00"
+    },
+    {
+      "id": "ef7e542cdaa177d3",
+      "title": "Farm bill gives Pennsylvania a reprieve from unprecedented Trump administration changes to SNAP",
+      "summary": "Advocates were pleased but added that already-established SNAP cuts are hurting millions.",
+      "url": "https://www.inquirer.com/politics/pennsylvania/farm-bill-snap-pennsylvania-trump-administration-20261223.html",
+      "source": "The Philadelphia Inquirer",
+      "publisher": "The Philadelphia Inquirer",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T10:01:01+00:00",
+      "collected_at": "2026-12-23T12:31:22.495570+00:00"
+    },
+    {
+      "id": "33c4c0d1e423e4e9",
+      "title": "At Laurel Hill Cemetery, only Harry Kalas outdraws Adrian and Paulie from ‘Rocky’",
+      "summary": "Sylvester Stallone left behind Adrian Balboa’s headstone after filming in Philly. Two decades later, fans are still making the pilgrimage to East Falls.",
+      "url": "https://www.inquirer.com/entertainment/movies/rocky-movie-props-adrian-paulie-laurel-hill-cemetery-20261223.html",
+      "source": "The Philadelphia Inquirer",
+      "publisher": "The Philadelphia Inquirer",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T10:01:00+00:00",
+      "collected_at": "2026-12-23T12:31:22.420731+00:00"
+    },
+    {
+      "id": "93544c0f31a9a636",
+      "title": "How Gov. Ron DeSantis eroded LGBTQ+ rights in Florida",
+      "summary": "",
+      "url": "https://www.tampabay.com/news/florida-politics/2026/12/23/how-gov-ron-desantis-eroded-lgbtq-rights-florida/",
+      "source": "Tampa Bay Times",
+      "publisher": "Tampa Bay Times",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T10:00:00+00:00",
+      "collected_at": "2026-12-23T12:31:28.870639+00:00"
+    },
+    {
+      "id": "13cd1fbd8c6bf1fd",
+      "title": "Tournament brings hoops galore to Lowcountry",
+      "summary": "The 2026 Carolina Invitational Tournament Dec. 28-30 should offer basketball fans plenty of exciting action.",
+      "url": "https://www.postandcourier.com/journal-scene/sports/prep_sports/tournament-brings-hoops-galore-to-lowcountry/article_12ed6c7d-e36d-4c98-a79b-b73d1241409d.html",
+      "source": "The Post and Courier",
+      "publisher": "The Post and Courier",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T10:00:00+00:00",
+      "collected_at": "2026-12-23T12:32:19.672126+00:00"
+    },
+    {
+      "id": "7d543a2b4afb4716",
+      "title": "Tournament brings hoops galore to Lowcountry",
+      "summary": "The 2026 Carolina Invitational Tournament Dec. 28-30 should offer basketball fans plenty of exciting action.",
+      "url": "https://www.postandcourier.com/berkeley-independent/sports/prep_sports/tournament-brings-hoops-galore-to-lowcountry/article_1481c09a-477b-4e54-844e-8a784840dc58.html",
+      "source": "The Post and Courier",
+      "publisher": "The Post and Courier",
+      "region": "アメリカ",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T10:00:00+00:00",
+      "collected_at": "2026-12-23T12:32:19.742181+00:00"
+    },
+    {
+      "id": "1fdc7ad8284c9572",
+      "title": "Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire",
+      "summary": "Russia has unleashed deadly strikes on Kyiv and Zaporizhzhia, killing civilians, devastating residential areas",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "publisher": "Al Jazeera English",
+      "region": "世界",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T09:22:23+00:00",
+      "collected_at": "2026-12-23T12:31:16.842749+00:00"
+    },
+    {
       "id": "9bc8f7d63ca55420",
       "title": "Miss Manners: What to do when you suspect you’ve caught someone in a lie",
       "summary": "Advice from Judith Martin, Nicholas Ivor Martin and Jacobina Martin.",
@@ -522,7 +1614,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-23T09:19:00+00:00",
-      "collected_at": "2026-12-23T09:37:05.063311+00:00"
+      "collected_at": "2026-12-23T12:31:33.153676+00:00"
     },
     {
       "id": "7f77a17d939a5314",
@@ -535,7 +1627,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-23T09:17:00+00:00",
-      "collected_at": "2026-12-23T09:37:05.187410+00:00"
+      "collected_at": "2026-12-23T12:31:33.230742+00:00"
     },
     {
       "id": "5c3d1fbf7297cc71",
@@ -548,7 +1640,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-23T09:15:00+00:00",
-      "collected_at": "2026-12-23T09:37:05.268684+00:00"
+      "collected_at": "2026-12-23T12:31:33.303842+00:00"
     },
     {
       "id": "bd4eee544a3fb43a",
@@ -562,6 +1654,19 @@
       "priority": false,
       "published_at": "2026-12-23T09:15:00+00:00",
       "collected_at": "2026-12-23T09:38:03.417898+00:00"
+    },
+    {
+      "id": "267c34e53a2c48d7",
+      "title": "Jake Paul pledges to test ‘titanium jaw’ as barbs fly before Doumbe clash",
+      "summary": "The bout will be Paul’s first since his sixth-round knockout loss to former heavyweight champion Anthony Joshua.",
+      "url": "https://www.aljazeera.com/sports/2026/12/23/jake-paul-pledges-to-test-titanium-jaw-as-barbs-fly-before-doumbe-clash?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "publisher": "Al Jazeera English",
+      "region": "世界",
+      "country": "",
+      "priority": false,
+      "published_at": "2026-12-23T09:11:30+00:00",
+      "collected_at": "2026-12-23T12:31:16.921280+00:00"
     },
     {
       "id": "411e0b292e543415",
@@ -678,7 +1783,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-23T08:42:43+00:00",
-      "collected_at": "2026-12-23T09:36:35.697472+00:00"
+      "collected_at": "2026-12-23T12:31:16.996780+00:00"
     },
     {
       "id": "1e049217b42352e1",
@@ -691,7 +1796,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-23T08:33:21+00:00",
-      "collected_at": "2026-12-23T09:36:35.899164+00:00"
+      "collected_at": "2026-12-23T12:31:17.124361+00:00"
     },
     {
       "id": "c8d8a8ac34719316",
@@ -795,7 +1900,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-23T07:55:34+00:00",
-      "collected_at": "2026-12-23T09:36:36.072149+00:00"
+      "collected_at": "2026-12-23T12:31:17.194223+00:00"
     },
     {
       "id": "df182080b402abc7",
@@ -808,7 +1913,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-23T07:55:25+00:00",
-      "collected_at": "2026-12-23T09:36:36.241529+00:00"
+      "collected_at": "2026-12-23T12:31:17.268984+00:00"
     },
     {
       "id": "d7e4d501cd56887a",
@@ -1107,7 +2212,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-23T06:21:14+00:00",
-      "collected_at": "2026-12-23T09:37:00.948128+00:00"
+      "collected_at": "2026-12-23T12:31:29.913837+00:00"
     },
     {
       "id": "88ab18b7d1c374c8",
@@ -1146,7 +2251,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-23T06:00:00+00:00",
-      "collected_at": "2026-12-23T09:38:20.057878+00:00"
+      "collected_at": "2026-12-23T12:32:21.181004+00:00"
     },
     {
       "id": "8c14205f511e1d20",
@@ -1159,7 +2264,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-23T06:00:00+00:00",
-      "collected_at": "2026-12-23T09:38:20.262059+00:00"
+      "collected_at": "2026-12-23T12:32:21.231654+00:00"
     },
     {
       "id": "6b2dd8f8bcb49840",
@@ -1172,7 +2277,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-23T06:00:00+00:00",
-      "collected_at": "2026-12-23T09:38:20.415708+00:00"
+      "collected_at": "2026-12-23T12:32:21.321128+00:00"
     },
     {
       "id": "b880acd2a70d764d",
@@ -1185,7 +2290,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-23T06:00:00+00:00",
-      "collected_at": "2026-12-23T09:38:20.525172+00:00"
+      "collected_at": "2026-12-23T12:32:21.447459+00:00"
     },
     {
       "id": "e64bb2374fcc2416",
@@ -1198,7 +2303,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-23T06:00:00+00:00",
-      "collected_at": "2026-12-23T09:38:20.644258+00:00"
+      "collected_at": "2026-12-23T12:32:21.551625+00:00"
     },
     {
       "id": "4137ec640a51c697",
@@ -1211,7 +2316,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-23T06:00:00+00:00",
-      "collected_at": "2026-12-23T09:38:20.775266+00:00"
+      "collected_at": "2026-12-23T12:32:21.589404+00:00"
     },
     {
       "id": "f9a05cfa4e03bcb8",
@@ -1224,7 +2329,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-23T06:00:00+00:00",
-      "collected_at": "2026-12-23T09:38:20.913587+00:00"
+      "collected_at": "2026-12-23T12:32:21.621382+00:00"
     },
     {
       "id": "8fb32c8b1fe79311",
@@ -1237,7 +2342,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-23T06:00:00+00:00",
-      "collected_at": "2026-12-23T09:38:21.085479+00:00"
+      "collected_at": "2026-12-23T12:32:21.664550+00:00"
     },
     {
       "id": "96fc4a96614cd063",
@@ -1250,7 +2355,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-23T06:00:00+00:00",
-      "collected_at": "2026-12-23T09:38:21.223153+00:00"
+      "collected_at": "2026-12-23T12:32:21.762579+00:00"
     },
     {
       "id": "3924e909181995b0",
@@ -1276,7 +2381,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-23T05:20:50+00:00",
-      "collected_at": "2026-12-23T09:37:01.111897+00:00"
+      "collected_at": "2026-12-23T12:31:30.392162+00:00"
     },
     {
       "id": "7b12f22d00c8ad48",
@@ -1302,7 +2407,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-23T05:14:13+00:00",
-      "collected_at": "2026-12-23T09:37:01.286873+00:00"
+      "collected_at": "2026-12-23T12:31:30.560853+00:00"
     },
     {
       "id": "283682ccc5f6d639",
@@ -1341,7 +2446,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-23T05:01:56+00:00",
-      "collected_at": "2026-12-23T09:37:01.454599+00:00"
+      "collected_at": "2026-12-23T12:31:30.727629+00:00"
     },
     {
       "id": "11f32fb624a88fac",
@@ -1354,7 +2459,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-23T05:01:43+00:00",
-      "collected_at": "2026-12-23T09:37:01.617429+00:00"
+      "collected_at": "2026-12-23T12:31:30.926881+00:00"
     },
     {
       "id": "e5f0597064fa3b3b",
@@ -1367,7 +2472,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-23T05:01:27+00:00",
-      "collected_at": "2026-12-23T09:37:01.962916+00:00"
+      "collected_at": "2026-12-23T12:31:31.089076+00:00"
     },
     {
       "id": "7db4829635fc0df2",
@@ -1380,7 +2485,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-23T05:01:12+00:00",
-      "collected_at": "2026-12-23T09:37:02.134622+00:00"
+      "collected_at": "2026-12-23T12:31:31.247818+00:00"
     },
     {
       "id": "1f62eca31604afb5",
@@ -1393,7 +2498,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-23T05:00:59+00:00",
-      "collected_at": "2026-12-23T09:37:02.310703+00:00"
+      "collected_at": "2026-12-23T12:31:31.402335+00:00"
     },
     {
       "id": "6d7884bd78b12d26",
@@ -1406,7 +2511,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-23T05:00:46+00:00",
-      "collected_at": "2026-12-23T09:37:02.478275+00:00"
+      "collected_at": "2026-12-23T12:31:31.550799+00:00"
     },
     {
       "id": "0c5c219d19b1bbdf",
@@ -1419,7 +2524,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-23T05:00:33+00:00",
-      "collected_at": "2026-12-23T09:37:02.649750+00:00"
+      "collected_at": "2026-12-23T12:31:31.752473+00:00"
     },
     {
       "id": "fbf7bbe3008e013b",
@@ -1432,7 +2537,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-23T05:00:19+00:00",
-      "collected_at": "2026-12-23T09:37:02.837519+00:00"
+      "collected_at": "2026-12-23T12:31:31.928145+00:00"
     },
     {
       "id": "18afcf61336c575c",
@@ -1630,19 +2735,6 @@
       "collected_at": "2026-12-23T06:35:52.648937+00:00"
     },
     {
-      "id": "9271772aa2e03d58",
-      "title": "Mullen’s 22 points leads Bishop Gorman to Tarkanian Classic title — PHOTOS",
-      "summary": "Canon Mullen led Bishop Gorman in scoring Tuesday to help the Gaels beat one of the top teams from Virginia and win the Tarkanian Classic Dawg Platinum bracket final.",
-      "url": "https://www.reviewjournal.com/nevada-preps/mullens-22-points-leads-bishop-gorman-to-tarkanian-classic-title-photos-3930493/",
-      "source": "Las Vegas Review-Journal",
-      "publisher": "Las Vegas Review-Journal",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-23T04:34:31+00:00",
-      "collected_at": "2026-12-23T09:37:02.993122+00:00"
-    },
-    {
       "id": "62de0d208fd7bae1",
       "title": "Clint Eastwood dead at 96",
       "summary": "Clint Eastwood, the Hollywood actor and Oscar-winning director has died at 96.",
@@ -1656,84 +2748,6 @@
       "collected_at": "2026-12-23T06:35:52.722524+00:00"
     },
     {
-      "id": "6866ef5daa29313b",
-      "title": "Struggling Westside grocery store gets $50K donation",
-      "summary": "Mario Berlanga, the namesake of Mario’s Westside Market, got word from the Las Vegas Grand Prix that a donation was coming. He was surprised by the $50,000 contribution.",
-      "url": "https://www.reviewjournal.com/local/local-las-vegas/struggling-westside-grocery-store-gets-50k-donation-3930484/",
-      "source": "Las Vegas Review-Journal",
-      "publisher": "Las Vegas Review-Journal",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-23T04:31:07+00:00",
-      "collected_at": "2026-12-23T06:36:10.606105+00:00"
-    },
-    {
-      "id": "ffa74b72d5a4c782",
-      "title": "Clint Eastwood's complicated, colorful political history in California",
-      "summary": "In an industry dominated by Democrats, legendary actor Clint Eastwood, who died Tuesday, pirouetted across party lines.",
-      "url": "https://www.latimes.com/california/story/2026-12-22/clint-eastwoods-complicated-colorful-political-history-in-california",
-      "source": "Los Angeles Times",
-      "publisher": "Los Angeles Times",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-23T04:17:58+00:00",
-      "collected_at": "2026-12-23T09:36:39.556408+00:00"
-    },
-    {
-      "id": "e9e7d48225b39366",
-      "title": "Clint Eastwood, tough-guy movie star and Oscar-winning director, dies at 96",
-      "summary": "FILE &#8211; Clint Eastwood poses for a portrait Monday, Oct. 11, 2010 in New York. (AP Photo/Victoria Will, File) \" data-image-caption=\" Clint Eastwood poses for a portrait in New York in October 2010. (Victoria Will/AP Photograph) \" data-large-file=\"https://www.pressherald.com/wp-content/uploads/sites/4/2026/12/AP26357065100839.jpg?w=780\" /> A television actor in the 1950s, a movie star since the 1960s, Eastwood was among an elite group who left indelible legacies on both sides of the camera.",
-      "url": "https://www.pressherald.com/2026/12/22/clint-eastwood-tough-guy-movie-star-and-oscar-winning-director-dies-at-96/",
-      "source": "Portland Press Herald",
-      "publisher": "Portland Press Herald",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-23T03:37:54+00:00",
-      "collected_at": "2026-12-23T09:38:49.582273+00:00"
-    },
-    {
-      "id": "f8dc5661249d6bbd",
-      "title": "Bam Margera arrested for alleged DUI in Florida",
-      "summary": "Brandon Cole “Bam” Margera, 47, was allegedly found in the driver’s seat of a Hummer at a Circle K store and police officers “observed signs of impairment.\"",
-      "url": "https://www.inquirer.com/crime/bam-margera-florida-dui-arrest-20261222.html",
-      "source": "The Philadelphia Inquirer",
-      "publisher": "The Philadelphia Inquirer",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-23T03:24:03+00:00",
-      "collected_at": "2026-12-23T09:36:43.027009+00:00"
-    },
-    {
-      "id": "c555b52ed9ba73e2",
-      "title": "3 things that stood out from Wisconsin men's basketball's dominant win over Purdue Fort Wayne",
-      "summary": "The University of Wisconsin men's basketball team didn't have a letdown after their big nonconference win on Saturday, as they cruised to a victory over Purdue Fort Wayne on Tuesday.",
-      "url": "https://madison.com/sports/college/basketball/men/article_c0d31ae4-2cbf-57d0-90f5-75a723e0d13e.html",
-      "source": "Wisconsin State Journal",
-      "publisher": "Wisconsin State Journal",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-23T03:23:00+00:00",
-      "collected_at": "2026-12-23T09:38:26.074799+00:00"
-    },
-    {
-      "id": "6101f953cb85dca7",
-      "title": "Blues sweep four-game road trip by beating Lightning 2-1 in shootout",
-      "summary": "With a 2-1 shootout win over the Lightning on Tuesday night, the Blues swept their four-game road trip and entered the NHL's Christmas break as one of the hottest teams in the league.",
-      "url": "https://www.stltoday.com/sports/professional/nhl/blues/article_d86daa2f-0094-4165-a6c3-ee94748841d6.html",
-      "source": "St. Louis Post-Dispatch",
-      "publisher": "St. Louis Post-Dispatch",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-23T03:15:00+00:00",
-      "collected_at": "2026-12-23T06:36:00.896873+00:00"
-    },
-    {
       "id": "8904d24283cdd927",
       "title": "Plane’s dicey landing in Las Vegas",
       "summary": "A United Airlines plane has had a near miss in Las Vegas as strong winds forced it to abort its landing.",
@@ -1745,58 +2759,6 @@
       "priority": false,
       "published_at": "2026-12-23T03:10:49+00:00",
       "collected_at": "2026-12-23T06:35:52.790282+00:00"
-    },
-    {
-      "id": "f9d1f79d6aa95fae",
-      "title": "After Sea-Tac ICE arrests, lawyers and activists eye holiday travel season",
-      "summary": "Some advocates are demanding the end of immigration enforcement operations at the Sea-Tac airport while immigration lawyers urge caution to noncitizens planning to travel during the holidays.",
-      "url": "https://www.adn.com/nation-world/2026/12/22/after-sea-tac-ice-arrests-lawyers-and-activists-eye-holiday-travel-season/",
-      "source": "Anchorage Daily News",
-      "publisher": "Anchorage Daily News",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-23T03:05:15+00:00",
-      "collected_at": "2026-12-23T09:37:05.782552+00:00"
-    },
-    {
-      "id": "eebc12919b61ce81",
-      "title": "Recycler built a 'wall of trash' on private Antelope Valley land, prosecutor says",
-      "summary": "The site contains 'tens of thousands of cubic yards of illegally dumped debris,' with trash dozens of feet high, the district attorney's office said.",
-      "url": "https://www.latimes.com/california/story/2026-12-22/recycler-built-wall-of-trash-on-private-antelope-valley-land-prosecutor-says",
-      "source": "Los Angeles Times",
-      "publisher": "Los Angeles Times",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-23T03:03:59+00:00",
-      "collected_at": "2026-12-23T09:36:39.673320+00:00"
-    },
-    {
-      "id": "cd22eb91bdfcea51",
-      "title": "Former College of Charleston coach, player triumphant in return to TD Arena",
-      "summary": "After guiding the College of Charleston basketball program for two seasons, Chris Mack took a job at South Florida. On Tuesday, Mack returned to TD Arena for the first time, leaving with a victory.",
-      "url": "https://www.postandcourier.com/sports/cofc/college-of-charleston-south-florida-chris-mack-returns/article_7678a3e7-5e2c-47e6-b597-f82aaeb92cf7.html",
-      "source": "The Post and Courier",
-      "publisher": "The Post and Courier",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-23T03:00:00+00:00",
-      "collected_at": "2026-12-23T09:38:13.980510+00:00"
-    },
-    {
-      "id": "110b3eb595be87de",
-      "title": "Raiders QB Mendoza now has path to rookie of year, other lessons learned from 5th start",
-      "summary": "Here are some lessons from Fernando Mendoza’s fifth NFL start, including why he now has a chance to win rookie of the year award.",
-      "url": "https://www.reviewjournal.com/sports/raiders/raiders-qb-mendoza-now-has-path-to-rookie-of-year-other-lessons-learned-from-5th-start-3930463/",
-      "source": "Las Vegas Review-Journal",
-      "publisher": "Las Vegas Review-Journal",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-23T02:58:01+00:00",
-      "collected_at": "2026-12-23T03:35:06.356632+00:00"
     },
     {
       "id": "5d256432a9c3f173",
@@ -1825,227 +2787,6 @@
       "collected_at": "2026-12-23T06:35:52.930053+00:00"
     },
     {
-      "id": "42880dc432d1bfea",
-      "title": "Mizzou men's hoops snaps losing streak, overpowering Chicago State",
-      "summary": "The Tigers' win over the Cougars reminds them how victory tastes but will do little to improve the optics of an 8-6 record at the end of nonconference play.",
-      "url": "https://www.stltoday.com/sports/college/mizzou/article_55aa81cb-1c6a-4c98-b612-2749d75d57d5.html",
-      "source": "St. Louis Post-Dispatch",
-      "publisher": "St. Louis Post-Dispatch",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-23T02:50:00+00:00",
-      "collected_at": "2026-12-23T06:36:00.967540+00:00"
-    },
-    {
-      "id": "012386e5f48c7ebf",
-      "title": "RJ sports reporter Sam Gordon’s most memorable stories of 2026",
-      "summary": "Review-Journal reporter Sam Gordon spent the year covering the Las Vegas Raiders, boxing and basketball. Here are five of his favorite stories from 2026.",
-      "url": "https://www.reviewjournal.com/sports/raiders/rj-sports-reporter-sam-gordons-most-memorable-stories-of-2026-3930448/",
-      "source": "Las Vegas Review-Journal",
-      "publisher": "Las Vegas Review-Journal",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-23T02:39:34+00:00",
-      "collected_at": "2026-12-23T03:35:06.563997+00:00"
-    },
-    {
-      "id": "a560ddcf592946cd",
-      "title": "Golden Knights defenseman to miss game vs. Ducks with injury",
-      "summary": "Defenseman Rasmus Andersson will miss the Golden Knights’ game on Tuesday against Anaheim with a lower-body injury.",
-      "url": "https://www.reviewjournal.com/sports/goldenknights/golden-knights-defenseman-to-miss-game-vs-ducks-with-injury-3930444/",
-      "source": "Las Vegas Review-Journal",
-      "publisher": "Las Vegas Review-Journal",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-23T02:38:33+00:00",
-      "collected_at": "2026-12-23T03:35:06.738825+00:00"
-    },
-    {
-      "id": "b847e7b059737668",
-      "title": "Power back on for 350K after Seattle snowstorm; about 80K to go",
-      "summary": "Utility crews continued working through the day and overnight Tuesday to restore power to just under 80,000 customers across the Puget Sound region.",
-      "url": "https://www.seattletimes.com/seattle-news/weather/power-back-on-for-350k-after-seattle-snowstorm-about-80k-to-go/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_seattle-news",
-      "source": "The Seattle Times",
-      "publisher": "The Seattle Times",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-23T02:34:58+00:00",
-      "collected_at": "2026-12-23T03:34:49.659996+00:00"
-    },
-    {
-      "id": "04c2cbf8b27275d8",
-      "title": "Hawaii Bowl might be the last time ‘Jet’ Thomas flies for UNLV",
-      "summary": "Jai’Den “Jet” Thomas, the Rebels’ star running back, will have a big decision to make about his future following the Hawaii Bowl.",
-      "url": "https://www.reviewjournal.com/sports/unlv/unlv-football/hawaii-bowl-might-be-the-last-time-jet-thomas-flies-for-unlv-3930437/",
-      "source": "Las Vegas Review-Journal",
-      "publisher": "Las Vegas Review-Journal",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-23T02:30:05+00:00",
-      "collected_at": "2026-12-23T03:35:06.931306+00:00"
-    },
-    {
-      "id": "9ec09401f3be23dc",
-      "title": "Philly nonprofit founder pleads guilty to defrauding her organization of $1.1 million",
-      "summary": "Michelle Anne Simmons, founder and CEO of Why Not Prosper, was charged earlier this month with two counts of wire fraud.",
-      "url": "https://www.inquirer.com/crime/michelle-anne-simmons-why-not-prosper-federal-charges-wire-fraud-guilty-20261222.html",
-      "source": "The Philadelphia Inquirer",
-      "publisher": "The Philadelphia Inquirer",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-23T02:25:56+00:00",
-      "collected_at": "2026-12-23T09:36:43.116074+00:00"
-    },
-    {
-      "id": "aae0bbd9a4bf3444",
-      "title": "Clint Eastwood, actor and Oscar-winning director, dies at 96",
-      "summary": "",
-      "url": "https://www.tampabay.com/life-culture/arts/movies/2026/12/22/clint-eastwood-actor-oscar-winning-director-dies-96/",
-      "source": "Tampa Bay Times",
-      "publisher": "Tampa Bay Times",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-23T02:23:49+00:00",
-      "collected_at": "2026-12-23T09:36:56.805791+00:00"
-    },
-    {
-      "id": "ee675532a4aad115",
-      "title": "Clint Eastwood, 'Dirty Harry' icon, Oscar-winning director, dies at 96",
-      "summary": "Clint Eastwood, the actor, filmmaker and leathery tough guy who brought legendary movie roles like \"Dirty Harry\" Callahan and the Man With No Name to life, has died at 96.",
-      "url": "https://www.stltoday.com/life-entertainment/nation-world/movies-tv/article_e93473a1-2730-5d49-9f43-7967d5772998.html",
-      "source": "St. Louis Post-Dispatch",
-      "publisher": "St. Louis Post-Dispatch",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-23T02:23:00+00:00",
-      "collected_at": "2026-12-23T06:36:01.093249+00:00"
-    },
-    {
-      "id": "343e98d5517be13f",
-      "title": "Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96",
-      "summary": "Clint Eastwood, who defined movie-screen machismo portraying steely characters such as Dirty Harry and “the Man with No Name” before becoming an Oscar-winning director, has died at the age of 96.",
-      "url": "https://www.staradvertiser.com/2026/12/22/breaking-news/clint-eastwood-famed-tough-guy-actor-and-oscar-winning-director-dies-at-96/",
-      "source": "Honolulu Star-Advertiser",
-      "publisher": "Honolulu Star-Advertiser",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-23T02:19:00+00:00",
-      "collected_at": "2026-12-23T09:37:03.571328+00:00"
-    },
-    {
-      "id": "83cd2c152506fa80",
-      "title": "Alaska and Hawaiian Airlines pilots reject contract after lengthy negotiations",
-      "summary": "The tentative agreement would have brought the unionized pilots at both airlines under the same contract for the first time since Alaska acquired Hawaiian in 2024.",
-      "url": "https://www.adn.com/alaska-news/aviation/2026/12/22/alaska-and-hawaiian-airlines-pilots-reject-contract-after-lengthy-negotiations/",
-      "source": "Anchorage Daily News",
-      "publisher": "Anchorage Daily News",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-23T02:12:41+00:00",
-      "collected_at": "2026-12-23T09:37:06.746930+00:00"
-    },
-    {
-      "id": "dbaa509e4d138bd0",
-      "title": "Pokémon cards worth tens of thousands swiped overnight. 'All the crooks are going' for them",
-      "summary": "Tens of thousands of dollars' worth of Pokémon cards were stolen in a pair of overnight break-ins at Southern California collectible shops.",
-      "url": "https://www.latimes.com/california/story/2026-12-22/pokemon-cards-worth-tens-of-thousands-swiped-in-socal-break-ins",
-      "source": "Los Angeles Times",
-      "publisher": "Los Angeles Times",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-23T02:11:37+00:00",
-      "collected_at": "2026-12-23T09:36:39.802313+00:00"
-    },
-    {
-      "id": "47707f59389aa325",
-      "title": "Clint Eastwood, iconic movie star and Oscar-winning director, dies at 96",
-      "summary": "Eastwood’s death was announced by Susie Arons, a family spokesperson, on Tuesday evening in a statement. It said the actor died on his ranch in Carmel, California, the seaside town where he once served as mayor.",
-      "url": "https://www.reviewjournal.com/news/nation-and-world/clint-eastwood-iconic-movie-star-and-oscar-winning-director-dies-at-96-3930428/",
-      "source": "Las Vegas Review-Journal",
-      "publisher": "Las Vegas Review-Journal",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-23T02:10:42+00:00",
-      "collected_at": "2026-12-23T03:35:07.549347+00:00"
-    },
-    {
-      "id": "fd945a5ebd9cf6e9",
-      "title": "Clint Eastwood, iconic movie star and Oscar-winning director, dies at 96",
-      "summary": "A television actor in the 1950s, a movie star since the 1960s, Eastwood was among an elite group who left indelible legacies on both sides of the camera.",
-      "url": "https://www.bangordailynews.com/2026/12/22/nation/clint-eastwood-dies-at-96/",
-      "source": "Bangor Daily News",
-      "publisher": "Bangor Daily News",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-23T02:10:00+00:00",
-      "collected_at": "2026-12-23T09:38:21.333561+00:00"
-    },
-    {
-      "id": "6fd809d62dbac08f",
-      "title": "Clint Eastwood, Hollywood giant and Oscar-winning director, dies at 96",
-      "summary": "A movie star since the 1960s, Eastwood was among an elite group who left indelible legacies on both sides of the camera.",
-      "url": "https://www.adn.com/arts/film-tv/2026/12/22/clint-eastwood-hollywood-giant-and-oscar-winning-director-dies-at-96/",
-      "source": "Anchorage Daily News",
-      "publisher": "Anchorage Daily News",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-23T02:06:34+00:00",
-      "collected_at": "2026-12-23T09:37:06.569717+00:00"
-    },
-    {
-      "id": "37a390596292dd48",
-      "title": "DHS reportedly fires ICE agent who killed Biddeford man",
-      "summary": "David Michael Brouillette, right, seen in a screenshot from contributed video, has been fired by Immigration and Customs Enforcement, The New York Times reported Tuesday. \" data-large-file=\"https://www.pressherald.com/wp-content/uploads/sites/4/2026/07/David_Brouillette.jpg?w=424\" /> David Brouillette shot and killed Johan Sebastián Durán Guerrero in Biddeford in July.",
-      "url": "https://www.pressherald.com/2026/12/22/dhs-reportedly-fires-ice-agent-who-killed-biddeford-man/",
-      "source": "Portland Press Herald",
-      "publisher": "Portland Press Herald",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-23T02:05:37+00:00",
-      "collected_at": "2026-12-23T09:38:49.642036+00:00"
-    },
-    {
-      "id": "b6331553e0c01aec",
-      "title": "Taxpayer-funded housing promised these veterans stability. They got hardship instead, lawsuit says",
-      "summary": "Veterans in a housing complex near Exposition Park claim in a lawsuit their building has fallen into disrepair with no relief in sight.",
-      "url": "https://www.latimes.com/california/story/2026-12-22/veterans-housing-lawsuit",
-      "source": "Los Angeles Times",
-      "publisher": "Los Angeles Times",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-23T02:03:17+00:00",
-      "collected_at": "2026-12-23T09:36:39.924803+00:00"
-    },
-    {
-      "id": "c1f0e0b26a905c0f",
-      "title": "How old do kids have to be to stay home alone in Wisconsin? What the law says",
-      "summary": "With winter break approaching, parents facing child care challenges may wonder whether their children are ready for more independence.",
-      "url": "https://madison.com/news/state-regional/article_ad4db299-6617-58e0-82aa-c59899a069f0.html",
-      "source": "Wisconsin State Journal",
-      "publisher": "Wisconsin State Journal",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-23T02:00:00+00:00",
-      "collected_at": "2026-12-23T09:38:26.519334+00:00"
-    },
-    {
       "id": "b8fab67589a852dc",
       "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
       "summary": "US president says there is no immediate plan for military action on Iran after meeting Israel's new prime minister.",
@@ -2057,32 +2798,6 @@
       "priority": false,
       "published_at": "2026-12-23T01:49:45+00:00",
       "collected_at": "2026-12-23T06:35:53.003844+00:00"
-    },
-    {
-      "id": "345d49da685e937f",
-      "title": "Teenager charged as adult in killing of father at Mat-Su lake",
-      "summary": "The 16-year-old pleaded not guilty to murder charges in the death of former Alaska Wildlife Trooper Daniel Gunderson, who was killed in September near a Mat-Su lake.",
-      "url": "https://www.adn.com/alaska-news/crime-courts/2026/12/22/teenager-charged-as-adult-in-killing-of-father-at-mat-su-lake/",
-      "source": "Anchorage Daily News",
-      "publisher": "Anchorage Daily News",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-23T01:49:07+00:00",
-      "collected_at": "2026-12-23T09:37:06.654390+00:00"
-    },
-    {
-      "id": "121fc6284b9047b8",
-      "title": "ICE agent who fatally shot Biddeford man has been fired",
-      "summary": "David Brouillette was fired for improperly accessing government databases for personal use, according to the New York Times.",
-      "url": "https://www.bangordailynews.com/2026/12/22/york/york-police-courts/ice-agent-who-fatally-shot-biddeford-man-fired/",
-      "source": "Bangor Daily News",
-      "publisher": "Bangor Daily News",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-23T01:49:00+00:00",
-      "collected_at": "2026-12-23T09:38:21.482086+00:00"
     },
     {
       "id": "b52955ccf4d5da2c",
@@ -2098,45 +2813,6 @@
       "collected_at": "2026-12-23T03:34:45.781476+00:00"
     },
     {
-      "id": "796321f814ea9653",
-      "title": "U.S. consumer confidence slumps after post-election bump with anxiety over jobs, inflation persistent",
-      "summary": "The Conference Board said that its consumer confidence index fell 10.2 points to 92.2 this month, wiping out nearly all of November’s gain.",
-      "url": "https://www.adn.com/business-economy/2026/12/22/us-consumer-confidence-slumps-after-post-election-bump-with-anxiety-over-jobs-inflation-persistent/",
-      "source": "Anchorage Daily News",
-      "publisher": "Anchorage Daily News",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-23T01:32:35+00:00",
-      "collected_at": "2026-12-23T06:36:13.031569+00:00"
-    },
-    {
-      "id": "287b3d47fc267e92",
-      "title": "Feds and 2 states sue Roblox, accusing the popular game of deceiving parents that it is safe for kids",
-      "summary": "In their lawsuit, the FTC and two states say children and teens have been exploited by adult predators while the game’s makers deceived parents about their ability to protect children.",
-      "url": "https://www.adn.com/business-economy/2026/12/22/feds-and-2-states-sue-roblox-accusing-the-popular-game-of-deceiving-parents-that-it-is-safe-for-kids/",
-      "source": "Anchorage Daily News",
-      "publisher": "Anchorage Daily News",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-23T01:29:44+00:00",
-      "collected_at": "2026-12-23T06:36:13.104066+00:00"
-    },
-    {
-      "id": "4abd41f8bd40ea12",
-      "title": "Trump says he and Israel's Eisenkot have ‘no immediate plan’ for new military action against Iran",
-      "summary": "Eisenkot was looking to get on solid footing with Trump during the sit-down at the president’s home at the Mar-a-Lago private resort. It was the leaders’ first face-to-face engagement.",
-      "url": "https://www.inquirer.com/news/nation-world/trump-israel-prime-minister-eisenkot-20261222.html",
-      "source": "The Philadelphia Inquirer",
-      "publisher": "The Philadelphia Inquirer",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-23T01:26:47+00:00",
-      "collected_at": "2026-12-23T09:36:43.200250+00:00"
-    },
-    {
       "id": "719b775c1ca1febb",
       "title": "Eisenkot thanks ‘best friend of Israel’ Trump",
       "summary": "Israel's new Prime Minister Gadi Eisenkot says he’s ‘appreciative’ of US President Donald Trump's support.",
@@ -2150,19 +2826,6 @@
       "collected_at": "2026-12-23T03:34:45.852669+00:00"
     },
     {
-      "id": "7410173ea9d50617",
-      "title": "Milwaukee Bucks fire GM Jon Horst after NBA penalties",
-      "summary": "The Bucks fired general manager Jon Horst following NBA sanctions for salary cap circumvention, ending a tenure marked by a championship and recent personnel struggles.",
-      "url": "https://madison.com/sports/professional/nba/bucks/article_d9380074-1ca6-5a48-9897-1f8a4668ed89.html",
-      "source": "Wisconsin State Journal",
-      "publisher": "Wisconsin State Journal",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-23T01:13:00+00:00",
-      "collected_at": "2026-12-23T09:38:26.968812+00:00"
-    },
-    {
       "id": "d2872f76a03bdd0c",
       "title": "US homeland security orders Somali refugees to leave country or be deported",
       "summary": "Department, led by Markwayne Mullin, said Somali nationals had until 15 February to leave The Department of Homeland Security has ordered Somali refugees to leave the country by 15 February, or face deportation. Markwayne Mullin, homeland security secretary, said in a social media post on Tuesday: “Somali nationals ​with refugee status have until February 15th to self-deport, collect $3,000 and a free flight home, or face immediate deportation and ​removal.” Continue reading...",
@@ -2173,33 +2836,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-23T00:55:17+00:00",
-      "collected_at": "2026-12-23T09:36:38.011937+00:00"
-    },
-    {
-      "id": "69cd9a35edf73534",
-      "title": "Belfast Area High School principal resigns",
-      "summary": "Superintendent Elizabeth “Liz” Ridgeway said the district will seek an interim principal for the rest of the 2026-27 school year.",
-      "url": "https://www.bangordailynews.com/2026/12/22/midcoast/midcoast-education/belfast-area-high-school-principal-jeff-lovejoy-resigns/",
-      "source": "Bangor Daily News",
-      "publisher": "Bangor Daily News",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-23T00:52:00+00:00",
-      "collected_at": "2026-12-23T09:38:21.626855+00:00"
-    },
-    {
-      "id": "478a4e1d384ee493",
-      "title": "The Holidays Can Intensify Domestic Abuse. Here’s How You Can Help",
-      "summary": "SPONSORED: The holiday season can intensify domestic violence dynamics. Here’s how to help a loved one when you notice the warning signs.",
-      "url": "https://www.adn.com/sponsored-content/2026/12/22/the-holidays-can-intensify-domestic-abuse-heres-how-you-can-help/",
-      "source": "Anchorage Daily News",
-      "publisher": "Anchorage Daily News",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-23T00:48:55+00:00",
-      "collected_at": "2026-12-23T06:36:13.829668+00:00"
+      "collected_at": "2026-12-23T12:31:17.369703+00:00"
     },
     {
       "id": "df3bd0d5ba7f4fff",
@@ -2225,33 +2862,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-23T00:44:34+00:00",
-      "collected_at": "2026-12-23T09:36:38.614264+00:00"
-    },
-    {
-      "id": "7da41077dad218f7",
-      "title": "Dilworth preschoolers play Santa for their 'grandfriends' at Serenity Assisted Living",
-      "summary": "Preschoolers at delivered gifts from the Resident Tree to neighbors at Serenity Assisted Living on Tuesday.",
-      "url": "https://www.inforum.com/news/minnesota/dilworth-preschoolers-play-santa-for-their-grandfriends-at-serenity-assisted-living",
-      "source": "The Forum of Fargo-Moorhead",
-      "publisher": "The Forum of Fargo-Moorhead",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-23T00:44:05+00:00",
-      "collected_at": "2026-12-23T09:38:38.901022+00:00"
-    },
-    {
-      "id": "79bcd3fcf47de39e",
-      "title": "Nevada OSHA concludes probe into slain Las Vegas employee without citations against the city",
-      "summary": "The Nevada Occupational Safety and Health Administration concluded its investigation into the workplace shooting death of a Las Vegas employee without issuing the city any citations or making recommendations, Mayor Shelley Berkley said.",
-      "url": "https://www.reviewjournal.com/crime/shootings/nevada-osha-concludes-probe-into-slain-las-vegas-employee-without-citations-against-the-city-3930413/",
-      "source": "Las Vegas Review-Journal",
-      "publisher": "Las Vegas Review-Journal",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-23T00:41:32+00:00",
-      "collected_at": "2026-12-23T03:35:07.733806+00:00"
+      "collected_at": "2026-12-23T12:31:17.686457+00:00"
     },
     {
       "id": "f3274dff81c8affe",
@@ -2264,46 +2875,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-23T00:36:26+00:00",
-      "collected_at": "2026-12-23T09:36:27.634131+00:00"
-    },
-    {
-      "id": "512837c03d479445",
-      "title": "'This is for my dad': North Dakota man finishes degree 50 years after leaving UND to farm",
-      "summary": "With tutoring from his wife, Bart Schott of Kulm, North Dakota, finished his final two classes and graduated 50 years later.",
-      "url": "https://www.inforum.com/news/north-dakota/this-is-for-my-dad-north-dakota-man-finishes-degree-50-years-after-leaving-und-to-farm",
-      "source": "The Forum of Fargo-Moorhead",
-      "publisher": "The Forum of Fargo-Moorhead",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-23T00:35:42+00:00",
-      "collected_at": "2026-12-23T09:38:40.118257+00:00"
-    },
-    {
-      "id": "56d4000630b1e19f",
-      "title": "Luxury brand sues Laughlin casino over alleged counterfeit bag giveaway",
-      "summary": "A luxury fashion brand is suing a Laughlin casino after conducting two giveaways for what they said were counterfeit bags and items.",
-      "url": "https://www.reviewjournal.com/business/luxury-brand-sues-laughlin-casino-over-alleged-counterfeit-bag-giveaway-3930407/",
-      "source": "Las Vegas Review-Journal",
-      "publisher": "Las Vegas Review-Journal",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-23T00:34:16+00:00",
-      "collected_at": "2026-12-23T03:35:07.906921+00:00"
-    },
-    {
-      "id": "f79ef2e674f23a28",
-      "title": "Former KPRC personality left Houston for love. It didn't go as planned.",
-      "summary": "Melanie Camp is chronicling an unexpected European adventure with her Chihuahua.",
-      "url": "https://www.chron.com/news/houston-texas/article/melanie-camp-houston-life-heartbreak-tour-22593882.php",
-      "source": "Houston Chronicle",
-      "publisher": "Houston Chronicle",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-23T00:30:01+00:00",
-      "collected_at": "2026-12-23T09:36:40.668574+00:00"
+      "collected_at": "2026-12-23T12:31:11.517644+00:00"
     },
     {
       "id": "dc75a281135a5fa2",
@@ -2319,84 +2891,6 @@
       "collected_at": "2026-12-23T03:34:46.192456+00:00"
     },
     {
-      "id": "c5d69f581e969ca5",
-      "title": "A look at NBA players with Nevada ties with league coming to Las Vegas",
-      "summary": "Here is a look at past and present NBA players who have a connection to Nevada’s high schools and universities now that the league has officially announced it is coming to Las Vegas.",
-      "url": "https://www.reviewjournal.com/sports/nba/a-look-at-nba-players-with-nevada-ties-with-league-coming-to-las-vegas-3930391/",
-      "source": "Las Vegas Review-Journal",
-      "publisher": "Las Vegas Review-Journal",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-23T00:16:26+00:00",
-      "collected_at": "2026-12-23T03:35:08.085081+00:00"
-    },
-    {
-      "id": "f72d8f9043a68d66",
-      "title": "NBA awards expansion franchise to Las Vegas, which will join for the 2029-30 season",
-      "summary": "The league board of governors voted to accept a $13 billion bid from a group led by Walmart heiress Nancy Walton Laurie to bring a team to the U.S. casino capital.",
-      "url": "https://www.adn.com/sports/national-sports/2026/12/22/nba-awards-expansion-franchise-to-las-vegas-which-will-join-for-the-2029-30-season/",
-      "source": "Anchorage Daily News",
-      "publisher": "Anchorage Daily News",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-23T00:09:18+00:00",
-      "collected_at": "2026-12-23T00:22:27.309924+00:00"
-    },
-    {
-      "id": "ce1676cd44f3bde8",
-      "title": "Scottie Scheffler is No. 1 and it’s a long road to the top for everyone else",
-      "summary": "Scheffler has been No. 1 in golf for nearly four years and the gap keeps growing. It can feel hopeless for the elite players trying to catch him.",
-      "url": "https://www.adn.com/sports/national-sports/2026/12/22/scottie-scheffler-is-no-1-and-its-a-long-road-to-the-top-for-everyone-else/",
-      "source": "Anchorage Daily News",
-      "publisher": "Anchorage Daily News",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-23T00:09:00+00:00",
-      "collected_at": "2026-12-23T09:37:05.515166+00:00"
-    },
-    {
-      "id": "135294463c2302a9",
-      "title": "Seattle expected to get ‘typical December weather’ and a cold supermoon",
-      "summary": "The final stretch before Christmas Day could bring flooding and up to 2 feet of fresh snow for some areas of Western Washington.",
-      "url": "https://www.seattletimes.com/seattle-news/weather/seattle-expected-to-get-typical-december-weather-and-a-cold-supermoon/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_seattle-news",
-      "source": "The Seattle Times",
-      "publisher": "The Seattle Times",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-23T00:01:22+00:00",
-      "collected_at": "2026-12-23T03:34:49.811448+00:00"
-    },
-    {
-      "id": "a3b02d0dedf22852",
-      "title": "Sabres looking to fast-track KeyBank Center renovation. And they want public help.",
-      "summary": "The Buffalo Sabres will turn to state and local government to finance renovations less than six months after the new, largely-publicly financed $2.2 billion home stadium of the Buffalo Bills opened.",
-      "url": "https://buffalonews.com/news/local/article_32886690-3577-42e0-8bad-5706ff2458ca.html",
-      "source": "The Buffalo News",
-      "publisher": "The Buffalo News",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-23T00:00:00+00:00",
-      "collected_at": "2026-12-23T00:23:22.079345+00:00"
-    },
-    {
-      "id": "5f91c960467efc39",
-      "title": "Greg Rousseau limited at Bills' walkthrough ahead of Broncos game",
-      "summary": "Greg Rousseau's participation in practice Wednesday will tell us whether the Bills outside linebacker has a chance to play Friday in Denver.",
-      "url": "https://buffalonews.com/sports/professional/nfl/bills/article_eb32f730-17e2-4d38-a29f-f3aa4e6a1a1b.html",
-      "source": "The Buffalo News",
-      "publisher": "The Buffalo News",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-23T00:00:00+00:00",
-      "collected_at": "2026-12-23T00:23:22.404296+00:00"
-    },
-    {
       "id": "d1638f4b63624884",
       "title": "Iran war live: Trump says US has ‘no immediate plan’ on Iran",
       "summary": "Trump says the US has 'no immediate plan' on Iran after Eisenkot talks, adding a decision looms if it won't surrender.",
@@ -2410,305 +2904,6 @@
       "collected_at": "2026-12-23T03:34:46.264261+00:00"
     },
     {
-      "id": "93e634c153143fd1",
-      "title": "‘No sincerity’: Judge sends Las Vegas doctor to prison for crash that injured teen",
-      "summary": "The obstetrician-gynecologist apologized to the victim and said “I’ve done everything I can to make things better.”",
-      "url": "https://www.reviewjournal.com/crime/courts/no-sincerity-judge-sends-las-vegas-doctor-to-prison-for-crash-that-injured-teen-3930384/",
-      "source": "Las Vegas Review-Journal",
-      "publisher": "Las Vegas Review-Journal",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-22T23:52:29+00:00",
-      "collected_at": "2026-12-23T03:35:08.291062+00:00"
-    },
-    {
-      "id": "8ba6bdcb1f309a62",
-      "title": "Another Wisconsin backyard flock tests positive for bird flu",
-      "summary": "The state reported the positive case of highly pathogenic avian influenza, a strain of avian flu, in a small flock of 15 birds in Waupaca County.",
-      "url": "https://madison.com/news/state-regional/government-politics/article_48574496-532b-40c5-8991-411646f2cef6.html",
-      "source": "Wisconsin State Journal",
-      "publisher": "Wisconsin State Journal",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-22T23:45:00+00:00",
-      "collected_at": "2026-12-23T09:38:27.807964+00:00"
-    },
-    {
-      "id": "5591eb445d3ad80f",
-      "title": "Which current NBA players have ties to Las Vegas and Nevada?",
-      "summary": "More than a dozen current NBA players have ties to Nevada through UNLV, UNR or local high schools. Here’s a look at the players with connections and their NBA careers.",
-      "url": "https://www.reviewjournal.com/sports/nba/which-nba-players-have-ties-to-las-vegas-and-nevada-3930374/",
-      "source": "Las Vegas Review-Journal",
-      "publisher": "Las Vegas Review-Journal",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-22T23:41:24+00:00",
-      "collected_at": "2026-12-23T03:35:08.621283+00:00"
-    },
-    {
-      "id": "1760c2f18b9e0dba",
-      "title": "UA System trustees declare financial emergency at UAPB as university faces deepening crisis",
-      "summary": "LITTLE ROCK -- The University of Arkansas at Pine Bluff anticipates a loss of nearly $2.3 million in the current fiscal year, according to financial projections provided to UA System trustees Tuesday.",
-      "url": "https://www.arkansasonline.com/news/2026/dec/22/ua-system-trustees-declare-financial-emergency-at/",
-      "source": "Arkansas Democrat-Gazette",
-      "publisher": "Arkansas Democrat-Gazette",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-22T23:36:00+00:00",
-      "collected_at": "2026-12-23T03:36:09.861820+00:00"
-    },
-    {
-      "id": "a071400eb5f1ba8e",
-      "title": "Leavenworth’s Christmas lights shine in the snow",
-      "summary": "Last week, a dusting of snow created this magical scene in Leavenworth, which puts on a dazzling display of over half a million lights for Christmas.",
-      "url": "https://www.seattletimes.com/seattle-news/leavenworths-christmas-lights-shine-in-the-snow/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_seattle-news",
-      "source": "The Seattle Times",
-      "publisher": "The Seattle Times",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-22T23:30:30+00:00",
-      "collected_at": "2026-12-23T03:34:50.040740+00:00"
-    },
-    {
-      "id": "5ecbee902bad1e92",
-      "title": "Crowley names leaders of DOT, tourism department, others",
-      "summary": "In a statement, Crowley said the leaders bring the experience needed to strengthen the state’s institutions.",
-      "url": "https://madison.com/news/state-regional/government-politics/article_77ee84da-a97e-4947-80c4-bcbc46e70fcf.html",
-      "source": "Wisconsin State Journal",
-      "publisher": "Wisconsin State Journal",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-22T23:30:00+00:00",
-      "collected_at": "2026-12-23T09:38:28.229232+00:00"
-    },
-    {
-      "id": "d5fb7b6572b60bfd",
-      "title": "Golden Knights deserve all credit for sports boom in Las Vegas",
-      "summary": "With NBA expansion to Las Vegas official, it should be a reminder of how the Golden Knights were the table setters for the sports boom in Southern Nevada.",
-      "url": "https://www.reviewjournal.com/sports/goldenknights/golden-knights-deserve-all-credit-for-sports-boom-in-las-vegas-3930365/",
-      "source": "Las Vegas Review-Journal",
-      "publisher": "Las Vegas Review-Journal",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-22T23:27:47+00:00",
-      "collected_at": "2026-12-23T00:22:23.607765+00:00"
-    },
-    {
-      "id": "9d01253c1a6dffdc",
-      "title": "Federal judge blocks Trump administration conditions for Title X grant funding",
-      "summary": "A federal judge has ruled that the Trump administration cannot require family planning grant recipients to follow its positions on gender-affirming care and contraception.",
-      "url": "https://www.seattletimes.com/seattle-news/health/federal-judge-blocks-trump-administration-conditions-for-title-x-grant-funding/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_seattle-news",
-      "source": "The Seattle Times",
-      "publisher": "The Seattle Times",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-22T23:27:09+00:00",
-      "collected_at": "2026-12-23T03:34:50.197010+00:00"
-    },
-    {
-      "id": "7701391d7dd5716a",
-      "title": "Federal judge blocks Trump administration conditions for Title X grant funding",
-      "summary": "GREENBELT, Md. (AP) — A federal judge on Monday said President Donald Trump’s administration cannot require recipients of a family planning grant to adhere to the administration’s positions on gender-affirming care and contraception. U.S. District Judge Deborah Boardman in Maryland ruled in favor of a multistate coalition challenging new conditions on Title X funding for […]",
-      "url": "https://www.bangordailynews.com/2026/12/22/nation/federal-judge-blocks-trump-administration-conditions-for-title-x-grant-funding/",
-      "source": "Bangor Daily News",
-      "publisher": "Bangor Daily News",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-22T23:26:23+00:00",
-      "collected_at": "2026-12-23T03:35:58.632002+00:00"
-    },
-    {
-      "id": "bc81fb05d636f55b",
-      "title": "How might the NBA expansion draft work for Las Vegas franchise?",
-      "summary": "Expect the next NBA expansion draft for Las Vegas and Seattle to differ slightly from the last one in 2004 when the Charlotte Bobcats entered the league.",
-      "url": "https://www.reviewjournal.com/sports/nba/how-might-the-nba-expansion-draft-work-3930356/",
-      "source": "Las Vegas Review-Journal",
-      "publisher": "Las Vegas Review-Journal",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-22T23:16:35+00:00",
-      "collected_at": "2026-12-23T00:22:23.814663+00:00"
-    },
-    {
-      "id": "8e9eea7c0336240b",
-      "title": "UA System trustees approve $461,500 salary for incoming interim President David Curran",
-      "summary": "LITTLE ROCK -- The University of Arkansas System Board of Trustees approved a 59.7% raise for incoming interim system President David Curran on Tuesday, bringing his annual salary to $461,500.",
-      "url": "https://www.arkansasonline.com/news/2026/dec/22/ua-system-trustees-approve-461500-salary-for/",
-      "source": "Arkansas Democrat-Gazette",
-      "publisher": "Arkansas Democrat-Gazette",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-22T23:15:00+00:00",
-      "collected_at": "2026-12-23T06:37:21.712495+00:00"
-    },
-    {
-      "id": "1c4557ea72c5d6e2",
-      "title": "Cass County expects Geronimo Power to pay for turn lanes near proposed data center",
-      "summary": "Construction could bring heavy equipment, deliveries and workers onto roads that people in Harmony Township already use.",
-      "url": "https://www.inforum.com/news/north-dakota/cass-county-expects-geronimo-power-to-pay-for-turn-lanes-near-proposed-data-center",
-      "source": "The Forum of Fargo-Moorhead",
-      "publisher": "The Forum of Fargo-Moorhead",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-22T23:12:50+00:00",
-      "collected_at": "2026-12-23T09:38:40.977236+00:00"
-    },
-    {
-      "id": "043ea31d491da416",
-      "title": "History shows NBA expansion teams face uphill battle",
-      "summary": "Las Vegas will soon join the NBA, but since the league began expanding in the 1960s, most new franchises have struggled in their inaugural seasons.",
-      "url": "https://www.reviewjournal.com/sports/nba/history-shows-nba-expansion-teams-face-uphill-battle-3930351/",
-      "source": "Las Vegas Review-Journal",
-      "publisher": "Las Vegas Review-Journal",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-22T23:11:34+00:00",
-      "collected_at": "2026-12-23T00:22:24.018388+00:00"
-    },
-    {
-      "id": "2834ffdca9257470",
-      "title": "Devereux will pay $7.75 million over claims it billed Medicaid but didn’t keep juveniles safe",
-      "summary": "Devereux had been the subject of an Inquirer investigation published in 2020 detailing allegations of systemic sexual and physical abuse of vulnerable children.",
-      "url": "https://www.inquirer.com/news/philadelphia/devereaux-medicaid-settlement-united-states-attorney-20261222.html",
-      "source": "The Philadelphia Inquirer",
-      "publisher": "The Philadelphia Inquirer",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-22T23:10:53+00:00",
-      "collected_at": "2026-12-23T09:36:43.798967+00:00"
-    },
-    {
-      "id": "8ba4af62cf44458c",
-      "title": "With Hammon, Wilson in support, Aces’ success could help NBA thrive in Las Vegas",
-      "summary": "As the NBA expands to Las Vegas, the Aces helped lay the groundwork for what a successful professional basketball franchise can look like in Southern Nevada.",
-      "url": "https://www.reviewjournal.com/sports/nba/with-hammon-wilson-in-support-aces-success-could-help-nba-thrive-in-las-vegas-3930346/",
-      "source": "Las Vegas Review-Journal",
-      "publisher": "Las Vegas Review-Journal",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-22T23:05:52+00:00",
-      "collected_at": "2026-12-23T00:22:24.203593+00:00"
-    },
-    {
-      "id": "fbc77882480d4259",
-      "title": "Hawaii loses in final second at Fresno State",
-      "summary": "Rubi Gray’s layup in the final second gave Fresno State a 56-54 win over Hawaii today at the Save Mart Center in Fresno, Calif.",
-      "url": "https://www.staradvertiser.com/2026/12/22/sports/sports-breaking/hawaii-loses-in-final-second-at-fresno-state/",
-      "source": "Honolulu Star-Advertiser",
-      "publisher": "Honolulu Star-Advertiser",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-22T23:05:00+00:00",
-      "collected_at": "2026-12-23T09:37:03.751310+00:00"
-    },
-    {
-      "id": "c867e34551424acc",
-      "title": "Ed Clapp Elementary students sing Christmas carols at Essentia Health",
-      "summary": "About 70 students from Ed Clapp Elementary walked across the street to Essentia Health-Fargo on Tuesday morning to sing Christmas carols.",
-      "url": "https://www.inforum.com/news/fargo/ed-clapp-elementary-students-sing-christmas-carols-at-essentia-health",
-      "source": "The Forum of Fargo-Moorhead",
-      "publisher": "The Forum of Fargo-Moorhead",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-22T23:02:08+00:00",
-      "collected_at": "2026-12-23T09:38:42.110480+00:00"
-    },
-    {
-      "id": "fcd1ec0f15593f27",
-      "title": "Trump, Israel’s new leader begin talks, opening new chapter",
-      "summary": "PALM BEACH, Florida >> President Donald Trump began his first face-to-face talks with Israel’s new prime minister, Gadi Eisenkot, today, opening a new chapter in relations between the allies that could offer Washington greater scope for cooperation on Gaza, Iran and Middle East diplomacy.",
-      "url": "https://www.staradvertiser.com/2026/12/22/breaking-news/trump-israels-new-leader-begin-talks-opening-new-chapter/",
-      "source": "Honolulu Star-Advertiser",
-      "publisher": "Honolulu Star-Advertiser",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-22T23:00:00+00:00",
-      "collected_at": "2026-12-23T09:37:03.850710+00:00"
-    },
-    {
-      "id": "1aa8d3c480242213",
-      "title": "CURE files lawsuit to compel ICE to provide Appleton-related documents",
-      "summary": "CURE claims U.S. Immigration and Customs Enforcement is not complying with a Freedom of Information Act request for documents related to the operation and purchase of the Appleton Detention Facility.",
-      "url": "https://www.inforum.com/news/minnesota/cure-files-lawsuit-to-compel-ice-to-provide-appleton-related-documents",
-      "source": "The Forum of Fargo-Moorhead",
-      "publisher": "The Forum of Fargo-Moorhead",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-22T23:00:00+00:00",
-      "collected_at": "2026-12-23T09:38:42.548396+00:00"
-    },
-    {
-      "id": "6f7d1588492ad2ad",
-      "title": "‘Hold on! Hold on!’ A referee’s mic moment flips boos to cheers in Carolina",
-      "summary": "The crowd began to drown him out by voicing their displeasure with the reversed call and John Hussey lightheartedly told them to quiet down and hear him out.",
-      "url": "https://www.adn.com/sports/national-sports/2026/12/22/hold-on-hold-on-a-referees-mic-moment-flips-boos-to-cheers-in-carolina/",
-      "source": "Anchorage Daily News",
-      "publisher": "Anchorage Daily News",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-22T22:59:00+00:00",
-      "collected_at": "2026-12-23T09:37:05.880903+00:00"
-    },
-    {
-      "id": "444be04bdd6e7531",
-      "title": "NBA Las Vegas expansion: A timeline of 2026 events",
-      "summary": "Here’s how the NBA expansion process started as an exploration process and led to Las Vegas becoming the league’s 31st market.",
-      "url": "https://www.reviewjournal.com/sports/nba/nba-las-vegas-expansion-a-timeline-of-2026-events-3930341/",
-      "source": "Las Vegas Review-Journal",
-      "publisher": "Las Vegas Review-Journal",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-22T22:57:54+00:00",
-      "collected_at": "2026-12-23T00:22:24.378860+00:00"
-    },
-    {
-      "id": "7525d3fc736d4c0e",
-      "title": "Waunakee High School food service worker arrested on suspicion of grooming",
-      "summary": "A Waunakee High School food service employee was arrested on tentative charges of grooming and child enticement.",
-      "url": "https://madison.com/news/local/crime-courts/article_091ff5f6-5f00-4fa3-ac64-dc2359deb8a4.html",
-      "source": "Wisconsin State Journal",
-      "publisher": "Wisconsin State Journal",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-22T22:56:00+00:00",
-      "collected_at": "2026-12-23T09:38:28.718735+00:00"
-    },
-    {
-      "id": "c327493f2c8ba290",
-      "title": "Corey Lewandowski under scrutiny for showing DHS badge at hotel after leaving government",
-      "summary": "Lewandowski was already under scrutiny by the Justice Department, which opened a criminal investigation into him this fall over accusations that he profited from his role at the department.",
-      "url": "https://www.inquirer.com/news/nation-world/corey-lewandowski-government-id-kristi-noem-homeland-security-trump-20261222.html",
-      "source": "The Philadelphia Inquirer",
-      "publisher": "The Philadelphia Inquirer",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-22T22:55:31+00:00",
-      "collected_at": "2026-12-23T00:22:04.059304+00:00"
-    },
-    {
       "id": "34c3310e20b92aac",
       "title": "Eisenkot arrives at Mar-a-Lago for first meeting with Trump",
       "summary": "Israeli Prime Minister Gadi Eisenkot has arrived to meet US President Donald Trump at his Mar-a-Lago estate.",
@@ -2720,110 +2915,6 @@
       "priority": false,
       "published_at": "2026-12-22T22:55:17+00:00",
       "collected_at": "2026-12-23T03:34:46.336964+00:00"
-    },
-    {
-      "id": "17824caacb8446db",
-      "title": "Advocates file lawsuit challenging Trump administration’s plan to deport Somali refugees",
-      "summary": "BOSTON (AP) — Several refugee organizations filed a lawsuit late Tuesday challenging plans by the Trump administration to deport thousands of Somali refugees. The lawsuit filed in Boston comes several days after Secretary of State Marco Rubio determined that Somalis admitted to the United States who have not acquired permanent residence status are a potential […]",
-      "url": "https://www.bangordailynews.com/2026/12/22/nation/advocates-file-lawsuit-challenging-trump-administrations-plan-to-deport-somali-refugees/",
-      "source": "Bangor Daily News",
-      "publisher": "Bangor Daily News",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-22T22:52:00+00:00",
-      "collected_at": "2026-12-23T03:35:58.662438+00:00"
-    },
-    {
-      "id": "73133b664a7889f4",
-      "title": "Bellingham man found dead outside Mt. Baker Ski Area",
-      "summary": "A man overdue from his ski trip was found dead outside the bounds of the ski area.",
-      "url": "https://www.seattletimes.com/seattle-news/bellingham-man-found-dead-outside-mt-baker-ski-area/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_seattle-news",
-      "source": "The Seattle Times",
-      "publisher": "The Seattle Times",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-22T22:49:50+00:00",
-      "collected_at": "2026-12-23T03:34:50.548990+00:00"
-    },
-    {
-      "id": "562392871cce9c33",
-      "title": "Texans may soon be able to renew their driver's licenses without leaving home",
-      "summary": "Your next Texas driver's license renewal could look very different.",
-      "url": "https://www.chron.com/news/article/texas-drivers-license-renewal-online-22594153.php",
-      "source": "Houston Chronicle",
-      "publisher": "Houston Chronicle",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-22T22:48:51+00:00",
-      "collected_at": "2026-12-23T09:36:40.738114+00:00"
-    },
-    {
-      "id": "1bb46b252d05a1f2",
-      "title": "Belfast gym criticized for anti-trans stance might shut down",
-      "summary": "The gym has described itself as a “private club for women” and told people who disagreed with its policies to go to another gym.",
-      "url": "https://www.bangordailynews.com/2026/12/22/midcoast/midcoast-business/belfast-gym-criticized-for-anti-trans-stance-might-shut-down/",
-      "source": "Bangor Daily News",
-      "publisher": "Bangor Daily News",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-22T22:45:54+00:00",
-      "collected_at": "2026-12-23T03:35:58.690651+00:00"
-    },
-    {
-      "id": "fe768155ffcc77d1",
-      "title": "Celebration in the Oaks, other holiday events canceled due to thunderstorms. See details.",
-      "summary": "Officials in the New Orleans area canceled some holiday events on Tuesday as showers that doused the region through much of the afternoon were expected to intensify overnight.",
-      "url": "https://www.nola.com/news/weather/celebration-in-the-oaks-canceled-rain/article_d057c4c8-922e-4b50-bad6-d138854b8583.html",
-      "source": "The Times-Picayune",
-      "publisher": "The Times-Picayune",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-22T22:45:00+00:00",
-      "collected_at": "2026-12-23T00:22:18.675822+00:00"
-    },
-    {
-      "id": "3b521ec1338717c5",
-      "title": "Gamecocks bombard N.C. Central in last game before holiday break",
-      "summary": "Marcus Johnson and Camden Heide scored 20 points apiece as South Carolina cruised to a 36-point victory over its MEAC foe on Tuesday night at Colonial Life Arena.",
-      "url": "https://www.postandcourier.com/sports/carolina/gamecocks-mens-basketball-nc-central/article_18d3ab3e-c1e8-4795-81c9-4fa878cff8d2.html",
-      "source": "The Post and Courier",
-      "publisher": "The Post and Courier",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-22T22:45:00+00:00",
-      "collected_at": "2026-12-23T09:38:14.453782+00:00"
-    },
-    {
-      "id": "83b06fec96cdddff",
-      "title": "NBA Las Vegas expansion FAQ: The latest now that the team is official",
-      "summary": "After an active couple of weeks, the NBA board of governors voted to add an expansion team to Las Vegas.",
-      "url": "https://www.reviewjournal.com/sports/nba/nba-las-vegas-expansion-faq-the-latest-now-that-the-team-is-official-3930335/",
-      "source": "Las Vegas Review-Journal",
-      "publisher": "Las Vegas Review-Journal",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-22T22:42:38+00:00",
-      "collected_at": "2026-12-23T00:22:24.575487+00:00"
-    },
-    {
-      "id": "05106891c5995713",
-      "title": "MPF Products Introduces ‘AluMatch’ Series All-Aluminum Power Feedthroughs for UHV Systems",
-      "summary": "MPF Products’ new power feedthroughs braze ceramic directly to aluminum, with no transition metal, enabling direct mounting onto aluminum vacuum chambers. GREENVILLE, S.C. — (December 22, 2026) — MPF Products, Inc., a leading manufacturer of feedthroughs, viewports, and precision optics,…",
-      "url": "https://www.postandcourier.com/greenville/press-releases/mpf-products-introduces-alumatch-series-all-aluminum-power-feedthroughs-for-uhv-systems/article_4a15f1b7-02df-5c56-b42e-2e27a5a2e530.html",
-      "source": "The Post and Courier",
-      "publisher": "The Post and Courier",
-      "region": "アメリカ",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-22T22:38:21+00:00",
-      "collected_at": "2026-12-23T06:36:58.800691+00:00"
     },
     {
       "id": "9a9e74c7b6e2da62",
@@ -3005,7 +3096,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-22T20:04:03+00:00",
-      "collected_at": "2026-12-23T09:36:32.181222+00:00"
+      "collected_at": "2026-12-23T12:31:14.950530+00:00"
     },
     {
       "id": "4dfd70a8cac18ecb",
@@ -3278,7 +3369,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-22T15:57:53+00:00",
-      "collected_at": "2026-12-23T09:36:38.660095+00:00"
+      "collected_at": "2026-12-23T12:31:17.712802+00:00"
     },
     {
       "id": "a63b275097adf31e",
@@ -3317,7 +3408,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-22T15:00:06+00:00",
-      "collected_at": "2026-12-23T09:36:38.717017+00:00"
+      "collected_at": "2026-12-23T12:31:17.739219+00:00"
     },
     {
       "id": "eda05902c685bac1",
@@ -3370,19 +3461,6 @@
       "priority": false,
       "published_at": "2026-12-22T14:37:56+00:00",
       "collected_at": "2026-12-22T15:33:44.237609+00:00"
-    },
-    {
-      "id": "cefdec11ce2502e3",
-      "title": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
-      "summary": "Campaigners say they fear for the life of Jimmy Lai, who is serving a 20-year sentence Campaigners and Conservative politicians have urged the UK government to respond to reports that a jailed Hong Kong media tycoon has been hospitalised. Jimmy Lai, a UK citizen who founded the pro-democracy Apple Daily newspaper, turned 79 in prison two weeks ago. His family and supporters have raised concerns about his health for some time. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital",
-      "source": "The Guardian World",
-      "publisher": "The Guardian World",
-      "region": "世界",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-22T14:11:48+00:00",
-      "collected_at": "2026-12-23T06:35:53.940252+00:00"
     },
     {
       "id": "2fb370fdf8a2e05b",
@@ -3785,7 +3863,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-22T07:35:32+00:00",
-      "collected_at": "2026-12-23T09:36:19.366718+00:00"
+      "collected_at": "2026-12-23T12:31:06.493289+00:00"
     },
     {
       "id": "b9c6e01e47616772",
@@ -3902,7 +3980,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-22T05:00:56+00:00",
-      "collected_at": "2026-12-23T09:36:38.202093+00:00"
+      "collected_at": "2026-12-23T12:31:17.398056+00:00"
     },
     {
       "id": "181f089928a9d6d1",
@@ -4513,7 +4591,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-21T16:37:32+00:00",
-      "collected_at": "2026-12-23T09:36:38.387990+00:00"
+      "collected_at": "2026-12-23T12:31:17.514996+00:00"
     },
     {
       "id": "a8e25a7f4e627a0f",
@@ -4695,7 +4773,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-21T13:11:29+00:00",
-      "collected_at": "2026-12-23T09:36:19.662857+00:00"
+      "collected_at": "2026-12-23T12:31:06.744579+00:00"
     },
     {
       "id": "339251766dec0dc5",
@@ -4916,7 +4994,7 @@
       "country": "",
       "priority": false,
       "published_at": "2026-12-21T09:28:17+00:00",
-      "collected_at": "2026-12-23T09:36:38.434496+00:00"
+      "collected_at": "2026-12-23T12:31:17.543677+00:00"
     },
     {
       "id": "a071d22426e5cf1a",
@@ -5125,84 +5203,6 @@
       "priority": false,
       "published_at": "2026-12-21T04:47:03+00:00",
       "collected_at": "2026-12-21T06:49:41.090298+00:00"
-    },
-    {
-      "id": "cbc354ee10e0244f",
-      "title": "Key political coalition pulls support for Malaysia PM Anwar Ibrahim",
-      "summary": "The Barisan Nasional coalition's leader says all its ministers will resign, a move that may trigger an early election.",
-      "url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "publisher": "Al Jazeera English",
-      "region": "世界",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-21T04:34:18+00:00",
-      "collected_at": "2026-12-21T06:49:41.178656+00:00"
-    },
-    {
-      "id": "c7420605b3dd3c0a",
-      "title": "Iraq, Kurdish authorities reach border deal amid tensions",
-      "summary": "Iraqi, Kurdish authorities to establish a joint command to coordinate security operations along international borders.",
-      "url": "https://www.aljazeera.com/news/2026/12/21/iraq-kurdish-authorities-reach-border-deal-amid-tensions?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "publisher": "Al Jazeera English",
-      "region": "世界",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-21T03:41:30+00:00",
-      "collected_at": "2026-12-21T06:49:41.266568+00:00"
-    },
-    {
-      "id": "399748b67a3cac3a",
-      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-      "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
-      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Middle East",
-      "publisher": "BBC Middle East",
-      "region": "中東",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-21T03:20:39+00:00",
-      "collected_at": "2026-12-23T00:21:40.456706+00:00"
-    },
-    {
-      "id": "9242340efcfc538d",
-      "title": "The giant winter waves of Nazare, Portugal are back",
-      "summary": "Surfers from all over the world are battling massive waves off Portugal’s Nazare coast that could swell to 20 metres.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/the-giant-winter-waves-of-nazare-portugal-are-back?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "publisher": "Al Jazeera English",
-      "region": "世界",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-21T03:19:13+00:00",
-      "collected_at": "2026-12-21T06:49:41.362016+00:00"
-    },
-    {
-      "id": "8b30c584d051e754",
-      "title": "Copper mine in Chile still spilling contaminated water into river",
-      "summary": "Mine operator, UK-based Anglo American, blames the spill on increased water flow from snowmelt in the Andes.",
-      "url": "https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "publisher": "Al Jazeera English",
-      "region": "世界",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-21T03:15:23+00:00",
-      "collected_at": "2026-12-21T06:49:41.516106+00:00"
-    },
-    {
-      "id": "06382e88b5510634",
-      "title": "OpenAI says it paused use of model after it began training ‘daughter’",
-      "summary": "ChatGPT creator says agents created by experimental model took steps to preserve 'self and collective identity'.",
-      "url": "https://www.aljazeera.com/economy/2026/12/21/openai-says-it-paused-use-of-model-after-it-began-training-daughter?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "publisher": "Al Jazeera English",
-      "region": "世界",
-      "country": "",
-      "priority": false,
-      "published_at": "2026-12-21T03:03:25+00:00",
-      "collected_at": "2026-12-21T06:49:41.604863+00:00"
     }
   ],
   "source_errors": [
@@ -5231,7 +5231,7 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "source": "Tulsa World",
+      "source": "Omaha World-Herald",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -5243,7 +5243,7 @@
       "error": "not well-formed (invalid token): line 14, column 4"
     },
     {
-      "source": "Missoulian",
+      "source": "Arizona Daily Star",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
