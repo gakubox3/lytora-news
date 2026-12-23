@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-23T15:35:45.750999+00:00",
+  "generated_at": "2026-12-23T18:31:00.984511+00:00",
   "api_usage": {
     "date": "2026-12-23",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 47,
+  "count": 52,
   "drafts": [
     {
       "id": "0a1c55f8d7153605",
@@ -39,7 +39,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T17:38:19+00:00",
-      "updated_at": "2026-12-23T15:35:45.750468+00:00",
+      "updated_at": "2026-12-23T18:31:00.983773+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -52,6 +52,40 @@
           "title": "Lebanon judge issues arrest warrant for ex-army chief over Beirut blast",
           "url": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast?traffic_source=rss",
           "published_at": "2026-12-21T08:28:59+00:00"
+        }
+      ]
+    },
+    {
+      "id": "16b36629d92c9884",
+      "signature": "16b36629d92c9884",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "People in Lebanon adapt to protests and road closures",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Lebanon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-23T16:38:11+00:00",
+      "updated_at": "2026-12-23T18:31:00.983802+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "People in Lebanon adapt to protests and road closures",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures?traffic_source=rss",
+          "published_at": "2026-12-23T16:38:11+00:00"
         }
       ]
     },
@@ -79,7 +113,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T14:57:51+00:00",
-      "updated_at": "2026-12-23T15:35:45.750498+00:00",
+      "updated_at": "2026-12-23T18:31:00.983818+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -113,7 +147,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T10:26:58+00:00",
-      "updated_at": "2026-12-23T15:35:45.750511+00:00",
+      "updated_at": "2026-12-23T18:31:00.983833+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -153,7 +187,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T06:07:12+00:00",
-      "updated_at": "2026-12-23T15:35:45.750524+00:00",
+      "updated_at": "2026-12-23T18:31:00.983847+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -187,7 +221,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T06:00:25+00:00",
-      "updated_at": "2026-12-23T15:35:45.750536+00:00",
+      "updated_at": "2026-12-23T18:31:00.983862+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -228,7 +262,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T01:08:42+00:00",
-      "updated_at": "2026-12-23T15:35:45.750546+00:00",
+      "updated_at": "2026-12-23T18:31:00.983876+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -268,7 +302,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T00:33:28+00:00",
-      "updated_at": "2026-12-23T15:35:45.750557+00:00",
+      "updated_at": "2026-12-23T18:31:00.983892+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -309,7 +343,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T22:36:31+00:00",
-      "updated_at": "2026-12-23T15:35:45.750574+00:00",
+      "updated_at": "2026-12-23T18:31:00.983910+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -358,7 +392,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T18:29:48+00:00",
-      "updated_at": "2026-12-23T15:35:45.750584+00:00",
+      "updated_at": "2026-12-23T18:31:00.983922+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -399,7 +433,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:38:10+00:00",
-      "updated_at": "2026-12-23T15:35:45.750593+00:00",
+      "updated_at": "2026-12-23T18:31:00.983935+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -441,7 +475,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:30:41+00:00",
-      "updated_at": "2026-12-23T15:35:45.750603+00:00",
+      "updated_at": "2026-12-23T18:31:00.983947+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -483,7 +517,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:11:51+00:00",
-      "updated_at": "2026-12-23T15:35:45.750612+00:00",
+      "updated_at": "2026-12-23T18:31:00.983959+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -525,7 +559,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T15:22:51+00:00",
-      "updated_at": "2026-12-23T15:35:45.750622+00:00",
+      "updated_at": "2026-12-23T18:31:00.983971+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -568,7 +602,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T14:18:33+00:00",
-      "updated_at": "2026-12-23T15:35:45.750631+00:00",
+      "updated_at": "2026-12-23T18:31:00.983982+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -608,7 +642,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T12:13:59+00:00",
-      "updated_at": "2026-12-23T15:35:45.750640+00:00",
+      "updated_at": "2026-12-23T18:31:00.983993+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -642,7 +676,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T11:17:23+00:00",
-      "updated_at": "2026-12-23T15:35:45.750649+00:00",
+      "updated_at": "2026-12-23T18:31:00.984005+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -686,7 +720,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T05:05:02+00:00",
-      "updated_at": "2026-12-23T15:35:45.750662+00:00",
+      "updated_at": "2026-12-23T18:31:00.984020+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -734,7 +768,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T18:58:37+00:00",
-      "updated_at": "2026-12-23T15:35:45.750672+00:00",
+      "updated_at": "2026-12-23T18:31:00.984032+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -776,7 +810,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T11:59:08+00:00",
-      "updated_at": "2026-12-23T15:35:45.750680+00:00",
+      "updated_at": "2026-12-23T18:31:00.984044+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -815,7 +849,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T10:51:04+00:00",
-      "updated_at": "2026-12-23T15:35:45.750689+00:00",
+      "updated_at": "2026-12-23T18:31:00.984055+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -856,7 +890,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T09:18:33+00:00",
-      "updated_at": "2026-12-23T15:35:45.750697+00:00",
+      "updated_at": "2026-12-23T18:31:00.984083+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -898,7 +932,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T08:24:17+00:00",
-      "updated_at": "2026-12-23T15:35:45.750706+00:00",
+      "updated_at": "2026-12-23T18:31:00.984097+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -939,7 +973,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T07:58:14+00:00",
-      "updated_at": "2026-12-23T15:35:45.750715+00:00",
+      "updated_at": "2026-12-23T18:31:00.984108+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -980,7 +1014,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T00:10:26+00:00",
-      "updated_at": "2026-12-23T15:35:45.750724+00:00",
+      "updated_at": "2026-12-23T18:31:00.984120+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1022,7 +1056,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T23:32:15+00:00",
-      "updated_at": "2026-12-23T15:35:45.750732+00:00",
+      "updated_at": "2026-12-23T18:31:00.984131+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1062,7 +1096,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T21:16:55+00:00",
-      "updated_at": "2026-12-23T15:35:45.750741+00:00",
+      "updated_at": "2026-12-23T18:31:00.984142+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1103,7 +1137,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T16:39:47+00:00",
-      "updated_at": "2026-12-23T15:35:45.750749+00:00",
+      "updated_at": "2026-12-23T18:31:00.984153+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1137,7 +1171,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T11:32:25+00:00",
-      "updated_at": "2026-12-23T15:35:45.750758+00:00",
+      "updated_at": "2026-12-23T18:31:00.984164+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1178,7 +1212,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T06:00:59+00:00",
-      "updated_at": "2026-12-23T15:35:45.750766+00:00",
+      "updated_at": "2026-12-23T18:31:00.984176+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1219,7 +1253,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T18:33:08+00:00",
-      "updated_at": "2026-12-23T15:35:45.750777+00:00",
+      "updated_at": "2026-12-23T18:31:00.984187+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1262,7 +1296,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T06:49:56+00:00",
-      "updated_at": "2026-12-23T15:35:45.750786+00:00",
+      "updated_at": "2026-12-23T18:31:00.984197+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1303,7 +1337,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T09:45:09+00:00",
-      "updated_at": "2026-12-23T15:35:45.750795+00:00",
+      "updated_at": "2026-12-23T18:31:00.984209+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1342,13 +1376,203 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T17:53:53+00:00",
-      "updated_at": "2026-12-23T15:35:45.750814+00:00",
+      "updated_at": "2026-12-23T18:31:00.984220+00:00",
       "sources": [
         {
           "source": "BBC Africa",
           "title": "Has Zambia's president gone from democratic darling to 'ruthless autocrat'?",
           "url": "https://www.bbc.co.uk/news/articles/crz9dln5z720o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-14T17:53:53+00:00"
+        }
+      ]
+    },
+    {
+      "id": "a324f02ba4ed45ea",
+      "signature": "a324f02ba4ed45ea",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "DHS fires ICE officer who fatally shot man in Maine",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-23T18:04:40+00:00",
+      "updated_at": "2026-12-23T18:31:00.984237+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "DHS fires ICE officer who fatally shot man in Maine",
+          "url": "https://www.adn.com/nation-world/2026/12/23/dhs-fires-ice-officer-who-fatally-shot-man-in-maine/",
+          "published_at": "2026-12-23T18:04:40+00:00"
+        },
+        {
+          "source": "Bangor Daily News",
+          "title": "The Department of Homeland Security has fired an ICE officer who fatally shot a man in Maine",
+          "url": "https://www.bangordailynews.com/2026/12/23/nation/the-department-of-homeland-security-has-fired-an-ice-officer-who-fatally-shot-a-man-in-maine/",
+          "published_at": "2026-12-23T17:35:06+00:00"
+        }
+      ]
+    },
+    {
+      "id": "e99cf1c67acd824e",
+      "signature": "e99cf1c67acd824e",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "FDA will decide next year whether to approve first psychedelic medicine for depression",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-23T18:00:08+00:00",
+      "updated_at": "2026-12-23T18:31:00.984252+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "FDA will decide next year whether to approve first psychedelic medicine for depression",
+          "url": "https://www.adn.com/nation-world/2026/12/23/fda-will-decide-next-year-whether-to-approve-first-psychedelic-medicine-for-depression/",
+          "published_at": "2026-12-23T18:00:08+00:00"
+        },
+        {
+          "source": "Bangor Daily News",
+          "title": "FDA will decide next year whether to approve the first psychedelic medicine for depression",
+          "url": "https://www.bangordailynews.com/2026/12/23/nation/fda-will-decide-next-year-whether-to-approve-the-first-psychedelic-medicine-for-depression/",
+          "published_at": "2026-12-23T16:20:28+00:00"
+        }
+      ]
+    },
+    {
+      "id": "427c959b8260084b",
+      "signature": "427c959b8260084b",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Diana Taurasi tops list of first-time Basketball Hall candidates",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-23T17:50:00+00:00",
+      "updated_at": "2026-12-23T18:31:00.984267+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Diana Taurasi tops list of first-time Basketball Hall candidates",
+          "url": "https://www.stltoday.com/sports/college/basketball/article_eb17c991-6ea6-5bd9-a498-a256ddd17ac5.html",
+          "published_at": "2026-12-23T17:50:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Diana Taurasi tops list of first-time Basketball Hall candidates",
+          "url": "https://buffalonews.com/sports/college/basketball/article_4e983be2-20a4-5153-8b5b-2eb919d4c4a8.html",
+          "published_at": "2026-12-23T17:50:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "77af7488c2b6d993",
+      "signature": "77af7488c2b6d993",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "'The Odyssey,' 'Wild Horse Nine' and 2026’s other top movies | Streamed & Screened podcast",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-23T17:30:00+00:00",
+      "updated_at": "2026-12-23T18:31:00.984282+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "'The Odyssey,' 'Wild Horse Nine' and 2026’s other top movies | Streamed & Screened podcast",
+          "url": "https://www.stltoday.com/life-entertainment/nation-world/movies-tv/article_acca0827-f105-5864-97f4-782f9bd0bf73.html",
+          "published_at": "2026-12-23T17:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "'The Odyssey,' 'Wild Horse Nine' and 2026’s other top movies | Streamed & Screened podcast",
+          "url": "https://buffalonews.com/life-entertainment/nation-world/movies-tv/article_8c9247d0-fb46-58d4-91ce-873c2da45253.html",
+          "published_at": "2026-12-23T17:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "f57c36477753398c",
+      "signature": "f57c36477753398c",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-23T16:58:50+00:00",
+      "updated_at": "2026-12-23T18:31:00.984297+00:00",
+      "sources": [
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine",
+          "url": "https://www.inquirer.com/news/nation-world/russia-ukraine-attacks-christmas-ceasefire-20261223.html",
+          "published_at": "2026-12-23T16:58:50+00:00"
+        },
+        {
+          "source": "Anchorage Daily News",
+          "title": "Hourslong Russian barrage on eve of Christmas ceasefire kills 17 in Ukraine",
+          "url": "https://www.adn.com/nation-world/2026/12/23/hourslong-russian-barrage-on-eve-of-christmas-ceasefire-kills-17-in-ukraine/",
+          "published_at": "2026-12-23T16:33:38+00:00"
         }
       ]
     },
@@ -1374,7 +1598,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T14:45:00+00:00",
-      "updated_at": "2026-12-23T15:35:45.750827+00:00",
+      "updated_at": "2026-12-23T18:31:00.984311+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1412,7 +1636,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T14:30:13+00:00",
-      "updated_at": "2026-12-23T15:35:45.750840+00:00",
+      "updated_at": "2026-12-23T18:31:00.984325+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1450,7 +1674,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T14:30:13+00:00",
-      "updated_at": "2026-12-23T15:35:45.750852+00:00",
+      "updated_at": "2026-12-23T18:31:00.984339+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1488,7 +1712,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T14:30:00+00:00",
-      "updated_at": "2026-12-23T15:35:45.750864+00:00",
+      "updated_at": "2026-12-23T18:31:00.984357+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1526,7 +1750,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T13:35:13+00:00",
-      "updated_at": "2026-12-23T15:35:45.750879+00:00",
+      "updated_at": "2026-12-23T18:31:00.984372+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1539,45 +1763,6 @@
           "title": "US military kills two people in strike on alleged drug boat in Caribbean",
           "url": "https://www.aljazeera.com/news/2026/12/23/us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-caribbean?traffic_source=rss",
           "published_at": "2026-12-23T06:49:52+00:00"
-        }
-      ]
-    },
-    {
-      "id": "644014bd97e37948",
-      "signature": "644014bd97e37948",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Why sale of the US Red Cross building to Trump foundation prompted backlash",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-23T11:45:11+00:00",
-      "updated_at": "2026-12-23T15:35:45.750890+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Why sale of the US Red Cross building to Trump foundation prompted backlash",
-          "url": "https://www.aljazeera.com/news/2026/12/23/why-sale-of-the-us-red-cross-building-to-trump-foundation-prompted-backlash?traffic_source=rss",
-          "published_at": "2026-12-23T11:45:11+00:00"
-        },
-        {
-          "source": "The Post and Courier",
-          "title": "Trump announces sale of Red Cross HQ in DC to his presidential library foundation",
-          "url": "https://www.postandcourier.com/nation-world/news/trump-announces-sale-of-red-cross-hq-in-dc-to-his-presidential-library-foundation/article_b85ddc62-14a1-440a-825f-bd29a2388c74.html",
-          "published_at": "2026-12-23T09:00:00+00:00"
         }
       ]
     },
@@ -1604,7 +1789,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T01:49:45+00:00",
-      "updated_at": "2026-12-23T15:35:45.750905+00:00",
+      "updated_at": "2026-12-23T18:31:00.984392+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1649,7 +1834,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T00:18:25+00:00",
-      "updated_at": "2026-12-23T15:35:45.750917+00:00",
+      "updated_at": "2026-12-23T18:31:00.984408+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1688,7 +1873,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T19:57:51+00:00",
-      "updated_at": "2026-12-23T15:35:45.750930+00:00",
+      "updated_at": "2026-12-23T18:31:00.984423+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1727,7 +1912,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T17:58:06+00:00",
-      "updated_at": "2026-12-23T15:35:45.750942+00:00",
+      "updated_at": "2026-12-23T18:31:00.984438+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1766,7 +1951,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T12:58:29+00:00",
-      "updated_at": "2026-12-23T15:35:45.750953+00:00",
+      "updated_at": "2026-12-23T18:31:00.984452+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1805,7 +1990,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T12:47:13+00:00",
-      "updated_at": "2026-12-23T15:35:45.750972+00:00",
+      "updated_at": "2026-12-23T18:31:00.984475+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1856,7 +2041,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T11:52:13+00:00",
-      "updated_at": "2026-12-23T15:35:45.750984+00:00",
+      "updated_at": "2026-12-23T18:31:00.984491+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1894,7 +2079,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-21T20:50:13+00:00",
-      "updated_at": "2026-12-23T15:35:45.750996+00:00",
+      "updated_at": "2026-12-23T18:31:00.984505+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
