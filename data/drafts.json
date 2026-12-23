@@ -1,9 +1,9 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-23T03:36:18.398983+00:00",
+  "generated_at": "2026-12-23T06:37:32.597521+00:00",
   "api_usage": {
     "date": "2026-12-23",
-    "calls": 21,
+    "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
   "count": 53,
@@ -39,7 +39,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T17:38:19+00:00",
-      "updated_at": "2026-12-23T03:36:12.639647+00:00",
+      "updated_at": "2026-12-23T06:37:28.372331+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -52,6 +52,80 @@
           "title": "Lebanon judge issues arrest warrant for ex-army chief over Beirut blast",
           "url": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast?traffic_source=rss",
           "published_at": "2026-12-21T08:28:59+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8816874d02553901",
+      "signature": "8816874d02553901",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "レバノンの首都ベイルートでヒズボラの支持者が多数の道路を封鎖",
+      "summary_ja": "レバノンの首都ベイルートにおいて、ヒズボラの支持者が多数の道路を封鎖していると報じられている。Al Jazeera Englishによると、これは速報ニュースとして伝えられている。現時点で他のメディアからの情報は含まれておらず、具体的な封鎖の理由や詳細な状況については言及されていない。",
+      "check": {
+        "agreed": [
+          "ヒズボラの支持者がレバノンのベイルートで多数の道路を封鎖したこと"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "道路封鎖が起きた正確な時間や背景事情",
+          "治安当局の対応や現地の交通への影響",
+          "負傷者や衝突の有無"
+        ]
+      },
+      "title": "Hezbollah supporters block many roads in Lebanon’s Beirut",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Lebanon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-23T06:07:12+00:00",
+      "updated_at": "2026-12-23T06:37:28.372367+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Hezbollah supporters block many roads in Lebanon’s Beirut",
+          "url": "https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut?traffic_source=rss",
+          "published_at": "2026-12-23T06:07:12+00:00"
+        }
+      ]
+    },
+    {
+      "id": "5d9ad44b96ff0ea2",
+      "signature": "5d9ad44b96ff0ea2",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Botswana"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-23T06:00:25+00:00",
+      "updated_at": "2026-12-23T06:37:32.596650+00:00",
+      "sources": [
+        {
+          "source": "The Guardian World",
+          "title": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
+          "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
+          "published_at": "2026-12-23T06:00:25+00:00"
         }
       ]
     },
@@ -86,7 +160,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T01:08:42+00:00",
-      "updated_at": "2026-12-23T03:36:12.639678+00:00",
+      "updated_at": "2026-12-23T06:37:32.596685+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -126,13 +200,47 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T00:33:28+00:00",
-      "updated_at": "2026-12-23T03:36:13.605056+00:00",
+      "updated_at": "2026-12-23T06:37:32.596704+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "IMF approves $2bn loan for Senegal as Olympic workers await pay",
           "url": "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay?traffic_source=rss",
           "published_at": "2026-12-23T00:33:28+00:00"
+        }
+      ]
+    },
+    {
+      "id": "87bacdd29459ca17",
+      "signature": "87bacdd29459ca17",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Can Savion Williams be the Packers’ alternative to Tucker Kraft? | Film review",
+      "source_count": 1,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [
+        "Jordan"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-23T00:23:00+00:00",
+      "updated_at": "2026-12-23T06:37:32.596721+00:00",
+      "sources": [
+        {
+          "source": "Wisconsin State Journal",
+          "title": "Can Savion Williams be the Packers’ alternative to Tucker Kraft? | Film review",
+          "url": "https://madison.com/sports/professional/nfl/packers/article_b15de4d0-45f1-570b-91f8-f303011e3bba.html",
+          "published_at": "2026-12-23T00:23:00+00:00"
         }
       ]
     },
@@ -171,7 +279,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T23:47:46+00:00",
-      "updated_at": "2026-12-23T03:36:14.488036+00:00",
+      "updated_at": "2026-12-23T06:37:32.596739+00:00",
       "sources": [
         {
           "source": "Las Vegas Review-Journal",
@@ -212,7 +320,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T22:36:31+00:00",
-      "updated_at": "2026-12-23T03:36:14.488077+00:00",
+      "updated_at": "2026-12-23T06:37:32.596764+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -225,47 +333,6 @@
           "title": "US approves $12bn ballistic warning system sale to Saudi Arabia",
           "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia?traffic_source=rss",
           "published_at": "2026-12-22T15:06:08+00:00"
-        }
-      ]
-    },
-    {
-      "id": "edd57572568dd7a2",
-      "signature": "edd57572568dd7a2",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "アズール・アガベがレバノンにピザ店を開業予定",
-      "summary_ja": "レストラングループのアズール・アガベがキタリーのウォリングフォード・スクエアに4店舗目をオープンしたことが報じられている。同グループはこの冬、レバノンで新たにピザ店を立ち上げる計画であるという。また、オーナーらはヨーク郡にあるメキシコ料理店の3店舗にわたる事業拡大を完了したとされる。",
-      "check": {
-        "agreed": [
-          "アズール・アガベがキタリーのウォリングフォード・スクエアに4店舗目をオープンしたこと",
-          "同グループがレバノンでピザ店をこの冬に開業する計画であること",
-          "ヨーク郡におけるメキシコ料理店の店舗拡大に関する完了が言及されていること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "ピザ店が実際にこの冬予定通りオープンするかどうか",
-          "展開されるメキシコ料理店の詳細な事業内容や規模"
-        ]
-      },
-      "title": "Azul Agave to open Lebanon pizzeria",
-      "source_count": 1,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [
-        "Lebanon"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-22T21:09:00+00:00",
-      "updated_at": "2026-12-23T03:36:14.488094+00:00",
-      "sources": [
-        {
-          "source": "Portland Press Herald",
-          "title": "Azul Agave to open Lebanon pizzeria",
-          "url": "https://www.pressherald.com/2026/12/22/azul-agave-to-open-lebanon-pizzeria/",
-          "published_at": "2026-12-22T21:09:00+00:00"
         }
       ]
     },
@@ -302,7 +369,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T18:29:48+00:00",
-      "updated_at": "2026-12-23T03:36:14.488105+00:00",
+      "updated_at": "2026-12-23T06:37:32.596780+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -343,7 +410,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:38:10+00:00",
-      "updated_at": "2026-12-23T03:36:14.488119+00:00",
+      "updated_at": "2026-12-23T06:37:32.596795+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -385,7 +452,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:30:41+00:00",
-      "updated_at": "2026-12-23T03:36:14.488128+00:00",
+      "updated_at": "2026-12-23T06:37:32.596808+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -427,7 +494,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:11:51+00:00",
-      "updated_at": "2026-12-23T03:36:14.488137+00:00",
+      "updated_at": "2026-12-23T06:37:32.596822+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -469,7 +536,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T15:22:51+00:00",
-      "updated_at": "2026-12-23T03:36:15.535500+00:00",
+      "updated_at": "2026-12-23T06:37:32.596836+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -512,7 +579,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T14:18:33+00:00",
-      "updated_at": "2026-12-23T03:36:16.452634+00:00",
+      "updated_at": "2026-12-23T06:37:32.596849+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -552,7 +619,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T12:13:59+00:00",
-      "updated_at": "2026-12-23T03:36:17.593540+00:00",
+      "updated_at": "2026-12-23T06:37:32.596862+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -586,7 +653,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T11:17:23+00:00",
-      "updated_at": "2026-12-23T03:36:18.398480+00:00",
+      "updated_at": "2026-12-23T06:37:32.596874+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -630,7 +697,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T05:05:02+00:00",
-      "updated_at": "2026-12-23T03:36:18.398516+00:00",
+      "updated_at": "2026-12-23T06:37:32.596893+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -678,7 +745,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T18:58:37+00:00",
-      "updated_at": "2026-12-23T03:36:18.398530+00:00",
+      "updated_at": "2026-12-23T06:37:32.596907+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -720,7 +787,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T11:59:08+00:00",
-      "updated_at": "2026-12-23T03:36:18.398540+00:00",
+      "updated_at": "2026-12-23T06:37:32.596921+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -759,7 +826,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T10:51:04+00:00",
-      "updated_at": "2026-12-23T03:36:18.398550+00:00",
+      "updated_at": "2026-12-23T06:37:32.596935+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -800,7 +867,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T09:18:33+00:00",
-      "updated_at": "2026-12-23T03:36:18.398560+00:00",
+      "updated_at": "2026-12-23T06:37:32.596948+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -842,7 +909,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T08:24:17+00:00",
-      "updated_at": "2026-12-23T03:36:18.398569+00:00",
+      "updated_at": "2026-12-23T06:37:32.596960+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -883,7 +950,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T07:58:14+00:00",
-      "updated_at": "2026-12-23T03:36:18.398578+00:00",
+      "updated_at": "2026-12-23T06:37:32.596973+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -924,7 +991,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T00:10:26+00:00",
-      "updated_at": "2026-12-23T03:36:18.398588+00:00",
+      "updated_at": "2026-12-23T06:37:32.596985+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -966,7 +1033,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T23:32:15+00:00",
-      "updated_at": "2026-12-23T03:36:18.398598+00:00",
+      "updated_at": "2026-12-23T06:37:32.596997+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1006,7 +1073,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T21:16:55+00:00",
-      "updated_at": "2026-12-23T03:36:18.398607+00:00",
+      "updated_at": "2026-12-23T06:37:32.597009+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1047,7 +1114,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T16:39:47+00:00",
-      "updated_at": "2026-12-23T03:36:18.398616+00:00",
+      "updated_at": "2026-12-23T06:37:32.597021+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1088,7 +1155,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T14:51:39+00:00",
-      "updated_at": "2026-12-23T03:36:18.398625+00:00",
+      "updated_at": "2026-12-23T06:37:32.597033+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1122,7 +1189,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T11:32:25+00:00",
-      "updated_at": "2026-12-23T03:36:18.398635+00:00",
+      "updated_at": "2026-12-23T06:37:32.597045+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1163,7 +1230,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T11:22:57+00:00",
-      "updated_at": "2026-12-23T03:36:18.398643+00:00",
+      "updated_at": "2026-12-23T06:37:32.597056+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1204,7 +1271,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T11:22:43+00:00",
-      "updated_at": "2026-12-23T03:36:18.398652+00:00",
+      "updated_at": "2026-12-23T06:37:32.597068+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1244,7 +1311,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T10:01:03+00:00",
-      "updated_at": "2026-12-23T03:36:18.398662+00:00",
+      "updated_at": "2026-12-23T06:37:32.597080+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1285,7 +1352,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T06:26:42+00:00",
-      "updated_at": "2026-12-23T03:36:18.398670+00:00",
+      "updated_at": "2026-12-23T06:37:32.597092+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1326,7 +1393,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T06:00:59+00:00",
-      "updated_at": "2026-12-23T03:36:18.398680+00:00",
+      "updated_at": "2026-12-23T06:37:32.597105+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1367,7 +1434,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T18:33:08+00:00",
-      "updated_at": "2026-12-23T03:36:18.398689+00:00",
+      "updated_at": "2026-12-23T06:37:32.597118+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1410,7 +1477,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T06:49:56+00:00",
-      "updated_at": "2026-12-23T03:36:18.398699+00:00",
+      "updated_at": "2026-12-23T06:37:32.597130+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1451,7 +1518,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-18T19:57:35+00:00",
-      "updated_at": "2026-12-23T03:36:18.398708+00:00",
+      "updated_at": "2026-12-23T06:37:32.597148+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1492,7 +1559,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T09:45:09+00:00",
-      "updated_at": "2026-12-23T03:36:18.398716+00:00",
+      "updated_at": "2026-12-23T06:37:32.597161+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1531,7 +1598,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T17:53:53+00:00",
-      "updated_at": "2026-12-23T03:36:18.398725+00:00",
+      "updated_at": "2026-12-23T06:37:32.597173+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1542,8 +1609,8 @@
       ]
     },
     {
-      "id": "63278d9a96685383",
-      "signature": "63278d9a96685383",
+      "id": "00818d3c8814215c",
+      "signature": "00818d3c8814215c",
       "labels": [
         "複数社一致"
       ],
@@ -1555,21 +1622,46 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Clint Eastwood, actor and Oscar-winning director, dies at 96",
-      "source_count": 5,
+      "title": "Clint Eastwood, Oscar-winning Hollywood director, dies aged 96",
+      "source_count": 8,
       "regions": [
-        "アメリカ"
+        "アメリカ",
+        "世界"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-23T02:23:49+00:00",
-      "updated_at": "2026-12-23T03:36:18.398748+00:00",
+      "latest_at": "2026-12-23T05:32:08+00:00",
+      "updated_at": "2026-12-23T06:37:32.597225+00:00",
       "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Clint Eastwood, Oscar-winning Hollywood director, dies aged 96",
+          "url": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96?traffic_source=rss",
+          "published_at": "2026-12-23T05:32:08+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Clint Eastwood dead at 96",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-clint-eastwood-dies-96-hollywood-actor-director?traffic_source=rss",
+          "published_at": "2026-12-23T04:34:14+00:00"
+        },
+        {
+          "source": "Portland Press Herald",
+          "title": "Clint Eastwood, tough-guy movie star and Oscar-winning director, dies at 96",
+          "url": "https://www.pressherald.com/2026/12/22/clint-eastwood-tough-guy-movie-star-and-oscar-winning-director-dies-at-96/",
+          "published_at": "2026-12-23T03:37:54+00:00"
+        },
         {
           "source": "Tampa Bay Times",
           "title": "Clint Eastwood, actor and Oscar-winning director, dies at 96",
           "url": "https://www.tampabay.com/life-culture/arts/movies/2026/12/22/clint-eastwood-actor-oscar-winning-director-dies-96/",
           "published_at": "2026-12-23T02:23:49+00:00"
+        },
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Clint Eastwood, 'Dirty Harry' icon, Oscar-winning director, dies at 96",
+          "url": "https://www.stltoday.com/life-entertainment/nation-world/movies-tv/article_e93473a1-2730-5d49-9f43-7967d5772998.html",
+          "published_at": "2026-12-23T02:23:00+00:00"
         },
         {
           "source": "Honolulu Star-Advertiser",
@@ -1621,7 +1713,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T01:49:45+00:00",
-      "updated_at": "2026-12-23T03:36:18.398769+00:00",
+      "updated_at": "2026-12-23T06:37:32.597256+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1671,7 +1763,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T02:05:37+00:00",
-      "updated_at": "2026-12-23T03:36:18.398781+00:00",
+      "updated_at": "2026-12-23T06:37:32.597274+00:00",
       "sources": [
         {
           "source": "Portland Press Herald",
@@ -1709,7 +1801,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T01:29:44+00:00",
-      "updated_at": "2026-12-23T03:36:18.398793+00:00",
+      "updated_at": "2026-12-23T06:37:32.597292+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1748,7 +1840,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T00:18:25+00:00",
-      "updated_at": "2026-12-23T03:36:18.398806+00:00",
+      "updated_at": "2026-12-23T06:37:32.597310+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1786,7 +1878,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T23:27:09+00:00",
-      "updated_at": "2026-12-23T03:36:18.398820+00:00",
+      "updated_at": "2026-12-23T06:37:32.597328+00:00",
       "sources": [
         {
           "source": "The Seattle Times",
@@ -1799,82 +1891,6 @@
           "title": "Federal judge blocks Trump administration conditions for Title X grant funding",
           "url": "https://www.bangordailynews.com/2026/12/22/nation/federal-judge-blocks-trump-administration-conditions-for-title-x-grant-funding/",
           "published_at": "2026-12-22T23:26:23+00:00"
-        }
-      ]
-    },
-    {
-      "id": "c44680227fc9513a",
-      "signature": "c44680227fc9513a",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "U.S. ramps up planning for possible strikes on Cuba",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-22T21:00:00+00:00",
-      "updated_at": "2026-12-23T03:36:18.398833+00:00",
-      "sources": [
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "U.S. ramps up planning for possible strikes on Cuba",
-          "url": "https://www.staradvertiser.com/2026/12/22/breaking-news/u-s-ramps-up-planning-for-possible-strikes-on-cuba/",
-          "published_at": "2026-12-22T21:00:00+00:00"
-        },
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "U.S. ramps up planning for possible strikes on Cuba",
-          "url": "https://www.inquirer.com/news/nation-world/us-military-plan-strike-cuba-raid-castro-drones-troops-guantanamo-20261222.html",
-          "published_at": "2026-12-22T20:23:52+00:00"
-        }
-      ]
-    },
-    {
-      "id": "f0fcc72c805efb56",
-      "signature": "f0fcc72c805efb56",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Congress cracks down on college coach buyouts. But are there loopholes?",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-22T20:30:00+00:00",
-      "updated_at": "2026-12-23T03:36:18.398844+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Congress cracks down on college coach buyouts. But are there loopholes?",
-          "url": "https://www.stltoday.com/sports/college/football/article_29f260fd-e470-587e-8fbe-53c2fc638480.html",
-          "published_at": "2026-12-22T20:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Congress cracks down on college coach buyouts. But are there loopholes?",
-          "url": "https://buffalonews.com/sports/college/football/article_49eee9b9-db12-5558-8112-b9e2002f0890.html",
-          "published_at": "2026-12-22T20:30:00+00:00"
         }
       ]
     },
@@ -1901,7 +1917,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T19:57:51+00:00",
-      "updated_at": "2026-12-23T03:36:18.398857+00:00",
+      "updated_at": "2026-12-23T06:37:32.597346+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1940,7 +1956,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T17:58:06+00:00",
-      "updated_at": "2026-12-23T03:36:18.398869+00:00",
+      "updated_at": "2026-12-23T06:37:32.597363+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1979,7 +1995,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T12:58:29+00:00",
-      "updated_at": "2026-12-23T03:36:18.398881+00:00",
+      "updated_at": "2026-12-23T06:37:32.597380+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -2018,7 +2034,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T12:47:13+00:00",
-      "updated_at": "2026-12-23T03:36:18.398917+00:00",
+      "updated_at": "2026-12-23T06:37:32.597422+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -2069,7 +2085,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T11:52:13+00:00",
-      "updated_at": "2026-12-23T03:36:18.398931+00:00",
+      "updated_at": "2026-12-23T06:37:32.597461+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -2107,7 +2123,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-21T20:50:13+00:00",
-      "updated_at": "2026-12-23T03:36:18.398944+00:00",
+      "updated_at": "2026-12-23T06:37:32.597484+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -2145,7 +2161,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-21T07:58:16+00:00",
-      "updated_at": "2026-12-23T03:36:18.398957+00:00",
+      "updated_at": "2026-12-23T06:37:32.597501+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -2183,7 +2199,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-21T01:46:28+00:00",
-      "updated_at": "2026-12-23T03:36:18.398980+00:00",
+      "updated_at": "2026-12-23T06:37:32.597517+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
