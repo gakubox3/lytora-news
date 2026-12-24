@@ -1,57 +1,95 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-24T00:25:39.265590+00:00",
+  "generated_at": "2026-12-24T03:39:53.172699+00:00",
   "api_usage": {
     "date": "2026-12-24",
-    "calls": 13,
+    "calls": 21,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 47,
+  "count": 50,
   "drafts": [
     {
-      "id": "0a1c55f8d7153605",
-      "signature": "0a1c55f8d7153605",
+      "id": "3b667119cf3fec69",
+      "signature": "3b667119cf3fec69",
       "labels": [
-        "複数社一致"
+        "単独報道"
       ],
       "check_status": "gemini",
-      "headline_ja": "ベイルート港爆発事故をめぐり、レバノンの判事が元高官らに対して新たな逮捕状を発付",
-      "summary_ja": "レバノンのベイルート港爆発事故を調査する判事が、元軍最高幹部や元高官らに対して新たな逮捕状を発付したと報じられている。BBCによれば、これまでに元首相を含む30人が判事への出頭を要請されているという。アルジャジーラによれば、この捜査は2020年の港湾爆発に関するものである。両メディアの報道内容におおむね大きな矛盾はない。",
+      "headline_ja": "エルニーニョ現象による大雨でボリビアの家屋が洪水被害",
+      "summary_ja": "ボリビアのラ・ホヤ地域において、川の氾濫により住民らが泥やがれきの中を捜索していると報じられている。この災害はエルニーニョ現象による大雨が原因であるとされている。洪水により家屋が破壊されるなどの被害が出ている。",
       "check": {
         "agreed": [
-          "レバノンの判事がベイルート港爆発事故に関して元高官らに逮捕状を発付したこと",
-          "2020年の爆発事故に関連する捜査であること"
+          "ボリビアで洪水が発生したこと",
+          "ラ・ホヤ地域が影響を受けたこと",
+          "川が氾濫したこと",
+          "エルニーニョ現象による大雨が関連していること",
+          "住民が泥やがれきの中で捜索を行っていること"
         ],
         "discrepancies": [],
         "unconfirmed": [
-          "逮捕状の発付対象となった正確な人数や具体的な氏名の一致",
-          "召喚された30人のなかに今回の逮捕状の対象者がどのように含まれているか"
+          "被害を受けた家屋の正確な棟数",
+          "負傷者や行方不明者などの人的被害の有無",
+          "洪水発生の正確な日時"
         ]
       },
-      "title": "Beirut port blast judge issues new arrest warrants for former senior officials",
-      "source_count": 2,
+      "title": "Bolivia floods destroy homes as El Nino brings heavy rains",
+      "source_count": 1,
       "regions": [
-        "世界",
-        "中東"
+        "世界"
       ],
       "countries": [
-        "Lebanon"
+        "Bolivia"
       ],
       "priority": true,
-      "latest_at": "2026-12-21T17:38:19+00:00",
-      "updated_at": "2026-12-24T00:25:33.643233+00:00",
+      "latest_at": "2026-12-24T03:25:47+00:00",
+      "updated_at": "2026-12-24T03:39:34.729710+00:00",
       "sources": [
         {
-          "source": "BBC Middle East",
-          "title": "Beirut port blast judge issues new arrest warrants for former senior officials",
-          "url": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-21T17:38:19+00:00"
-        },
+          "source": "Al Jazeera English",
+          "title": "Bolivia floods destroy homes as El Nino brings heavy rains",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-bolivia-floods-el-nino-la-joya?traffic_source=rss",
+          "published_at": "2026-12-24T03:25:47+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ae109f188e272e19",
+      "signature": "ae109f188e272e19",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "キャサリン・ポラード氏が国連の暫定トップに就任、初の女性指導者に",
+      "summary_ja": "国連は、ガイアナ出身のキャサリン・ポラード氏を暫定の事務総長に任命した。これにより、同氏は国連を率いる初の女性となった。",
+      "check": {
+        "agreed": [
+          "キャサリン・ポラード氏が国連の暫定事務総長に任命された点",
+          "同氏がガイアナ出身である点",
+          "女性として初めて国連のトップに就任した点"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "今後の正式な後任選びのスケジュールや選考プロセス",
+          "任命の背景にある具体的な経緯や周囲の反応"
+        ]
+      },
+      "title": "Catherine Pollard becomes first woman to lead UN on interim basis",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Guyana"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-24T00:40:39+00:00",
+      "updated_at": "2026-12-24T03:39:39.612408+00:00",
+      "sources": [
         {
           "source": "Al Jazeera English",
-          "title": "Lebanon judge issues arrest warrant for ex-army chief over Beirut blast",
-          "url": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast?traffic_source=rss",
-          "published_at": "2026-12-21T08:28:59+00:00"
+          "title": "Catherine Pollard becomes first woman to lead UN on interim basis",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss",
+          "published_at": "2026-12-24T00:40:39+00:00"
         }
       ]
     },
@@ -86,7 +124,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T22:46:32+00:00",
-      "updated_at": "2026-12-24T00:25:33.643264+00:00",
+      "updated_at": "2026-12-24T03:39:40.694389+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -126,7 +164,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T21:34:45+00:00",
-      "updated_at": "2026-12-24T00:25:34.637202+00:00",
+      "updated_at": "2026-12-24T03:39:40.694425+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -166,7 +204,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T16:38:11+00:00",
-      "updated_at": "2026-12-24T00:25:35.405006+00:00",
+      "updated_at": "2026-12-24T03:39:40.694438+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -206,7 +244,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T10:26:58+00:00",
-      "updated_at": "2026-12-24T00:25:36.267313+00:00",
+      "updated_at": "2026-12-24T03:39:40.694450+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -246,7 +284,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T06:07:12+00:00",
-      "updated_at": "2026-12-24T00:25:37.250149+00:00",
+      "updated_at": "2026-12-24T03:39:40.694459+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -286,7 +324,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T06:00:25+00:00",
-      "updated_at": "2026-12-24T00:25:37.250183+00:00",
+      "updated_at": "2026-12-24T03:39:40.694474+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -327,7 +365,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T01:08:42+00:00",
-      "updated_at": "2026-12-24T00:25:38.483452+00:00",
+      "updated_at": "2026-12-24T03:39:40.694485+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -367,13 +405,55 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T00:33:28+00:00",
-      "updated_at": "2026-12-24T00:25:38.483486+00:00",
+      "updated_at": "2026-12-24T03:39:40.694495+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "IMF approves $2bn loan for Senegal as Olympic workers await pay",
           "url": "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay?traffic_source=rss",
           "published_at": "2026-12-23T00:33:28+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3a3b425a43ac2878",
+      "signature": "3a3b425a43ac2878",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "ジョージアの代理出産禁止により、カップルが胚の救出を急ぐ",
+      "summary_ja": "12月上旬より、ジョージア国内で代理出産の組織化や代理母の募集を行うことが犯罪となり、最長6年の禁錮刑が科されることになった。この法的変更を受け、現地で代理出産を進めていたカップルたちが自身の胚を救い出すための対応に追われている。",
+      "check": {
+        "agreed": [
+          "ジョージアにおいて代理出産の組織化や代理母の募集が犯罪となったこと",
+          "罰則として最長6年の禁錮刑が科されること",
+          "施行時期が12月上旬であること",
+          "この規制によりカップルが胚の救出を急ぐ事態となっていること"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "実際に刑事訴追された人数や事例の詳細",
+          "国外への胚の移送成功率や具体的な救出手段の全体像"
+        ]
+      },
+      "title": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
+      "source_count": 1,
+      "regions": [
+        "ヨーロッパ"
+      ],
+      "countries": [
+        "Georgia"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-23T00:24:28+00:00",
+      "updated_at": "2026-12-24T03:39:40.694505+00:00",
+      "sources": [
+        {
+          "source": "BBC Europe",
+          "title": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
+          "url": "https://www.bbc.co.uk/news/articles/cw7727lxj6v6o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-23T00:24:28+00:00"
         }
       ]
     },
@@ -408,7 +488,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T22:36:31+00:00",
-      "updated_at": "2026-12-24T00:25:38.483510+00:00",
+      "updated_at": "2026-12-24T03:39:46.156201+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -457,7 +537,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T18:29:48+00:00",
-      "updated_at": "2026-12-24T00:25:38.483560+00:00",
+      "updated_at": "2026-12-24T03:39:46.156231+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -498,7 +578,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:38:10+00:00",
-      "updated_at": "2026-12-24T00:25:38.483590+00:00",
+      "updated_at": "2026-12-24T03:39:46.156241+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -540,7 +620,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:30:41+00:00",
-      "updated_at": "2026-12-24T00:25:38.483606+00:00",
+      "updated_at": "2026-12-24T03:39:46.156250+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -582,7 +662,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:11:51+00:00",
-      "updated_at": "2026-12-24T00:25:38.483620+00:00",
+      "updated_at": "2026-12-24T03:39:46.156259+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -624,7 +704,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T15:22:51+00:00",
-      "updated_at": "2026-12-24T00:25:38.483635+00:00",
+      "updated_at": "2026-12-24T03:39:46.156269+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -667,7 +747,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T14:18:33+00:00",
-      "updated_at": "2026-12-24T00:25:38.483648+00:00",
+      "updated_at": "2026-12-24T03:39:46.156278+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -707,7 +787,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T12:13:59+00:00",
-      "updated_at": "2026-12-24T00:25:38.483660+00:00",
+      "updated_at": "2026-12-24T03:39:46.156286+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -748,7 +828,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T11:17:23+00:00",
-      "updated_at": "2026-12-24T00:25:38.483672+00:00",
+      "updated_at": "2026-12-24T03:39:46.156294+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -792,7 +872,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T05:05:02+00:00",
-      "updated_at": "2026-12-24T00:25:39.265059+00:00",
+      "updated_at": "2026-12-24T03:39:46.156305+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -840,7 +920,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T18:58:37+00:00",
-      "updated_at": "2026-12-24T00:25:39.265094+00:00",
+      "updated_at": "2026-12-24T03:39:46.156314+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -882,7 +962,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T11:59:08+00:00",
-      "updated_at": "2026-12-24T00:25:39.265111+00:00",
+      "updated_at": "2026-12-24T03:39:46.156322+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -921,7 +1001,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T10:51:04+00:00",
-      "updated_at": "2026-12-24T00:25:39.265126+00:00",
+      "updated_at": "2026-12-24T03:39:46.156330+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -962,13 +1042,53 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T09:18:33+00:00",
-      "updated_at": "2026-12-24T00:25:39.265141+00:00",
+      "updated_at": "2026-12-24T03:39:46.156338+00:00",
       "sources": [
         {
           "source": "BBC Africa",
           "title": "Maldives says it has documents showing historic claim to Chagos Islands",
           "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-21T09:18:33+00:00"
+        }
+      ]
+    },
+    {
+      "id": "245eeef9bc742098",
+      "signature": "245eeef9bc742098",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "レバノンの裁判官、ベイルート爆発をめぐり元軍トップに逮捕状を発付",
+      "summary_ja": "2020年の港湾爆発事故を捜査する裁判官が、元高級軍人らに対して逮捕状を発付したと報じられている。Al Jazeera Englishによると、対象には元軍司令官が含まれているという。",
+      "check": {
+        "agreed": [
+          "レバノンの裁判官が2020年の港湾爆発に関する捜査を進めていること",
+          "元高級軍人（元軍司令官を含む）に対して逮捕状が発付されたこと"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "逮捕状の発付対象となった元軍高官の正確な人数や具体的な氏名",
+          "今後の捜査や法的手続きがどのように進められるかという点"
+        ]
+      },
+      "title": "Lebanon judge issues arrest warrant for ex-army chief over Beirut blast",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Lebanon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-21T08:28:59+00:00",
+      "updated_at": "2026-12-24T03:39:46.156346+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Lebanon judge issues arrest warrant for ex-army chief over Beirut blast",
+          "url": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast?traffic_source=rss",
+          "published_at": "2026-12-21T08:28:59+00:00"
         }
       ]
     },
@@ -1004,7 +1124,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T08:24:17+00:00",
-      "updated_at": "2026-12-24T00:25:39.265154+00:00",
+      "updated_at": "2026-12-24T03:39:51.256800+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1045,7 +1165,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T07:58:14+00:00",
-      "updated_at": "2026-12-24T00:25:39.265167+00:00",
+      "updated_at": "2026-12-24T03:39:51.256858+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1086,7 +1206,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T00:10:26+00:00",
-      "updated_at": "2026-12-24T00:25:39.265179+00:00",
+      "updated_at": "2026-12-24T03:39:51.256870+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1128,53 +1248,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T23:32:15+00:00",
-      "updated_at": "2026-12-24T00:25:39.265192+00:00",
+      "updated_at": "2026-12-24T03:39:51.256880+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Lebanon’s PM reacts after shooting death at Hezbollah protest",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss",
           "published_at": "2026-12-20T23:32:15+00:00"
-        }
-      ]
-    },
-    {
-      "id": "5b786316437b5abc",
-      "signature": "5b786316437b5abc",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "レバノンにおける国連ミッションの終了が意味するものとは",
-      "summary_ja": "国連平和維持部隊が段階的な撤退によりレバノンから離れることが報じられている。一方で、シリアにおける国連ミッションについては延長されたと伝えられている。このレバノンでのミッション終了が何をもたらすのかについて議論されている。",
-      "check": {
-        "agreed": [
-          "レバノンにおける国連ミッションが段階的な撤退により終了する予定であること",
-          "シリアにおける国連ミッションは延長されたこと"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "撤退の具体的なスケジュールや完了時期",
-          "ミッション終了に伴う具体的な影響や今後の安全保障上の体制"
-        ]
-      },
-      "title": "What will the end of the UN mission in Lebanon mean?",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Lebanon"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-20T21:16:55+00:00",
-      "updated_at": "2026-12-24T00:25:39.265204+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "What will the end of the UN mission in Lebanon mean?",
-          "url": "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss",
-          "published_at": "2026-12-20T21:16:55+00:00"
         }
       ]
     },
@@ -1202,7 +1282,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T11:32:25+00:00",
-      "updated_at": "2026-12-24T00:25:39.265216+00:00",
+      "updated_at": "2026-12-24T03:39:51.256890+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1243,7 +1323,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T06:00:59+00:00",
-      "updated_at": "2026-12-24T00:25:39.265228+00:00",
+      "updated_at": "2026-12-24T03:39:51.652267+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1284,7 +1364,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T18:33:08+00:00",
-      "updated_at": "2026-12-24T00:25:39.265242+00:00",
+      "updated_at": "2026-12-24T03:39:51.652300+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1327,7 +1407,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T06:49:56+00:00",
-      "updated_at": "2026-12-24T00:25:39.265255+00:00",
+      "updated_at": "2026-12-24T03:39:51.652310+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1368,7 +1448,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T09:45:09+00:00",
-      "updated_at": "2026-12-24T00:25:39.265269+00:00",
+      "updated_at": "2026-12-24T03:39:51.652322+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1407,7 +1487,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T17:53:53+00:00",
-      "updated_at": "2026-12-24T00:25:39.265283+00:00",
+      "updated_at": "2026-12-24T03:39:51.652332+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1418,8 +1498,98 @@
       ]
     },
     {
-      "id": "db15a6b2a74cd19f",
-      "signature": "db15a6b2a74cd19f",
+      "id": "bf077c8262038815",
+      "signature": "bf077c8262038815",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "米連邦地裁、トランプ政権によるソマリア難民の追放・強制送還の試みを一時差し止め",
+      "summary_ja": "トランプ政権が進めていたソマリア難民の追放および強制送還の計画について、連邦判事がこれを一時差し止める命令を出した。支援者らはこの動きを歓迎し「根拠のない攻撃」と非難している。一方、原告側は、同計画が憲法の平等保護や適正手続の保障に違反し、出入国管理法上の権限を超えるものであると主張している。また、マルコ・ルビオ国務長官は、永住権を取得していない国内のソマリア人を国家安全保障上の潜在的脅威と判断し、強制送還の対象とし得ると決定していた。",
+      "check": {
+        "agreed": [
+          "米国の裁判所（連邦判事）が、トランプ政権によるソマリア難民の追放・強制送還の計画（または試み）を一時差し止めたこと",
+          "トランプ政権側がソマリア難民の追放や強制送還を進めようとしていたこと"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "差し止め命令が最終的にどのような法的効力や恒久的な結果をもたらすか",
+          "対象となったソマリア難民の具体的な正確な人数"
+        ]
+      },
+      "title": "US judge halts Trump administration’s bid to expel Somali refugees",
+      "source_count": 3,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-24T01:12:41+00:00",
+      "updated_at": "2026-12-24T03:39:51.652354+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "US judge halts Trump administration’s bid to expel Somali refugees",
+          "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
+          "published_at": "2026-12-24T01:12:41+00:00"
+        },
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Federal judge halts Trump administration's plan to deport thousands of Somali refugees",
+          "url": "https://www.inquirer.com/news/nation-world/somali-refugees-deportation-halted-20261223.html",
+          "published_at": "2026-12-23T21:15:05+00:00"
+        },
+        {
+          "source": "Anchorage Daily News",
+          "title": "Federal judge halts Trump administration’s plan to deport thousands of Somali refugees",
+          "url": "https://www.adn.com/nation-world/2026/12/23/federal-judge-halts-trump-administrations-plan-to-deport-thousands-of-somali-refugees/",
+          "published_at": "2026-12-23T20:14:10+00:00"
+        }
+      ]
+    },
+    {
+      "id": "71aca52843ce6ca0",
+      "signature": "71aca52843ce6ca0",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "US and China extend trade truce by 6 months, Trump administration says",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-24T00:30:20+00:00",
+      "updated_at": "2026-12-24T03:39:53.172489+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "US and China extend trade truce by 6 months, Trump administration says",
+          "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
+          "published_at": "2026-12-24T00:30:20+00:00"
+        },
+        {
+          "source": "Anchorage Daily News",
+          "title": "Trump administration says the U.S. and China have agreed to extend trade truce for 6 months",
+          "url": "https://www.adn.com/business-economy/2026/12/23/trump-administration-says-the-us-and-china-have-agreed-to-extend-trade-truce-for-6-months/",
+          "published_at": "2026-12-23T23:02:03+00:00"
+        }
+      ]
+    },
+    {
+      "id": "fa438423cf6c0eb5",
+      "signature": "fa438423cf6c0eb5",
       "labels": [
         "複数社一致"
       ],
@@ -1432,16 +1602,15 @@
         "unconfirmed": []
       },
       "title": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
-      "source_count": 3,
+      "source_count": 2,
       "regions": [
-        "アメリカ",
         "ヨーロッパ",
         "世界"
       ],
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T23:23:27+00:00",
-      "updated_at": "2026-12-24T00:25:39.265326+00:00",
+      "updated_at": "2026-12-24T03:39:53.172542+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1462,10 +1631,10 @@
           "published_at": "2026-12-23T20:42:49+00:00"
         },
         {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Russian attacks kill 19 in Ukraine before Christmas ceasefire",
-          "url": "https://www.staradvertiser.com/2026/12/23/breaking-news/russian-attacks-kill-19-in-ukraine-before-christmas-ceasefire/",
-          "published_at": "2026-12-23T20:00:00+00:00"
+          "source": "BBC Europe",
+          "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-23T18:43:15+00:00"
         },
         {
           "source": "Al Jazeera English",
@@ -1488,8 +1657,8 @@
       ]
     },
     {
-      "id": "4d7bf9b317f3152a",
-      "signature": "4d7bf9b317f3152a",
+      "id": "0283b993302e4a3d",
+      "signature": "0283b993302e4a3d",
       "labels": [
         "複数社一致"
       ],
@@ -1501,77 +1670,33 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Federal judge halts Trump administration's plan to deport thousands of Somali refugees",
-      "source_count": 3,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-23T21:15:05+00:00",
-      "updated_at": "2026-12-24T00:25:39.265351+00:00",
-      "sources": [
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Federal judge halts Trump administration's plan to deport thousands of Somali refugees",
-          "url": "https://www.inquirer.com/news/nation-world/somali-refugees-deportation-halted-20261223.html",
-          "published_at": "2026-12-23T21:15:05+00:00"
-        },
-        {
-          "source": "Anchorage Daily News",
-          "title": "Federal judge halts Trump administration’s plan to deport thousands of Somali refugees",
-          "url": "https://www.adn.com/nation-world/2026/12/23/federal-judge-halts-trump-administrations-plan-to-deport-thousands-of-somali-refugees/",
-          "published_at": "2026-12-23T20:14:10+00:00"
-        },
-        {
-          "source": "Bangor Daily News",
-          "title": "Federal judge halts Trump administration’s plan to deport thousands of Somali refugees",
-          "url": "https://www.bangordailynews.com/2026/12/23/nation/federal-judge-halts-trump-administrations-plan-to-deport-thousands-of-somali-refugees/",
-          "published_at": "2026-12-23T19:23:13+00:00"
-        }
-      ]
-    },
-    {
-      "id": "4a48892c7966b7a8",
-      "signature": "4a48892c7966b7a8",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "MLB says it has lost money 7 straight seasons in letter to Congress defending its push for a salary cap",
+      "title": "Sheet-pan fruit crisp",
       "source_count": 2,
       "regions": [
         "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-23T19:12:34+00:00",
-      "updated_at": "2026-12-24T00:25:39.265369+00:00",
+      "latest_at": "2026-12-23T22:49:58+00:00",
+      "updated_at": "2026-12-24T03:39:53.172558+00:00",
       "sources": [
         {
-          "source": "Anchorage Daily News",
-          "title": "MLB says it has lost money 7 straight seasons in letter to Congress defending its push for a salary cap",
-          "url": "https://www.adn.com/sports/national-sports/2026/12/23/mlb-says-it-has-lost-money-7-straight-seasons-in-letter-to-congress-defending-its-push-for-a-salary-cap/",
-          "published_at": "2026-12-23T19:12:34+00:00"
+          "source": "Cleveland.com",
+          "title": "Sheet-pan fruit crisp",
+          "url": "https://www.cleveland.com/nytcooking/2026/12/797353872-sheet-pan-fruit-crisp.html",
+          "published_at": "2026-12-23T22:49:58+00:00"
         },
         {
-          "source": "Tampa Bay Times",
-          "title": "MLB says it has lost money 7 straight seasons in letter to Congress",
-          "url": "https://www.tampabay.com/sports/rays/2026/12/23/mlb-losing-money-letter-congress-salary-cap-covid-lockout-rob-manfred/",
-          "published_at": "2026-12-23T17:38:43+00:00"
+          "source": "MLive",
+          "title": "Sheet-pan fruit crisp",
+          "url": "https://www.mlive.com/nytcooking/2026/12/797353872-sheet-pan-fruit-crisp.html",
+          "published_at": "2026-12-23T22:49:58+00:00"
         }
       ]
     },
     {
-      "id": "a324f02ba4ed45ea",
-      "signature": "a324f02ba4ed45ea",
+      "id": "8c212894fd33e08a",
+      "signature": "8c212894fd33e08a",
       "labels": [
         "複数社一致"
       ],
@@ -1583,33 +1708,34 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "DHS fires ICE officer who fatally shot man in Maine",
+      "title": "Dozens dead in second landslide to hit Peru in a week",
       "source_count": 2,
       "regions": [
-        "アメリカ"
+        "世界",
+        "中南米"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-23T18:04:40+00:00",
-      "updated_at": "2026-12-24T00:25:39.265386+00:00",
+      "latest_at": "2026-12-23T19:48:32+00:00",
+      "updated_at": "2026-12-24T03:39:53.172570+00:00",
       "sources": [
         {
-          "source": "Anchorage Daily News",
-          "title": "DHS fires ICE officer who fatally shot man in Maine",
-          "url": "https://www.adn.com/nation-world/2026/12/23/dhs-fires-ice-officer-who-fatally-shot-man-in-maine/",
-          "published_at": "2026-12-23T18:04:40+00:00"
+          "source": "Al Jazeera English",
+          "title": "Dozens dead in second landslide to hit Peru in a week",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_dozens-dead-in-second-landslide-to-hit-peru-231226?traffic_source=rss",
+          "published_at": "2026-12-23T19:48:32+00:00"
         },
         {
-          "source": "Bangor Daily News",
-          "title": "The Department of Homeland Security has fired an ICE officer who fatally shot a man in Maine",
-          "url": "https://www.bangordailynews.com/2026/12/23/nation/the-department-of-homeland-security-has-fired-an-ice-officer-who-fatally-shot-a-man-in-maine/",
-          "published_at": "2026-12-23T17:35:06+00:00"
+          "source": "BBC Latin America",
+          "title": "Dozens killed in second deadly mudslide in Peru in a week",
+          "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-23T10:18:51+00:00"
         }
       ]
     },
     {
-      "id": "427c959b8260084b",
-      "signature": "427c959b8260084b",
+      "id": "91850bebf6e29d39",
+      "signature": "91850bebf6e29d39",
       "labels": [
         "複数社一致"
       ],
@@ -1621,27 +1747,118 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Diana Taurasi tops list of first-time Basketball Hall candidates",
+      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
       "source_count": 2,
       "regions": [
-        "アメリカ"
+        "世界",
+        "中東"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-23T17:50:00+00:00",
-      "updated_at": "2026-12-24T00:25:39.265403+00:00",
+      "latest_at": "2026-12-23T16:56:28+00:00",
+      "updated_at": "2026-12-24T03:39:53.172583+00:00",
       "sources": [
         {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Diana Taurasi tops list of first-time Basketball Hall candidates",
-          "url": "https://www.stltoday.com/sports/college/basketball/article_eb17c991-6ea6-5bd9-a498-a256ddd17ac5.html",
-          "published_at": "2026-12-23T17:50:00+00:00"
+          "source": "BBC Middle East",
+          "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+          "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-23T16:56:28+00:00"
         },
         {
-          "source": "The Buffalo News",
-          "title": "Diana Taurasi tops list of first-time Basketball Hall candidates",
-          "url": "https://buffalonews.com/sports/college/basketball/article_4e983be2-20a4-5153-8b5b-2eb919d4c4a8.html",
-          "published_at": "2026-12-23T17:50:00+00:00"
+          "source": "Al Jazeera English",
+          "title": "Hezbollah supporters cripple traffic in Beirut with roadblock protests",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/hezbollah-supporters-cripple-traffic-in-beirut-with-roadblock-protests?traffic_source=rss",
+          "published_at": "2026-12-23T13:27:48+00:00"
+        }
+      ]
+    },
+    {
+      "id": "2fe219cfe4d845d8",
+      "signature": "2fe219cfe4d845d8",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Kenya officially Ebola-free after 42 days with no new case: Health Ministry",
+      "source_count": 2,
+      "regions": [
+        "アフリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-23T15:52:23+00:00",
+      "updated_at": "2026-12-24T03:39:53.172596+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Kenya officially Ebola-free after 42 days with no new case: Health Ministry",
+          "url": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry?traffic_source=rss",
+          "published_at": "2026-12-23T15:52:23+00:00"
+        },
+        {
+          "source": "BBC Africa",
+          "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
+          "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-23T11:09:01+00:00"
+        }
+      ]
+    },
+    {
+      "id": "cb22724141b50046",
+      "signature": "cb22724141b50046",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "source_count": 2,
+      "regions": [
+        "世界",
+        "中東"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-23T15:26:37+00:00",
+      "updated_at": "2026-12-24T03:39:53.172615+00:00",
+      "sources": [
+        {
+          "source": "BBC Middle East",
+          "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+          "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-23T15:26:37+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
+          "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
+          "published_at": "2026-12-23T01:49:45+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Iran war live: Trump says US has ‘no immediate plan’ on Iran",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
+          "published_at": "2026-12-23T00:00:00+00:00"
+        },
+        {
+          "source": "BBC Middle East",
+          "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+          "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-22T22:17:03+00:00"
         }
       ]
     },
@@ -1667,7 +1884,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T13:35:13+00:00",
-      "updated_at": "2026-12-24T00:25:39.265419+00:00",
+      "updated_at": "2026-12-24T03:39:53.172629+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1680,90 +1897,6 @@
           "title": "US military kills two people in strike on alleged drug boat in Caribbean",
           "url": "https://www.aljazeera.com/news/2026/12/23/us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-caribbean?traffic_source=rss",
           "published_at": "2026-12-23T06:49:52+00:00"
-        }
-      ]
-    },
-    {
-      "id": "ff3d6bf3b4f2ea92",
-      "signature": "ff3d6bf3b4f2ea92",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
-      "source_count": 2,
-      "regions": [
-        "世界",
-        "中東"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-23T01:49:45+00:00",
-      "updated_at": "2026-12-24T00:25:39.265440+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
-          "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
-          "published_at": "2026-12-23T01:49:45+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Iran war live: Trump says US has ‘no immediate plan’ on Iran",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
-          "published_at": "2026-12-23T00:00:00+00:00"
-        },
-        {
-          "source": "BBC Middle East",
-          "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
-          "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-22T22:17:03+00:00"
-        }
-      ]
-    },
-    {
-      "id": "5202eb8e0ef9787a",
-      "signature": "5202eb8e0ef9787a",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "At least 23 killed after a landslide in Peru sweeps vehicles into a river",
-      "source_count": 2,
-      "regions": [
-        "世界",
-        "中南米"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-22T19:57:51+00:00",
-      "updated_at": "2026-12-24T00:25:39.265458+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "At least 23 killed after a landslide in Peru sweeps vehicles into a river",
-          "url": "https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river?traffic_source=rss",
-          "published_at": "2026-12-22T19:57:51+00:00"
-        },
-        {
-          "source": "BBC Latin America",
-          "title": "At least 23 killed in second deadly mudslide in Peru",
-          "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-22T18:26:43+00:00"
         }
       ]
     },
@@ -1790,7 +1923,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T17:58:06+00:00",
-      "updated_at": "2026-12-24T00:25:39.265475+00:00",
+      "updated_at": "2026-12-24T03:39:53.172641+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1803,6 +1936,45 @@
           "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
           "url": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death",
           "published_at": "2026-12-22T15:57:53+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ea2c1c2c5d9baf31",
+      "signature": "ea2c1c2c5d9baf31",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+      "source_count": 2,
+      "regions": [
+        "ヨーロッパ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-22T16:41:08+00:00",
+      "updated_at": "2026-12-24T03:39:53.172654+00:00",
+      "sources": [
+        {
+          "source": "BBC Europe",
+          "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+          "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-22T16:41:08+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Spanish Supreme Court upholds ex-football chief Rubiales ‘kiss’ conviction",
+          "url": "https://www.aljazeera.com/sports/2026/12/22/spanish-supreme-court-confirms-kiss-conviction-of-ex-football-chief-rubiales?traffic_source=rss",
+          "published_at": "2026-12-22T14:54:23+00:00"
         }
       ]
     },
@@ -1829,7 +2001,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T12:58:29+00:00",
-      "updated_at": "2026-12-24T00:25:39.265491+00:00",
+      "updated_at": "2026-12-24T03:39:53.172666+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1868,7 +2040,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T12:47:13+00:00",
-      "updated_at": "2026-12-24T00:25:39.265517+00:00",
+      "updated_at": "2026-12-24T03:39:53.172683+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1919,7 +2091,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T11:52:13+00:00",
-      "updated_at": "2026-12-24T00:25:39.265564+00:00",
+      "updated_at": "2026-12-24T03:39:53.172695+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1932,44 +2104,6 @@
           "title": "India bans foreigners from joining anti-government protests",
           "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-22T07:46:08+00:00"
-        }
-      ]
-    },
-    {
-      "id": "ad3fd5033d24c5ab",
-      "signature": "ad3fd5033d24c5ab",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Egyptian music legend Mohamed Mounir dies at 72",
-      "source_count": 2,
-      "regions": [
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-21T20:50:13+00:00",
-      "updated_at": "2026-12-24T00:25:39.265585+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Egyptian music legend Mohamed Mounir dies at 72",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/egyptian-music-legend-mohamed-mounir-dies-at-72?traffic_source=rss",
-          "published_at": "2026-12-21T20:50:13+00:00"
-        },
-        {
-          "source": "The Guardian World",
-          "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
-          "url": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
-          "published_at": "2026-12-21T16:37:32+00:00"
         }
       ]
     }
