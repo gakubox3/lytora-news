@@ -1,13 +1,155 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-24T09:38:37.878097+00:00",
+  "generated_at": "2026-12-24T12:33:33.293802+00:00",
   "api_usage": {
     "date": "2026-12-24",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 50,
+  "count": 47,
   "drafts": [
+    {
+      "id": "fdfb512fe1b61d36",
+      "signature": "fdfb512fe1b61d36",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Bolivia"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-24T12:13:31+00:00",
+      "updated_at": "2026-12-24T12:33:33.293027+00:00",
+      "sources": [
+        {
+          "source": "The Guardian World",
+          "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
+          "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
+          "published_at": "2026-12-24T12:13:31+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c20b5e927fb9bc14",
+      "signature": "c20b5e927fb9bc14",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Burkina Faso, Mali, Niger warn against plots to ‘destabilise’ AES alliance",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Mali"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-24T12:00:14+00:00",
+      "updated_at": "2026-12-24T12:33:33.293063+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Burkina Faso, Mali, Niger warn against plots to ‘destabilise’ AES alliance",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/burkina-faso-mali-niger-warn-against-plots-to-destabilise-aes-alliance?traffic_source=rss",
+          "published_at": "2026-12-24T12:00:14+00:00"
+        }
+      ]
+    },
+    {
+      "id": "6330b3f16a7c3be0",
+      "signature": "6330b3f16a7c3be0",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "India vs Sri Lanka LIVE: Second T20 cricket international",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Sri Lanka"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-24T11:32:38+00:00",
+      "updated_at": "2026-12-24T12:33:33.293088+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "India vs Sri Lanka LIVE: Second T20 cricket international",
+          "url": "https://www.aljazeera.com/sports/liveblog/2026/12/24/india-vs-sri-lanka-live-second-t20-international?traffic_source=rss",
+          "published_at": "2026-12-24T11:32:38+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "India vs Sri Lanka LIVE: First T20 cricket international",
+          "url": "https://www.aljazeera.com/sports/liveblog/2026/12/22/india-vs-sri-lanka-live-first-t20-cricket-international?traffic_source=rss",
+          "published_at": "2026-12-22T11:17:23+00:00"
+        }
+      ]
+    },
+    {
+      "id": "dc1ebd5f79f62c53",
+      "signature": "dc1ebd5f79f62c53",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "He runs a NOLA Carnival throw empire. Here’s how he navigates tariffs, more for 2027 Mardi Gras.",
+      "source_count": 1,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [
+        "Georgia"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-24T10:00:00+00:00",
+      "updated_at": "2026-12-24T12:33:33.293105+00:00",
+      "sources": [
+        {
+          "source": "The Times-Picayune",
+          "title": "He runs a NOLA Carnival throw empire. Here’s how he navigates tariffs, more for 2027 Mardi Gras.",
+          "url": "https://www.nola.com/news/business/tariffs-and-shipping-costs-mardi-gras-throws/article_2436fbb8-0f47-4c37-9434-54b238d2e694.html",
+          "published_at": "2026-12-24T10:00:00+00:00"
+        }
+      ]
+    },
     {
       "id": "99f863cd9dfd43db",
       "signature": "99f863cd9dfd43db",
@@ -32,7 +174,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T08:57:40+00:00",
-      "updated_at": "2026-12-24T09:38:37.877246+00:00",
+      "updated_at": "2026-12-24T12:33:33.293119+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -76,7 +218,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T03:25:47+00:00",
-      "updated_at": "2026-12-24T09:38:37.877283+00:00",
+      "updated_at": "2026-12-24T12:33:33.293133+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -117,7 +259,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T00:40:39+00:00",
-      "updated_at": "2026-12-24T09:38:37.877304+00:00",
+      "updated_at": "2026-12-24T12:33:33.293151+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -158,7 +300,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T22:46:32+00:00",
-      "updated_at": "2026-12-24T09:38:37.877322+00:00",
+      "updated_at": "2026-12-24T12:33:33.293168+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -198,7 +340,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T21:34:45+00:00",
-      "updated_at": "2026-12-24T09:38:37.877339+00:00",
+      "updated_at": "2026-12-24T12:33:33.293182+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -238,7 +380,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T16:38:11+00:00",
-      "updated_at": "2026-12-24T09:38:37.877353+00:00",
+      "updated_at": "2026-12-24T12:33:33.293196+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -278,7 +420,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T10:26:58+00:00",
-      "updated_at": "2026-12-24T09:38:37.877367+00:00",
+      "updated_at": "2026-12-24T12:33:33.293209+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -318,7 +460,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T06:07:12+00:00",
-      "updated_at": "2026-12-24T09:38:37.877386+00:00",
+      "updated_at": "2026-12-24T12:33:33.293221+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -358,7 +500,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T06:00:25+00:00",
-      "updated_at": "2026-12-24T09:38:37.877401+00:00",
+      "updated_at": "2026-12-24T12:33:33.293234+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -399,7 +541,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T01:08:42+00:00",
-      "updated_at": "2026-12-24T09:38:37.877416+00:00",
+      "updated_at": "2026-12-24T12:33:33.293245+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -439,7 +581,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T00:33:28+00:00",
-      "updated_at": "2026-12-24T09:38:37.877429+00:00",
+      "updated_at": "2026-12-24T12:33:33.293258+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -481,7 +623,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T00:24:28+00:00",
-      "updated_at": "2026-12-24T09:38:37.877443+00:00",
+      "updated_at": "2026-12-24T12:33:33.293270+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -522,7 +664,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T22:36:31+00:00",
-      "updated_at": "2026-12-24T09:38:37.877462+00:00",
+      "updated_at": "2026-12-24T12:33:33.293288+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -571,7 +713,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T18:29:48+00:00",
-      "updated_at": "2026-12-24T09:38:37.877493+00:00",
+      "updated_at": "2026-12-24T12:33:33.293301+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -612,7 +754,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:38:10+00:00",
-      "updated_at": "2026-12-24T09:38:37.877509+00:00",
+      "updated_at": "2026-12-24T12:33:33.293313+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -654,7 +796,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:30:41+00:00",
-      "updated_at": "2026-12-24T09:38:37.877522+00:00",
+      "updated_at": "2026-12-24T12:33:33.293325+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -696,7 +838,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:11:51+00:00",
-      "updated_at": "2026-12-24T09:38:37.877536+00:00",
+      "updated_at": "2026-12-24T12:33:33.293338+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -738,7 +880,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T15:22:51+00:00",
-      "updated_at": "2026-12-24T09:38:37.877550+00:00",
+      "updated_at": "2026-12-24T12:33:33.293351+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -781,7 +923,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T14:18:33+00:00",
-      "updated_at": "2026-12-24T09:38:37.877563+00:00",
+      "updated_at": "2026-12-24T12:33:33.293363+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -821,54 +963,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T12:13:59+00:00",
-      "updated_at": "2026-12-24T09:38:37.877575+00:00",
+      "updated_at": "2026-12-24T12:33:33.293375+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Enemies on Yemen’s battlefield, loving brothers on the phone",
           "url": "https://www.aljazeera.com/features/2026/12/22/enemies-on-yemens-battlefield-loving-brothers-on-the-phone?traffic_source=rss",
           "published_at": "2026-12-22T12:13:59+00:00"
-        }
-      ]
-    },
-    {
-      "id": "daf50581f417ad8a",
-      "signature": "daf50581f417ad8a",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "インド対スリランカ：第1T20クリケット国際試合のライブ中継",
-      "summary_ja": "Al Jazeera Englishは、インド対スリランカの第1T20クリケット国際試合に関するライブ中継の情報を報じている。記事では、ライブの事前準備、トス、チームニュースに関するテキスト解説のストリームを通じて最新情報を追うことができるとしている。また、スーリヤヴァンシ（Sooryavanshi）が話題の中心になっていると伝えている。",
-      "check": {
-        "agreed": [
-          "対象のイベントはインド対スリランカの第1T20クリケット国際試合である点",
-          "テキスト解説によるライブ中継および事前準備、トス、チームニュースのカバーが提供される点",
-          "スーリヤヴァンシが取り上げられている点"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "試合の具体的な勝敗結果や詳細な経過",
-          "トスやチームニュースの具体的な内容"
-        ]
-      },
-      "title": "India vs Sri Lanka LIVE: First T20 cricket international",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Sri Lanka"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-22T11:17:23+00:00",
-      "updated_at": "2026-12-24T09:38:37.877588+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "India vs Sri Lanka LIVE: First T20 cricket international",
-          "url": "https://www.aljazeera.com/sports/liveblog/2026/12/22/india-vs-sri-lanka-live-first-t20-cricket-international?traffic_source=rss",
-          "published_at": "2026-12-22T11:17:23+00:00"
         }
       ]
     },
@@ -896,7 +997,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T05:05:02+00:00",
-      "updated_at": "2026-12-24T09:38:37.877600+00:00",
+      "updated_at": "2026-12-24T12:33:33.293387+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -938,7 +1039,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T18:58:37+00:00",
-      "updated_at": "2026-12-24T09:38:37.877612+00:00",
+      "updated_at": "2026-12-24T12:33:33.293399+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -980,7 +1081,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T11:59:08+00:00",
-      "updated_at": "2026-12-24T09:38:37.877624+00:00",
+      "updated_at": "2026-12-24T12:33:33.293410+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1019,7 +1120,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T10:51:04+00:00",
-      "updated_at": "2026-12-24T09:38:37.877636+00:00",
+      "updated_at": "2026-12-24T12:33:33.293422+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1060,136 +1161,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T09:18:33+00:00",
-      "updated_at": "2026-12-24T09:38:37.877649+00:00",
+      "updated_at": "2026-12-24T12:33:33.293434+00:00",
       "sources": [
         {
           "source": "BBC Africa",
           "title": "Maldives says it has documents showing historic claim to Chagos Islands",
           "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-21T09:18:33+00:00"
-        }
-      ]
-    },
-    {
-      "id": "245eeef9bc742098",
-      "signature": "245eeef9bc742098",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "レバノンの裁判官、ベイルート爆発をめぐり元軍トップに逮捕状を発付",
-      "summary_ja": "2020年の港湾爆発事故を捜査する裁判官が、元高級軍人らに対して逮捕状を発付したと報じられている。Al Jazeera Englishによると、対象には元軍司令官が含まれているという。",
-      "check": {
-        "agreed": [
-          "レバノンの裁判官が2020年の港湾爆発に関する捜査を進めていること",
-          "元高級軍人（元軍司令官を含む）に対して逮捕状が発付されたこと"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "逮捕状の発付対象となった元軍高官の正確な人数や具体的な氏名",
-          "今後の捜査や法的手続きがどのように進められるかという点"
-        ]
-      },
-      "title": "Lebanon judge issues arrest warrant for ex-army chief over Beirut blast",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Lebanon"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-21T08:28:59+00:00",
-      "updated_at": "2026-12-24T09:38:37.877661+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Lebanon judge issues arrest warrant for ex-army chief over Beirut blast",
-          "url": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast?traffic_source=rss",
-          "published_at": "2026-12-21T08:28:59+00:00"
-        }
-      ]
-    },
-    {
-      "id": "69f7b5ac3ff3b5ee",
-      "signature": "69f7b5ac3ff3b5ee",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "サウジアラビア主導連合軍による空爆が報じられた後、イエメンの港で船舶が炎上",
-      "summary_ja": "イエメンにおいて、サウジアラビア主導連合軍によるフーシ派を標的とした空爆が報じられた後、1隻の船舶が炎上した。この事件はイエメンの港で発生したと伝えられている。現時点で具体的な被害状況やそのほかの詳細については報じられていない。",
-      "check": {
-        "agreed": [
-          "イエメンの港で船舶が炎上したこと",
-          "サウジアラビア主導連合軍による空爆が報じられていること",
-          "空爆の標的がフーシ派であったと報じられていること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "実際にサウジアラビア主導連合軍による空爆があったかどうか",
-          "船舶の被害の全容や人的被害の有無",
-          "炎上した船舶の詳細な特定"
-        ]
-      },
-      "title": "Ship ablaze at Yemeni port after reported Saudi-led strike",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Yemen"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-21T08:24:17+00:00",
-      "updated_at": "2026-12-24T09:38:37.877673+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Ship ablaze at Yemeni port after reported Saudi-led strike",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/ship-ablaze-at-yemeni-port-after-reported-saudi-led-strike?traffic_source=rss",
-          "published_at": "2026-12-21T08:24:17+00:00"
-        }
-      ]
-    },
-    {
-      "id": "0c37cfcce1d6c068",
-      "signature": "0c37cfcce1d6c068",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "イスラエルがヨルダンの水不足を政治的依存へと変えた経緯",
-      "summary_ja": "数十年におよぶ水の流用や不平等な合意が、ヨルダンのもともとの水不足をさらに悪化させたと報じられている。これらは同国の政治的依存を生み出す結果となったとされる。報道では、こうした水に関する問題構造についての指摘がなされている。",
-      "check": {
-        "agreed": [
-          "イスラエルによる水の流用や不平等な合意が存在したこと",
-          "ヨルダンが本来の水不足に直面していること",
-          "それらがヨルダンの政治的依存につながっていること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "政治的依存の具体的なメカニズムや影響の全容",
-          "過去の合意における詳細な経緯や双方の主張"
-        ]
-      },
-      "title": "How Israel turned Jordan’s water scarcity into political dependency",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Jordan"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-21T07:58:14+00:00",
-      "updated_at": "2026-12-24T09:38:37.877685+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "How Israel turned Jordan’s water scarcity into political dependency",
-          "url": "https://www.aljazeera.com/opinions/2026/12/21/how-israel-turned-jordans-water-scarcity-into-political-dependency?traffic_source=rss",
-          "published_at": "2026-12-21T07:58:14+00:00"
         }
       ]
     },
@@ -1224,7 +1202,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T11:32:25+00:00",
-      "updated_at": "2026-12-24T09:38:37.877698+00:00",
+      "updated_at": "2026-12-24T12:33:33.293446+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1265,7 +1243,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T06:00:59+00:00",
-      "updated_at": "2026-12-24T09:38:37.877710+00:00",
+      "updated_at": "2026-12-24T12:33:33.293457+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1306,7 +1284,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T18:33:08+00:00",
-      "updated_at": "2026-12-24T09:38:37.877722+00:00",
+      "updated_at": "2026-12-24T12:33:33.293469+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1317,49 +1295,8 @@
       ]
     },
     {
-      "id": "42685595c52b02b7",
-      "signature": "42685595c52b02b7",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "ムベセニ大統領の息子、ウガンダの反同性愛法廃止を求める",
-      "summary_ja": "ウガンダの軍最高司令官であり大統領の息子であるムホージ・カイネルガバ氏が、同国の反同性愛法の廃止を求めたと報じられている。同氏はイエスから法律を撤廃するよう告げられたと主張しているという。しかし、批判派からは、この発言が大統領の野心を反映したものであるという見方が示されている。この突然の発言は、支持者と批判者の双方に驚きを与えている。",
-      "check": {
-        "agreed": [
-          "ムホージ・カイネルガバ氏がウガンダの反同性愛法の廃止を求めた点",
-          "カイネルガバ氏がヨウェリ・ムベセニ大統領の息子であり、軍の最高司令官かつ潜在的な大統領候補である点",
-          "同氏の発言に対し、批判派から大統領の野心を反映したものだという指摘が出ている点"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "イエスが同氏に法律の撤廃を告げたという主張の背景や詳細",
-          "この発言が今後のウガンダの政治や法改正にどのような影響を与えるかという点"
-        ]
-      },
-      "title": "Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Uganda"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-17T09:45:09+00:00",
-      "updated_at": "2026-12-24T09:38:37.877734+00:00",
-      "sources": [
-        {
-          "source": "The Guardian World",
-          "title": "Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws",
-          "url": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws",
-          "published_at": "2026-12-17T09:45:09+00:00"
-        }
-      ]
-    },
-    {
-      "id": "444d7966cc5c0336",
-      "signature": "444d7966cc5c0336",
+      "id": "8bdebde1b5f87a02",
+      "signature": "8bdebde1b5f87a02",
       "labels": [
         "複数社一致"
       ],
@@ -1371,40 +1308,27 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Trump to sign first farm bill since 2018, issue order on food stamps",
-      "source_count": 4,
+      "title": "Incoming Democrats — Muslims, Sikhs, Jains, and more — raise religious diversity in U.S. politics",
+      "source_count": 2,
       "regions": [
-        "アメリカ",
-        "世界"
+        "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-24T09:00:00+00:00",
-      "updated_at": "2026-12-24T09:38:37.877762+00:00",
+      "latest_at": "2026-12-24T12:22:20+00:00",
+      "updated_at": "2026-12-24T12:33:33.293486+00:00",
       "sources": [
         {
-          "source": "The Post and Courier",
-          "title": "Trump to sign first farm bill since 2018, issue order on food stamps",
-          "url": "https://www.postandcourier.com/nation-world/news/trump-to-sign-first-farm-bill-since-2018-issue-order-on-food-stamps/article_48e07f0c-7afa-4cfc-8ef9-78a4660803a0.html",
-          "published_at": "2026-12-24T09:00:00+00:00"
+          "source": "The Philadelphia Inquirer",
+          "title": "Incoming Democrats — Muslims, Sikhs, Jains, and more — raise religious diversity in U.S. politics",
+          "url": "https://www.inquirer.com/politics/nation/us-politics-diversity-midterms-20261224.html",
+          "published_at": "2026-12-24T12:22:20+00:00"
         },
         {
-          "source": "Al Jazeera English",
-          "title": "Trump signs $1.4 trillion farm bill into law",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/trump-signs-1-4-trillion-farm-bill-into-law?traffic_source=rss",
-          "published_at": "2026-12-24T03:43:41+00:00"
-        },
-        {
-          "source": "Arkansas Democrat-Gazette",
-          "title": "Arkansas’ U.S. Sen. John Boozman celebrates ‘tremendous victory’ for farmers as Trump signs farm bill into law",
-          "url": "https://www.arkansasonline.com/news/2026/dec/23/arkansas-us-sen-john-boozman-celebrates/",
-          "published_at": "2026-12-24T00:45:00+00:00"
-        },
-        {
-          "source": "The Forum of Fargo-Moorhead",
-          "title": "Trump signs first US farm bill since 2018",
-          "url": "https://www.inforum.com/news/national/trump-signs-first-us-farm-bill-since-2018",
-          "published_at": "2026-12-23T23:35:53+00:00"
+          "source": "Bangor Daily News",
+          "title": "Incoming Democrats — Muslims, Sikhs, Jains and more — raise religious diversity in US politics",
+          "url": "https://www.bangordailynews.com/2026/12/24/nation/incoming-democrats-muslims-sikhs-jains-and-more-raise-religious-diversity-in-us-politics/",
+          "published_at": "2026-12-24T12:02:11+00:00"
         }
       ]
     },
@@ -1431,7 +1355,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-24T08:44:03+00:00",
-      "updated_at": "2026-12-24T09:38:37.877812+00:00",
+      "updated_at": "2026-12-24T12:33:33.293532+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1512,7 +1436,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-24T08:25:13+00:00",
-      "updated_at": "2026-12-24T09:38:37.877832+00:00",
+      "updated_at": "2026-12-24T12:33:33.293552+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1550,7 +1474,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-24T05:00:00+00:00",
-      "updated_at": "2026-12-24T09:38:37.877849+00:00",
+      "updated_at": "2026-12-24T12:33:33.293568+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1567,8 +1491,8 @@
       ]
     },
     {
-      "id": "489652fe7faa98fb",
-      "signature": "489652fe7faa98fb",
+      "id": "a0a9a09b1df94d94",
+      "signature": "a0a9a09b1df94d94",
       "labels": [
         "複数社一致"
       ],
@@ -1580,46 +1504,7 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
-      "source_count": 2,
-      "regions": [
-        "ヨーロッパ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-24T02:10:17+00:00",
-      "updated_at": "2026-12-24T09:38:37.877865+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
-          "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
-          "published_at": "2026-12-24T02:10:17+00:00"
-        },
-        {
-          "source": "BBC Europe",
-          "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-          "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-23T23:54:02+00:00"
-        }
-      ]
-    },
-    {
-      "id": "71aca52843ce6ca0",
-      "signature": "71aca52843ce6ca0",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "US and China extend trade truce by 6 months",
+      "title": "Trump signs $1.4 trillion farm bill into law",
       "source_count": 2,
       "regions": [
         "アメリカ",
@@ -1627,58 +1512,20 @@
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-24T00:30:20+00:00",
-      "updated_at": "2026-12-24T09:38:37.877888+00:00",
+      "latest_at": "2026-12-24T03:43:41+00:00",
+      "updated_at": "2026-12-24T12:33:33.293598+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
-          "title": "US and China extend trade truce by 6 months",
-          "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
-          "published_at": "2026-12-24T00:30:20+00:00"
+          "title": "Trump signs $1.4 trillion farm bill into law",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/trump-signs-1-4-trillion-farm-bill-into-law?traffic_source=rss",
+          "published_at": "2026-12-24T03:43:41+00:00"
         },
         {
-          "source": "Anchorage Daily News",
-          "title": "Trump administration says the U.S. and China have agreed to extend trade truce for 6 months",
-          "url": "https://www.adn.com/business-economy/2026/12/23/trump-administration-says-the-us-and-china-have-agreed-to-extend-trade-truce-for-6-months/",
-          "published_at": "2026-12-23T23:02:03+00:00"
-        }
-      ]
-    },
-    {
-      "id": "0283b993302e4a3d",
-      "signature": "0283b993302e4a3d",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Sheet-pan fruit crisp",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-23T22:49:58+00:00",
-      "updated_at": "2026-12-24T09:38:37.877905+00:00",
-      "sources": [
-        {
-          "source": "Cleveland.com",
-          "title": "Sheet-pan fruit crisp",
-          "url": "https://www.cleveland.com/nytcooking/2026/12/797353872-sheet-pan-fruit-crisp.html",
-          "published_at": "2026-12-23T22:49:58+00:00"
-        },
-        {
-          "source": "MLive",
-          "title": "Sheet-pan fruit crisp",
-          "url": "https://www.mlive.com/nytcooking/2026/12/797353872-sheet-pan-fruit-crisp.html",
-          "published_at": "2026-12-23T22:49:58+00:00"
+          "source": "Arkansas Democrat-Gazette",
+          "title": "Arkansas’ U.S. Sen. John Boozman celebrates ‘tremendous victory’ for farmers as Trump signs farm bill into law",
+          "url": "https://www.arkansasonline.com/news/2026/dec/23/arkansas-us-sen-john-boozman-celebrates/",
+          "published_at": "2026-12-24T00:45:00+00:00"
         }
       ]
     },
@@ -1705,7 +1552,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T19:48:32+00:00",
-      "updated_at": "2026-12-24T09:38:37.877922+00:00",
+      "updated_at": "2026-12-24T12:33:33.293617+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1744,7 +1591,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T16:56:28+00:00",
-      "updated_at": "2026-12-24T09:38:37.877939+00:00",
+      "updated_at": "2026-12-24T12:33:33.293633+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1783,7 +1630,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T15:52:23+00:00",
-      "updated_at": "2026-12-24T09:38:37.877956+00:00",
+      "updated_at": "2026-12-24T12:33:33.293648+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1822,7 +1669,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T15:26:37+00:00",
-      "updated_at": "2026-12-24T09:38:37.877982+00:00",
+      "updated_at": "2026-12-24T12:33:33.293678+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1872,7 +1719,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T13:35:13+00:00",
-      "updated_at": "2026-12-24T09:38:37.877999+00:00",
+      "updated_at": "2026-12-24T12:33:33.293710+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1911,7 +1758,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T17:58:06+00:00",
-      "updated_at": "2026-12-24T09:38:37.878017+00:00",
+      "updated_at": "2026-12-24T12:33:33.293729+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1950,7 +1797,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T16:41:08+00:00",
-      "updated_at": "2026-12-24T09:38:37.878033+00:00",
+      "updated_at": "2026-12-24T12:33:33.293746+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1989,7 +1836,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T12:58:29+00:00",
-      "updated_at": "2026-12-24T09:38:37.878050+00:00",
+      "updated_at": "2026-12-24T12:33:33.293761+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -2028,7 +1875,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T12:47:13+00:00",
-      "updated_at": "2026-12-24T09:38:37.878074+00:00",
+      "updated_at": "2026-12-24T12:33:33.293782+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -2073,7 +1920,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T11:52:13+00:00",
-      "updated_at": "2026-12-24T09:38:37.878093+00:00",
+      "updated_at": "2026-12-24T12:33:33.293799+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
