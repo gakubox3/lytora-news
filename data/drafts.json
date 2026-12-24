@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-24T12:33:33.293802+00:00",
+  "generated_at": "2026-12-24T15:35:14.609513+00:00",
   "api_usage": {
     "date": "2026-12-24",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 47,
+  "count": 45,
   "drafts": [
     {
       "id": "fdfb512fe1b61d36",
@@ -31,14 +31,48 @@
         "Bolivia"
       ],
       "priority": true,
-      "latest_at": "2026-12-24T12:13:31+00:00",
-      "updated_at": "2026-12-24T12:33:33.293027+00:00",
+      "latest_at": "2026-12-24T15:23:55+00:00",
+      "updated_at": "2026-12-24T15:35:14.609062+00:00",
       "sources": [
         {
           "source": "The Guardian World",
           "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
           "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
-          "published_at": "2026-12-24T12:13:31+00:00"
+          "published_at": "2026-12-24T15:23:55+00:00"
+        }
+      ]
+    },
+    {
+      "id": "73ed4ee699844622",
+      "signature": "73ed4ee699844622",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
+      "source_count": 1,
+      "regions": [
+        "アフリカ"
+      ],
+      "countries": [
+        "Zimbabwe"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-24T12:35:23+00:00",
+      "updated_at": "2026-12-24T15:35:14.609083+00:00",
+      "sources": [
+        {
+          "source": "BBC Africa",
+          "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
+          "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-24T12:35:23+00:00"
         }
       ]
     },
@@ -66,7 +100,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T12:00:14+00:00",
-      "updated_at": "2026-12-24T12:33:33.293063+00:00",
+      "updated_at": "2026-12-24T15:35:14.609094+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -100,7 +134,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T11:32:38+00:00",
-      "updated_at": "2026-12-24T12:33:33.293088+00:00",
+      "updated_at": "2026-12-24T15:35:14.609107+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -140,7 +174,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T10:00:00+00:00",
-      "updated_at": "2026-12-24T12:33:33.293105+00:00",
+      "updated_at": "2026-12-24T15:35:14.609117+00:00",
       "sources": [
         {
           "source": "The Times-Picayune",
@@ -174,7 +208,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T08:57:40+00:00",
-      "updated_at": "2026-12-24T12:33:33.293119+00:00",
+      "updated_at": "2026-12-24T15:35:14.609126+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -218,7 +252,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T03:25:47+00:00",
-      "updated_at": "2026-12-24T12:33:33.293133+00:00",
+      "updated_at": "2026-12-24T15:35:14.609136+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -259,7 +293,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T00:40:39+00:00",
-      "updated_at": "2026-12-24T12:33:33.293151+00:00",
+      "updated_at": "2026-12-24T15:35:14.609149+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -300,7 +334,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T22:46:32+00:00",
-      "updated_at": "2026-12-24T12:33:33.293168+00:00",
+      "updated_at": "2026-12-24T15:35:14.609158+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -340,7 +374,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T21:34:45+00:00",
-      "updated_at": "2026-12-24T12:33:33.293182+00:00",
+      "updated_at": "2026-12-24T15:35:14.609167+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -380,7 +414,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T16:38:11+00:00",
-      "updated_at": "2026-12-24T12:33:33.293196+00:00",
+      "updated_at": "2026-12-24T15:35:14.609175+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -420,7 +454,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T10:26:58+00:00",
-      "updated_at": "2026-12-24T12:33:33.293209+00:00",
+      "updated_at": "2026-12-24T15:35:14.609183+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -460,7 +494,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T06:07:12+00:00",
-      "updated_at": "2026-12-24T12:33:33.293221+00:00",
+      "updated_at": "2026-12-24T15:35:14.609191+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -500,7 +534,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T06:00:25+00:00",
-      "updated_at": "2026-12-24T12:33:33.293234+00:00",
+      "updated_at": "2026-12-24T15:35:14.609198+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -541,7 +575,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T01:08:42+00:00",
-      "updated_at": "2026-12-24T12:33:33.293245+00:00",
+      "updated_at": "2026-12-24T15:35:14.609206+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -581,7 +615,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T00:33:28+00:00",
-      "updated_at": "2026-12-24T12:33:33.293258+00:00",
+      "updated_at": "2026-12-24T15:35:14.609214+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -623,7 +657,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T00:24:28+00:00",
-      "updated_at": "2026-12-24T12:33:33.293270+00:00",
+      "updated_at": "2026-12-24T15:35:14.609222+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -664,7 +698,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T22:36:31+00:00",
-      "updated_at": "2026-12-24T12:33:33.293288+00:00",
+      "updated_at": "2026-12-24T15:35:14.609233+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -713,7 +747,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T18:29:48+00:00",
-      "updated_at": "2026-12-24T12:33:33.293301+00:00",
+      "updated_at": "2026-12-24T15:35:14.609241+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -754,7 +788,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:38:10+00:00",
-      "updated_at": "2026-12-24T12:33:33.293313+00:00",
+      "updated_at": "2026-12-24T15:35:14.609248+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -796,7 +830,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:30:41+00:00",
-      "updated_at": "2026-12-24T12:33:33.293325+00:00",
+      "updated_at": "2026-12-24T15:35:14.609256+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -838,7 +872,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:11:51+00:00",
-      "updated_at": "2026-12-24T12:33:33.293338+00:00",
+      "updated_at": "2026-12-24T15:35:14.609264+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -880,7 +914,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T15:22:51+00:00",
-      "updated_at": "2026-12-24T12:33:33.293351+00:00",
+      "updated_at": "2026-12-24T15:35:14.609272+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -923,7 +957,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T14:18:33+00:00",
-      "updated_at": "2026-12-24T12:33:33.293363+00:00",
+      "updated_at": "2026-12-24T15:35:14.609280+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -963,7 +997,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T12:13:59+00:00",
-      "updated_at": "2026-12-24T12:33:33.293375+00:00",
+      "updated_at": "2026-12-24T15:35:14.609288+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -997,7 +1031,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T05:05:02+00:00",
-      "updated_at": "2026-12-24T12:33:33.293387+00:00",
+      "updated_at": "2026-12-24T15:35:14.609296+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1039,94 +1073,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T18:58:37+00:00",
-      "updated_at": "2026-12-24T12:33:33.293399+00:00",
+      "updated_at": "2026-12-24T15:35:14.609303+00:00",
       "sources": [
         {
           "source": "BBC Europe",
           "title": "Two polar bears killed in Iceland after rare sighting in country",
           "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-21T18:58:37+00:00"
-        }
-      ]
-    },
-    {
-      "id": "945785dde50a39e1",
-      "signature": "945785dde50a39e1",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "レバノンでヒズボラ関連の抗議デモが発生し数千人が結集、1人が死亡",
-      "summary_ja": "レバノンにおいて、ヒズボラに関連する抗議デモで数千人が集結し、1人が死亡する事態となった。この事態を受けて、政府はデモ参加者の死亡に関する調査を命令した。一方で、ヒズボラ側は宗派間対立への懸念を和らげる姿勢を示している。",
-      "check": {
-        "agreed": [
-          "レバノンでヒズボラに関連する抗議デモに数千人が参加したこと",
-          "デモの中で1人が死亡したこと",
-          "政府が死亡に関する調査を命じたこと",
-          "ヒズボラが宗派間対立への懸念を和らげようとしたこと"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "死亡したプロテスト参加者の具体的な身元や死亡の経緯",
-          "政府による調査の具体的な進展や結果"
-        ]
-      },
-      "title": "Thousands rally, one killed: Hezbollah protests in Lebanon raise alarm",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Lebanon"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-21T11:59:08+00:00",
-      "updated_at": "2026-12-24T12:33:33.293410+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Thousands rally, one killed: Hezbollah protests in Lebanon raise alarm",
-          "url": "https://www.aljazeera.com/features/2026/12/21/thousands-rally-one-killed-hezbollah-protests-in-lebanon-raise-alarm?traffic_source=rss",
-          "published_at": "2026-12-21T11:59:08+00:00"
-        }
-      ]
-    },
-    {
-      "id": "4f36e4501e2cafe7",
-      "signature": "4f36e4501e2cafe7",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "フランスのマクロン大統領、レバノンの平和維持部隊を訪問へ",
-      "summary_ja": "フランスのマクロン大統領が、レバノンの平和維持部隊を訪問する予定であると報じられた。今回の訪問は、レバノン政府とヒズボラの間に緊張が高まる中で行われるものである。大統領は国連の部隊と面会する予定となっている。",
-      "check": {
-        "agreed": [
-          "フランスのマクロン大統領が平和維持部隊（国連の部隊）を訪問する予定であること",
-          "レバノン政府とヒズボラの間で緊張が高まっていること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "大統領の訪問による具体的な成果や今後の対応について"
-        ]
-      },
-      "title": "France’s Macron to visit peacekeepers as tension rises in Lebanon",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Lebanon"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-21T10:51:04+00:00",
-      "updated_at": "2026-12-24T12:33:33.293422+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "France’s Macron to visit peacekeepers as tension rises in Lebanon",
-          "url": "https://www.aljazeera.com/news/2026/12/21/frances-macron-to-visit-peacekeepers-as-tension-rises-in-lebanon?traffic_source=rss",
-          "published_at": "2026-12-21T10:51:04+00:00"
         }
       ]
     },
@@ -1161,7 +1114,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T09:18:33+00:00",
-      "updated_at": "2026-12-24T12:33:33.293434+00:00",
+      "updated_at": "2026-12-24T15:35:14.609311+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1202,7 +1155,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T11:32:25+00:00",
-      "updated_at": "2026-12-24T12:33:33.293446+00:00",
+      "updated_at": "2026-12-24T15:35:14.609323+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1243,7 +1196,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T06:00:59+00:00",
-      "updated_at": "2026-12-24T12:33:33.293457+00:00",
+      "updated_at": "2026-12-24T15:35:14.609330+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1284,7 +1237,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T18:33:08+00:00",
-      "updated_at": "2026-12-24T12:33:33.293469+00:00",
+      "updated_at": "2026-12-24T15:35:14.609338+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1295,8 +1248,8 @@
       ]
     },
     {
-      "id": "8bdebde1b5f87a02",
-      "signature": "8bdebde1b5f87a02",
+      "id": "a12faee0fb6031f2",
+      "signature": "a12faee0fb6031f2",
       "labels": [
         "複数社一致"
       ],
@@ -1308,55 +1261,24 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Incoming Democrats — Muslims, Sikhs, Jains, and more — raise religious diversity in U.S. politics",
-      "source_count": 2,
+      "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+      "source_count": 3,
       "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-24T12:22:20+00:00",
-      "updated_at": "2026-12-24T12:33:33.293486+00:00",
-      "sources": [
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Incoming Democrats — Muslims, Sikhs, Jains, and more — raise religious diversity in U.S. politics",
-          "url": "https://www.inquirer.com/politics/nation/us-politics-diversity-midterms-20261224.html",
-          "published_at": "2026-12-24T12:22:20+00:00"
-        },
-        {
-          "source": "Bangor Daily News",
-          "title": "Incoming Democrats — Muslims, Sikhs, Jains and more — raise religious diversity in US politics",
-          "url": "https://www.bangordailynews.com/2026/12/24/nation/incoming-democrats-muslims-sikhs-jains-and-more-raise-religious-diversity-in-us-politics/",
-          "published_at": "2026-12-24T12:02:11+00:00"
-        }
-      ]
-    },
-    {
-      "id": "22603d56d588fb12",
-      "signature": "22603d56d588fb12",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
-      "source_count": 2,
-      "regions": [
+        "アメリカ",
         "ヨーロッパ",
         "世界"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-24T08:44:03+00:00",
-      "updated_at": "2026-12-24T12:33:33.293532+00:00",
+      "latest_at": "2026-12-24T15:03:10+00:00",
+      "updated_at": "2026-12-24T15:35:14.609370+00:00",
       "sources": [
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+          "url": "https://www.inquirer.com/news/nation-world/russia-ukraine-christmas-truce-us-20261224.html",
+          "published_at": "2026-12-24T15:03:10+00:00"
+        },
         {
           "source": "BBC Europe",
           "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
@@ -1414,6 +1336,121 @@
       ]
     },
     {
+      "id": "7bfe5f74b511b8af",
+      "signature": "7bfe5f74b511b8af",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "WA man pleads guilty as charged to throwing rock at Hawaiian monk seal",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-24T14:00:00+00:00",
+      "updated_at": "2026-12-24T15:35:14.609383+00:00",
+      "sources": [
+        {
+          "source": "The Seattle Times",
+          "title": "WA man pleads guilty as charged to throwing rock at Hawaiian monk seal",
+          "url": "https://www.seattletimes.com/seattle-news/law-justice/wa-man-pleads-guilty-as-charged-to-throwing-rock-at-hawaiian-monk-seal/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_seattle-news",
+          "published_at": "2026-12-24T14:00:00+00:00"
+        },
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Washington man pleads guilty in monk seal attack",
+          "url": "https://www.staradvertiser.com/2026/12/24/hawaii-news/washington-man-pleads-guilty-in-monk-seal-attack/",
+          "published_at": "2026-12-24T10:05:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "82e45bae908f2718",
+      "signature": "82e45bae908f2718",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Trump signs $1.4 trillion farm bill, first in nearly a decade",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-24T13:15:00+00:00",
+      "updated_at": "2026-12-24T15:35:14.609393+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Trump signs $1.4 trillion farm bill, first in nearly a decade",
+          "url": "https://www.stltoday.com/news/nation-world/government-politics/article_0cd10776-2b75-50ac-963f-039b642701f1.html",
+          "published_at": "2026-12-24T13:15:00+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Trump signs $1.4 trillion farm bill into law",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/trump-signs-1-4-trillion-farm-bill-into-law?traffic_source=rss",
+          "published_at": "2026-12-24T03:43:41+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8bdebde1b5f87a02",
+      "signature": "8bdebde1b5f87a02",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Incoming Democrats — Muslims, Sikhs, Jains, and more — raise religious diversity in U.S. politics",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-24T12:22:20+00:00",
+      "updated_at": "2026-12-24T15:35:14.609403+00:00",
+      "sources": [
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Incoming Democrats — Muslims, Sikhs, Jains, and more — raise religious diversity in U.S. politics",
+          "url": "https://www.inquirer.com/politics/nation/us-politics-diversity-midterms-20261224.html",
+          "published_at": "2026-12-24T12:22:20+00:00"
+        },
+        {
+          "source": "Bangor Daily News",
+          "title": "Incoming Democrats — Muslims, Sikhs, Jains and more — raise religious diversity in US politics",
+          "url": "https://www.bangordailynews.com/2026/12/24/nation/incoming-democrats-muslims-sikhs-jains-and-more-raise-religious-diversity-in-us-politics/",
+          "published_at": "2026-12-24T12:02:11+00:00"
+        }
+      ]
+    },
+    {
       "id": "5f7b15dc19aa0665",
       "signature": "5f7b15dc19aa0665",
       "labels": [
@@ -1436,7 +1473,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-24T08:25:13+00:00",
-      "updated_at": "2026-12-24T12:33:33.293552+00:00",
+      "updated_at": "2026-12-24T15:35:14.609414+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1449,83 +1486,6 @@
           "title": "What we know about Ukraine's new ballistic missile",
           "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-22T20:04:03+00:00"
-        }
-      ]
-    },
-    {
-      "id": "e188660e7dd6d26a",
-      "signature": "e188660e7dd6d26a",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Taking the kids: Memories can grow on Christmas trees",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-24T05:00:00+00:00",
-      "updated_at": "2026-12-24T12:33:33.293568+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Taking the kids: Memories can grow on Christmas trees",
-          "url": "https://www.stltoday.com/life-entertainment/nation-world/travel/article_fd0d8c20-4681-52b4-b95a-5c04b1db2989.html",
-          "published_at": "2026-12-24T05:00:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Taking the kids: Memories can grow on Christmas trees",
-          "url": "https://buffalonews.com/life-entertainment/nation-world/travel/article_b6c367a1-86dd-5d64-aea3-44a6d7a33701.html",
-          "published_at": "2026-12-24T05:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "a0a9a09b1df94d94",
-      "signature": "a0a9a09b1df94d94",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Trump signs $1.4 trillion farm bill into law",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-24T03:43:41+00:00",
-      "updated_at": "2026-12-24T12:33:33.293598+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Trump signs $1.4 trillion farm bill into law",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/trump-signs-1-4-trillion-farm-bill-into-law?traffic_source=rss",
-          "published_at": "2026-12-24T03:43:41+00:00"
-        },
-        {
-          "source": "Arkansas Democrat-Gazette",
-          "title": "Arkansas’ U.S. Sen. John Boozman celebrates ‘tremendous victory’ for farmers as Trump signs farm bill into law",
-          "url": "https://www.arkansasonline.com/news/2026/dec/23/arkansas-us-sen-john-boozman-celebrates/",
-          "published_at": "2026-12-24T00:45:00+00:00"
         }
       ]
     },
@@ -1552,7 +1512,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T19:48:32+00:00",
-      "updated_at": "2026-12-24T12:33:33.293617+00:00",
+      "updated_at": "2026-12-24T15:35:14.609423+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1591,7 +1551,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T16:56:28+00:00",
-      "updated_at": "2026-12-24T12:33:33.293633+00:00",
+      "updated_at": "2026-12-24T15:35:14.609432+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1630,7 +1590,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T15:52:23+00:00",
-      "updated_at": "2026-12-24T12:33:33.293648+00:00",
+      "updated_at": "2026-12-24T15:35:14.609442+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1669,7 +1629,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T15:26:37+00:00",
-      "updated_at": "2026-12-24T12:33:33.293678+00:00",
+      "updated_at": "2026-12-24T15:35:14.609457+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1719,7 +1679,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T13:35:13+00:00",
-      "updated_at": "2026-12-24T12:33:33.293710+00:00",
+      "updated_at": "2026-12-24T15:35:14.609467+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1758,7 +1718,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T17:58:06+00:00",
-      "updated_at": "2026-12-24T12:33:33.293729+00:00",
+      "updated_at": "2026-12-24T15:35:14.609477+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1797,7 +1757,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T16:41:08+00:00",
-      "updated_at": "2026-12-24T12:33:33.293746+00:00",
+      "updated_at": "2026-12-24T15:35:14.609487+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1836,7 +1796,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T12:58:29+00:00",
-      "updated_at": "2026-12-24T12:33:33.293761+00:00",
+      "updated_at": "2026-12-24T15:35:14.609496+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1875,7 +1835,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T12:47:13+00:00",
-      "updated_at": "2026-12-24T12:33:33.293782+00:00",
+      "updated_at": "2026-12-24T15:35:14.609509+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1894,45 +1854,6 @@
           "title": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
           "url": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss",
           "published_at": "2026-12-22T10:54:11+00:00"
-        }
-      ]
-    },
-    {
-      "id": "3d17327045df980e",
-      "signature": "3d17327045df980e",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "India bans ‘overseas citizens’, foreigners from antigovernment protests",
-      "source_count": 2,
-      "regions": [
-        "アジア",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-22T11:52:13+00:00",
-      "updated_at": "2026-12-24T12:33:33.293799+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "India bans ‘overseas citizens’, foreigners from antigovernment protests",
-          "url": "https://www.aljazeera.com/news/2026/12/22/india-bans-overseas-citizens-foreigners-from-antigovernment-protests?traffic_source=rss",
-          "published_at": "2026-12-22T11:52:13+00:00"
-        },
-        {
-          "source": "BBC Asia",
-          "title": "India bans foreigners from joining anti-government protests",
-          "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-22T07:46:08+00:00"
         }
       ]
     }
