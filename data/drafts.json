@@ -1,13 +1,47 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-24T06:39:43.955318+00:00",
+  "generated_at": "2026-12-24T09:38:37.878097+00:00",
   "api_usage": {
     "date": "2026-12-24",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 48,
+  "count": 50,
   "drafts": [
+    {
+      "id": "99f863cd9dfd43db",
+      "signature": "99f863cd9dfd43db",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Death toll from Nepal flood disaster rises to 4,568",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Nepal"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-24T08:57:40+00:00",
+      "updated_at": "2026-12-24T09:38:37.877246+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Death toll from Nepal flood disaster rises to 4,568",
+          "url": "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568?traffic_source=rss",
+          "published_at": "2026-12-24T08:57:40+00:00"
+        }
+      ]
+    },
     {
       "id": "3b667119cf3fec69",
       "signature": "3b667119cf3fec69",
@@ -42,7 +76,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T03:25:47+00:00",
-      "updated_at": "2026-12-24T06:39:40.610213+00:00",
+      "updated_at": "2026-12-24T09:38:37.877283+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -83,7 +117,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T00:40:39+00:00",
-      "updated_at": "2026-12-24T06:39:40.610245+00:00",
+      "updated_at": "2026-12-24T09:38:37.877304+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -124,7 +158,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T22:46:32+00:00",
-      "updated_at": "2026-12-24T06:39:40.610259+00:00",
+      "updated_at": "2026-12-24T09:38:37.877322+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -164,7 +198,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T21:34:45+00:00",
-      "updated_at": "2026-12-24T06:39:40.610271+00:00",
+      "updated_at": "2026-12-24T09:38:37.877339+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -204,7 +238,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T16:38:11+00:00",
-      "updated_at": "2026-12-24T06:39:40.610283+00:00",
+      "updated_at": "2026-12-24T09:38:37.877353+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -244,7 +278,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T10:26:58+00:00",
-      "updated_at": "2026-12-24T06:39:40.610293+00:00",
+      "updated_at": "2026-12-24T09:38:37.877367+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -284,7 +318,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T06:07:12+00:00",
-      "updated_at": "2026-12-24T06:39:40.610302+00:00",
+      "updated_at": "2026-12-24T09:38:37.877386+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -324,7 +358,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T06:00:25+00:00",
-      "updated_at": "2026-12-24T06:39:40.610315+00:00",
+      "updated_at": "2026-12-24T09:38:37.877401+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -365,7 +399,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T01:08:42+00:00",
-      "updated_at": "2026-12-24T06:39:40.610325+00:00",
+      "updated_at": "2026-12-24T09:38:37.877416+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -405,7 +439,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T00:33:28+00:00",
-      "updated_at": "2026-12-24T06:39:40.610334+00:00",
+      "updated_at": "2026-12-24T09:38:37.877429+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -447,7 +481,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T00:24:28+00:00",
-      "updated_at": "2026-12-24T06:39:40.610343+00:00",
+      "updated_at": "2026-12-24T09:38:37.877443+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -488,7 +522,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T22:36:31+00:00",
-      "updated_at": "2026-12-24T06:39:40.610358+00:00",
+      "updated_at": "2026-12-24T09:38:37.877462+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -537,7 +571,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T18:29:48+00:00",
-      "updated_at": "2026-12-24T06:39:40.610368+00:00",
+      "updated_at": "2026-12-24T09:38:37.877493+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -578,7 +612,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:38:10+00:00",
-      "updated_at": "2026-12-24T06:39:40.610377+00:00",
+      "updated_at": "2026-12-24T09:38:37.877509+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -620,7 +654,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:30:41+00:00",
-      "updated_at": "2026-12-24T06:39:40.610386+00:00",
+      "updated_at": "2026-12-24T09:38:37.877522+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -662,7 +696,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:11:51+00:00",
-      "updated_at": "2026-12-24T06:39:40.610395+00:00",
+      "updated_at": "2026-12-24T09:38:37.877536+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -704,7 +738,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T15:22:51+00:00",
-      "updated_at": "2026-12-24T06:39:40.610405+00:00",
+      "updated_at": "2026-12-24T09:38:37.877550+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -747,7 +781,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T14:18:33+00:00",
-      "updated_at": "2026-12-24T06:39:40.610414+00:00",
+      "updated_at": "2026-12-24T09:38:37.877563+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -787,7 +821,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T12:13:59+00:00",
-      "updated_at": "2026-12-24T06:39:40.610422+00:00",
+      "updated_at": "2026-12-24T09:38:37.877575+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -828,7 +862,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T11:17:23+00:00",
-      "updated_at": "2026-12-24T06:39:40.610431+00:00",
+      "updated_at": "2026-12-24T09:38:37.877588+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -839,28 +873,18 @@
       ]
     },
     {
-      "id": "ec752df43af34107",
-      "signature": "ec752df43af34107",
+      "id": "ce7c0f55a44099f4",
+      "signature": "ce7c0f55a44099f4",
       "labels": [
-        "単独報道",
-        "食い違いあり"
+        "単独報道"
       ],
-      "check_status": "gemini",
-      "headline_ja": "エクアドルの洪水による死者が19人に増加し、捜索活動が継続",
-      "summary_ja": "エクアドルで発生したフラッシュ・フラッド（鉄砲水）および豪雨により、死者が19人に増加したと報じられている。この豪雨はエルニーニョに関連するものとされている。サン・ビセンテでは、1人が行方不明になっており、家屋が泥や岩、瓦礫に埋もれている。現在も被害を受けた地域で捜索活動が続けられている。",
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
       "check": {
-        "agreed": [
-          "エクアドルで発生した洪水に関連して死者が19人に達したこと",
-          "被害地域で捜索活動が行われていること"
-        ],
-        "discrepancies": [
-          "公開日時が異なっている点（2026-12-21と2026-12-22）",
-          "一報ではエルニーニョとの関連やサン・ビセンテでの行方不明者・家屋の被害が具体的に報じられているが、もう一報ではフラッシュ・フラッドとしての死者増加に焦点が当てられている点"
-        ],
-        "unconfirmed": [
-          "19人以外のさらなる死傷者や行方不明者の正確な総数",
-          "災害による経済的損失の規模"
-        ]
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
       },
       "title": "Death toll rises to 19 as search for Ecuador flood victims continues",
       "source_count": 1,
@@ -872,19 +896,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T05:05:02+00:00",
-      "updated_at": "2026-12-24T06:39:40.610443+00:00",
+      "updated_at": "2026-12-24T09:38:37.877600+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Death toll rises to 19 as search for Ecuador flood victims continues",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/death-toll-rises-to-19-as-search-for-ecuador-flood-victims-continues?traffic_source=rss",
           "published_at": "2026-12-22T05:05:02+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Death toll rises to 19 in Ecuador floods linked to El Nino",
-          "url": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino?traffic_source=rss",
-          "published_at": "2026-12-21T05:20:53+00:00"
         }
       ]
     },
@@ -920,7 +938,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T18:58:37+00:00",
-      "updated_at": "2026-12-24T06:39:40.610452+00:00",
+      "updated_at": "2026-12-24T09:38:37.877612+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -962,7 +980,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T11:59:08+00:00",
-      "updated_at": "2026-12-24T06:39:40.610461+00:00",
+      "updated_at": "2026-12-24T09:38:37.877624+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1001,7 +1019,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T10:51:04+00:00",
-      "updated_at": "2026-12-24T06:39:40.610469+00:00",
+      "updated_at": "2026-12-24T09:38:37.877636+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1042,7 +1060,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T09:18:33+00:00",
-      "updated_at": "2026-12-24T06:39:40.610490+00:00",
+      "updated_at": "2026-12-24T09:38:37.877649+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1082,7 +1100,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T08:28:59+00:00",
-      "updated_at": "2026-12-24T06:39:40.610499+00:00",
+      "updated_at": "2026-12-24T09:38:37.877661+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1124,7 +1142,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T08:24:17+00:00",
-      "updated_at": "2026-12-24T06:39:40.610508+00:00",
+      "updated_at": "2026-12-24T09:38:37.877673+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1165,7 +1183,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T07:58:14+00:00",
-      "updated_at": "2026-12-24T06:39:40.610516+00:00",
+      "updated_at": "2026-12-24T09:38:37.877685+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1206,7 +1224,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T11:32:25+00:00",
-      "updated_at": "2026-12-24T06:39:40.610524+00:00",
+      "updated_at": "2026-12-24T09:38:37.877698+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1247,7 +1265,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T06:00:59+00:00",
-      "updated_at": "2026-12-24T06:39:43.955006+00:00",
+      "updated_at": "2026-12-24T09:38:37.877710+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1288,7 +1306,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T18:33:08+00:00",
-      "updated_at": "2026-12-24T06:39:43.955036+00:00",
+      "updated_at": "2026-12-24T09:38:37.877722+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1329,7 +1347,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T09:45:09+00:00",
-      "updated_at": "2026-12-24T06:39:43.955049+00:00",
+      "updated_at": "2026-12-24T09:38:37.877734+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1340,8 +1358,8 @@
       ]
     },
     {
-      "id": "4d51e1fbf4db7f6a",
-      "signature": "4d51e1fbf4db7f6a",
+      "id": "444d7966cc5c0336",
+      "signature": "444d7966cc5c0336",
       "labels": [
         "複数社一致"
       ],
@@ -1353,17 +1371,23 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Trump signs $1.4 trillion farm bill into law",
-      "source_count": 3,
+      "title": "Trump to sign first farm bill since 2018, issue order on food stamps",
+      "source_count": 4,
       "regions": [
         "アメリカ",
         "世界"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-24T03:43:41+00:00",
-      "updated_at": "2026-12-24T06:39:43.955072+00:00",
+      "latest_at": "2026-12-24T09:00:00+00:00",
+      "updated_at": "2026-12-24T09:38:37.877762+00:00",
       "sources": [
+        {
+          "source": "The Post and Courier",
+          "title": "Trump to sign first farm bill since 2018, issue order on food stamps",
+          "url": "https://www.postandcourier.com/nation-world/news/trump-to-sign-first-farm-bill-since-2018-issue-order-on-food-stamps/article_48e07f0c-7afa-4cfc-8ef9-78a4660803a0.html",
+          "published_at": "2026-12-24T09:00:00+00:00"
+        },
         {
           "source": "Al Jazeera English",
           "title": "Trump signs $1.4 trillion farm bill into law",
@@ -1385,8 +1409,8 @@
       ]
     },
     {
-      "id": "c48184ff1366c373",
-      "signature": "c48184ff1366c373",
+      "id": "22603d56d588fb12",
+      "signature": "22603d56d588fb12",
       "labels": [
         "複数社一致"
       ],
@@ -1398,7 +1422,7 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
+      "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
       "source_count": 2,
       "regions": [
         "ヨーロッパ",
@@ -1406,9 +1430,15 @@
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-24T05:45:04+00:00",
-      "updated_at": "2026-12-24T06:39:43.955110+00:00",
+      "latest_at": "2026-12-24T08:44:03+00:00",
+      "updated_at": "2026-12-24T09:38:37.877812+00:00",
       "sources": [
+        {
+          "source": "BBC Europe",
+          "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+          "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-24T08:44:03+00:00"
+        },
         {
           "source": "Al Jazeera English",
           "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
@@ -1460,6 +1490,45 @@
       ]
     },
     {
+      "id": "5f7b15dc19aa0665",
+      "signature": "5f7b15dc19aa0665",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "What’s an FP-7, Ukraine’s first indigenously produced ballistic missile?",
+      "source_count": 2,
+      "regions": [
+        "ヨーロッパ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-24T08:25:13+00:00",
+      "updated_at": "2026-12-24T09:38:37.877832+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "What’s an FP-7, Ukraine’s first indigenously produced ballistic missile?",
+          "url": "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile?traffic_source=rss",
+          "published_at": "2026-12-24T08:25:13+00:00"
+        },
+        {
+          "source": "BBC Europe",
+          "title": "What we know about Ukraine's new ballistic missile",
+          "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-22T20:04:03+00:00"
+        }
+      ]
+    },
+    {
       "id": "e188660e7dd6d26a",
       "signature": "e188660e7dd6d26a",
       "labels": [
@@ -1481,7 +1550,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-24T05:00:00+00:00",
-      "updated_at": "2026-12-24T06:39:43.955127+00:00",
+      "updated_at": "2026-12-24T09:38:37.877849+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1498,8 +1567,8 @@
       ]
     },
     {
-      "id": "60f482663c1f9c85",
-      "signature": "60f482663c1f9c85",
+      "id": "489652fe7faa98fb",
+      "signature": "489652fe7faa98fb",
       "labels": [
         "複数社一致"
       ],
@@ -1511,28 +1580,28 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "US judge halts Trump administration’s bid to expel Somali refugees",
+      "title": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
       "source_count": 2,
       "regions": [
-        "アメリカ",
+        "ヨーロッパ",
         "世界"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-24T01:12:41+00:00",
-      "updated_at": "2026-12-24T06:39:43.955141+00:00",
+      "latest_at": "2026-12-24T02:10:17+00:00",
+      "updated_at": "2026-12-24T09:38:37.877865+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
-          "title": "US judge halts Trump administration’s bid to expel Somali refugees",
-          "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
-          "published_at": "2026-12-24T01:12:41+00:00"
+          "title": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
+          "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
+          "published_at": "2026-12-24T02:10:17+00:00"
         },
         {
-          "source": "The Philadelphia Inquirer",
-          "title": "Federal judge halts Trump administration's plan to deport thousands of Somali refugees",
-          "url": "https://www.inquirer.com/news/nation-world/somali-refugees-deportation-halted-20261223.html",
-          "published_at": "2026-12-23T21:15:05+00:00"
+          "source": "BBC Europe",
+          "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+          "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-23T23:54:02+00:00"
         }
       ]
     },
@@ -1559,7 +1628,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-24T00:30:20+00:00",
-      "updated_at": "2026-12-24T06:39:43.955154+00:00",
+      "updated_at": "2026-12-24T09:38:37.877888+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1597,7 +1666,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T22:49:58+00:00",
-      "updated_at": "2026-12-24T06:39:43.955168+00:00",
+      "updated_at": "2026-12-24T09:38:37.877905+00:00",
       "sources": [
         {
           "source": "Cleveland.com",
@@ -1636,7 +1705,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T19:48:32+00:00",
-      "updated_at": "2026-12-24T06:39:43.955181+00:00",
+      "updated_at": "2026-12-24T09:38:37.877922+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1675,7 +1744,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T16:56:28+00:00",
-      "updated_at": "2026-12-24T06:39:43.955195+00:00",
+      "updated_at": "2026-12-24T09:38:37.877939+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1714,7 +1783,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T15:52:23+00:00",
-      "updated_at": "2026-12-24T06:39:43.955208+00:00",
+      "updated_at": "2026-12-24T09:38:37.877956+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1753,7 +1822,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T15:26:37+00:00",
-      "updated_at": "2026-12-24T06:39:43.955229+00:00",
+      "updated_at": "2026-12-24T09:38:37.877982+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1803,7 +1872,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T13:35:13+00:00",
-      "updated_at": "2026-12-24T06:39:43.955243+00:00",
+      "updated_at": "2026-12-24T09:38:37.877999+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1842,7 +1911,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T17:58:06+00:00",
-      "updated_at": "2026-12-24T06:39:43.955256+00:00",
+      "updated_at": "2026-12-24T09:38:37.878017+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1881,7 +1950,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T16:41:08+00:00",
-      "updated_at": "2026-12-24T06:39:43.955269+00:00",
+      "updated_at": "2026-12-24T09:38:37.878033+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1920,7 +1989,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T12:58:29+00:00",
-      "updated_at": "2026-12-24T06:39:43.955282+00:00",
+      "updated_at": "2026-12-24T09:38:37.878050+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1937,8 +2006,8 @@
       ]
     },
     {
-      "id": "eb9f8a41ebe3c794",
-      "signature": "eb9f8a41ebe3c794",
+      "id": "c8118b30cc9acad5",
+      "signature": "c8118b30cc9acad5",
       "labels": [
         "複数社一致"
       ],
@@ -1959,7 +2028,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T12:47:13+00:00",
-      "updated_at": "2026-12-24T06:39:43.955301+00:00",
+      "updated_at": "2026-12-24T09:38:37.878074+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1978,12 +2047,6 @@
           "title": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
           "url": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss",
           "published_at": "2026-12-22T10:54:11+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
-          "published_at": "2026-12-22T00:00:00+00:00"
         }
       ]
     },
@@ -2010,7 +2073,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T11:52:13+00:00",
-      "updated_at": "2026-12-24T06:39:43.955315+00:00",
+      "updated_at": "2026-12-24T09:38:37.878093+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
