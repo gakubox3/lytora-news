@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-23T21:26:30.195770+00:00",
+  "generated_at": "2026-12-24T00:25:39.265590+00:00",
   "api_usage": {
-    "date": "2026-12-23",
-    "calls": 24,
+    "date": "2026-12-24",
+    "calls": 8,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 50,
+  "count": 47,
   "drafts": [
     {
       "id": "0a1c55f8d7153605",
@@ -39,7 +39,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T17:38:19+00:00",
-      "updated_at": "2026-12-23T21:26:30.194995+00:00",
+      "updated_at": "2026-12-24T00:25:33.643233+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -56,18 +56,105 @@
       ]
     },
     {
+      "id": "fe41074c4d835fe9",
+      "signature": "fe41074c4d835fe9",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "エルニーニョ現象の影響により、ボリビアで鉱山労働者が閉じ込められパラグアイが災害を宣言",
+      "summary_ja": "強力なエルニーニョ現象の影響により、ラパス北部のボリビアの金鉱山で致命的な鉄砲水が発生し、作業員数十人が閉じ込められたと報じられている。ボリビアでは36人の作業員が閉じ込められ、そのうち2人が報告されているという。一方、パラグアイでは何万もの家族が避難し、気候災害が宣言された。南米諸国は異例の強力なエルニーニョの影響を受けている。",
+      "check": {
+        "agreed": [
+          "エルニーニョ現象が南米諸国に影響を与えている",
+          "ボリビアで鉱山労働者が洪水により閉じ込められている",
+          "パラグアイで災害が宣言された"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "閉じ込められた労働者の正確な人数や安否の詳細",
+          "被害を受けた世帯や個人の正確な数"
+        ]
+      },
+      "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Paraguay"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-23T22:46:32+00:00",
+      "updated_at": "2026-12-24T00:25:33.643264+00:00",
+      "sources": [
+        {
+          "source": "The Guardian World",
+          "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
+          "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+          "published_at": "2026-12-23T22:46:32+00:00"
+        }
+      ]
+    },
+    {
+      "id": "673427d9d581f810",
+      "signature": "673427d9d581f810",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "食べるための借金：イエメンの家族がどのように信用取引で生き延びているか",
+      "summary_ja": "イエメンにおいて、多くの家族が日々の食事のために借金や信用取引に頼って生活していることが報じられている。地元の食料品店のオーナーたちは、未払いの負債に苦しんでいる。そのため、人々を助けることと店を存続させることの間で、難しい選択を迫られている状況にある。",
+      "check": {
+        "agreed": [
+          "イエメンの家族が信用取引や借金をして生活を維持している点",
+          "食料品店のオーナーが未払い債務に直面し、困難な状況に置かれている点"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "未払い債務の具体的な総額や影響を受けている店舗・家庭の正確な数",
+          "今後の見通しや具体的な救済策の有無"
+        ]
+      },
+      "title": "Borrowing to eat: How Yemeni families are surviving on credit",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Yemen"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-23T21:34:45+00:00",
+      "updated_at": "2026-12-24T00:25:34.637202+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Borrowing to eat: How Yemeni families are surviving on credit",
+          "url": "https://www.aljazeera.com/news/2026/12/23/borrowing-to-eat-how-yemeni-families-are-surviving-on-credit?traffic_source=rss",
+          "published_at": "2026-12-23T21:34:45+00:00"
+        }
+      ]
+    },
+    {
       "id": "16b36629d92c9884",
       "signature": "16b36629d92c9884",
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "レバノンの人々、抗議活動や道路封鎖に適応",
+      "summary_ja": "レバノンにおいて、親ヒズボラの抗議活動が4週目に突入した。それに伴う道路封鎖により、人々に影響が出ている。人々はこの状況に適応しようとしている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "レバノンで抗議活動や道路封鎖が発生している点",
+          "親ヒズボラの抗議活動が4週目に入っている点",
+          "道路封鎖によって人々に影響が出ている点"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "人々が具体的にどのように道路封鎖や抗議活動に適応しているのかの詳細"
+        ]
       },
       "title": "People in Lebanon adapt to protests and road closures",
       "source_count": 1,
@@ -79,7 +166,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T16:38:11+00:00",
-      "updated_at": "2026-12-23T21:26:30.195027+00:00",
+      "updated_at": "2026-12-24T00:25:35.405006+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -90,52 +177,24 @@
       ]
     },
     {
-      "id": "fe41074c4d835fe9",
-      "signature": "fe41074c4d835fe9",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Paraguay"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-23T14:57:51+00:00",
-      "updated_at": "2026-12-23T21:26:30.195044+00:00",
-      "sources": [
-        {
-          "source": "The Guardian World",
-          "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
-          "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
-          "published_at": "2026-12-23T14:57:51+00:00"
-        }
-      ]
-    },
-    {
       "id": "d866401cec2054cb",
       "signature": "d866401cec2054cb",
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "レバノンのルネ・モアワッド空港から初の商業便が離陸",
+      "summary_ja": "レバノンのルネ・モアワッド空港から、初の商業便が出発したと報じられている。同空港は、レバノンからの国際線における2つ目のハブ空港になると伝えられている。今回の運行に関する詳細は今後の報道が待たれる。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "レバノンのルネ・モアワッド空港から初の商業便が離陸したこと",
+          "同空港がレバノンからの国際線の2つ目のハブ空港となること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "初の商業便の出発地や目的地、搭乗者数などの詳細な運航データ",
+          "今後の国際線の具体的なダイヤや就航予定の航空会社"
+        ]
       },
       "title": "First commercial flight departs from Rene Mouawad airport in Lebanon",
       "source_count": 1,
@@ -147,7 +206,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T10:26:58+00:00",
-      "updated_at": "2026-12-23T21:26:30.195060+00:00",
+      "updated_at": "2026-12-24T00:25:36.267313+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -187,7 +246,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T06:07:12+00:00",
-      "updated_at": "2026-12-23T21:26:30.195074+00:00",
+      "updated_at": "2026-12-24T00:25:37.250149+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -203,13 +262,19 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "ボツワナにある37億年前の大陸核がプレートテクトニクスを書き換えている",
+      "summary_ja": "ボツワナにおいて、37億年前の安定した古い大陸核が割れ始めていることが報じられている。再活性化した断層が従来のプレートテクトニクスの前提に挑戦し、大陸リフトの形成過程についての貴重な知見を地質学者に提供している。2017年4月には、マグニチュード6.5の地震がこの地域を揺るがしたという。この発見は地質学者らに驚きを与え、プレートテクトニクスの仕組みに関する従来の仮説に疑問を投げかけている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "ボツワナに37億年前の大陸核が存在すること",
+          "その大陸核に関連してプレートテクトニクスの前提に挑戦するような現象が起きていること",
+          "2017年4月にマグニチュード6.5の地震が発生したこと"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "この大陸核の亀裂が将来的にプレートテクトニクスの理論全体をどのように書き換えることになるのかという詳細な影響"
+        ]
       },
       "title": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
       "source_count": 1,
@@ -221,7 +286,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T06:00:25+00:00",
-      "updated_at": "2026-12-23T21:26:30.195089+00:00",
+      "updated_at": "2026-12-24T00:25:37.250183+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -262,7 +327,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T01:08:42+00:00",
-      "updated_at": "2026-12-23T21:26:30.195104+00:00",
+      "updated_at": "2026-12-24T00:25:38.483452+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -302,7 +367,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T00:33:28+00:00",
-      "updated_at": "2026-12-23T21:26:30.195121+00:00",
+      "updated_at": "2026-12-24T00:25:38.483486+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -343,7 +408,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T22:36:31+00:00",
-      "updated_at": "2026-12-23T21:26:30.195140+00:00",
+      "updated_at": "2026-12-24T00:25:38.483510+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -392,7 +457,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T18:29:48+00:00",
-      "updated_at": "2026-12-23T21:26:30.195154+00:00",
+      "updated_at": "2026-12-24T00:25:38.483560+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -433,7 +498,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:38:10+00:00",
-      "updated_at": "2026-12-23T21:26:30.195167+00:00",
+      "updated_at": "2026-12-24T00:25:38.483590+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -475,7 +540,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:30:41+00:00",
-      "updated_at": "2026-12-23T21:26:30.195180+00:00",
+      "updated_at": "2026-12-24T00:25:38.483606+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -517,7 +582,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:11:51+00:00",
-      "updated_at": "2026-12-23T21:26:30.195194+00:00",
+      "updated_at": "2026-12-24T00:25:38.483620+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -559,7 +624,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T15:22:51+00:00",
-      "updated_at": "2026-12-23T21:26:30.195207+00:00",
+      "updated_at": "2026-12-24T00:25:38.483635+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -602,7 +667,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T14:18:33+00:00",
-      "updated_at": "2026-12-23T21:26:30.195220+00:00",
+      "updated_at": "2026-12-24T00:25:38.483648+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -642,7 +707,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T12:13:59+00:00",
-      "updated_at": "2026-12-23T21:26:30.195232+00:00",
+      "updated_at": "2026-12-24T00:25:38.483660+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -658,13 +723,20 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "インド対スリランカ：第1T20クリケット国際試合のライブ中継",
+      "summary_ja": "Al Jazeera Englishは、インド対スリランカの第1T20クリケット国際試合に関するライブ中継の情報を報じている。記事では、ライブの事前準備、トス、チームニュースに関するテキスト解説のストリームを通じて最新情報を追うことができるとしている。また、スーリヤヴァンシ（Sooryavanshi）が話題の中心になっていると伝えている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "対象のイベントはインド対スリランカの第1T20クリケット国際試合である点",
+          "テキスト解説によるライブ中継および事前準備、トス、チームニュースのカバーが提供される点",
+          "スーリヤヴァンシが取り上げられている点"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "試合の具体的な勝敗結果や詳細な経過",
+          "トスやチームニュースの具体的な内容"
+        ]
       },
       "title": "India vs Sri Lanka LIVE: First T20 cricket international",
       "source_count": 1,
@@ -676,7 +748,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T11:17:23+00:00",
-      "updated_at": "2026-12-23T21:26:30.195243+00:00",
+      "updated_at": "2026-12-24T00:25:38.483672+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -720,7 +792,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T05:05:02+00:00",
-      "updated_at": "2026-12-23T21:26:30.195260+00:00",
+      "updated_at": "2026-12-24T00:25:39.265059+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -768,7 +840,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T18:58:37+00:00",
-      "updated_at": "2026-12-23T21:26:30.195274+00:00",
+      "updated_at": "2026-12-24T00:25:39.265094+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -810,7 +882,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T11:59:08+00:00",
-      "updated_at": "2026-12-23T21:26:30.195286+00:00",
+      "updated_at": "2026-12-24T00:25:39.265111+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -849,7 +921,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T10:51:04+00:00",
-      "updated_at": "2026-12-23T21:26:30.195298+00:00",
+      "updated_at": "2026-12-24T00:25:39.265126+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -890,7 +962,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T09:18:33+00:00",
-      "updated_at": "2026-12-23T21:26:30.195311+00:00",
+      "updated_at": "2026-12-24T00:25:39.265141+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -932,7 +1004,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T08:24:17+00:00",
-      "updated_at": "2026-12-23T21:26:30.195323+00:00",
+      "updated_at": "2026-12-24T00:25:39.265154+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -973,7 +1045,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T07:58:14+00:00",
-      "updated_at": "2026-12-23T21:26:30.195335+00:00",
+      "updated_at": "2026-12-24T00:25:39.265167+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1014,7 +1086,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T00:10:26+00:00",
-      "updated_at": "2026-12-23T21:26:30.195348+00:00",
+      "updated_at": "2026-12-24T00:25:39.265179+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1056,7 +1128,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T23:32:15+00:00",
-      "updated_at": "2026-12-23T21:26:30.195360+00:00",
+      "updated_at": "2026-12-24T00:25:39.265192+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1096,7 +1168,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T21:16:55+00:00",
-      "updated_at": "2026-12-23T21:26:30.195372+00:00",
+      "updated_at": "2026-12-24T00:25:39.265204+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1130,7 +1202,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T11:32:25+00:00",
-      "updated_at": "2026-12-23T21:26:30.195383+00:00",
+      "updated_at": "2026-12-24T00:25:39.265216+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1171,7 +1243,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T06:00:59+00:00",
-      "updated_at": "2026-12-23T21:26:30.195395+00:00",
+      "updated_at": "2026-12-24T00:25:39.265228+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1212,7 +1284,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T18:33:08+00:00",
-      "updated_at": "2026-12-23T21:26:30.195407+00:00",
+      "updated_at": "2026-12-24T00:25:39.265242+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1255,7 +1327,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T06:49:56+00:00",
-      "updated_at": "2026-12-23T21:26:30.195418+00:00",
+      "updated_at": "2026-12-24T00:25:39.265255+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1296,7 +1368,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-17T09:45:09+00:00",
-      "updated_at": "2026-12-23T21:26:30.195430+00:00",
+      "updated_at": "2026-12-24T00:25:39.265269+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1335,7 +1407,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-14T17:53:53+00:00",
-      "updated_at": "2026-12-23T21:26:30.195441+00:00",
+      "updated_at": "2026-12-24T00:25:39.265283+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1346,8 +1418,8 @@
       ]
     },
     {
-      "id": "4d7bf9b317f3152a",
-      "signature": "4d7bf9b317f3152a",
+      "id": "db15a6b2a74cd19f",
+      "signature": "db15a6b2a74cd19f",
       "labels": [
         "複数社一致"
       ],
@@ -1359,51 +1431,7 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Federal judge halts Trump administration's plan to deport thousands of Somali refugees",
-      "source_count": 3,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-23T21:15:05+00:00",
-      "updated_at": "2026-12-23T21:26:30.195463+00:00",
-      "sources": [
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Federal judge halts Trump administration's plan to deport thousands of Somali refugees",
-          "url": "https://www.inquirer.com/news/nation-world/somali-refugees-deportation-halted-20261223.html",
-          "published_at": "2026-12-23T21:15:05+00:00"
-        },
-        {
-          "source": "Anchorage Daily News",
-          "title": "Federal judge halts Trump administration’s plan to deport thousands of Somali refugees",
-          "url": "https://www.adn.com/nation-world/2026/12/23/federal-judge-halts-trump-administrations-plan-to-deport-thousands-of-somali-refugees/",
-          "published_at": "2026-12-23T20:14:10+00:00"
-        },
-        {
-          "source": "Bangor Daily News",
-          "title": "Federal judge halts Trump administration’s plan to deport thousands of Somali refugees",
-          "url": "https://www.bangordailynews.com/2026/12/23/nation/federal-judge-halts-trump-administrations-plan-to-deport-thousands-of-somali-refugees/",
-          "published_at": "2026-12-23T19:23:13+00:00"
-        }
-      ]
-    },
-    {
-      "id": "f274b2c22cc0e14f",
-      "signature": "f274b2c22cc0e14f",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
+      "title": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
       "source_count": 3,
       "regions": [
         "アメリカ",
@@ -1412,9 +1440,15 @@
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-23T20:45:07+00:00",
-      "updated_at": "2026-12-23T21:26:30.195497+00:00",
+      "latest_at": "2026-12-23T23:23:27+00:00",
+      "updated_at": "2026-12-24T00:25:39.265326+00:00",
       "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
+          "published_at": "2026-12-23T23:23:27+00:00"
+        },
         {
           "source": "Al Jazeera English",
           "title": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
@@ -1454,8 +1488,8 @@
       ]
     },
     {
-      "id": "7228edf74f87e731",
-      "signature": "7228edf74f87e731",
+      "id": "4d7bf9b317f3152a",
+      "signature": "4d7bf9b317f3152a",
       "labels": [
         "複数社一致"
       ],
@@ -1467,27 +1501,33 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Wisconsin’s measles cases near 3,000 as CDC seeks to regain elimination status",
-      "source_count": 2,
+      "title": "Federal judge halts Trump administration's plan to deport thousands of Somali refugees",
+      "source_count": 3,
       "regions": [
         "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-23T19:15:00+00:00",
-      "updated_at": "2026-12-23T21:26:30.195516+00:00",
+      "latest_at": "2026-12-23T21:15:05+00:00",
+      "updated_at": "2026-12-24T00:25:39.265351+00:00",
       "sources": [
         {
-          "source": "Wisconsin State Journal",
-          "title": "Wisconsin’s measles cases near 3,000 as CDC seeks to regain elimination status",
-          "url": "https://madison.com/news/local/business/health-care/article_a49077fc-d9bb-495c-bc75-a368f525fb13.html",
-          "published_at": "2026-12-23T19:15:00+00:00"
+          "source": "The Philadelphia Inquirer",
+          "title": "Federal judge halts Trump administration's plan to deport thousands of Somali refugees",
+          "url": "https://www.inquirer.com/news/nation-world/somali-refugees-deportation-halted-20261223.html",
+          "published_at": "2026-12-23T21:15:05+00:00"
         },
         {
-          "source": "St. Louis Post-Dispatch",
-          "title": "CDC sets out plan to regain measles elimination status",
-          "url": "https://www.stltoday.com/news/nation-world/government-politics/article_3318dc60-3b3a-5208-b407-194fc4027950.html",
-          "published_at": "2026-12-23T15:30:00+00:00"
+          "source": "Anchorage Daily News",
+          "title": "Federal judge halts Trump administration’s plan to deport thousands of Somali refugees",
+          "url": "https://www.adn.com/nation-world/2026/12/23/federal-judge-halts-trump-administrations-plan-to-deport-thousands-of-somali-refugees/",
+          "published_at": "2026-12-23T20:14:10+00:00"
+        },
+        {
+          "source": "Bangor Daily News",
+          "title": "Federal judge halts Trump administration’s plan to deport thousands of Somali refugees",
+          "url": "https://www.bangordailynews.com/2026/12/23/nation/federal-judge-halts-trump-administrations-plan-to-deport-thousands-of-somali-refugees/",
+          "published_at": "2026-12-23T19:23:13+00:00"
         }
       ]
     },
@@ -1513,7 +1553,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T19:12:34+00:00",
-      "updated_at": "2026-12-23T21:26:30.195531+00:00",
+      "updated_at": "2026-12-24T00:25:39.265369+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1551,7 +1591,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T18:04:40+00:00",
-      "updated_at": "2026-12-23T21:26:30.195546+00:00",
+      "updated_at": "2026-12-24T00:25:39.265386+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1564,44 +1604,6 @@
           "title": "The Department of Homeland Security has fired an ICE officer who fatally shot a man in Maine",
           "url": "https://www.bangordailynews.com/2026/12/23/nation/the-department-of-homeland-security-has-fired-an-ice-officer-who-fatally-shot-a-man-in-maine/",
           "published_at": "2026-12-23T17:35:06+00:00"
-        }
-      ]
-    },
-    {
-      "id": "e99cf1c67acd824e",
-      "signature": "e99cf1c67acd824e",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "FDA will decide next year whether to approve first psychedelic medicine for depression",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-23T18:00:08+00:00",
-      "updated_at": "2026-12-23T21:26:30.195561+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "FDA will decide next year whether to approve first psychedelic medicine for depression",
-          "url": "https://www.adn.com/nation-world/2026/12/23/fda-will-decide-next-year-whether-to-approve-first-psychedelic-medicine-for-depression/",
-          "published_at": "2026-12-23T18:00:08+00:00"
-        },
-        {
-          "source": "Bangor Daily News",
-          "title": "FDA will decide next year whether to approve the first psychedelic medicine for depression",
-          "url": "https://www.bangordailynews.com/2026/12/23/nation/fda-will-decide-next-year-whether-to-approve-the-first-psychedelic-medicine-for-depression/",
-          "published_at": "2026-12-23T16:20:28+00:00"
         }
       ]
     },
@@ -1627,7 +1629,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T17:50:00+00:00",
-      "updated_at": "2026-12-23T21:26:30.195577+00:00",
+      "updated_at": "2026-12-24T00:25:39.265403+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1640,82 +1642,6 @@
           "title": "Diana Taurasi tops list of first-time Basketball Hall candidates",
           "url": "https://buffalonews.com/sports/college/basketball/article_4e983be2-20a4-5153-8b5b-2eb919d4c4a8.html",
           "published_at": "2026-12-23T17:50:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "77af7488c2b6d993",
-      "signature": "77af7488c2b6d993",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "'The Odyssey,' 'Wild Horse Nine' and 2026’s other top movies | Streamed & Screened podcast",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-23T17:30:00+00:00",
-      "updated_at": "2026-12-23T21:26:30.195608+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "'The Odyssey,' 'Wild Horse Nine' and 2026’s other top movies | Streamed & Screened podcast",
-          "url": "https://www.stltoday.com/life-entertainment/nation-world/movies-tv/article_acca0827-f105-5864-97f4-782f9bd0bf73.html",
-          "published_at": "2026-12-23T17:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "'The Odyssey,' 'Wild Horse Nine' and 2026’s other top movies | Streamed & Screened podcast",
-          "url": "https://buffalonews.com/life-entertainment/nation-world/movies-tv/article_8c9247d0-fb46-58d4-91ce-873c2da45253.html",
-          "published_at": "2026-12-23T17:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "f57c36477753398c",
-      "signature": "f57c36477753398c",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-23T16:58:50+00:00",
-      "updated_at": "2026-12-23T21:26:30.195628+00:00",
-      "sources": [
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine",
-          "url": "https://www.inquirer.com/news/nation-world/russia-ukraine-attacks-christmas-ceasefire-20261223.html",
-          "published_at": "2026-12-23T16:58:50+00:00"
-        },
-        {
-          "source": "Anchorage Daily News",
-          "title": "Hourslong Russian barrage on eve of Christmas ceasefire kills 17 in Ukraine",
-          "url": "https://www.adn.com/nation-world/2026/12/23/hourslong-russian-barrage-on-eve-of-christmas-ceasefire-kills-17-in-ukraine/",
-          "published_at": "2026-12-23T16:33:38+00:00"
         }
       ]
     },
@@ -1741,7 +1667,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T13:35:13+00:00",
-      "updated_at": "2026-12-23T21:26:30.195644+00:00",
+      "updated_at": "2026-12-24T00:25:39.265419+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1780,7 +1706,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T01:49:45+00:00",
-      "updated_at": "2026-12-23T21:26:30.195664+00:00",
+      "updated_at": "2026-12-24T00:25:39.265440+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1825,7 +1751,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T19:57:51+00:00",
-      "updated_at": "2026-12-23T21:26:30.195680+00:00",
+      "updated_at": "2026-12-24T00:25:39.265458+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1864,7 +1790,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T17:58:06+00:00",
-      "updated_at": "2026-12-23T21:26:30.195695+00:00",
+      "updated_at": "2026-12-24T00:25:39.265475+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1903,7 +1829,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T12:58:29+00:00",
-      "updated_at": "2026-12-23T21:26:30.195711+00:00",
+      "updated_at": "2026-12-24T00:25:39.265491+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1942,7 +1868,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T12:47:13+00:00",
-      "updated_at": "2026-12-23T21:26:30.195735+00:00",
+      "updated_at": "2026-12-24T00:25:39.265517+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1993,7 +1919,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T11:52:13+00:00",
-      "updated_at": "2026-12-23T21:26:30.195751+00:00",
+      "updated_at": "2026-12-24T00:25:39.265564+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -2031,7 +1957,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-21T20:50:13+00:00",
-      "updated_at": "2026-12-23T21:26:30.195766+00:00",
+      "updated_at": "2026-12-24T00:25:39.265585+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
