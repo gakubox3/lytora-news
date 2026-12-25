@@ -1,13 +1,81 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-25T18:27:14.223048+00:00",
+  "generated_at": "2026-12-25T21:24:55.053353+00:00",
   "api_usage": {
     "date": "2026-12-25",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 46,
+  "count": 48,
   "drafts": [
+    {
+      "id": "0b072a3e2d690713",
+      "signature": "0b072a3e2d690713",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Blasts in Serbia send message to Russia’s onetime friends: No one is safe",
+      "source_count": 1,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [
+        "Moldova"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-25T18:47:37+00:00",
+      "updated_at": "2026-12-25T21:24:55.052890+00:00",
+      "sources": [
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Blasts in Serbia send message to Russia’s onetime friends: No one is safe",
+          "url": "https://www.inquirer.com/news/nation-world/russia-serbia-armenia-moldova-pressure-align-ukraine-europe-nato-20261225.html",
+          "published_at": "2026-12-25T18:47:37+00:00"
+        }
+      ]
+    },
+    {
+      "id": "522159780fb279f5",
+      "signature": "522159780fb279f5",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Air strike hits Yemen fuel port as Houthis claim gains in Taiz",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Yemen"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-25T17:51:58+00:00",
+      "updated_at": "2026-12-25T21:24:55.052913+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Air strike hits Yemen fuel port as Houthis claim gains in Taiz",
+          "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
+          "published_at": "2026-12-25T17:51:58+00:00"
+        }
+      ]
+    },
     {
       "id": "9109ed62708a9c9b",
       "signature": "9109ed62708a9c9b",
@@ -39,7 +107,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T18:38:02+00:00",
-      "updated_at": "2026-12-25T18:27:14.222465+00:00",
+      "updated_at": "2026-12-25T21:24:55.052923+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -84,7 +152,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T17:56:22+00:00",
-      "updated_at": "2026-12-25T18:27:14.222498+00:00",
+      "updated_at": "2026-12-25T21:24:55.052933+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -125,7 +193,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T17:38:04+00:00",
-      "updated_at": "2026-12-25T18:27:14.222512+00:00",
+      "updated_at": "2026-12-25T21:24:55.052948+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -166,7 +234,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T16:36:17+00:00",
-      "updated_at": "2026-12-25T18:27:14.222524+00:00",
+      "updated_at": "2026-12-25T21:24:55.052958+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -207,7 +275,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T16:04:11+00:00",
-      "updated_at": "2026-12-25T18:27:14.222536+00:00",
+      "updated_at": "2026-12-25T21:24:55.052966+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -253,7 +321,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T15:23:55+00:00",
-      "updated_at": "2026-12-25T18:27:14.222547+00:00",
+      "updated_at": "2026-12-25T21:24:55.052978+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -293,7 +361,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T12:35:23+00:00",
-      "updated_at": "2026-12-25T18:27:14.222558+00:00",
+      "updated_at": "2026-12-25T21:24:55.052987+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -333,7 +401,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T12:00:14+00:00",
-      "updated_at": "2026-12-25T18:27:14.222571+00:00",
+      "updated_at": "2026-12-25T21:24:55.052995+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -367,7 +435,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T11:32:38+00:00",
-      "updated_at": "2026-12-25T18:27:14.222582+00:00",
+      "updated_at": "2026-12-25T21:24:55.053003+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -407,7 +475,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T08:57:40+00:00",
-      "updated_at": "2026-12-25T18:27:14.222591+00:00",
+      "updated_at": "2026-12-25T21:24:55.053010+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -451,7 +519,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T03:25:47+00:00",
-      "updated_at": "2026-12-25T18:27:14.222600+00:00",
+      "updated_at": "2026-12-25T21:24:55.053018+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -492,7 +560,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T00:40:39+00:00",
-      "updated_at": "2026-12-25T18:27:14.222609+00:00",
+      "updated_at": "2026-12-25T21:24:55.053025+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -533,7 +601,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T22:46:32+00:00",
-      "updated_at": "2026-12-25T18:27:14.222619+00:00",
+      "updated_at": "2026-12-25T21:24:55.053032+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -573,7 +641,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T21:34:45+00:00",
-      "updated_at": "2026-12-25T18:27:14.222628+00:00",
+      "updated_at": "2026-12-25T21:24:55.053039+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -613,7 +681,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T16:38:11+00:00",
-      "updated_at": "2026-12-25T18:27:14.222637+00:00",
+      "updated_at": "2026-12-25T21:24:55.053047+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -653,7 +721,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T10:26:58+00:00",
-      "updated_at": "2026-12-25T18:27:14.222646+00:00",
+      "updated_at": "2026-12-25T21:24:55.053054+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -693,7 +761,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T06:07:12+00:00",
-      "updated_at": "2026-12-25T18:27:14.222655+00:00",
+      "updated_at": "2026-12-25T21:24:55.053062+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -733,7 +801,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T06:00:25+00:00",
-      "updated_at": "2026-12-25T18:27:14.222663+00:00",
+      "updated_at": "2026-12-25T21:24:55.053069+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -774,7 +842,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T01:08:42+00:00",
-      "updated_at": "2026-12-25T18:27:14.222672+00:00",
+      "updated_at": "2026-12-25T21:24:55.053076+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -814,7 +882,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T00:33:28+00:00",
-      "updated_at": "2026-12-25T18:27:14.222681+00:00",
+      "updated_at": "2026-12-25T21:24:55.053083+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -856,56 +924,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T00:24:28+00:00",
-      "updated_at": "2026-12-25T18:27:14.222691+00:00",
+      "updated_at": "2026-12-25T21:24:55.053091+00:00",
       "sources": [
         {
           "source": "BBC Europe",
           "title": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
           "url": "https://www.bbc.co.uk/news/articles/cw7727lxj6v6o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-23T00:24:28+00:00"
-        }
-      ]
-    },
-    {
-      "id": "0c4bdf2a67ef3c3e",
-      "signature": "0c4bdf2a67ef3c3e",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "フランスのマクロン大統領、レバノンにおける新たな多国籍軍の派遣を提案",
-      "summary_ja": "フランスのマクロン大統領がレバノンにおいて新たな多国籍軍の創設を提案したと報じられている。マクロン氏は国連平和維持ミッションの終了に際し、イスラエル軍の南部レバノンからの撤退を求めている。また、同氏はベイルートに対する支援を表明している。",
-      "check": {
-        "agreed": [
-          "マクロン大統領がレバノンにおける新しい多国籍軍を提案したこと",
-          "マクロン大統領がイスラエル軍の南部レバノンからの撤退を求めていること",
-          "ベイルートへの支援を表明していること",
-          "国連平和維持ミッションの終了に関連していること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "多国籍軍の具体的な構成国や規模",
-          "イスラエル側の反応や撤退に関する具体的な合意の有無",
-          "国連平和維持ミッション終了の具体的な時期や経緯"
-        ]
-      },
-      "title": "France’s Macron proposes new multinational force in Lebanon",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Lebanon"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-22T18:29:48+00:00",
-      "updated_at": "2026-12-25T18:27:14.222700+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "France’s Macron proposes new multinational force in Lebanon",
-          "url": "https://www.aljazeera.com/news/2026/12/22/frances-macron-proposes-new-multinational-force-in-lebanon?traffic_source=rss",
-          "published_at": "2026-12-22T18:29:48+00:00"
         }
       ]
     },
@@ -940,7 +965,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:38:10+00:00",
-      "updated_at": "2026-12-25T18:27:14.222708+00:00",
+      "updated_at": "2026-12-25T21:24:55.053098+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -982,7 +1007,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:11:51+00:00",
-      "updated_at": "2026-12-25T18:27:14.222717+00:00",
+      "updated_at": "2026-12-25T21:24:55.053105+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1025,7 +1050,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T14:18:33+00:00",
-      "updated_at": "2026-12-25T18:27:14.222726+00:00",
+      "updated_at": "2026-12-25T21:24:55.053113+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1067,7 +1092,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T18:58:37+00:00",
-      "updated_at": "2026-12-25T18:27:14.222735+00:00",
+      "updated_at": "2026-12-25T21:24:55.053121+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1108,13 +1133,59 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T06:00:59+00:00",
-      "updated_at": "2026-12-25T18:27:14.222744+00:00",
+      "updated_at": "2026-12-25T21:24:55.053129+00:00",
       "sources": [
         {
           "source": "The Guardian World",
           "title": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
           "url": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
           "published_at": "2026-12-20T06:00:59+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d50854852807873a",
+      "signature": "d50854852807873a",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+      "source_count": 3,
+      "regions": [
+        "アメリカ",
+        "ヨーロッパ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-25T17:06:00+00:00",
+      "updated_at": "2026-12-25T21:24:55.053143+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+          "url": "https://www.adn.com/nation-world/2026/12/25/pope-leo-xiv-laments-suffering-of-children-in-ukraine-gaza-and-sudan-in-christmas-message/",
+          "published_at": "2026-12-25T17:06:00+00:00"
+        },
+        {
+          "source": "BBC Europe",
+          "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+          "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-25T16:09:00+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
+          "url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
+          "published_at": "2026-12-25T14:29:32+00:00"
         }
       ]
     },
@@ -1140,7 +1211,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T12:16:00+00:00",
-      "updated_at": "2026-12-25T18:27:14.222762+00:00",
+      "updated_at": "2026-12-25T21:24:55.053157+00:00",
       "sources": [
         {
           "source": "The Post and Courier",
@@ -1159,6 +1230,158 @@
           "title": "The classic: Yes, Virginia there is a Santa Claus | Column",
           "url": "https://www.tampabay.com/viewpoints/2026/12/25/yes-virginia-santa-claus-francis-pharcellus-church/",
           "published_at": "2026-12-25T10:15:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d0bce282295a75f6",
+      "signature": "d0bce282295a75f6",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "He is single-handedly reviving an industry that flourished in the 19th century. ‘It was always my dream’",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-25T20:30:00+00:00",
+      "updated_at": "2026-12-25T21:24:55.053167+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "He is single-handedly reviving an industry that flourished in the 19th century. ‘It was always my dream’",
+          "url": "https://www.stltoday.com/life-entertainment/nation-world/article_48496729-fc9a-5ccf-b1ef-db6a2f03aea2.html",
+          "published_at": "2026-12-25T20:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "He is single-handedly reviving an industry that flourished in the 19th century. ‘It was always my dream’",
+          "url": "https://buffalonews.com/life-entertainment/nation-world/article_1a38550c-d294-5315-8b66-6293d2c988b2.html",
+          "published_at": "2026-12-25T20:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "817f831b6775e1cf",
+      "signature": "817f831b6775e1cf",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "College basketball's Christmas wish list: What Duke, Kentucky and other powers desperately need",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-25T19:30:00+00:00",
+      "updated_at": "2026-12-25T21:24:55.053176+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "College basketball's Christmas wish list: What Duke, Kentucky and other powers desperately need",
+          "url": "https://www.stltoday.com/sports/college/basketball/men/article_4504f2d5-6550-5d19-80e1-b8177833390c.html",
+          "published_at": "2026-12-25T19:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "College basketball's Christmas wish list: What Duke, Kentucky and other powers desperately need",
+          "url": "https://buffalonews.com/sports/college/basketball/men/article_43496e85-7237-5ede-bd52-ca3089a44bc9.html",
+          "published_at": "2026-12-25T19:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "4f6666044f66df9a",
+      "signature": "4f6666044f66df9a",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "No, it's obviously not Paul Skenes' fault the Pirates missed the MLB postseason | Opinion",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-25T18:30:00+00:00",
+      "updated_at": "2026-12-25T21:24:55.053185+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "No, it's obviously not Paul Skenes' fault the Pirates missed the MLB postseason | Opinion",
+          "url": "https://www.stltoday.com/sports/professional/mlb/article_d69d4699-5ed6-5efe-b795-71d5fc971398.html",
+          "published_at": "2026-12-25T18:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "No, it's obviously not Paul Skenes' fault the Pirates missed the MLB postseason | Opinion",
+          "url": "https://buffalonews.com/sports/professional/mlb/article_4270c8cf-b43a-5ec3-a617-38e185c25e1d.html",
+          "published_at": "2026-12-25T18:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "f35dfe20b24b00bc",
+      "signature": "f35dfe20b24b00bc",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "How much do I sleep in? How athletes can sensibly manage holiday rest",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-25T18:15:00+00:00",
+      "updated_at": "2026-12-25T21:24:55.053195+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "How much do I sleep in? How athletes can sensibly manage holiday rest",
+          "url": "https://www.stltoday.com/sports/article_fbc1a85c-3f8e-5ca7-8f76-9151611baee7.html",
+          "published_at": "2026-12-25T18:15:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "How much do I sleep in? How athletes can sensibly manage holiday rest",
+          "url": "https://buffalonews.com/sports/article_65f8eb80-ebe0-52dc-875d-f0a42d74850c.html",
+          "published_at": "2026-12-25T18:15:00+00:00"
         }
       ]
     },
@@ -1185,7 +1408,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T17:26:43+00:00",
-      "updated_at": "2026-12-25T18:27:14.222775+00:00",
+      "updated_at": "2026-12-25T21:24:55.053205+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1198,45 +1421,6 @@
           "title": "Finland says it likely shot down an armed Russian cruise missile",
           "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
           "published_at": "2026-12-25T15:10:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "f7f19bca5b8003fe",
-      "signature": "f7f19bca5b8003fe",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-25T17:06:00+00:00",
-      "updated_at": "2026-12-25T18:27:14.222794+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
-          "url": "https://www.adn.com/nation-world/2026/12/25/pope-leo-xiv-laments-suffering-of-children-in-ukraine-gaza-and-sudan-in-christmas-message/",
-          "published_at": "2026-12-25T17:06:00+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
-          "url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
-          "published_at": "2026-12-25T14:29:32+00:00"
         }
       ]
     },
@@ -1262,7 +1446,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T16:57:57+00:00",
-      "updated_at": "2026-12-25T18:27:14.222813+00:00",
+      "updated_at": "2026-12-25T21:24:55.053214+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1301,7 +1485,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T15:46:32+00:00",
-      "updated_at": "2026-12-25T18:27:14.222831+00:00",
+      "updated_at": "2026-12-25T21:24:55.053224+00:00",
       "sources": [
         {
           "source": "Las Vegas Review-Journal",
@@ -1339,7 +1523,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T14:30:00+00:00",
-      "updated_at": "2026-12-25T18:27:14.222848+00:00",
+      "updated_at": "2026-12-25T21:24:55.053234+00:00",
       "sources": [
         {
           "source": "The Buffalo News",
@@ -1377,7 +1561,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T13:30:00+00:00",
-      "updated_at": "2026-12-25T18:27:14.222860+00:00",
+      "updated_at": "2026-12-25T21:24:55.053243+00:00",
       "sources": [
         {
           "source": "The Buffalo News",
@@ -1415,7 +1599,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T12:30:00+00:00",
-      "updated_at": "2026-12-25T18:27:14.222872+00:00",
+      "updated_at": "2026-12-25T21:24:55.053252+00:00",
       "sources": [
         {
           "source": "The Buffalo News",
@@ -1428,44 +1612,6 @@
           "title": "Clint Eastwood, Dolly Parton, more: Notable celebrity deaths of 2026",
           "url": "https://www.stltoday.com/life-entertainment/nation-world/article_8daca0ae-79eb-5c6b-a544-e8a2327a6d9f.html",
           "published_at": "2026-12-25T12:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "e0bc9b0786e35928",
-      "signature": "e0bc9b0786e35928",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Hawaii’s Kamuela Ka‘aihue leads UNLV over San Diego State in Hawaii Bowl",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-25T10:06:00+00:00",
-      "updated_at": "2026-12-25T18:27:14.222883+00:00",
-      "sources": [
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Hawaii’s Kamuela Ka‘aihue leads UNLV over San Diego State in Hawaii Bowl",
-          "url": "https://www.staradvertiser.com/2026/12/25/sports/hawaiis-kamuela-kaaihue-leads-unlv-over-san-diego-state-in-hawaii-bowl/",
-          "published_at": "2026-12-25T10:06:00+00:00"
-        },
-        {
-          "source": "Las Vegas Review-Journal",
-          "title": "UNLV’s Hawaii Bowl scoring explosion keys rout of San Diego State",
-          "url": "https://www.reviewjournal.com/sports/unlv/unlv-football/unlvs-hawaii-bowl-scoring-explosion-keys-rout-of-san-diego-state-3931369/",
-          "published_at": "2026-12-25T05:29:52+00:00"
         }
       ]
     },
@@ -1491,7 +1637,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T10:05:29+00:00",
-      "updated_at": "2026-12-25T18:27:14.222898+00:00",
+      "updated_at": "2026-12-25T21:24:55.053265+00:00",
       "sources": [
         {
           "source": "Honolulu Star-Advertiser",
@@ -1510,44 +1656,6 @@
           "title": "Today in history: December 25",
           "url": "https://www.postandcourier.com/to-edit/today-in-history-december-25/article_6eb0e3ee-2ceb-420e-8e5e-3239cc89d0d7.html",
           "published_at": "2026-12-25T10:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "cee6fa62b6b0e4d4",
-      "signature": "cee6fa62b6b0e4d4",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Ukraine, Russia trade blame over violations as Christmas truce begins",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-25T09:00:00+00:00",
-      "updated_at": "2026-12-25T18:27:14.222911+00:00",
-      "sources": [
-        {
-          "source": "The Post and Courier",
-          "title": "Ukraine, Russia trade blame over violations as Christmas truce begins",
-          "url": "https://www.postandcourier.com/nation-world/news/ukraine-russia-trade-blame-over-violations-as-christmas-truce-begins/article_925611ba-7d50-4af7-85f6-c39946a0c082.html",
-          "published_at": "2026-12-25T09:00:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Ukraine and Russia trade blame amid holiday truce",
-          "url": "https://buffalonews.com/article_33cf9661-609e-5f0b-bfbe-6697ac1af49b.html",
-          "published_at": "2026-12-25T08:12:20+00:00"
         }
       ]
     },
@@ -1574,7 +1682,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T09:00:00+00:00",
-      "updated_at": "2026-12-25T18:27:14.222922+00:00",
+      "updated_at": "2026-12-25T21:24:55.053275+00:00",
       "sources": [
         {
           "source": "The Post and Courier",
@@ -1613,7 +1721,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T03:58:01+00:00",
-      "updated_at": "2026-12-25T18:27:14.222952+00:00",
+      "updated_at": "2026-12-25T21:24:55.053300+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1688,7 +1796,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T03:31:33+00:00",
-      "updated_at": "2026-12-25T18:27:14.222988+00:00",
+      "updated_at": "2026-12-25T21:24:55.053313+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1727,7 +1835,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T19:48:32+00:00",
-      "updated_at": "2026-12-25T18:27:14.223000+00:00",
+      "updated_at": "2026-12-25T21:24:55.053322+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1766,7 +1874,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T16:56:28+00:00",
-      "updated_at": "2026-12-25T18:27:14.223011+00:00",
+      "updated_at": "2026-12-25T21:24:55.053332+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1805,7 +1913,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T15:52:23+00:00",
-      "updated_at": "2026-12-25T18:27:14.223023+00:00",
+      "updated_at": "2026-12-25T21:24:55.053341+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1818,45 +1926,6 @@
           "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
           "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-23T11:09:01+00:00"
-        }
-      ]
-    },
-    {
-      "id": "e3e71a82b178fd21",
-      "signature": "e3e71a82b178fd21",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-      "source_count": 2,
-      "regions": [
-        "世界",
-        "中東"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-23T15:26:37+00:00",
-      "updated_at": "2026-12-25T18:27:14.223034+00:00",
-      "sources": [
-        {
-          "source": "BBC Middle East",
-          "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-          "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-23T15:26:37+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
-          "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
-          "published_at": "2026-12-23T01:49:45+00:00"
         }
       ]
     },
@@ -1882,7 +1951,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T13:35:13+00:00",
-      "updated_at": "2026-12-25T18:27:14.223045+00:00",
+      "updated_at": "2026-12-25T21:24:55.053351+00:00",
       "sources": [
         {
           "source": "The Guardian World",
