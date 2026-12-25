@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-24T21:25:43.741134+00:00",
+  "generated_at": "2026-12-25T00:27:23.328609+00:00",
   "api_usage": {
-    "date": "2026-12-24",
-    "calls": 24,
-    "model": "gemini-3.5-flash-lite"
+    "date": "2026-12-25",
+    "calls": 8,
+    "model": "gemini-flash-lite-latest"
   },
-  "count": 48,
+  "count": 49,
   "drafts": [
     {
       "id": "9109ed62708a9c9b",
@@ -14,13 +14,20 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "レバノンの首相が暴徒を非難する中、ヒズボラがクリスマスに向けて抗議活動を一時中断",
+      "summary_ja": "クリスマスツリーが放火された事件を受け、ナワフ・サラム首相は暴力的な抗議参加者に対するより厳しい措置を求めた。一方、ヒズボラはクリスマス期間中、抗議活動を一時中断することを決定した。本件に関する報道はアルジャジーラ・イングリッシュによって伝えられている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "ナワフ・サラム首相が暴徒や暴力的な抗議参加者に対してより厳しい対応を求めたこと",
+          "クリスマスツリーが放火されたこと",
+          "ヒズボラがクリスマスに向けて抗議活動を一時中断したこと"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "放火されたクリスマスツリーの具体的な設置場所や被害の全容",
+          "抗議活動が一時中断された後の再開予定時期"
+        ]
       },
       "title": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
       "source_count": 1,
@@ -32,7 +39,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T18:38:02+00:00",
-      "updated_at": "2026-12-24T21:25:43.740602+00:00",
+      "updated_at": "2026-12-25T00:27:12.385011+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -48,13 +55,24 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "キシャンが82点を記録し、インドがスリランカに30runs差で勝利してT20シリーズを2-0で制す",
+      "summary_ja": "インドとスリランカの間で行われた第2戦のT20において、インドが191-8のスコアを記録した。スリランカはその追撃に手間取り、30runs差で敗北を喫した。試合中には、スリランカの選手であるチャリンドと、インドのキシャンがそれぞれ50点以上を獲得した。この勝利により、インドがT20シリーズの勝利を2-0で確定させた。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "インドがスリランカに勝利したこと",
+          "勝利のスコア差が30runsであること",
+          "インドがT20シリーズを2-0で制したこと",
+          "インドの得点が191-8であったこと",
+          "キシャンが50点以上（82点）を記録したこと",
+          "スリランカ側からも50点以上（フィフティ）を記録した選手（Tharindu）がいたこと",
+          "試合が第2戦のT20であったこと"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "試合の詳細な経過や他の選手の具体的な成績",
+          "シリーズの全試合日程や他の試合結果"
+        ]
       },
       "title": "Kishan hits 82 as India beat Sri Lanka by 30 runs to seal T20 series 2-0",
       "source_count": 1,
@@ -66,7 +84,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T17:56:22+00:00",
-      "updated_at": "2026-12-24T21:25:43.740633+00:00",
+      "updated_at": "2026-12-25T00:27:15.783449+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -82,13 +100,17 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "サイロアム・スプリングスの保険代理店がクリスマス・フロートの輝きを語る",
+      "summary_ja": "State Farmの代理店であるジョーダン・スミスソンにとって、年次ライト・アップ・サイロアム・スプリングス・クリスマス・パレードに向けた最高のフロートを作ることは、常に光を輝かせることであった。アーカンソー・デモクラット・ガゼット紙がこの取り組みについて報じている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "State Farmの代理店であるジョーダン・スミスソンが、ライト・アップ・サイロアム・スプリングスのクリスマス・パレード用のフロートについて言及したこと"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "フロートの具体的な制作方法やパレードの評価の詳細"
+        ]
       },
       "title": "Siloam Springs insurance agent claims Christmas float shines in darkness",
       "source_count": 1,
@@ -100,7 +122,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T17:45:00+00:00",
-      "updated_at": "2026-12-24T21:25:43.740646+00:00",
+      "updated_at": "2026-12-25T00:27:17.209204+00:00",
       "sources": [
         {
           "source": "Arkansas Democrat-Gazette",
@@ -116,13 +138,20 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "イエメン：戦争が激化する中、家族を養う負担を背負う子どもたち",
+      "summary_ja": "イエメンにおける戦争と経済的困難により、子どもたちが労働市場へと追い込まれていることが報じられている。子どもたちは過酷な状況の中で、家族の生活を支える存在となっている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "イエメンで戦争と経済的な困難が続いていること",
+          "子どもたちが労働市場に参入していること",
+          "子どもたちが家族の生活を支える役割を担っていること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "労働に従事している子どもの具体的な人数や年齢層",
+          "どのような業種や労働環境で働いているかの詳細"
+        ]
       },
       "title": "Yemen’s children take on the burden of feeding families as war rages",
       "source_count": 1,
@@ -134,7 +163,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T17:38:04+00:00",
-      "updated_at": "2026-12-24T21:25:43.740657+00:00",
+      "updated_at": "2026-12-25T00:27:19.578266+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -150,13 +179,20 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "ボリビア北部の水没した金鉱山から26人の鉱山労働者が救出される",
+      "summary_ja": "ボリビア北部において、月曜日の夜から水没した金鉱山に閉じ込められていた26人の鉱山労働者が救出された。この出来事はAl Jazeera Englishによって報じられている。現時点で他の媒体との比較情報はないため、報じられた内容の要約となる。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "ボリビア北部で金鉱山が水没した",
+          "26人の鉱山労働者が閉じ込められていた",
+          "月曜日の夜から閉じ込められていた",
+          "26人の鉱山労働者が救出された"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "救出の具体的な詳細や負傷者の有無については言及されていない"
+        ]
       },
       "title": "26 miners rescued from flooded gold mine in northern Bolivia",
       "source_count": 1,
@@ -168,7 +204,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T16:36:17+00:00",
-      "updated_at": "2026-12-24T21:25:43.740667+00:00",
+      "updated_at": "2026-12-25T00:27:21.799293+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -202,7 +238,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T16:04:11+00:00",
-      "updated_at": "2026-12-24T21:25:43.740677+00:00",
+      "updated_at": "2026-12-25T00:27:23.327976+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -236,7 +272,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T15:23:55+00:00",
-      "updated_at": "2026-12-24T21:25:43.740685+00:00",
+      "updated_at": "2026-12-25T00:27:23.328007+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -270,7 +306,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T12:35:23+00:00",
-      "updated_at": "2026-12-24T21:25:43.740698+00:00",
+      "updated_at": "2026-12-25T00:27:23.328027+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -304,7 +340,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T12:00:14+00:00",
-      "updated_at": "2026-12-24T21:25:43.740708+00:00",
+      "updated_at": "2026-12-25T00:27:23.328039+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -338,7 +374,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T11:32:38+00:00",
-      "updated_at": "2026-12-24T21:25:43.740721+00:00",
+      "updated_at": "2026-12-25T00:27:23.328058+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -378,7 +414,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T08:57:40+00:00",
-      "updated_at": "2026-12-24T21:25:43.740730+00:00",
+      "updated_at": "2026-12-25T00:27:23.328070+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -422,7 +458,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T03:25:47+00:00",
-      "updated_at": "2026-12-24T21:25:43.740738+00:00",
+      "updated_at": "2026-12-25T00:27:23.328081+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -463,7 +499,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T00:40:39+00:00",
-      "updated_at": "2026-12-24T21:25:43.740748+00:00",
+      "updated_at": "2026-12-25T00:27:23.328093+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -504,7 +540,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T22:46:32+00:00",
-      "updated_at": "2026-12-24T21:25:43.740757+00:00",
+      "updated_at": "2026-12-25T00:27:23.328104+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -544,7 +580,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T21:34:45+00:00",
-      "updated_at": "2026-12-24T21:25:43.740767+00:00",
+      "updated_at": "2026-12-25T00:27:23.328115+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -584,7 +620,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T16:38:11+00:00",
-      "updated_at": "2026-12-24T21:25:43.740776+00:00",
+      "updated_at": "2026-12-25T00:27:23.328126+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -624,7 +660,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T10:26:58+00:00",
-      "updated_at": "2026-12-24T21:25:43.740785+00:00",
+      "updated_at": "2026-12-25T00:27:23.328136+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -664,7 +700,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T06:07:12+00:00",
-      "updated_at": "2026-12-24T21:25:43.740794+00:00",
+      "updated_at": "2026-12-25T00:27:23.328147+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -704,7 +740,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T06:00:25+00:00",
-      "updated_at": "2026-12-24T21:25:43.740802+00:00",
+      "updated_at": "2026-12-25T00:27:23.328159+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -745,7 +781,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T01:08:42+00:00",
-      "updated_at": "2026-12-24T21:25:43.740810+00:00",
+      "updated_at": "2026-12-25T00:27:23.328170+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -785,7 +821,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T00:33:28+00:00",
-      "updated_at": "2026-12-24T21:25:43.740818+00:00",
+      "updated_at": "2026-12-25T00:27:23.328181+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -827,7 +863,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T00:24:28+00:00",
-      "updated_at": "2026-12-24T21:25:43.740827+00:00",
+      "updated_at": "2026-12-25T00:27:23.328192+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -868,7 +904,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T22:36:31+00:00",
-      "updated_at": "2026-12-24T21:25:43.740840+00:00",
+      "updated_at": "2026-12-25T00:27:23.328208+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -917,7 +953,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T18:29:48+00:00",
-      "updated_at": "2026-12-24T21:25:43.740848+00:00",
+      "updated_at": "2026-12-25T00:27:23.328219+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -958,7 +994,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:38:10+00:00",
-      "updated_at": "2026-12-24T21:25:43.740857+00:00",
+      "updated_at": "2026-12-25T00:27:23.328231+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1000,7 +1036,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:30:41+00:00",
-      "updated_at": "2026-12-24T21:25:43.740866+00:00",
+      "updated_at": "2026-12-25T00:27:23.328241+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1042,7 +1078,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:11:51+00:00",
-      "updated_at": "2026-12-24T21:25:43.740874+00:00",
+      "updated_at": "2026-12-25T00:27:23.328253+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1084,7 +1120,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T15:22:51+00:00",
-      "updated_at": "2026-12-24T21:25:43.740883+00:00",
+      "updated_at": "2026-12-25T00:27:23.328266+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1127,7 +1163,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T14:18:33+00:00",
-      "updated_at": "2026-12-24T21:25:43.740892+00:00",
+      "updated_at": "2026-12-25T00:27:23.328277+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1167,7 +1203,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T12:13:59+00:00",
-      "updated_at": "2026-12-24T21:25:43.740900+00:00",
+      "updated_at": "2026-12-25T00:27:23.328288+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1201,7 +1237,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T05:05:02+00:00",
-      "updated_at": "2026-12-24T21:25:43.740908+00:00",
+      "updated_at": "2026-12-25T00:27:23.328300+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1243,7 +1279,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T18:58:37+00:00",
-      "updated_at": "2026-12-24T21:25:43.740917+00:00",
+      "updated_at": "2026-12-25T00:27:23.328310+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1284,7 +1320,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T09:18:33+00:00",
-      "updated_at": "2026-12-24T21:25:43.740925+00:00",
+      "updated_at": "2026-12-25T00:27:23.328321+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1325,7 +1361,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T11:32:25+00:00",
-      "updated_at": "2026-12-24T21:25:43.740933+00:00",
+      "updated_at": "2026-12-25T00:27:23.328332+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1366,7 +1402,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T06:00:59+00:00",
-      "updated_at": "2026-12-24T21:25:43.740941+00:00",
+      "updated_at": "2026-12-25T00:27:23.328343+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1407,7 +1443,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T18:33:08+00:00",
-      "updated_at": "2026-12-24T21:25:43.740949+00:00",
+      "updated_at": "2026-12-25T00:27:23.328353+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1418,8 +1454,8 @@
       ]
     },
     {
-      "id": "4d6939aa4e58f917",
-      "signature": "4d6939aa4e58f917",
+      "id": "d3f07ea8d46d23e2",
+      "signature": "d3f07ea8d46d23e2",
       "labels": [
         "複数社一致"
       ],
@@ -1432,7 +1468,7 @@
         "unconfirmed": []
       },
       "title": "Russia, Ukraine accuse each other of violating Christmas ceasefire",
-      "source_count": 4,
+      "source_count": 3,
       "regions": [
         "アメリカ",
         "ヨーロッパ",
@@ -1441,19 +1477,13 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-24T16:21:56+00:00",
-      "updated_at": "2026-12-24T21:25:43.740990+00:00",
+      "updated_at": "2026-12-25T00:27:23.328405+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
           "title": "Russia, Ukraine accuse each other of violating Christmas ceasefire",
           "url": "https://www.adn.com/nation-world/2026/12/24/russia-ukraine-accuse-each-other-of-violating-christmas-ceasefire/",
           "published_at": "2026-12-24T16:21:56+00:00"
-        },
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
-          "url": "https://www.inquirer.com/news/nation-world/russia-ukraine-christmas-truce-us-20261224.html",
-          "published_at": "2026-12-24T15:03:10+00:00"
         },
         {
           "source": "BBC Europe",
@@ -1512,8 +1542,46 @@
       ]
     },
     {
-      "id": "73574012f468b53a",
-      "signature": "73574012f468b53a",
+      "id": "cd4f6fcede8ba620",
+      "signature": "cd4f6fcede8ba620",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "U.S. military will support immigration enforcement with planes and National Guard troops, memos say",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-24T22:11:11+00:00",
+      "updated_at": "2026-12-25T00:27:23.328425+00:00",
+      "sources": [
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "U.S. military will support immigration enforcement with planes and National Guard troops, memos say",
+          "url": "https://www.inquirer.com/news/nation-world/military-immigration-deportation-national-guard-20261224.html",
+          "published_at": "2026-12-24T22:11:11+00:00"
+        },
+        {
+          "source": "Bangor Daily News",
+          "title": "US military will support immigration enforcement with planes and National Guard troops, memos say",
+          "url": "https://www.bangordailynews.com/2026/12/24/nation/us-military-will-support-immigration-enforcement-with-planes-and-national-guard-troops-memos-say/",
+          "published_at": "2026-12-24T20:16:19+00:00"
+        }
+      ]
+    },
+    {
+      "id": "375db50e05a38e87",
+      "signature": "375db50e05a38e87",
       "labels": [
         "複数社一致"
       ],
@@ -1526,14 +1594,14 @@
         "unconfirmed": []
       },
       "title": "Judge throws out lawsuit challenging Donald Trump’s planned presidential library tower in Miami",
-      "source_count": 3,
+      "source_count": 2,
       "regions": [
         "アメリカ"
       ],
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-24T17:37:10+00:00",
-      "updated_at": "2026-12-24T21:25:43.741008+00:00",
+      "updated_at": "2026-12-25T00:27:23.328441+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1546,12 +1614,6 @@
           "title": "Judge throws out lawsuit challenging Donald Trump’s planned presidential library tower in Miami",
           "url": "https://www.bangordailynews.com/2026/12/24/nation/judge-throws-out-lawsuit-challenging-donald-trumps-planned-presidential-library-tower-in-miami/",
           "published_at": "2026-12-24T17:14:09+00:00"
-        },
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Judge dismisses lawsuit against Trump’s proposed presidential library in Miami",
-          "url": "https://www.inquirer.com/politics/nation/trump-presidential-library-lawsuit-miami-20261224.html",
-          "published_at": "2026-12-24T15:20:11+00:00"
         }
       ]
     },
@@ -1578,7 +1640,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-24T17:00:29+00:00",
-      "updated_at": "2026-12-24T21:25:43.741021+00:00",
+      "updated_at": "2026-12-25T00:27:23.328457+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1617,7 +1679,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-24T16:33:00+00:00",
-      "updated_at": "2026-12-24T21:25:43.741033+00:00",
+      "updated_at": "2026-12-25T00:27:23.328473+00:00",
       "sources": [
         {
           "source": "Honolulu Star-Advertiser",
@@ -1656,7 +1718,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-24T08:25:13+00:00",
-      "updated_at": "2026-12-24T21:25:43.741044+00:00",
+      "updated_at": "2026-12-25T00:27:23.328489+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1695,7 +1757,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T19:48:32+00:00",
-      "updated_at": "2026-12-24T21:25:43.741055+00:00",
+      "updated_at": "2026-12-25T00:27:23.328504+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1734,7 +1796,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T16:56:28+00:00",
-      "updated_at": "2026-12-24T21:25:43.741067+00:00",
+      "updated_at": "2026-12-25T00:27:23.328519+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1773,7 +1835,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T15:52:23+00:00",
-      "updated_at": "2026-12-24T21:25:43.741078+00:00",
+      "updated_at": "2026-12-25T00:27:23.328534+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1812,7 +1874,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T15:26:37+00:00",
-      "updated_at": "2026-12-24T21:25:43.741095+00:00",
+      "updated_at": "2026-12-25T00:27:23.328556+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1862,7 +1924,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T13:35:13+00:00",
-      "updated_at": "2026-12-24T21:25:43.741106+00:00",
+      "updated_at": "2026-12-25T00:27:23.328574+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1901,7 +1963,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T17:58:06+00:00",
-      "updated_at": "2026-12-24T21:25:43.741117+00:00",
+      "updated_at": "2026-12-25T00:27:23.328589+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1940,7 +2002,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-22T16:41:08+00:00",
-      "updated_at": "2026-12-24T21:25:43.741128+00:00",
+      "updated_at": "2026-12-25T00:27:23.328605+00:00",
       "sources": [
         {
           "source": "BBC Europe",
