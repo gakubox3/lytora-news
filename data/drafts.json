@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-25T06:42:18.053332+00:00",
+  "generated_at": "2026-12-25T09:36:00.612999+00:00",
   "api_usage": {
     "date": "2026-12-25",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 48,
+  "count": 46,
   "drafts": [
     {
       "id": "9109ed62708a9c9b",
@@ -39,7 +39,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T18:38:02+00:00",
-      "updated_at": "2026-12-25T06:42:17.334005+00:00",
+      "updated_at": "2026-12-25T09:36:00.612505+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -84,51 +84,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T17:56:22+00:00",
-      "updated_at": "2026-12-25T06:42:17.334037+00:00",
+      "updated_at": "2026-12-25T09:36:00.612528+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Kishan hits 82 as India beat Sri Lanka by 30 runs to seal T20 series 2-0",
           "url": "https://www.aljazeera.com/sports/2026/12/24/india-beat-sri-lanka-by-30-runs-to-seal-t20-series-2-0?traffic_source=rss",
           "published_at": "2026-12-24T17:56:22+00:00"
-        }
-      ]
-    },
-    {
-      "id": "54d6da8cb21cba61",
-      "signature": "54d6da8cb21cba61",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "サイロアム・スプリングスの保険代理店がクリスマス・フロートの輝きを語る",
-      "summary_ja": "State Farmの代理店であるジョーダン・スミスソンにとって、年次ライト・アップ・サイロアム・スプリングス・クリスマス・パレードに向けた最高のフロートを作ることは、常に光を輝かせることであった。アーカンソー・デモクラット・ガゼット紙がこの取り組みについて報じている。",
-      "check": {
-        "agreed": [
-          "State Farmの代理店であるジョーダン・スミスソンが、ライト・アップ・サイロアム・スプリングスのクリスマス・パレード用のフロートについて言及したこと"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "フロートの具体的な制作方法やパレードの評価の詳細"
-        ]
-      },
-      "title": "Siloam Springs insurance agent claims Christmas float shines in darkness",
-      "source_count": 1,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [
-        "Jordan"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-24T17:45:00+00:00",
-      "updated_at": "2026-12-25T06:42:17.334049+00:00",
-      "sources": [
-        {
-          "source": "Arkansas Democrat-Gazette",
-          "title": "Siloam Springs insurance agent claims Christmas float shines in darkness",
-          "url": "https://www.arkansasonline.com/news/2026/dec/24/siloam-springs-insurance-agent-claims-christmas/",
-          "published_at": "2026-12-24T17:45:00+00:00"
         }
       ]
     },
@@ -163,7 +125,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T17:38:04+00:00",
-      "updated_at": "2026-12-25T06:42:17.334058+00:00",
+      "updated_at": "2026-12-25T09:36:00.612540+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -204,7 +166,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T16:36:17+00:00",
-      "updated_at": "2026-12-25T06:42:17.334067+00:00",
+      "updated_at": "2026-12-25T09:36:00.612550+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -245,7 +207,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T16:04:11+00:00",
-      "updated_at": "2026-12-25T06:42:17.334075+00:00",
+      "updated_at": "2026-12-25T09:36:00.612559+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -291,7 +253,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T15:23:55+00:00",
-      "updated_at": "2026-12-25T06:42:17.334083+00:00",
+      "updated_at": "2026-12-25T09:36:00.612567+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -331,7 +293,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T12:35:23+00:00",
-      "updated_at": "2026-12-25T06:42:17.334096+00:00",
+      "updated_at": "2026-12-25T09:36:00.612576+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -371,7 +333,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T12:00:14+00:00",
-      "updated_at": "2026-12-25T06:42:17.334105+00:00",
+      "updated_at": "2026-12-25T09:36:00.612588+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -414,7 +376,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T11:32:38+00:00",
-      "updated_at": "2026-12-25T06:42:17.334116+00:00",
+      "updated_at": "2026-12-25T09:36:00.612600+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -460,7 +422,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T08:57:40+00:00",
-      "updated_at": "2026-12-25T06:42:17.334125+00:00",
+      "updated_at": "2026-12-25T09:36:00.612609+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -504,7 +466,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T03:25:47+00:00",
-      "updated_at": "2026-12-25T06:42:17.334132+00:00",
+      "updated_at": "2026-12-25T09:36:00.612617+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -545,7 +507,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T00:40:39+00:00",
-      "updated_at": "2026-12-25T06:42:17.334139+00:00",
+      "updated_at": "2026-12-25T09:36:00.612624+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -586,7 +548,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T22:46:32+00:00",
-      "updated_at": "2026-12-25T06:42:17.334146+00:00",
+      "updated_at": "2026-12-25T09:36:00.612631+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -626,7 +588,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T21:34:45+00:00",
-      "updated_at": "2026-12-25T06:42:17.334153+00:00",
+      "updated_at": "2026-12-25T09:36:00.612639+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -666,7 +628,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T16:38:11+00:00",
-      "updated_at": "2026-12-25T06:42:17.334160+00:00",
+      "updated_at": "2026-12-25T09:36:00.612646+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -706,7 +668,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T10:26:58+00:00",
-      "updated_at": "2026-12-25T06:42:17.334166+00:00",
+      "updated_at": "2026-12-25T09:36:00.612653+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -746,7 +708,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T06:07:12+00:00",
-      "updated_at": "2026-12-25T06:42:17.334173+00:00",
+      "updated_at": "2026-12-25T09:36:00.612660+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -786,7 +748,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T06:00:25+00:00",
-      "updated_at": "2026-12-25T06:42:17.334180+00:00",
+      "updated_at": "2026-12-25T09:36:00.612667+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -827,7 +789,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T01:08:42+00:00",
-      "updated_at": "2026-12-25T06:42:17.334187+00:00",
+      "updated_at": "2026-12-25T09:36:00.612674+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -867,7 +829,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T00:33:28+00:00",
-      "updated_at": "2026-12-25T06:42:17.334194+00:00",
+      "updated_at": "2026-12-25T09:36:00.612681+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -909,7 +871,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T00:24:28+00:00",
-      "updated_at": "2026-12-25T06:42:17.334201+00:00",
+      "updated_at": "2026-12-25T09:36:00.612689+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -950,7 +912,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T22:36:31+00:00",
-      "updated_at": "2026-12-25T06:42:17.334210+00:00",
+      "updated_at": "2026-12-25T09:36:00.612700+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -999,7 +961,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T18:29:48+00:00",
-      "updated_at": "2026-12-25T06:42:17.334217+00:00",
+      "updated_at": "2026-12-25T09:36:00.612707+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1040,7 +1002,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:38:10+00:00",
-      "updated_at": "2026-12-25T06:42:17.334224+00:00",
+      "updated_at": "2026-12-25T09:36:00.612715+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1082,7 +1044,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:30:41+00:00",
-      "updated_at": "2026-12-25T06:42:17.334239+00:00",
+      "updated_at": "2026-12-25T09:36:00.612722+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1124,7 +1086,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:11:51+00:00",
-      "updated_at": "2026-12-25T06:42:17.334246+00:00",
+      "updated_at": "2026-12-25T09:36:00.612730+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1166,7 +1128,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T15:22:51+00:00",
-      "updated_at": "2026-12-25T06:42:17.334253+00:00",
+      "updated_at": "2026-12-25T09:36:00.612738+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1209,7 +1171,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T14:18:33+00:00",
-      "updated_at": "2026-12-25T06:42:17.334260+00:00",
+      "updated_at": "2026-12-25T09:36:00.612770+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1249,7 +1211,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T12:13:59+00:00",
-      "updated_at": "2026-12-25T06:42:17.334267+00:00",
+      "updated_at": "2026-12-25T09:36:00.612781+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1291,7 +1253,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T18:58:37+00:00",
-      "updated_at": "2026-12-25T06:42:17.334273+00:00",
+      "updated_at": "2026-12-25T09:36:00.612788+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1332,7 +1294,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T11:32:25+00:00",
-      "updated_at": "2026-12-25T06:42:17.334280+00:00",
+      "updated_at": "2026-12-25T09:36:00.612796+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1373,7 +1335,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T06:00:59+00:00",
-      "updated_at": "2026-12-25T06:42:17.334286+00:00",
+      "updated_at": "2026-12-25T09:36:00.612803+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1414,7 +1376,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T18:33:08+00:00",
-      "updated_at": "2026-12-25T06:42:17.334293+00:00",
+      "updated_at": "2026-12-25T09:36:00.612811+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1425,8 +1387,8 @@
       ]
     },
     {
-      "id": "50120ecbb136afb2",
-      "signature": "50120ecbb136afb2",
+      "id": "bdbf4d5f13dca09a",
+      "signature": "bdbf4d5f13dca09a",
       "labels": [
         "複数社一致"
       ],
@@ -1438,7 +1400,7 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
+      "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
       "source_count": 4,
       "regions": [
         "アメリカ",
@@ -1446,9 +1408,15 @@
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-25T04:52:42+00:00",
-      "updated_at": "2026-12-25T06:42:17.334309+00:00",
+      "latest_at": "2026-12-25T08:54:51+00:00",
+      "updated_at": "2026-12-25T09:36:00.612831+00:00",
       "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
+          "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
+          "published_at": "2026-12-25T08:54:51+00:00"
+        },
         {
           "source": "Al Jazeera English",
           "title": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
@@ -1476,6 +1444,50 @@
       ]
     },
     {
+      "id": "9e620f5c8983ab21",
+      "signature": "9e620f5c8983ab21",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Ukraine, Russia trade blame over violations as Christmas truce begins",
+      "source_count": 3,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-25T09:00:00+00:00",
+      "updated_at": "2026-12-25T09:36:00.612846+00:00",
+      "sources": [
+        {
+          "source": "The Post and Courier",
+          "title": "Ukraine, Russia trade blame over violations as Christmas truce begins",
+          "url": "https://www.postandcourier.com/nation-world/news/ukraine-russia-trade-blame-over-violations-as-christmas-truce-begins/article_925611ba-7d50-4af7-85f6-c39946a0c082.html",
+          "published_at": "2026-12-25T09:00:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Ukraine and Russia trade blame amid holiday truce",
+          "url": "https://buffalonews.com/article_33cf9661-609e-5f0b-bfbe-6697ac1af49b.html",
+          "published_at": "2026-12-25T08:12:20+00:00"
+        },
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+          "url": "https://www.staradvertiser.com/2026/12/24/breaking-news/ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins/",
+          "published_at": "2026-12-24T23:20:00+00:00"
+        }
+      ]
+    },
+    {
       "id": "0ef669881f17c7a3",
       "signature": "0ef669881f17c7a3",
       "labels": [
@@ -1499,7 +1511,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T03:31:33+00:00",
-      "updated_at": "2026-12-25T06:42:18.053121+00:00",
+      "updated_at": "2026-12-25T09:36:00.612862+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1522,8 +1534,8 @@
       ]
     },
     {
-      "id": "aff7d9c301f50bf9",
-      "signature": "aff7d9c301f50bf9",
+      "id": "7b9a437e01d76975",
+      "signature": "7b9a437e01d76975",
       "labels": [
         "複数社一致"
       ],
@@ -1535,33 +1547,34 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "The most inspiring Maine sports stories of 2026",
+      "title": "US, China agree to extend trade truce for six months despite chip tensions",
       "source_count": 2,
       "regions": [
-        "アメリカ"
+        "アメリカ",
+        "世界"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-25T06:00:00+00:00",
-      "updated_at": "2026-12-25T06:42:18.053152+00:00",
+      "latest_at": "2026-12-25T09:00:00+00:00",
+      "updated_at": "2026-12-25T09:36:00.612875+00:00",
       "sources": [
         {
-          "source": "Bangor Daily News",
-          "title": "The most inspiring Maine sports stories of 2026",
-          "url": "https://www.bangordailynews.com/2026/12/25/sports/most-inspiring-maine-sports-stories-2026-joam40zk0w/",
-          "published_at": "2026-12-25T06:00:00+00:00"
+          "source": "The Post and Courier",
+          "title": "US, China agree to extend trade truce for six months despite chip tensions",
+          "url": "https://www.postandcourier.com/nation-world/news/us-china-agree-to-extend-trade-truce-for-six-months-despite-chip-tensions/article_8156a8e2-ae52-419d-8b4f-c9a3333c4b65.html",
+          "published_at": "2026-12-25T09:00:00+00:00"
         },
         {
-          "source": "Las Vegas Review-Journal",
-          "title": "RJ sports reporter Alex Wright’s five favorite stories from 2026",
-          "url": "https://www.reviewjournal.com/nevada-preps/rj-sports-reporter-alex-wrights-five-favorite-stories-from-2026-3931186/",
-          "published_at": "2026-12-24T19:15:09+00:00"
+          "source": "Al Jazeera English",
+          "title": "US and China extend trade truce by 6 months",
+          "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
+          "published_at": "2026-12-24T00:30:20+00:00"
         }
       ]
     },
     {
-      "id": "977d43452baef6da",
-      "signature": "977d43452baef6da",
+      "id": "c1f4cf7d256159d3",
+      "signature": "c1f4cf7d256159d3",
       "labels": [
         "複数社一致"
       ],
@@ -1581,7 +1594,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T05:29:52+00:00",
-      "updated_at": "2026-12-25T06:42:18.053165+00:00",
+      "updated_at": "2026-12-25T09:36:00.612888+00:00",
       "sources": [
         {
           "source": "Las Vegas Review-Journal",
@@ -1594,6 +1607,12 @@
           "title": "UNLV pulls away from San Diego State for Hawaii Bowl rout",
           "url": "https://www.staradvertiser.com/2026/12/24/breaking-news/unlv-pulls-away-from-san-diego-state-for-hawaii-bowl-rout/",
           "published_at": "2026-12-25T03:55:00+00:00"
+        },
+        {
+          "source": "Las Vegas Review-Journal",
+          "title": "UNLV rides Dan Mullen’s sleigh right over San Diego State in Hawaii Bowl win",
+          "url": "https://www.reviewjournal.com/sports/unlv/unlv-football/unlv-football-blows-out-san-diego-state-in-hawaii-bowl-to-cap-9-4-season-3931297/",
+          "published_at": "2026-12-25T03:41:24+00:00"
         }
       ]
     },
@@ -1619,7 +1638,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T05:00:28+00:00",
-      "updated_at": "2026-12-25T06:42:18.053176+00:00",
+      "updated_at": "2026-12-25T09:36:00.612898+00:00",
       "sources": [
         {
           "source": "Las Vegas Review-Journal",
@@ -1658,7 +1677,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T03:58:01+00:00",
-      "updated_at": "2026-12-25T06:42:18.053214+00:00",
+      "updated_at": "2026-12-25T09:36:00.612930+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1723,44 +1742,6 @@
       ]
     },
     {
-      "id": "092219a8256e81bb",
-      "signature": "092219a8256e81bb",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Christmas Eve storm brings record rain, high winds, and flooding to the Philly area",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-25T01:42:30+00:00",
-      "updated_at": "2026-12-25T06:42:18.053243+00:00",
-      "sources": [
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Christmas Eve storm brings record rain, high winds, and flooding to the Philly area",
-          "url": "https://www.inquirer.com/weather/philly-weather-storm-christmas-forecast-timing-snow-20261224.html",
-          "published_at": "2026-12-25T01:42:30+00:00"
-        },
-        {
-          "source": "Portland Press Herald",
-          "title": "Christmas storm descends on Maine with flash flooding and high winds",
-          "url": "https://www.pressherald.com/2026/12/24/christmas-eve-storm-at-maines-doorstep-with-heavy-rain-and-wind-on-the-way/",
-          "published_at": "2026-12-24T17:28:14+00:00"
-        }
-      ]
-    },
-    {
       "id": "cd4f6fcede8ba620",
       "signature": "cd4f6fcede8ba620",
       "labels": [
@@ -1782,7 +1763,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-24T22:11:11+00:00",
-      "updated_at": "2026-12-25T06:42:18.053255+00:00",
+      "updated_at": "2026-12-25T09:36:00.612941+00:00",
       "sources": [
         {
           "source": "The Philadelphia Inquirer",
@@ -1795,45 +1776,6 @@
           "title": "US military will support immigration enforcement with planes and National Guard troops, memos say",
           "url": "https://www.bangordailynews.com/2026/12/24/nation/us-military-will-support-immigration-enforcement-with-planes-and-national-guard-troops-memos-say/",
           "published_at": "2026-12-24T20:16:19+00:00"
-        }
-      ]
-    },
-    {
-      "id": "5f7b15dc19aa0665",
-      "signature": "5f7b15dc19aa0665",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "What’s an FP-7, Ukraine’s first indigenously produced ballistic missile?",
-      "source_count": 2,
-      "regions": [
-        "ヨーロッパ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-24T08:25:13+00:00",
-      "updated_at": "2026-12-25T06:42:18.053266+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "What’s an FP-7, Ukraine’s first indigenously produced ballistic missile?",
-          "url": "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile?traffic_source=rss",
-          "published_at": "2026-12-24T08:25:13+00:00"
-        },
-        {
-          "source": "BBC Europe",
-          "title": "What we know about Ukraine's new ballistic missile",
-          "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-22T20:04:03+00:00"
         }
       ]
     },
@@ -1860,7 +1802,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T19:48:32+00:00",
-      "updated_at": "2026-12-25T06:42:18.053277+00:00",
+      "updated_at": "2026-12-25T09:36:00.612951+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1899,7 +1841,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T16:56:28+00:00",
-      "updated_at": "2026-12-25T06:42:18.053289+00:00",
+      "updated_at": "2026-12-25T09:36:00.612961+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1938,7 +1880,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T15:52:23+00:00",
-      "updated_at": "2026-12-25T06:42:18.053299+00:00",
+      "updated_at": "2026-12-25T09:36:00.612970+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1977,7 +1919,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T15:26:37+00:00",
-      "updated_at": "2026-12-25T06:42:18.053318+00:00",
+      "updated_at": "2026-12-25T09:36:00.612986+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -2027,7 +1969,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T13:35:13+00:00",
-      "updated_at": "2026-12-25T06:42:18.053329+00:00",
+      "updated_at": "2026-12-25T09:36:00.612997+00:00",
       "sources": [
         {
           "source": "The Guardian World",
