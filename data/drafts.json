@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-25T12:28:52.716747+00:00",
+  "generated_at": "2026-12-25T15:31:05.560434+00:00",
   "api_usage": {
     "date": "2026-12-25",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 46,
+  "count": 44,
   "drafts": [
     {
       "id": "9109ed62708a9c9b",
@@ -39,7 +39,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T18:38:02+00:00",
-      "updated_at": "2026-12-25T12:28:52.716037+00:00",
+      "updated_at": "2026-12-25T15:31:05.559875+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -84,7 +84,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T17:56:22+00:00",
-      "updated_at": "2026-12-25T12:28:52.716074+00:00",
+      "updated_at": "2026-12-25T15:31:05.559909+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -125,7 +125,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T17:38:04+00:00",
-      "updated_at": "2026-12-25T12:28:52.716091+00:00",
+      "updated_at": "2026-12-25T15:31:05.559939+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -166,7 +166,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T16:36:17+00:00",
-      "updated_at": "2026-12-25T12:28:52.716106+00:00",
+      "updated_at": "2026-12-25T15:31:05.559952+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -207,7 +207,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T16:04:11+00:00",
-      "updated_at": "2026-12-25T12:28:52.716120+00:00",
+      "updated_at": "2026-12-25T15:31:05.559963+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -253,7 +253,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T15:23:55+00:00",
-      "updated_at": "2026-12-25T12:28:52.716134+00:00",
+      "updated_at": "2026-12-25T15:31:05.559974+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -293,7 +293,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T12:35:23+00:00",
-      "updated_at": "2026-12-25T12:28:52.716148+00:00",
+      "updated_at": "2026-12-25T15:31:05.559985+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -333,7 +333,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T12:00:14+00:00",
-      "updated_at": "2026-12-25T12:28:52.716165+00:00",
+      "updated_at": "2026-12-25T15:31:05.559999+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -344,27 +344,18 @@
       ]
     },
     {
-      "id": "6330b3f16a7c3be0",
-      "signature": "6330b3f16a7c3be0",
+      "id": "4c54f1e082583c3b",
+      "signature": "4c54f1e082583c3b",
       "labels": [
-        "単独報道",
-        "食い違いあり"
+        "単独報道"
       ],
-      "check_status": "gemini",
-      "headline_ja": "インド対スリランカのT20クリケット国際試合のライブ中継",
-      "summary_ja": "Al Jazeera Englishは、インド対スリランカのT20クリケット国際試合に関するライブ中継およびテキスト解説の配信について報じている。2026年12月22日には第1戦のライブ情報が提供され、チームニュースやトスの報道、Sooryavanshiが注目を集めたことが伝えられている。続いて2026年12月24日には第2戦のライブ情報が提供され、試合前のビルドアップやチームニュース、トスのカバーが含まれることが伝えられている。両記事ともに、試合の進行状況をライブテキストで追う内容となっている。",
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
       "check": {
-        "agreed": [
-          "Al Jazeera Englishがインド対スリランカのT20クリケット国際試合のライブ中継およびテキスト解説を行っている点",
-          "チームニュースやトスに関するカバーが含まれている点"
-        ],
-        "discrepancies": [
-          "対象となっている試合が、第1T20国際試合（2026年12月22日公開）と第2T20国際試合（2026年12月24日公開）で異なっている点",
-          "第1戦の概要にはSooryavanshiの見出しに関する言及があるが、第2戦の概要にはその言及がない点"
-        ],
-        "unconfirmed": [
-          "試合の最終的な結果や詳細なスコア"
-        ]
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
       },
       "title": "India vs Sri Lanka LIVE: Second T20 cricket international",
       "source_count": 1,
@@ -376,19 +367,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T11:32:38+00:00",
-      "updated_at": "2026-12-25T12:28:52.716183+00:00",
+      "updated_at": "2026-12-25T15:31:05.560010+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "India vs Sri Lanka LIVE: Second T20 cricket international",
           "url": "https://www.aljazeera.com/sports/liveblog/2026/12/24/india-vs-sri-lanka-live-second-t20-international?traffic_source=rss",
           "published_at": "2026-12-24T11:32:38+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "India vs Sri Lanka LIVE: First T20 cricket international",
-          "url": "https://www.aljazeera.com/sports/liveblog/2026/12/22/india-vs-sri-lanka-live-first-t20-cricket-international?traffic_source=rss",
-          "published_at": "2026-12-22T11:17:23+00:00"
         }
       ]
     },
@@ -422,7 +407,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T08:57:40+00:00",
-      "updated_at": "2026-12-25T12:28:52.716197+00:00",
+      "updated_at": "2026-12-25T15:31:05.560019+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -466,7 +451,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T03:25:47+00:00",
-      "updated_at": "2026-12-25T12:28:52.716209+00:00",
+      "updated_at": "2026-12-25T15:31:05.560029+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -507,7 +492,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T00:40:39+00:00",
-      "updated_at": "2026-12-25T12:28:52.716220+00:00",
+      "updated_at": "2026-12-25T15:31:05.560042+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -548,7 +533,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T22:46:32+00:00",
-      "updated_at": "2026-12-25T12:28:52.716231+00:00",
+      "updated_at": "2026-12-25T15:31:05.560051+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -588,7 +573,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T21:34:45+00:00",
-      "updated_at": "2026-12-25T12:28:52.716242+00:00",
+      "updated_at": "2026-12-25T15:31:05.560061+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -628,7 +613,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T16:38:11+00:00",
-      "updated_at": "2026-12-25T12:28:52.716254+00:00",
+      "updated_at": "2026-12-25T15:31:05.560070+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -668,7 +653,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T10:26:58+00:00",
-      "updated_at": "2026-12-25T12:28:52.716264+00:00",
+      "updated_at": "2026-12-25T15:31:05.560078+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -708,7 +693,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T06:07:12+00:00",
-      "updated_at": "2026-12-25T12:28:52.716275+00:00",
+      "updated_at": "2026-12-25T15:31:05.560087+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -748,7 +733,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T06:00:25+00:00",
-      "updated_at": "2026-12-25T12:28:52.716286+00:00",
+      "updated_at": "2026-12-25T15:31:05.560096+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -789,7 +774,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T01:08:42+00:00",
-      "updated_at": "2026-12-25T12:28:52.716297+00:00",
+      "updated_at": "2026-12-25T15:31:05.560105+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -829,7 +814,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T00:33:28+00:00",
-      "updated_at": "2026-12-25T12:28:52.716309+00:00",
+      "updated_at": "2026-12-25T15:31:05.560113+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -871,60 +856,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T00:24:28+00:00",
-      "updated_at": "2026-12-25T12:28:52.716320+00:00",
+      "updated_at": "2026-12-25T15:31:05.560122+00:00",
       "sources": [
         {
           "source": "BBC Europe",
           "title": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
           "url": "https://www.bbc.co.uk/news/articles/cw7727lxj6v6o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-23T00:24:28+00:00"
-        }
-      ]
-    },
-    {
-      "id": "43822979c1c92898",
-      "signature": "43822979c1c92898",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "米国、サウジアラビア向け120億ドルの弾道ミサイル警戒システムの売却を承認",
-      "summary_ja": "米国務省は、サウジアラビアに対する120億ドルの弾道ミサイル警戒システムの提案された売却について承認した。この売却により、米国の外交政策および国家安全保障の目標が前進すると国務省は述べている。サウジアラビアはイエメンを拠点とするフーシ派からの度重なる攻撃に対処しており、防空体制が課題となっている。",
-      "check": {
-        "agreed": [
-          "米国がサウジアラビア向けに120億ドルの弾道ミサイル警戒システムの売却を承認したこと",
-          "国務省が売却について米国の外交政策および国家安全保障の目標を前進させると述べていること",
-          "サウジアラビアがイエメンを拠点とするフーシ派からの攻撃に直面し、防空に関する疑問が生じていること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "サウジアラビア側からの本件に関する公式な見解",
-          "システムの実際の引き渡し時期や運用開始予定"
-        ]
-      },
-      "title": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Yemen"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-22T22:36:31+00:00",
-      "updated_at": "2026-12-25T12:28:52.716335+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
-          "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss",
-          "published_at": "2026-12-22T22:36:31+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "US approves $12bn ballistic warning system sale to Saudi Arabia",
-          "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia?traffic_source=rss",
-          "published_at": "2026-12-22T15:06:08+00:00"
         }
       ]
     },
@@ -961,7 +899,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T18:29:48+00:00",
-      "updated_at": "2026-12-25T12:28:52.716346+00:00",
+      "updated_at": "2026-12-25T15:31:05.560131+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1002,7 +940,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:38:10+00:00",
-      "updated_at": "2026-12-25T12:28:52.716357+00:00",
+      "updated_at": "2026-12-25T15:31:05.560140+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1044,7 +982,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:30:41+00:00",
-      "updated_at": "2026-12-25T12:28:52.716367+00:00",
+      "updated_at": "2026-12-25T15:31:05.560149+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1086,7 +1024,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:11:51+00:00",
-      "updated_at": "2026-12-25T12:28:52.716378+00:00",
+      "updated_at": "2026-12-25T15:31:05.560160+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1128,13 +1066,47 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T15:22:51+00:00",
-      "updated_at": "2026-12-25T12:28:52.716389+00:00",
+      "updated_at": "2026-12-25T15:31:05.560170+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Senegal secures $2 billion IMF bailout amid unpaid Olympic wages",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/senegal-secures-2-billion-imf-bailout-amid-unpaid-olympic-wages?traffic_source=rss",
           "published_at": "2026-12-22T15:22:51+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d0c735eacd5b8183",
+      "signature": "d0c735eacd5b8183",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "US approves $12bn ballistic warning system sale to Saudi Arabia",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Yemen"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-22T15:06:08+00:00",
+      "updated_at": "2026-12-25T15:31:05.560179+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "US approves $12bn ballistic warning system sale to Saudi Arabia",
+          "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia?traffic_source=rss",
+          "published_at": "2026-12-22T15:06:08+00:00"
         }
       ]
     },
@@ -1171,53 +1143,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T14:18:33+00:00",
-      "updated_at": "2026-12-25T12:28:52.716404+00:00",
+      "updated_at": "2026-12-25T15:31:05.560187+00:00",
       "sources": [
         {
           "source": "The Guardian World",
           "title": "Ex-US ambassador who was spy for Cuba agrees to be stripped of citizenship",
           "url": "https://www.theguardian.com/us-news/2026/dec/22/victor-manuel-rocha-ambassador-cuba-spy-citizenship",
           "published_at": "2026-12-22T14:18:33+00:00"
-        }
-      ]
-    },
-    {
-      "id": "b2468f2f53836d37",
-      "signature": "b2468f2f53836d37",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "イエメンの戦場で敵同士、電話では愛し合う兄弟",
-      "summary_ja": "イエメンの戦争において敵対する陣営で戦っているにもかかわらず、2人の兄弟が家族としての絆を保ち続けていると報じられている。戦線の反対側にいながらも、電話を通じて連絡を取り合っているという。",
-      "check": {
-        "agreed": [
-          "2人の兄弟がイエメンの戦争で敵味方に分かれて戦っている点",
-          "敵対する陣営にいながらも、電話で家族としての絆を維持している点"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "兄弟の具体的な所属陣営や氏名",
-          "電話でのやり取りの頻度や具体的な内容"
-        ]
-      },
-      "title": "Enemies on Yemen’s battlefield, loving brothers on the phone",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Yemen"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-22T12:13:59+00:00",
-      "updated_at": "2026-12-25T12:28:52.716415+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Enemies on Yemen’s battlefield, loving brothers on the phone",
-          "url": "https://www.aljazeera.com/features/2026/12/22/enemies-on-yemens-battlefield-loving-brothers-on-the-phone?traffic_source=rss",
-          "published_at": "2026-12-22T12:13:59+00:00"
         }
       ]
     },
@@ -1253,7 +1185,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T18:58:37+00:00",
-      "updated_at": "2026-12-25T12:28:52.716427+00:00",
+      "updated_at": "2026-12-25T15:31:05.560196+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1294,7 +1226,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T11:32:25+00:00",
-      "updated_at": "2026-12-25T12:28:52.716437+00:00",
+      "updated_at": "2026-12-25T15:31:05.560205+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1335,54 +1267,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T06:00:59+00:00",
-      "updated_at": "2026-12-25T12:28:52.716448+00:00",
+      "updated_at": "2026-12-25T15:31:05.560214+00:00",
       "sources": [
         {
           "source": "The Guardian World",
           "title": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
           "url": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
           "published_at": "2026-12-20T06:00:59+00:00"
-        }
-      ]
-    },
-    {
-      "id": "cbe8ef0e772cd0d0",
-      "signature": "cbe8ef0e772cd0d0",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "エルニーニョ現象による大雨でエクアドルにて少なくとも12人が死亡",
-      "summary_ja": "エクアドルにおいて、エルニーニョ現象に起因する記録的な大雨とそれに伴う洪水が発生した。沿岸部の町サン・ビセンテなどが甚大な被害を受け、コミュニティが破壊された。救助隊員らがサン・ビセンテなどで生存者の捜索にあたっている。大統領のダニエル・ノボアによると、マナビ州のサン・ビセンテでは金曜日に少なくとも9人が死亡した。",
-      "check": {
-        "agreed": [
-          "エクアドルでエルニーニョ現象に関連する大雨・洪水が発生した点",
-          "サン・ビセンテを含む地域が被害を受けた点",
-          "少なくとも12人の死亡が報じられている点"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "行方不明者の正確な人数",
-          "被害を受けた他の地域の詳細な被害状況"
-        ]
-      },
-      "title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Ecuador"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-19T18:33:08+00:00",
-      "updated_at": "2026-12-25T12:28:52.716459+00:00",
-      "sources": [
-        {
-          "source": "The Guardian World",
-          "title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
-          "url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
-          "published_at": "2026-12-19T18:33:08+00:00"
         }
       ]
     },
@@ -1408,7 +1299,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T12:16:00+00:00",
-      "updated_at": "2026-12-25T12:28:52.716480+00:00",
+      "updated_at": "2026-12-25T15:31:05.560232+00:00",
       "sources": [
         {
           "source": "The Post and Courier",
@@ -1427,50 +1318,6 @@
           "title": "The classic: Yes, Virginia there is a Santa Claus | Column",
           "url": "https://www.tampabay.com/viewpoints/2026/12/25/yes-virginia-santa-claus-francis-pharcellus-church/",
           "published_at": "2026-12-25T10:15:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "9e620f5c8983ab21",
-      "signature": "9e620f5c8983ab21",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Ukraine, Russia trade blame over violations as Christmas truce begins",
-      "source_count": 3,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-25T09:00:00+00:00",
-      "updated_at": "2026-12-25T12:28:52.716500+00:00",
-      "sources": [
-        {
-          "source": "The Post and Courier",
-          "title": "Ukraine, Russia trade blame over violations as Christmas truce begins",
-          "url": "https://www.postandcourier.com/nation-world/news/ukraine-russia-trade-blame-over-violations-as-christmas-truce-begins/article_925611ba-7d50-4af7-85f6-c39946a0c082.html",
-          "published_at": "2026-12-25T09:00:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Ukraine and Russia trade blame amid holiday truce",
-          "url": "https://buffalonews.com/article_33cf9661-609e-5f0b-bfbe-6697ac1af49b.html",
-          "published_at": "2026-12-25T08:12:20+00:00"
-        },
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
-          "url": "https://www.staradvertiser.com/2026/12/24/breaking-news/ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins/",
-          "published_at": "2026-12-24T23:20:00+00:00"
         }
       ]
     },
@@ -1497,7 +1344,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T08:54:51+00:00",
-      "updated_at": "2026-12-25T12:28:52.716525+00:00",
+      "updated_at": "2026-12-25T15:31:05.560252+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1547,7 +1394,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T10:06:00+00:00",
-      "updated_at": "2026-12-25T12:28:52.716552+00:00",
+      "updated_at": "2026-12-25T15:31:05.560273+00:00",
       "sources": [
         {
           "source": "Honolulu Star-Advertiser",
@@ -1597,7 +1444,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T10:05:29+00:00",
-      "updated_at": "2026-12-25T12:28:52.716587+00:00",
+      "updated_at": "2026-12-25T15:31:05.560303+00:00",
       "sources": [
         {
           "source": "Honolulu Star-Advertiser",
@@ -1644,6 +1491,44 @@
       ]
     },
     {
+      "id": "cee6fa62b6b0e4d4",
+      "signature": "cee6fa62b6b0e4d4",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Ukraine, Russia trade blame over violations as Christmas truce begins",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-25T09:00:00+00:00",
+      "updated_at": "2026-12-25T15:31:05.560317+00:00",
+      "sources": [
+        {
+          "source": "The Post and Courier",
+          "title": "Ukraine, Russia trade blame over violations as Christmas truce begins",
+          "url": "https://www.postandcourier.com/nation-world/news/ukraine-russia-trade-blame-over-violations-as-christmas-truce-begins/article_925611ba-7d50-4af7-85f6-c39946a0c082.html",
+          "published_at": "2026-12-25T09:00:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Ukraine and Russia trade blame amid holiday truce",
+          "url": "https://buffalonews.com/article_33cf9661-609e-5f0b-bfbe-6697ac1af49b.html",
+          "published_at": "2026-12-25T08:12:20+00:00"
+        }
+      ]
+    },
+    {
       "id": "7b9a437e01d76975",
       "signature": "7b9a437e01d76975",
       "labels": [
@@ -1666,7 +1551,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T09:00:00+00:00",
-      "updated_at": "2026-12-25T12:28:52.716604+00:00",
+      "updated_at": "2026-12-25T15:31:05.560328+00:00",
       "sources": [
         {
           "source": "The Post and Courier",
@@ -1683,8 +1568,8 @@
       ]
     },
     {
-      "id": "fbaed03fc162c9b0",
-      "signature": "fbaed03fc162c9b0",
+      "id": "107c902e7ca79e43",
+      "signature": "107c902e7ca79e43",
       "labels": [
         "複数社一致"
       ],
@@ -1705,7 +1590,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T03:58:01+00:00",
-      "updated_at": "2026-12-25T12:28:52.716646+00:00",
+      "updated_at": "2026-12-25T15:31:05.560360+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1754,12 +1639,6 @@
           "title": "Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss",
           "published_at": "2026-12-23T09:22:23+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
-          "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
-          "published_at": "2026-12-23T00:18:25+00:00"
         }
       ]
     },
@@ -1786,7 +1665,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T03:31:33+00:00",
-      "updated_at": "2026-12-25T12:28:52.716663+00:00",
+      "updated_at": "2026-12-25T15:31:05.560374+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1825,7 +1704,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T19:48:32+00:00",
-      "updated_at": "2026-12-25T12:28:52.716677+00:00",
+      "updated_at": "2026-12-25T15:31:05.560386+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1864,7 +1743,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T16:56:28+00:00",
-      "updated_at": "2026-12-25T12:28:52.716692+00:00",
+      "updated_at": "2026-12-25T15:31:05.560397+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1903,7 +1782,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T15:52:23+00:00",
-      "updated_at": "2026-12-25T12:28:52.716705+00:00",
+      "updated_at": "2026-12-25T15:31:05.560409+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1920,8 +1799,8 @@
       ]
     },
     {
-      "id": "cb22724141b50046",
-      "signature": "cb22724141b50046",
+      "id": "e3e71a82b178fd21",
+      "signature": "e3e71a82b178fd21",
       "labels": [
         "複数社一致"
       ],
@@ -1942,7 +1821,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T15:26:37+00:00",
-      "updated_at": "2026-12-25T12:28:52.716727+00:00",
+      "updated_at": "2026-12-25T15:31:05.560420+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1955,18 +1834,6 @@
           "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
           "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
           "published_at": "2026-12-23T01:49:45+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Iran war live: Trump says US has ‘no immediate plan’ on Iran",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
-          "published_at": "2026-12-23T00:00:00+00:00"
-        },
-        {
-          "source": "BBC Middle East",
-          "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
-          "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-22T22:17:03+00:00"
         }
       ]
     },
@@ -1992,7 +1859,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T13:35:13+00:00",
-      "updated_at": "2026-12-25T12:28:52.716742+00:00",
+      "updated_at": "2026-12-25T15:31:05.560431+00:00",
       "sources": [
         {
           "source": "The Guardian World",
