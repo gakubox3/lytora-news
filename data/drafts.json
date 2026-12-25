@@ -1,9 +1,9 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-25T00:27:23.328609+00:00",
+  "generated_at": "2026-12-25T03:37:16.243165+00:00",
   "api_usage": {
     "date": "2026-12-25",
-    "calls": 13,
+    "calls": 21,
     "model": "gemini-3.5-flash-lite"
   },
   "count": 49,
@@ -39,7 +39,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T18:38:02+00:00",
-      "updated_at": "2026-12-25T00:27:12.385011+00:00",
+      "updated_at": "2026-12-25T03:37:09.662318+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -84,7 +84,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T17:56:22+00:00",
-      "updated_at": "2026-12-25T00:27:15.783449+00:00",
+      "updated_at": "2026-12-25T03:37:09.662358+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -122,7 +122,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T17:45:00+00:00",
-      "updated_at": "2026-12-25T00:27:17.209204+00:00",
+      "updated_at": "2026-12-25T03:37:09.662373+00:00",
       "sources": [
         {
           "source": "Arkansas Democrat-Gazette",
@@ -163,7 +163,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T17:38:04+00:00",
-      "updated_at": "2026-12-25T00:27:19.578266+00:00",
+      "updated_at": "2026-12-25T03:37:09.662391+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -204,7 +204,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T16:36:17+00:00",
-      "updated_at": "2026-12-25T00:27:21.799293+00:00",
+      "updated_at": "2026-12-25T03:37:09.662404+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -220,13 +220,20 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "オマーン沖でのタンカー攻撃を受けインド人乗組員2名が行方不明",
+      "summary_ja": "アルジャジーラの報道によると、オマーン沖およびホルムズ海峡において、木曜日に少なくとも3隻のタンカーが海軍の機雷に攻撃されたとイラン軍関係者が主張している。この事件に関連し、インド人乗組員2名が行方不明となっている。本件に関する他のメディアの報道情報が入力されていないため、現時点では同社報道に基づく内容にとどまる。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "タンカーが攻撃を受けたこと",
+          "インド人乗組員2名が行方不明であること",
+          "イラン軍関係者の言及があること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "他のメディアにおける被害状況の詳細",
+          "攻撃の実行主体に関する第三者機関の調査結果"
+        ]
       },
       "title": "Two Indian crew missing after tankers struck off Oman coast",
       "source_count": 1,
@@ -238,7 +245,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T16:04:11+00:00",
-      "updated_at": "2026-12-25T00:27:23.327976+00:00",
+      "updated_at": "2026-12-25T03:37:09.662416+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -254,13 +261,25 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "エルニーニョ現象による洪水で地下に閉じ込められていたボリビアの鉱山労働者26人が2日後に救助される",
+      "summary_ja": "ボリビアの金鉱山で、エルニーニョ現象に関連する鉄砲水により川が氾濫し出口が塞がれ、労働者らが地下に閉じ込められた。軍のダイバーらの支援により、約2日後に26人が救助された。この事故により1人の死亡が確認されている。労働者らは火曜日の早朝からソラタにあるサン・ロレンソ・デ・ルリアカニ鉱山に閉じ込められていた。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "ボリビアの金鉱山で鉱山労働者が閉じ込められた",
+          "原因はエルニーニョ現象に関連する洪水である",
+          "地下に閉じ込められていた期間は約2日間である",
+          "軍のダイバーらによって救助活動が行われた",
+          "救助されたのは26人である",
+          "1人の死亡が確認されている",
+          "現場はソラタのサン・ロレンソ・デ・ルリアカニ鉱山である",
+          "閉じ込められた時期は火曜日の早朝からである"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "死亡した鉱山労働者の具体的な身元や死因の詳細",
+          "救助された26人の現在の健康状態や負傷者の有無"
+        ]
       },
       "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
       "source_count": 1,
@@ -272,7 +291,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T15:23:55+00:00",
-      "updated_at": "2026-12-25T00:27:23.328007+00:00",
+      "updated_at": "2026-12-25T03:37:10.662977+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -288,13 +307,19 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "ジンバブエの著名な反制裁活動家が南アフリカで銃撃され死亡",
+      "summary_ja": "40歳の活動家が南アフリカで銃撃されて死亡したと報じられている。この人物はかつて制裁反対のキャンペーンを行っていたが、近年ではジンバブエ大統領に対する批判を強めていた。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "40歳のジンバブエ人の活動家が南アフリカで銃撃され死亡したこと",
+          "この人物はかつて制裁に反対する活動を行っていたが、近年はジンバブエの大統領に対してより批判的であったこと"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "銃撃事件の詳細な経緯や犯人に関する情報",
+          "事件が発生した具体的な場所や日時（2026年12月24日時点での公開情報に基づく）"
+        ]
       },
       "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
       "source_count": 1,
@@ -306,7 +331,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T12:35:23+00:00",
-      "updated_at": "2026-12-25T00:27:23.328027+00:00",
+      "updated_at": "2026-12-25T03:37:12.096640+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -322,13 +347,19 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "ブルキナファソ・マリ・ニジェールの指導者、AES同盟を「不安定化」させる企てに警告",
+      "summary_ja": "ブルキナファソ、マリ、ニジェールの軍事指導者らが、AES同盟を不安定化させようとする試みと闘うことを誓約した。3カ国の指導者らは、同盟に対する謀略や企てに対して警告を発した。報道では、これらの動向に関するビデオニュースが配信されている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "ブルキナファソ、マリ、ニジェールの軍事指導者らがAES同盟に関する警告を発した点",
+          "同盟を不安定化させる企てに対して闘う姿勢を示している点"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "不安定化を企てているとされる具体的な勢力や詳細な背景",
+          "3カ国の指導者による具体的な対抗措置の内容"
+        ]
       },
       "title": "Burkina Faso, Mali, Niger warn against plots to ‘destabilise’ AES alliance",
       "source_count": 1,
@@ -340,7 +371,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T12:00:14+00:00",
-      "updated_at": "2026-12-25T00:27:23.328039+00:00",
+      "updated_at": "2026-12-25T03:37:12.925406+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -354,15 +385,24 @@
       "id": "6330b3f16a7c3be0",
       "signature": "6330b3f16a7c3be0",
       "labels": [
-        "単独報道"
+        "単独報道",
+        "食い違いあり"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "インド対スリランカのT20クリケット国際試合のライブ中継",
+      "summary_ja": "Al Jazeera Englishは、インド対スリランカのT20クリケット国際試合に関するライブ中継およびテキスト解説の配信について報じている。2026年12月22日には第1戦のライブ情報が提供され、チームニュースやトスの報道、Sooryavanshiが注目を集めたことが伝えられている。続いて2026年12月24日には第2戦のライブ情報が提供され、試合前のビルドアップやチームニュース、トスのカバーが含まれることが伝えられている。両記事ともに、試合の進行状況をライブテキストで追う内容となっている。",
       "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
+        "agreed": [
+          "Al Jazeera Englishがインド対スリランカのT20クリケット国際試合のライブ中継およびテキスト解説を行っている点",
+          "チームニュースやトスに関するカバーが含まれている点"
+        ],
+        "discrepancies": [
+          "対象となっている試合が、第1T20国際試合（2026年12月22日公開）と第2T20国際試合（2026年12月24日公開）で異なっている点",
+          "第1戦の概要にはSooryavanshiの見出しに関する言及があるが、第2戦の概要にはその言及がない点"
+        ],
+        "unconfirmed": [
+          "試合の最終的な結果や詳細なスコア"
+        ]
       },
       "title": "India vs Sri Lanka LIVE: Second T20 cricket international",
       "source_count": 1,
@@ -374,7 +414,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T11:32:38+00:00",
-      "updated_at": "2026-12-25T00:27:23.328058+00:00",
+      "updated_at": "2026-12-25T03:37:14.260854+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -396,13 +436,19 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "ネパールの洪水災害による死者数が4,568人に増加",
+      "summary_ja": "Al Jazeera Englishの報道によると、ネパールで発生した洪水災害による死者数が4,568人に増加した。8月の洪水後、外国人38人を含む少なくとも541人が死亡者として宣言されている。この記事は2026年12月24日に公開された。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "ネパールで洪水災害が発生したこと",
+          "死者数が4,568人に達したこと",
+          "8月の洪水に関連して少なくとも541人（外国人38人を含む）が死亡者として宣言されていること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "他のメディアとの比較対象がないため、さらなる詳細な被害状況や今後の対応"
+        ]
       },
       "title": "Death toll from Nepal flood disaster rises to 4,568",
       "source_count": 1,
@@ -414,7 +460,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T08:57:40+00:00",
-      "updated_at": "2026-12-25T00:27:23.328070+00:00",
+      "updated_at": "2026-12-25T03:37:15.385981+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -458,7 +504,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T03:25:47+00:00",
-      "updated_at": "2026-12-25T00:27:23.328081+00:00",
+      "updated_at": "2026-12-25T03:37:16.242679+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -499,7 +545,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T00:40:39+00:00",
-      "updated_at": "2026-12-25T00:27:23.328093+00:00",
+      "updated_at": "2026-12-25T03:37:16.242710+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -540,7 +586,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T22:46:32+00:00",
-      "updated_at": "2026-12-25T00:27:23.328104+00:00",
+      "updated_at": "2026-12-25T03:37:16.242721+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -580,7 +626,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T21:34:45+00:00",
-      "updated_at": "2026-12-25T00:27:23.328115+00:00",
+      "updated_at": "2026-12-25T03:37:16.242730+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -620,7 +666,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T16:38:11+00:00",
-      "updated_at": "2026-12-25T00:27:23.328126+00:00",
+      "updated_at": "2026-12-25T03:37:16.242739+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -660,7 +706,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T10:26:58+00:00",
-      "updated_at": "2026-12-25T00:27:23.328136+00:00",
+      "updated_at": "2026-12-25T03:37:16.242748+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -700,7 +746,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T06:07:12+00:00",
-      "updated_at": "2026-12-25T00:27:23.328147+00:00",
+      "updated_at": "2026-12-25T03:37:16.242757+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -740,7 +786,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T06:00:25+00:00",
-      "updated_at": "2026-12-25T00:27:23.328159+00:00",
+      "updated_at": "2026-12-25T03:37:16.242766+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -781,7 +827,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T01:08:42+00:00",
-      "updated_at": "2026-12-25T00:27:23.328170+00:00",
+      "updated_at": "2026-12-25T03:37:16.242775+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -821,7 +867,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T00:33:28+00:00",
-      "updated_at": "2026-12-25T00:27:23.328181+00:00",
+      "updated_at": "2026-12-25T03:37:16.242783+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -863,7 +909,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T00:24:28+00:00",
-      "updated_at": "2026-12-25T00:27:23.328192+00:00",
+      "updated_at": "2026-12-25T03:37:16.242793+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -904,7 +950,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T22:36:31+00:00",
-      "updated_at": "2026-12-25T00:27:23.328208+00:00",
+      "updated_at": "2026-12-25T03:37:16.242807+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -953,7 +999,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T18:29:48+00:00",
-      "updated_at": "2026-12-25T00:27:23.328219+00:00",
+      "updated_at": "2026-12-25T03:37:16.242816+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -994,7 +1040,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:38:10+00:00",
-      "updated_at": "2026-12-25T00:27:23.328231+00:00",
+      "updated_at": "2026-12-25T03:37:16.242825+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1036,7 +1082,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:30:41+00:00",
-      "updated_at": "2026-12-25T00:27:23.328241+00:00",
+      "updated_at": "2026-12-25T03:37:16.242834+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1078,7 +1124,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:11:51+00:00",
-      "updated_at": "2026-12-25T00:27:23.328253+00:00",
+      "updated_at": "2026-12-25T03:37:16.242843+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1120,7 +1166,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T15:22:51+00:00",
-      "updated_at": "2026-12-25T00:27:23.328266+00:00",
+      "updated_at": "2026-12-25T03:37:16.242853+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1163,7 +1209,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T14:18:33+00:00",
-      "updated_at": "2026-12-25T00:27:23.328277+00:00",
+      "updated_at": "2026-12-25T03:37:16.242896+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1203,7 +1249,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T12:13:59+00:00",
-      "updated_at": "2026-12-25T00:27:23.328288+00:00",
+      "updated_at": "2026-12-25T03:37:16.242908+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1237,7 +1283,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T05:05:02+00:00",
-      "updated_at": "2026-12-25T00:27:23.328300+00:00",
+      "updated_at": "2026-12-25T03:37:16.242920+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1279,7 +1325,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T18:58:37+00:00",
-      "updated_at": "2026-12-25T00:27:23.328310+00:00",
+      "updated_at": "2026-12-25T03:37:16.242931+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1320,7 +1366,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-21T09:18:33+00:00",
-      "updated_at": "2026-12-25T00:27:23.328321+00:00",
+      "updated_at": "2026-12-25T03:37:16.242940+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1361,7 +1407,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T11:32:25+00:00",
-      "updated_at": "2026-12-25T00:27:23.328332+00:00",
+      "updated_at": "2026-12-25T03:37:16.242949+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1402,7 +1448,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T06:00:59+00:00",
-      "updated_at": "2026-12-25T00:27:23.328343+00:00",
+      "updated_at": "2026-12-25T03:37:16.242957+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1443,7 +1489,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-19T18:33:08+00:00",
-      "updated_at": "2026-12-25T00:27:23.328353+00:00",
+      "updated_at": "2026-12-25T03:37:16.242966+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1454,8 +1500,8 @@
       ]
     },
     {
-      "id": "d3f07ea8d46d23e2",
-      "signature": "d3f07ea8d46d23e2",
+      "id": "816f2e8c186abc57",
+      "signature": "816f2e8c186abc57",
       "labels": [
         "複数社一致"
       ],
@@ -1467,24 +1513,253 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Russia, Ukraine accuse each other of violating Christmas ceasefire",
+      "title": "Trump to sign China AI chip crackdown bill",
       "source_count": 3,
       "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-25T00:55:00+00:00",
+      "updated_at": "2026-12-25T03:37:16.242986+00:00",
+      "sources": [
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Trump to sign China AI chip crackdown bill",
+          "url": "https://www.staradvertiser.com/2026/12/24/breaking-news/trump-to-sign-china-ai-chip-crackdown-bill/",
+          "published_at": "2026-12-25T00:55:00+00:00"
+        },
+        {
+          "source": "Anchorage Daily News",
+          "title": "Trump says he will sign bill curbing China’s access to advanced US computing chips",
+          "url": "https://www.adn.com/nation-world/2026/12/24/trump-says-he-will-sign-bill-curbing-chinas-access-to-advanced-us-computing-chips/",
+          "published_at": "2026-12-25T00:15:58+00:00"
+        },
+        {
+          "source": "The Post and Courier",
+          "title": "Trump to sign China AI chip crackdown bill despite retaliation threat",
+          "url": "https://www.postandcourier.com/aikenstandard/zz_print_only/trump-to-sign-china-ai-chip-crackdown-bill-despite-retaliation-threat/article_02f95673-872b-4e49-ba14-01ec5190be48.html",
+          "published_at": "2026-12-24T19:39:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "092219a8256e81bb",
+      "signature": "092219a8256e81bb",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Christmas Eve storm brings record rain, high winds, and flooding to the Philly area",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-25T01:42:30+00:00",
+      "updated_at": "2026-12-25T03:37:16.242999+00:00",
+      "sources": [
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Christmas Eve storm brings record rain, high winds, and flooding to the Philly area",
+          "url": "https://www.inquirer.com/weather/philly-weather-storm-christmas-forecast-timing-snow-20261224.html",
+          "published_at": "2026-12-25T01:42:30+00:00"
+        },
+        {
+          "source": "Portland Press Herald",
+          "title": "Christmas storm descends on Maine with flash flooding and high winds",
+          "url": "https://www.pressherald.com/2026/12/24/christmas-eve-storm-at-maines-doorstep-with-heavy-rain-and-wind-on-the-way/",
+          "published_at": "2026-12-24T17:28:14+00:00"
+        }
+      ]
+    },
+    {
+      "id": "03fe5f4ebfbf8e5f",
+      "signature": "03fe5f4ebfbf8e5f",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "DR Congo floods kill at least 115 in Kinshasa",
+      "source_count": 2,
+      "regions": [
+        "アフリカ",
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-24T23:14:26+00:00",
+      "updated_at": "2026-12-25T03:37:16.243011+00:00",
+      "sources": [
+        {
+          "source": "BBC Africa",
+          "title": "DR Congo floods kill at least 115 in Kinshasa",
+          "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-24T23:14:26+00:00"
+        },
+        {
+          "source": "Anchorage Daily News",
+          "title": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
+          "url": "https://www.adn.com/nation-world/2026/12/24/at-least-115-people-killed-in-congo-during-days-of-flooding-in-the-capital-kinshasa/",
+          "published_at": "2026-12-24T19:24:44+00:00"
+        }
+      ]
+    },
+    {
+      "id": "cd4f6fcede8ba620",
+      "signature": "cd4f6fcede8ba620",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "U.S. military will support immigration enforcement with planes and National Guard troops, memos say",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-24T22:11:11+00:00",
+      "updated_at": "2026-12-25T03:37:16.243023+00:00",
+      "sources": [
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "U.S. military will support immigration enforcement with planes and National Guard troops, memos say",
+          "url": "https://www.inquirer.com/news/nation-world/military-immigration-deportation-national-guard-20261224.html",
+          "published_at": "2026-12-24T22:11:11+00:00"
+        },
+        {
+          "source": "Bangor Daily News",
+          "title": "US military will support immigration enforcement with planes and National Guard troops, memos say",
+          "url": "https://www.bangordailynews.com/2026/12/24/nation/us-military-will-support-immigration-enforcement-with-planes-and-national-guard-troops-memos-say/",
+          "published_at": "2026-12-24T20:16:19+00:00"
+        }
+      ]
+    },
+    {
+      "id": "375db50e05a38e87",
+      "signature": "375db50e05a38e87",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Judge throws out lawsuit challenging Donald Trump’s planned presidential library tower in Miami",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-24T17:37:10+00:00",
+      "updated_at": "2026-12-25T03:37:16.243035+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "Judge throws out lawsuit challenging Donald Trump’s planned presidential library tower in Miami",
+          "url": "https://www.adn.com/nation-world/2026/12/24/judge-throws-out-lawsuit-challenging-donald-trumps-planned-presidential-library-tower-in-miami/",
+          "published_at": "2026-12-24T17:37:10+00:00"
+        },
+        {
+          "source": "Bangor Daily News",
+          "title": "Judge throws out lawsuit challenging Donald Trump’s planned presidential library tower in Miami",
+          "url": "https://www.bangordailynews.com/2026/12/24/nation/judge-throws-out-lawsuit-challenging-donald-trumps-planned-presidential-library-tower-in-miami/",
+          "published_at": "2026-12-24T17:14:09+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b25fc4888ee7856a",
+      "signature": "b25fc4888ee7856a",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "U.S., China agree to extend trade truce for 6 months despite chip tensions",
+      "source_count": 2,
+      "regions": [
         "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-24T16:33:00+00:00",
+      "updated_at": "2026-12-25T03:37:16.243048+00:00",
+      "sources": [
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "U.S., China agree to extend trade truce for 6 months despite chip tensions",
+          "url": "https://www.staradvertiser.com/2026/12/24/breaking-news/u-s-china-agree-to-extend-trade-truce-for-6-months-despite-chip-tensions/",
+          "published_at": "2026-12-24T16:33:00+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "US and China extend trade truce by 6 months",
+          "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
+          "published_at": "2026-12-24T00:30:20+00:00"
+        }
+      ]
+    },
+    {
+      "id": "22603d56d588fb12",
+      "signature": "22603d56d588fb12",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+      "source_count": 2,
+      "regions": [
         "ヨーロッパ",
         "世界"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-24T16:21:56+00:00",
-      "updated_at": "2026-12-25T00:27:23.328405+00:00",
+      "latest_at": "2026-12-24T08:44:03+00:00",
+      "updated_at": "2026-12-25T03:37:16.243082+00:00",
       "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "Russia, Ukraine accuse each other of violating Christmas ceasefire",
-          "url": "https://www.adn.com/nation-world/2026/12/24/russia-ukraine-accuse-each-other-of-violating-christmas-ceasefire/",
-          "published_at": "2026-12-24T16:21:56+00:00"
-        },
         {
           "source": "BBC Europe",
           "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
@@ -1542,160 +1817,6 @@
       ]
     },
     {
-      "id": "cd4f6fcede8ba620",
-      "signature": "cd4f6fcede8ba620",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "U.S. military will support immigration enforcement with planes and National Guard troops, memos say",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-24T22:11:11+00:00",
-      "updated_at": "2026-12-25T00:27:23.328425+00:00",
-      "sources": [
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "U.S. military will support immigration enforcement with planes and National Guard troops, memos say",
-          "url": "https://www.inquirer.com/news/nation-world/military-immigration-deportation-national-guard-20261224.html",
-          "published_at": "2026-12-24T22:11:11+00:00"
-        },
-        {
-          "source": "Bangor Daily News",
-          "title": "US military will support immigration enforcement with planes and National Guard troops, memos say",
-          "url": "https://www.bangordailynews.com/2026/12/24/nation/us-military-will-support-immigration-enforcement-with-planes-and-national-guard-troops-memos-say/",
-          "published_at": "2026-12-24T20:16:19+00:00"
-        }
-      ]
-    },
-    {
-      "id": "375db50e05a38e87",
-      "signature": "375db50e05a38e87",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Judge throws out lawsuit challenging Donald Trump’s planned presidential library tower in Miami",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-24T17:37:10+00:00",
-      "updated_at": "2026-12-25T00:27:23.328441+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "Judge throws out lawsuit challenging Donald Trump’s planned presidential library tower in Miami",
-          "url": "https://www.adn.com/nation-world/2026/12/24/judge-throws-out-lawsuit-challenging-donald-trumps-planned-presidential-library-tower-in-miami/",
-          "published_at": "2026-12-24T17:37:10+00:00"
-        },
-        {
-          "source": "Bangor Daily News",
-          "title": "Judge throws out lawsuit challenging Donald Trump’s planned presidential library tower in Miami",
-          "url": "https://www.bangordailynews.com/2026/12/24/nation/judge-throws-out-lawsuit-challenging-donald-trumps-planned-presidential-library-tower-in-miami/",
-          "published_at": "2026-12-24T17:14:09+00:00"
-        }
-      ]
-    },
-    {
-      "id": "7537837546c7a71e",
-      "signature": "7537837546c7a71e",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-24T17:00:29+00:00",
-      "updated_at": "2026-12-25T00:27:23.328457+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
-          "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss",
-          "published_at": "2026-12-24T17:00:29+00:00"
-        },
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Dutch court bans sales of Meta glasses in the Netherlands over privacy concerns",
-          "url": "https://www.inquirer.com/business/technology/meta-glasses-ban-netherlands-privacy-20261224.html",
-          "published_at": "2026-12-24T16:02:21+00:00"
-        }
-      ]
-    },
-    {
-      "id": "b25fc4888ee7856a",
-      "signature": "b25fc4888ee7856a",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "U.S., China agree to extend trade truce for 6 months despite chip tensions",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-24T16:33:00+00:00",
-      "updated_at": "2026-12-25T00:27:23.328473+00:00",
-      "sources": [
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "U.S., China agree to extend trade truce for 6 months despite chip tensions",
-          "url": "https://www.staradvertiser.com/2026/12/24/breaking-news/u-s-china-agree-to-extend-trade-truce-for-6-months-despite-chip-tensions/",
-          "published_at": "2026-12-24T16:33:00+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "US and China extend trade truce by 6 months",
-          "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
-          "published_at": "2026-12-24T00:30:20+00:00"
-        }
-      ]
-    },
-    {
       "id": "5f7b15dc19aa0665",
       "signature": "5f7b15dc19aa0665",
       "labels": [
@@ -1718,7 +1839,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-24T08:25:13+00:00",
-      "updated_at": "2026-12-25T00:27:23.328489+00:00",
+      "updated_at": "2026-12-25T03:37:16.243096+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1757,7 +1878,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T19:48:32+00:00",
-      "updated_at": "2026-12-25T00:27:23.328504+00:00",
+      "updated_at": "2026-12-25T03:37:16.243108+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1796,7 +1917,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T16:56:28+00:00",
-      "updated_at": "2026-12-25T00:27:23.328519+00:00",
+      "updated_at": "2026-12-25T03:37:16.243120+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1835,7 +1956,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T15:52:23+00:00",
-      "updated_at": "2026-12-25T00:27:23.328534+00:00",
+      "updated_at": "2026-12-25T03:37:16.243132+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1874,7 +1995,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T15:26:37+00:00",
-      "updated_at": "2026-12-25T00:27:23.328556+00:00",
+      "updated_at": "2026-12-25T03:37:16.243149+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1924,7 +2045,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T13:35:13+00:00",
-      "updated_at": "2026-12-25T00:27:23.328574+00:00",
+      "updated_at": "2026-12-25T03:37:16.243162+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1937,84 +2058,6 @@
           "title": "US military kills two people in strike on alleged drug boat in Caribbean",
           "url": "https://www.aljazeera.com/news/2026/12/23/us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-caribbean?traffic_source=rss",
           "published_at": "2026-12-23T06:49:52+00:00"
-        }
-      ]
-    },
-    {
-      "id": "9de87a81c18bae2f",
-      "signature": "9de87a81c18bae2f",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Six members of Maradona's medical team guilty of contributing to his death",
-      "source_count": 2,
-      "regions": [
-        "世界",
-        "中南米"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-22T17:58:06+00:00",
-      "updated_at": "2026-12-25T00:27:23.328589+00:00",
-      "sources": [
-        {
-          "source": "BBC Latin America",
-          "title": "Six members of Maradona's medical team guilty of contributing to his death",
-          "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-22T17:58:06+00:00"
-        },
-        {
-          "source": "The Guardian World",
-          "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
-          "url": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death",
-          "published_at": "2026-12-22T15:57:53+00:00"
-        }
-      ]
-    },
-    {
-      "id": "ea2c1c2c5d9baf31",
-      "signature": "ea2c1c2c5d9baf31",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
-      "source_count": 2,
-      "regions": [
-        "ヨーロッパ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-22T16:41:08+00:00",
-      "updated_at": "2026-12-25T00:27:23.328605+00:00",
-      "sources": [
-        {
-          "source": "BBC Europe",
-          "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
-          "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-22T16:41:08+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Spanish Supreme Court upholds ex-football chief Rubiales ‘kiss’ conviction",
-          "url": "https://www.aljazeera.com/sports/2026/12/22/spanish-supreme-court-confirms-kiss-conviction-of-ex-football-chief-rubiales?traffic_source=rss",
-          "published_at": "2026-12-22T14:54:23+00:00"
         }
       ]
     }
