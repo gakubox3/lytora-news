@@ -1,13 +1,57 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-26T03:31:23.021768+00:00",
+  "generated_at": "2026-12-26T06:27:26.509882+00:00",
   "api_usage": {
     "date": "2026-12-26",
-    "calls": 21,
+    "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 48,
+  "count": 44,
   "drafts": [
+    {
+      "id": "3082bcce8a9e7e5d",
+      "signature": "3082bcce8a9e7e5d",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "エクアドルでエルニーニョに関連する洪水と土砂崩れにより17人が死亡",
+      "summary_ja": "エクアドルにおいて、エルニーニョ現象に関連した洪水と土砂崩れが発生したと報じられている。この災害により、17人が死亡したと伝えられている。死亡者は、エスメラルダス県の2つのカントンで確認されたと大臣が述べたとされている。",
+      "check": {
+        "agreed": [
+          "エクアドルで洪水と土砂崩れが発生したこと",
+          "死者数が17人であること",
+          "死者がエスメラルダス県の2つのカントンで発生したこと",
+          "大臣が言及していること",
+          "原因がエルニーニョに関連しているとされていること"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "被災した具体的な2つのカントンの名称",
+          "発言を行った大臣の具体的な役職や氏名",
+          "行方不明者や負傷者の有無"
+        ]
+      },
+      "title": "17 dead in Ecuador after El Nino-linked floods and landslides",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Ecuador"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-26T03:31:11+00:00",
+      "updated_at": "2026-12-26T06:27:25.382110+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "17 dead in Ecuador after El Nino-linked floods and landslides",
+          "url": "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides?traffic_source=rss",
+          "published_at": "2026-12-26T03:31:11+00:00"
+        }
+      ]
+    },
     {
       "id": "0c335f2c3278e492",
       "signature": "0c335f2c3278e492",
@@ -39,7 +83,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T00:00:00+00:00",
-      "updated_at": "2026-12-26T03:31:15.089886+00:00",
+      "updated_at": "2026-12-26T06:27:26.509330+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -80,7 +124,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-25T18:47:37+00:00",
-      "updated_at": "2026-12-26T03:31:17.095278+00:00",
+      "updated_at": "2026-12-26T06:27:26.509367+00:00",
       "sources": [
         {
           "source": "The Philadelphia Inquirer",
@@ -122,7 +166,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-25T17:51:58+00:00",
-      "updated_at": "2026-12-26T03:31:17.095332+00:00",
+      "updated_at": "2026-12-26T06:27:26.509380+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -163,7 +207,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T18:38:02+00:00",
-      "updated_at": "2026-12-26T03:31:17.095346+00:00",
+      "updated_at": "2026-12-26T06:27:26.509392+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -208,7 +252,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T17:56:22+00:00",
-      "updated_at": "2026-12-26T03:31:17.095357+00:00",
+      "updated_at": "2026-12-26T06:27:26.509403+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -249,7 +293,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T17:38:04+00:00",
-      "updated_at": "2026-12-26T03:31:17.095365+00:00",
+      "updated_at": "2026-12-26T06:27:26.509413+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -290,7 +334,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T16:36:17+00:00",
-      "updated_at": "2026-12-26T03:31:17.095374+00:00",
+      "updated_at": "2026-12-26T06:27:26.509428+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -331,7 +375,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T16:04:11+00:00",
-      "updated_at": "2026-12-26T03:31:17.095386+00:00",
+      "updated_at": "2026-12-26T06:27:26.509438+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -377,7 +421,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T15:23:55+00:00",
-      "updated_at": "2026-12-26T03:31:17.095395+00:00",
+      "updated_at": "2026-12-26T06:27:26.509449+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -417,7 +461,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T12:35:23+00:00",
-      "updated_at": "2026-12-26T03:31:17.095403+00:00",
+      "updated_at": "2026-12-26T06:27:26.509459+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -457,7 +501,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T12:00:14+00:00",
-      "updated_at": "2026-12-26T03:31:17.095410+00:00",
+      "updated_at": "2026-12-26T06:27:26.509469+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -498,7 +542,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T11:32:38+00:00",
-      "updated_at": "2026-12-26T03:31:17.095418+00:00",
+      "updated_at": "2026-12-26T06:27:26.509478+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -538,7 +582,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T08:57:40+00:00",
-      "updated_at": "2026-12-26T03:31:17.095425+00:00",
+      "updated_at": "2026-12-26T06:27:26.509487+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -582,7 +626,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T03:25:47+00:00",
-      "updated_at": "2026-12-26T03:31:17.095432+00:00",
+      "updated_at": "2026-12-26T06:27:26.509496+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -623,7 +667,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T00:40:39+00:00",
-      "updated_at": "2026-12-26T03:31:17.095440+00:00",
+      "updated_at": "2026-12-26T06:27:26.509505+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -664,7 +708,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T22:46:32+00:00",
-      "updated_at": "2026-12-26T03:31:17.095447+00:00",
+      "updated_at": "2026-12-26T06:27:26.509513+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -704,7 +748,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T21:34:45+00:00",
-      "updated_at": "2026-12-26T03:31:17.095455+00:00",
+      "updated_at": "2026-12-26T06:27:26.509524+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -744,7 +788,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T16:38:11+00:00",
-      "updated_at": "2026-12-26T03:31:17.095463+00:00",
+      "updated_at": "2026-12-26T06:27:26.509534+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -784,7 +828,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T10:26:58+00:00",
-      "updated_at": "2026-12-26T03:31:17.095471+00:00",
+      "updated_at": "2026-12-26T06:27:26.509543+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -824,7 +868,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T06:07:12+00:00",
-      "updated_at": "2026-12-26T03:31:17.095478+00:00",
+      "updated_at": "2026-12-26T06:27:26.509551+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -864,94 +908,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T06:00:25+00:00",
-      "updated_at": "2026-12-26T03:31:17.095486+00:00",
+      "updated_at": "2026-12-26T06:27:26.509560+00:00",
       "sources": [
         {
           "source": "The Guardian World",
           "title": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
           "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
           "published_at": "2026-12-23T06:00:25+00:00"
-        }
-      ]
-    },
-    {
-      "id": "4aaf3d6e42eb595d",
-      "signature": "4aaf3d6e42eb595d",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "レバノンの元首相ら50人以上がベイルート爆破をめぐり殺人罪で訴追",
-      "summary_ja": "2020年8月4日に起きたベイルートでの爆発により、220人以上が死亡し、数千人が負傷したほか、首都の広範囲が破壊された。この爆発をめぐり、レバノンの元首相を含む50人以上が殺人罪で訴追されたと報じられている。",
-      "check": {
-        "agreed": [
-          "2020年8月4日にベイルートで爆発が発生したこと",
-          "この爆発により220人以上が死亡し、数千人が負傷し、首都の広範囲が破壊されたこと",
-          "レバノンの元首相を含む50人以上が殺人などの容疑で訴追されたこと"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "訴追された50人余りのうち、元首相以外の具体的な個人名や立場",
-          "今後の司法手続きや裁判のスケジュール"
-        ]
-      },
-      "title": "Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Lebanon"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-23T01:08:42+00:00",
-      "updated_at": "2026-12-26T03:31:17.095493+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast",
-          "url": "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast?traffic_source=rss",
-          "published_at": "2026-12-23T01:08:42+00:00"
-        }
-      ]
-    },
-    {
-      "id": "ecebdfa7bda2451f",
-      "signature": "ecebdfa7bda2451f",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "IMFがセネガル向け20億ドルの融資を承認、一方では五輪労働者が未払い状態",
-      "summary_ja": "国際通貨基金（IMF）がセネガルに対して20億ドルの融資を承認したと報じられている。しかしその一方で、セネガルの五輪労働者800人以上がいまだに給与を受け取っていない状態であるとされる。この状況はAl Jazeera Englishによって伝えられた。",
-      "check": {
-        "agreed": [
-          "IMFがセネガルに対して20億ドルの融資を承認したこと",
-          "セネガルの五輪労働者800人以上が報酬を受け取っていないこと"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "未払いが生じている具体的な理由や今後の支払い予定",
-          "融資資金の使途と五輪労働者の賃金問題との直接的な関連性"
-        ]
-      },
-      "title": "IMF approves $2bn loan for Senegal as Olympic workers await pay",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Senegal"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-23T00:33:28+00:00",
-      "updated_at": "2026-12-26T03:31:17.095499+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "IMF approves $2bn loan for Senegal as Olympic workers await pay",
-          "url": "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay?traffic_source=rss",
-          "published_at": "2026-12-23T00:33:28+00:00"
         }
       ]
     },
@@ -987,7 +950,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T00:24:28+00:00",
-      "updated_at": "2026-12-26T03:31:17.095506+00:00",
+      "updated_at": "2026-12-26T06:27:26.509569+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1028,7 +991,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:38:10+00:00",
-      "updated_at": "2026-12-26T03:31:17.095513+00:00",
+      "updated_at": "2026-12-26T06:27:26.509578+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1070,7 +1033,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:11:51+00:00",
-      "updated_at": "2026-12-26T03:31:17.095521+00:00",
+      "updated_at": "2026-12-26T06:27:26.509587+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1113,54 +1076,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T14:18:33+00:00",
-      "updated_at": "2026-12-26T03:31:17.095529+00:00",
+      "updated_at": "2026-12-26T06:27:26.509596+00:00",
       "sources": [
         {
           "source": "The Guardian World",
           "title": "Ex-US ambassador who was spy for Cuba agrees to be stripped of citizenship",
           "url": "https://www.theguardian.com/us-news/2026/dec/22/victor-manuel-rocha-ambassador-cuba-spy-citizenship",
           "published_at": "2026-12-22T14:18:33+00:00"
-        }
-      ]
-    },
-    {
-      "id": "7f12bad8a92b3360",
-      "signature": "7f12bad8a92b3360",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "ケニアのオギエク民族、ゾウの自己投薬に関する研究論文について科学者らを「強盗」と非難",
-      "summary_ja": "ケニア先住少数民族のオギエク族が、国際的に注目を集めたゾウの自己投薬に関する学術論文について、伝統的知識が同意なしに公開されたとして非難している。科学誌『Scientific』に掲載されたこの研究に対し、民族の集団的な同意を得ていない「強盗」行為であると主張している。当該論文はゾウの自己投薬に関する内容を報じ、世界的な見出しを飾っていた。",
-      "check": {
-        "agreed": [
-          "ケニアの先住少数民族オギエク族が、ゾウの自己投薬に関する研究論文について科学者らを非難している点",
-          "伝統的知識が無断（同意なし）で出版・公開されたと主張している点",
-          "問題となっている研究が国際的な見出しを集めたこと"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "科学者側からの反論や見解",
-          "学術誌や研究チームによる具体的な対応"
-        ]
-      },
-      "title": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Uganda"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-20T06:00:59+00:00",
-      "updated_at": "2026-12-26T03:31:17.095536+00:00",
-      "sources": [
-        {
-          "source": "The Guardian World",
-          "title": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
-          "url": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
-          "published_at": "2026-12-20T06:00:59+00:00"
         }
       ]
     },
@@ -1194,7 +1116,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T17:06:00+00:00",
-      "updated_at": "2026-12-26T03:31:17.095553+00:00",
+      "updated_at": "2026-12-26T06:27:26.509615+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1213,6 +1135,44 @@
           "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
           "url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
           "published_at": "2026-12-25T14:29:32+00:00"
+        }
+      ]
+    },
+    {
+      "id": "2ae6929a9beef4c6",
+      "signature": "2ae6929a9beef4c6",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "In Portland, a benevolent curmudgeon collects cans to keep her neighbors fed",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-26T05:02:06+00:00",
+      "updated_at": "2026-12-26T06:27:26.509631+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "In Portland, a benevolent curmudgeon collects cans to keep her neighbors fed",
+          "url": "https://www.adn.com/nation-world/2026/12/25/in-portland-a-benevolent-curmudgeon-collects-cans-to-keep-her-neighbors-fed/",
+          "published_at": "2026-12-26T05:02:06+00:00"
+        },
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "In Portland, a benevolent curmudgeon collects cans to keep her neighbors fed",
+          "url": "https://www.inquirer.com/news/nation-world/colise-johnson-fod-pantry-home-portland-oregon-wheelchair-cerebral-palsy-cans-20261225.html",
+          "published_at": "2026-12-25T21:02:08+00:00"
         }
       ]
     },
@@ -1239,7 +1199,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-26T00:19:26+00:00",
-      "updated_at": "2026-12-26T03:31:17.095565+00:00",
+      "updated_at": "2026-12-26T06:27:26.509644+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1284,7 +1244,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T22:30:00+00:00",
-      "updated_at": "2026-12-26T03:31:17.954155+00:00",
+      "updated_at": "2026-12-26T06:27:26.509657+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1331,7 +1291,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T21:30:00+00:00",
-      "updated_at": "2026-12-26T03:31:17.954188+00:00",
+      "updated_at": "2026-12-26T06:27:26.509671+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1377,7 +1337,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T20:30:00+00:00",
-      "updated_at": "2026-12-26T03:31:19.035206+00:00",
+      "updated_at": "2026-12-26T06:27:26.509684+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1422,7 +1382,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T19:30:00+00:00",
-      "updated_at": "2026-12-26T03:31:20.252576+00:00",
+      "updated_at": "2026-12-26T06:27:26.509697+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1460,7 +1420,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T18:30:00+00:00",
-      "updated_at": "2026-12-26T03:31:22.456349+00:00",
+      "updated_at": "2026-12-26T06:27:26.509710+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1498,7 +1458,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T18:15:00+00:00",
-      "updated_at": "2026-12-26T03:31:23.021578+00:00",
+      "updated_at": "2026-12-26T06:27:26.509721+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1537,7 +1497,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T17:26:43+00:00",
-      "updated_at": "2026-12-26T03:31:23.021613+00:00",
+      "updated_at": "2026-12-26T06:27:26.509734+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1575,7 +1535,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T16:57:57+00:00",
-      "updated_at": "2026-12-26T03:31:23.021627+00:00",
+      "updated_at": "2026-12-26T06:27:26.509747+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1614,7 +1574,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T15:46:32+00:00",
-      "updated_at": "2026-12-26T03:31:23.021639+00:00",
+      "updated_at": "2026-12-26T06:27:26.509782+00:00",
       "sources": [
         {
           "source": "Las Vegas Review-Journal",
@@ -1652,7 +1612,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T14:30:00+00:00",
-      "updated_at": "2026-12-26T03:31:23.021651+00:00",
+      "updated_at": "2026-12-26T06:27:26.509800+00:00",
       "sources": [
         {
           "source": "The Buffalo News",
@@ -1669,122 +1629,8 @@
       ]
     },
     {
-      "id": "811813233dc0056e",
-      "signature": "811813233dc0056e",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "A (model train) Christmas story: A 100-year-old holiday tradition",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-25T13:30:00+00:00",
-      "updated_at": "2026-12-26T03:31:23.021662+00:00",
-      "sources": [
-        {
-          "source": "The Buffalo News",
-          "title": "A (model train) Christmas story: A 100-year-old holiday tradition",
-          "url": "https://buffalonews.com/life-entertainment/nation-world/article_bf5bf555-f256-5667-b6b7-12faef426831.html",
-          "published_at": "2026-12-25T13:30:00+00:00"
-        },
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "A (model train) Christmas story: A 100-year-old holiday tradition",
-          "url": "https://www.stltoday.com/life-entertainment/nation-world/article_a4804838-f5c2-579f-9f38-71b20c0e6f1b.html",
-          "published_at": "2026-12-25T13:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "672e1ce92991a99c",
-      "signature": "672e1ce92991a99c",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Clint Eastwood, Dolly Parton, more: Notable celebrity deaths of 2026",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-25T12:30:00+00:00",
-      "updated_at": "2026-12-26T03:31:23.021673+00:00",
-      "sources": [
-        {
-          "source": "The Buffalo News",
-          "title": "Clint Eastwood, Dolly Parton, more: Notable celebrity deaths of 2026",
-          "url": "https://buffalonews.com/life-entertainment/nation-world/article_42b2807c-04fd-52f7-a9ae-93f85390c002.html",
-          "published_at": "2026-12-25T12:30:00+00:00"
-        },
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Clint Eastwood, Dolly Parton, more: Notable celebrity deaths of 2026",
-          "url": "https://www.stltoday.com/life-entertainment/nation-world/article_8daca0ae-79eb-5c6b-a544-e8a2327a6d9f.html",
-          "published_at": "2026-12-25T12:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "13443d567ed94593",
-      "signature": "13443d567ed94593",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Guest Editorial: Yes, Virginia, there is a Santa Claus",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-25T12:16:00+00:00",
-      "updated_at": "2026-12-26T03:31:23.021685+00:00",
-      "sources": [
-        {
-          "source": "The Post and Courier",
-          "title": "Guest Editorial: Yes, Virginia, there is a Santa Claus",
-          "url": "https://www.postandcourier.com/aikenstandard/opinion/editorial/guest-editorial-yes-virginia-there-is-a-santa-claus/article_fa279855-a82b-41ac-b928-cdf2bde56b73.html",
-          "published_at": "2026-12-25T12:16:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "The Editorial Board: Yes, Virginia",
-          "url": "https://buffalonews.com/opinion/editorial/article_387bdb5f-e92f-4a7b-9f9e-6eff38b7a39b.html",
-          "published_at": "2026-12-25T11:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "107c902e7ca79e43",
-      "signature": "107c902e7ca79e43",
+      "id": "674427063f1cb5e0",
+      "signature": "674427063f1cb5e0",
       "labels": [
         "複数社一致"
       ],
@@ -1805,7 +1651,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T03:58:01+00:00",
-      "updated_at": "2026-12-26T03:31:23.021718+00:00",
+      "updated_at": "2026-12-26T06:27:26.509822+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1827,33 +1673,9 @@
         },
         {
           "source": "Al Jazeera English",
-          "title": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
-          "published_at": "2026-12-23T23:23:27+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
           "title": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
           "published_at": "2026-12-23T20:45:07+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Russian strikes kill at least 7 in Kyiv hours before Christmas ceasefire",
-          "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
-          "published_at": "2026-12-23T20:42:49+00:00"
-        },
-        {
-          "source": "BBC Europe",
-          "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-23T18:43:15+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss",
-          "published_at": "2026-12-23T09:22:23+00:00"
         }
       ]
     },
@@ -1880,7 +1702,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T03:31:33+00:00",
-      "updated_at": "2026-12-26T03:31:23.021731+00:00",
+      "updated_at": "2026-12-26T06:27:26.509836+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1897,8 +1719,8 @@
       ]
     },
     {
-      "id": "8c212894fd33e08a",
-      "signature": "8c212894fd33e08a",
+      "id": "33b6e50eeaa60a78",
+      "signature": "33b6e50eeaa60a78",
       "labels": [
         "複数社一致"
       ],
@@ -1910,28 +1732,34 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Dozens dead in second landslide to hit Peru in a week",
+      "title": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
       "source_count": 2,
       "regions": [
-        "世界",
-        "中南米"
+        "ヨーロッパ",
+        "世界"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-23T19:48:32+00:00",
-      "updated_at": "2026-12-26T03:31:23.021743+00:00",
+      "latest_at": "2026-12-23T23:23:27+00:00",
+      "updated_at": "2026-12-26T06:27:26.509853+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
-          "title": "Dozens dead in second landslide to hit Peru in a week",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_dozens-dead-in-second-landslide-to-hit-peru-231226?traffic_source=rss",
-          "published_at": "2026-12-23T19:48:32+00:00"
+          "title": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
+          "published_at": "2026-12-23T23:23:27+00:00"
         },
         {
-          "source": "BBC Latin America",
-          "title": "Dozens killed in second deadly mudslide in Peru in a week",
-          "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-23T10:18:51+00:00"
+          "source": "Al Jazeera English",
+          "title": "Russian strikes kill at least 7 in Kyiv hours before Christmas ceasefire",
+          "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
+          "published_at": "2026-12-23T20:42:49+00:00"
+        },
+        {
+          "source": "BBC Europe",
+          "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-23T18:43:15+00:00"
         }
       ]
     },
@@ -1958,7 +1786,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T16:56:28+00:00",
-      "updated_at": "2026-12-26T03:31:23.021754+00:00",
+      "updated_at": "2026-12-26T06:27:26.509866+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1997,7 +1825,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T15:52:23+00:00",
-      "updated_at": "2026-12-26T03:31:23.021765+00:00",
+      "updated_at": "2026-12-26T06:27:26.509879+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
