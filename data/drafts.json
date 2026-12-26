@@ -1,38 +1,28 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-26T06:27:26.509882+00:00",
+  "generated_at": "2026-12-26T09:24:34.174597+00:00",
   "api_usage": {
     "date": "2026-12-26",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 44,
+  "count": 45,
   "drafts": [
     {
-      "id": "3082bcce8a9e7e5d",
-      "signature": "3082bcce8a9e7e5d",
+      "id": "44b71b46700ec5f3",
+      "signature": "44b71b46700ec5f3",
       "labels": [
         "単独報道"
       ],
-      "check_status": "gemini",
-      "headline_ja": "エクアドルでエルニーニョに関連する洪水と土砂崩れにより17人が死亡",
-      "summary_ja": "エクアドルにおいて、エルニーニョ現象に関連した洪水と土砂崩れが発生したと報じられている。この災害により、17人が死亡したと伝えられている。死亡者は、エスメラルダス県の2つのカントンで確認されたと大臣が述べたとされている。",
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
       "check": {
-        "agreed": [
-          "エクアドルで洪水と土砂崩れが発生したこと",
-          "死者数が17人であること",
-          "死者がエスメラルダス県の2つのカントンで発生したこと",
-          "大臣が言及していること",
-          "原因がエルニーニョに関連しているとされていること"
-        ],
+        "agreed": [],
         "discrepancies": [],
-        "unconfirmed": [
-          "被災した具体的な2つのカントンの名称",
-          "発言を行った大臣の具体的な役職や氏名",
-          "行方不明者や負傷者の有無"
-        ]
+        "unconfirmed": []
       },
-      "title": "17 dead in Ecuador after El Nino-linked floods and landslides",
+      "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
       "source_count": 1,
       "regions": [
         "世界"
@@ -41,14 +31,122 @@
         "Ecuador"
       ],
       "priority": true,
-      "latest_at": "2026-12-26T03:31:11+00:00",
-      "updated_at": "2026-12-26T06:27:25.382110+00:00",
+      "latest_at": "2026-12-26T07:27:33+00:00",
+      "updated_at": "2026-12-26T09:24:34.173844+00:00",
       "sources": [
+        {
+          "source": "The Guardian World",
+          "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
+          "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
+          "published_at": "2026-12-26T07:27:33+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9f988cf110e9f35f",
+      "signature": "9f988cf110e9f35f",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Cameroon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-26T07:15:27+00:00",
+      "updated_at": "2026-12-26T09:24:34.173883+00:00",
+      "sources": [
+        {
+          "source": "The Guardian World",
+          "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+          "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+          "published_at": "2026-12-26T07:15:27+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b851c2977773c2ec",
+      "signature": "b851c2977773c2ec",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "17 people killed in landslides and floods in Ecuador",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Ecuador"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-26T06:13:54+00:00",
+      "updated_at": "2026-12-26T09:24:34.173909+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "17 people killed in landslides and floods in Ecuador",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/17-people-killed-in-landslides-and-floods-in-ecuador?traffic_source=rss",
+          "published_at": "2026-12-26T06:13:54+00:00"
+        },
         {
           "source": "Al Jazeera English",
           "title": "17 dead in Ecuador after El Nino-linked floods and landslides",
           "url": "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides?traffic_source=rss",
           "published_at": "2026-12-26T03:31:11+00:00"
+        }
+      ]
+    },
+    {
+      "id": "4b80fe208884ec9c",
+      "signature": "4b80fe208884ec9c",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Government versus Hezbollah: Can Lebanon’s political system change?",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Lebanon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-26T06:09:11+00:00",
+      "updated_at": "2026-12-26T09:24:34.173926+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Government versus Hezbollah: Can Lebanon’s political system change?",
+          "url": "https://www.aljazeera.com/news/2026/12/26/government-versus-hezbollah-can-lebanons-political-system-change?traffic_source=rss",
+          "published_at": "2026-12-26T06:09:11+00:00"
         }
       ]
     },
@@ -83,7 +181,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T00:00:00+00:00",
-      "updated_at": "2026-12-26T06:27:26.509330+00:00",
+      "updated_at": "2026-12-26T09:24:34.173942+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -124,7 +222,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-25T18:47:37+00:00",
-      "updated_at": "2026-12-26T06:27:26.509367+00:00",
+      "updated_at": "2026-12-26T09:24:34.173959+00:00",
       "sources": [
         {
           "source": "The Philadelphia Inquirer",
@@ -166,7 +264,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-25T17:51:58+00:00",
-      "updated_at": "2026-12-26T06:27:26.509380+00:00",
+      "updated_at": "2026-12-26T09:24:34.173976+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -207,7 +305,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T18:38:02+00:00",
-      "updated_at": "2026-12-26T06:27:26.509392+00:00",
+      "updated_at": "2026-12-26T09:24:34.173995+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -252,7 +350,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T17:56:22+00:00",
-      "updated_at": "2026-12-26T06:27:26.509403+00:00",
+      "updated_at": "2026-12-26T09:24:34.174010+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -293,7 +391,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T17:38:04+00:00",
-      "updated_at": "2026-12-26T06:27:26.509413+00:00",
+      "updated_at": "2026-12-26T09:24:34.174023+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -334,7 +432,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T16:36:17+00:00",
-      "updated_at": "2026-12-26T06:27:26.509428+00:00",
+      "updated_at": "2026-12-26T09:24:34.174036+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -375,7 +473,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T16:04:11+00:00",
-      "updated_at": "2026-12-26T06:27:26.509438+00:00",
+      "updated_at": "2026-12-26T09:24:34.174049+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -421,7 +519,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T15:23:55+00:00",
-      "updated_at": "2026-12-26T06:27:26.509449+00:00",
+      "updated_at": "2026-12-26T09:24:34.174062+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -461,7 +559,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T12:35:23+00:00",
-      "updated_at": "2026-12-26T06:27:26.509459+00:00",
+      "updated_at": "2026-12-26T09:24:34.174076+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -501,7 +599,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T12:00:14+00:00",
-      "updated_at": "2026-12-26T06:27:26.509469+00:00",
+      "updated_at": "2026-12-26T09:24:34.174090+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -542,7 +640,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T11:32:38+00:00",
-      "updated_at": "2026-12-26T06:27:26.509478+00:00",
+      "updated_at": "2026-12-26T09:24:34.174117+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -582,7 +680,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T08:57:40+00:00",
-      "updated_at": "2026-12-26T06:27:26.509487+00:00",
+      "updated_at": "2026-12-26T09:24:34.174133+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -626,7 +724,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T03:25:47+00:00",
-      "updated_at": "2026-12-26T06:27:26.509496+00:00",
+      "updated_at": "2026-12-26T09:24:34.174146+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -667,7 +765,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T00:40:39+00:00",
-      "updated_at": "2026-12-26T06:27:26.509505+00:00",
+      "updated_at": "2026-12-26T09:24:34.174159+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -708,7 +806,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T22:46:32+00:00",
-      "updated_at": "2026-12-26T06:27:26.509513+00:00",
+      "updated_at": "2026-12-26T09:24:34.174171+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -748,7 +846,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T21:34:45+00:00",
-      "updated_at": "2026-12-26T06:27:26.509524+00:00",
+      "updated_at": "2026-12-26T09:24:34.174184+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -788,7 +886,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T16:38:11+00:00",
-      "updated_at": "2026-12-26T06:27:26.509534+00:00",
+      "updated_at": "2026-12-26T09:24:34.174196+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -828,7 +926,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T10:26:58+00:00",
-      "updated_at": "2026-12-26T06:27:26.509543+00:00",
+      "updated_at": "2026-12-26T09:24:34.174209+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -868,7 +966,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T06:07:12+00:00",
-      "updated_at": "2026-12-26T06:27:26.509551+00:00",
+      "updated_at": "2026-12-26T09:24:34.174221+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -908,7 +1006,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T06:00:25+00:00",
-      "updated_at": "2026-12-26T06:27:26.509560+00:00",
+      "updated_at": "2026-12-26T09:24:34.174232+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -950,7 +1048,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T00:24:28+00:00",
-      "updated_at": "2026-12-26T06:27:26.509569+00:00",
+      "updated_at": "2026-12-26T09:24:34.174245+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -991,7 +1089,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:38:10+00:00",
-      "updated_at": "2026-12-26T06:27:26.509578+00:00",
+      "updated_at": "2026-12-26T09:24:34.174258+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1033,7 +1131,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:11:51+00:00",
-      "updated_at": "2026-12-26T06:27:26.509587+00:00",
+      "updated_at": "2026-12-26T09:24:34.174271+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1076,7 +1174,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T14:18:33+00:00",
-      "updated_at": "2026-12-26T06:27:26.509596+00:00",
+      "updated_at": "2026-12-26T09:24:34.174285+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1116,7 +1214,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T17:06:00+00:00",
-      "updated_at": "2026-12-26T06:27:26.509615+00:00",
+      "updated_at": "2026-12-26T09:24:34.174310+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1135,6 +1233,44 @@
           "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
           "url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
           "published_at": "2026-12-25T14:29:32+00:00"
+        }
+      ]
+    },
+    {
+      "id": "be428ffa7d9da904",
+      "signature": "be428ffa7d9da904",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "At least 14 people killed in retirement home fire in southern Brazil",
+      "source_count": 2,
+      "regions": [
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-26T07:30:35+00:00",
+      "updated_at": "2026-12-26T09:24:34.174334+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "At least 14 people killed in retirement home fire in southern Brazil",
+          "url": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss",
+          "published_at": "2026-12-26T07:30:35+00:00"
+        },
+        {
+          "source": "The Guardian World",
+          "title": "At least 14 die in retirement home fire in Brazil",
+          "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
+          "published_at": "2026-12-26T05:27:33+00:00"
         }
       ]
     },
@@ -1160,7 +1296,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-26T05:02:06+00:00",
-      "updated_at": "2026-12-26T06:27:26.509631+00:00",
+      "updated_at": "2026-12-26T09:24:34.174352+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1199,7 +1335,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-26T00:19:26+00:00",
-      "updated_at": "2026-12-26T06:27:26.509644+00:00",
+      "updated_at": "2026-12-26T09:24:34.174370+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1244,7 +1380,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T22:30:00+00:00",
-      "updated_at": "2026-12-26T06:27:26.509657+00:00",
+      "updated_at": "2026-12-26T09:24:34.174387+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1291,7 +1427,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T21:30:00+00:00",
-      "updated_at": "2026-12-26T06:27:26.509671+00:00",
+      "updated_at": "2026-12-26T09:24:34.174404+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1337,7 +1473,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T20:30:00+00:00",
-      "updated_at": "2026-12-26T06:27:26.509684+00:00",
+      "updated_at": "2026-12-26T09:24:34.174420+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1382,7 +1518,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T19:30:00+00:00",
-      "updated_at": "2026-12-26T06:27:26.509697+00:00",
+      "updated_at": "2026-12-26T09:24:34.174440+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1420,7 +1556,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T18:30:00+00:00",
-      "updated_at": "2026-12-26T06:27:26.509710+00:00",
+      "updated_at": "2026-12-26T09:24:34.174460+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1458,7 +1594,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T18:15:00+00:00",
-      "updated_at": "2026-12-26T06:27:26.509721+00:00",
+      "updated_at": "2026-12-26T09:24:34.174476+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1497,7 +1633,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T17:26:43+00:00",
-      "updated_at": "2026-12-26T06:27:26.509734+00:00",
+      "updated_at": "2026-12-26T09:24:34.174493+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1535,7 +1671,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T16:57:57+00:00",
-      "updated_at": "2026-12-26T06:27:26.509747+00:00",
+      "updated_at": "2026-12-26T09:24:34.174509+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1574,7 +1710,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T15:46:32+00:00",
-      "updated_at": "2026-12-26T06:27:26.509782+00:00",
+      "updated_at": "2026-12-26T09:24:34.174525+00:00",
       "sources": [
         {
           "source": "Las Vegas Review-Journal",
@@ -1587,44 +1723,6 @@
           "title": "Israel finds its military most likely killed captive soldier in Gaza",
           "url": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
           "published_at": "2026-12-25T09:54:06+00:00"
-        }
-      ]
-    },
-    {
-      "id": "91ac6e58d750a29a",
-      "signature": "91ac6e58d750a29a",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-25T14:30:00+00:00",
-      "updated_at": "2026-12-26T06:27:26.509800+00:00",
-      "sources": [
-        {
-          "source": "The Buffalo News",
-          "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
-          "url": "https://buffalonews.com/news/nation-world/business/article_4da44609-ac9f-5bbd-ae0a-aa3b91f8c5af.html",
-          "published_at": "2026-12-25T14:30:00+00:00"
-        },
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
-          "url": "https://www.stltoday.com/news/nation-world/business/article_ec9c716d-8cb2-569e-9e78-16102a551fbe.html",
-          "published_at": "2026-12-25T14:30:00+00:00"
         }
       ]
     },
@@ -1651,7 +1749,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T03:58:01+00:00",
-      "updated_at": "2026-12-26T06:27:26.509822+00:00",
+      "updated_at": "2026-12-26T09:24:34.174553+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1702,7 +1800,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T03:31:33+00:00",
-      "updated_at": "2026-12-26T06:27:26.509836+00:00",
+      "updated_at": "2026-12-26T09:24:34.174571+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1741,7 +1839,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T23:23:27+00:00",
-      "updated_at": "2026-12-26T06:27:26.509853+00:00",
+      "updated_at": "2026-12-26T09:24:34.174593+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1760,84 +1858,6 @@
           "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
           "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-23T18:43:15+00:00"
-        }
-      ]
-    },
-    {
-      "id": "91850bebf6e29d39",
-      "signature": "91850bebf6e29d39",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-      "source_count": 2,
-      "regions": [
-        "世界",
-        "中東"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-23T16:56:28+00:00",
-      "updated_at": "2026-12-26T06:27:26.509866+00:00",
-      "sources": [
-        {
-          "source": "BBC Middle East",
-          "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-          "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-23T16:56:28+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Hezbollah supporters cripple traffic in Beirut with roadblock protests",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/hezbollah-supporters-cripple-traffic-in-beirut-with-roadblock-protests?traffic_source=rss",
-          "published_at": "2026-12-23T13:27:48+00:00"
-        }
-      ]
-    },
-    {
-      "id": "2fe219cfe4d845d8",
-      "signature": "2fe219cfe4d845d8",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Kenya officially Ebola-free after 42 days with no new case: Health Ministry",
-      "source_count": 2,
-      "regions": [
-        "アフリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-23T15:52:23+00:00",
-      "updated_at": "2026-12-26T06:27:26.509879+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Kenya officially Ebola-free after 42 days with no new case: Health Ministry",
-          "url": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry?traffic_source=rss",
-          "published_at": "2026-12-23T15:52:23+00:00"
-        },
-        {
-          "source": "BBC Africa",
-          "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
-          "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-23T11:09:01+00:00"
         }
       ]
     }
