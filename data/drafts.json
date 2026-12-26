@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-26T18:19:43.546322+00:00",
+  "generated_at": "2026-12-26T21:20:34.936796+00:00",
   "api_usage": {
     "date": "2026-12-26",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 34,
+  "count": 42,
   "drafts": [
     {
       "id": "93e92343edc94df2",
@@ -34,7 +34,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T15:19:58+00:00",
-      "updated_at": "2026-12-26T18:19:43.545849+00:00",
+      "updated_at": "2026-12-26T21:20:34.936136+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -53,6 +53,40 @@
           "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
           "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
           "published_at": "2026-12-26T07:15:27+00:00"
+        }
+      ]
+    },
+    {
+      "id": "df9a1ae0b664d7e6",
+      "signature": "df9a1ae0b664d7e6",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Paraguay"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-26T19:31:34+00:00",
+      "updated_at": "2026-12-26T21:20:34.936169+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
+          "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss",
+          "published_at": "2026-12-26T19:31:34+00:00"
         }
       ]
     },
@@ -80,7 +114,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T17:54:47+00:00",
-      "updated_at": "2026-12-26T18:19:43.545876+00:00",
+      "updated_at": "2026-12-26T21:20:34.936186+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -114,7 +148,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T07:27:33+00:00",
-      "updated_at": "2026-12-26T18:19:43.545890+00:00",
+      "updated_at": "2026-12-26T21:20:34.936202+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -148,7 +182,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T06:13:54+00:00",
-      "updated_at": "2026-12-26T18:19:43.545906+00:00",
+      "updated_at": "2026-12-26T21:20:34.936223+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -188,7 +222,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T06:09:11+00:00",
-      "updated_at": "2026-12-26T18:19:43.545920+00:00",
+      "updated_at": "2026-12-26T21:20:34.936238+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -229,7 +263,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T00:00:00+00:00",
-      "updated_at": "2026-12-26T18:19:43.545931+00:00",
+      "updated_at": "2026-12-26T21:20:34.936251+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -271,7 +305,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-25T17:51:58+00:00",
-      "updated_at": "2026-12-26T18:19:43.545942+00:00",
+      "updated_at": "2026-12-26T21:20:34.936284+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -312,7 +346,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T18:38:02+00:00",
-      "updated_at": "2026-12-26T18:19:43.545962+00:00",
+      "updated_at": "2026-12-26T21:20:34.936301+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -357,7 +391,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T17:56:22+00:00",
-      "updated_at": "2026-12-26T18:19:43.545981+00:00",
+      "updated_at": "2026-12-26T21:20:34.936315+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -398,7 +432,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T17:38:04+00:00",
-      "updated_at": "2026-12-26T18:19:43.546008+00:00",
+      "updated_at": "2026-12-26T21:20:34.936327+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -439,7 +473,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T16:36:17+00:00",
-      "updated_at": "2026-12-26T18:19:43.546017+00:00",
+      "updated_at": "2026-12-26T21:20:34.936340+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -480,7 +514,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T16:04:11+00:00",
-      "updated_at": "2026-12-26T18:19:43.546027+00:00",
+      "updated_at": "2026-12-26T21:20:34.936352+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -526,7 +560,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T15:23:55+00:00",
-      "updated_at": "2026-12-26T18:19:43.546037+00:00",
+      "updated_at": "2026-12-26T21:20:34.936364+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -566,7 +600,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T12:35:23+00:00",
-      "updated_at": "2026-12-26T18:19:43.546046+00:00",
+      "updated_at": "2026-12-26T21:20:34.936376+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -606,7 +640,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T12:00:14+00:00",
-      "updated_at": "2026-12-26T18:19:43.546056+00:00",
+      "updated_at": "2026-12-26T21:20:34.936388+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -647,7 +681,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T11:32:38+00:00",
-      "updated_at": "2026-12-26T18:19:43.546076+00:00",
+      "updated_at": "2026-12-26T21:20:34.936400+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -687,7 +721,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T08:57:40+00:00",
-      "updated_at": "2026-12-26T18:19:43.546090+00:00",
+      "updated_at": "2026-12-26T21:20:34.936416+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -731,7 +765,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T03:25:47+00:00",
-      "updated_at": "2026-12-26T18:19:43.546102+00:00",
+      "updated_at": "2026-12-26T21:20:34.936428+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -772,7 +806,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T00:40:39+00:00",
-      "updated_at": "2026-12-26T18:19:43.546112+00:00",
+      "updated_at": "2026-12-26T21:20:34.936439+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -813,7 +847,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T22:46:32+00:00",
-      "updated_at": "2026-12-26T18:19:43.546121+00:00",
+      "updated_at": "2026-12-26T21:20:34.936451+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -853,53 +887,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T21:34:45+00:00",
-      "updated_at": "2026-12-26T18:19:43.546131+00:00",
+      "updated_at": "2026-12-26T21:20:34.936462+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Borrowing to eat: How Yemeni families are surviving on credit",
           "url": "https://www.aljazeera.com/news/2026/12/23/borrowing-to-eat-how-yemeni-families-are-surviving-on-credit?traffic_source=rss",
           "published_at": "2026-12-23T21:34:45+00:00"
-        }
-      ]
-    },
-    {
-      "id": "16b36629d92c9884",
-      "signature": "16b36629d92c9884",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "レバノンの人々、抗議活動や道路封鎖に適応",
-      "summary_ja": "レバノンにおいて、親ヒズボラの抗議活動が4週目に突入した。それに伴う道路封鎖により、人々に影響が出ている。人々はこの状況に適応しようとしている。",
-      "check": {
-        "agreed": [
-          "レバノンで抗議活動や道路封鎖が発生している点",
-          "親ヒズボラの抗議活動が4週目に入っている点",
-          "道路封鎖によって人々に影響が出ている点"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "人々が具体的にどのように道路封鎖や抗議活動に適応しているのかの詳細"
-        ]
-      },
-      "title": "People in Lebanon adapt to protests and road closures",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Lebanon"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-23T16:38:11+00:00",
-      "updated_at": "2026-12-26T18:19:43.546140+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "People in Lebanon adapt to protests and road closures",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures?traffic_source=rss",
-          "published_at": "2026-12-23T16:38:11+00:00"
         }
       ]
     },
@@ -933,7 +927,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T06:00:25+00:00",
-      "updated_at": "2026-12-26T18:19:43.546150+00:00",
+      "updated_at": "2026-12-26T21:20:34.936474+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -975,7 +969,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T00:24:28+00:00",
-      "updated_at": "2026-12-26T18:19:43.546160+00:00",
+      "updated_at": "2026-12-26T21:20:34.936486+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1016,7 +1010,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:38:10+00:00",
-      "updated_at": "2026-12-26T18:19:43.546169+00:00",
+      "updated_at": "2026-12-26T21:20:34.936497+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1058,7 +1052,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:11:51+00:00",
-      "updated_at": "2026-12-26T18:19:43.546179+00:00",
+      "updated_at": "2026-12-26T21:20:34.936510+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1091,7 +1085,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-26T18:03:04+00:00",
-      "updated_at": "2026-12-26T18:19:43.546202+00:00",
+      "updated_at": "2026-12-26T21:20:34.936537+00:00",
       "sources": [
         {
           "source": "The Philadelphia Inquirer",
@@ -1101,7 +1095,7 @@
         },
         {
           "source": "Honolulu Star-Advertiser",
-          "title": "Russia pounds Kyiv with missiles just after Christmas ceasefire ends",
+          "title": "Russia bombards Kyiv with missiles just after Christmas ceasefire ends",
           "url": "https://www.staradvertiser.com/2026/12/26/breaking-news/russia-pounds-kyiv-with-missiles-just-after-christmas-ceasefire-ends/",
           "published_at": "2026-12-26T17:36:00+00:00"
         },
@@ -1142,7 +1136,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-26T12:10:29+00:00",
-      "updated_at": "2026-12-26T18:19:43.546221+00:00",
+      "updated_at": "2026-12-26T21:20:34.936559+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1161,6 +1155,350 @@
           "title": "At least 14 die in retirement home fire in Brazil",
           "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
           "published_at": "2026-12-26T05:27:33+00:00"
+        }
+      ]
+    },
+    {
+      "id": "e731e0922783d978",
+      "signature": "e731e0922783d978",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Lawmakers warn Trump administration against preemptive strike on Cuba",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-26T20:48:04+00:00",
+      "updated_at": "2026-12-26T21:20:34.936576+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "Lawmakers warn Trump administration against preemptive strike on Cuba",
+          "url": "https://www.adn.com/nation-world/2026/12/26/lawmakers-warn-trump-administration-against-preemptive-strike-on-cuba/",
+          "published_at": "2026-12-26T20:48:04+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
+          "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss",
+          "published_at": "2026-12-26T16:39:26+00:00"
+        }
+      ]
+    },
+    {
+      "id": "4774012d931c2b6d",
+      "signature": "4774012d931c2b6d",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "These are the 15 best books of 2026, ranked",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-26T20:30:00+00:00",
+      "updated_at": "2026-12-26T21:20:34.936592+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "These are the 15 best books of 2026, ranked",
+          "url": "https://www.stltoday.com/life-entertainment/nation-world/books/article_38fe8d79-7ad2-50f3-b3f6-b99b3f3be21c.html",
+          "published_at": "2026-12-26T20:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "These are the 15 best books of 2026, ranked",
+          "url": "https://buffalonews.com/life-entertainment/nation-world/books/article_11e94716-f2cc-50ae-8dfa-6d73c182d1d2.html",
+          "published_at": "2026-12-26T20:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "dcb5de4ee106da28",
+      "signature": "dcb5de4ee106da28",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "After the border: In recent immigration surge, data shows dramatic shift of more women and kids",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-26T20:20:01+00:00",
+      "updated_at": "2026-12-26T21:20:34.936607+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "After the border: In recent immigration surge, data shows dramatic shift of more women and kids",
+          "url": "https://www.adn.com/nation-world/2026/12/26/after-the-border-in-recent-immigration-surge-data-shows-dramatic-shift-of-more-women-and-kids/",
+          "published_at": "2026-12-26T20:20:01+00:00"
+        },
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "In recent immigration surge, data shows a dramatic shift to more women and children",
+          "url": "https://www.inquirer.com/news/nation-world/immigration-women-children-asylum-guatemala-oklahoma-city-biden-trump-20261226.html",
+          "published_at": "2026-12-26T18:59:09+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9a0b32c17925ea9c",
+      "signature": "9a0b32c17925ea9c",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Hearings to follow Red Cross HQ sale to Trump foundation: What to know",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-26T19:30:00+00:00",
+      "updated_at": "2026-12-26T21:20:34.936623+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Hearings to follow Red Cross HQ sale to Trump foundation: What to know",
+          "url": "https://www.stltoday.com/news/nation-world/government-politics/article_177e1e38-686a-578a-a2ac-42a88dd21da4.html",
+          "published_at": "2026-12-26T19:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Hearings to follow Red Cross HQ sale to Trump foundation: What to know",
+          "url": "https://buffalonews.com/news/nation-world/government-politics/article_9293771b-07c1-5fdd-830e-cd852376b47f.html",
+          "published_at": "2026-12-26T19:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "49b679eb28b0568b",
+      "signature": "49b679eb28b0568b",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Hegseth touted a recruiting boom. Paying everyone is proving difficult.",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-26T18:47:07+00:00",
+      "updated_at": "2026-12-26T21:20:34.936638+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "Hegseth touted a recruiting boom. Paying everyone is proving difficult.",
+          "url": "https://www.adn.com/alaska-news/military/2026/12/26/hegseth-touted-a-recruiting-boom-paying-everyone-is-proving-difficult/",
+          "published_at": "2026-12-26T18:47:07+00:00"
+        },
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Hegseth touted a recruiting boom, but paying everyone is proving difficult",
+          "url": "https://www.inquirer.com/news/nation-world/pentagon-recruiting-goals-exceed-cost-iran-hegseth-trump-congress-20261226.html",
+          "published_at": "2026-12-26T18:29:56+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9f1acb0659f5a687",
+      "signature": "9f1acb0659f5a687",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "He found his biological family with a DNA test. What he wants you to know",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-26T18:30:00+00:00",
+      "updated_at": "2026-12-26T21:20:34.936655+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "He found his biological family with a DNA test. What he wants you to know",
+          "url": "https://www.stltoday.com/life-entertainment/nation-world/article_2d80b63b-e898-5e38-9693-baf3ca07ef2f.html",
+          "published_at": "2026-12-26T18:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "He found his biological family with a DNA test. What he wants you to know",
+          "url": "https://buffalonews.com/life-entertainment/nation-world/article_053cd97a-b8ef-5da7-8328-7c99dacc0a95.html",
+          "published_at": "2026-12-26T18:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d1571a04c5a855e6",
+      "signature": "d1571a04c5a855e6",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "source_count": 2,
+      "regions": [
+        "ヨーロッパ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-26T16:48:08+00:00",
+      "updated_at": "2026-12-26T21:20:34.936674+00:00",
+      "sources": [
+        {
+          "source": "BBC Europe",
+          "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+          "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-26T16:48:08+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Finland shoots down flying object, probes suspected airspace violation",
+          "url": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss",
+          "published_at": "2026-12-24T03:46:57+00:00"
+        }
+      ]
+    },
+    {
+      "id": "584583bfdb2ab2e9",
+      "signature": "584583bfdb2ab2e9",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Cardinal Justin Rigali, former archbishop of St. Louis, dies at 91",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-26T16:28:00+00:00",
+      "updated_at": "2026-12-26T21:20:34.936689+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Cardinal Justin Rigali, former archbishop of St. Louis, dies at 91",
+          "url": "https://www.stltoday.com/news/local/metro/article_66beb1aa-e9e6-11ed-8b86-2315bc092504.html",
+          "published_at": "2026-12-26T16:28:00+00:00"
+        },
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Cardinal Justin Rigali, former archbishop of Philadelphia and St. Louis, and longtime papal assistant, has died",
+          "url": "https://www.inquirer.com/obituaries/cardinal-justin-francis-rigali-obituary-archbishop-philadelphia-st-louis-catholic-20261226.html",
+          "published_at": "2026-12-26T14:45:37+00:00"
+        }
+      ]
+    },
+    {
+      "id": "4c8c9a65998fd6ff",
+      "signature": "4c8c9a65998fd6ff",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Why voters in this California city doubled its soda tax",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-26T14:30:00+00:00",
+      "updated_at": "2026-12-26T21:20:34.936704+00:00",
+      "sources": [
+        {
+          "source": "The Buffalo News",
+          "title": "Why voters in this California city doubled its soda tax",
+          "url": "https://buffalonews.com/life-entertainment/nation-world/wellness/article_75d65347-307a-5ddf-ba13-751f70c20a91.html",
+          "published_at": "2026-12-26T14:30:00+00:00"
+        },
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Why voters in this California city doubled its soda tax",
+          "url": "https://www.stltoday.com/life-entertainment/nation-world/wellness/article_ea6f2ac9-a6cf-578d-974a-1c0fc1ed37b5.html",
+          "published_at": "2026-12-26T14:30:00+00:00"
         }
       ]
     },
@@ -1187,7 +1525,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-26T13:42:22+00:00",
-      "updated_at": "2026-12-26T18:19:43.546236+00:00",
+      "updated_at": "2026-12-26T21:20:34.936720+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1200,62 +1538,6 @@
           "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
           "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-25T19:26:38+00:00"
-        }
-      ]
-    },
-    {
-      "id": "3ea798ecf7479a82",
-      "signature": "3ea798ecf7479a82",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Scoreboard – Dec. 26, 2026",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-26T10:05:38+00:00",
-      "updated_at": "2026-12-26T18:19:43.546259+00:00",
-      "sources": [
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Scoreboard – Dec. 26, 2026",
-          "url": "https://www.staradvertiser.com/2026/12/26/sports/scoreboard-dec-26-2026/",
-          "published_at": "2026-12-26T10:05:38+00:00"
-        },
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Television and radio – Dec. 26, 2026",
-          "url": "https://www.staradvertiser.com/2026/12/26/sports/television-and-radio-dec-26-2026/",
-          "published_at": "2026-12-26T10:05:19+00:00"
-        },
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Editorial cartoon for Saturday, December 26, 2026",
-          "url": "https://www.staradvertiser.com/2026/12/26/editorial/editorial-cartoons/editorial-cartoon-for-saturday-december-26-2026/",
-          "published_at": "2026-12-26T10:05:00+00:00"
-        },
-        {
-          "source": "The Post and Courier",
-          "title": "Dear Abby for December 26, 2026",
-          "url": "https://www.postandcourier.com/features/dear-abby-for-december-26-2026/article_29aa2a42-e182-468d-8fb9-a209673a45be.html",
-          "published_at": "2026-12-26T05:00:00+00:00"
-        },
-        {
-          "source": "The Post and Courier",
-          "title": "Deaths and Funerals for Saturday, December 26, 2026",
-          "url": "https://www.postandcourier.com/news/obituaries/deaths-and-funerals-for-saturday-december-26-2026/article_d0b5ee05-5f2f-4ecf-b5e4-d3ca5e4ef230.html",
-          "published_at": "2026-12-26T05:00:00+00:00"
         }
       ]
     },
@@ -1282,7 +1564,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T16:09:00+00:00",
-      "updated_at": "2026-12-26T18:19:43.546273+00:00",
+      "updated_at": "2026-12-26T21:20:34.936736+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1321,7 +1603,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T06:55:02+00:00",
-      "updated_at": "2026-12-26T18:19:43.546286+00:00",
+      "updated_at": "2026-12-26T21:20:34.936751+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1338,8 +1620,8 @@
       ]
     },
     {
-      "id": "674427063f1cb5e0",
-      "signature": "674427063f1cb5e0",
+      "id": "3a02a12a733854b1",
+      "signature": "3a02a12a733854b1",
       "labels": [
         "複数社一致"
       ],
@@ -1360,7 +1642,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T03:58:01+00:00",
-      "updated_at": "2026-12-26T18:19:43.546306+00:00",
+      "updated_at": "2026-12-26T21:20:34.936775+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1379,12 +1661,6 @@
           "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
           "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
           "published_at": "2026-12-24T05:45:04+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
-          "published_at": "2026-12-23T20:45:07+00:00"
         }
       ]
     },
@@ -1411,7 +1687,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T03:31:33+00:00",
-      "updated_at": "2026-12-26T18:19:43.546319+00:00",
+      "updated_at": "2026-12-26T21:20:34.936792+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
