@@ -1,13 +1,61 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-26T09:24:34.174597+00:00",
+  "generated_at": "2026-12-26T12:24:23.256395+00:00",
   "api_usage": {
     "date": "2026-12-26",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 45,
+  "count": 38,
   "drafts": [
+    {
+      "id": "93e92343edc94df2",
+      "signature": "93e92343edc94df2",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Chad says 56 soldiers killed in Boko Haram attack",
+      "source_count": 3,
+      "regions": [
+        "アフリカ",
+        "世界"
+      ],
+      "countries": [
+        "Cameroon",
+        "Niger"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-26T09:08:28+00:00",
+      "updated_at": "2026-12-26T12:24:23.255925+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Chad says 56 soldiers killed in Boko Haram attack",
+          "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
+          "published_at": "2026-12-26T09:08:28+00:00"
+        },
+        {
+          "source": "BBC Africa",
+          "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-26T08:34:20+00:00"
+        },
+        {
+          "source": "The Guardian World",
+          "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+          "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+          "published_at": "2026-12-26T07:15:27+00:00"
+        }
+      ]
+    },
     {
       "id": "44b71b46700ec5f3",
       "signature": "44b71b46700ec5f3",
@@ -32,47 +80,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T07:27:33+00:00",
-      "updated_at": "2026-12-26T09:24:34.173844+00:00",
+      "updated_at": "2026-12-26T12:24:23.255956+00:00",
       "sources": [
         {
           "source": "The Guardian World",
           "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
           "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
           "published_at": "2026-12-26T07:27:33+00:00"
-        }
-      ]
-    },
-    {
-      "id": "9f988cf110e9f35f",
-      "signature": "9f988cf110e9f35f",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Cameroon"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-26T07:15:27+00:00",
-      "updated_at": "2026-12-26T09:24:34.173883+00:00",
-      "sources": [
-        {
-          "source": "The Guardian World",
-          "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
-          "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
-          "published_at": "2026-12-26T07:15:27+00:00"
         }
       ]
     },
@@ -100,7 +114,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T06:13:54+00:00",
-      "updated_at": "2026-12-26T09:24:34.173909+00:00",
+      "updated_at": "2026-12-26T12:24:23.255974+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -140,7 +154,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T06:09:11+00:00",
-      "updated_at": "2026-12-26T09:24:34.173926+00:00",
+      "updated_at": "2026-12-26T12:24:23.255986+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -181,54 +195,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T00:00:00+00:00",
-      "updated_at": "2026-12-26T09:24:34.173942+00:00",
+      "updated_at": "2026-12-26T12:24:23.255998+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
           "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
           "published_at": "2026-12-26T00:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "0b072a3e2d690713",
-      "signature": "0b072a3e2d690713",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "セルビアでの爆発はロシアのかつての友人にメッセージを送る：安全な者は誰もいない",
-      "summary_ja": "ウクライナ戦争をめぐりロシアとヨーロッパがオープンな紛争の瀬戸際に近づくにつれ、セルビア、アルメニア、モルドバにとっての潜在的な危険が増大している。セルビアでの爆発により、ロシアのかつての友人に向けたメッセージが発せられ、誰も安全ではないことが示された。本件は、ヨーロッパやNATOとの関係などにおいて、これら諸国が直面するプレッシャーの深刻さを浮き彫りにしている。",
-      "check": {
-        "agreed": [
-          "セルビアで爆発が発生したこと",
-          "ロシアとヨーロッパがウクライナ戦争をめぐり対立の瀬戸際に近づいていること",
-          "セルビア、アルメニア、モルドバにとって潜在的な危険が増していること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "爆発の背後関係や具体的な実行犯に関する詳細",
-          "セルビア、アルメニア、モルドバに対する今後の具体的な圧力の行方"
-        ]
-      },
-      "title": "Blasts in Serbia send message to Russia’s onetime friends: No one is safe",
-      "source_count": 1,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [
-        "Moldova"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-25T18:47:37+00:00",
-      "updated_at": "2026-12-26T09:24:34.173959+00:00",
-      "sources": [
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Blasts in Serbia send message to Russia’s onetime friends: No one is safe",
-          "url": "https://www.inquirer.com/news/nation-world/russia-serbia-armenia-moldova-pressure-align-ukraine-europe-nato-20261225.html",
-          "published_at": "2026-12-25T18:47:37+00:00"
         }
       ]
     },
@@ -264,7 +237,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-25T17:51:58+00:00",
-      "updated_at": "2026-12-26T09:24:34.173976+00:00",
+      "updated_at": "2026-12-26T12:24:23.256009+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -305,7 +278,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T18:38:02+00:00",
-      "updated_at": "2026-12-26T09:24:34.173995+00:00",
+      "updated_at": "2026-12-26T12:24:23.256018+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -350,7 +323,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T17:56:22+00:00",
-      "updated_at": "2026-12-26T09:24:34.174010+00:00",
+      "updated_at": "2026-12-26T12:24:23.256030+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -391,7 +364,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T17:38:04+00:00",
-      "updated_at": "2026-12-26T09:24:34.174023+00:00",
+      "updated_at": "2026-12-26T12:24:23.256040+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -432,7 +405,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T16:36:17+00:00",
-      "updated_at": "2026-12-26T09:24:34.174036+00:00",
+      "updated_at": "2026-12-26T12:24:23.256050+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -473,7 +446,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T16:04:11+00:00",
-      "updated_at": "2026-12-26T09:24:34.174049+00:00",
+      "updated_at": "2026-12-26T12:24:23.256059+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -519,7 +492,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T15:23:55+00:00",
-      "updated_at": "2026-12-26T09:24:34.174062+00:00",
+      "updated_at": "2026-12-26T12:24:23.256068+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -559,7 +532,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T12:35:23+00:00",
-      "updated_at": "2026-12-26T09:24:34.174076+00:00",
+      "updated_at": "2026-12-26T12:24:23.256078+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -599,7 +572,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T12:00:14+00:00",
-      "updated_at": "2026-12-26T09:24:34.174090+00:00",
+      "updated_at": "2026-12-26T12:24:23.256087+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -640,7 +613,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T11:32:38+00:00",
-      "updated_at": "2026-12-26T09:24:34.174117+00:00",
+      "updated_at": "2026-12-26T12:24:23.256095+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -680,7 +653,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T08:57:40+00:00",
-      "updated_at": "2026-12-26T09:24:34.174133+00:00",
+      "updated_at": "2026-12-26T12:24:23.256104+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -724,7 +697,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T03:25:47+00:00",
-      "updated_at": "2026-12-26T09:24:34.174146+00:00",
+      "updated_at": "2026-12-26T12:24:23.256113+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -765,7 +738,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T00:40:39+00:00",
-      "updated_at": "2026-12-26T09:24:34.174159+00:00",
+      "updated_at": "2026-12-26T12:24:23.256121+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -806,7 +779,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T22:46:32+00:00",
-      "updated_at": "2026-12-26T09:24:34.174171+00:00",
+      "updated_at": "2026-12-26T12:24:23.256131+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -846,7 +819,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T21:34:45+00:00",
-      "updated_at": "2026-12-26T09:24:34.174184+00:00",
+      "updated_at": "2026-12-26T12:24:23.256140+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -886,7 +859,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T16:38:11+00:00",
-      "updated_at": "2026-12-26T09:24:34.174196+00:00",
+      "updated_at": "2026-12-26T12:24:23.256149+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -926,53 +899,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T10:26:58+00:00",
-      "updated_at": "2026-12-26T09:24:34.174209+00:00",
+      "updated_at": "2026-12-26T12:24:23.256163+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "First commercial flight departs from Rene Mouawad airport in Lebanon",
           "url": "https://www.aljazeera.com/news/2026/12/23/first-commercial-flight-departs-from-rene-mouawad-airport-in-lebanon?traffic_source=rss",
           "published_at": "2026-12-23T10:26:58+00:00"
-        }
-      ]
-    },
-    {
-      "id": "8816874d02553901",
-      "signature": "8816874d02553901",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "レバノンの首都ベイルートでヒズボラの支持者が多数の道路を封鎖",
-      "summary_ja": "レバノンの首都ベイルートにおいて、ヒズボラの支持者が多数の道路を封鎖していると報じられている。Al Jazeera Englishによると、これは速報ニュースとして伝えられている。現時点で他のメディアからの情報は含まれておらず、具体的な封鎖の理由や詳細な状況については言及されていない。",
-      "check": {
-        "agreed": [
-          "ヒズボラの支持者がレバノンのベイルートで多数の道路を封鎖したこと"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "道路封鎖が起きた正確な時間や背景事情",
-          "治安当局の対応や現地の交通への影響",
-          "負傷者や衝突の有無"
-        ]
-      },
-      "title": "Hezbollah supporters step up protests, block many roads in Lebanon’s Beirut",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Lebanon"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-23T06:07:12+00:00",
-      "updated_at": "2026-12-26T09:24:34.174221+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Hezbollah supporters step up protests, block many roads in Lebanon’s Beirut",
-          "url": "https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut?traffic_source=rss",
-          "published_at": "2026-12-23T06:07:12+00:00"
         }
       ]
     },
@@ -1006,7 +939,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T06:00:25+00:00",
-      "updated_at": "2026-12-26T09:24:34.174232+00:00",
+      "updated_at": "2026-12-26T12:24:23.256172+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1048,7 +981,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T00:24:28+00:00",
-      "updated_at": "2026-12-26T09:24:34.174245+00:00",
+      "updated_at": "2026-12-26T12:24:23.256181+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1089,7 +1022,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:38:10+00:00",
-      "updated_at": "2026-12-26T09:24:34.174258+00:00",
+      "updated_at": "2026-12-26T12:24:23.256190+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1131,7 +1064,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:11:51+00:00",
-      "updated_at": "2026-12-26T09:24:34.174271+00:00",
+      "updated_at": "2026-12-26T12:24:23.256200+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1174,7 +1107,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T14:18:33+00:00",
-      "updated_at": "2026-12-26T09:24:34.174285+00:00",
+      "updated_at": "2026-12-26T12:24:23.256210+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1185,60 +1118,8 @@
       ]
     },
     {
-      "id": "d50854852807873a",
-      "signature": "d50854852807873a",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "ローマ教皇レオ14世、クリスマス・メッセージでウクライナ・ガザ・スーダンなどの子供たちの苦しみを嘆く",
-      "summary_ja": "ローマ教皇レオ14世がクリスマス・メッセージや祝福において、ウクライナ、ガザ、スーダンなどの紛争地における子供たちの苦しみに言及し、平和を訴えた。アルジャジーラによれば、教皇はAIの脅威や利益と成功への渇望についても批判した。アンカレッジ・デイリー・ニューズによれば、教皇はサン・ピエトロ広場に集まった約2万5千人の信徒に対し、人間性を回復するよう呼びかけた。BBCによれば、教皇は継続する紛争の暗闇に加え、孤独な人々や家のない人々が経験する暗闇についても語った。",
-      "check": {
-        "agreed": [
-          "ローマ教皇がクリスマス・メッセージ（祝福）を行ったこと",
-          "ウクライナ、ガザ、スーダンにおける子供たちの苦しみや紛争に言及したこと"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "教皇が言及したとされるAIの脅威や利益への渇望が、すべてのメディアで報じられていない点",
-          "集まった信徒の正確な人数や具体的な状況に関する詳細な裏付け"
-        ]
-      },
-      "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
-      "source_count": 3,
-      "regions": [
-        "アメリカ",
-        "ヨーロッパ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-25T17:06:00+00:00",
-      "updated_at": "2026-12-26T09:24:34.174310+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
-          "url": "https://www.adn.com/nation-world/2026/12/25/pope-leo-xiv-laments-suffering-of-children-in-ukraine-gaza-and-sudan-in-christmas-message/",
-          "published_at": "2026-12-25T17:06:00+00:00"
-        },
-        {
-          "source": "BBC Europe",
-          "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-          "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-25T16:09:00+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
-          "url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
-          "published_at": "2026-12-25T14:29:32+00:00"
-        }
-      ]
-    },
-    {
-      "id": "be428ffa7d9da904",
-      "signature": "be428ffa7d9da904",
+      "id": "e0059f5da06e6358",
+      "signature": "e0059f5da06e6358",
       "labels": [
         "複数社一致"
       ],
@@ -1250,16 +1131,23 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "At least 14 people killed in retirement home fire in southern Brazil",
-      "source_count": 2,
+      "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+      "source_count": 3,
       "regions": [
-        "世界"
+        "世界",
+        "中南米"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-26T07:30:35+00:00",
-      "updated_at": "2026-12-26T09:24:34.174334+00:00",
+      "latest_at": "2026-12-26T12:10:29+00:00",
+      "updated_at": "2026-12-26T12:24:23.256226+00:00",
       "sources": [
+        {
+          "source": "BBC Latin America",
+          "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+          "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-26T12:10:29+00:00"
+        },
         {
           "source": "Al Jazeera English",
           "title": "At least 14 people killed in retirement home fire in southern Brazil",
@@ -1271,6 +1159,131 @@
           "title": "At least 14 die in retirement home fire in Brazil",
           "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
           "published_at": "2026-12-26T05:27:33+00:00"
+        }
+      ]
+    },
+    {
+      "id": "fa5a7834706ad38b",
+      "signature": "fa5a7834706ad38b",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Scoreboard – Dec. 26, 2026",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-26T10:05:38+00:00",
+      "updated_at": "2026-12-26T12:24:23.256256+00:00",
+      "sources": [
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Scoreboard – Dec. 26, 2026",
+          "url": "https://www.staradvertiser.com/2026/12/26/sports/scoreboard-dec-26-2026/",
+          "published_at": "2026-12-26T10:05:38+00:00"
+        },
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Television and radio – Dec. 26, 2026",
+          "url": "https://www.staradvertiser.com/2026/12/26/sports/television-and-radio-dec-26-2026/",
+          "published_at": "2026-12-26T10:05:19+00:00"
+        },
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Editorial cartoon for Saturday, December 26, 2026",
+          "url": "https://www.staradvertiser.com/2026/12/26/editorial/editorial-cartoons/editorial-cartoon-for-saturday-december-26-2026/",
+          "published_at": "2026-12-26T10:05:00+00:00"
+        },
+        {
+          "source": "The Post and Courier",
+          "title": "Dear Abby for December 26, 2026",
+          "url": "https://www.postandcourier.com/features/dear-abby-for-december-26-2026/article_29aa2a42-e182-468d-8fb9-a209673a45be.html",
+          "published_at": "2026-12-26T05:00:00+00:00"
+        },
+        {
+          "source": "The Post and Courier",
+          "title": "Deaths and Funerals for Saturday, December 26, 2026",
+          "url": "https://www.postandcourier.com/news/obituaries/deaths-and-funerals-for-saturday-december-26-2026/article_d0b5ee05-5f2f-4ecf-b5e4-d3ca5e4ef230.html",
+          "published_at": "2026-12-26T05:00:00+00:00"
+        },
+        {
+          "source": "The Post and Courier",
+          "title": "Deaths Summary for Saturday, December 26, 2026",
+          "url": "https://www.postandcourier.com/news/obituaries/deaths-summary-for-saturday-december-26-2026/article_c36fd8bf-e69a-483b-a856-ac30bd32455b.html",
+          "published_at": "2026-12-26T05:00:00+00:00"
+        },
+        {
+          "source": "The Post and Courier",
+          "title": "Dear Abby for December 26, 2026",
+          "url": "https://www.postandcourier.com/features/dear-abby-for-december-26-2026/article_02ebde5a-b839-4fba-ac97-3b9e919bbfbe.html",
+          "published_at": "2026-12-26T05:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d8031667fa328e2d",
+      "signature": "d8031667fa328e2d",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+      "source_count": 2,
+      "regions": [
+        "ヨーロッパ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-26T09:35:19+00:00",
+      "updated_at": "2026-12-26T12:24:23.256280+00:00",
+      "sources": [
+        {
+          "source": "BBC Europe",
+          "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-26T09:35:19+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Trump welcomes Russia-Ukraine Christmas ceasefire",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss",
+          "published_at": "2026-12-25T03:58:01+00:00"
+        },
+        {
+          "source": "BBC Europe",
+          "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+          "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-24T08:44:03+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
+          "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
+          "published_at": "2026-12-24T05:45:04+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
+          "published_at": "2026-12-23T20:45:07+00:00"
         }
       ]
     },
@@ -1296,7 +1309,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-26T05:02:06+00:00",
-      "updated_at": "2026-12-26T09:24:34.174352+00:00",
+      "updated_at": "2026-12-26T12:24:23.256297+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1335,7 +1348,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-26T00:19:26+00:00",
-      "updated_at": "2026-12-26T09:24:34.174370+00:00",
+      "updated_at": "2026-12-26T12:24:23.256309+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1380,7 +1393,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T22:30:00+00:00",
-      "updated_at": "2026-12-26T09:24:34.174387+00:00",
+      "updated_at": "2026-12-26T12:24:23.256321+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1427,7 +1440,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T21:30:00+00:00",
-      "updated_at": "2026-12-26T09:24:34.174404+00:00",
+      "updated_at": "2026-12-26T12:24:23.256333+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1444,99 +1457,8 @@
       ]
     },
     {
-      "id": "d0bce282295a75f6",
-      "signature": "d0bce282295a75f6",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "19世紀に栄えた木製歯車時計の産業をコネティカット州の若い時計職人が1人で復活させている",
-      "summary_ja": "コネティカット州の若い時計職人が、歴史的に正確な職人技を通じて木製歯車時計の製作を復活させている。この産業はかつて19世紀に栄えたものであり、職人にとってそれは常に夢であったと報じられている。複数のメディアが同一の内容を伝えており、現在報じられている範囲において出来事の概要に大きな一致が見られる。",
-      "check": {
-        "agreed": [
-          "コネティカット州の若い時計職人が木製歯車時計の製作を復活させている点",
-          "その職人技が歴史的に正確であること",
-          "木製歯車時計の産業が19世紀に栄えたものであること",
-          "職人にとってそれが長年の夢であったこと"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "職人の具体的な氏名や年齢",
-          "この取り組みに対する外部の評価や今後の展望"
-        ]
-      },
-      "title": "He is single-handedly reviving an industry that flourished in the 19th century. ‘It was always my dream’",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-25T20:30:00+00:00",
-      "updated_at": "2026-12-26T09:24:34.174420+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "He is single-handedly reviving an industry that flourished in the 19th century. ‘It was always my dream’",
-          "url": "https://www.stltoday.com/life-entertainment/nation-world/article_48496729-fc9a-5ccf-b1ef-db6a2f03aea2.html",
-          "published_at": "2026-12-25T20:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "He is single-handedly reviving an industry that flourished in the 19th century. ‘It was always my dream’",
-          "url": "https://buffalonews.com/life-entertainment/nation-world/article_1a38550c-d294-5315-8b66-6293d2c988b2.html",
-          "published_at": "2026-12-25T20:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "817f831b6775e1cf",
-      "signature": "817f831b6775e1cf",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "大学バスケットボールのクリスマス・ウィッシュリスト：デュークやケンタッキーなど強豪チームが切望するもの",
-      "summary_ja": "大学バスケットボールチームがカンファレンス・プレーの本格化を前に短いホリデー休暇に入っていることが報じられている。コーチ陣はこのオフ時間を活用し、事態がより重要になる前にチームの修正点や課題を評価しているという。",
-      "check": {
-        "agreed": [
-          "大学バスケットボールチームがホリデー休暇に入っていること",
-          "カンファレンス・プレーの開始前にコーチがチームの課題を評価していること",
-          "デュークやケンタッキーなどの強豪チームが言及されていること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "各チームが具体的にどのような点を修正しようとしているのか",
-          "ウィッシュリストの具体的な内容"
-        ]
-      },
-      "title": "College basketball's Christmas wish list: What Duke, Kentucky and other powers desperately need",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-25T19:30:00+00:00",
-      "updated_at": "2026-12-26T09:24:34.174440+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "College basketball's Christmas wish list: What Duke, Kentucky and other powers desperately need",
-          "url": "https://www.stltoday.com/sports/college/basketball/men/article_4504f2d5-6550-5d19-80e1-b8177833390c.html",
-          "published_at": "2026-12-25T19:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "College basketball's Christmas wish list: What Duke, Kentucky and other powers desperately need",
-          "url": "https://buffalonews.com/sports/college/basketball/men/article_43496e85-7237-5ede-bd52-ca3089a44bc9.html",
-          "published_at": "2026-12-25T19:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "4f6666044f66df9a",
-      "signature": "4f6666044f66df9a",
+      "id": "4bf3030a77ab9e02",
+      "signature": "4bf3030a77ab9e02",
       "labels": [
         "複数社一致"
       ],
@@ -1548,199 +1470,7 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "No, it's obviously not Paul Skenes' fault the Pirates missed the MLB postseason | Opinion",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-25T18:30:00+00:00",
-      "updated_at": "2026-12-26T09:24:34.174460+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "No, it's obviously not Paul Skenes' fault the Pirates missed the MLB postseason | Opinion",
-          "url": "https://www.stltoday.com/sports/professional/mlb/article_d69d4699-5ed6-5efe-b795-71d5fc971398.html",
-          "published_at": "2026-12-25T18:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "No, it's obviously not Paul Skenes' fault the Pirates missed the MLB postseason | Opinion",
-          "url": "https://buffalonews.com/sports/professional/mlb/article_4270c8cf-b43a-5ec3-a617-38e185c25e1d.html",
-          "published_at": "2026-12-25T18:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "f35dfe20b24b00bc",
-      "signature": "f35dfe20b24b00bc",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "How much do I sleep in? How athletes can sensibly manage holiday rest",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-25T18:15:00+00:00",
-      "updated_at": "2026-12-26T09:24:34.174476+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "How much do I sleep in? How athletes can sensibly manage holiday rest",
-          "url": "https://www.stltoday.com/sports/article_fbc1a85c-3f8e-5ca7-8f76-9151611baee7.html",
-          "published_at": "2026-12-25T18:15:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "How much do I sleep in? How athletes can sensibly manage holiday rest",
-          "url": "https://buffalonews.com/sports/article_65f8eb80-ebe0-52dc-875d-f0a42d74850c.html",
-          "published_at": "2026-12-25T18:15:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "618127a1d302ff61",
-      "signature": "618127a1d302ff61",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "President says object shot down in Finland’s airspace was likely a Russian cruise missile",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-25T17:26:43+00:00",
-      "updated_at": "2026-12-26T09:24:34.174493+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "President says object shot down in Finland’s airspace was likely a Russian cruise missile",
-          "url": "https://www.adn.com/nation-world/2026/12/25/president-says-object-shot-down-in-finlands-airspace-was-likely-a-russian-cruise-missile/",
-          "published_at": "2026-12-25T17:26:43+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Finland says it likely shot down an armed Russian cruise missile",
-          "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
-          "published_at": "2026-12-25T15:10:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "ebbed75a2583732a",
-      "signature": "ebbed75a2583732a",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Storms are still disrupting travel as the holidays provide no break from winter’s grasp",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-25T16:57:57+00:00",
-      "updated_at": "2026-12-26T09:24:34.174509+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "Storms are still disrupting travel as the holidays provide no break from winter’s grasp",
-          "url": "https://www.adn.com/nation-world/2026/12/25/storms-continue-interrupting-travel-as-the-holidays-provide-no-break-from-winters-grasp/",
-          "published_at": "2026-12-25T16:57:57+00:00"
-        },
-        {
-          "source": "Bangor Daily News",
-          "title": "Storms continue interrupting travel as the holidays provide no break from winter’s grasp",
-          "url": "https://www.bangordailynews.com/2026/12/25/nation/storms-continue-interrupting-travel-as-the-holidays-provide-no-break-from-winters-grasp/",
-          "published_at": "2026-12-25T15:30:29+00:00"
-        }
-      ]
-    },
-    {
-      "id": "89722bc5a27346c7",
-      "signature": "89722bc5a27346c7",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Israel says soldier was likely killed by its strikes early in Gaza war",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-25T15:46:32+00:00",
-      "updated_at": "2026-12-26T09:24:34.174525+00:00",
-      "sources": [
-        {
-          "source": "Las Vegas Review-Journal",
-          "title": "Israel says soldier was likely killed by its strikes early in Gaza war",
-          "url": "https://www.reviewjournal.com/news/politics-and-government/israel-says-soldier-was-likely-killed-by-its-strikes-early-in-gaza-war-3931431/",
-          "published_at": "2026-12-25T15:46:32+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Israel finds its military most likely killed captive soldier in Gaza",
-          "url": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
-          "published_at": "2026-12-25T09:54:06+00:00"
-        }
-      ]
-    },
-    {
-      "id": "674427063f1cb5e0",
-      "signature": "674427063f1cb5e0",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Trump welcomes Russia-Ukraine Christmas ceasefire",
+      "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
       "source_count": 2,
       "regions": [
         "ヨーロッパ",
@@ -1748,32 +1478,59 @@
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-25T03:58:01+00:00",
-      "updated_at": "2026-12-26T09:24:34.174553+00:00",
+      "latest_at": "2026-12-25T16:09:00+00:00",
+      "updated_at": "2026-12-26T12:24:23.256344+00:00",
+      "sources": [
+        {
+          "source": "BBC Europe",
+          "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+          "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-25T16:09:00+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
+          "url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
+          "published_at": "2026-12-25T14:29:32+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d36b2062ce323694",
+      "signature": "d36b2062ce323694",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Peru landslide death toll climbs to 64 as rescue operations continue",
+      "source_count": 2,
+      "regions": [
+        "世界",
+        "中南米"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-25T06:55:02+00:00",
+      "updated_at": "2026-12-26T12:24:23.256356+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
-          "title": "Trump welcomes Russia-Ukraine Christmas ceasefire",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss",
-          "published_at": "2026-12-25T03:58:01+00:00"
+          "title": "Peru landslide death toll climbs to 64 as rescue operations continue",
+          "url": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss",
+          "published_at": "2026-12-25T06:55:02+00:00"
         },
         {
-          "source": "BBC Europe",
-          "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
-          "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-24T08:44:03+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
-          "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
-          "published_at": "2026-12-24T05:45:04+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
-          "published_at": "2026-12-23T20:45:07+00:00"
+          "source": "BBC Latin America",
+          "title": "Peru landslide death toll jumps as rescue efforts continue",
+          "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-24T13:07:54+00:00"
         }
       ]
     },
@@ -1800,7 +1557,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T03:31:33+00:00",
-      "updated_at": "2026-12-26T09:24:34.174571+00:00",
+      "updated_at": "2026-12-26T12:24:23.256369+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1839,7 +1596,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T23:23:27+00:00",
-      "updated_at": "2026-12-26T09:24:34.174593+00:00",
+      "updated_at": "2026-12-26T12:24:23.256385+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
