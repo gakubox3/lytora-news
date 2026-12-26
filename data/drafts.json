@@ -1,13 +1,54 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-26T00:26:25.368449+00:00",
+  "generated_at": "2026-12-26T03:31:23.021768+00:00",
   "api_usage": {
     "date": "2026-12-26",
-    "calls": 13,
+    "calls": 21,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 47,
+  "count": 48,
   "drafts": [
+    {
+      "id": "0c335f2c3278e492",
+      "signature": "0c335f2c3278e492",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "イラン関連の紛争：イエメンのフーシ派管理下にあるラス・イーサ港で船舶に空爆、ホルムズ海峡付近ではタンカー火災",
+      "summary_ja": "イエメンのフーシ派が管理するラス・イーサの燃料港に対し、空爆が行われたと報じられている。また、イラン海軍によれば、ホルムズ海峡付近で機雷により2隻のタンカーが炎上したとされる。これらの出来事は、イラン周辺の紛争に関連する動きとして伝えられている。",
+      "check": {
+        "agreed": [
+          "イエメンのフーシ派管理下にあるラス・イーサ港の船舶（または燃料港）に対して空襲が発生したこと",
+          "ホルムズ海峡付近でタンカーが炎上したこと",
+          "イラン海軍が関与する情報が含まれていること"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "空爆を実行した主体に関する詳細",
+          "機雷が設置された経緯や被害の全容"
+        ]
+      },
+      "title": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Yemen"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-26T00:00:00+00:00",
+      "updated_at": "2026-12-26T03:31:15.089886+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
+          "published_at": "2026-12-26T00:00:00+00:00"
+        }
+      ]
+    },
     {
       "id": "0b072a3e2d690713",
       "signature": "0b072a3e2d690713",
@@ -39,7 +80,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-25T18:47:37+00:00",
-      "updated_at": "2026-12-26T00:26:17.990733+00:00",
+      "updated_at": "2026-12-26T03:31:17.095278+00:00",
       "sources": [
         {
           "source": "The Philadelphia Inquirer",
@@ -81,7 +122,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-25T17:51:58+00:00",
-      "updated_at": "2026-12-26T00:26:19.243885+00:00",
+      "updated_at": "2026-12-26T03:31:17.095332+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -122,7 +163,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T18:38:02+00:00",
-      "updated_at": "2026-12-26T00:26:20.165150+00:00",
+      "updated_at": "2026-12-26T03:31:17.095346+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -167,7 +208,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T17:56:22+00:00",
-      "updated_at": "2026-12-26T00:26:20.165181+00:00",
+      "updated_at": "2026-12-26T03:31:17.095357+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -208,7 +249,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T17:38:04+00:00",
-      "updated_at": "2026-12-26T00:26:20.165194+00:00",
+      "updated_at": "2026-12-26T03:31:17.095365+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -249,7 +290,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T16:36:17+00:00",
-      "updated_at": "2026-12-26T00:26:20.165205+00:00",
+      "updated_at": "2026-12-26T03:31:17.095374+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -290,7 +331,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T16:04:11+00:00",
-      "updated_at": "2026-12-26T00:26:20.165215+00:00",
+      "updated_at": "2026-12-26T03:31:17.095386+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -336,7 +377,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T15:23:55+00:00",
-      "updated_at": "2026-12-26T00:26:20.165230+00:00",
+      "updated_at": "2026-12-26T03:31:17.095395+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -376,7 +417,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T12:35:23+00:00",
-      "updated_at": "2026-12-26T00:26:20.165241+00:00",
+      "updated_at": "2026-12-26T03:31:17.095403+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -416,7 +457,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T12:00:14+00:00",
-      "updated_at": "2026-12-26T00:26:20.165251+00:00",
+      "updated_at": "2026-12-26T03:31:17.095410+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -457,7 +498,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T11:32:38+00:00",
-      "updated_at": "2026-12-26T00:26:20.165260+00:00",
+      "updated_at": "2026-12-26T03:31:17.095418+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -497,7 +538,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T08:57:40+00:00",
-      "updated_at": "2026-12-26T00:26:21.289837+00:00",
+      "updated_at": "2026-12-26T03:31:17.095425+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -541,7 +582,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T03:25:47+00:00",
-      "updated_at": "2026-12-26T00:26:21.289869+00:00",
+      "updated_at": "2026-12-26T03:31:17.095432+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -582,7 +623,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T00:40:39+00:00",
-      "updated_at": "2026-12-26T00:26:21.289881+00:00",
+      "updated_at": "2026-12-26T03:31:17.095440+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -623,7 +664,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T22:46:32+00:00",
-      "updated_at": "2026-12-26T00:26:21.289890+00:00",
+      "updated_at": "2026-12-26T03:31:17.095447+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -663,7 +704,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T21:34:45+00:00",
-      "updated_at": "2026-12-26T00:26:21.289900+00:00",
+      "updated_at": "2026-12-26T03:31:17.095455+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -703,7 +744,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T16:38:11+00:00",
-      "updated_at": "2026-12-26T00:26:21.289908+00:00",
+      "updated_at": "2026-12-26T03:31:17.095463+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -743,7 +784,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T10:26:58+00:00",
-      "updated_at": "2026-12-26T00:26:21.289917+00:00",
+      "updated_at": "2026-12-26T03:31:17.095471+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -783,7 +824,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T06:07:12+00:00",
-      "updated_at": "2026-12-26T00:26:21.289926+00:00",
+      "updated_at": "2026-12-26T03:31:17.095478+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -823,7 +864,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T06:00:25+00:00",
-      "updated_at": "2026-12-26T00:26:21.289934+00:00",
+      "updated_at": "2026-12-26T03:31:17.095486+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -864,7 +905,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T01:08:42+00:00",
-      "updated_at": "2026-12-26T00:26:21.289944+00:00",
+      "updated_at": "2026-12-26T03:31:17.095493+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -904,7 +945,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T00:33:28+00:00",
-      "updated_at": "2026-12-26T00:26:21.289953+00:00",
+      "updated_at": "2026-12-26T03:31:17.095499+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -946,7 +987,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T00:24:28+00:00",
-      "updated_at": "2026-12-26T00:26:21.289964+00:00",
+      "updated_at": "2026-12-26T03:31:17.095506+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -987,7 +1028,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:38:10+00:00",
-      "updated_at": "2026-12-26T00:26:21.289974+00:00",
+      "updated_at": "2026-12-26T03:31:17.095513+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1029,7 +1070,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:11:51+00:00",
-      "updated_at": "2026-12-26T00:26:21.289983+00:00",
+      "updated_at": "2026-12-26T03:31:17.095521+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1072,7 +1113,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T14:18:33+00:00",
-      "updated_at": "2026-12-26T00:26:21.289993+00:00",
+      "updated_at": "2026-12-26T03:31:17.095529+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1113,7 +1154,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-20T06:00:59+00:00",
-      "updated_at": "2026-12-26T00:26:21.290002+00:00",
+      "updated_at": "2026-12-26T03:31:17.095536+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1153,7 +1194,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T17:06:00+00:00",
-      "updated_at": "2026-12-26T00:26:21.290025+00:00",
+      "updated_at": "2026-12-26T03:31:17.095553+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1176,56 +1217,41 @@
       ]
     },
     {
-      "id": "b3d566bdfdc40061",
-      "signature": "b3d566bdfdc40061",
+      "id": "0e24856ef12535b9",
+      "signature": "0e24856ef12535b9",
       "labels": [
-        "複数社一致",
-        "食い違いあり"
+        "複数社一致"
       ],
-      "check_status": "gemini",
-      "headline_ja": "複数メディアがクリスマスの時期にあわせて「サンタクロースはいるのだ」という名作社説を掲載",
-      "summary_ja": "複数メディアが、1897年にフランシス・P・チャーチによってニューヨーク・サン紙に初めて掲載された著名な社説「サンタクロースって、いるんでしょうか？」に関連する内容を報じている。各紙はクリスマスに合わせてこの古典的な社説やその一節を取り上げている。それぞれの媒体で公開時間や見出しの表現に違いが見られる。",
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
       "check": {
-        "agreed": [
-          "「サンタクロースはいるのか（Yes, Virginia）」というテーマの社説やコラムが取り上げられていること",
-          "クリスマスにちなんだ内容であること"
-        ],
-        "discrepancies": [
-          "各媒体における見出しの表現の差",
-          "記事の公開時間がそれぞれ異なっていること"
-        ],
-        "unconfirmed": [
-          "各紙がこの社説を掲載した具体的な編集上の意図の細部",
-          "読者の反応の詳細"
-        ]
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
       },
-      "title": "Guest Editorial: Yes, Virginia, there is a Santa Claus",
-      "source_count": 3,
+      "title": "King Charles warns of technology’s potential for harm in Christmas message",
+      "source_count": 2,
       "regions": [
-        "アメリカ"
+        "アメリカ",
+        "世界"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-25T12:16:00+00:00",
-      "updated_at": "2026-12-26T00:26:22.684265+00:00",
+      "latest_at": "2026-12-26T00:19:26+00:00",
+      "updated_at": "2026-12-26T03:31:17.095565+00:00",
       "sources": [
         {
+          "source": "Al Jazeera English",
+          "title": "King Charles warns of technology’s potential for harm in Christmas message",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss",
+          "published_at": "2026-12-26T00:19:26+00:00"
+        },
+        {
           "source": "The Post and Courier",
-          "title": "Guest Editorial: Yes, Virginia, there is a Santa Claus",
-          "url": "https://www.postandcourier.com/aikenstandard/opinion/editorial/guest-editorial-yes-virginia-there-is-a-santa-claus/article_fa279855-a82b-41ac-b928-cdf2bde56b73.html",
-          "published_at": "2026-12-25T12:16:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "The Editorial Board: Yes, Virginia",
-          "url": "https://buffalonews.com/opinion/editorial/article_387bdb5f-e92f-4a7b-9f9e-6eff38b7a39b.html",
-          "published_at": "2026-12-25T11:30:00+00:00"
-        },
-        {
-          "source": "Tampa Bay Times",
-          "title": "The classic: Yes, Virginia there is a Santa Claus | Column",
-          "url": "https://www.tampabay.com/viewpoints/2026/12/25/yes-virginia-santa-claus-francis-pharcellus-church/",
-          "published_at": "2026-12-25T10:15:00+00:00"
+          "title": "King Charles warns AI must not eclipse humanity in Christmas message",
+          "url": "https://www.postandcourier.com/aikenstandard/zz_print_only/king-charles-warns-ai-must-not-eclipse-humanity-in-christmas-message/article_c09ef960-269e-4e78-b699-4b0b3af61731.html",
+          "published_at": "2026-12-25T23:24:00+00:00"
         }
       ]
     },
@@ -1258,7 +1284,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T22:30:00+00:00",
-      "updated_at": "2026-12-26T00:26:24.099899+00:00",
+      "updated_at": "2026-12-26T03:31:17.954155+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1280,13 +1306,22 @@
       "labels": [
         "複数社一致"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "タルサ大のバスケットボール選手が空港で逮捕されるも、妻がクリスマス・ミラクルをもたらす",
+      "summary_ja": "12月21日のサンフランシスコ戦での勝利の翌日、タルサ大学の男子バスケットボール選手であるブレント・モスは、カンザスシティの妻や家族とクリスマス休暇を過ごすため、午前4時30分にタルサ国際空港にいた。しかし、その空港で逮捕されるという出来事があった。その一方で、妻がクリスマス・ミラクルをもたらす手助けをしたとされる。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "ブレント・モスがタルサ大学の男子バスケットボール選手であること",
+          "12月21日のサンフランシスコ戦の勝利の翌日であること",
+          "午前4時30分にタルサ国際空港にいたこと",
+          "カンザスシティにいる妻や家族とクリスマス休暇を過ごす予定であったこと",
+          "空港で逮捕されたことと、妻がクリスマス・ミラクルをもたらしたこと"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "逮捕された具体的な理由や詳細な経緯",
+          "妻が具体的にどのような「クリスマス・ミラクル」をもたらしたのかという詳細"
+        ]
       },
       "title": "Tulsa basketball player was arrested at airport. His wife helped deliver a Christmas miracle",
       "source_count": 2,
@@ -1296,7 +1331,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T21:30:00+00:00",
-      "updated_at": "2026-12-26T00:26:25.368192+00:00",
+      "updated_at": "2026-12-26T03:31:17.954188+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1318,13 +1353,21 @@
       "labels": [
         "複数社一致"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "19世紀に栄えた木製歯車時計の産業をコネティカット州の若い時計職人が1人で復活させている",
+      "summary_ja": "コネティカット州の若い時計職人が、歴史的に正確な職人技を通じて木製歯車時計の製作を復活させている。この産業はかつて19世紀に栄えたものであり、職人にとってそれは常に夢であったと報じられている。複数のメディアが同一の内容を伝えており、現在報じられている範囲において出来事の概要に大きな一致が見られる。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "コネティカット州の若い時計職人が木製歯車時計の製作を復活させている点",
+          "その職人技が歴史的に正確であること",
+          "木製歯車時計の産業が19世紀に栄えたものであること",
+          "職人にとってそれが長年の夢であったこと"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "職人の具体的な氏名や年齢",
+          "この取り組みに対する外部の評価や今後の展望"
+        ]
       },
       "title": "He is single-handedly reviving an industry that flourished in the 19th century. ‘It was always my dream’",
       "source_count": 2,
@@ -1334,7 +1377,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T20:30:00+00:00",
-      "updated_at": "2026-12-26T00:26:25.368226+00:00",
+      "updated_at": "2026-12-26T03:31:19.035206+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1356,13 +1399,20 @@
       "labels": [
         "複数社一致"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "大学バスケットボールのクリスマス・ウィッシュリスト：デュークやケンタッキーなど強豪チームが切望するもの",
+      "summary_ja": "大学バスケットボールチームがカンファレンス・プレーの本格化を前に短いホリデー休暇に入っていることが報じられている。コーチ陣はこのオフ時間を活用し、事態がより重要になる前にチームの修正点や課題を評価しているという。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "大学バスケットボールチームがホリデー休暇に入っていること",
+          "カンファレンス・プレーの開始前にコーチがチームの課題を評価していること",
+          "デュークやケンタッキーなどの強豪チームが言及されていること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "各チームが具体的にどのような点を修正しようとしているのか",
+          "ウィッシュリストの具体的な内容"
+        ]
       },
       "title": "College basketball's Christmas wish list: What Duke, Kentucky and other powers desperately need",
       "source_count": 2,
@@ -1372,7 +1422,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T19:30:00+00:00",
-      "updated_at": "2026-12-26T00:26:25.368240+00:00",
+      "updated_at": "2026-12-26T03:31:20.252576+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1410,7 +1460,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T18:30:00+00:00",
-      "updated_at": "2026-12-26T00:26:25.368253+00:00",
+      "updated_at": "2026-12-26T03:31:22.456349+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1448,7 +1498,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T18:15:00+00:00",
-      "updated_at": "2026-12-26T00:26:25.368264+00:00",
+      "updated_at": "2026-12-26T03:31:23.021578+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1487,7 +1537,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T17:26:43+00:00",
-      "updated_at": "2026-12-26T00:26:25.368279+00:00",
+      "updated_at": "2026-12-26T03:31:23.021613+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1525,7 +1575,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T16:57:57+00:00",
-      "updated_at": "2026-12-26T00:26:25.368291+00:00",
+      "updated_at": "2026-12-26T03:31:23.021627+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1564,7 +1614,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T15:46:32+00:00",
-      "updated_at": "2026-12-26T00:26:25.368304+00:00",
+      "updated_at": "2026-12-26T03:31:23.021639+00:00",
       "sources": [
         {
           "source": "Las Vegas Review-Journal",
@@ -1602,7 +1652,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T14:30:00+00:00",
-      "updated_at": "2026-12-26T00:26:25.368317+00:00",
+      "updated_at": "2026-12-26T03:31:23.021651+00:00",
       "sources": [
         {
           "source": "The Buffalo News",
@@ -1640,7 +1690,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T13:30:00+00:00",
-      "updated_at": "2026-12-26T00:26:25.368329+00:00",
+      "updated_at": "2026-12-26T03:31:23.021662+00:00",
       "sources": [
         {
           "source": "The Buffalo News",
@@ -1678,7 +1728,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T12:30:00+00:00",
-      "updated_at": "2026-12-26T00:26:25.368340+00:00",
+      "updated_at": "2026-12-26T03:31:23.021673+00:00",
       "sources": [
         {
           "source": "The Buffalo News",
@@ -1691,6 +1741,44 @@
           "title": "Clint Eastwood, Dolly Parton, more: Notable celebrity deaths of 2026",
           "url": "https://www.stltoday.com/life-entertainment/nation-world/article_8daca0ae-79eb-5c6b-a544-e8a2327a6d9f.html",
           "published_at": "2026-12-25T12:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "13443d567ed94593",
+      "signature": "13443d567ed94593",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Guest Editorial: Yes, Virginia, there is a Santa Claus",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-25T12:16:00+00:00",
+      "updated_at": "2026-12-26T03:31:23.021685+00:00",
+      "sources": [
+        {
+          "source": "The Post and Courier",
+          "title": "Guest Editorial: Yes, Virginia, there is a Santa Claus",
+          "url": "https://www.postandcourier.com/aikenstandard/opinion/editorial/guest-editorial-yes-virginia-there-is-a-santa-claus/article_fa279855-a82b-41ac-b928-cdf2bde56b73.html",
+          "published_at": "2026-12-25T12:16:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "The Editorial Board: Yes, Virginia",
+          "url": "https://buffalonews.com/opinion/editorial/article_387bdb5f-e92f-4a7b-9f9e-6eff38b7a39b.html",
+          "published_at": "2026-12-25T11:30:00+00:00"
         }
       ]
     },
@@ -1717,7 +1805,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T03:58:01+00:00",
-      "updated_at": "2026-12-26T00:26:25.368377+00:00",
+      "updated_at": "2026-12-26T03:31:23.021718+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1792,7 +1880,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T03:31:33+00:00",
-      "updated_at": "2026-12-26T00:26:25.368392+00:00",
+      "updated_at": "2026-12-26T03:31:23.021731+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1831,7 +1919,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T19:48:32+00:00",
-      "updated_at": "2026-12-26T00:26:25.368405+00:00",
+      "updated_at": "2026-12-26T03:31:23.021743+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1870,7 +1958,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T16:56:28+00:00",
-      "updated_at": "2026-12-26T00:26:25.368421+00:00",
+      "updated_at": "2026-12-26T03:31:23.021754+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1909,7 +1997,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-23T15:52:23+00:00",
-      "updated_at": "2026-12-26T00:26:25.368434+00:00",
+      "updated_at": "2026-12-26T03:31:23.021765+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1922,44 +2010,6 @@
           "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
           "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-23T11:09:01+00:00"
-        }
-      ]
-    },
-    {
-      "id": "99693f1fa6a5a109",
-      "signature": "99693f1fa6a5a109",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "US military kills two people in strike on alleged drug boat in Caribbean",
-      "source_count": 2,
-      "regions": [
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-23T13:35:13+00:00",
-      "updated_at": "2026-12-26T00:26:25.368446+00:00",
-      "sources": [
-        {
-          "source": "The Guardian World",
-          "title": "US military kills two people in strike on alleged drug boat in Caribbean",
-          "url": "https://www.theguardian.com/us-news/2026/dec/23/us-military-caribbean-drug-boat-strike-pentagon",
-          "published_at": "2026-12-23T13:35:13+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "US military kills two people in strike on alleged drug boat in Caribbean",
-          "url": "https://www.aljazeera.com/news/2026/12/23/us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-caribbean?traffic_source=rss",
-          "published_at": "2026-12-23T06:49:52+00:00"
         }
       ]
     }
