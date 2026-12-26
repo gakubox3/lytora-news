@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-26T15:20:58.162089+00:00",
+  "generated_at": "2026-12-26T18:19:43.546322+00:00",
   "api_usage": {
     "date": "2026-12-26",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 32,
+  "count": 34,
   "drafts": [
     {
       "id": "93e92343edc94df2",
@@ -22,7 +22,7 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Chad says 56 soldiers killed in Boko Haram attack",
+      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
       "source_count": 3,
       "regions": [
         "アフリカ",
@@ -33,9 +33,15 @@
         "Niger"
       ],
       "priority": true,
-      "latest_at": "2026-12-26T09:08:28+00:00",
-      "updated_at": "2026-12-26T15:20:58.161729+00:00",
+      "latest_at": "2026-12-26T15:19:58+00:00",
+      "updated_at": "2026-12-26T18:19:43.545849+00:00",
       "sources": [
+        {
+          "source": "BBC Africa",
+          "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-26T15:19:58+00:00"
+        },
         {
           "source": "Al Jazeera English",
           "title": "Chad says 56 soldiers killed in Boko Haram attack",
@@ -43,16 +49,44 @@
           "published_at": "2026-12-26T09:08:28+00:00"
         },
         {
-          "source": "BBC Africa",
-          "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-26T08:34:20+00:00"
-        },
-        {
           "source": "The Guardian World",
           "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
           "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
           "published_at": "2026-12-26T07:15:27+00:00"
+        }
+      ]
+    },
+    {
+      "id": "20d0b4fedb683475",
+      "signature": "20d0b4fedb683475",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Yemen"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-26T17:54:47+00:00",
+      "updated_at": "2026-12-26T18:19:43.545876+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+          "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+          "published_at": "2026-12-26T17:54:47+00:00"
         }
       ]
     },
@@ -80,7 +114,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T07:27:33+00:00",
-      "updated_at": "2026-12-26T15:20:58.161753+00:00",
+      "updated_at": "2026-12-26T18:19:43.545890+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -114,7 +148,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T06:13:54+00:00",
-      "updated_at": "2026-12-26T15:20:58.161770+00:00",
+      "updated_at": "2026-12-26T18:19:43.545906+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -154,7 +188,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T06:09:11+00:00",
-      "updated_at": "2026-12-26T15:20:58.161781+00:00",
+      "updated_at": "2026-12-26T18:19:43.545920+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -195,7 +229,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T00:00:00+00:00",
-      "updated_at": "2026-12-26T15:20:58.161793+00:00",
+      "updated_at": "2026-12-26T18:19:43.545931+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -237,7 +271,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-25T17:51:58+00:00",
-      "updated_at": "2026-12-26T15:20:58.161805+00:00",
+      "updated_at": "2026-12-26T18:19:43.545942+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -278,7 +312,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T18:38:02+00:00",
-      "updated_at": "2026-12-26T15:20:58.161815+00:00",
+      "updated_at": "2026-12-26T18:19:43.545962+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -323,7 +357,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T17:56:22+00:00",
-      "updated_at": "2026-12-26T15:20:58.161826+00:00",
+      "updated_at": "2026-12-26T18:19:43.545981+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -364,7 +398,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T17:38:04+00:00",
-      "updated_at": "2026-12-26T15:20:58.161835+00:00",
+      "updated_at": "2026-12-26T18:19:43.546008+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -405,7 +439,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T16:36:17+00:00",
-      "updated_at": "2026-12-26T15:20:58.161843+00:00",
+      "updated_at": "2026-12-26T18:19:43.546017+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -446,7 +480,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T16:04:11+00:00",
-      "updated_at": "2026-12-26T15:20:58.161851+00:00",
+      "updated_at": "2026-12-26T18:19:43.546027+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -492,7 +526,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T15:23:55+00:00",
-      "updated_at": "2026-12-26T15:20:58.161860+00:00",
+      "updated_at": "2026-12-26T18:19:43.546037+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -532,7 +566,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T12:35:23+00:00",
-      "updated_at": "2026-12-26T15:20:58.161869+00:00",
+      "updated_at": "2026-12-26T18:19:43.546046+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -572,7 +606,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T12:00:14+00:00",
-      "updated_at": "2026-12-26T15:20:58.161877+00:00",
+      "updated_at": "2026-12-26T18:19:43.546056+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -613,7 +647,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T11:32:38+00:00",
-      "updated_at": "2026-12-26T15:20:58.161886+00:00",
+      "updated_at": "2026-12-26T18:19:43.546076+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -653,7 +687,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T08:57:40+00:00",
-      "updated_at": "2026-12-26T15:20:58.161894+00:00",
+      "updated_at": "2026-12-26T18:19:43.546090+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -697,7 +731,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T03:25:47+00:00",
-      "updated_at": "2026-12-26T15:20:58.161902+00:00",
+      "updated_at": "2026-12-26T18:19:43.546102+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -738,7 +772,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T00:40:39+00:00",
-      "updated_at": "2026-12-26T15:20:58.161910+00:00",
+      "updated_at": "2026-12-26T18:19:43.546112+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -779,7 +813,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T22:46:32+00:00",
-      "updated_at": "2026-12-26T15:20:58.161919+00:00",
+      "updated_at": "2026-12-26T18:19:43.546121+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -819,7 +853,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T21:34:45+00:00",
-      "updated_at": "2026-12-26T15:20:58.161927+00:00",
+      "updated_at": "2026-12-26T18:19:43.546131+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -859,7 +893,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T16:38:11+00:00",
-      "updated_at": "2026-12-26T15:20:58.161935+00:00",
+      "updated_at": "2026-12-26T18:19:43.546140+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -899,7 +933,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T06:00:25+00:00",
-      "updated_at": "2026-12-26T15:20:58.161944+00:00",
+      "updated_at": "2026-12-26T18:19:43.546150+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -941,7 +975,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T00:24:28+00:00",
-      "updated_at": "2026-12-26T15:20:58.161953+00:00",
+      "updated_at": "2026-12-26T18:19:43.546160+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -982,7 +1016,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:38:10+00:00",
-      "updated_at": "2026-12-26T15:20:58.161961+00:00",
+      "updated_at": "2026-12-26T18:19:43.546169+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1024,13 +1058,64 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:11:51+00:00",
-      "updated_at": "2026-12-26T15:20:58.161969+00:00",
+      "updated_at": "2026-12-26T18:19:43.546179+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
           "title": "Houthis and Yemen government trade blame after strike kills 17",
           "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-22T17:11:51+00:00"
+        }
+      ]
+    },
+    {
+      "id": "bd51bf2220b58e38",
+      "signature": "bd51bf2220b58e38",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
+      "source_count": 3,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-26T18:03:04+00:00",
+      "updated_at": "2026-12-26T18:19:43.546202+00:00",
+      "sources": [
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
+          "url": "https://www.inquirer.com/news/nation-world/russia-ukraine-missile-attack-kyiv-christmas-truce-20261226.html",
+          "published_at": "2026-12-26T18:03:04+00:00"
+        },
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Russia pounds Kyiv with missiles just after Christmas ceasefire ends",
+          "url": "https://www.staradvertiser.com/2026/12/26/breaking-news/russia-pounds-kyiv-with-missiles-just-after-christmas-ceasefire-ends/",
+          "published_at": "2026-12-26T17:36:00+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Kyiv attacked by missiles as Christmas ceasefire ends",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss",
+          "published_at": "2026-12-26T03:26:31+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+          "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
+          "published_at": "2026-12-26T01:27:27+00:00"
         }
       ]
     },
@@ -1057,7 +1142,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-26T12:10:29+00:00",
-      "updated_at": "2026-12-26T15:20:58.161987+00:00",
+      "updated_at": "2026-12-26T18:19:43.546221+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1102,7 +1187,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-26T13:42:22+00:00",
-      "updated_at": "2026-12-26T15:20:58.162000+00:00",
+      "updated_at": "2026-12-26T18:19:43.546236+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1119,65 +1204,8 @@
       ]
     },
     {
-      "id": "d8031667fa328e2d",
-      "signature": "d8031667fa328e2d",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
-      "source_count": 2,
-      "regions": [
-        "ヨーロッパ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-26T13:05:14+00:00",
-      "updated_at": "2026-12-26T15:20:58.162023+00:00",
-      "sources": [
-        {
-          "source": "BBC Europe",
-          "title": "Russia resumes strikes across Ukraine after ceasefire ends",
-          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-26T13:05:14+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Trump welcomes Russia-Ukraine Christmas ceasefire",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss",
-          "published_at": "2026-12-25T03:58:01+00:00"
-        },
-        {
-          "source": "BBC Europe",
-          "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
-          "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-24T08:44:03+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
-          "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
-          "published_at": "2026-12-24T05:45:04+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
-          "published_at": "2026-12-23T20:45:07+00:00"
-        }
-      ]
-    },
-    {
-      "id": "fa5a7834706ad38b",
-      "signature": "fa5a7834706ad38b",
+      "id": "3ea798ecf7479a82",
+      "signature": "3ea798ecf7479a82",
       "labels": [
         "複数社一致"
       ],
@@ -1197,7 +1225,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-26T10:05:38+00:00",
-      "updated_at": "2026-12-26T15:20:58.162052+00:00",
+      "updated_at": "2026-12-26T18:19:43.546259+00:00",
       "sources": [
         {
           "source": "Honolulu Star-Advertiser",
@@ -1228,18 +1256,6 @@
           "title": "Deaths and Funerals for Saturday, December 26, 2026",
           "url": "https://www.postandcourier.com/news/obituaries/deaths-and-funerals-for-saturday-december-26-2026/article_d0b5ee05-5f2f-4ecf-b5e4-d3ca5e4ef230.html",
           "published_at": "2026-12-26T05:00:00+00:00"
-        },
-        {
-          "source": "The Post and Courier",
-          "title": "Deaths Summary for Saturday, December 26, 2026",
-          "url": "https://www.postandcourier.com/news/obituaries/deaths-summary-for-saturday-december-26-2026/article_c36fd8bf-e69a-483b-a856-ac30bd32455b.html",
-          "published_at": "2026-12-26T05:00:00+00:00"
-        },
-        {
-          "source": "The Post and Courier",
-          "title": "Dear Abby for December 26, 2026",
-          "url": "https://www.postandcourier.com/features/dear-abby-for-december-26-2026/article_02ebde5a-b839-4fba-ac97-3b9e919bbfbe.html",
-          "published_at": "2026-12-26T05:00:00+00:00"
         }
       ]
     },
@@ -1266,7 +1282,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T16:09:00+00:00",
-      "updated_at": "2026-12-26T15:20:58.162065+00:00",
+      "updated_at": "2026-12-26T18:19:43.546273+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1305,7 +1321,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T06:55:02+00:00",
-      "updated_at": "2026-12-26T15:20:58.162076+00:00",
+      "updated_at": "2026-12-26T18:19:43.546286+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1318,6 +1334,57 @@
           "title": "Peru landslide death toll jumps as rescue efforts continue",
           "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-24T13:07:54+00:00"
+        }
+      ]
+    },
+    {
+      "id": "674427063f1cb5e0",
+      "signature": "674427063f1cb5e0",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Trump welcomes Russia-Ukraine Christmas ceasefire",
+      "source_count": 2,
+      "regions": [
+        "ヨーロッパ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-25T03:58:01+00:00",
+      "updated_at": "2026-12-26T18:19:43.546306+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Trump welcomes Russia-Ukraine Christmas ceasefire",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss",
+          "published_at": "2026-12-25T03:58:01+00:00"
+        },
+        {
+          "source": "BBC Europe",
+          "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+          "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-24T08:44:03+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
+          "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
+          "published_at": "2026-12-24T05:45:04+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
+          "published_at": "2026-12-23T20:45:07+00:00"
         }
       ]
     },
@@ -1344,7 +1411,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T03:31:33+00:00",
-      "updated_at": "2026-12-26T15:20:58.162087+00:00",
+      "updated_at": "2026-12-26T18:19:43.546319+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
