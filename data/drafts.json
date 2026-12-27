@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-27T03:36:20.832730+00:00",
+  "generated_at": "2026-12-27T12:14:04.004803+00:00",
   "api_usage": {
     "date": "2026-12-27",
-    "calls": 21,
+    "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 46,
+  "count": 47,
   "drafts": [
     {
       "id": "93e92343edc94df2",
@@ -45,7 +45,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T15:19:58+00:00",
-      "updated_at": "2026-12-27T03:36:14.813315+00:00",
+      "updated_at": "2026-12-27T12:14:02.961477+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -64,6 +64,183 @@
           "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
           "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
           "published_at": "2026-12-26T07:15:27+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9b970cd2ea816f9f",
+      "signature": "9b970cd2ea816f9f",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "イスラエルがヒズボラの最高司令官殺害後、レバノンのベカーを空爆",
+      "summary_ja": "イスラエル軍がヒズボラの最高司令官を殺害した後、レバノンのベカーを攻撃したと報じられている。これを受け、ジョセフ・アウン大統領はこの攻撃を危険なエスカレーションであり、レバノンの主権に対する明白な侵害であると非難している。",
+      "check": {
+        "agreed": [
+          "イスラエルがヒズボラの最高司令官を殺害したこと",
+          "その後、イスラエルがレバノンのベカーを攻撃したこと",
+          "ジョセフ・アウン大統領が今回の攻撃を非難し、主権の侵害と指摘したこと"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "殺害されたヒズボラ最高司令官の具体的な身元や役職の詳細",
+          "攻撃による具体的な被害規模や死傷者の有無"
+        ]
+      },
+      "title": "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Lebanon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-27T11:24:35+00:00",
+      "updated_at": "2026-12-27T12:14:02.961519+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
+          "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss",
+          "published_at": "2026-12-27T11:24:35+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d48e3896c0617373",
+      "signature": "d48e3896c0617373",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Israel launches wave of attacks on eastern Lebanon’s Bekaa Valley",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Lebanon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-27T11:16:44+00:00",
+      "updated_at": "2026-12-27T12:14:04.003962+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Israel launches wave of attacks on eastern Lebanon’s Bekaa Valley",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-launches-wave-of-attacks-on-eastern-lebanons-bekaa-valley?traffic_source=rss",
+          "published_at": "2026-12-27T11:16:44+00:00"
+        }
+      ]
+    },
+    {
+      "id": "e5bd03b829d50967",
+      "signature": "e5bd03b829d50967",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Yemen gov’t forces launch air raids on Houthi targets in several provinces",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Yemen"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-27T09:41:08+00:00",
+      "updated_at": "2026-12-27T12:14:04.003996+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Yemen gov’t forces launch air raids on Houthi targets in several provinces",
+          "url": "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces?traffic_source=rss",
+          "published_at": "2026-12-27T09:41:08+00:00"
+        }
+      ]
+    },
+    {
+      "id": "fe3835d6f823dc09",
+      "signature": "fe3835d6f823dc09",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Lebanon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-27T09:15:20+00:00",
+      "updated_at": "2026-12-27T12:14:04.004013+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
+          "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss",
+          "published_at": "2026-12-27T09:15:20+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ed03de86de3127b9",
+      "signature": "ed03de86de3127b9",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
+      "source_count": 1,
+      "regions": [
+        "アフリカ"
+      ],
+      "countries": [
+        "Cameroon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-27T07:26:19+00:00",
+      "updated_at": "2026-12-27T12:14:04.004032+00:00",
+      "sources": [
+        {
+          "source": "BBC Africa",
+          "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
+          "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-27T07:26:19+00:00"
         }
       ]
     },
@@ -91,7 +268,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T03:21:40+00:00",
-      "updated_at": "2026-12-27T03:36:14.813358+00:00",
+      "updated_at": "2026-12-27T12:14:04.004047+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -125,7 +302,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T03:11:59+00:00",
-      "updated_at": "2026-12-27T03:36:15.723513+00:00",
+      "updated_at": "2026-12-27T12:14:04.004071+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -172,7 +349,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T01:53:44+00:00",
-      "updated_at": "2026-12-27T03:36:16.280781+00:00",
+      "updated_at": "2026-12-27T12:14:04.004085+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -213,7 +390,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T19:31:34+00:00",
-      "updated_at": "2026-12-27T03:36:17.605011+00:00",
+      "updated_at": "2026-12-27T12:14:04.004128+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -254,7 +431,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T17:54:47+00:00",
-      "updated_at": "2026-12-27T03:36:17.605044+00:00",
+      "updated_at": "2026-12-27T12:14:04.004146+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -294,7 +471,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T07:27:33+00:00",
-      "updated_at": "2026-12-27T03:36:17.605058+00:00",
+      "updated_at": "2026-12-27T12:14:04.004160+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -338,7 +515,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T06:13:54+00:00",
-      "updated_at": "2026-12-27T03:36:17.605080+00:00",
+      "updated_at": "2026-12-27T12:14:04.004180+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -384,7 +561,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T06:09:11+00:00",
-      "updated_at": "2026-12-27T03:36:17.605094+00:00",
+      "updated_at": "2026-12-27T12:14:04.004195+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -425,7 +602,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T00:00:00+00:00",
-      "updated_at": "2026-12-27T03:36:18.375771+00:00",
+      "updated_at": "2026-12-27T12:14:04.004208+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -467,7 +644,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-25T17:51:58+00:00",
-      "updated_at": "2026-12-27T03:36:18.375803+00:00",
+      "updated_at": "2026-12-27T12:14:04.004221+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -508,7 +685,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T18:38:02+00:00",
-      "updated_at": "2026-12-27T03:36:18.375816+00:00",
+      "updated_at": "2026-12-27T12:14:04.004236+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -553,7 +730,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T17:56:22+00:00",
-      "updated_at": "2026-12-27T03:36:18.375829+00:00",
+      "updated_at": "2026-12-27T12:14:04.004251+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -594,7 +771,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T17:38:04+00:00",
-      "updated_at": "2026-12-27T03:36:18.375840+00:00",
+      "updated_at": "2026-12-27T12:14:04.004264+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -635,7 +812,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T16:36:17+00:00",
-      "updated_at": "2026-12-27T03:36:18.375852+00:00",
+      "updated_at": "2026-12-27T12:14:04.004277+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -676,7 +853,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T16:04:11+00:00",
-      "updated_at": "2026-12-27T03:36:18.375864+00:00",
+      "updated_at": "2026-12-27T12:14:04.004291+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -722,7 +899,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T15:23:55+00:00",
-      "updated_at": "2026-12-27T03:36:18.375875+00:00",
+      "updated_at": "2026-12-27T12:14:04.004304+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -762,7 +939,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T12:35:23+00:00",
-      "updated_at": "2026-12-27T03:36:18.375887+00:00",
+      "updated_at": "2026-12-27T12:14:04.004318+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -802,7 +979,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T12:00:14+00:00",
-      "updated_at": "2026-12-27T03:36:18.375898+00:00",
+      "updated_at": "2026-12-27T12:14:04.004347+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -843,7 +1020,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T11:32:38+00:00",
-      "updated_at": "2026-12-27T03:36:18.375908+00:00",
+      "updated_at": "2026-12-27T12:14:04.004367+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -883,98 +1060,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T08:57:40+00:00",
-      "updated_at": "2026-12-27T03:36:18.375919+00:00",
+      "updated_at": "2026-12-27T12:14:04.004382+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Death toll from Nepal flood disaster rises to 4,568",
           "url": "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568?traffic_source=rss",
           "published_at": "2026-12-24T08:57:40+00:00"
-        }
-      ]
-    },
-    {
-      "id": "3b667119cf3fec69",
-      "signature": "3b667119cf3fec69",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "エルニーニョ現象による大雨でボリビアの家屋が洪水被害",
-      "summary_ja": "ボリビアのラ・ホヤ地域において、川の氾濫により住民らが泥やがれきの中を捜索していると報じられている。この災害はエルニーニョ現象による大雨が原因であるとされている。洪水により家屋が破壊されるなどの被害が出ている。",
-      "check": {
-        "agreed": [
-          "ボリビアで洪水が発生したこと",
-          "ラ・ホヤ地域が影響を受けたこと",
-          "川が氾濫したこと",
-          "エルニーニョ現象による大雨が関連していること",
-          "住民が泥やがれきの中で捜索を行っていること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "被害を受けた家屋の正確な棟数",
-          "負傷者や行方不明者などの人的被害の有無",
-          "洪水発生の正確な日時"
-        ]
-      },
-      "title": "Bolivia floods destroy homes as El Nino brings heavy rains",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Bolivia"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-24T03:25:47+00:00",
-      "updated_at": "2026-12-27T03:36:18.375929+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Bolivia floods destroy homes as El Nino brings heavy rains",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-bolivia-floods-el-nino-la-joya?traffic_source=rss",
-          "published_at": "2026-12-24T03:25:47+00:00"
-        }
-      ]
-    },
-    {
-      "id": "ae109f188e272e19",
-      "signature": "ae109f188e272e19",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "キャサリン・ポラード氏が国連の暫定トップに就任、初の女性指導者に",
-      "summary_ja": "国連は、ガイアナ出身のキャサリン・ポラード氏を暫定の事務総長に任命した。これにより、同氏は国連を率いる初の女性となった。",
-      "check": {
-        "agreed": [
-          "キャサリン・ポラード氏が国連の暫定事務総長に任命された点",
-          "同氏がガイアナ出身である点",
-          "女性として初めて国連のトップに就任した点"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "今後の正式な後任選びのスケジュールや選考プロセス",
-          "任命の背景にある具体的な経緯や周囲の反応"
-        ]
-      },
-      "title": "Catherine Pollard becomes first woman to lead UN on interim basis",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Guyana"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-24T00:40:39+00:00",
-      "updated_at": "2026-12-27T03:36:18.375939+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Catherine Pollard becomes first woman to lead UN on interim basis",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss",
-          "published_at": "2026-12-24T00:40:39+00:00"
         }
       ]
     },
@@ -1009,7 +1101,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T22:46:32+00:00",
-      "updated_at": "2026-12-27T03:36:18.375949+00:00",
+      "updated_at": "2026-12-27T12:14:04.004395+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1049,7 +1141,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T06:00:25+00:00",
-      "updated_at": "2026-12-27T03:36:18.375959+00:00",
+      "updated_at": "2026-12-27T12:14:04.004409+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1091,7 +1183,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T00:24:28+00:00",
-      "updated_at": "2026-12-27T03:36:18.375970+00:00",
+      "updated_at": "2026-12-27T12:14:04.004422+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1132,7 +1224,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:38:10+00:00",
-      "updated_at": "2026-12-27T03:36:18.375979+00:00",
+      "updated_at": "2026-12-27T12:14:04.004435+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1174,7 +1266,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:11:51+00:00",
-      "updated_at": "2026-12-27T03:36:18.375989+00:00",
+      "updated_at": "2026-12-27T12:14:04.004448+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1185,69 +1277,46 @@
       ]
     },
     {
-      "id": "46a58662fd4c3627",
-      "signature": "46a58662fd4c3627",
+      "id": "a586a8c3e5e56205",
+      "signature": "a586a8c3e5e56205",
       "labels": [
-        "複数社一致",
-        "食い違いあり"
+        "複数社一致"
       ],
-      "check_status": "gemini",
-      "headline_ja": "クリスマス休戦終了後、ロシアがキーウをミサイル攻撃",
-      "summary_ja": "ロシアとウクライナの間におけるクリスマス休戦が終了した後、キーウがミサイルやドローンによる攻撃を受けた。この攻撃により、死者や負傷者が発生し、インフラ施設にも影響が出たと報じられている。また、フィンランドによるロシア軍機の領空侵犯の疑いについても言及されている。休戦期間中の違反をめぐっては、双方が非難を行っていた。",
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
       "check": {
-        "agreed": [
-          "クリスマス休戦が終了した直後、キーウがロシアのミサイル攻撃を受けた",
-          "攻撃により死者やインフラへの被害が発生した"
-        ],
-        "discrepancies": [
-          "負傷者の人数やインフラ被害の詳細な状況について媒体ごとに記載の有無や差がある",
-          "フィンランドの領空侵犯疑惑など、一部の周辺情報について媒体ごとに言及が異なる"
-        ],
-        "unconfirmed": [
-          "休戦期間中の実際の違反状況の全容",
-          "ロシア軍機の領空侵犯疑惑の正確な事実関係"
-        ]
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
       },
-      "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
-      "source_count": 4,
+      "title": "These are the 15 best books of 2026, ranked",
+      "source_count": 3,
       "regions": [
-        "アメリカ",
-        "世界"
+        "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-26T22:20:04+00:00",
-      "updated_at": "2026-12-27T03:36:18.376021+00:00",
+      "latest_at": "2026-12-27T10:00:00+00:00",
+      "updated_at": "2026-12-27T12:14:04.004476+00:00",
       "sources": [
         {
-          "source": "Anchorage Daily News",
-          "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
-          "url": "https://www.adn.com/nation-world/2026/12/26/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1/",
-          "published_at": "2026-12-26T22:20:04+00:00"
+          "source": "The Post and Courier",
+          "title": "These are the 15 best books of 2026, ranked",
+          "url": "https://www.postandcourier.com/features/book_reviews/these-are-the-15-best-books-of-2026-ranked/article_f1e80f17-d461-45db-b0e9-d6a7f7a7abbd.html",
+          "published_at": "2026-12-27T10:00:00+00:00"
         },
         {
-          "source": "The Philadelphia Inquirer",
-          "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
-          "url": "https://www.inquirer.com/news/nation-world/russia-ukraine-missile-attack-kyiv-christmas-truce-20261226.html",
-          "published_at": "2026-12-26T18:03:04+00:00"
+          "source": "St. Louis Post-Dispatch",
+          "title": "These are the 15 best books of 2026, ranked",
+          "url": "https://www.stltoday.com/life-entertainment/nation-world/books/article_38fe8d79-7ad2-50f3-b3f6-b99b3f3be21c.html",
+          "published_at": "2026-12-26T20:30:00+00:00"
         },
         {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Russia bombards Kyiv with missiles just after Christmas ceasefire ends",
-          "url": "https://www.staradvertiser.com/2026/12/26/breaking-news/russia-pounds-kyiv-with-missiles-just-after-christmas-ceasefire-ends/",
-          "published_at": "2026-12-26T17:36:00+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Kyiv attacked by missiles as Christmas ceasefire ends",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss",
-          "published_at": "2026-12-26T03:26:31+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
-          "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
-          "published_at": "2026-12-26T01:27:27+00:00"
+          "source": "The Buffalo News",
+          "title": "These are the 15 best books of 2026, ranked",
+          "url": "https://buffalonews.com/life-entertainment/nation-world/books/article_11e94716-f2cc-50ae-8dfa-6d73c182d1d2.html",
+          "published_at": "2026-12-26T20:30:00+00:00"
         }
       ]
     },
@@ -1285,7 +1354,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-26T12:10:29+00:00",
-      "updated_at": "2026-12-27T03:36:19.580624+00:00",
+      "updated_at": "2026-12-27T12:14:04.004503+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1304,6 +1373,107 @@
           "title": "At least 14 die in retirement home fire in Brazil",
           "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
           "published_at": "2026-12-26T05:27:33+00:00"
+        }
+      ]
+    },
+    {
+      "id": "23580043da16acf2",
+      "signature": "23580043da16acf2",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Scoreboard – Dec. 27, 2026",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-27T10:05:47+00:00",
+      "updated_at": "2026-12-27T12:14:04.004540+00:00",
+      "sources": [
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Scoreboard – Dec. 27, 2026",
+          "url": "https://www.staradvertiser.com/2026/12/27/sports/scoreboard-dec-27-2026/",
+          "published_at": "2026-12-27T10:05:47+00:00"
+        },
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Television and radio – Dec. 27, 2026",
+          "url": "https://www.staradvertiser.com/2026/12/27/sports/television-and-radio-dec-27-2026/",
+          "published_at": "2026-12-27T10:05:42+00:00"
+        },
+        {
+          "source": "The Post and Courier",
+          "title": "Horoscope for Sunday, December 27, 2026",
+          "url": "https://www.postandcourier.com/features/horoscope-for-sunday-december-27-2026/article_96a11bb2-b949-4e0a-80e6-691cacfe2f5c.html",
+          "published_at": "2026-12-27T10:00:00+00:00"
+        },
+        {
+          "source": "The Post and Courier",
+          "title": "Today in history: December 27",
+          "url": "https://www.postandcourier.com/to-edit/today-in-history-december-27/article_268c3190-8555-4289-98f6-37ab73c358e7.html",
+          "published_at": "2026-12-27T10:00:00+00:00"
+        },
+        {
+          "source": "The Post and Courier",
+          "title": "Today in history: December 27 (copy)",
+          "url": "https://www.postandcourier.com/aikenstandard/zz_print_only/today-in-history-december-27-copy/article_e484081a-67e6-4bc4-b250-911a7836dece.html",
+          "published_at": "2026-12-27T10:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c2721d1dacf55bd9",
+      "signature": "c2721d1dacf55bd9",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-26T22:20:04+00:00",
+      "updated_at": "2026-12-27T12:14:04.004566+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
+          "url": "https://www.adn.com/nation-world/2026/12/26/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1/",
+          "published_at": "2026-12-26T22:20:04+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Kyiv attacked by missiles as Christmas ceasefire ends",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss",
+          "published_at": "2026-12-26T03:26:31+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+          "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
+          "published_at": "2026-12-26T01:27:27+00:00"
         }
       ]
     },
@@ -1329,7 +1499,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-26T21:30:00+00:00",
-      "updated_at": "2026-12-27T03:36:20.832488+00:00",
+      "updated_at": "2026-12-27T12:14:04.004585+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1368,7 +1538,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-26T21:27:00+00:00",
-      "updated_at": "2026-12-27T03:36:20.832528+00:00",
+      "updated_at": "2026-12-27T12:14:04.004607+00:00",
       "sources": [
         {
           "source": "Honolulu Star-Advertiser",
@@ -1413,7 +1583,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-26T20:48:04+00:00",
-      "updated_at": "2026-12-27T03:36:20.832545+00:00",
+      "updated_at": "2026-12-27T12:14:04.004626+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1426,44 +1596,6 @@
           "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
           "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss",
           "published_at": "2026-12-26T16:39:26+00:00"
-        }
-      ]
-    },
-    {
-      "id": "4774012d931c2b6d",
-      "signature": "4774012d931c2b6d",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "These are the 15 best books of 2026, ranked",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-26T20:30:00+00:00",
-      "updated_at": "2026-12-27T03:36:20.832561+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "These are the 15 best books of 2026, ranked",
-          "url": "https://www.stltoday.com/life-entertainment/nation-world/books/article_38fe8d79-7ad2-50f3-b3f6-b99b3f3be21c.html",
-          "published_at": "2026-12-26T20:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "These are the 15 best books of 2026, ranked",
-          "url": "https://buffalonews.com/life-entertainment/nation-world/books/article_11e94716-f2cc-50ae-8dfa-6d73c182d1d2.html",
-          "published_at": "2026-12-26T20:30:00+00:00"
         }
       ]
     },
@@ -1489,7 +1621,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-26T20:20:01+00:00",
-      "updated_at": "2026-12-27T03:36:20.832574+00:00",
+      "updated_at": "2026-12-27T12:14:04.004644+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1502,44 +1634,6 @@
           "title": "In recent immigration surge, data shows a dramatic shift to more women and children",
           "url": "https://www.inquirer.com/news/nation-world/immigration-women-children-asylum-guatemala-oklahoma-city-biden-trump-20261226.html",
           "published_at": "2026-12-26T18:59:09+00:00"
-        }
-      ]
-    },
-    {
-      "id": "f58ef2fa1d0ac217",
-      "signature": "f58ef2fa1d0ac217",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "1 dead in Winterport boat fire",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-26T20:11:35+00:00",
-      "updated_at": "2026-12-27T03:36:20.832589+00:00",
-      "sources": [
-        {
-          "source": "Portland Press Herald",
-          "title": "1 dead in Winterport boat fire",
-          "url": "https://www.pressherald.com/2026/12/26/1-dead-in-winterport-boat-fire/",
-          "published_at": "2026-12-26T20:11:35+00:00"
-        },
-        {
-          "source": "Bangor Daily News",
-          "title": "Man found dead after sailboat fire in Winterport",
-          "url": "https://www.bangordailynews.com/2026/12/26/midcoast/midcoast-police-courts/man-dead-sailboat-fire-winterport/",
-          "published_at": "2026-12-26T17:32:00+00:00"
         }
       ]
     },
@@ -1565,7 +1659,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-26T19:30:00+00:00",
-      "updated_at": "2026-12-27T03:36:20.832602+00:00",
+      "updated_at": "2026-12-27T12:14:04.004662+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1603,7 +1697,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-26T18:47:07+00:00",
-      "updated_at": "2026-12-27T03:36:20.832616+00:00",
+      "updated_at": "2026-12-27T12:14:04.004680+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1641,7 +1735,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-26T18:30:00+00:00",
-      "updated_at": "2026-12-27T03:36:20.832629+00:00",
+      "updated_at": "2026-12-27T12:14:04.004698+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1654,82 +1748,6 @@
           "title": "He found his biological family with a DNA test. What he wants you to know",
           "url": "https://buffalonews.com/life-entertainment/nation-world/article_053cd97a-b8ef-5da7-8328-7c99dacc0a95.html",
           "published_at": "2026-12-26T18:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "584583bfdb2ab2e9",
-      "signature": "584583bfdb2ab2e9",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Cardinal Justin Rigali, former archbishop of St. Louis, dies at 91",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-26T16:28:00+00:00",
-      "updated_at": "2026-12-27T03:36:20.832643+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Cardinal Justin Rigali, former archbishop of St. Louis, dies at 91",
-          "url": "https://www.stltoday.com/news/local/metro/article_66beb1aa-e9e6-11ed-8b86-2315bc092504.html",
-          "published_at": "2026-12-26T16:28:00+00:00"
-        },
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Cardinal Justin Rigali, former archbishop of Philadelphia and St. Louis, and longtime papal assistant, has died",
-          "url": "https://www.inquirer.com/obituaries/cardinal-justin-francis-rigali-obituary-archbishop-philadelphia-st-louis-catholic-20261226.html",
-          "published_at": "2026-12-26T14:45:37+00:00"
-        }
-      ]
-    },
-    {
-      "id": "4c8c9a65998fd6ff",
-      "signature": "4c8c9a65998fd6ff",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Why voters in this California city doubled its soda tax",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-26T14:30:00+00:00",
-      "updated_at": "2026-12-27T03:36:20.832656+00:00",
-      "sources": [
-        {
-          "source": "The Buffalo News",
-          "title": "Why voters in this California city doubled its soda tax",
-          "url": "https://buffalonews.com/life-entertainment/nation-world/wellness/article_75d65347-307a-5ddf-ba13-751f70c20a91.html",
-          "published_at": "2026-12-26T14:30:00+00:00"
-        },
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Why voters in this California city doubled its soda tax",
-          "url": "https://www.stltoday.com/life-entertainment/nation-world/wellness/article_ea6f2ac9-a6cf-578d-974a-1c0fc1ed37b5.html",
-          "published_at": "2026-12-26T14:30:00+00:00"
         }
       ]
     },
@@ -1756,7 +1774,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-26T13:42:22+00:00",
-      "updated_at": "2026-12-27T03:36:20.832671+00:00",
+      "updated_at": "2026-12-27T12:14:04.004721+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1795,7 +1813,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T16:09:00+00:00",
-      "updated_at": "2026-12-27T03:36:20.832685+00:00",
+      "updated_at": "2026-12-27T12:14:04.004740+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1834,7 +1852,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T06:55:02+00:00",
-      "updated_at": "2026-12-27T03:36:20.832700+00:00",
+      "updated_at": "2026-12-27T12:14:04.004757+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1873,7 +1891,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T03:58:01+00:00",
-      "updated_at": "2026-12-27T03:36:20.832713+00:00",
+      "updated_at": "2026-12-27T12:14:04.004781+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1912,7 +1930,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T03:31:33+00:00",
-      "updated_at": "2026-12-27T03:36:20.832726+00:00",
+      "updated_at": "2026-12-27T12:14:04.004799+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
