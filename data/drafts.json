@@ -1,26 +1,37 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-26T21:20:34.936796+00:00",
+  "generated_at": "2026-12-27T00:21:34.313180+00:00",
   "api_usage": {
-    "date": "2026-12-26",
-    "calls": 24,
+    "date": "2026-12-27",
+    "calls": 8,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 42,
+  "count": 45,
   "drafts": [
     {
       "id": "93e92343edc94df2",
       "signature": "93e92343edc94df2",
       "labels": [
-        "複数社一致"
+        "複数社一致",
+        "食い違いあり"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "ボコ・ハラムの攻撃によりチャド兵56人が死亡と軍が発表",
+      "summary_ja": "チャド軍のパトロール部隊がボコ・ハラムの攻撃を受け、兵士56人が死亡したと伝えられている。この衝突はチャド湖地域で発生した。軍によると、戦闘の中でボコ・ハラム側の戦闘員も多数死亡したという。この事件は、西アフリカ諸国におけるジハーディストによる暴力の再燃の中で起きたと報じられている。",
       "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
+        "agreed": [
+          "ボコ・ハラムの攻撃によりチャドの兵士56人が死亡した",
+          "事件はチャド湖地域で発生した",
+          "チャド軍が発表を行った"
+        ],
+        "discrepancies": [
+          "Al JazeeraおよびThe Guardianがボコ・ハラム側の戦闘員約200人が死亡したと報じている一方、BBC Africaの概要にはその言及がない",
+          "The Guardianは負傷者が145人である点や、衝突が金曜日遅くに発生しその1日後に発表された点、地域がナイジェリアやカメルーンなどにまたがる湿地帯である旨を詳細に伝えている"
+        ],
+        "unconfirmed": [
+          "ボコ・ハラム側の正確な被害人数",
+          "負傷者の詳細な人数や被害の全貌"
+        ]
       },
       "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
       "source_count": 3,
@@ -34,7 +45,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T15:19:58+00:00",
-      "updated_at": "2026-12-26T21:20:34.936136+00:00",
+      "updated_at": "2026-12-27T00:21:15.039926+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -57,18 +68,64 @@
       ]
     },
     {
+      "id": "c46919f305dd235e",
+      "signature": "c46919f305dd235e",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "イスラエルがレバノンでヒズボラの参謀長を標的にしたと発表",
+      "summary_ja": "イスラエルがレバノンにおいてヒズボラの参謀長を標的にしたと発表したことが報じられている。この出来事は2026年12月26日に公開されたニュースで伝えられた。現時点ではイスラエル側の発表に基づいた内容となっており、その他の詳細や他メディアとの比較情報は限られている。",
+      "check": {
+        "agreed": [
+          "イスラエルがレバノンでヒズボラの参謀長を標的にしたと主張している点"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "標的とされた人物の安否や攻撃による被害の全容",
+          "他メディアによる独自検証や反証の有無"
+        ]
+      },
+      "title": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Lebanon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-26T21:37:24+00:00",
+      "updated_at": "2026-12-27T00:21:18.991913+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
+          "published_at": "2026-12-26T21:37:24+00:00"
+        }
+      ]
+    },
+    {
       "id": "df9a1ae0b664d7e6",
       "signature": "df9a1ae0b664d7e6",
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "パラグアイ、エルニーニョ現象による洪水予想を受け町の住民に避難を呼びかけ",
+      "summary_ja": "強力なエルニーニョ現象がラテンアメリカ全域で極端な気象や洪水をもたらし続けている。これを受けて、パラグアイ当局は洪水が予想される町の住民に対して自発的な避難を発表した。この措置は、継続する悪天候への対応の一環として報じられている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "パラグアイで町からの避難が発表されたこと",
+          "避難が自発的なものであること",
+          "エルニーニョ現象による極端な気象や食い違いのない洪水が背景にあること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "避難対象となった具体的な町の名称や人口規模",
+          "避難の具体的な期限や対象人数"
+        ]
       },
       "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
       "source_count": 1,
@@ -80,7 +137,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T19:31:34+00:00",
-      "updated_at": "2026-12-26T21:20:34.936169+00:00",
+      "updated_at": "2026-12-27T00:21:22.052977+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -96,13 +153,20 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "イエメンの戦闘激化に伴い、リヤドでのミサイル残骸により女性2人が死亡",
+      "summary_ja": "イエメンでの戦闘が再び激化し人道危機が深まる中、サウジアラビアのリヤドにおいてミサイルの残骸により女性2人が死亡したと報じられている。これは10月以降、リヤドで初めての紛争関連の死者とされる。報道された事象はこの点に限定されている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "ミサイルの残骸によりリヤドで女性2人が死亡した点",
+          "10月以降リヤドでは初の紛争関連の死者である点",
+          "イエメンでの戦闘が激化し人道危機が深まっている点"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "ミサイルの発射元や所属に関する詳細",
+          "死亡した女性2人の身元や状況に関する詳細な背景"
+        ]
       },
       "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
       "source_count": 1,
@@ -114,7 +178,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T17:54:47+00:00",
-      "updated_at": "2026-12-26T21:20:34.936186+00:00",
+      "updated_at": "2026-12-27T00:21:25.424631+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -130,13 +194,19 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "エクアドルの土砂崩れで少なくとも17人が死亡、ペルーの死者も70人超に",
+      "summary_ja": "エルニーニョ現象に関連した大雨により、ラテンアメリカ各地で気象災害が発生している。エクアドルでは激しい雨による土砂崩れで少なくとも17人が死亡した。一方、ペルーでも泥流災害により死者が73人に増加した。今回のエルニーニョは数十年ぶり、あるいはそれ以上の強力な規模となっている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "エルニーニョに関連する気象災害がラテンアメリカで発生している点",
+          "エクアドルで大雨による土砂崩れが発生し、少なくとも17人が死亡した点",
+          "ペルーでも泥流により死者数が70人を超えている点"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "災害の最終的な被害規模や今後の天候への影響について"
+        ]
       },
       "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
       "source_count": 1,
@@ -148,7 +218,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T07:27:33+00:00",
-      "updated_at": "2026-12-26T21:20:34.936202+00:00",
+      "updated_at": "2026-12-27T00:21:29.634945+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -162,15 +232,25 @@
       "id": "b851c2977773c2ec",
       "signature": "b851c2977773c2ec",
       "labels": [
-        "単独報道"
+        "単独報道",
+        "食い違いあり"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "エクアドルで地滑りと洪水により17人が死亡",
+      "summary_ja": "エルニーニョ現象に伴う全国的な緊急事態の中、エクアドル北部で地滑りや洪水が発生した。この災害により、これまでに17人が死亡したと報じられている。死者はエスメラルダス県の2つのカントンで発生したと、エクアドルの大臣が言及している。",
       "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
+        "agreed": [
+          "エクアドルで地滑りと洪水が発生したこと",
+          "死者数が17人であること",
+          "エルニーニョに関連していること"
+        ],
+        "discrepancies": [
+          "発生場所について、一方は「北部エクアドル」とし、もう一方は「エスメラルダス県の2つのカントン」とより詳細に伝えている点"
+        ],
+        "unconfirmed": [
+          "17人以外の死傷者や行方不明者の有無",
+          "具体的な被害の全容やインフラへの影響"
+        ]
       },
       "title": "17 people killed in landslides and floods in Ecuador",
       "source_count": 1,
@@ -182,7 +262,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T06:13:54+00:00",
-      "updated_at": "2026-12-26T21:20:34.936223+00:00",
+      "updated_at": "2026-12-27T00:21:30.838939+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -222,7 +302,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T06:09:11+00:00",
-      "updated_at": "2026-12-26T21:20:34.936238+00:00",
+      "updated_at": "2026-12-27T00:21:34.312764+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -263,7 +343,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T00:00:00+00:00",
-      "updated_at": "2026-12-26T21:20:34.936251+00:00",
+      "updated_at": "2026-12-27T00:21:34.312796+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -305,7 +385,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-25T17:51:58+00:00",
-      "updated_at": "2026-12-26T21:20:34.936284+00:00",
+      "updated_at": "2026-12-27T00:21:34.312808+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -346,7 +426,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T18:38:02+00:00",
-      "updated_at": "2026-12-26T21:20:34.936301+00:00",
+      "updated_at": "2026-12-27T00:21:34.312816+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -391,7 +471,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T17:56:22+00:00",
-      "updated_at": "2026-12-26T21:20:34.936315+00:00",
+      "updated_at": "2026-12-27T00:21:34.312824+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -432,7 +512,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T17:38:04+00:00",
-      "updated_at": "2026-12-26T21:20:34.936327+00:00",
+      "updated_at": "2026-12-27T00:21:34.312832+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -473,7 +553,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T16:36:17+00:00",
-      "updated_at": "2026-12-26T21:20:34.936340+00:00",
+      "updated_at": "2026-12-27T00:21:34.312839+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -514,7 +594,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T16:04:11+00:00",
-      "updated_at": "2026-12-26T21:20:34.936352+00:00",
+      "updated_at": "2026-12-27T00:21:34.312847+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -560,7 +640,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T15:23:55+00:00",
-      "updated_at": "2026-12-26T21:20:34.936364+00:00",
+      "updated_at": "2026-12-27T00:21:34.312854+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -600,7 +680,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T12:35:23+00:00",
-      "updated_at": "2026-12-26T21:20:34.936376+00:00",
+      "updated_at": "2026-12-27T00:21:34.312862+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -640,7 +720,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T12:00:14+00:00",
-      "updated_at": "2026-12-26T21:20:34.936388+00:00",
+      "updated_at": "2026-12-27T00:21:34.312870+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -681,7 +761,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T11:32:38+00:00",
-      "updated_at": "2026-12-26T21:20:34.936400+00:00",
+      "updated_at": "2026-12-27T00:21:34.312878+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -721,7 +801,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T08:57:40+00:00",
-      "updated_at": "2026-12-26T21:20:34.936416+00:00",
+      "updated_at": "2026-12-27T00:21:34.312885+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -765,7 +845,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T03:25:47+00:00",
-      "updated_at": "2026-12-26T21:20:34.936428+00:00",
+      "updated_at": "2026-12-27T00:21:34.312892+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -806,7 +886,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T00:40:39+00:00",
-      "updated_at": "2026-12-26T21:20:34.936439+00:00",
+      "updated_at": "2026-12-27T00:21:34.312900+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -847,7 +927,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T22:46:32+00:00",
-      "updated_at": "2026-12-26T21:20:34.936451+00:00",
+      "updated_at": "2026-12-27T00:21:34.312908+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -887,7 +967,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T21:34:45+00:00",
-      "updated_at": "2026-12-26T21:20:34.936462+00:00",
+      "updated_at": "2026-12-27T00:21:34.312916+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -927,7 +1007,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T06:00:25+00:00",
-      "updated_at": "2026-12-26T21:20:34.936474+00:00",
+      "updated_at": "2026-12-27T00:21:34.312924+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -969,7 +1049,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T00:24:28+00:00",
-      "updated_at": "2026-12-26T21:20:34.936486+00:00",
+      "updated_at": "2026-12-27T00:21:34.312932+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1010,7 +1090,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:38:10+00:00",
-      "updated_at": "2026-12-26T21:20:34.936497+00:00",
+      "updated_at": "2026-12-27T00:21:34.312939+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1052,7 +1132,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:11:51+00:00",
-      "updated_at": "2026-12-26T21:20:34.936510+00:00",
+      "updated_at": "2026-12-27T00:21:34.312947+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1063,8 +1143,8 @@
       ]
     },
     {
-      "id": "bd51bf2220b58e38",
-      "signature": "bd51bf2220b58e38",
+      "id": "46a58662fd4c3627",
+      "signature": "46a58662fd4c3627",
       "labels": [
         "複数社一致"
       ],
@@ -1077,16 +1157,22 @@
         "unconfirmed": []
       },
       "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
-      "source_count": 3,
+      "source_count": 4,
       "regions": [
         "アメリカ",
         "世界"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-26T18:03:04+00:00",
-      "updated_at": "2026-12-26T21:20:34.936537+00:00",
+      "latest_at": "2026-12-26T22:20:04+00:00",
+      "updated_at": "2026-12-27T00:21:34.312972+00:00",
       "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
+          "url": "https://www.adn.com/nation-world/2026/12/26/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1/",
+          "published_at": "2026-12-26T22:20:04+00:00"
+        },
         {
           "source": "The Philadelphia Inquirer",
           "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
@@ -1136,7 +1222,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-26T12:10:29+00:00",
-      "updated_at": "2026-12-26T21:20:34.936559+00:00",
+      "updated_at": "2026-12-27T00:21:34.312988+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1155,6 +1241,89 @@
           "title": "At least 14 die in retirement home fire in Brazil",
           "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
           "published_at": "2026-12-26T05:27:33+00:00"
+        }
+      ]
+    },
+    {
+      "id": "bdfb52db7d3c8e3e",
+      "signature": "bdfb52db7d3c8e3e",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "NFL and NBA continue their Christmas TV battle. Who is winning?",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-26T21:30:00+00:00",
+      "updated_at": "2026-12-27T00:21:34.313001+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "NFL and NBA continue their Christmas TV battle. Who is winning?",
+          "url": "https://www.stltoday.com/sports/professional/nba/article_b69b1f18-7568-596d-874a-c69e7d99a581.html",
+          "published_at": "2026-12-26T21:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "NFL and NBA continue their Christmas TV battle. Who is winning?",
+          "url": "https://buffalonews.com/sports/professional/nba/article_8196fa9b-eaf2-5fa9-9070-0354b3d30a5e.html",
+          "published_at": "2026-12-26T21:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "0f220c52c59432f6",
+      "signature": "0f220c52c59432f6",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "U.S. warship spotted off Cuba as fears of military strike mount",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-26T21:27:00+00:00",
+      "updated_at": "2026-12-27T00:21:34.313014+00:00",
+      "sources": [
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "U.S. warship spotted off Cuba as fears of military strike mount",
+          "url": "https://www.staradvertiser.com/2026/12/26/breaking-news/u-s-warship-spotted-off-cuba-as-fears-of-military-strike-mount/",
+          "published_at": "2026-12-26T21:27:00+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "US warship spotted near Cuba as military tensions escalate",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss",
+          "published_at": "2026-12-26T05:16:38+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "US warship spotted off Cuban coast as fears of strike grow",
+          "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow?traffic_source=rss",
+          "published_at": "2026-12-26T02:38:16+00:00"
         }
       ]
     },
@@ -1181,7 +1350,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-26T20:48:04+00:00",
-      "updated_at": "2026-12-26T21:20:34.936576+00:00",
+      "updated_at": "2026-12-27T00:21:34.313027+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1219,7 +1388,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-26T20:30:00+00:00",
-      "updated_at": "2026-12-26T21:20:34.936592+00:00",
+      "updated_at": "2026-12-27T00:21:34.313038+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1257,7 +1426,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-26T20:20:01+00:00",
-      "updated_at": "2026-12-26T21:20:34.936607+00:00",
+      "updated_at": "2026-12-27T00:21:34.313049+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1295,7 +1464,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-26T19:30:00+00:00",
-      "updated_at": "2026-12-26T21:20:34.936623+00:00",
+      "updated_at": "2026-12-27T00:21:34.313059+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1333,7 +1502,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-26T18:47:07+00:00",
-      "updated_at": "2026-12-26T21:20:34.936638+00:00",
+      "updated_at": "2026-12-27T00:21:34.313069+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1371,7 +1540,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-26T18:30:00+00:00",
-      "updated_at": "2026-12-26T21:20:34.936655+00:00",
+      "updated_at": "2026-12-27T00:21:34.313078+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1410,7 +1579,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-26T16:48:08+00:00",
-      "updated_at": "2026-12-26T21:20:34.936674+00:00",
+      "updated_at": "2026-12-27T00:21:34.313104+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1448,7 +1617,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-26T16:28:00+00:00",
-      "updated_at": "2026-12-26T21:20:34.936689+00:00",
+      "updated_at": "2026-12-27T00:21:34.313114+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1486,7 +1655,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-26T14:30:00+00:00",
-      "updated_at": "2026-12-26T21:20:34.936704+00:00",
+      "updated_at": "2026-12-27T00:21:34.313124+00:00",
       "sources": [
         {
           "source": "The Buffalo News",
@@ -1525,7 +1694,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-26T13:42:22+00:00",
-      "updated_at": "2026-12-26T21:20:34.936720+00:00",
+      "updated_at": "2026-12-27T00:21:34.313135+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1564,7 +1733,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T16:09:00+00:00",
-      "updated_at": "2026-12-26T21:20:34.936736+00:00",
+      "updated_at": "2026-12-27T00:21:34.313145+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1603,7 +1772,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T06:55:02+00:00",
-      "updated_at": "2026-12-26T21:20:34.936751+00:00",
+      "updated_at": "2026-12-27T00:21:34.313155+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1642,7 +1811,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T03:58:01+00:00",
-      "updated_at": "2026-12-26T21:20:34.936775+00:00",
+      "updated_at": "2026-12-27T00:21:34.313168+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1687,7 +1856,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T03:31:33+00:00",
-      "updated_at": "2026-12-26T21:20:34.936792+00:00",
+      "updated_at": "2026-12-27T00:21:34.313178+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
