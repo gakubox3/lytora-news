@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-27T12:14:04.004803+00:00",
+  "generated_at": "2026-12-27T19:16:51.132444+00:00",
   "api_usage": {
     "date": "2026-12-27",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 47,
+  "count": 38,
   "drafts": [
     {
       "id": "93e92343edc94df2",
@@ -45,7 +45,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T15:19:58+00:00",
-      "updated_at": "2026-12-27T12:14:02.961477+00:00",
+      "updated_at": "2026-12-27T19:16:51.132092+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -64,6 +64,189 @@
           "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
           "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
           "published_at": "2026-12-26T07:15:27+00:00"
+        }
+      ]
+    },
+    {
+      "id": "07425caf142aef3a",
+      "signature": "07425caf142aef3a",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+      "source_count": 2,
+      "regions": [
+        "世界",
+        "中東"
+      ],
+      "countries": [
+        "Lebanon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-27T17:51:10+00:00",
+      "updated_at": "2026-12-27T19:16:51.132131+00:00",
+      "sources": [
+        {
+          "source": "BBC Middle East",
+          "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-27T17:51:10+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Hezbollah holds funeral for commander killed in Israeli strike",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss",
+          "published_at": "2026-12-27T16:17:30+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Israeli strike targeting Hezbollah commander threatens “fragile” truce",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss",
+          "published_at": "2026-12-27T03:21:40+00:00"
+        }
+      ]
+    },
+    {
+      "id": "158dd4e96a9d3c65",
+      "signature": "158dd4e96a9d3c65",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Helicopter crash in Nepal kills all four on board",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Nepal"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-27T17:59:10+00:00",
+      "updated_at": "2026-12-27T19:16:51.132143+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Helicopter crash in Nepal kills all four on board",
+          "url": "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board?traffic_source=rss",
+          "published_at": "2026-12-27T17:59:10+00:00"
+        }
+      ]
+    },
+    {
+      "id": "cbb85c6b59387fbe",
+      "signature": "cbb85c6b59387fbe",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Cameroon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-27T16:48:23+00:00",
+      "updated_at": "2026-12-27T19:16:51.132154+00:00",
+      "sources": [
+        {
+          "source": "The Guardian World",
+          "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+          "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+          "published_at": "2026-12-27T16:48:23+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ed03de86de3127b9",
+      "signature": "ed03de86de3127b9",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+      "source_count": 1,
+      "regions": [
+        "アフリカ"
+      ],
+      "countries": [
+        "Cameroon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-27T15:37:15+00:00",
+      "updated_at": "2026-12-27T19:16:51.132163+00:00",
+      "sources": [
+        {
+          "source": "BBC Africa",
+          "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+          "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-27T15:37:15+00:00"
+        }
+      ]
+    },
+    {
+      "id": "a50e99dd51acd3ab",
+      "signature": "a50e99dd51acd3ab",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "El Nino floods cause destruction across Paraguay, Brazil and Ecuador",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Paraguay"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-27T15:23:21+00:00",
+      "updated_at": "2026-12-27T19:16:51.132170+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "El Nino floods cause destruction across Paraguay, Brazil and Ecuador",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/el-nino-floods-cause-destruction-across-paraguay-brazil-and-ecuador?traffic_source=rss",
+          "published_at": "2026-12-27T15:23:21+00:00"
         }
       ]
     },
@@ -98,7 +281,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T11:24:35+00:00",
-      "updated_at": "2026-12-27T12:14:02.961519+00:00",
+      "updated_at": "2026-12-27T19:16:51.132177+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -132,7 +315,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T11:16:44+00:00",
-      "updated_at": "2026-12-27T12:14:04.003962+00:00",
+      "updated_at": "2026-12-27T19:16:51.132187+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -166,7 +349,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T09:41:08+00:00",
-      "updated_at": "2026-12-27T12:14:04.003996+00:00",
+      "updated_at": "2026-12-27T19:16:51.132195+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -200,81 +383,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T09:15:20+00:00",
-      "updated_at": "2026-12-27T12:14:04.004013+00:00",
+      "updated_at": "2026-12-27T19:16:51.132201+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
           "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss",
           "published_at": "2026-12-27T09:15:20+00:00"
-        }
-      ]
-    },
-    {
-      "id": "ed03de86de3127b9",
-      "signature": "ed03de86de3127b9",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
-      "source_count": 1,
-      "regions": [
-        "アフリカ"
-      ],
-      "countries": [
-        "Cameroon"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-27T07:26:19+00:00",
-      "updated_at": "2026-12-27T12:14:04.004032+00:00",
-      "sources": [
-        {
-          "source": "BBC Africa",
-          "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
-          "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-27T07:26:19+00:00"
-        }
-      ]
-    },
-    {
-      "id": "f20edc714634d14f",
-      "signature": "f20edc714634d14f",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Israeli strike targeting Hezbollah commander threatens “fragile” truce",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Lebanon"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-27T03:21:40+00:00",
-      "updated_at": "2026-12-27T12:14:04.004047+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Israeli strike targeting Hezbollah commander threatens “fragile” truce",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss",
-          "published_at": "2026-12-27T03:21:40+00:00"
         }
       ]
     },
@@ -302,7 +417,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T03:11:59+00:00",
-      "updated_at": "2026-12-27T12:14:04.004071+00:00",
+      "updated_at": "2026-12-27T19:16:51.132211+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -349,7 +464,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T01:53:44+00:00",
-      "updated_at": "2026-12-27T12:14:04.004085+00:00",
+      "updated_at": "2026-12-27T19:16:51.132219+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -390,7 +505,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T19:31:34+00:00",
-      "updated_at": "2026-12-27T12:14:04.004128+00:00",
+      "updated_at": "2026-12-27T19:16:51.132225+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -431,7 +546,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T17:54:47+00:00",
-      "updated_at": "2026-12-27T12:14:04.004146+00:00",
+      "updated_at": "2026-12-27T19:16:51.132232+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -471,7 +586,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T07:27:33+00:00",
-      "updated_at": "2026-12-27T12:14:04.004160+00:00",
+      "updated_at": "2026-12-27T19:16:51.132239+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -515,7 +630,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T06:13:54+00:00",
-      "updated_at": "2026-12-27T12:14:04.004180+00:00",
+      "updated_at": "2026-12-27T19:16:51.132249+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -561,7 +676,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T06:09:11+00:00",
-      "updated_at": "2026-12-27T12:14:04.004195+00:00",
+      "updated_at": "2026-12-27T19:16:51.132257+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -602,7 +717,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T00:00:00+00:00",
-      "updated_at": "2026-12-27T12:14:04.004208+00:00",
+      "updated_at": "2026-12-27T19:16:51.132263+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -644,7 +759,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-25T17:51:58+00:00",
-      "updated_at": "2026-12-27T12:14:04.004221+00:00",
+      "updated_at": "2026-12-27T19:16:51.132270+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -685,7 +800,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T18:38:02+00:00",
-      "updated_at": "2026-12-27T12:14:04.004236+00:00",
+      "updated_at": "2026-12-27T19:16:51.132277+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -730,7 +845,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T17:56:22+00:00",
-      "updated_at": "2026-12-27T12:14:04.004251+00:00",
+      "updated_at": "2026-12-27T19:16:51.132284+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -771,95 +886,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T17:38:04+00:00",
-      "updated_at": "2026-12-27T12:14:04.004264+00:00",
+      "updated_at": "2026-12-27T19:16:51.132290+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Yemen’s children take on the burden of feeding families as war rages",
           "url": "https://www.aljazeera.com/news/2026/12/24/yemens-children-take-on-the-burden-of-feeding-families-as-war-rages?traffic_source=rss",
           "published_at": "2026-12-24T17:38:04+00:00"
-        }
-      ]
-    },
-    {
-      "id": "e185bdd6293e10ea",
-      "signature": "e185bdd6293e10ea",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "ボリビア北部の水没した金鉱山から26人の鉱山労働者が救出される",
-      "summary_ja": "ボリビア北部において、月曜日の夜から水没した金鉱山に閉じ込められていた26人の鉱山労働者が救出された。この出来事はAl Jazeera Englishによって報じられている。現時点で他の媒体との比較情報はないため、報じられた内容の要約となる。",
-      "check": {
-        "agreed": [
-          "ボリビア北部で金鉱山が水没した",
-          "26人の鉱山労働者が閉じ込められていた",
-          "月曜日の夜から閉じ込められていた",
-          "26人の鉱山労働者が救出された"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "救出の具体的な詳細や負傷者の有無については言及されていない"
-        ]
-      },
-      "title": "26 miners rescued from flooded gold mine in northern Bolivia",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Bolivia"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-24T16:36:17+00:00",
-      "updated_at": "2026-12-27T12:14:04.004277+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "26 miners rescued from flooded gold mine in northern Bolivia",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_26-bolivian-miners-rescued-from-flooded-gold-mine-241226?traffic_source=rss",
-          "published_at": "2026-12-24T16:36:17+00:00"
-        }
-      ]
-    },
-    {
-      "id": "24d1f36ca8523d8e",
-      "signature": "24d1f36ca8523d8e",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "オマーン沖でのタンカー攻撃を受けインド人乗組員2名が行方不明",
-      "summary_ja": "アルジャジーラの報道によると、オマーン沖およびホルムズ海峡において、木曜日に少なくとも3隻のタンカーが海軍の機雷に攻撃されたとイラン軍関係者が主張している。この事件に関連し、インド人乗組員2名が行方不明となっている。本件に関する他のメディアの報道情報が入力されていないため、現時点では同社報道に基づく内容にとどまる。",
-      "check": {
-        "agreed": [
-          "タンカーが攻撃を受けたこと",
-          "インド人乗組員2名が行方不明であること",
-          "イラン軍関係者の言及があること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "他のメディアにおける被害状況の詳細",
-          "攻撃の実行主体に関する第三者機関の調査結果"
-        ]
-      },
-      "title": "Two Indian crew missing after tankers struck off Oman coast",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Oman"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-24T16:04:11+00:00",
-      "updated_at": "2026-12-27T12:14:04.004291+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Two Indian crew missing after tankers struck off Oman coast",
-          "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
-          "published_at": "2026-12-24T16:04:11+00:00"
         }
       ]
     },
@@ -899,7 +932,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T15:23:55+00:00",
-      "updated_at": "2026-12-27T12:14:04.004304+00:00",
+      "updated_at": "2026-12-27T19:16:51.132297+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -939,134 +972,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T12:35:23+00:00",
-      "updated_at": "2026-12-27T12:14:04.004318+00:00",
+      "updated_at": "2026-12-27T19:16:51.132305+00:00",
       "sources": [
         {
           "source": "BBC Africa",
           "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
           "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-24T12:35:23+00:00"
-        }
-      ]
-    },
-    {
-      "id": "c20b5e927fb9bc14",
-      "signature": "c20b5e927fb9bc14",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "ブルキナファソ・マリ・ニジェールの指導者、AES同盟を「不安定化」させる企てに警告",
-      "summary_ja": "ブルキナファソ、マリ、ニジェールの軍事指導者らが、AES同盟を不安定化させようとする試みと闘うことを誓約した。3カ国の指導者らは、同盟に対する謀略や企てに対して警告を発した。報道では、これらの動向に関するビデオニュースが配信されている。",
-      "check": {
-        "agreed": [
-          "ブルキナファソ、マリ、ニジェールの軍事指導者らがAES同盟に関する警告を発した点",
-          "同盟を不安定化させる企てに対して闘う姿勢を示している点"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "不安定化を企てているとされる具体的な勢力や詳細な背景",
-          "3カ国の指導者による具体的な対抗措置の内容"
-        ]
-      },
-      "title": "Burkina Faso, Mali, Niger warn against plots to ‘destabilise’ AES alliance",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Mali"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-24T12:00:14+00:00",
-      "updated_at": "2026-12-27T12:14:04.004347+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Burkina Faso, Mali, Niger warn against plots to ‘destabilise’ AES alliance",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/burkina-faso-mali-niger-warn-against-plots-to-destabilise-aes-alliance?traffic_source=rss",
-          "published_at": "2026-12-24T12:00:14+00:00"
-        }
-      ]
-    },
-    {
-      "id": "4c54f1e082583c3b",
-      "signature": "4c54f1e082583c3b",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "インド対スリランカのクリケット第2T20国際試合ライブ",
-      "summary_ja": "Al Jazeera Englishによる報道によると、インドとスリランカの間で行われるクリケットの第2T20国際試合に関するライブ速報が提供されている。配信では、チームのニュースやトスのcoverageを含む試合前の最新情報がテキスト形式の解説ストリームを通じて追跡されている。公開日時は2026年12月24日である。",
-      "check": {
-        "agreed": [
-          "対象となるイベントはインド対スリランカの第2T20国際試合である点",
-          "テキストコメントストリームを通じてライブの最新情報やチームニュース、トスのcoverageが提供されている点",
-          "報道の公開日時が2026年12月24日である点"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "試合の具体的な勝敗結果や詳細な経過",
-          "他メディアとの比較データ"
-        ]
-      },
-      "title": "India vs Sri Lanka LIVE: Second T20 cricket international",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Sri Lanka"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-24T11:32:38+00:00",
-      "updated_at": "2026-12-27T12:14:04.004367+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "India vs Sri Lanka LIVE: Second T20 cricket international",
-          "url": "https://www.aljazeera.com/sports/liveblog/2026/12/24/india-vs-sri-lanka-live-second-t20-international?traffic_source=rss",
-          "published_at": "2026-12-24T11:32:38+00:00"
-        }
-      ]
-    },
-    {
-      "id": "99f863cd9dfd43db",
-      "signature": "99f863cd9dfd43db",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "ネパールの洪水災害による死者数が4,568人に増加",
-      "summary_ja": "Al Jazeera Englishの報道によると、ネパールで発生した洪水災害による死者数が4,568人に増加した。8月の洪水後、外国人38人を含む少なくとも541人が死亡者として宣言されている。この記事は2026年12月24日に公開された。",
-      "check": {
-        "agreed": [
-          "ネパールで洪水災害が発生したこと",
-          "死者数が4,568人に達したこと",
-          "8月の洪水に関連して少なくとも541人（外国人38人を含む）が死亡者として宣言されていること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "他のメディアとの比較対象がないため、さらなる詳細な被害状況や今後の対応"
-        ]
-      },
-      "title": "Death toll from Nepal flood disaster rises to 4,568",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Nepal"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-24T08:57:40+00:00",
-      "updated_at": "2026-12-27T12:14:04.004382+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Death toll from Nepal flood disaster rises to 4,568",
-          "url": "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568?traffic_source=rss",
-          "published_at": "2026-12-24T08:57:40+00:00"
         }
       ]
     },
@@ -1101,7 +1013,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T22:46:32+00:00",
-      "updated_at": "2026-12-27T12:14:04.004395+00:00",
+      "updated_at": "2026-12-27T19:16:51.132312+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1141,7 +1053,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T06:00:25+00:00",
-      "updated_at": "2026-12-27T12:14:04.004409+00:00",
+      "updated_at": "2026-12-27T19:16:51.132319+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1183,7 +1095,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T00:24:28+00:00",
-      "updated_at": "2026-12-27T12:14:04.004422+00:00",
+      "updated_at": "2026-12-27T19:16:51.132326+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1224,7 +1136,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:38:10+00:00",
-      "updated_at": "2026-12-27T12:14:04.004435+00:00",
+      "updated_at": "2026-12-27T19:16:51.132332+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1266,57 +1178,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:11:51+00:00",
-      "updated_at": "2026-12-27T12:14:04.004448+00:00",
+      "updated_at": "2026-12-27T19:16:51.132339+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
           "title": "Houthis and Yemen government trade blame after strike kills 17",
           "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-22T17:11:51+00:00"
-        }
-      ]
-    },
-    {
-      "id": "a586a8c3e5e56205",
-      "signature": "a586a8c3e5e56205",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "These are the 15 best books of 2026, ranked",
-      "source_count": 3,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-27T10:00:00+00:00",
-      "updated_at": "2026-12-27T12:14:04.004476+00:00",
-      "sources": [
-        {
-          "source": "The Post and Courier",
-          "title": "These are the 15 best books of 2026, ranked",
-          "url": "https://www.postandcourier.com/features/book_reviews/these-are-the-15-best-books-of-2026-ranked/article_f1e80f17-d461-45db-b0e9-d6a7f7a7abbd.html",
-          "published_at": "2026-12-27T10:00:00+00:00"
-        },
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "These are the 15 best books of 2026, ranked",
-          "url": "https://www.stltoday.com/life-entertainment/nation-world/books/article_38fe8d79-7ad2-50f3-b3f6-b99b3f3be21c.html",
-          "published_at": "2026-12-26T20:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "These are the 15 best books of 2026, ranked",
-          "url": "https://buffalonews.com/life-entertainment/nation-world/books/article_11e94716-f2cc-50ae-8dfa-6d73c182d1d2.html",
-          "published_at": "2026-12-26T20:30:00+00:00"
         }
       ]
     },
@@ -1354,7 +1222,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-26T12:10:29+00:00",
-      "updated_at": "2026-12-27T12:14:04.004503+00:00",
+      "updated_at": "2026-12-27T19:16:51.132351+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1398,7 +1266,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-27T10:05:47+00:00",
-      "updated_at": "2026-12-27T12:14:04.004540+00:00",
+      "updated_at": "2026-12-27T19:16:51.132371+00:00",
       "sources": [
         {
           "source": "Honolulu Star-Advertiser",
@@ -1455,7 +1323,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-26T22:20:04+00:00",
-      "updated_at": "2026-12-27T12:14:04.004566+00:00",
+      "updated_at": "2026-12-27T19:16:51.132384+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1499,7 +1367,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-26T21:30:00+00:00",
-      "updated_at": "2026-12-27T12:14:04.004585+00:00",
+      "updated_at": "2026-12-27T19:16:51.132394+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1538,7 +1406,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-26T21:27:00+00:00",
-      "updated_at": "2026-12-27T12:14:04.004607+00:00",
+      "updated_at": "2026-12-27T19:16:51.132405+00:00",
       "sources": [
         {
           "source": "Honolulu Star-Advertiser",
@@ -1557,197 +1425,6 @@
           "title": "US warship spotted off Cuban coast as fears of strike grow",
           "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow?traffic_source=rss",
           "published_at": "2026-12-26T02:38:16+00:00"
-        }
-      ]
-    },
-    {
-      "id": "e731e0922783d978",
-      "signature": "e731e0922783d978",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Lawmakers warn Trump administration against preemptive strike on Cuba",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-26T20:48:04+00:00",
-      "updated_at": "2026-12-27T12:14:04.004626+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "Lawmakers warn Trump administration against preemptive strike on Cuba",
-          "url": "https://www.adn.com/nation-world/2026/12/26/lawmakers-warn-trump-administration-against-preemptive-strike-on-cuba/",
-          "published_at": "2026-12-26T20:48:04+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
-          "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss",
-          "published_at": "2026-12-26T16:39:26+00:00"
-        }
-      ]
-    },
-    {
-      "id": "dcb5de4ee106da28",
-      "signature": "dcb5de4ee106da28",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "After the border: In recent immigration surge, data shows dramatic shift of more women and kids",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-26T20:20:01+00:00",
-      "updated_at": "2026-12-27T12:14:04.004644+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "After the border: In recent immigration surge, data shows dramatic shift of more women and kids",
-          "url": "https://www.adn.com/nation-world/2026/12/26/after-the-border-in-recent-immigration-surge-data-shows-dramatic-shift-of-more-women-and-kids/",
-          "published_at": "2026-12-26T20:20:01+00:00"
-        },
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "In recent immigration surge, data shows a dramatic shift to more women and children",
-          "url": "https://www.inquirer.com/news/nation-world/immigration-women-children-asylum-guatemala-oklahoma-city-biden-trump-20261226.html",
-          "published_at": "2026-12-26T18:59:09+00:00"
-        }
-      ]
-    },
-    {
-      "id": "9a0b32c17925ea9c",
-      "signature": "9a0b32c17925ea9c",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Hearings to follow Red Cross HQ sale to Trump foundation: What to know",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-26T19:30:00+00:00",
-      "updated_at": "2026-12-27T12:14:04.004662+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Hearings to follow Red Cross HQ sale to Trump foundation: What to know",
-          "url": "https://www.stltoday.com/news/nation-world/government-politics/article_177e1e38-686a-578a-a2ac-42a88dd21da4.html",
-          "published_at": "2026-12-26T19:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Hearings to follow Red Cross HQ sale to Trump foundation: What to know",
-          "url": "https://buffalonews.com/news/nation-world/government-politics/article_9293771b-07c1-5fdd-830e-cd852376b47f.html",
-          "published_at": "2026-12-26T19:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "49b679eb28b0568b",
-      "signature": "49b679eb28b0568b",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Hegseth touted a recruiting boom. Paying everyone is proving difficult.",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-26T18:47:07+00:00",
-      "updated_at": "2026-12-27T12:14:04.004680+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "Hegseth touted a recruiting boom. Paying everyone is proving difficult.",
-          "url": "https://www.adn.com/alaska-news/military/2026/12/26/hegseth-touted-a-recruiting-boom-paying-everyone-is-proving-difficult/",
-          "published_at": "2026-12-26T18:47:07+00:00"
-        },
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Hegseth touted a recruiting boom, but paying everyone is proving difficult",
-          "url": "https://www.inquirer.com/news/nation-world/pentagon-recruiting-goals-exceed-cost-iran-hegseth-trump-congress-20261226.html",
-          "published_at": "2026-12-26T18:29:56+00:00"
-        }
-      ]
-    },
-    {
-      "id": "9f1acb0659f5a687",
-      "signature": "9f1acb0659f5a687",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "He found his biological family with a DNA test. What he wants you to know",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-26T18:30:00+00:00",
-      "updated_at": "2026-12-27T12:14:04.004698+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "He found his biological family with a DNA test. What he wants you to know",
-          "url": "https://www.stltoday.com/life-entertainment/nation-world/article_2d80b63b-e898-5e38-9693-baf3ca07ef2f.html",
-          "published_at": "2026-12-26T18:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "He found his biological family with a DNA test. What he wants you to know",
-          "url": "https://buffalonews.com/life-entertainment/nation-world/article_053cd97a-b8ef-5da7-8328-7c99dacc0a95.html",
-          "published_at": "2026-12-26T18:30:00+00:00"
         }
       ]
     },
@@ -1774,7 +1451,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-26T13:42:22+00:00",
-      "updated_at": "2026-12-27T12:14:04.004721+00:00",
+      "updated_at": "2026-12-27T19:16:51.132415+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1813,7 +1490,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T16:09:00+00:00",
-      "updated_at": "2026-12-27T12:14:04.004740+00:00",
+      "updated_at": "2026-12-27T19:16:51.132424+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1852,7 +1529,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T06:55:02+00:00",
-      "updated_at": "2026-12-27T12:14:04.004757+00:00",
+      "updated_at": "2026-12-27T19:16:51.132433+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1865,45 +1542,6 @@
           "title": "Peru landslide death toll jumps as rescue efforts continue",
           "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-24T13:07:54+00:00"
-        }
-      ]
-    },
-    {
-      "id": "78d9bc6279a5c26d",
-      "signature": "78d9bc6279a5c26d",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Trump welcomes Russia-Ukraine Christmas ceasefire",
-      "source_count": 2,
-      "regions": [
-        "ヨーロッパ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-25T03:58:01+00:00",
-      "updated_at": "2026-12-27T12:14:04.004781+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Trump welcomes Russia-Ukraine Christmas ceasefire",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss",
-          "published_at": "2026-12-25T03:58:01+00:00"
-        },
-        {
-          "source": "BBC Europe",
-          "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
-          "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-24T08:44:03+00:00"
         }
       ]
     },
@@ -1930,7 +1568,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T03:31:33+00:00",
-      "updated_at": "2026-12-27T12:14:04.004799+00:00",
+      "updated_at": "2026-12-27T19:16:51.132442+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
