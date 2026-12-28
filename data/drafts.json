@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-28T00:23:13.118843+00:00",
+  "generated_at": "2026-12-28T10:31:28.362933+00:00",
   "api_usage": {
     "date": "2026-12-28",
-    "calls": 14,
+    "calls": 22,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 43,
+  "count": 44,
   "drafts": [
     {
       "id": "93e92343edc94df2",
@@ -45,7 +45,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T15:19:58+00:00",
-      "updated_at": "2026-12-28T00:23:05.166156+00:00",
+      "updated_at": "2026-12-28T10:31:21.339408+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -64,6 +64,47 @@
           "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
           "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
           "published_at": "2026-12-26T07:15:27+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d3097fca94ecafbe",
+      "signature": "d3097fca94ecafbe",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+      "source_count": 2,
+      "regions": [
+        "アフリカ",
+        "世界"
+      ],
+      "countries": [
+        "Cameroon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-28T01:13:42+00:00",
+      "updated_at": "2026-12-28T10:31:21.339451+00:00",
+      "sources": [
+        {
+          "source": "BBC Africa",
+          "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+          "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-28T01:13:42+00:00"
+        },
+        {
+          "source": "The Guardian World",
+          "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+          "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+          "published_at": "2026-12-27T16:48:23+00:00"
         }
       ]
     },
@@ -102,7 +143,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T17:51:10+00:00",
-      "updated_at": "2026-12-28T00:23:05.166211+00:00",
+      "updated_at": "2026-12-28T10:31:22.031627+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -121,6 +162,40 @@
           "title": "Israeli strike targeting Hezbollah commander threatens “fragile” truce",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss",
           "published_at": "2026-12-27T03:21:40+00:00"
+        }
+      ]
+    },
+    {
+      "id": "4c087c1b8f2e3571",
+      "signature": "4c087c1b8f2e3571",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Israeli air strike interrupts live report in eastern Lebanon",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Lebanon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-28T07:12:14+00:00",
+      "updated_at": "2026-12-28T10:31:22.031664+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Israeli air strike interrupts live report in eastern Lebanon",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/israeli-air-strike-interrupts-live-report-in-eastern-lebanon?traffic_source=rss",
+          "published_at": "2026-12-28T07:12:14+00:00"
         }
       ]
     },
@@ -157,7 +232,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T23:11:19+00:00",
-      "updated_at": "2026-12-28T00:23:06.559391+00:00",
+      "updated_at": "2026-12-28T10:31:23.022132+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -199,7 +274,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T21:55:31+00:00",
-      "updated_at": "2026-12-28T00:23:07.948729+00:00",
+      "updated_at": "2026-12-28T10:31:23.022167+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -239,7 +314,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T20:37:26+00:00",
-      "updated_at": "2026-12-28T00:23:09.846379+00:00",
+      "updated_at": "2026-12-28T10:31:23.022182+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -280,7 +355,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T17:59:10+00:00",
-      "updated_at": "2026-12-28T00:23:10.912982+00:00",
+      "updated_at": "2026-12-28T10:31:23.022197+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -291,60 +366,26 @@
       ]
     },
     {
-      "id": "cbb85c6b59387fbe",
-      "signature": "cbb85c6b59387fbe",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "カメルーンのスタジアムでのフランス人ラッパー、ティアコラ公演前の雑踏事故で少なくとも21人が死亡",
-      "summary_ja": "カメルーンの首都ヤウンデにある軍のスタジアムで、フランス・コンゴ出身のラッパー、ティアコラのコンサートの列に並んでいたファンが小さな入口から殺到し、雑踏事故が発生した。この事故により少なくとも21人が死亡し、31人が負傷したと報じられている。目撃者がロイター通信に語ったところによると、事故は数千人が狭い入場口を通り抜けようとした際に起きたという。",
-      "check": {
-        "agreed": [
-          "カメルーンの首都ヤウンデのスタジアムで雑踏事故が発生したこと",
-          "フランス人ラッパー（ティアコラ）のコンサートに関連していたこと",
-          "少なくとも21人が死亡し、31人が負傷したこと",
-          "多数の人々が小さな入口から入場しようとしたことが要因とされていること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "事故発生時の詳細な状況や管理体制の過失の有無",
-          "負傷者のその後の容体や詳細な被害規模の全容"
-        ]
-      },
-      "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Cameroon"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-27T16:48:23+00:00",
-      "updated_at": "2026-12-28T00:23:11.896913+00:00",
-      "sources": [
-        {
-          "source": "The Guardian World",
-          "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
-          "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
-          "published_at": "2026-12-27T16:48:23+00:00"
-        }
-      ]
-    },
-    {
       "id": "a50e99dd51acd3ab",
       "signature": "a50e99dd51acd3ab",
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "エルニーニョ現象による洪水がパラグアイ、ブラジル、エクアドルで被害をもたらす",
+      "summary_ja": "パラグアイ、ブラジル、エクアドルの各国内で、エルニーニョ現象に関連した深刻な洪水が発生したと報じられている。これに伴い、現地の家族が町から避難している状況にあるとされる。報道では、これらの国々で洪水による破壊や被害が生じていると伝えられている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "エルニーニョ現象に関連した洪水が発生している点",
+          "パラグアイ、ブラジル、エクアドルの家族が町から避難している点",
+          "広範囲で被害や破壊がもたらされている点"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "避難した家族の具体的な総数や人数",
+          "インフラや家屋への具体的な被害額",
+          "今後の天候や洪水の予測に関する詳細"
+        ]
       },
       "title": "El Nino floods cause destruction across Paraguay, Brazil and Ecuador",
       "source_count": 1,
@@ -356,7 +397,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T15:23:21+00:00",
-      "updated_at": "2026-12-28T00:23:13.118333+00:00",
+      "updated_at": "2026-12-28T10:31:23.022209+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -372,13 +413,20 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "ボリビアでエルニーニョに関連する熱波により13人が死亡と大統領が発表",
+      "summary_ja": "BBC Latin Americaの報道によると、ボリビアでエルニーニョに関連する熱波が発生し、13人が死亡したとロドリゴ・パス大統領が述べたとされている。気温は40度に達した。大統領はこの死者数に対して「深く悲しんでいる」と表明した。今回の情報源は1件のみである。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "ボリビアで熱波により13人が死亡したと伝えられている点",
+          "気温が40度に達したとされている点",
+          "ロドリゴ・パス大統領が発言したとされている点"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "他のメディアによる裏付けや追加の情報",
+          "被害を受けた具体的な地域や詳細な状況"
+        ]
       },
       "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
       "source_count": 1,
@@ -390,7 +438,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T13:34:38+00:00",
-      "updated_at": "2026-12-28T00:23:13.118364+00:00",
+      "updated_at": "2026-12-28T10:31:24.171847+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -431,7 +479,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T11:24:35+00:00",
-      "updated_at": "2026-12-28T00:23:13.118377+00:00",
+      "updated_at": "2026-12-28T10:31:25.402317+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -447,13 +495,19 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "イスラエル、レバノン東部ベカ渓谷へ一連の攻撃を開始",
+      "summary_ja": "イスラエルによる空爆がレバノン東部の村であるナビ・チットの建物に直撃した瞬間が映像に捉えられた。この攻撃はレバノン東部のベカ渓谷に対する一連の攻撃の一環として行われた。現時点で被害の詳細は報じられていない。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "イスラエルがレバノン東部のベカ渓谷に対して攻撃を行ったこと",
+          "レバノン東部の村ナビ・チットにある建物に空爆がヒットしたことが映像で捉えられたこと"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "攻撃による死傷者の有無や規模",
+          "一連の攻撃の正確な標的や目的"
+        ]
       },
       "title": "Israel launches wave of attacks on eastern Lebanon’s Bekaa Valley",
       "source_count": 1,
@@ -465,7 +519,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T11:16:44+00:00",
-      "updated_at": "2026-12-28T00:23:13.118390+00:00",
+      "updated_at": "2026-12-28T10:31:25.402350+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -481,13 +535,21 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "イエメン政府軍、複数省でフーシ派の標的に対し空爆を実施",
+      "summary_ja": "サウジアラビア主導連合軍の支援を受けたイエメン政府軍が、複数の省にわたるフーシ派の標的に対して一連の攻撃を行ったと主張している。この作戦には空爆が含まれているとされる。一連の動きはアルジャジーラ英語電子版によって報じられた。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "イエメン政府軍がフーシ派の標的に対して攻撃（空爆）を行ったと主張している点",
+          "サウジアラビア主導連合軍がイエメン政府軍を支援している点",
+          "攻撃が複数の省で行われたとされている点"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "攻撃による具体的な被害状況や死傷者の有無",
+          "フーシ派側からの反応や反論",
+          "対象となった具体的な省の名称"
+        ]
       },
       "title": "Yemen gov’t forces launch air raids on Houthi targets in several provinces",
       "source_count": 1,
@@ -499,7 +561,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T09:41:08+00:00",
-      "updated_at": "2026-12-28T00:23:13.118401+00:00",
+      "updated_at": "2026-12-28T10:31:27.297469+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -533,7 +595,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T09:15:20+00:00",
-      "updated_at": "2026-12-28T00:23:13.118410+00:00",
+      "updated_at": "2026-12-28T10:31:28.362431+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -567,7 +629,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T03:11:59+00:00",
-      "updated_at": "2026-12-28T00:23:13.118426+00:00",
+      "updated_at": "2026-12-28T10:31:28.362468+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -614,7 +676,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T01:53:44+00:00",
-      "updated_at": "2026-12-28T00:23:13.118436+00:00",
+      "updated_at": "2026-12-28T10:31:28.362482+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -655,7 +717,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T19:31:34+00:00",
-      "updated_at": "2026-12-28T00:23:13.118447+00:00",
+      "updated_at": "2026-12-28T10:31:28.362494+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -696,7 +758,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T17:54:47+00:00",
-      "updated_at": "2026-12-28T00:23:13.118458+00:00",
+      "updated_at": "2026-12-28T10:31:28.362505+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -736,7 +798,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T07:27:33+00:00",
-      "updated_at": "2026-12-28T00:23:13.118469+00:00",
+      "updated_at": "2026-12-28T10:31:28.362532+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -780,7 +842,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T06:13:54+00:00",
-      "updated_at": "2026-12-28T00:23:13.118485+00:00",
+      "updated_at": "2026-12-28T10:31:28.362550+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -826,7 +888,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T06:09:11+00:00",
-      "updated_at": "2026-12-28T00:23:13.118497+00:00",
+      "updated_at": "2026-12-28T10:31:28.362564+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -867,7 +929,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T00:00:00+00:00",
-      "updated_at": "2026-12-28T00:23:13.118508+00:00",
+      "updated_at": "2026-12-28T10:31:28.362575+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -909,7 +971,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-25T17:51:58+00:00",
-      "updated_at": "2026-12-28T00:23:13.118518+00:00",
+      "updated_at": "2026-12-28T10:31:28.362585+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -955,7 +1017,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T15:23:55+00:00",
-      "updated_at": "2026-12-28T00:23:13.118529+00:00",
+      "updated_at": "2026-12-28T10:31:28.362595+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -995,7 +1057,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T12:35:23+00:00",
-      "updated_at": "2026-12-28T00:23:13.118540+00:00",
+      "updated_at": "2026-12-28T10:31:28.362613+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1036,7 +1098,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T22:46:32+00:00",
-      "updated_at": "2026-12-28T00:23:13.118551+00:00",
+      "updated_at": "2026-12-28T10:31:28.362627+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1076,7 +1138,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T06:00:25+00:00",
-      "updated_at": "2026-12-28T00:23:13.118561+00:00",
+      "updated_at": "2026-12-28T10:31:28.362638+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1118,54 +1180,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T00:24:28+00:00",
-      "updated_at": "2026-12-28T00:23:13.118572+00:00",
+      "updated_at": "2026-12-28T10:31:28.362649+00:00",
       "sources": [
         {
           "source": "BBC Europe",
           "title": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
           "url": "https://www.bbc.co.uk/news/articles/cw7727lxj6v6o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-23T00:24:28+00:00"
-        }
-      ]
-    },
-    {
-      "id": "e4415865a3db08a7",
-      "signature": "e4415865a3db08a7",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "ニジェールから追放されたアラブ人の流入を受け、ナイジェリアが国境検問所を閉鎖",
-      "summary_ja": "ナイジェリア当局によると、ニジェールから追放されたアラブ系移民が流入したことを受け、国境検問所が閉鎖されたという。また、ナイジェリア当局は、約1万3000人のアラブ系移民の移転の可能性についてチャドと協議を行っていると報じられている。",
-      "check": {
-        "agreed": [
-          "ニジェールから追放されたアラブ系移民が流入したこと",
-          "ナイジェリアが国境検問所を閉鎖したこと",
-          "ナイジェリア当局が約1万3000人のアラブ系移民の移転についてチャドと協議していること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "チャドとの協議における最終的な合意内容",
-          "閉鎖された国境検問所の具体的な場所や再開の時期"
-        ]
-      },
-      "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-      "source_count": 1,
-      "regions": [
-        "アフリカ"
-      ],
-      "countries": [
-        "Niger"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-22T17:38:10+00:00",
-      "updated_at": "2026-12-28T00:23:13.118584+00:00",
-      "sources": [
-        {
-          "source": "BBC Africa",
-          "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-          "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-22T17:38:10+00:00"
         }
       ]
     },
@@ -1201,13 +1222,57 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:11:51+00:00",
-      "updated_at": "2026-12-28T00:23:13.118594+00:00",
+      "updated_at": "2026-12-28T10:31:28.362661+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
           "title": "Houthis and Yemen government trade blame after strike kills 17",
           "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-22T17:11:51+00:00"
+        }
+      ]
+    },
+    {
+      "id": "084d88873ec3bf91",
+      "signature": "084d88873ec3bf91",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Trump says US has launched strikes on Cuba in a major escalation",
+      "source_count": 3,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-28T09:38:47+00:00",
+      "updated_at": "2026-12-28T10:31:28.362685+00:00",
+      "sources": [
+        {
+          "source": "Tampa Bay Times",
+          "title": "Trump says US has launched strikes on Cuba in a major escalation",
+          "url": "https://www.tampabay.com/news/florida-politics/2026/12/28/cuba-trump-military-strikes-drone-missile/",
+          "published_at": "2026-12-28T09:38:47+00:00"
+        },
+        {
+          "source": "Anchorage Daily News",
+          "title": "Trump says U.S. has launched strikes on Cuba in a major escalation",
+          "url": "https://www.adn.com/nation-world/2026/12/27/trump-says-us-has-launched-strikes-on-cuba-in-a-major-escalation/",
+          "published_at": "2026-12-28T08:27:21+00:00"
+        },
+        {
+          "source": "Las Vegas Review-Journal",
+          "title": "Trump says US has launched strikes on Cuba’s drone and missile program",
+          "url": "https://www.reviewjournal.com/news/politics-and-government/trump-says-us-has-launched-strikes-on-cubas-drone-and-missile-program-3932031/",
+          "published_at": "2026-12-28T07:46:27+00:00"
         }
       ]
     },
@@ -1225,7 +1290,7 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Serbia’s student movement says its candidate Radomir Saicic won the presidential election",
+      "title": "Serbia's student-led movement declares victory in presidential election",
       "source_count": 3,
       "regions": [
         "アメリカ",
@@ -1234,20 +1299,20 @@
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-27T22:51:37+00:00",
-      "updated_at": "2026-12-28T00:23:13.118617+00:00",
+      "latest_at": "2026-12-28T03:10:33+00:00",
+      "updated_at": "2026-12-28T10:31:28.362708+00:00",
       "sources": [
+        {
+          "source": "BBC Europe",
+          "title": "Serbia's student-led movement declares victory in presidential election",
+          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-28T03:10:33+00:00"
+        },
         {
           "source": "Anchorage Daily News",
           "title": "Serbia’s student movement says its candidate Radomir Saicic won the presidential election",
           "url": "https://www.adn.com/nation-world/2026/12/27/serbias-student-movement-says-its-candidate-radomir-saicic-won-the-presidential-election/",
           "published_at": "2026-12-27T22:51:37+00:00"
-        },
-        {
-          "source": "BBC Europe",
-          "title": "Serbia's student-led movement declares victory in presidential election",
-          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-27T21:08:48+00:00"
         },
         {
           "source": "Al Jazeera English",
@@ -1291,7 +1356,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-26T12:10:29+00:00",
-      "updated_at": "2026-12-28T00:23:13.118638+00:00",
+      "updated_at": "2026-12-28T10:31:28.362728+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1310,6 +1375,171 @@
           "title": "At least 14 die in retirement home fire in Brazil",
           "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
           "published_at": "2026-12-26T05:27:33+00:00"
+        }
+      ]
+    },
+    {
+      "id": "4f39a5b21f95a250",
+      "signature": "4f39a5b21f95a250",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Scoreboard – December 28, 2026",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-28T10:05:43+00:00",
+      "updated_at": "2026-12-28T10:31:28.362753+00:00",
+      "sources": [
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Scoreboard – December 28, 2026",
+          "url": "https://www.staradvertiser.com/2026/12/28/sports/scoreboard-december-28-2026/",
+          "published_at": "2026-12-28T10:05:43+00:00"
+        },
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Television and radio – December 28, 2026",
+          "url": "https://www.staradvertiser.com/2026/12/28/sports/television-and-radio-december-28-2026/",
+          "published_at": "2026-12-28T10:05:08+00:00"
+        },
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Editorial cartoon for Monday, December 28, 2026",
+          "url": "https://www.staradvertiser.com/2026/12/28/editorial/editorial-cartoons/editorial-cartoon-for-monday-december-28-2026/",
+          "published_at": "2026-12-28T10:05:00+00:00"
+        },
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "The Short List: December 28",
+          "url": "https://www.stltoday.com/newsletter-templates/paid/short-list/article_745baff1-cb85-4e8c-8d4e-9915ccfe43e1.html",
+          "published_at": "2026-12-28T10:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "29ad3ae45b48fc73",
+      "signature": "29ad3ae45b48fc73",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Sudan accuses Ethiopia of backing paramilitary RSF fighters in civil war",
+      "source_count": 2,
+      "regions": [
+        "アフリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-28T06:34:34+00:00",
+      "updated_at": "2026-12-28T10:31:28.362769+00:00",
+      "sources": [
+        {
+          "source": "BBC Africa",
+          "title": "Sudan accuses Ethiopia of backing paramilitary RSF fighters in civil war",
+          "url": "https://www.bbc.co.uk/news/articles/crwyywj9gn5lo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-28T06:34:34+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Sudan accuses RSF of launching attacks from Ethiopia",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/sudan-accuses-rsf-of-launching-attacks-from-ethiopia?traffic_source=rss",
+          "published_at": "2026-12-25T12:05:27+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c971457785da453c",
+      "signature": "c971457785da453c",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Shooting breaks out amid large gathering at Sikh temple in California: 6 hospitalized",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-28T04:55:09+00:00",
+      "updated_at": "2026-12-28T10:31:28.362785+00:00",
+      "sources": [
+        {
+          "source": "Los Angeles Times",
+          "title": "Shooting breaks out amid large gathering at Sikh temple in California: 6 hospitalized",
+          "url": "https://www.latimes.com/business/story/2026-12-27/shooting-at-sikh-temple-in-california-6-hospitalized-suspect-detained",
+          "published_at": "2026-12-28T04:55:09+00:00"
+        },
+        {
+          "source": "Bangor Daily News",
+          "title": "Shooting at northern California Sikh temple leaves 6 hospitalized",
+          "url": "https://www.bangordailynews.com/2026/12/27/nation/shooting-at-northern-california-sikh-temple-leaves-6-hospitalized/",
+          "published_at": "2026-12-28T04:30:52+00:00"
+        }
+      ]
+    },
+    {
+      "id": "76f9371c2bd221d0",
+      "signature": "76f9371c2bd221d0",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Trump says he won’t sign chips export control bill, but it will become law without him",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-28T01:13:51+00:00",
+      "updated_at": "2026-12-28T10:31:28.362800+00:00",
+      "sources": [
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Trump says he won’t sign chips export control bill, but it will become law without him",
+          "url": "https://www.inquirer.com/news/nation-world/trump-reject-bipartisan-bill-chip-security-foreign-adversaries-lutnick-20261227.html",
+          "published_at": "2026-12-28T01:13:51+00:00"
+        },
+        {
+          "source": "Anchorage Daily News",
+          "title": "Trump says he won’t sign chips export control bill but it can become law without him",
+          "url": "https://www.adn.com/nation-world/2026/12/27/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him/",
+          "published_at": "2026-12-27T22:26:20+00:00"
         }
       ]
     },
@@ -1336,7 +1566,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-27T23:30:10+00:00",
-      "updated_at": "2026-12-28T00:23:13.118655+00:00",
+      "updated_at": "2026-12-28T10:31:28.362816+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1375,7 +1605,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-27T22:39:00+00:00",
-      "updated_at": "2026-12-28T00:23:13.118670+00:00",
+      "updated_at": "2026-12-28T10:31:28.362831+00:00",
       "sources": [
         {
           "source": "Honolulu Star-Advertiser",
@@ -1413,7 +1643,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-27T22:29:06+00:00",
-      "updated_at": "2026-12-28T00:23:13.118685+00:00",
+      "updated_at": "2026-12-28T10:31:28.362846+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1426,44 +1656,6 @@
           "title": "Powerful nor’easter poised to strike 14-state region to start year’s final week",
           "url": "https://www.bangordailynews.com/2026/12/27/nation/powerful-noreaster-poised-to-strike-14-state-region-to-start-years-final-week/",
           "published_at": "2026-12-27T18:02:34+00:00"
-        }
-      ]
-    },
-    {
-      "id": "76f9371c2bd221d0",
-      "signature": "76f9371c2bd221d0",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Trump says he won’t sign chips export control bill but it can become law without him",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-27T22:26:20+00:00",
-      "updated_at": "2026-12-28T00:23:13.118698+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "Trump says he won’t sign chips export control bill but it can become law without him",
-          "url": "https://www.adn.com/nation-world/2026/12/27/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him/",
-          "published_at": "2026-12-27T22:26:20+00:00"
-        },
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Trump says he won’t sign chips export control bill but it can become law without him",
-          "url": "https://www.inquirer.com/news/nation-world/trump-reject-bipartisan-bill-chip-security-foreign-adversaries-lutnick-20261227.html",
-          "published_at": "2026-12-27T22:14:33+00:00"
         }
       ]
     },
@@ -1489,7 +1681,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-27T21:46:54+00:00",
-      "updated_at": "2026-12-28T00:23:13.118712+00:00",
+      "updated_at": "2026-12-28T10:31:28.362861+00:00",
       "sources": [
         {
           "source": "The Philadelphia Inquirer",
@@ -1528,7 +1720,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-27T20:27:31+00:00",
-      "updated_at": "2026-12-28T00:23:13.118735+00:00",
+      "updated_at": "2026-12-28T10:31:28.362883+00:00",
       "sources": [
         {
           "source": "The Philadelphia Inquirer",
@@ -1578,7 +1770,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-27T19:25:34+00:00",
-      "updated_at": "2026-12-28T00:23:13.118751+00:00",
+      "updated_at": "2026-12-28T10:31:28.362899+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1591,62 +1783,6 @@
           "title": "Trump’s reshaping of the judiciary is winding down, but the impact will last",
           "url": "https://www.inquirer.com/politics/trump-judges-appointments-conservative-guns-abortion-immigration-new-congress-20261227.html",
           "published_at": "2026-12-27T18:29:44+00:00"
-        }
-      ]
-    },
-    {
-      "id": "23580043da16acf2",
-      "signature": "23580043da16acf2",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Scoreboard – Dec. 27, 2026",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-27T10:05:47+00:00",
-      "updated_at": "2026-12-28T00:23:13.118779+00:00",
-      "sources": [
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Scoreboard – Dec. 27, 2026",
-          "url": "https://www.staradvertiser.com/2026/12/27/sports/scoreboard-dec-27-2026/",
-          "published_at": "2026-12-27T10:05:47+00:00"
-        },
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Television and radio – Dec. 27, 2026",
-          "url": "https://www.staradvertiser.com/2026/12/27/sports/television-and-radio-dec-27-2026/",
-          "published_at": "2026-12-27T10:05:42+00:00"
-        },
-        {
-          "source": "The Post and Courier",
-          "title": "Horoscope for Sunday, December 27, 2026",
-          "url": "https://www.postandcourier.com/features/horoscope-for-sunday-december-27-2026/article_96a11bb2-b949-4e0a-80e6-691cacfe2f5c.html",
-          "published_at": "2026-12-27T10:00:00+00:00"
-        },
-        {
-          "source": "The Post and Courier",
-          "title": "Today in history: December 27",
-          "url": "https://www.postandcourier.com/to-edit/today-in-history-december-27/article_268c3190-8555-4289-98f6-37ab73c358e7.html",
-          "published_at": "2026-12-27T10:00:00+00:00"
-        },
-        {
-          "source": "The Post and Courier",
-          "title": "Today in history: December 27 (copy)",
-          "url": "https://www.postandcourier.com/aikenstandard/zz_print_only/today-in-history-december-27-copy/article_e484081a-67e6-4bc4-b250-911a7836dece.html",
-          "published_at": "2026-12-27T10:00:00+00:00"
         }
       ]
     },
@@ -1673,7 +1809,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-26T13:42:22+00:00",
-      "updated_at": "2026-12-28T00:23:13.118794+00:00",
+      "updated_at": "2026-12-28T10:31:28.362914+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1712,7 +1848,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-25T16:09:00+00:00",
-      "updated_at": "2026-12-28T00:23:13.118810+00:00",
+      "updated_at": "2026-12-28T10:31:28.362930+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1725,84 +1861,6 @@
           "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
           "url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
           "published_at": "2026-12-25T14:29:32+00:00"
-        }
-      ]
-    },
-    {
-      "id": "d36b2062ce323694",
-      "signature": "d36b2062ce323694",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Peru landslide death toll climbs to 64 as rescue operations continue",
-      "source_count": 2,
-      "regions": [
-        "世界",
-        "中南米"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-25T06:55:02+00:00",
-      "updated_at": "2026-12-28T00:23:13.118825+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Peru landslide death toll climbs to 64 as rescue operations continue",
-          "url": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss",
-          "published_at": "2026-12-25T06:55:02+00:00"
-        },
-        {
-          "source": "BBC Latin America",
-          "title": "Peru landslide death toll jumps as rescue efforts continue",
-          "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-24T13:07:54+00:00"
-        }
-      ]
-    },
-    {
-      "id": "3f71f358cc961697",
-      "signature": "3f71f358cc961697",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Floods kill at least 115 in DR Congo’s capital, affecting 5,600 households",
-      "source_count": 2,
-      "regions": [
-        "アフリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-25T03:31:33+00:00",
-      "updated_at": "2026-12-28T00:23:13.118840+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Floods kill at least 115 in DR Congo’s capital, affecting 5,600 households",
-          "url": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households?traffic_source=rss",
-          "published_at": "2026-12-25T03:31:33+00:00"
-        },
-        {
-          "source": "BBC Africa",
-          "title": "DR Congo floods kill at least 115 in Kinshasa",
-          "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-24T23:14:26+00:00"
         }
       ]
     }
