@@ -8,7 +8,7 @@ name: LYTORA 見出し翻訳
 
 on:
   workflow_run:
-    workflows: ["LYTORA ニュースコレクション"]
+    workflows: ["LYTORA News Collection"]
     types: [completed]
   schedule:
     - cron: "45 */3 * * *"
@@ -40,4 +40,9 @@ jobs:
           git config user.email "github-actions@github.com"
           git add data/
           git diff --cached --quiet || git commit -m "見出しの日本語訳を更新"
+          for i in 1 2 3; do
+            if git push; then exit 0; fi
+            git pull --rebase origin main
+            sleep 5
+          done
           git push
