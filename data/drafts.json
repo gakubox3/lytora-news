@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-28T21:46:23.367021+00:00",
+  "generated_at": "2026-12-29T05:03:30.169457+00:00",
   "api_usage": {
     "date": "2026-12-29",
-    "calls": 4,
+    "calls": 12,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 40,
+  "count": 42,
   "drafts": [
     {
       "id": "93e92343edc94df2",
@@ -45,7 +45,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T15:19:58+00:00",
-      "updated_at": "2026-12-28T21:46:23.366534+00:00",
+      "updated_at": "2026-12-29T05:03:19.637520+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -71,15 +71,26 @@
       "id": "d3097fca94ecafbe",
       "signature": "d3097fca94ecafbe",
       "labels": [
-        "複数社一致"
+        "複数社一致",
+        "食い違いあり"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "カメルーンのスタジアムでティアコラ氏のコンサート前に群衆事故、21人死亡",
+      "summary_ja": "カメルーンの首都ヤウンデにある軍事スタジアムで、フランスのラッパーであるティアコラ氏のコンサートの入場待ちの際に群衆事故が発生した。この事故により少なくとも21人が死亡し、負傷者も出ている。政府当局者によると、会場の収容能力を超える多くの来場者が押し寄せたという。また、目撃者の証言によれば、数千人が小さな入口から入場しようとしたことが事故につながったと報じられている。",
       "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
+        "agreed": [
+          "カメルーンのスタジアムで群衆事故が発生したこと",
+          "死者数が少なくとも21人であること",
+          "フランスのラッパーであるティアコラ（Tiakola）氏のコンサートに関連するイベントであったこと",
+          "会場が軍事スタジアム（Ngoa-Ekelle military stadium / スタジアム）であったこと",
+          "会場の収容能力を上回る人々が押し寄せ、狭い入口に殺到したことが背景にあること"
+        ],
+        "discrepancies": [
+          "負傷者数について、Guardian Worldが31人と報じている一方、BBC Africaの概要には具体的な負傷者数の記載がない"
+        ],
+        "unconfirmed": [
+          "主催者の拘束に関する詳細やその後の対応（BBC Africaは主催者が拘束されたと報じているが、The Guardian Worldにはその記載がない）"
+        ]
       },
       "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
       "source_count": 2,
@@ -92,7 +103,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-28T01:13:42+00:00",
-      "updated_at": "2026-12-28T21:46:23.366574+00:00",
+      "updated_at": "2026-12-29T05:03:19.637567+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -143,7 +154,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T17:51:10+00:00",
-      "updated_at": "2026-12-28T21:46:23.366597+00:00",
+      "updated_at": "2026-12-29T05:03:24.163416+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -171,13 +182,19 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "レバノン東部のライブ中継中にイスラエルの空爆が発生",
+      "summary_ja": "レバノン東部のナビ・シートにある建物に対し、イスラエルによる空爆が行われた。この空爆により、テレビの生中継が中断される事態となった。現時点では報道内容の照合元が1件のみであるため、他メディアとの詳細な比較は含まれていない。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "イスラエルによる空爆がレバノン東部の建物に対して行われたこと",
+          "その空爆がテレビの生中継を中断させたこと"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "被害の全容や死傷者の有無",
+          "空爆の具体的な目的や背景"
+        ]
       },
       "title": "Israeli air strike interrupts live report in eastern Lebanon",
       "source_count": 1,
@@ -189,7 +206,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-28T07:12:14+00:00",
-      "updated_at": "2026-12-28T21:46:23.366610+00:00",
+      "updated_at": "2026-12-29T05:03:24.163453+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -232,7 +249,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T23:11:19+00:00",
-      "updated_at": "2026-12-28T21:46:23.366619+00:00",
+      "updated_at": "2026-12-29T05:03:25.436424+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -274,7 +291,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T21:55:31+00:00",
-      "updated_at": "2026-12-28T21:46:23.366630+00:00",
+      "updated_at": "2026-12-29T05:03:25.436458+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -314,7 +331,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T20:37:26+00:00",
-      "updated_at": "2026-12-28T21:46:23.366641+00:00",
+      "updated_at": "2026-12-29T05:03:25.436472+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -355,7 +372,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T17:59:10+00:00",
-      "updated_at": "2026-12-28T21:46:23.366652+00:00",
+      "updated_at": "2026-12-29T05:03:25.436488+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -397,7 +414,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T15:23:21+00:00",
-      "updated_at": "2026-12-28T21:46:23.366662+00:00",
+      "updated_at": "2026-12-29T05:03:25.436500+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -438,7 +455,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T13:34:38+00:00",
-      "updated_at": "2026-12-28T21:46:23.366671+00:00",
+      "updated_at": "2026-12-29T05:03:25.436512+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -479,7 +496,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T11:24:35+00:00",
-      "updated_at": "2026-12-28T21:46:23.366681+00:00",
+      "updated_at": "2026-12-29T05:03:25.436523+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -519,7 +536,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T11:16:44+00:00",
-      "updated_at": "2026-12-28T21:46:23.366691+00:00",
+      "updated_at": "2026-12-29T05:03:25.436533+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -561,7 +578,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T09:41:08+00:00",
-      "updated_at": "2026-12-28T21:46:23.366702+00:00",
+      "updated_at": "2026-12-29T05:03:25.436544+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -595,7 +612,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T09:15:20+00:00",
-      "updated_at": "2026-12-28T21:46:23.366712+00:00",
+      "updated_at": "2026-12-29T05:03:25.436553+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -609,15 +626,25 @@
       "id": "0fab24458e84d4ac",
       "signature": "0fab24458e84d4ac",
       "labels": [
-        "単独報道"
+        "単独報道",
+        "食い違いあり"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "イスラエル軍、ベイルート近郊でヒズボラの参謀長を狙った攻撃と発表",
+      "summary_ja": "イスラエル軍は、レバノンのベイルート近郊および国内でヒズボラの参謀長を標的とした攻撃を行ったと発表した。標的となったのはビラル・アブ・イッサ氏であり、イスラエル側はこの攻撃が差し迫った脅威を取り除くためのものであったと説明している。報道時点では攻撃の実施日時や対象に関する一部の表現に若干の違いが見られるが、イスラエル軍がヒズボラの参謀長を標的にしたという点では一致している。",
       "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
+        "agreed": [
+          "イスラエル軍がヒズボラの参謀長を標的とした攻撃を行ったと主張している点",
+          "攻撃がレバノン（ベイルート近郊）で行われた点"
+        ],
+        "discrepancies": [
+          "公開日時に約5時間の開きがあること（2026年12月26日21:37と27日3:11）",
+          "一方の概要ではビラル・アブ・イッサという具体的な名前が挙げられている点"
+        ],
+        "unconfirmed": [
+          "標的となった人物や攻撃の正確な結果",
+          "「差し迫った脅威」の具体的な内容"
+        ]
       },
       "title": "Israel says Hezbollah’s chief of staff targeted in strike near Beirut",
       "source_count": 1,
@@ -629,7 +656,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T03:11:59+00:00",
-      "updated_at": "2026-12-28T21:46:23.366724+00:00",
+      "updated_at": "2026-12-29T05:03:25.985944+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -676,7 +703,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T01:53:44+00:00",
-      "updated_at": "2026-12-28T21:46:23.366733+00:00",
+      "updated_at": "2026-12-29T05:03:27.493933+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -717,7 +744,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T19:31:34+00:00",
-      "updated_at": "2026-12-28T21:46:23.366742+00:00",
+      "updated_at": "2026-12-29T05:03:27.493966+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -758,7 +785,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T17:54:47+00:00",
-      "updated_at": "2026-12-28T21:46:23.366751+00:00",
+      "updated_at": "2026-12-29T05:03:27.493980+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -798,7 +825,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T07:27:33+00:00",
-      "updated_at": "2026-12-28T21:46:23.366761+00:00",
+      "updated_at": "2026-12-29T05:03:27.493994+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -842,7 +869,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T06:13:54+00:00",
-      "updated_at": "2026-12-28T21:46:23.366774+00:00",
+      "updated_at": "2026-12-29T05:03:27.494012+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -888,54 +915,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T06:09:11+00:00",
-      "updated_at": "2026-12-28T21:46:23.366783+00:00",
+      "updated_at": "2026-12-29T05:03:27.494024+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Government versus Hezbollah: Can Lebanon’s political system change?",
           "url": "https://www.aljazeera.com/news/2026/12/26/government-versus-hezbollah-can-lebanons-political-system-change?traffic_source=rss",
           "published_at": "2026-12-26T06:09:11+00:00"
-        }
-      ]
-    },
-    {
-      "id": "0c335f2c3278e492",
-      "signature": "0c335f2c3278e492",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "イラン関連の紛争：イエメンのフーシ派管理下にあるラス・イーサ港で船舶に空爆、ホルムズ海峡付近ではタンカー火災",
-      "summary_ja": "イエメンのフーシ派が管理するラス・イーサの燃料港に対し、空爆が行われたと報じられている。また、イラン海軍によれば、ホルムズ海峡付近で機雷により2隻のタンカーが炎上したとされる。これらの出来事は、イラン周辺の紛争に関連する動きとして伝えられている。",
-      "check": {
-        "agreed": [
-          "イエメンのフーシ派管理下にあるラス・イーサ港の船舶（または燃料港）に対して空襲が発生したこと",
-          "ホルムズ海峡付近でタンカーが炎上したこと",
-          "イラン海軍が関与する情報が含まれていること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "空爆を実行した主体に関する詳細",
-          "機雷が設置された経緯や被害の全容"
-        ]
-      },
-      "title": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Yemen"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-26T00:00:00+00:00",
-      "updated_at": "2026-12-28T21:46:23.366792+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
-          "published_at": "2026-12-26T00:00:00+00:00"
         }
       ]
     },
@@ -975,7 +961,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T15:23:55+00:00",
-      "updated_at": "2026-12-28T21:46:23.366801+00:00",
+      "updated_at": "2026-12-29T05:03:27.494034+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1015,7 +1001,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T12:35:23+00:00",
-      "updated_at": "2026-12-28T21:46:23.366810+00:00",
+      "updated_at": "2026-12-29T05:03:27.494045+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -1056,7 +1042,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T22:46:32+00:00",
-      "updated_at": "2026-12-28T21:46:23.366819+00:00",
+      "updated_at": "2026-12-29T05:03:27.494056+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1096,7 +1082,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T06:00:25+00:00",
-      "updated_at": "2026-12-28T21:46:23.366828+00:00",
+      "updated_at": "2026-12-29T05:03:27.494066+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1138,7 +1124,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T00:24:28+00:00",
-      "updated_at": "2026-12-28T21:46:23.366838+00:00",
+      "updated_at": "2026-12-29T05:03:27.494076+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1180,7 +1166,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:11:51+00:00",
-      "updated_at": "2026-12-28T21:46:23.366846+00:00",
+      "updated_at": "2026-12-29T05:03:27.494086+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1191,8 +1177,8 @@
       ]
     },
     {
-      "id": "c4a936b39d933cf9",
-      "signature": "c4a936b39d933cf9",
+      "id": "ecaa472bc73acc63",
+      "signature": "ecaa472bc73acc63",
       "labels": [
         "複数社一致"
       ],
@@ -1205,7 +1191,7 @@
         "unconfirmed": []
       },
       "title": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes",
-      "source_count": 4,
+      "source_count": 3,
       "regions": [
         "アメリカ",
         "世界"
@@ -1213,7 +1199,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-28T19:50:09+00:00",
-      "updated_at": "2026-12-28T21:46:23.366881+00:00",
+      "updated_at": "2026-12-29T05:03:27.494108+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1232,12 +1218,6 @@
           "title": "Trump: Cuba was ‘a direct threat to our homeland’",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/trump-cuba-was-a-direct-threat-to-our?traffic_source=rss",
           "published_at": "2026-12-28T17:52:55+00:00"
-        },
-        {
-          "source": "Portland Press Herald",
-          "title": "Trump says US airstrikes on Cuba intended to ‘eliminate’ threat",
-          "url": "https://www.pressherald.com/2026/12/28/us-launches-airstrikes-on-cuba/",
-          "published_at": "2026-12-28T11:08:28+00:00"
         }
       ]
     },
@@ -1275,7 +1255,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-26T12:10:29+00:00",
-      "updated_at": "2026-12-28T21:46:23.366899+00:00",
+      "updated_at": "2026-12-29T05:03:28.552220+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1294,6 +1274,164 @@
           "title": "At least 14 die in retirement home fire in Brazil",
           "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
           "published_at": "2026-12-26T05:27:33+00:00"
+        }
+      ]
+    },
+    {
+      "id": "383aea9f47501fc9",
+      "signature": "383aea9f47501fc9",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "米国の軍事行動を受け、ラスベガスやタンパのキューバ系アメリカ人が政権交代への期待を表明",
+      "summary_ja": "ラスベガス・レビュー＝ジャーナルとタンパベイ・タイムズの報道によると、米国によるキューバへの攻撃（あるいは軍事行動）が行われたという。これを受け、ラスベガスやタンパに居住するキューバ系アメリカ人の間では、民主化や政権交代に向けた希望や期待の声が上がっている。ある住民は、自発的な民主化は期待できず、自由なキューバを実現するために今回の米国の行動が必要であるとの認識を示した。両メディアは、米国の動きを歓迎する一部のキューバ系住民の反応を伝えている。",
+      "check": {
+        "agreed": [
+          "米国によるキューバへの打撃や軍事行動があったと報じられている点",
+          "ラスベガスやタンパのキューバ系アメリカ人の一部が、今回の事態を受けて政権交代や変化への期待・希望を抱いている点"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "米国のストライキの具体的な規模や詳細な被害状況",
+          "キューバ系コミュニティ全体におけるこの行動への支持の割合"
+        ]
+      },
+      "title": "For some Cuban Americans in Las Vegas, US strike offers hope of change",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-29T03:07:05+00:00",
+      "updated_at": "2026-12-29T05:03:28.552262+00:00",
+      "sources": [
+        {
+          "source": "Las Vegas Review-Journal",
+          "title": "For some Cuban Americans in Las Vegas, US strike offers hope of change",
+          "url": "https://www.reviewjournal.com/local/local-las-vegas/u-s-strike-met-with-hope-excitement-by-cuban-americans-in-las-vegas-3932366/",
+          "published_at": "2026-12-29T03:07:05+00:00"
+        },
+        {
+          "source": "Tampa Bay Times",
+          "title": "Cuban Americans in Tampa hope for regime change after U.S. strike",
+          "url": "https://www.tampabay.com/news/florida-politics/2026/12/28/cuba-strike-trump-tampa-regime-change/",
+          "published_at": "2026-12-28T23:12:51+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3fa4bb45fe3d867a",
+      "signature": "3fa4bb45fe3d867a",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Maine state offices to open late Tuesday due to storm",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-29T02:26:23+00:00",
+      "updated_at": "2026-12-29T05:03:30.169270+00:00",
+      "sources": [
+        {
+          "source": "Portland Press Herald",
+          "title": "Maine state offices to open late Tuesday due to storm",
+          "url": "https://www.pressherald.com/2026/12/28/maine-state-offices-to-open-late-tuesday-due-to-storm/",
+          "published_at": "2026-12-29T02:26:23+00:00"
+        },
+        {
+          "source": "Bangor Daily News",
+          "title": "Maine’s state offices will open late on Tuesday after storm",
+          "url": "https://www.bangordailynews.com/2026/12/28/politics/state-politics/maine-state-offices-open-late-after-storm/",
+          "published_at": "2026-12-28T22:23:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9a6d0fb7a42502ce",
+      "signature": "9a6d0fb7a42502ce",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Trump administration asks the Supreme Court to allow overhaul of homeless policy",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-29T01:49:11+00:00",
+      "updated_at": "2026-12-29T05:03:30.169306+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "Trump administration asks the Supreme Court to allow overhaul of homeless policy",
+          "url": "https://www.adn.com/nation-world/2026/12/28/trump-administration-asks-the-supreme-court-to-allow-overhaul-of-homeless-policy/",
+          "published_at": "2026-12-29T01:49:11+00:00"
+        },
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Trump administration asks Supreme Court to allow overhaul of homeless policy",
+          "url": "https://www.inquirer.com/news/nation-world/trump-supreme-court-shift-funds-homelessness-programs-temporary-shelters-20261228.html",
+          "published_at": "2026-12-28T20:21:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "2074b8c8b085087d",
+      "signature": "2074b8c8b085087d",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "NCAA extends college football transfer portal into February. Here's the potential fallout",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-28T22:30:00+00:00",
+      "updated_at": "2026-12-29T05:03:30.169322+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "NCAA extends college football transfer portal into February. Here's the potential fallout",
+          "url": "https://www.stltoday.com/sports/college/football/article_cca20bd6-c952-5965-bc7e-0b8da8bd4a2f.html",
+          "published_at": "2026-12-28T22:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "NCAA extends college football transfer portal into February. Here's the potential fallout",
+          "url": "https://buffalonews.com/sports/college/football/article_ced12b54-d802-5aee-9262-54ae679600e4.html",
+          "published_at": "2026-12-28T22:30:00+00:00"
         }
       ]
     },
@@ -1319,7 +1457,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-28T21:30:00+00:00",
-      "updated_at": "2026-12-28T21:46:23.366918+00:00",
+      "updated_at": "2026-12-29T05:03:30.169338+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1357,7 +1495,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-28T21:30:00+00:00",
-      "updated_at": "2026-12-28T21:46:23.366928+00:00",
+      "updated_at": "2026-12-29T05:03:30.169351+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1370,45 +1508,6 @@
           "title": "If your child calls a crisis line, tell them you're proud | Nick Zadina",
           "url": "https://buffalonews.com/opinion/column/article_7f147544-829b-535e-833e-47f73cd43759.html",
           "published_at": "2026-12-28T21:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "eae934cf79d52b3d",
-      "signature": "eae934cf79d52b3d",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "US ‘may go all the way’ says Trump as world leaders condemn strikes on Cuba",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-28T21:19:24+00:00",
-      "updated_at": "2026-12-28T21:46:23.366940+00:00",
-      "sources": [
-        {
-          "source": "The Guardian World",
-          "title": "US ‘may go all the way’ says Trump as world leaders condemn strikes on Cuba",
-          "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
-          "published_at": "2026-12-28T21:19:24+00:00"
-        },
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "World leaders condemn U.S. strikes on Cuba, warn of escalation",
-          "url": "https://www.staradvertiser.com/2026/12/28/breaking-news/world-leaders-condemn-u-s-strikes-on-cuba-warn-of-escalation/",
-          "published_at": "2026-12-28T15:50:00+00:00"
         }
       ]
     },
@@ -1434,7 +1533,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-28T20:30:00+00:00",
-      "updated_at": "2026-12-28T21:46:23.366951+00:00",
+      "updated_at": "2026-12-29T05:03:30.169366+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1473,7 +1572,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-28T20:02:11+00:00",
-      "updated_at": "2026-12-28T21:46:23.366962+00:00",
+      "updated_at": "2026-12-29T05:03:30.169382+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1511,7 +1610,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-28T20:00:13+00:00",
-      "updated_at": "2026-12-28T21:46:23.366973+00:00",
+      "updated_at": "2026-12-29T05:03:30.169396+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1549,7 +1648,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-28T19:30:14+00:00",
-      "updated_at": "2026-12-28T21:46:23.366983+00:00",
+      "updated_at": "2026-12-29T05:03:30.169409+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1587,7 +1686,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-28T19:30:00+00:00",
-      "updated_at": "2026-12-28T21:46:23.366995+00:00",
+      "updated_at": "2026-12-29T05:03:30.169422+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1626,7 +1725,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-27T23:30:10+00:00",
-      "updated_at": "2026-12-28T21:46:23.367005+00:00",
+      "updated_at": "2026-12-29T05:03:30.169437+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1665,7 +1764,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-26T13:42:22+00:00",
-      "updated_at": "2026-12-28T21:46:23.367018+00:00",
+      "updated_at": "2026-12-29T05:03:30.169453+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
