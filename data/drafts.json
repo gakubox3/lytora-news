@@ -1,72 +1,13 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-29T05:03:30.169457+00:00",
+  "generated_at": "2026-12-29T14:04:39.816912+00:00",
   "api_usage": {
     "date": "2026-12-29",
-    "calls": 15,
+    "calls": 23,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 42,
+  "count": 38,
   "drafts": [
-    {
-      "id": "93e92343edc94df2",
-      "signature": "93e92343edc94df2",
-      "labels": [
-        "複数社一致",
-        "食い違いあり"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "ボコ・ハラムの攻撃によりチャド兵56人が死亡と軍が発表",
-      "summary_ja": "チャド軍のパトロール部隊がボコ・ハラムの攻撃を受け、兵士56人が死亡したと伝えられている。この衝突はチャド湖地域で発生した。軍によると、戦闘の中でボコ・ハラム側の戦闘員も多数死亡したという。この事件は、西アフリカ諸国におけるジハーディストによる暴力の再燃の中で起きたと報じられている。",
-      "check": {
-        "agreed": [
-          "ボコ・ハラムの攻撃によりチャドの兵士56人が死亡した",
-          "事件はチャド湖地域で発生した",
-          "チャド軍が発表を行った"
-        ],
-        "discrepancies": [
-          "Al JazeeraおよびThe Guardianがボコ・ハラム側の戦闘員約200人が死亡したと報じている一方、BBC Africaの概要にはその言及がない",
-          "The Guardianは負傷者が145人である点や、衝突が金曜日遅くに発生しその1日後に発表された点、地域がナイジェリアやカメルーンなどにまたがる湿地帯である旨を詳細に伝えている"
-        ],
-        "unconfirmed": [
-          "ボコ・ハラム側の正確な被害人数",
-          "負傷者の詳細な人数や被害の全貌"
-        ]
-      },
-      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-      "source_count": 3,
-      "regions": [
-        "アフリカ",
-        "世界"
-      ],
-      "countries": [
-        "Cameroon",
-        "Niger"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-26T15:19:58+00:00",
-      "updated_at": "2026-12-29T05:03:19.637520+00:00",
-      "sources": [
-        {
-          "source": "BBC Africa",
-          "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-26T15:19:58+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Chad says 56 soldiers killed in Boko Haram attack",
-          "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
-          "published_at": "2026-12-26T09:08:28+00:00"
-        },
-        {
-          "source": "The Guardian World",
-          "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
-          "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
-          "published_at": "2026-12-26T07:15:27+00:00"
-        }
-      ]
-    },
     {
       "id": "d3097fca94ecafbe",
       "signature": "d3097fca94ecafbe",
@@ -103,7 +44,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-28T01:13:42+00:00",
-      "updated_at": "2026-12-29T05:03:19.637567+00:00",
+      "updated_at": "2026-12-29T14:04:24.847161+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -154,7 +95,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T17:51:10+00:00",
-      "updated_at": "2026-12-29T05:03:24.163416+00:00",
+      "updated_at": "2026-12-29T14:04:24.847210+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -173,6 +114,82 @@
           "title": "Israeli strike targeting Hezbollah commander threatens “fragile” truce",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss",
           "published_at": "2026-12-27T03:21:40+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10bd2c8b5b23c784",
+      "signature": "10bd2c8b5b23c784",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "source_count": 2,
+      "regions": [
+        "アフリカ",
+        "世界"
+      ],
+      "countries": [
+        "Cameroon",
+        "Niger"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-26T15:19:58+00:00",
+      "updated_at": "2026-12-29T14:04:24.847236+00:00",
+      "sources": [
+        {
+          "source": "BBC Africa",
+          "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-26T15:19:58+00:00"
+        },
+        {
+          "source": "The Guardian World",
+          "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+          "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+          "published_at": "2026-12-26T07:15:27+00:00"
+        }
+      ]
+    },
+    {
+      "id": "93255625228ccd1b",
+      "signature": "93255625228ccd1b",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Lebanon’s second airport brings optimism over potential economic boost",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Lebanon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-29T13:00:27+00:00",
+      "updated_at": "2026-12-29T14:04:25.652437+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Lebanon’s second airport brings optimism over potential economic boost",
+          "url": "https://www.aljazeera.com/features/2026/12/29/lebanons-second-airport-brings-optimism-over-potential-economic-boost?traffic_source=rss",
+          "published_at": "2026-12-29T13:00:27+00:00"
         }
       ]
     },
@@ -206,7 +223,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-28T07:12:14+00:00",
-      "updated_at": "2026-12-29T05:03:24.163453+00:00",
+      "updated_at": "2026-12-29T14:04:26.542131+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -249,7 +266,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T23:11:19+00:00",
-      "updated_at": "2026-12-29T05:03:25.436424+00:00",
+      "updated_at": "2026-12-29T14:04:26.542164+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -291,7 +308,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T21:55:31+00:00",
-      "updated_at": "2026-12-29T05:03:25.436458+00:00",
+      "updated_at": "2026-12-29T14:04:26.542182+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -331,7 +348,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T20:37:26+00:00",
-      "updated_at": "2026-12-29T05:03:25.436472+00:00",
+      "updated_at": "2026-12-29T14:04:26.542200+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -372,7 +389,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T17:59:10+00:00",
-      "updated_at": "2026-12-29T05:03:25.436488+00:00",
+      "updated_at": "2026-12-29T14:04:26.542215+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -414,7 +431,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T15:23:21+00:00",
-      "updated_at": "2026-12-29T05:03:25.436500+00:00",
+      "updated_at": "2026-12-29T14:04:26.542230+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -455,7 +472,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T13:34:38+00:00",
-      "updated_at": "2026-12-29T05:03:25.436512+00:00",
+      "updated_at": "2026-12-29T14:04:26.542243+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -496,7 +513,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T11:24:35+00:00",
-      "updated_at": "2026-12-29T05:03:25.436523+00:00",
+      "updated_at": "2026-12-29T14:04:26.542256+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -536,7 +553,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T11:16:44+00:00",
-      "updated_at": "2026-12-29T05:03:25.436533+00:00",
+      "updated_at": "2026-12-29T14:04:26.542268+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -578,7 +595,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T09:41:08+00:00",
-      "updated_at": "2026-12-29T05:03:25.436544+00:00",
+      "updated_at": "2026-12-29T14:04:26.542280+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -612,7 +629,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T09:15:20+00:00",
-      "updated_at": "2026-12-29T05:03:25.436553+00:00",
+      "updated_at": "2026-12-29T14:04:26.542292+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -656,7 +673,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T03:11:59+00:00",
-      "updated_at": "2026-12-29T05:03:25.985944+00:00",
+      "updated_at": "2026-12-29T14:04:27.563116+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -703,7 +720,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T01:53:44+00:00",
-      "updated_at": "2026-12-29T05:03:27.493933+00:00",
+      "updated_at": "2026-12-29T14:04:27.563147+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -744,7 +761,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T19:31:34+00:00",
-      "updated_at": "2026-12-29T05:03:27.493966+00:00",
+      "updated_at": "2026-12-29T14:04:27.563164+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -785,7 +802,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T17:54:47+00:00",
-      "updated_at": "2026-12-29T05:03:27.493980+00:00",
+      "updated_at": "2026-12-29T14:04:27.563179+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -825,103 +842,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T07:27:33+00:00",
-      "updated_at": "2026-12-29T05:03:27.493994+00:00",
+      "updated_at": "2026-12-29T14:04:27.563193+00:00",
       "sources": [
         {
           "source": "The Guardian World",
           "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
           "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
           "published_at": "2026-12-26T07:27:33+00:00"
-        }
-      ]
-    },
-    {
-      "id": "b851c2977773c2ec",
-      "signature": "b851c2977773c2ec",
-      "labels": [
-        "単独報道",
-        "食い違いあり"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "エクアドルで地滑りと洪水により17人が死亡",
-      "summary_ja": "エルニーニョ現象に伴う全国的な緊急事態の中、エクアドル北部で地滑りや洪水が発生した。この災害により、これまでに17人が死亡したと報じられている。死者はエスメラルダス県の2つのカントンで発生したと、エクアドルの大臣が言及している。",
-      "check": {
-        "agreed": [
-          "エクアドルで地滑りと洪水が発生したこと",
-          "死者数が17人であること",
-          "エルニーニョに関連していること"
-        ],
-        "discrepancies": [
-          "発生場所について、一方は「北部エクアドル」とし、もう一方は「エスメラルダス県の2つのカントン」とより詳細に伝えている点"
-        ],
-        "unconfirmed": [
-          "17人以外の死傷者や行方不明者の有無",
-          "具体的な被害の全容やインフラへの影響"
-        ]
-      },
-      "title": "17 people killed in landslides and floods in Ecuador",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Ecuador"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-26T06:13:54+00:00",
-      "updated_at": "2026-12-29T05:03:27.494012+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "17 people killed in landslides and floods in Ecuador",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/17-people-killed-in-landslides-and-floods-in-ecuador?traffic_source=rss",
-          "published_at": "2026-12-26T06:13:54+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "17 dead in Ecuador after El Nino-linked floods and landslides",
-          "url": "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides?traffic_source=rss",
-          "published_at": "2026-12-26T03:31:11+00:00"
-        }
-      ]
-    },
-    {
-      "id": "4b80fe208884ec9c",
-      "signature": "4b80fe208884ec9c",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "政府対ヒズボラ：レバノンの政治体制は変わるのか",
-      "summary_ja": "分析者らによると、レバノンの政治体制は再び移行期にある可能性があるという。政府とヒズボラの関係を背景に、政治体制の変化の可能性が指摘されている。",
-      "check": {
-        "agreed": [
-          "レバノンの政治体制が移行期にある可能性がある点",
-          "政府とヒズボラが関連している点"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "政治体制が実際にどのように変化するか",
-          "移行期がもたらす具体的な影響"
-        ]
-      },
-      "title": "Government versus Hezbollah: Can Lebanon’s political system change?",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Lebanon"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-26T06:09:11+00:00",
-      "updated_at": "2026-12-29T05:03:27.494024+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Government versus Hezbollah: Can Lebanon’s political system change?",
-          "url": "https://www.aljazeera.com/news/2026/12/26/government-versus-hezbollah-can-lebanons-political-system-change?traffic_source=rss",
-          "published_at": "2026-12-26T06:09:11+00:00"
         }
       ]
     },
@@ -961,7 +888,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T15:23:55+00:00",
-      "updated_at": "2026-12-29T05:03:27.494034+00:00",
+      "updated_at": "2026-12-29T14:04:27.563206+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1001,54 +928,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T12:35:23+00:00",
-      "updated_at": "2026-12-29T05:03:27.494045+00:00",
+      "updated_at": "2026-12-29T14:04:27.563220+00:00",
       "sources": [
         {
           "source": "BBC Africa",
           "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
           "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-24T12:35:23+00:00"
-        }
-      ]
-    },
-    {
-      "id": "fe41074c4d835fe9",
-      "signature": "fe41074c4d835fe9",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "エルニーニョ現象の影響により、ボリビアで鉱山労働者が閉じ込められパラグアイが災害を宣言",
-      "summary_ja": "強力なエルニーニョ現象の影響により、ラパス北部のボリビアの金鉱山で致命的な鉄砲水が発生し、作業員数十人が閉じ込められたと報じられている。ボリビアでは36人の作業員が閉じ込められ、そのうち2人が報告されているという。一方、パラグアイでは何万もの家族が避難し、気候災害が宣言された。南米諸国は異例の強力なエルニーニョの影響を受けている。",
-      "check": {
-        "agreed": [
-          "エルニーニョ現象が南米諸国に影響を与えている",
-          "ボリビアで鉱山労働者が洪水により閉じ込められている",
-          "パラグアイで災害が宣言された"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "閉じ込められた労働者の正確な人数や安否の詳細",
-          "被害を受けた世帯や個人の正確な数"
-        ]
-      },
-      "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Paraguay"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-23T22:46:32+00:00",
-      "updated_at": "2026-12-29T05:03:27.494056+00:00",
-      "sources": [
-        {
-          "source": "The Guardian World",
-          "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
-          "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
-          "published_at": "2026-12-23T22:46:32+00:00"
         }
       ]
     },
@@ -1082,7 +968,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T06:00:25+00:00",
-      "updated_at": "2026-12-29T05:03:27.494066+00:00",
+      "updated_at": "2026-12-29T14:04:27.563233+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1124,7 +1010,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T00:24:28+00:00",
-      "updated_at": "2026-12-29T05:03:27.494076+00:00",
+      "updated_at": "2026-12-29T14:04:27.563246+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -1166,7 +1052,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:11:51+00:00",
-      "updated_at": "2026-12-29T05:03:27.494086+00:00",
+      "updated_at": "2026-12-29T14:04:27.563258+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1177,8 +1063,54 @@
       ]
     },
     {
-      "id": "ecaa472bc73acc63",
-      "signature": "ecaa472bc73acc63",
+      "id": "2b2e6769eadba9c3",
+      "signature": "2b2e6769eadba9c3",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "アメリカによるキューバへの軍事攻撃の行方に専門家や当局者が疑問視",
+      "summary_ja": "トランプ米大統領はキューバに対するアメリカ軍の空爆の成功を宣言した。しかし、軍事行動後の政権側の発言により、ワシントンの今後の計画や目標、次の展開について専門家や当局者の間で疑問が呈されている。BBCの報道では、月曜日の早朝にアメリカ軍がキューバの軍事基地を攻撃したとされている。現在、断絶された関係の行方や今後の対応について議論が続いている。",
+      "check": {
+        "agreed": [
+          "アメリカによるキューバへの軍事攻撃が行われたこと",
+          "攻撃が行われた時期が月曜日であること",
+          "今後の展開や目的、方針について疑問視されていること"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "ワシントンの具体的な今後の計画や目標",
+          "マルコ・ルビオ国務長官が提示したとされるアウトラインの詳細"
+        ]
+      },
+      "title": "Experts and officials question what’s next after Trump’s strikes on Cuba",
+      "source_count": 2,
+      "regions": [
+        "世界",
+        "中南米"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-29T13:00:54+00:00",
+      "updated_at": "2026-12-29T14:04:27.563278+00:00",
+      "sources": [
+        {
+          "source": "The Guardian World",
+          "title": "Experts and officials question what’s next after Trump’s strikes on Cuba",
+          "url": "https://www.theguardian.com/world/2026/dec/29/whats-next-trump-airstrikes-cuba",
+          "published_at": "2026-12-29T13:00:54+00:00"
+        },
+        {
+          "source": "BBC Latin America",
+          "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
+          "url": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-29T01:01:47+00:00"
+        }
+      ]
+    },
+    {
+      "id": "866c0ceb9d92e1e3",
+      "signature": "866c0ceb9d92e1e3",
       "labels": [
         "複数社一致"
       ],
@@ -1190,90 +1122,227 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes",
-      "source_count": 3,
+      "title": "100K Mainers without power after overnight nor’easter rips across state",
+      "source_count": 2,
       "regions": [
-        "アメリカ",
-        "世界"
+        "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-28T19:50:09+00:00",
-      "updated_at": "2026-12-29T05:03:27.494108+00:00",
+      "latest_at": "2026-12-29T12:48:00+00:00",
+      "updated_at": "2026-12-29T14:04:32.090774+00:00",
       "sources": [
         {
-          "source": "The Guardian World",
-          "title": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes",
-          "url": "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference",
-          "published_at": "2026-12-28T19:50:09+00:00"
+          "source": "Portland Press Herald",
+          "title": "100K Mainers without power after overnight nor’easter rips across state",
+          "url": "https://www.pressherald.com/2026/12/29/100k-mainers-without-power-after-overnight-noreaster-rips-across-state/",
+          "published_at": "2026-12-29T12:48:00+00:00"
         },
         {
-          "source": "The Buffalo News",
-          "title": "Trump calls Cuba 'direct threat' to US after attacks",
-          "url": "https://buffalonews.com/news/nation-world/government-politics/article_d158bddb-a0ed-5d19-9a30-d9f34f1cadb3.html",
-          "published_at": "2026-12-28T19:29:00+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Trump: Cuba was ‘a direct threat to our homeland’",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/trump-cuba-was-a-direct-threat-to-our?traffic_source=rss",
-          "published_at": "2026-12-28T17:52:55+00:00"
+          "source": "Bangor Daily News",
+          "title": "More than 100K Mainers are without power after Monday night’s nor’easter",
+          "url": "https://www.bangordailynews.com/2026/12/29/weather/maine-noreaster-wind-rain-power-outages-december-29-2026/",
+          "published_at": "2026-12-29T11:47:35+00:00"
         }
       ]
     },
     {
-      "id": "e0059f5da06e6358",
-      "signature": "e0059f5da06e6358",
+      "id": "6ade2ae31dc23034",
+      "signature": "6ade2ae31dc23034",
       "labels": [
         "複数社一致",
         "食い違いあり"
       ],
       "check_status": "gemini",
-      "headline_ja": "ブラジルの老人ホームで火災、少なくとも14人が死亡",
-      "summary_ja": "ブラジル南部サンタ・カタリーナ州の老人ホームで火災が発生し、少なくとも14人が死亡した。クリスマス当日の夕方に発生したこの火災により、ほかにも複数の負傷者が出て病院に搬送された。現地当局が火災の原因などについて調査を進めている。",
+      "headline_ja": "米国とキューバの対立に関する報道",
+      "summary_ja": "米国によるキューバへの攻撃を契機として、両国の関係悪化に至るまでの経緯や歴史的背景が報じられている。St. Louis Post-Dispatch紙は、対立が沸点に達し状況予測が難しいと伝えている。BBC Latin Americaは、両国が敵対関係に至った要因を説明する7つの重要な瞬間を振り返っている。",
       "check": {
         "agreed": [
-          "ブラジル南部サンタ・カタリーナ州の老人ホームで火災が発生したこと",
-          "少なくとも14人が死亡したこと",
-          "負傷者が出ており、病院に搬送されたこと"
+          "米国とキューバの間で対立や紛争が生じていること",
+          "現在に至るまでの経緯や背景に焦点を当てて報じられていること",
+          "BBCでは米国によるキューバへの攻撃について言及されていること"
         ],
         "discrepancies": [
-          "負傷者の人数について、BBCは「多数」とし、アルジャジーラとガーディアンは「少なくとも8人」としている点",
-          "火災の発生日時や報道機関による公開日時にズレがある点（ガーディアンはクリスマス当日の午後7時24分に発生と報じている）"
+          "St. Louis Post-Dispatch紙では米国による具体的な攻撃への言及が概要に含まれていないのに対し、BBC Latin Americaでは米国による攻撃が明記されている"
         ],
         "unconfirmed": [
-          "火災の具体的な出火原因",
-          "死亡した人々の詳細な身元や属性（高齢者であることは一部で言及されている）"
+          "米国による攻撃の正確な日時や被害状況",
+          "今後の両国間の動向や具体的な影響"
         ]
       },
-      "title": "At least 14 elderly people killed in retirement home fire in Brazil",
-      "source_count": 3,
+      "title": "US-Cuba conflict reaches a boiling point. Here's how we got here",
+      "source_count": 2,
       "regions": [
-        "世界",
+        "アメリカ",
         "中南米"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-26T12:10:29+00:00",
-      "updated_at": "2026-12-29T05:03:28.552220+00:00",
+      "latest_at": "2026-12-29T12:30:00+00:00",
+      "updated_at": "2026-12-29T14:04:32.652064+00:00",
       "sources": [
         {
-          "source": "BBC Latin America",
-          "title": "At least 14 elderly people killed in retirement home fire in Brazil",
-          "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-26T12:10:29+00:00"
+          "source": "St. Louis Post-Dispatch",
+          "title": "US-Cuba conflict reaches a boiling point. Here's how we got here",
+          "url": "https://www.stltoday.com/news/nation-world/government-politics/article_6c176926-618b-5dca-909c-ebcd7f44ab87.html",
+          "published_at": "2026-12-29T12:30:00+00:00"
         },
+        {
+          "source": "BBC Latin America",
+          "title": "How we got here: 7 moments that explain US-Cuba relations",
+          "url": "https://www.bbc.co.uk/news/videos/cmkggngw9n96o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-28T19:52:02+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8efa281b0cb4dde1",
+      "signature": "8efa281b0cb4dde1",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "What did Sheikh Hasina achieve by a failed attempt to return to Bangladesh?",
+      "source_count": 2,
+      "regions": [
+        "アジア",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-29T12:07:57+00:00",
+      "updated_at": "2026-12-29T14:04:39.816698+00:00",
+      "sources": [
         {
           "source": "Al Jazeera English",
-          "title": "At least 14 people killed in retirement home fire in southern Brazil",
-          "url": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss",
-          "published_at": "2026-12-26T07:30:35+00:00"
+          "title": "What did Sheikh Hasina achieve by a failed attempt to return to Bangladesh?",
+          "url": "https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh?traffic_source=rss",
+          "published_at": "2026-12-29T12:07:57+00:00"
         },
         {
-          "source": "The Guardian World",
-          "title": "At least 14 die in retirement home fire in Brazil",
-          "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
-          "published_at": "2026-12-26T05:27:33+00:00"
+          "source": "BBC Asia",
+          "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+          "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-28T10:58:53+00:00"
+        }
+      ]
+    },
+    {
+      "id": "57ba0aaf50a2a79b",
+      "signature": "57ba0aaf50a2a79b",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Top 10 St. Louis theater shows of 2026",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-29T11:45:00+00:00",
+      "updated_at": "2026-12-29T14:04:39.816734+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Top 10 St. Louis theater shows of 2026",
+          "url": "https://www.stltoday.com/life-entertainment/local/art-theater/article_abcb57db-319f-450b-a624-6effecec993f.html",
+          "published_at": "2026-12-29T11:45:00+00:00"
+        },
+        {
+          "source": "The Post and Courier",
+          "title": "Aiken Standard's top 10 stories of 2026: No. 3 — New missions at SRS",
+          "url": "https://www.postandcourier.com/aikenstandard/news/local/top-ten-stories-2026-srs/article_47610d33-be58-4209-b35b-ea355bb11fd7.html",
+          "published_at": "2026-12-29T10:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "85b4c2b998d502ab",
+      "signature": "85b4c2b998d502ab",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Television and radio – December 29, 2026",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-29T10:05:50+00:00",
+      "updated_at": "2026-12-29T14:04:39.816781+00:00",
+      "sources": [
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Television and radio – December 29, 2026",
+          "url": "https://www.staradvertiser.com/2026/12/29/sports/television-and-radio-december-29-2026/",
+          "published_at": "2026-12-29T10:05:50+00:00"
+        },
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Scoreboard – December 29, 2026",
+          "url": "https://www.staradvertiser.com/2026/12/29/sports/scoreboard-december-29-2026/",
+          "published_at": "2026-12-29T10:05:40+00:00"
+        },
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Editorial cartoon for Tuesday, December 29, 2026",
+          "url": "https://www.staradvertiser.com/2026/12/29/editorial/editorial-cartoons/editorial-cartoon-for-tuesday-december-29-2026/",
+          "published_at": "2026-12-29T10:05:00+00:00"
+        },
+        {
+          "source": "The Post and Courier",
+          "title": "Today in history: December 29 (copy)",
+          "url": "https://www.postandcourier.com/to-edit/today-in-history-december-29-copy/article_9dc1f02e-7a8d-4f09-843c-8c7d2e57d66d.html",
+          "published_at": "2026-12-29T10:00:00+00:00"
+        },
+        {
+          "source": "The Post and Courier",
+          "title": "Dear Abby for December 29, 2026",
+          "url": "https://www.postandcourier.com/features/dear-abby-for-december-29-2026/article_2a17762f-95f9-4545-94db-11de0bdde925.html",
+          "published_at": "2026-12-29T05:00:00+00:00"
+        },
+        {
+          "source": "The Post and Courier",
+          "title": "Dear Abby for December 29, 2026",
+          "url": "https://www.postandcourier.com/features/dear-abby-for-december-29-2026/article_487b45fa-e18e-4d54-9b0f-4cedce1dc1db.html",
+          "published_at": "2026-12-29T05:00:00+00:00"
+        },
+        {
+          "source": "The Post and Courier",
+          "title": "Deaths and Funerals for Tuesday, December 29, 2026",
+          "url": "https://www.postandcourier.com/news/obituaries/deaths-and-funerals-for-tuesday-december-29-2026/article_9e82fd3f-ad71-4fa6-9f9a-2380831e4997.html",
+          "published_at": "2026-12-29T05:00:00+00:00"
+        },
+        {
+          "source": "The Post and Courier",
+          "title": "Deaths Summary for Tuesday, December 29, 2026",
+          "url": "https://www.postandcourier.com/news/obituaries/deaths-summary-for-tuesday-december-29-2026/article_e0c1e10f-bf54-4ee5-8e3e-f939ed931019.html",
+          "published_at": "2026-12-29T05:00:00+00:00"
         }
       ]
     },
@@ -1305,7 +1374,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-29T03:07:05+00:00",
-      "updated_at": "2026-12-29T05:03:28.552262+00:00",
+      "updated_at": "2026-12-29T14:04:39.816801+00:00",
       "sources": [
         {
           "source": "Las Vegas Review-Journal",
@@ -1343,7 +1412,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-29T02:26:23+00:00",
-      "updated_at": "2026-12-29T05:03:30.169270+00:00",
+      "updated_at": "2026-12-29T14:04:39.816821+00:00",
       "sources": [
         {
           "source": "Portland Press Herald",
@@ -1356,44 +1425,6 @@
           "title": "Maine’s state offices will open late on Tuesday after storm",
           "url": "https://www.bangordailynews.com/2026/12/28/politics/state-politics/maine-state-offices-open-late-after-storm/",
           "published_at": "2026-12-28T22:23:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "9a6d0fb7a42502ce",
-      "signature": "9a6d0fb7a42502ce",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Trump administration asks the Supreme Court to allow overhaul of homeless policy",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-29T01:49:11+00:00",
-      "updated_at": "2026-12-29T05:03:30.169306+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "Trump administration asks the Supreme Court to allow overhaul of homeless policy",
-          "url": "https://www.adn.com/nation-world/2026/12/28/trump-administration-asks-the-supreme-court-to-allow-overhaul-of-homeless-policy/",
-          "published_at": "2026-12-29T01:49:11+00:00"
-        },
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Trump administration asks Supreme Court to allow overhaul of homeless policy",
-          "url": "https://www.inquirer.com/news/nation-world/trump-supreme-court-shift-funds-homelessness-programs-temporary-shelters-20261228.html",
-          "published_at": "2026-12-28T20:21:00+00:00"
         }
       ]
     },
@@ -1419,7 +1450,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-28T22:30:00+00:00",
-      "updated_at": "2026-12-29T05:03:30.169322+00:00",
+      "updated_at": "2026-12-29T14:04:39.816839+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1436,8 +1467,8 @@
       ]
     },
     {
-      "id": "b19ab8d203ef8f22",
-      "signature": "b19ab8d203ef8f22",
+      "id": "37339ce2fd88dfd9",
+      "signature": "37339ce2fd88dfd9",
       "labels": [
         "複数社一致"
       ],
@@ -1449,256 +1480,27 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "LeBron James reflects on Lakers legacy after emotional return to LA",
+      "title": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes",
       "source_count": 2,
       "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-28T21:30:00+00:00",
-      "updated_at": "2026-12-29T05:03:30.169338+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "LeBron James reflects on Lakers legacy after emotional return to LA",
-          "url": "https://www.stltoday.com/sports/professional/nba/article_da159164-f629-5e17-a0fd-a3499a3de00b.html",
-          "published_at": "2026-12-28T21:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "LeBron James reflects on Lakers legacy after emotional return to LA",
-          "url": "https://buffalonews.com/sports/professional/nba/article_d7197401-0f89-5f58-b899-49d400156b9a.html",
-          "published_at": "2026-12-28T21:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "dbcf6e58f148fe69",
-      "signature": "dbcf6e58f148fe69",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "If your child calls a crisis line, tell them you're proud | Nick Zadina",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-28T21:30:00+00:00",
-      "updated_at": "2026-12-29T05:03:30.169351+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "If your child calls a crisis line, tell them you're proud | Nick Zadina",
-          "url": "https://www.stltoday.com/opinion/column/article_4081284b-abcf-566b-8410-95ab3f568739.html",
-          "published_at": "2026-12-28T21:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "If your child calls a crisis line, tell them you're proud | Nick Zadina",
-          "url": "https://buffalonews.com/opinion/column/article_7f147544-829b-535e-833e-47f73cd43759.html",
-          "published_at": "2026-12-28T21:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "1912f146a2d178e9",
-      "signature": "1912f146a2d178e9",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Tiger Woods eyeing return to majors for 2027 schedule",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-28T20:30:00+00:00",
-      "updated_at": "2026-12-29T05:03:30.169366+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Tiger Woods eyeing return to majors for 2027 schedule",
-          "url": "https://www.stltoday.com/sports/professional/pga/article_252cd0d7-afef-547c-96d0-da67ef51dbaf.html",
-          "published_at": "2026-12-28T20:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Tiger Woods eyeing return to majors for 2027 schedule",
-          "url": "https://buffalonews.com/sports/professional/pga/article_2d7a9b5d-c4b4-54be-9844-87babe1b3d98.html",
-          "published_at": "2026-12-28T20:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "a051f238d9566ff1",
-      "signature": "a051f238d9566ff1",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Experts say US strike on Cuba violates domestic and international law",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
         "世界"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-28T20:02:11+00:00",
-      "updated_at": "2026-12-29T05:03:30.169382+00:00",
+      "latest_at": "2026-12-28T19:50:09+00:00",
+      "updated_at": "2026-12-29T14:04:39.816855+00:00",
       "sources": [
+        {
+          "source": "The Guardian World",
+          "title": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes",
+          "url": "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference",
+          "published_at": "2026-12-28T19:50:09+00:00"
+        },
         {
           "source": "Al Jazeera English",
-          "title": "Experts say US strike on Cuba violates domestic and international law",
-          "url": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law?traffic_source=rss",
-          "published_at": "2026-12-28T20:02:11+00:00"
-        },
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "The U.S. strike on Cuba was almost certainly a violation of international law, experts say",
-          "url": "https://www.inquirer.com/news/nation-world/us-attack-cuba-violation-international-law-weapons-rubio-trump-20261228.html",
-          "published_at": "2026-12-28T19:40:05+00:00"
-        }
-      ]
-    },
-    {
-      "id": "ece63ae51c63f94e",
-      "signature": "ece63ae51c63f94e",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "2026 home care statistics: A profile of families, services, and usage",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-28T20:00:13+00:00",
-      "updated_at": "2026-12-29T05:03:30.169396+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "2026 home care statistics: A profile of families, services, and usage",
-          "url": "https://www.stltoday.com/life-entertainment/nation-world/wellness/article_7e1985e6-4732-58f1-a5a2-2d39501bad58.html",
-          "published_at": "2026-12-28T20:00:13+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "2026 home care statistics: A profile of families, services, and usage",
-          "url": "https://buffalonews.com/life-entertainment/nation-world/wellness/article_668c3431-fb84-5390-b0f4-ea154d782e99.html",
-          "published_at": "2026-12-28T20:00:13+00:00"
-        }
-      ]
-    },
-    {
-      "id": "173c7d516f3b9af3",
-      "signature": "173c7d516f3b9af3",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Why international payment reliability matters in today's travel economy",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-28T19:30:14+00:00",
-      "updated_at": "2026-12-29T05:03:30.169409+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Why international payment reliability matters in today's travel economy",
-          "url": "https://www.stltoday.com/news/nation-world/business/economy/article_b88a4a9f-4e6e-5fb5-90e9-bbefd8ce6567.html",
-          "published_at": "2026-12-28T19:30:14+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Why international payment reliability matters in today's travel economy",
-          "url": "https://buffalonews.com/news/nation-world/business/economy/article_0be2c896-7641-575a-8785-226973d7dcce.html",
-          "published_at": "2026-12-28T19:30:14+00:00"
-        }
-      ]
-    },
-    {
-      "id": "0cc5fb0a978e610e",
-      "signature": "0cc5fb0a978e610e",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "From 'warrior' DJ Moore to resilient Chiefs, what stood out in NFL Week 16",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-28T19:30:00+00:00",
-      "updated_at": "2026-12-29T05:03:30.169422+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "From 'warrior' DJ Moore to resilient Chiefs, what stood out in NFL Week 16",
-          "url": "https://www.stltoday.com/sports/professional/nfl/article_358e6b9f-f464-52d2-acc1-07801fda1db5.html",
-          "published_at": "2026-12-28T19:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "From 'warrior' DJ Moore to resilient Chiefs, what stood out in NFL Week 1",
-          "url": "https://buffalonews.com/sports/professional/nfl/article_558a96b2-988c-5a7a-ab03-d300ef7ef283.html",
-          "published_at": "2026-12-28T19:30:00+00:00"
+          "title": "Trump: Cuba was ‘a direct threat to our homeland’",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/trump-cuba-was-a-direct-threat-to-our?traffic_source=rss",
+          "published_at": "2026-12-28T17:52:55+00:00"
         }
       ]
     },
@@ -1725,7 +1527,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-27T23:30:10+00:00",
-      "updated_at": "2026-12-29T05:03:30.169437+00:00",
+      "updated_at": "2026-12-29T14:04:39.816873+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1764,7 +1566,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-26T13:42:22+00:00",
-      "updated_at": "2026-12-29T05:03:30.169453+00:00",
+      "updated_at": "2026-12-29T14:04:39.816890+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1777,6 +1579,45 @@
           "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
           "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-25T19:26:38+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d6f909c7f0878ad6",
+      "signature": "d6f909c7f0878ad6",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+      "source_count": 2,
+      "regions": [
+        "世界",
+        "中南米"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-26T12:10:29+00:00",
+      "updated_at": "2026-12-29T14:04:39.816908+00:00",
+      "sources": [
+        {
+          "source": "BBC Latin America",
+          "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+          "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-26T12:10:29+00:00"
+        },
+        {
+          "source": "The Guardian World",
+          "title": "At least 14 die in retirement home fire in Brazil",
+          "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
+          "published_at": "2026-12-26T05:27:33+00:00"
         }
       ]
     }
