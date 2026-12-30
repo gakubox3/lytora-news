@@ -21,22 +21,27 @@ on:
   schedule:
     - cron: "55 */3 * * *"
   workflow_dispatch:
+
 permissions:
   contents: write
+
 jobs:
   draft:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v5
+
       - name: Set up Python
         uses: actions/setup-python@v6
         with:
           python-version: "3.12"
+
       - name: Draft articles (記事の型の下書き生成)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python draft.py
+
       - name: Commit article drafts
         run: |
           git config user.name "github-actions"
