@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-29T21:40:20.860540+00:00",
+  "generated_at": "2026-12-30T03:52:57.924587+00:00",
   "api_usage": {
     "date": "2026-12-30",
-    "calls": 2,
+    "calls": 10,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 43,
+  "count": 41,
   "drafts": [
     {
       "id": "d3097fca94ecafbe",
@@ -44,7 +44,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-28T01:13:42+00:00",
-      "updated_at": "2026-12-29T21:40:20.860072+00:00",
+      "updated_at": "2026-12-30T03:52:31.762674+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -61,75 +61,30 @@
       ]
     },
     {
-      "id": "07425caf142aef3a",
-      "signature": "07425caf142aef3a",
+      "id": "10bd2c8b5b23c784",
+      "signature": "10bd2c8b5b23c784",
       "labels": [
         "複数社一致",
         "食い違いあり"
       ],
       "check_status": "gemini",
-      "headline_ja": "イスラエルの空爆で死亡したヒズボラ指揮官の葬儀が執り行われる",
-      "summary_ja": "イスラエルの空爆により死亡したヒズボラの指揮官を悼む葬儀が開催され、支持者らが参列した。今回のイスラエルによる攻撃は、レバノンの脆弱な休戦状態を脅かすものとして報じられている。また、ガディ・アイゼンコット氏が今月初めに首相に就任して以降、ヒズボラに対する最も重大な攻撃であると伝えられている。この攻撃で死亡した指揮官の名前としてビラル・アブ・イッサ氏の名前も挙げられている。",
+      "headline_ja": "ボコ・ハラムがチャド軍兵士56人を殺害、ニジェール国境付近で",
+      "summary_ja": "ニジェール国境に近いチャド湖周辺において、過激派組織ボコ・ハラムによる攻撃により、チャド軍兵士56人が死亡したと軍が発表した。この衝突は、西アフリカ諸国におけるジハード主義者による暴力の再興の最中に発生した。ガーディアン紙の報道によれば、この衝突でチャド軍兵士145人が負傷し、軍側はボコ・ハラムの戦闘員200人以上を殺害したとしている。",
       "check": {
         "agreed": [
-          "イスラエルの空爆によってヒズボラの指揮官が死亡したこと",
-          "死亡した指揮官の葬儀が開催されたこと"
+          "ボコ・ハラムがチャド湖周辺でチャド軍を攻撃したこと",
+          "チャド軍兵士56人が死亡したこと",
+          "西アフリカにおけるジハード主義者の暴力が再興している中で発生したこと"
         ],
         "discrepancies": [
-          "BBCの概要ではガディ・アイゼンコット氏が今月初めに首相に就任したとされている点（他紙の概要には記載なし）",
-          "Al Jazeeraの1件目の概要では「軍事参謀長」と表現されているのに対し、もう1件の概要では「ビラル・アブ・イッサ」という具体的な指揮官の名前が挙げられている点"
+          "負傷者数について、ガーディアン紙は145人と報じているが、BBCアフリカの概要には記載がない",
+          "ボコ・ハラム側の死者数について、ガーディアン紙は200人以上と報じているが、BBCアフリカの概要には記載がない",
+          "公開日時に数時間の差がある（BBCが2026-12-26T15:19:58+00:00、ガーディアンが同日07:15:27+00:00）"
         ],
         "unconfirmed": [
-          "死亡した指揮官の正確な役職や氏名に関する詳細",
-          "レバノンの休戦状態や今後の政治・軍事情勢への具体的な影響の広がり"
+          "攻撃の詳細な発生時刻（ガーディアンでは金曜日の遅くに軍が発表、とある）",
+          "チャド軍側が主張する戦闘員200人殺害の裏付け"
         ]
-      },
-      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-      "source_count": 2,
-      "regions": [
-        "世界",
-        "中東"
-      ],
-      "countries": [
-        "Lebanon"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-27T17:51:10+00:00",
-      "updated_at": "2026-12-29T21:40:20.860104+00:00",
-      "sources": [
-        {
-          "source": "BBC Middle East",
-          "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-27T17:51:10+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Hezbollah holds funeral for commander killed in Israeli strike",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss",
-          "published_at": "2026-12-27T16:17:30+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Israeli strike targeting Hezbollah commander threatens “fragile” truce",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss",
-          "published_at": "2026-12-27T03:21:40+00:00"
-        }
-      ]
-    },
-    {
-      "id": "10bd2c8b5b23c784",
-      "signature": "10bd2c8b5b23c784",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
       },
       "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
       "source_count": 2,
@@ -143,7 +98,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T15:19:58+00:00",
-      "updated_at": "2026-12-29T21:40:20.860122+00:00",
+      "updated_at": "2026-12-30T03:52:31.762712+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -156,6 +111,128 @@
           "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
           "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
           "published_at": "2026-12-26T07:15:27+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ca19974052c08763",
+      "signature": "ca19974052c08763",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "イエメンのフーシ派、サウジアラビアのエネルギー施設への攻撃を主張し、紅海の港湾に警告",
+      "summary_ja": "イエメンのフーシ派がサウジアラビアのエネルギー施設への攻撃を主張し、紅海の港湾に警告を発したと報じられている。これに対し、サウジアラビア主導の有志連合は、イエメン国内にあるフーシ派の弾道ミサイルやドローンの作業場を標的にしたと発表している。本件に関する報道内容の照合が行われている。",
+      "check": {
+        "agreed": [
+          "イエメンのフーシ派がサウジアラビアのエネルギー施設等に関連する動きを見せていること",
+          "サウジアラビア主導の連合軍がイエメン国内のミサイル・ドローン関連施設を標的にしていること"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "フーシ派による攻撃が実際にサウジアラビアの施設に与えた具体的な被害の状況",
+          "有志連合による攻撃による具体的な被害や成果の詳細"
+        ]
+      },
+      "title": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Yemen"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-30T02:30:36+00:00",
+      "updated_at": "2026-12-30T03:52:38.880997+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
+          "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss",
+          "published_at": "2026-12-30T02:30:36+00:00"
+        }
+      ]
+    },
+    {
+      "id": "6bc768e8cda0fbbb",
+      "signature": "6bc768e8cda0fbbb",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "ニジェールから逃れるマハミッド・アラブ人、ナイジェリアとの国境沿いで緊張を高める",
+      "summary_ja": "ニジェールから逃れてきたマハミッド・アラブ人がナイジェリア国境沿いに移動し、緊張が高まっている。国境地域の住民らは、安全保障上の懸念と、家族関係や生活の維持との間でバランスを取ることを迫られている。本件はナイジェリアとの国境付近での動向として報じられている。",
+      "check": {
+        "agreed": [
+          "マハミッド・アラブ人がニジェールから逃避していること",
+          "ナイジェリア国境沿いで緊張が生じていること",
+          "国境地域の住民が安全保障上の懸念と家族関係・生活の間で悩んでいること"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "逃避したマハミッド・アラブ人の正確な人数や規模",
+          "国境周辺での具体的な緊張の様子や発生している事象の詳細"
+        ]
+      },
+      "title": "Mahamid Arabs fleeing Niger raise tensions along Nigeria border",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Niger"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-30T00:01:08+00:00",
+      "updated_at": "2026-12-30T03:52:40.105509+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Mahamid Arabs fleeing Niger raise tensions along Nigeria border",
+          "url": "https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border?traffic_source=rss",
+          "published_at": "2026-12-30T00:01:08+00:00"
+        }
+      ]
+    },
+    {
+      "id": "34c2e9f5ce755c97",
+      "signature": "34c2e9f5ce755c97",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "イラン、ホルムズ海峡付近での海軍活動拡大についてソウルに警告",
+      "summary_ja": "韓国議会は、船舶の航行支援を目的として海軍部隊の任務範囲をオマーン南方の海域まで延長することを投票で可決した。これに対し、イランはホルムズ海峡近海での海軍活動の拡大について韓国に警告を発した。",
+      "check": {
+        "agreed": [
+          "韓国議会が海軍部隊の任務範囲延長を可決したこと",
+          "拡張された活動範囲がオマーン南部などの海域であること",
+          "イランが韓国に対して警告を発したこと"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "韓国側の最終的な対応や部隊展開の具体的な時期",
+          "イランによる警告の具体的な詳細や今後の対抗措置"
+        ]
+      },
+      "title": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Oman"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-29T23:42:03+00:00",
+      "updated_at": "2026-12-30T03:52:45.729798+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
+          "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
+          "published_at": "2026-12-29T23:42:03+00:00"
         }
       ]
     },
@@ -183,7 +260,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-29T13:00:27+00:00",
-      "updated_at": "2026-12-29T21:40:20.860136+00:00",
+      "updated_at": "2026-12-30T03:52:56.022606+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -223,7 +300,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-28T07:12:14+00:00",
-      "updated_at": "2026-12-29T21:40:20.860145+00:00",
+      "updated_at": "2026-12-30T03:52:56.923644+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -266,7 +343,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T23:11:19+00:00",
-      "updated_at": "2026-12-29T21:40:20.860154+00:00",
+      "updated_at": "2026-12-30T03:52:56.923678+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -308,7 +385,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T21:55:31+00:00",
-      "updated_at": "2026-12-29T21:40:20.860163+00:00",
+      "updated_at": "2026-12-30T03:52:56.923691+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -348,7 +425,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T20:37:26+00:00",
-      "updated_at": "2026-12-29T21:40:20.860174+00:00",
+      "updated_at": "2026-12-30T03:52:56.923702+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -389,7 +466,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T17:59:10+00:00",
-      "updated_at": "2026-12-29T21:40:20.860183+00:00",
+      "updated_at": "2026-12-30T03:52:56.923713+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -431,7 +508,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T15:23:21+00:00",
-      "updated_at": "2026-12-29T21:40:20.860191+00:00",
+      "updated_at": "2026-12-30T03:52:56.923724+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -472,7 +549,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T13:34:38+00:00",
-      "updated_at": "2026-12-29T21:40:20.860199+00:00",
+      "updated_at": "2026-12-30T03:52:56.923733+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -513,7 +590,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T11:24:35+00:00",
-      "updated_at": "2026-12-29T21:40:20.860207+00:00",
+      "updated_at": "2026-12-30T03:52:56.923743+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -553,7 +630,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T11:16:44+00:00",
-      "updated_at": "2026-12-29T21:40:20.860215+00:00",
+      "updated_at": "2026-12-30T03:52:56.923751+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -595,7 +672,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T09:41:08+00:00",
-      "updated_at": "2026-12-29T21:40:20.860223+00:00",
+      "updated_at": "2026-12-30T03:52:56.923760+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -629,145 +706,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T09:15:20+00:00",
-      "updated_at": "2026-12-29T21:40:20.860230+00:00",
+      "updated_at": "2026-12-30T03:52:56.923784+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
           "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss",
           "published_at": "2026-12-27T09:15:20+00:00"
-        }
-      ]
-    },
-    {
-      "id": "0fab24458e84d4ac",
-      "signature": "0fab24458e84d4ac",
-      "labels": [
-        "単独報道",
-        "食い違いあり"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "イスラエル軍、ベイルート近郊でヒズボラの参謀長を狙った攻撃と発表",
-      "summary_ja": "イスラエル軍は、レバノンのベイルート近郊および国内でヒズボラの参謀長を標的とした攻撃を行ったと発表した。標的となったのはビラル・アブ・イッサ氏であり、イスラエル側はこの攻撃が差し迫った脅威を取り除くためのものであったと説明している。報道時点では攻撃の実施日時や対象に関する一部の表現に若干の違いが見られるが、イスラエル軍がヒズボラの参謀長を標的にしたという点では一致している。",
-      "check": {
-        "agreed": [
-          "イスラエル軍がヒズボラの参謀長を標的とした攻撃を行ったと主張している点",
-          "攻撃がレバノン（ベイルート近郊）で行われた点"
-        ],
-        "discrepancies": [
-          "公開日時に約5時間の開きがあること（2026年12月26日21:37と27日3:11）",
-          "一方の概要ではビラル・アブ・イッサという具体的な名前が挙げられている点"
-        ],
-        "unconfirmed": [
-          "標的となった人物や攻撃の正確な結果",
-          "「差し迫った脅威」の具体的な内容"
-        ]
-      },
-      "title": "Israel says Hezbollah’s chief of staff targeted in strike near Beirut",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Lebanon"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-27T03:11:59+00:00",
-      "updated_at": "2026-12-29T21:40:20.860241+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Israel says Hezbollah’s chief of staff targeted in strike near Beirut",
-          "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
-          "published_at": "2026-12-27T03:11:59+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
-          "published_at": "2026-12-26T21:37:24+00:00"
-        }
-      ]
-    },
-    {
-      "id": "680e0f6e412e9ad5",
-      "signature": "680e0f6e412e9ad5",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "ヒズボラの座り込みによりベイルート空港がフライトを停止へ",
-      "summary_ja": "レバノンの首都ベイルートの空港において、ヒズボラの支持者らがアクセスを遮断する形で抗議活動の座り込みを実施している。これに伴い、レバノンの国営航空会社が36便のフライトをキャンセルする事態となっている。今回の抗議行動は、ヒズボラによるものとしてはこれまでで最も長期にわたる座り込みとなっている。現時点では、この抗議活動の具体的な要求内容や今後の見通しについての詳細は報じられていない。",
-      "check": {
-        "agreed": [
-          "ヒズボラの支持者らがベイルート空港へのアクセスを妨害する座り込みを行っている点",
-          "レバノンの国営キャリアが36便のフライトをキャンセルした点",
-          "今回の座り込みがヒズボラによるものとして過去最長の規模である点"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "抗議活動の具体的な要求や背景",
-          "空港の閉鎖またはフライト停止がいつまで継続するのかという点"
-        ]
-      },
-      "title": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Lebanon"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-27T01:53:44+00:00",
-      "updated_at": "2026-12-29T21:40:20.860250+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
-          "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
-          "published_at": "2026-12-27T01:53:44+00:00"
-        }
-      ]
-    },
-    {
-      "id": "df9a1ae0b664d7e6",
-      "signature": "df9a1ae0b664d7e6",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "パラグアイ、エルニーニョ現象による洪水予想を受け町の住民に避難を呼びかけ",
-      "summary_ja": "強力なエルニーニョ現象がラテンアメリカ全域で極端な気象や洪水をもたらし続けている。これを受けて、パラグアイ当局は洪水が予想される町の住民に対して自発的な避難を発表した。この措置は、継続する悪天候への対応の一環として報じられている。",
-      "check": {
-        "agreed": [
-          "パラグアイで町からの避難が発表されたこと",
-          "避難が自発的なものであること",
-          "エルニーニョ現象による極端な気象や食い違いのない洪水が背景にあること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "避難対象となった具体的な町の名称や人口規模",
-          "避難の具体的な期限や対象人数"
-        ]
-      },
-      "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Paraguay"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-26T19:31:34+00:00",
-      "updated_at": "2026-12-29T21:40:20.860274+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
-          "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss",
-          "published_at": "2026-12-26T19:31:34+00:00"
         }
       ]
     },
@@ -801,7 +746,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T07:27:33+00:00",
-      "updated_at": "2026-12-29T21:40:20.860287+00:00",
+      "updated_at": "2026-12-30T03:52:57.924255+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -847,7 +792,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T15:23:55+00:00",
-      "updated_at": "2026-12-29T21:40:20.860295+00:00",
+      "updated_at": "2026-12-30T03:52:57.924286+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -887,7 +832,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T06:00:25+00:00",
-      "updated_at": "2026-12-29T21:40:20.860303+00:00",
+      "updated_at": "2026-12-30T03:52:57.924297+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -929,7 +874,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T00:24:28+00:00",
-      "updated_at": "2026-12-29T21:40:20.860312+00:00",
+      "updated_at": "2026-12-30T03:52:57.924309+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -971,13 +916,259 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:11:51+00:00",
-      "updated_at": "2026-12-29T21:40:20.860320+00:00",
+      "updated_at": "2026-12-30T03:52:57.924318+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
           "title": "Houthis and Yemen government trade blame after strike kills 17",
           "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-22T17:11:51+00:00"
+        }
+      ]
+    },
+    {
+      "id": "fe96b24e2515ee7a",
+      "signature": "fe96b24e2515ee7a",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Anthony Davis going to the Warriors, Draymond Green to the Wizards in blockbuster trade",
+      "source_count": 3,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-29T23:11:00+00:00",
+      "updated_at": "2026-12-30T03:52:57.924339+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "Anthony Davis going to the Warriors, Draymond Green to the Wizards in blockbuster trade",
+          "url": "https://www.adn.com/sports/national-sports/2026/12/29/anthony-davis-going-to-the-warriors-draymond-green-to-the-wizards-in-blockbuster-trade/",
+          "published_at": "2026-12-29T23:11:00+00:00"
+        },
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Warriors acquire Anthony Davis, Wizards get Draymond Green in multi-player deal",
+          "url": "https://www.stltoday.com/sports/professional/nba/article_12f3171d-020d-5560-af2e-76c982418aed.html",
+          "published_at": "2026-12-29T20:25:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Warriors acquire Anthony Davis, Wizards get Draymond Green in multi-player deal",
+          "url": "https://buffalonews.com/sports/professional/nba/article_a36a7775-b357-50bd-a3f3-8d0fe6f83669.html",
+          "published_at": "2026-12-29T20:25:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "90e770487e30132c",
+      "signature": "90e770487e30132c",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Judge: President Trump likely violates Constitution with Truth Social posts fed first to Wall Street",
+      "source_count": 3,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-29T21:37:17+00:00",
+      "updated_at": "2026-12-30T03:52:57.924358+00:00",
+      "sources": [
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Judge: President Trump likely violates Constitution with Truth Social posts fed first to Wall Street",
+          "url": "https://www.inquirer.com/news/nation-world/judge-ruling-trump-early-posts-truth-social-unconstitutional-20261229.html",
+          "published_at": "2026-12-29T21:37:17+00:00"
+        },
+        {
+          "source": "Anchorage Daily News",
+          "title": "Judge: Trump likely violates Constitution with Truth Social posts fed first to Wall Street",
+          "url": "https://www.adn.com/business-economy/2026/12/29/judge-trump-likely-violates-constitution-with-truth-social-posts-fed-first-to-wall-street/",
+          "published_at": "2026-12-29T21:20:48+00:00"
+        },
+        {
+          "source": "Bangor Daily News",
+          "title": "Judge: President Trump likely violates Constitution with Truth Social posts fed first to Wall Street",
+          "url": "https://www.bangordailynews.com/2026/12/29/nation/judge-president-trump-likely-violates-constitution-with-truth-social-posts-fed-first-to-wall-street/",
+          "published_at": "2026-12-29T21:02:08+00:00"
+        }
+      ]
+    },
+    {
+      "id": "43808284fab8a74f",
+      "signature": "43808284fab8a74f",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Cause of death revealed for Vegas lawyer at center of Tupac Shakur murder trial",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-30T01:35:59+00:00",
+      "updated_at": "2026-12-30T03:52:57.924373+00:00",
+      "sources": [
+        {
+          "source": "Los Angeles Times",
+          "title": "Cause of death revealed for Vegas lawyer at center of Tupac Shakur murder trial",
+          "url": "https://www.latimes.com/california/story/2026-12-29/michael-sanft-cause-of-death-tupac-murder-trial-laywer",
+          "published_at": "2026-12-30T01:35:59+00:00"
+        },
+        {
+          "source": "Las Vegas Review-Journal",
+          "title": "Coroner determines cause of death for attorney in Tupac murder trial",
+          "url": "https://www.reviewjournal.com/crime/courts/coroner-determines-cause-of-death-for-attorney-in-tupac-murder-trial-3932769/",
+          "published_at": "2026-12-30T00:44:08+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b247408fc9ee6ba8",
+      "signature": "b247408fc9ee6ba8",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Astronauts complete spacewalk to repair ISS cooling system",
+      "source_count": 2,
+      "regions": [
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-29T23:58:34+00:00",
+      "updated_at": "2026-12-30T03:52:57.924387+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Astronauts complete spacewalk to repair ISS cooling system",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/astronauts-complete-spacewalk-to-repair-iss-cooling-system?traffic_source=rss",
+          "published_at": "2026-12-29T23:58:34+00:00"
+        },
+        {
+          "source": "The Guardian World",
+          "title": "Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system",
+          "url": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk",
+          "published_at": "2026-12-29T21:03:34+00:00"
+        }
+      ]
+    },
+    {
+      "id": "5d4c9f5c63ed1386",
+      "signature": "5d4c9f5c63ed1386",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Coquese Washington helped build the WNBA. Now she's shaping its future",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-29T22:30:00+00:00",
+      "updated_at": "2026-12-30T03:52:57.924401+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Coquese Washington helped build the WNBA. Now she's shaping its future",
+          "url": "https://www.stltoday.com/sports/college/basketball/women/article_f0759a91-6fa1-5ca8-971a-d5b5fa232bab.html",
+          "published_at": "2026-12-29T22:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Coquese Washington helped build the WNBA. Now she's shaping its future",
+          "url": "https://buffalonews.com/sports/college/basketball/women/article_45e1af98-3d48-5b68-86d0-72759e94539f.html",
+          "published_at": "2026-12-29T22:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c0f92bb5619bf2a6",
+      "signature": "c0f92bb5619bf2a6",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "US isolated as UN security council members condemn attack on Cuba",
+      "source_count": 2,
+      "regions": [
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-29T21:44:29+00:00",
+      "updated_at": "2026-12-30T03:52:57.924418+00:00",
+      "sources": [
+        {
+          "source": "The Guardian World",
+          "title": "US isolated as UN security council members condemn attack on Cuba",
+          "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+          "published_at": "2026-12-29T21:44:29+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "UN Security Council members spar over US strike on Cuba, international law",
+          "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
+          "published_at": "2026-12-29T19:15:05+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Experts say US strike on Cuba violates domestic and international law",
+          "url": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law?traffic_source=rss",
+          "published_at": "2026-12-28T20:02:11+00:00"
         }
       ]
     },
@@ -1003,7 +1194,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-29T21:30:00+00:00",
-      "updated_at": "2026-12-29T21:40:20.860332+00:00",
+      "updated_at": "2026-12-30T03:52:57.924430+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1016,44 +1207,6 @@
           "title": "Bill Belichick's North Carolina disaster has one year left. Even the NFL can't save him now",
           "url": "https://buffalonews.com/sports/college/football/article_80c069dc-f405-5a1c-a2a5-35cdab7f4027.html",
           "published_at": "2026-12-29T21:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "83b3cf20f40d839a",
-      "signature": "83b3cf20f40d839a",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Judge: Trump likely violates Constitution with Truth Social posts fed first to Wall Street",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-29T21:20:48+00:00",
-      "updated_at": "2026-12-29T21:40:20.860343+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "Judge: Trump likely violates Constitution with Truth Social posts fed first to Wall Street",
-          "url": "https://www.adn.com/business-economy/2026/12/29/judge-trump-likely-violates-constitution-with-truth-social-posts-fed-first-to-wall-street/",
-          "published_at": "2026-12-29T21:20:48+00:00"
-        },
-        {
-          "source": "Bangor Daily News",
-          "title": "Judge: President Trump likely violates Constitution with Truth Social posts fed first to Wall Street",
-          "url": "https://www.bangordailynews.com/2026/12/29/nation/judge-president-trump-likely-violates-constitution-with-truth-social-posts-fed-first-to-wall-street/",
-          "published_at": "2026-12-29T21:02:08+00:00"
         }
       ]
     },
@@ -1080,7 +1233,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-29T20:56:09+00:00",
-      "updated_at": "2026-12-29T21:40:20.860354+00:00",
+      "updated_at": "2026-12-30T03:52:57.924444+00:00",
       "sources": [
         {
           "source": "The Philadelphia Inquirer",
@@ -1093,50 +1246,6 @@
           "title": "Trump threatens US remittance ban to stop alleged Somali ‘scammers’",
           "url": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss",
           "published_at": "2026-12-27T20:45:19+00:00"
-        }
-      ]
-    },
-    {
-      "id": "c0f92bb5619bf2a6",
-      "signature": "c0f92bb5619bf2a6",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "US isolated as UN security council members condemn attack on Cuba",
-      "source_count": 2,
-      "regions": [
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-29T20:52:58+00:00",
-      "updated_at": "2026-12-29T21:40:20.860368+00:00",
-      "sources": [
-        {
-          "source": "The Guardian World",
-          "title": "US isolated as UN security council members condemn attack on Cuba",
-          "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
-          "published_at": "2026-12-29T20:52:58+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "UN Security Council members spar over US strike on Cuba, international law",
-          "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
-          "published_at": "2026-12-29T19:15:05+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Experts say US strike on Cuba violates domestic and international law",
-          "url": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law?traffic_source=rss",
-          "published_at": "2026-12-28T20:02:11+00:00"
         }
       ]
     },
@@ -1162,7 +1271,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-29T20:30:00+00:00",
-      "updated_at": "2026-12-29T21:40:20.860379+00:00",
+      "updated_at": "2026-12-30T03:52:57.924457+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1201,7 +1310,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-29T20:30:00+00:00",
-      "updated_at": "2026-12-29T21:40:20.860390+00:00",
+      "updated_at": "2026-12-30T03:52:57.924470+00:00",
       "sources": [
         {
           "source": "Honolulu Star-Advertiser",
@@ -1214,82 +1323,6 @@
           "title": "US launches strike against Cuba, Trump says",
           "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba?traffic_source=rss",
           "published_at": "2026-12-28T07:14:26+00:00"
-        }
-      ]
-    },
-    {
-      "id": "592b31d2a1bbb9db",
-      "signature": "592b31d2a1bbb9db",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Warriors acquire Anthony Davis, Wizards get Draymond Green in multi-player deal",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-29T20:25:00+00:00",
-      "updated_at": "2026-12-29T21:40:20.860400+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Warriors acquire Anthony Davis, Wizards get Draymond Green in multi-player deal",
-          "url": "https://www.stltoday.com/sports/professional/nba/article_12f3171d-020d-5560-af2e-76c982418aed.html",
-          "published_at": "2026-12-29T20:25:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Warriors acquire Anthony Davis, Wizards get Draymond Green in multi-player deal",
-          "url": "https://buffalonews.com/sports/professional/nba/article_a36a7775-b357-50bd-a3f3-8d0fe6f83669.html",
-          "published_at": "2026-12-29T20:25:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "6846a3d9f42562e8",
-      "signature": "6846a3d9f42562e8",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "RECIPES: A look back at our 9 favorite dishes of 2026",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-29T20:00:00+00:00",
-      "updated_at": "2026-12-29T21:40:20.860411+00:00",
-      "sources": [
-        {
-          "source": "Arkansas Democrat-Gazette",
-          "title": "RECIPES: A look back at our 9 favorite dishes of 2026",
-          "url": "https://www.arkansasonline.com/news/2026/dec/29/recipes-a-look-back-at-our-9-favorite-dishes-of/",
-          "published_at": "2026-12-29T20:00:00+00:00"
-        },
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Our 12 favorite St. Louis rooms from 2026 'At Home' stories",
-          "url": "https://www.stltoday.com/life-entertainment/local/home-gardening/article_88e8975f-47b7-4f40-92c3-fca3dd0bec66.html",
-          "published_at": "2026-12-29T12:30:00+00:00"
         }
       ]
     },
@@ -1315,7 +1348,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-29T19:30:00+00:00",
-      "updated_at": "2026-12-29T21:40:20.860422+00:00",
+      "updated_at": "2026-12-30T03:52:57.924483+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1328,44 +1361,6 @@
           "title": "NFL power rankings Week 17: Who's in No. 1 spot after Bills match 49ers for best record?",
           "url": "https://buffalonews.com/sports/professional/nfl/article_39716706-0a45-5f9e-9f1d-7111eab7b9b7.html",
           "published_at": "2026-12-29T19:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "712e3af4ffe30c19",
-      "signature": "712e3af4ffe30c19",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Trump faces mounting questions on Cuba",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-29T19:10:18+00:00",
-      "updated_at": "2026-12-29T21:40:20.860433+00:00",
-      "sources": [
-        {
-          "source": "The Buffalo News",
-          "title": "Trump faces mounting questions on Cuba",
-          "url": "https://buffalonews.com/news/nation-world/article_31430b36-2975-5611-aa70-e60d68008bf8.html",
-          "published_at": "2026-12-29T19:10:18+00:00"
-        },
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Trump faces questions over Cuba strikes as U.S. weighs moves",
-          "url": "https://www.staradvertiser.com/2026/12/29/breaking-news/trump-faces-questions-over-cuba-strikes-as-u-s-weighs-moves/",
-          "published_at": "2026-12-29T17:00:00+00:00"
         }
       ]
     },
@@ -1392,7 +1387,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-29T18:40:26+00:00",
-      "updated_at": "2026-12-29T21:40:20.860443+00:00",
+      "updated_at": "2026-12-30T03:52:57.924496+00:00",
       "sources": [
         {
           "source": "The Forum of Fargo-Moorhead",
@@ -1430,7 +1425,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-29T18:30:00+00:00",
-      "updated_at": "2026-12-29T21:40:20.860453+00:00",
+      "updated_at": "2026-12-30T03:52:57.924507+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1443,83 +1438,6 @@
           "title": "If a 24-team CFP isn't enough football for you, check out my idea",
           "url": "https://buffalonews.com/sports/college/football/article_fa945e58-43da-5633-8e81-38b8c60cffa2.html",
           "published_at": "2026-12-29T18:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "42373136c42b8fe6",
-      "signature": "42373136c42b8fe6",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Monster storms take aim at California with huge amounts of rain and snow possible",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-29T17:50:51+00:00",
-      "updated_at": "2026-12-29T21:40:20.860464+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "Monster storms take aim at California with huge amounts of rain and snow possible",
-          "url": "https://www.adn.com/nation-world/2026/12/29/monster-storms-take-aim-at-california-with-huge-amounts-of-rain-and-snow-possible/",
-          "published_at": "2026-12-29T17:50:51+00:00"
-        },
-        {
-          "source": "Bangor Daily News",
-          "title": "Monster storms take aim at California with huge amounts of rain and snow possible",
-          "url": "https://www.bangordailynews.com/2026/12/29/nation/monster-storms-take-aim-at-california-with-huge-amounts-of-rain-and-snow-possible/",
-          "published_at": "2026-12-29T17:30:05+00:00"
-        }
-      ]
-    },
-    {
-      "id": "b420fb3a1f47a2be",
-      "signature": "b420fb3a1f47a2be",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Dozens of Polymarket accounts placed bets on US strike on Cuba hours before military action – report",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-29T17:22:00+00:00",
-      "updated_at": "2026-12-29T21:40:20.860474+00:00",
-      "sources": [
-        {
-          "source": "The Guardian World",
-          "title": "Dozens of Polymarket accounts placed bets on US strike on Cuba hours before military action – report",
-          "url": "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba",
-          "published_at": "2026-12-29T17:22:00+00:00"
-        },
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Polymarket bets placed before U.S. strikes on Cuba, report says",
-          "url": "https://www.staradvertiser.com/2026/12/29/breaking-news/polymarket-bets-placed-before-u-s-strikes-on-cuba-report-says/",
-          "published_at": "2026-12-29T16:00:00+00:00"
         }
       ]
     },
@@ -1553,7 +1471,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-29T13:00:54+00:00",
-      "updated_at": "2026-12-29T21:40:20.860485+00:00",
+      "updated_at": "2026-12-30T03:52:57.924519+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1566,55 +1484,6 @@
           "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
           "url": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-29T01:01:47+00:00"
-        }
-      ]
-    },
-    {
-      "id": "6ade2ae31dc23034",
-      "signature": "6ade2ae31dc23034",
-      "labels": [
-        "複数社一致",
-        "食い違いあり"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "米国とキューバの対立に関する報道",
-      "summary_ja": "米国によるキューバへの攻撃を契機として、両国の関係悪化に至るまでの経緯や歴史的背景が報じられている。St. Louis Post-Dispatch紙は、対立が沸点に達し状況予測が難しいと伝えている。BBC Latin Americaは、両国が敵対関係に至った要因を説明する7つの重要な瞬間を振り返っている。",
-      "check": {
-        "agreed": [
-          "米国とキューバの間で対立や紛争が生じていること",
-          "現在に至るまでの経緯や背景に焦点を当てて報じられていること",
-          "BBCでは米国によるキューバへの攻撃について言及されていること"
-        ],
-        "discrepancies": [
-          "St. Louis Post-Dispatch紙では米国による具体的な攻撃への言及が概要に含まれていないのに対し、BBC Latin Americaでは米国による攻撃が明記されている"
-        ],
-        "unconfirmed": [
-          "米国による攻撃の正確な日時や被害状況",
-          "今後の両国間の動向や具体的な影響"
-        ]
-      },
-      "title": "US-Cuba conflict reaches a boiling point. Here's how we got here",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "中南米"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-29T12:30:00+00:00",
-      "updated_at": "2026-12-29T21:40:20.860496+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "US-Cuba conflict reaches a boiling point. Here's how we got here",
-          "url": "https://www.stltoday.com/news/nation-world/government-politics/article_6c176926-618b-5dca-909c-ebcd7f44ab87.html",
-          "published_at": "2026-12-29T12:30:00+00:00"
-        },
-        {
-          "source": "BBC Latin America",
-          "title": "How we got here: 7 moments that explain US-Cuba relations",
-          "url": "https://www.bbc.co.uk/news/videos/cmkggngw9n96o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-28T19:52:02+00:00"
         }
       ]
     },
@@ -1641,7 +1510,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-29T12:07:57+00:00",
-      "updated_at": "2026-12-29T21:40:20.860507+00:00",
+      "updated_at": "2026-12-30T03:52:57.924532+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1679,7 +1548,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-28T19:50:09+00:00",
-      "updated_at": "2026-12-29T21:40:20.860517+00:00",
+      "updated_at": "2026-12-30T03:52:57.924545+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1718,7 +1587,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-27T23:30:10+00:00",
-      "updated_at": "2026-12-29T21:40:20.860528+00:00",
+      "updated_at": "2026-12-30T03:52:57.924558+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1731,6 +1600,45 @@
           "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
           "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-26T16:14:23+00:00"
+        }
+      ]
+    },
+    {
+      "id": "cef560863e84e940",
+      "signature": "cef560863e84e940",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+      "source_count": 2,
+      "regions": [
+        "世界",
+        "中東"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-27T17:51:10+00:00",
+      "updated_at": "2026-12-30T03:52:57.924571+00:00",
+      "sources": [
+        {
+          "source": "BBC Middle East",
+          "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-27T17:51:10+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Hezbollah holds funeral for commander killed in Israeli strike",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss",
+          "published_at": "2026-12-27T16:17:30+00:00"
         }
       ]
     },
@@ -1757,7 +1665,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-26T12:10:29+00:00",
-      "updated_at": "2026-12-29T21:40:20.860538+00:00",
+      "updated_at": "2026-12-30T03:52:57.924583+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
