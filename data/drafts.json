@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-30T13:16:52.322384+00:00",
+  "generated_at": "2026-12-30T20:58:44.913885+00:00",
   "api_usage": {
     "date": "2026-12-30",
-    "calls": 23,
+    "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 40,
+  "count": 39,
   "drafts": [
     {
       "id": "d3097fca94ecafbe",
@@ -44,7 +44,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-28T01:13:42+00:00",
-      "updated_at": "2026-12-30T13:16:33.480820+00:00",
+      "updated_at": "2026-12-30T20:58:44.913301+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -98,7 +98,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T15:19:58+00:00",
-      "updated_at": "2026-12-30T13:16:33.480863+00:00",
+      "updated_at": "2026-12-30T20:58:44.913345+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -111,6 +111,142 @@
           "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
           "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
           "published_at": "2026-12-26T07:15:27+00:00"
+        }
+      ]
+    },
+    {
+      "id": "e9ab3999183bc781",
+      "signature": "e9ab3999183bc781",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Lebanon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-30T20:40:36+00:00",
+      "updated_at": "2026-12-30T20:58:44.913364+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
+          "url": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss",
+          "published_at": "2026-12-30T20:40:36+00:00"
+        }
+      ]
+    },
+    {
+      "id": "05e96a32acc9b58f",
+      "signature": "05e96a32acc9b58f",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "In Lebanon’s capital, one crisis bleeds into the next",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Lebanon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-30T19:59:29+00:00",
+      "updated_at": "2026-12-30T20:58:44.913378+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "In Lebanon’s capital, one crisis bleeds into the next",
+          "url": "https://www.aljazeera.com/news/2026/12/30/in-lebanons-capital-one-crisis-bleeds-into-the-next?traffic_source=rss",
+          "published_at": "2026-12-30T19:59:29+00:00"
+        }
+      ]
+    },
+    {
+      "id": "989e4a973441cd65",
+      "signature": "989e4a973441cd65",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Airstrikes reported across Yemen and Saudi Arabia, and other Mideast news",
+      "source_count": 1,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [
+        "Yemen"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-30T18:58:09+00:00",
+      "updated_at": "2026-12-30T20:58:44.913391+00:00",
+      "sources": [
+        {
+          "source": "Las Vegas Review-Journal",
+          "title": "Airstrikes reported across Yemen and Saudi Arabia, and other Mideast news",
+          "url": "https://www.reviewjournal.com/news/nation-and-world/airstrikes-reported-across-yemen-and-saudi-arabia-and-other-mideast-news-3933126/",
+          "published_at": "2026-12-30T18:58:09+00:00"
+        }
+      ]
+    },
+    {
+      "id": "59d4d76fb2c6c4e3",
+      "signature": "59d4d76fb2c6c4e3",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+      "source_count": 1,
+      "regions": [
+        "アフリカ"
+      ],
+      "countries": [
+        "Mozambique"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-30T15:35:16+00:00",
+      "updated_at": "2026-12-30T20:58:44.913406+00:00",
+      "sources": [
+        {
+          "source": "BBC Africa",
+          "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+          "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-30T15:35:16+00:00"
         }
       ]
     },
@@ -143,7 +279,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-30T10:49:17+00:00",
-      "updated_at": "2026-12-30T13:16:33.480890+00:00",
+      "updated_at": "2026-12-30T20:58:44.913422+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -189,13 +325,47 @@
       ],
       "priority": true,
       "latest_at": "2026-12-30T02:30:36+00:00",
-      "updated_at": "2026-12-30T13:16:37.699504+00:00",
+      "updated_at": "2026-12-30T20:58:44.913437+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
           "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss",
           "published_at": "2026-12-30T02:30:36+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c1d8e59c8ed8161f",
+      "signature": "c1d8e59c8ed8161f",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+      "source_count": 1,
+      "regions": [
+        "アジア"
+      ],
+      "countries": [
+        "Mongolia"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-30T02:07:07+00:00",
+      "updated_at": "2026-12-30T20:58:44.913450+00:00",
+      "sources": [
+        {
+          "source": "BBC Asia",
+          "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+          "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-30T02:07:07+00:00"
         }
       ]
     },
@@ -230,7 +400,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-30T00:01:08+00:00",
-      "updated_at": "2026-12-30T13:16:37.699540+00:00",
+      "updated_at": "2026-12-30T20:58:44.913460+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -271,7 +441,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-29T13:00:27+00:00",
-      "updated_at": "2026-12-30T13:16:37.699559+00:00",
+      "updated_at": "2026-12-30T20:58:44.913469+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -311,7 +481,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-28T07:12:14+00:00",
-      "updated_at": "2026-12-30T13:16:40.036593+00:00",
+      "updated_at": "2026-12-30T20:58:44.913480+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -354,7 +524,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T23:11:19+00:00",
-      "updated_at": "2026-12-30T13:16:40.036628+00:00",
+      "updated_at": "2026-12-30T20:58:44.913489+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -396,7 +566,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T21:55:31+00:00",
-      "updated_at": "2026-12-30T13:16:40.036645+00:00",
+      "updated_at": "2026-12-30T20:58:44.913499+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -436,96 +606,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T20:37:26+00:00",
-      "updated_at": "2026-12-30T13:16:40.036661+00:00",
+      "updated_at": "2026-12-30T20:58:44.913522+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
           "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
           "published_at": "2026-12-27T20:37:26+00:00"
-        }
-      ]
-    },
-    {
-      "id": "158dd4e96a9d3c65",
-      "signature": "158dd4e96a9d3c65",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "ネパールでのヘリコプター墜落事故により搭乗者4人全員が死亡",
-      "summary_ja": "ネパールにおいて、水力発電プロジェクト向けの作業員と建設資材を輸送していたヘリコプターが墜落した。この事故により、搭乗していた4人全員が死亡したと報じられている。公開された情報は、航空機の任務と人的被害について伝えている。",
-      "check": {
-        "agreed": [
-          "ネパールでヘリコプターが墜落したこと",
-          "搭乗者4人全員が死亡したこと",
-          "航空機が水力発電プロジェクトへ作業員と建設資材を運んでいたこと"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "事故の具体的な発生時間や天候などの詳細な状況",
-          "運航会社やヘリコプターの機種名"
-        ]
-      },
-      "title": "Helicopter crash in Nepal kills all four on board",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Nepal"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-27T17:59:10+00:00",
-      "updated_at": "2026-12-30T13:16:40.036675+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Helicopter crash in Nepal kills all four on board",
-          "url": "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board?traffic_source=rss",
-          "published_at": "2026-12-27T17:59:10+00:00"
-        }
-      ]
-    },
-    {
-      "id": "a50e99dd51acd3ab",
-      "signature": "a50e99dd51acd3ab",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "エルニーニョ現象による洪水がパラグアイ、ブラジル、エクアドルで被害をもたらす",
-      "summary_ja": "パラグアイ、ブラジル、エクアドルの各国内で、エルニーニョ現象に関連した深刻な洪水が発生したと報じられている。これに伴い、現地の家族が町から避難している状況にあるとされる。報道では、これらの国々で洪水による破壊や被害が生じていると伝えられている。",
-      "check": {
-        "agreed": [
-          "エルニーニョ現象に関連した洪水が発生している点",
-          "パラグアイ、ブラジル、エクアドルの家族が町から避難している点",
-          "広範囲で被害や破壊がもたらされている点"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "避難した家族の具体的な総数や人数",
-          "インフラや家屋への具体的な被害額",
-          "今後の天候や洪水の予測に関する詳細"
-        ]
-      },
-      "title": "El Nino floods cause destruction across Paraguay, Brazil and Ecuador",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Paraguay"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-27T15:23:21+00:00",
-      "updated_at": "2026-12-30T13:16:40.036689+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "El Nino floods cause destruction across Paraguay, Brazil and Ecuador",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/el-nino-floods-cause-destruction-across-paraguay-brazil-and-ecuador?traffic_source=rss",
-          "published_at": "2026-12-27T15:23:21+00:00"
         }
       ]
     },
@@ -560,7 +647,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T13:34:38+00:00",
-      "updated_at": "2026-12-30T13:16:40.036703+00:00",
+      "updated_at": "2026-12-30T20:58:44.913536+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -600,59 +687,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T07:27:33+00:00",
-      "updated_at": "2026-12-30T13:16:40.036717+00:00",
+      "updated_at": "2026-12-30T20:58:44.913547+00:00",
       "sources": [
         {
           "source": "The Guardian World",
           "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
           "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
           "published_at": "2026-12-26T07:27:33+00:00"
-        }
-      ]
-    },
-    {
-      "id": "fdfb512fe1b61d36",
-      "signature": "fdfb512fe1b61d36",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "エルニーニョ現象による洪水で地下に閉じ込められていたボリビアの鉱山労働者26人が2日後に救助される",
-      "summary_ja": "ボリビアの金鉱山で、エルニーニョ現象に関連する鉄砲水により川が氾濫し出口が塞がれ、労働者らが地下に閉じ込められた。軍のダイバーらの支援により、約2日後に26人が救助された。この事故により1人の死亡が確認されている。労働者らは火曜日の早朝からソラタにあるサン・ロレンソ・デ・ルリアカニ鉱山に閉じ込められていた。",
-      "check": {
-        "agreed": [
-          "ボリビアの金鉱山で鉱山労働者が閉じ込められた",
-          "原因はエルニーニョ現象に関連する洪水である",
-          "地下に閉じ込められていた期間は約2日間である",
-          "軍のダイバーらによって救助活動が行われた",
-          "救助されたのは26人である",
-          "1人の死亡が確認されている",
-          "現場はソラタのサン・ロレンソ・デ・ルリアカニ鉱山である",
-          "閉じ込められた時期は火曜日の早朝からである"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "死亡した鉱山労働者の具体的な身元や死因の詳細",
-          "救助された26人の現在の健康状態や負傷者の有無"
-        ]
-      },
-      "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Bolivia"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-24T15:23:55+00:00",
-      "updated_at": "2026-12-30T13:16:40.036730+00:00",
-      "sources": [
-        {
-          "source": "The Guardian World",
-          "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
-          "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
-          "published_at": "2026-12-24T15:23:55+00:00"
         }
       ]
     },
@@ -686,7 +727,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T06:00:25+00:00",
-      "updated_at": "2026-12-30T13:16:40.036743+00:00",
+      "updated_at": "2026-12-30T20:58:44.913558+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -728,7 +769,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T00:24:28+00:00",
-      "updated_at": "2026-12-30T13:16:40.036756+00:00",
+      "updated_at": "2026-12-30T20:58:44.913569+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -770,7 +811,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:11:51+00:00",
-      "updated_at": "2026-12-30T13:16:40.036769+00:00",
+      "updated_at": "2026-12-30T20:58:44.913579+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -802,7 +843,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-30T13:00:00+00:00",
-      "updated_at": "2026-12-30T13:16:40.036812+00:00",
+      "updated_at": "2026-12-30T20:58:44.913615+00:00",
       "sources": [
         {
           "source": "The Oregonian",
@@ -849,68 +890,6 @@
       ]
     },
     {
-      "id": "73c6746f8b9fd152",
-      "signature": "73c6746f8b9fd152",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "This common driving mistake could cost New Hampshire drivers their license",
-      "source_count": 6,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-30T12:00:00+00:00",
-      "updated_at": "2026-12-30T13:16:41.192774+00:00",
-      "sources": [
-        {
-          "source": "The Oregonian",
-          "title": "This common driving mistake could cost New Hampshire drivers their license",
-          "url": "https://www.oregonlive.com/nation/2026/12/a-common-driving-habit-could-cost-you-up-to-1000-under-new-2027-law.html",
-          "published_at": "2026-12-30T12:00:00+00:00"
-        },
-        {
-          "source": "NJ.com",
-          "title": "This common driving mistake could cost New Hampshire drivers their license",
-          "url": "https://www.nj.com/news/2026/12/a-common-driving-habit-could-cost-you-up-to-1000-under-new-2027-law.html",
-          "published_at": "2026-12-30T12:00:00+00:00"
-        },
-        {
-          "source": "MassLive",
-          "title": "This common driving mistake could cost New Hampshire drivers their license",
-          "url": "https://www.masslive.com/news/2026/12/a-common-driving-habit-could-cost-you-up-to-1000-under-new-2027-law.html",
-          "published_at": "2026-12-30T12:00:00+00:00"
-        },
-        {
-          "source": "AL.com",
-          "title": "This common driving mistake could cost New Hampshire drivers their license",
-          "url": "https://www.al.com/news/2026/12/a-common-driving-habit-could-cost-you-up-to-1000-under-new-2027-law.html",
-          "published_at": "2026-12-30T12:00:00+00:00"
-        },
-        {
-          "source": "Syracuse.com",
-          "title": "This common driving mistake could cost New Hampshire drivers their license",
-          "url": "https://www.syracuse.com/us-news/2026/12/a-common-driving-habit-could-cost-you-up-to-1000-under-new-2027-law.html",
-          "published_at": "2026-12-30T12:00:00+00:00"
-        },
-        {
-          "source": "MLive",
-          "title": "This common driving mistake could cost New Hampshire drivers their license",
-          "url": "https://www.mlive.com/news/2026/12/a-common-driving-habit-could-cost-you-up-to-1000-under-new-2027-law.html",
-          "published_at": "2026-12-30T12:00:00+00:00"
-        }
-      ]
-    },
-    {
       "id": "acb9911f1d75b7de",
       "signature": "acb9911f1d75b7de",
       "labels": [
@@ -938,7 +917,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-30T12:55:00+00:00",
-      "updated_at": "2026-12-30T13:16:42.151386+00:00",
+      "updated_at": "2026-12-30T20:58:44.913641+00:00",
       "sources": [
         {
           "source": "The Oregonian",
@@ -973,62 +952,8 @@
       ]
     },
     {
-      "id": "6ec565bc700da430",
-      "signature": "6ec565bc700da430",
-      "labels": [
-        "複数社一致",
-        "食い違いあり"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "2026年に各地域で閉店した飲食店に関する報道",
-      "summary_ja": "複数の媒体が、2026年にそれぞれの地域で閉店した飲食店（レストラン、カフェ、バーなど）のまとめ記事を報じている。MLiveはカラマズー郡で18店舗が閉店したことと、翌日に新規オープン店舗の特集を予定していることを伝えている。Wisconsin State Journalはマディソン周辺で長寿店や人気ピザ店を含む多くの飲食店が失われたとしている。The Buffalo Newsはバッファローで27店舗が閉店した厳しい年であったと伝えている。",
-      "check": {
-        "agreed": [
-          "2026年に各地で多くの飲食店が閉店したこと",
-          "年末の時期に各地域における閉店店舗のまとめ記事が報じられていること"
-        ],
-        "discrepancies": [
-          "対象地域の違い（カラマズー郡、マディソン周辺、バッファロー）",
-          "閉店した店舗数の違い（18店舗、27店舗、数値の記載がない地域）"
-        ],
-        "unconfirmed": [
-          "各店舗が閉店に至った具体的な詳細な理由",
-          "地域ごとの経済的・文化的な影響"
-        ]
-      },
-      "title": "18 restaurants, cafes and bars that closed in Kalamazoo County in 2026",
-      "source_count": 3,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-30T12:35:00+00:00",
-      "updated_at": "2026-12-30T13:16:46.900635+00:00",
-      "sources": [
-        {
-          "source": "MLive",
-          "title": "18 restaurants, cafes and bars that closed in Kalamazoo County in 2026",
-          "url": "https://www.mlive.com/news/kalamazoo/2026/12/15-restaurants-cafes-and-bars-that-closed-in-kalamazoo-county-in-2026.html",
-          "published_at": "2026-12-30T12:35:00+00:00"
-        },
-        {
-          "source": "Wisconsin State Journal",
-          "title": "Madison-area restaurants that closed in 2026",
-          "url": "https://madison.com/article_c47bff66-7445-4d97-8d8e-704353a791c8.html",
-          "published_at": "2026-12-30T12:10:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "It was a tough year for Buffalo restaurants and bars. Here are 27 that closed in 2026",
-          "url": "https://buffalonews.com/life-entertainment/local/food-drink/article_8d69b62c-2494-4988-890b-ce3f70aa32d3.html",
-          "published_at": "2026-12-30T11:45:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "c0e1a34b08782e6f",
-      "signature": "c0e1a34b08782e6f",
+      "id": "98a04194744b5b8d",
+      "signature": "98a04194744b5b8d",
       "labels": [
         "複数社一致"
       ],
@@ -1040,77 +965,33 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Today’s horoscope: Capricorn - Romance is favored, but keep your cash close (Dec. 30, 2026)",
-      "source_count": 3,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-30T12:00:00+00:00",
-      "updated_at": "2026-12-30T13:16:52.322028+00:00",
-      "sources": [
-        {
-          "source": "The Oregonian",
-          "title": "Today’s horoscope: Capricorn - Romance is favored, but keep your cash close (Dec. 30, 2026)",
-          "url": "https://www.oregonlive.com/advice/2026/12/todays-horoscope-capricorn-romance-is-favored-but-keep-your-cash-close-dec-30-2026.html",
-          "published_at": "2026-12-30T12:00:00+00:00"
-        },
-        {
-          "source": "MassLive",
-          "title": "Today’s horoscope: Is today your birthday? Stick to the truth, live up to your promises - (Dec. 30, 2026)",
-          "url": "https://www.masslive.com/advice/2026/12/todays-horoscope-is-today-your-birthday-stick-to-the-truth-live-up-to-your-promises-dec-30-2026.html",
-          "published_at": "2026-12-30T12:00:00+00:00"
-        },
-        {
-          "source": "Syracuse.com",
-          "title": "Today’s horoscope: Cancer - Set guidelines to avoid overindulgence (Dec. 30, 2026)",
-          "url": "https://www.syracuse.com/advice/2026/12/todays-horoscope-cancer-set-guidelines-to-avoid-overindulgence-dec-30-2026.html",
-          "published_at": "2026-12-30T12:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "7659bb4aab4bf53e",
-      "signature": "7659bb4aab4bf53e",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "How they rang out the old before ‘Auld Lang Syne’ | Jackie Mansky",
+      "title": "From chat to checkout: How Shopify agentic storefronts are changing online shopping",
       "source_count": 2,
       "regions": [
         "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-30T12:40:00+00:00",
-      "updated_at": "2026-12-30T13:16:52.322063+00:00",
+      "latest_at": "2026-12-30T20:30:11+00:00",
+      "updated_at": "2026-12-30T20:58:44.913657+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
-          "title": "How they rang out the old before ‘Auld Lang Syne’ | Jackie Mansky",
-          "url": "https://www.stltoday.com/opinion/column/article_77b24cd1-935c-5fb8-a2ff-84aefe049420.html",
-          "published_at": "2026-12-30T12:40:00+00:00"
+          "title": "From chat to checkout: How Shopify agentic storefronts are changing online shopping",
+          "url": "https://www.stltoday.com/life-entertainment/nation-world/article_9c517f3f-3ce8-58a4-989d-d8021ddb79a3.html",
+          "published_at": "2026-12-30T20:30:11+00:00"
         },
         {
           "source": "The Buffalo News",
-          "title": "How they rang out the old before ‘Auld Lang Syne’ | Jackie Mansky",
-          "url": "https://buffalonews.com/opinion/column/article_dd1f9f26-664d-59c4-aa18-6e58e8307048.html",
-          "published_at": "2026-12-30T12:40:00+00:00"
+          "title": "From chat to checkout: How Shopify agentic storefronts are changing online shopping",
+          "url": "https://buffalonews.com/life-entertainment/nation-world/article_9656e112-f2e1-5c31-8a03-011b32d25ff2.html",
+          "published_at": "2026-12-30T20:30:11+00:00"
         }
       ]
     },
     {
-      "id": "349e8b81111943fc",
-      "signature": "349e8b81111943fc",
+      "id": "595d74dc3dda1341",
+      "signature": "595d74dc3dda1341",
       "labels": [
         "複数社一致"
       ],
@@ -1122,103 +1003,256 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "49ers-Eagles loses Sunday night spotlight. Here’s why the NFL changed the game",
+      "title": "Trump's strike on Cuba should end FIFA 'Peace' Prize once and for all",
       "source_count": 2,
       "regions": [
         "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-30T12:00:00+00:00",
-      "updated_at": "2026-12-30T13:16:52.322082+00:00",
-      "sources": [
-        {
-          "source": "The Oregonian",
-          "title": "49ers-Eagles loses Sunday night spotlight. Here’s why the NFL changed the game",
-          "url": "https://www.oregonlive.com/trending/2026/12/nfl-removes-49ers-eagles-from-sunday-night-football-why-did-the-league-change-it.html",
-          "published_at": "2026-12-30T12:00:00+00:00"
-        },
-        {
-          "source": "MassLive",
-          "title": "49ers-Eagles loses Sunday night spotlight. Here’s why the NFL changed the game",
-          "url": "https://www.masslive.com/sports/2026/12/nfl-removes-49ers-eagles-from-sunday-night-football-why-did-the-league-change-it.html",
-          "published_at": "2026-12-30T12:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "99487ec3533a9b7c",
-      "signature": "99487ec3533a9b7c",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Section III high school sports schedule for Dec. 30",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-30T12:00:00+00:00",
-      "updated_at": "2026-12-30T13:16:52.322124+00:00",
-      "sources": [
-        {
-          "source": "Syracuse.com",
-          "title": "Section III high school sports schedule for Dec. 30",
-          "url": "https://www.syracuse.com/highschoolsports/2026/12/section-iii-high-school-sports-schedule-for-dec-30.html",
-          "published_at": "2026-12-30T12:00:00+00:00"
-        },
-        {
-          "source": "Wisconsin State Journal",
-          "title": "5 Madison area high school boys sports stars of the week: Dec. 30 edition",
-          "url": "https://madison.com/sports/high-school/article_76b55f34-3d0a-46a5-aaa3-2216adde0906.html",
-          "published_at": "2026-12-30T11:37:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "7ddd9968831fe028",
-      "signature": "7ddd9968831fe028",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Sources: Israeli intelligence asserted a Cuba threat",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-30T11:50:00+00:00",
-      "updated_at": "2026-12-30T13:16:52.322144+00:00",
+      "latest_at": "2026-12-30T20:30:00+00:00",
+      "updated_at": "2026-12-30T20:58:44.913670+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
-          "title": "Sources: Israeli intelligence asserted a Cuba threat",
-          "url": "https://www.stltoday.com/news/nation-world/article_fd958859-c676-5040-b185-5bb8231847cf.html",
-          "published_at": "2026-12-30T11:50:00+00:00"
+          "title": "Trump's strike on Cuba should end FIFA 'Peace' Prize once and for all",
+          "url": "https://www.stltoday.com/sports/professional/fifa/article_ec8458a0-21ac-5d56-a155-ee2fb92966c5.html",
+          "published_at": "2026-12-30T20:30:00+00:00"
         },
         {
           "source": "The Buffalo News",
-          "title": "Sources: Israeli intelligence asserted a Cuba threat",
-          "url": "https://buffalonews.com/news/nation-world/article_7af0f7dc-a1a3-53a2-adee-4e154a36ca7d.html",
-          "published_at": "2026-12-30T11:50:00+00:00"
+          "title": "Trump's strike on Cuba should end FIFA 'Peace' Prize once and for all",
+          "url": "https://buffalonews.com/sports/professional/fifa/article_83dd493c-c11c-5b74-afc9-d0655e53b55f.html",
+          "published_at": "2026-12-30T20:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "762d2450bec0c66a",
+      "signature": "762d2450bec0c66a",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "What will 2027 bring? We make six bold predictions | The Ethical Life podcast",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-30T19:30:00+00:00",
+      "updated_at": "2026-12-30T20:58:44.913683+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "What will 2027 bring? We make six bold predictions | The Ethical Life podcast",
+          "url": "https://www.stltoday.com/opinion/column/article_9802082e-fd29-52b4-ad8f-6285b2f33655.html",
+          "published_at": "2026-12-30T19:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "What will 2027 bring? We make six bold predictions | The Ethical Life podcast",
+          "url": "https://buffalonews.com/opinion/column/article_9d71969f-a3f6-560e-9997-191cabb49773.html",
+          "published_at": "2026-12-30T19:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "cfaef2f2d201b784",
+      "signature": "cfaef2f2d201b784",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "9 sleep trends to watch in 2027",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-30T19:00:10+00:00",
+      "updated_at": "2026-12-30T20:58:44.913697+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "9 sleep trends to watch in 2027",
+          "url": "https://www.stltoday.com/life-entertainment/nation-world/wellness/article_f3b382c9-dee8-574c-b379-308837e520b8.html",
+          "published_at": "2026-12-30T19:00:10+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "9 sleep trends to watch in 2027",
+          "url": "https://buffalonews.com/life-entertainment/nation-world/wellness/article_65cad0cb-a521-5c27-a1fc-d83beace8333.html",
+          "published_at": "2026-12-30T19:00:10+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b225a958f878263a",
+      "signature": "b225a958f878263a",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "China joins global condemnation of US",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-30T18:45:00+00:00",
+      "updated_at": "2026-12-30T20:58:44.913710+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "China joins global condemnation of US",
+          "url": "https://www.stltoday.com/news/nation-world/article_9d7e40e4-06d0-526d-aa2c-434e42e12282.html",
+          "published_at": "2026-12-30T18:45:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "China joins global condemnation of US",
+          "url": "https://buffalonews.com/news/nation-world/article_deaa5edc-304c-51cf-9d24-a13103703557.html",
+          "published_at": "2026-12-30T18:45:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b8a16e21dfd238aa",
+      "signature": "b8a16e21dfd238aa",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Best LPGA moments of 2026: A mom, a freeze and plenty of Nelly Korda",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-30T18:30:00+00:00",
+      "updated_at": "2026-12-30T20:58:44.913723+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Best LPGA moments of 2026: A mom, a freeze and plenty of Nelly Korda",
+          "url": "https://www.stltoday.com/sports/professional/pga/article_9f65a82b-10af-5459-bffc-95dd6195ba60.html",
+          "published_at": "2026-12-30T18:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Best LPGA moments of 2026: A mom, a freeze and plenty of Nelly Korda",
+          "url": "https://buffalonews.com/sports/professional/pga/article_d0125e8c-896d-5f09-a90e-04f2fb62a931.html",
+          "published_at": "2026-12-30T18:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9cb76b99a7dafe05",
+      "signature": "9cb76b99a7dafe05",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Snap to pay states $350 million and strengthen teen safety measures on Snapchat",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-30T18:29:11+00:00",
+      "updated_at": "2026-12-30T20:58:44.913738+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "Snap to pay states $350 million and strengthen teen safety measures on Snapchat",
+          "url": "https://www.adn.com/nation-world/2026/12/30/snap-to-pay-states-350-million-and-strengthen-teen-safety-measures-on-snapchat/",
+          "published_at": "2026-12-30T18:29:11+00:00"
+        },
+        {
+          "source": "Los Angeles Times",
+          "title": "Snap Inc., owner of Snapchat, to pay up to $500 million to resolve states' child safety claims",
+          "url": "https://www.latimes.com/california/story/2026-12-30/snap-inc-owner-of-snapchat-to-pay-up-to-500-million-to-resolve-states-child-safety-claims",
+          "published_at": "2026-12-30T15:25:01+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1224acca89b02ec9",
+      "signature": "1224acca89b02ec9",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Flydubai co-pilot to stand trial in UAE on hijacking and terrorism charges",
+      "source_count": 2,
+      "regions": [
+        "世界",
+        "中東"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-30T12:21:22+00:00",
+      "updated_at": "2026-12-30T20:58:44.913752+00:00",
+      "sources": [
+        {
+          "source": "BBC Middle East",
+          "title": "Flydubai co-pilot to stand trial in UAE on hijacking and terrorism charges",
+          "url": "https://www.bbc.co.uk/news/articles/ckwyydy89njyo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-30T12:21:22+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "UAE orders trial of flydubai co-pilot for attempted murder and hijacking",
+          "url": "https://www.aljazeera.com/news/2026/12/30/uae-orders-trial-of-flydubai-co-pilot-for-attempted-murder-and-hijacking?traffic_source=rss",
+          "published_at": "2026-12-30T11:51:06+00:00"
         }
       ]
     },
@@ -1245,7 +1279,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-30T11:43:44+00:00",
-      "updated_at": "2026-12-30T13:16:52.322162+00:00",
+      "updated_at": "2026-12-30T20:58:44.913765+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1258,120 +1292,6 @@
           "title": "What Russia thinks of US strikes on Cuba",
           "url": "https://www.bbc.co.uk/news/videos/c6744epz0vk0o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-28T15:26:43+00:00"
-        }
-      ]
-    },
-    {
-      "id": "8e8ec6988318e8ea",
-      "signature": "8e8ec6988318e8ea",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Here are the liquor stores that are open New Year’s Eve",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-30T11:00:01+00:00",
-      "updated_at": "2026-12-30T13:16:52.322180+00:00",
-      "sources": [
-        {
-          "source": "The Oregonian",
-          "title": "Here are the liquor stores that are open New Year’s Eve",
-          "url": "https://www.oregonlive.com/nation/2026/12/are-liquor-stores-open-on-new-years-eve-yes-heres-which.html",
-          "published_at": "2026-12-30T11:00:01+00:00"
-        },
-        {
-          "source": "AL.com",
-          "title": "Here are the liquor stores that are open New Year’s Eve",
-          "url": "https://www.al.com/news/2026/12/are-liquor-stores-open-on-new-years-eve-yes-heres-which.html",
-          "published_at": "2026-12-30T11:00:01+00:00"
-        }
-      ]
-    },
-    {
-      "id": "b3559fd5075a31ea",
-      "signature": "b3559fd5075a31ea",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "What stores are open on New Year’s Eve 2026? Costco hours, Walmart hours, Aldi hours",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-30T11:00:00+00:00",
-      "updated_at": "2026-12-30T13:16:52.322197+00:00",
-      "sources": [
-        {
-          "source": "The Oregonian",
-          "title": "What stores are open on New Year’s Eve 2026? Costco hours, Walmart hours, Aldi hours",
-          "url": "https://www.oregonlive.com/nation/2026/12/what-stores-are-open-on-new-years-eve-2026-costco-hours-walmart-hours-aldi-hours.html",
-          "published_at": "2026-12-30T11:00:00+00:00"
-        },
-        {
-          "source": "AL.com",
-          "title": "What stores are open on New Year’s Eve 2026? Costco hours, Walmart hours, Aldi hours",
-          "url": "https://www.al.com/news/2026/12/what-stores-are-open-on-new-years-eve-2026-costco-hours-walmart-hours-aldi-hours.html",
-          "published_at": "2026-12-30T11:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "f0195d6b3f272170",
-      "signature": "f0195d6b3f272170",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "COVID wastewater levels remain high. Which states face the greatest risk now?",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-30T11:00:00+00:00",
-      "updated_at": "2026-12-30T13:16:52.322212+00:00",
-      "sources": [
-        {
-          "source": "The Oregonian",
-          "title": "COVID wastewater levels remain high. Which states face the greatest risk now?",
-          "url": "https://www.oregonlive.com/nation/2026/12/covid-after-christmas-which-states-have-the-highest-levels-heading-into-new-years.html",
-          "published_at": "2026-12-30T11:00:00+00:00"
-        },
-        {
-          "source": "AL.com",
-          "title": "COVID wastewater levels remain high. Which states face the greatest risk now?",
-          "url": "https://www.al.com/news/2026/12/covid-after-christmas-which-states-have-the-highest-levels-heading-into-new-years.html",
-          "published_at": "2026-12-30T11:00:00+00:00"
         }
       ]
     },
@@ -1398,7 +1318,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-30T10:53:25+00:00",
-      "updated_at": "2026-12-30T13:16:52.322235+00:00",
+      "updated_at": "2026-12-30T20:58:44.913782+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1443,7 +1363,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-30T07:34:28+00:00",
-      "updated_at": "2026-12-30T13:16:52.322253+00:00",
+      "updated_at": "2026-12-30T20:58:44.913796+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1481,7 +1401,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-30T06:05:02+00:00",
-      "updated_at": "2026-12-30T13:16:52.322275+00:00",
+      "updated_at": "2026-12-30T20:58:44.913813+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1525,7 +1445,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-29T23:58:34+00:00",
-      "updated_at": "2026-12-30T13:16:52.322293+00:00",
+      "updated_at": "2026-12-30T20:58:44.913827+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1571,7 +1491,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-29T13:00:54+00:00",
-      "updated_at": "2026-12-30T13:16:52.322309+00:00",
+      "updated_at": "2026-12-30T20:58:44.913841+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1609,7 +1529,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-28T19:50:09+00:00",
-      "updated_at": "2026-12-30T13:16:52.322328+00:00",
+      "updated_at": "2026-12-30T20:58:44.913854+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1648,7 +1568,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-27T23:30:10+00:00",
-      "updated_at": "2026-12-30T13:16:52.322346+00:00",
+      "updated_at": "2026-12-30T20:58:44.913868+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1661,45 +1581,6 @@
           "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
           "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-26T16:14:23+00:00"
-        }
-      ]
-    },
-    {
-      "id": "cef560863e84e940",
-      "signature": "cef560863e84e940",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-      "source_count": 2,
-      "regions": [
-        "世界",
-        "中東"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-27T17:51:10+00:00",
-      "updated_at": "2026-12-30T13:16:52.322363+00:00",
-      "sources": [
-        {
-          "source": "BBC Middle East",
-          "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-27T17:51:10+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Hezbollah holds funeral for commander killed in Israeli strike",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss",
-          "published_at": "2026-12-27T16:17:30+00:00"
         }
       ]
     },
@@ -1726,7 +1607,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-26T12:10:29+00:00",
-      "updated_at": "2026-12-30T13:16:52.322380+00:00",
+      "updated_at": "2026-12-30T20:58:44.913882+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
