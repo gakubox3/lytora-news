@@ -10,6 +10,9 @@ name: LYTORA 記事の下書き生成
 # 2026-12-06 修正: コミット時に他のワークフローと保存がぶつかって
 # push が rejected になる競合対策。push の前に最新を取り込み直し、
 # 最大で再試行するようにした（Commit article drafts の中だけの変更）。
+# 2026-12-30 修正: #386 の失敗対策。push 競合時の rebase で
+# data/article-drafts.json がコンフリクトして落ちたため、rebase に
+# -X theirs（生成した新しい下書きを優先）を付け、失敗時は中断して再試行に戻す。
 
 on:
   workflow_run:
@@ -18,27 +21,22 @@ on:
   schedule:
     - cron: "55 */3 * * *"
   workflow_dispatch:
-
 permissions:
   contents: write
-
 jobs:
   draft:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v5
-
       - name: Set up Python
         uses: actions/setup-python@v6
         with:
           python-version: "3.12"
-
       - name: Draft articles (記事の型の下書き生成)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python draft.py
-
       - name: Commit article drafts
         run: |
           git config user.name "github-actions"
@@ -47,7 +45,7 @@ jobs:
           git diff --cached --quiet || git commit -m "記事の下書きを更新"
           for i in 1 2 3; do
             if git push; then exit 0; fi
-            git pull --rebase origin main
+            git pull --rebase -X theirs origin main || git rebase --abort
             sleep 5
           done
           git push
