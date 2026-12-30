@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-30T03:52:57.924587+00:00",
+  "generated_at": "2026-12-30T13:16:52.322384+00:00",
   "api_usage": {
     "date": "2026-12-30",
-    "calls": 15,
+    "calls": 23,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 41,
+  "count": 40,
   "drafts": [
     {
       "id": "d3097fca94ecafbe",
@@ -44,7 +44,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-28T01:13:42+00:00",
-      "updated_at": "2026-12-30T03:52:31.762674+00:00",
+      "updated_at": "2026-12-30T13:16:33.480820+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -98,7 +98,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T15:19:58+00:00",
-      "updated_at": "2026-12-30T03:52:31.762712+00:00",
+      "updated_at": "2026-12-30T13:16:33.480863+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -111,6 +111,51 @@
           "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
           "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
           "published_at": "2026-12-26T07:15:27+00:00"
+        }
+      ]
+    },
+    {
+      "id": "f31ded76a17bb846",
+      "signature": "f31ded76a17bb846",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "イランがホルムズ海峡付近での韓国の海軍作戦拡大に警告",
+      "summary_ja": "韓国議会が船舶の航行支援のため、海軍部隊の任務範囲をオマーン南部海域まで拡大することを投票で可決したと報じられている。これに対しイラン側は、自国により近い地域への海軍作戦拡大に対して韓国が「結果」に直面することになると警告している。両メディアの記事はいずれもアルジャジーラ・イングリッシュによるもので、イランの警告と韓国の海軍作戦拡大に関する動きを伝えている。",
+      "check": {
+        "agreed": [
+          "イランが韓国に対し、海軍作戦の拡大に関して警告を発したこと",
+          "韓国側の海軍作戦・任務範囲がホルムズ海峡付近やオマーン南部等の水域へ拡大する動きがあること"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "韓国の決定に対するイラン側の具体的な対抗措置や、韓国政府の最終的な対応"
+        ]
+      },
+      "title": "Why Iran has warned South Korea over naval operations near Hormuz",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Oman"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-30T10:49:17+00:00",
+      "updated_at": "2026-12-30T13:16:33.480890+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Why Iran has warned South Korea over naval operations near Hormuz",
+          "url": "https://www.aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz?traffic_source=rss",
+          "published_at": "2026-12-30T10:49:17+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
+          "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
+          "published_at": "2026-12-29T23:42:03+00:00"
         }
       ]
     },
@@ -144,7 +189,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-30T02:30:36+00:00",
-      "updated_at": "2026-12-30T03:52:38.880997+00:00",
+      "updated_at": "2026-12-30T13:16:37.699504+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -185,7 +230,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-30T00:01:08+00:00",
-      "updated_at": "2026-12-30T03:52:40.105509+00:00",
+      "updated_at": "2026-12-30T13:16:37.699540+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -196,59 +241,25 @@
       ]
     },
     {
-      "id": "34c2e9f5ce755c97",
-      "signature": "34c2e9f5ce755c97",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "イラン、ホルムズ海峡付近での海軍活動拡大についてソウルに警告",
-      "summary_ja": "韓国議会は、船舶の航行支援を目的として海軍部隊の任務範囲をオマーン南方の海域まで延長することを投票で可決した。これに対し、イランはホルムズ海峡近海での海軍活動の拡大について韓国に警告を発した。",
-      "check": {
-        "agreed": [
-          "韓国議会が海軍部隊の任務範囲延長を可決したこと",
-          "拡張された活動範囲がオマーン南部などの海域であること",
-          "イランが韓国に対して警告を発したこと"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "韓国側の最終的な対応や部隊展開の具体的な時期",
-          "イランによる警告の具体的な詳細や今後の対抗措置"
-        ]
-      },
-      "title": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Oman"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-29T23:42:03+00:00",
-      "updated_at": "2026-12-30T03:52:45.729798+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
-          "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
-          "published_at": "2026-12-29T23:42:03+00:00"
-        }
-      ]
-    },
-    {
       "id": "93255625228ccd1b",
       "signature": "93255625228ccd1b",
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "レバノンの2つ目の空港、潜在的な経済効果への期待をもたらす",
+      "summary_ja": "アル・ジャジーラ・イングリッシュの報道によると、レバノンで2つ目となる空港が開設された。ルネ・モアワッド国際空港の開港により、恩恵の行き届いていない地域が支援されることが期待されている。地元住民の間では、潜在的な経済的押し上げ効果に対して高い期待が寄せられている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "レバノンで2つ目の空港としてルネ・モアワッド国際空港が開設されたこと",
+          "同空港の開設により、恩恵の行き届いていない地域における経済的押し上げ効果への期待があること",
+          "地元住民の間で高い希望が持たれていること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "実際にどのような経済的効果がもたらされるのかという具体的な成果",
+          "今後の具体的な運航スケジュールや利用状況"
+        ]
       },
       "title": "Lebanon’s second airport brings optimism over potential economic boost",
       "source_count": 1,
@@ -260,7 +271,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-29T13:00:27+00:00",
-      "updated_at": "2026-12-30T03:52:56.022606+00:00",
+      "updated_at": "2026-12-30T13:16:37.699559+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -300,7 +311,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-28T07:12:14+00:00",
-      "updated_at": "2026-12-30T03:52:56.923644+00:00",
+      "updated_at": "2026-12-30T13:16:40.036593+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -343,7 +354,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T23:11:19+00:00",
-      "updated_at": "2026-12-30T03:52:56.923678+00:00",
+      "updated_at": "2026-12-30T13:16:40.036628+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -385,7 +396,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T21:55:31+00:00",
-      "updated_at": "2026-12-30T03:52:56.923691+00:00",
+      "updated_at": "2026-12-30T13:16:40.036645+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -425,7 +436,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T20:37:26+00:00",
-      "updated_at": "2026-12-30T03:52:56.923702+00:00",
+      "updated_at": "2026-12-30T13:16:40.036661+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -466,7 +477,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T17:59:10+00:00",
-      "updated_at": "2026-12-30T03:52:56.923713+00:00",
+      "updated_at": "2026-12-30T13:16:40.036675+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -508,7 +519,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T15:23:21+00:00",
-      "updated_at": "2026-12-30T03:52:56.923724+00:00",
+      "updated_at": "2026-12-30T13:16:40.036689+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -549,170 +560,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T13:34:38+00:00",
-      "updated_at": "2026-12-30T03:52:56.923733+00:00",
+      "updated_at": "2026-12-30T13:16:40.036703+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
           "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
           "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-27T13:34:38+00:00"
-        }
-      ]
-    },
-    {
-      "id": "9b970cd2ea816f9f",
-      "signature": "9b970cd2ea816f9f",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "イスラエルがヒズボラの最高司令官殺害後、レバノンのベカーを空爆",
-      "summary_ja": "イスラエル軍がヒズボラの最高司令官を殺害した後、レバノンのベカーを攻撃したと報じられている。これを受け、ジョセフ・アウン大統領はこの攻撃を危険なエスカレーションであり、レバノンの主権に対する明白な侵害であると非難している。",
-      "check": {
-        "agreed": [
-          "イスラエルがヒズボラの最高司令官を殺害したこと",
-          "その後、イスラエルがレバノンのベカーを攻撃したこと",
-          "ジョセフ・アウン大統領が今回の攻撃を非難し、主権の侵害と指摘したこと"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "殺害されたヒズボラ最高司令官の具体的な身元や役職の詳細",
-          "攻撃による具体的な被害規模や死傷者の有無"
-        ]
-      },
-      "title": "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Lebanon"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-27T11:24:35+00:00",
-      "updated_at": "2026-12-30T03:52:56.923743+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
-          "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss",
-          "published_at": "2026-12-27T11:24:35+00:00"
-        }
-      ]
-    },
-    {
-      "id": "d48e3896c0617373",
-      "signature": "d48e3896c0617373",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "イスラエル、レバノン東部ベカ渓谷へ一連の攻撃を開始",
-      "summary_ja": "イスラエルによる空爆がレバノン東部の村であるナビ・チットの建物に直撃した瞬間が映像に捉えられた。この攻撃はレバノン東部のベカ渓谷に対する一連の攻撃の一環として行われた。現時点で被害の詳細は報じられていない。",
-      "check": {
-        "agreed": [
-          "イスラエルがレバノン東部のベカ渓谷に対して攻撃を行ったこと",
-          "レバノン東部の村ナビ・チットにある建物に空爆がヒットしたことが映像で捉えられたこと"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "攻撃による死傷者の有無や規模",
-          "一連の攻撃の正確な標的や目的"
-        ]
-      },
-      "title": "Israel launches wave of attacks on eastern Lebanon’s Bekaa Valley",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Lebanon"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-27T11:16:44+00:00",
-      "updated_at": "2026-12-30T03:52:56.923751+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Israel launches wave of attacks on eastern Lebanon’s Bekaa Valley",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-launches-wave-of-attacks-on-eastern-lebanons-bekaa-valley?traffic_source=rss",
-          "published_at": "2026-12-27T11:16:44+00:00"
-        }
-      ]
-    },
-    {
-      "id": "e5bd03b829d50967",
-      "signature": "e5bd03b829d50967",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "イエメン政府軍、複数省でフーシ派の標的に対し空爆を実施",
-      "summary_ja": "サウジアラビア主導連合軍の支援を受けたイエメン政府軍が、複数の省にわたるフーシ派の標的に対して一連の攻撃を行ったと主張している。この作戦には空爆が含まれているとされる。一連の動きはアルジャジーラ英語電子版によって報じられた。",
-      "check": {
-        "agreed": [
-          "イエメン政府軍がフーシ派の標的に対して攻撃（空爆）を行ったと主張している点",
-          "サウジアラビア主導連合軍がイエメン政府軍を支援している点",
-          "攻撃が複数の省で行われたとされている点"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "攻撃による具体的な被害状況や死傷者の有無",
-          "フーシ派側からの反応や反論",
-          "対象となった具体的な省の名称"
-        ]
-      },
-      "title": "Yemen gov’t forces launch air raids on Houthi targets in several provinces",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Yemen"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-27T09:41:08+00:00",
-      "updated_at": "2026-12-30T03:52:56.923760+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Yemen gov’t forces launch air raids on Houthi targets in several provinces",
-          "url": "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces?traffic_source=rss",
-          "published_at": "2026-12-27T09:41:08+00:00"
-        }
-      ]
-    },
-    {
-      "id": "fe3835d6f823dc09",
-      "signature": "fe3835d6f823dc09",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Lebanon"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-27T09:15:20+00:00",
-      "updated_at": "2026-12-30T03:52:56.923784+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
-          "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss",
-          "published_at": "2026-12-27T09:15:20+00:00"
         }
       ]
     },
@@ -746,7 +600,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T07:27:33+00:00",
-      "updated_at": "2026-12-30T03:52:57.924255+00:00",
+      "updated_at": "2026-12-30T13:16:40.036717+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -792,7 +646,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-24T15:23:55+00:00",
-      "updated_at": "2026-12-30T03:52:57.924286+00:00",
+      "updated_at": "2026-12-30T13:16:40.036730+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -832,7 +686,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T06:00:25+00:00",
-      "updated_at": "2026-12-30T03:52:57.924297+00:00",
+      "updated_at": "2026-12-30T13:16:40.036743+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -874,7 +728,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T00:24:28+00:00",
-      "updated_at": "2026-12-30T03:52:57.924309+00:00",
+      "updated_at": "2026-12-30T13:16:40.036756+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -916,7 +770,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:11:51+00:00",
-      "updated_at": "2026-12-30T03:52:57.924318+00:00",
+      "updated_at": "2026-12-30T13:16:40.036769+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -927,8 +781,8 @@
       ]
     },
     {
-      "id": "fe96b24e2515ee7a",
-      "signature": "fe96b24e2515ee7a",
+      "id": "5e4471ff03606e27",
+      "signature": "5e4471ff03606e27",
       "labels": [
         "複数社一致"
       ],
@@ -940,39 +794,241 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Anthony Davis going to the Warriors, Draymond Green to the Wizards in blockbuster trade",
+      "title": "AR-15 bans could fall, but states may still have options. Here’s what to know",
+      "source_count": 7,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-30T13:00:00+00:00",
+      "updated_at": "2026-12-30T13:16:40.036812+00:00",
+      "sources": [
+        {
+          "source": "The Oregonian",
+          "title": "AR-15 bans could fall, but states may still have options. Here’s what to know",
+          "url": "https://www.oregonlive.com/nation/2026/12/supreme-court-could-overturn-ar-15-bans-could-states-still-heavily-restrict-the-rifles.html",
+          "published_at": "2026-12-30T13:00:00+00:00"
+        },
+        {
+          "source": "Cleveland.com",
+          "title": "AR-15 bans could fall, but states may still have options. Here’s what to know",
+          "url": "https://www.cleveland.com/news/2026/12/supreme-court-could-overturn-ar-15-bans-could-states-still-heavily-restrict-the-rifles.html",
+          "published_at": "2026-12-30T13:00:00+00:00"
+        },
+        {
+          "source": "NJ.com",
+          "title": "AR-15 bans could fall, but states may still have options. Here’s what to know",
+          "url": "https://www.nj.com/news/2026/12/supreme-court-could-overturn-ar-15-bans-could-states-still-heavily-restrict-the-rifles.html",
+          "published_at": "2026-12-30T13:00:00+00:00"
+        },
+        {
+          "source": "MassLive",
+          "title": "AR-15 bans could fall, but states may still have options. Here’s what to know",
+          "url": "https://www.masslive.com/news/2026/12/supreme-court-could-overturn-ar-15-bans-could-states-still-heavily-restrict-the-rifles.html",
+          "published_at": "2026-12-30T13:00:00+00:00"
+        },
+        {
+          "source": "AL.com",
+          "title": "AR-15 bans could fall, but states may still have options. Here’s what to know",
+          "url": "https://www.al.com/news/2026/12/supreme-court-could-overturn-ar-15-bans-could-states-still-heavily-restrict-the-rifles.html",
+          "published_at": "2026-12-30T13:00:00+00:00"
+        },
+        {
+          "source": "Syracuse.com",
+          "title": "AR-15 bans could fall, but states may still have options. Here’s what to know",
+          "url": "https://www.syracuse.com/us-news/2026/12/supreme-court-could-overturn-ar-15-bans-could-states-still-heavily-restrict-the-rifles.html",
+          "published_at": "2026-12-30T13:00:00+00:00"
+        },
+        {
+          "source": "MLive",
+          "title": "AR-15 bans could fall, but states may still have options. Here’s what to know",
+          "url": "https://www.mlive.com/news/2026/12/supreme-court-could-overturn-ar-15-bans-could-states-still-heavily-restrict-the-rifles.html",
+          "published_at": "2026-12-30T13:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "73c6746f8b9fd152",
+      "signature": "73c6746f8b9fd152",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "This common driving mistake could cost New Hampshire drivers their license",
+      "source_count": 6,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-30T12:00:00+00:00",
+      "updated_at": "2026-12-30T13:16:41.192774+00:00",
+      "sources": [
+        {
+          "source": "The Oregonian",
+          "title": "This common driving mistake could cost New Hampshire drivers their license",
+          "url": "https://www.oregonlive.com/nation/2026/12/a-common-driving-habit-could-cost-you-up-to-1000-under-new-2027-law.html",
+          "published_at": "2026-12-30T12:00:00+00:00"
+        },
+        {
+          "source": "NJ.com",
+          "title": "This common driving mistake could cost New Hampshire drivers their license",
+          "url": "https://www.nj.com/news/2026/12/a-common-driving-habit-could-cost-you-up-to-1000-under-new-2027-law.html",
+          "published_at": "2026-12-30T12:00:00+00:00"
+        },
+        {
+          "source": "MassLive",
+          "title": "This common driving mistake could cost New Hampshire drivers their license",
+          "url": "https://www.masslive.com/news/2026/12/a-common-driving-habit-could-cost-you-up-to-1000-under-new-2027-law.html",
+          "published_at": "2026-12-30T12:00:00+00:00"
+        },
+        {
+          "source": "AL.com",
+          "title": "This common driving mistake could cost New Hampshire drivers their license",
+          "url": "https://www.al.com/news/2026/12/a-common-driving-habit-could-cost-you-up-to-1000-under-new-2027-law.html",
+          "published_at": "2026-12-30T12:00:00+00:00"
+        },
+        {
+          "source": "Syracuse.com",
+          "title": "This common driving mistake could cost New Hampshire drivers their license",
+          "url": "https://www.syracuse.com/us-news/2026/12/a-common-driving-habit-could-cost-you-up-to-1000-under-new-2027-law.html",
+          "published_at": "2026-12-30T12:00:00+00:00"
+        },
+        {
+          "source": "MLive",
+          "title": "This common driving mistake could cost New Hampshire drivers their license",
+          "url": "https://www.mlive.com/news/2026/12/a-common-driving-habit-could-cost-you-up-to-1000-under-new-2027-law.html",
+          "published_at": "2026-12-30T12:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "acb9911f1d75b7de",
+      "signature": "acb9911f1d75b7de",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "トランプ大統領、自身のボールルームを解体したい民主党へメッセージ",
+      "summary_ja": "トランプ大統領が、自身のボールルームの解体を目論む民主党に向けてメッセージを発信した。大統領はワシントン・ポスト紙に対し、解体しようとしても「1日叩いたところでへこみすらしないだろう」と語ったという。複数メディアが同一の見出しと概要でこの発言を報じている。",
+      "check": {
+        "agreed": [
+          "トランプ大統領が自身のボールルームを解体したいと考えている民主党へメッセージを送ったこと",
+          "トランプ大統領がワシントン・ポスト紙に対して「1日叩いたところでへこみすらしないだろう」と述べたこと"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "ボールルームの具体的な場所や規模",
+          "民主党側の具体的な解体要求の背景や経緯"
+        ]
+      },
+      "title": "Trump has a message for Democrats who want to tear down his ballroom",
+      "source_count": 5,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-30T12:55:00+00:00",
+      "updated_at": "2026-12-30T13:16:42.151386+00:00",
+      "sources": [
+        {
+          "source": "The Oregonian",
+          "title": "Trump has a message for Democrats who want to tear down his ballroom",
+          "url": "https://www.oregonlive.com/nation/2026/12/trump-has-a-message-for-democrats-who-want-to-tear-down-his-ballroom.html",
+          "published_at": "2026-12-30T12:55:00+00:00"
+        },
+        {
+          "source": "Cleveland.com",
+          "title": "Trump has a message for Democrats who want to tear down his ballroom",
+          "url": "https://www.cleveland.com/politics/2026/12/trump-has-a-message-for-democrats-who-want-to-tear-down-his-ballroom.html",
+          "published_at": "2026-12-30T12:55:00+00:00"
+        },
+        {
+          "source": "NJ.com",
+          "title": "Trump has a message for Democrats who want to tear down his ballroom",
+          "url": "https://www.nj.com/politics/2026/12/trump-has-a-message-for-democrats-who-want-to-tear-down-his-ballroom.html",
+          "published_at": "2026-12-30T12:55:00+00:00"
+        },
+        {
+          "source": "MassLive",
+          "title": "Trump has a message for Democrats who want to tear down his ballroom",
+          "url": "https://www.masslive.com/politics/2026/12/trump-has-a-message-for-democrats-who-want-to-tear-down-his-ballroom.html",
+          "published_at": "2026-12-30T12:55:00+00:00"
+        },
+        {
+          "source": "MLive",
+          "title": "Trump has a message for Democrats who want to tear down his ballroom",
+          "url": "https://www.mlive.com/politics/2026/12/trump-has-a-message-for-democrats-who-want-to-tear-down-his-ballroom.html",
+          "published_at": "2026-12-30T12:55:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "6ec565bc700da430",
+      "signature": "6ec565bc700da430",
+      "labels": [
+        "複数社一致",
+        "食い違いあり"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "2026年に各地域で閉店した飲食店に関する報道",
+      "summary_ja": "複数の媒体が、2026年にそれぞれの地域で閉店した飲食店（レストラン、カフェ、バーなど）のまとめ記事を報じている。MLiveはカラマズー郡で18店舗が閉店したことと、翌日に新規オープン店舗の特集を予定していることを伝えている。Wisconsin State Journalはマディソン周辺で長寿店や人気ピザ店を含む多くの飲食店が失われたとしている。The Buffalo Newsはバッファローで27店舗が閉店した厳しい年であったと伝えている。",
+      "check": {
+        "agreed": [
+          "2026年に各地で多くの飲食店が閉店したこと",
+          "年末の時期に各地域における閉店店舗のまとめ記事が報じられていること"
+        ],
+        "discrepancies": [
+          "対象地域の違い（カラマズー郡、マディソン周辺、バッファロー）",
+          "閉店した店舗数の違い（18店舗、27店舗、数値の記載がない地域）"
+        ],
+        "unconfirmed": [
+          "各店舗が閉店に至った具体的な詳細な理由",
+          "地域ごとの経済的・文化的な影響"
+        ]
+      },
+      "title": "18 restaurants, cafes and bars that closed in Kalamazoo County in 2026",
       "source_count": 3,
       "regions": [
         "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-29T23:11:00+00:00",
-      "updated_at": "2026-12-30T03:52:57.924339+00:00",
+      "latest_at": "2026-12-30T12:35:00+00:00",
+      "updated_at": "2026-12-30T13:16:46.900635+00:00",
       "sources": [
         {
-          "source": "Anchorage Daily News",
-          "title": "Anthony Davis going to the Warriors, Draymond Green to the Wizards in blockbuster trade",
-          "url": "https://www.adn.com/sports/national-sports/2026/12/29/anthony-davis-going-to-the-warriors-draymond-green-to-the-wizards-in-blockbuster-trade/",
-          "published_at": "2026-12-29T23:11:00+00:00"
+          "source": "MLive",
+          "title": "18 restaurants, cafes and bars that closed in Kalamazoo County in 2026",
+          "url": "https://www.mlive.com/news/kalamazoo/2026/12/15-restaurants-cafes-and-bars-that-closed-in-kalamazoo-county-in-2026.html",
+          "published_at": "2026-12-30T12:35:00+00:00"
         },
         {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Warriors acquire Anthony Davis, Wizards get Draymond Green in multi-player deal",
-          "url": "https://www.stltoday.com/sports/professional/nba/article_12f3171d-020d-5560-af2e-76c982418aed.html",
-          "published_at": "2026-12-29T20:25:00+00:00"
+          "source": "Wisconsin State Journal",
+          "title": "Madison-area restaurants that closed in 2026",
+          "url": "https://madison.com/article_c47bff66-7445-4d97-8d8e-704353a791c8.html",
+          "published_at": "2026-12-30T12:10:00+00:00"
         },
         {
           "source": "The Buffalo News",
-          "title": "Warriors acquire Anthony Davis, Wizards get Draymond Green in multi-player deal",
-          "url": "https://buffalonews.com/sports/professional/nba/article_a36a7775-b357-50bd-a3f3-8d0fe6f83669.html",
-          "published_at": "2026-12-29T20:25:00+00:00"
+          "title": "It was a tough year for Buffalo restaurants and bars. Here are 27 that closed in 2026",
+          "url": "https://buffalonews.com/life-entertainment/local/food-drink/article_8d69b62c-2494-4988-890b-ce3f70aa32d3.html",
+          "published_at": "2026-12-30T11:45:00+00:00"
         }
       ]
     },
     {
-      "id": "90e770487e30132c",
-      "signature": "90e770487e30132c",
+      "id": "c0e1a34b08782e6f",
+      "signature": "c0e1a34b08782e6f",
       "labels": [
         "複数社一致"
       ],
@@ -984,39 +1040,39 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Judge: President Trump likely violates Constitution with Truth Social posts fed first to Wall Street",
+      "title": "Today’s horoscope: Capricorn - Romance is favored, but keep your cash close (Dec. 30, 2026)",
       "source_count": 3,
       "regions": [
         "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-29T21:37:17+00:00",
-      "updated_at": "2026-12-30T03:52:57.924358+00:00",
+      "latest_at": "2026-12-30T12:00:00+00:00",
+      "updated_at": "2026-12-30T13:16:52.322028+00:00",
       "sources": [
         {
-          "source": "The Philadelphia Inquirer",
-          "title": "Judge: President Trump likely violates Constitution with Truth Social posts fed first to Wall Street",
-          "url": "https://www.inquirer.com/news/nation-world/judge-ruling-trump-early-posts-truth-social-unconstitutional-20261229.html",
-          "published_at": "2026-12-29T21:37:17+00:00"
+          "source": "The Oregonian",
+          "title": "Today’s horoscope: Capricorn - Romance is favored, but keep your cash close (Dec. 30, 2026)",
+          "url": "https://www.oregonlive.com/advice/2026/12/todays-horoscope-capricorn-romance-is-favored-but-keep-your-cash-close-dec-30-2026.html",
+          "published_at": "2026-12-30T12:00:00+00:00"
         },
         {
-          "source": "Anchorage Daily News",
-          "title": "Judge: Trump likely violates Constitution with Truth Social posts fed first to Wall Street",
-          "url": "https://www.adn.com/business-economy/2026/12/29/judge-trump-likely-violates-constitution-with-truth-social-posts-fed-first-to-wall-street/",
-          "published_at": "2026-12-29T21:20:48+00:00"
+          "source": "MassLive",
+          "title": "Today’s horoscope: Is today your birthday? Stick to the truth, live up to your promises - (Dec. 30, 2026)",
+          "url": "https://www.masslive.com/advice/2026/12/todays-horoscope-is-today-your-birthday-stick-to-the-truth-live-up-to-your-promises-dec-30-2026.html",
+          "published_at": "2026-12-30T12:00:00+00:00"
         },
         {
-          "source": "Bangor Daily News",
-          "title": "Judge: President Trump likely violates Constitution with Truth Social posts fed first to Wall Street",
-          "url": "https://www.bangordailynews.com/2026/12/29/nation/judge-president-trump-likely-violates-constitution-with-truth-social-posts-fed-first-to-wall-street/",
-          "published_at": "2026-12-29T21:02:08+00:00"
+          "source": "Syracuse.com",
+          "title": "Today’s horoscope: Cancer - Set guidelines to avoid overindulgence (Dec. 30, 2026)",
+          "url": "https://www.syracuse.com/advice/2026/12/todays-horoscope-cancer-set-guidelines-to-avoid-overindulgence-dec-30-2026.html",
+          "published_at": "2026-12-30T12:00:00+00:00"
         }
       ]
     },
     {
-      "id": "43808284fab8a74f",
-      "signature": "43808284fab8a74f",
+      "id": "7659bb4aab4bf53e",
+      "signature": "7659bb4aab4bf53e",
       "labels": [
         "複数社一致"
       ],
@@ -1028,27 +1084,422 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Cause of death revealed for Vegas lawyer at center of Tupac Shakur murder trial",
+      "title": "How they rang out the old before ‘Auld Lang Syne’ | Jackie Mansky",
       "source_count": 2,
       "regions": [
         "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-30T01:35:59+00:00",
-      "updated_at": "2026-12-30T03:52:57.924373+00:00",
+      "latest_at": "2026-12-30T12:40:00+00:00",
+      "updated_at": "2026-12-30T13:16:52.322063+00:00",
       "sources": [
         {
-          "source": "Los Angeles Times",
-          "title": "Cause of death revealed for Vegas lawyer at center of Tupac Shakur murder trial",
-          "url": "https://www.latimes.com/california/story/2026-12-29/michael-sanft-cause-of-death-tupac-murder-trial-laywer",
-          "published_at": "2026-12-30T01:35:59+00:00"
+          "source": "St. Louis Post-Dispatch",
+          "title": "How they rang out the old before ‘Auld Lang Syne’ | Jackie Mansky",
+          "url": "https://www.stltoday.com/opinion/column/article_77b24cd1-935c-5fb8-a2ff-84aefe049420.html",
+          "published_at": "2026-12-30T12:40:00+00:00"
         },
         {
-          "source": "Las Vegas Review-Journal",
-          "title": "Coroner determines cause of death for attorney in Tupac murder trial",
-          "url": "https://www.reviewjournal.com/crime/courts/coroner-determines-cause-of-death-for-attorney-in-tupac-murder-trial-3932769/",
-          "published_at": "2026-12-30T00:44:08+00:00"
+          "source": "The Buffalo News",
+          "title": "How they rang out the old before ‘Auld Lang Syne’ | Jackie Mansky",
+          "url": "https://buffalonews.com/opinion/column/article_dd1f9f26-664d-59c4-aa18-6e58e8307048.html",
+          "published_at": "2026-12-30T12:40:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "349e8b81111943fc",
+      "signature": "349e8b81111943fc",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "49ers-Eagles loses Sunday night spotlight. Here’s why the NFL changed the game",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-30T12:00:00+00:00",
+      "updated_at": "2026-12-30T13:16:52.322082+00:00",
+      "sources": [
+        {
+          "source": "The Oregonian",
+          "title": "49ers-Eagles loses Sunday night spotlight. Here’s why the NFL changed the game",
+          "url": "https://www.oregonlive.com/trending/2026/12/nfl-removes-49ers-eagles-from-sunday-night-football-why-did-the-league-change-it.html",
+          "published_at": "2026-12-30T12:00:00+00:00"
+        },
+        {
+          "source": "MassLive",
+          "title": "49ers-Eagles loses Sunday night spotlight. Here’s why the NFL changed the game",
+          "url": "https://www.masslive.com/sports/2026/12/nfl-removes-49ers-eagles-from-sunday-night-football-why-did-the-league-change-it.html",
+          "published_at": "2026-12-30T12:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "99487ec3533a9b7c",
+      "signature": "99487ec3533a9b7c",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Section III high school sports schedule for Dec. 30",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-30T12:00:00+00:00",
+      "updated_at": "2026-12-30T13:16:52.322124+00:00",
+      "sources": [
+        {
+          "source": "Syracuse.com",
+          "title": "Section III high school sports schedule for Dec. 30",
+          "url": "https://www.syracuse.com/highschoolsports/2026/12/section-iii-high-school-sports-schedule-for-dec-30.html",
+          "published_at": "2026-12-30T12:00:00+00:00"
+        },
+        {
+          "source": "Wisconsin State Journal",
+          "title": "5 Madison area high school boys sports stars of the week: Dec. 30 edition",
+          "url": "https://madison.com/sports/high-school/article_76b55f34-3d0a-46a5-aaa3-2216adde0906.html",
+          "published_at": "2026-12-30T11:37:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "7ddd9968831fe028",
+      "signature": "7ddd9968831fe028",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Sources: Israeli intelligence asserted a Cuba threat",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-30T11:50:00+00:00",
+      "updated_at": "2026-12-30T13:16:52.322144+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Sources: Israeli intelligence asserted a Cuba threat",
+          "url": "https://www.stltoday.com/news/nation-world/article_fd958859-c676-5040-b185-5bb8231847cf.html",
+          "published_at": "2026-12-30T11:50:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Sources: Israeli intelligence asserted a Cuba threat",
+          "url": "https://buffalonews.com/news/nation-world/article_7af0f7dc-a1a3-53a2-adee-4e154a36ca7d.html",
+          "published_at": "2026-12-30T11:50:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "e6126d36da80724e",
+      "signature": "e6126d36da80724e",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "What reasons are US leaders giving for Cuba strikes?",
+      "source_count": 2,
+      "regions": [
+        "ヨーロッパ",
+        "中南米"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-30T11:43:44+00:00",
+      "updated_at": "2026-12-30T13:16:52.322162+00:00",
+      "sources": [
+        {
+          "source": "BBC Latin America",
+          "title": "What reasons are US leaders giving for Cuba strikes?",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-30T11:43:44+00:00"
+        },
+        {
+          "source": "BBC Europe",
+          "title": "What Russia thinks of US strikes on Cuba",
+          "url": "https://www.bbc.co.uk/news/videos/c6744epz0vk0o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-28T15:26:43+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8e8ec6988318e8ea",
+      "signature": "8e8ec6988318e8ea",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Here are the liquor stores that are open New Year’s Eve",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-30T11:00:01+00:00",
+      "updated_at": "2026-12-30T13:16:52.322180+00:00",
+      "sources": [
+        {
+          "source": "The Oregonian",
+          "title": "Here are the liquor stores that are open New Year’s Eve",
+          "url": "https://www.oregonlive.com/nation/2026/12/are-liquor-stores-open-on-new-years-eve-yes-heres-which.html",
+          "published_at": "2026-12-30T11:00:01+00:00"
+        },
+        {
+          "source": "AL.com",
+          "title": "Here are the liquor stores that are open New Year’s Eve",
+          "url": "https://www.al.com/news/2026/12/are-liquor-stores-open-on-new-years-eve-yes-heres-which.html",
+          "published_at": "2026-12-30T11:00:01+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b3559fd5075a31ea",
+      "signature": "b3559fd5075a31ea",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "What stores are open on New Year’s Eve 2026? Costco hours, Walmart hours, Aldi hours",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-30T11:00:00+00:00",
+      "updated_at": "2026-12-30T13:16:52.322197+00:00",
+      "sources": [
+        {
+          "source": "The Oregonian",
+          "title": "What stores are open on New Year’s Eve 2026? Costco hours, Walmart hours, Aldi hours",
+          "url": "https://www.oregonlive.com/nation/2026/12/what-stores-are-open-on-new-years-eve-2026-costco-hours-walmart-hours-aldi-hours.html",
+          "published_at": "2026-12-30T11:00:00+00:00"
+        },
+        {
+          "source": "AL.com",
+          "title": "What stores are open on New Year’s Eve 2026? Costco hours, Walmart hours, Aldi hours",
+          "url": "https://www.al.com/news/2026/12/what-stores-are-open-on-new-years-eve-2026-costco-hours-walmart-hours-aldi-hours.html",
+          "published_at": "2026-12-30T11:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "f0195d6b3f272170",
+      "signature": "f0195d6b3f272170",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "COVID wastewater levels remain high. Which states face the greatest risk now?",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-30T11:00:00+00:00",
+      "updated_at": "2026-12-30T13:16:52.322212+00:00",
+      "sources": [
+        {
+          "source": "The Oregonian",
+          "title": "COVID wastewater levels remain high. Which states face the greatest risk now?",
+          "url": "https://www.oregonlive.com/nation/2026/12/covid-after-christmas-which-states-have-the-highest-levels-heading-into-new-years.html",
+          "published_at": "2026-12-30T11:00:00+00:00"
+        },
+        {
+          "source": "AL.com",
+          "title": "COVID wastewater levels remain high. Which states face the greatest risk now?",
+          "url": "https://www.al.com/news/2026/12/covid-after-christmas-which-states-have-the-highest-levels-heading-into-new-years.html",
+          "published_at": "2026-12-30T11:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1c28bea38b6dc03f",
+      "signature": "1c28bea38b6dc03f",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Bangladesh launches security crackdown after Sheikh Hasina’s failed return",
+      "source_count": 2,
+      "regions": [
+        "アジア",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-30T10:53:25+00:00",
+      "updated_at": "2026-12-30T13:16:52.322235+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Bangladesh launches security crackdown after Sheikh Hasina’s failed return",
+          "url": "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return?traffic_source=rss",
+          "published_at": "2026-12-30T10:53:25+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "What did Sheikh Hasina achieve by a failed attempt to return to Bangladesh?",
+          "url": "https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh?traffic_source=rss",
+          "published_at": "2026-12-29T12:07:57+00:00"
+        },
+        {
+          "source": "BBC Asia",
+          "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+          "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-28T10:58:53+00:00"
+        }
+      ]
+    },
+    {
+      "id": "f10e5d4a4ab6ad8f",
+      "signature": "f10e5d4a4ab6ad8f",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
+      "source_count": 2,
+      "regions": [
+        "世界",
+        "中南米"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-30T07:34:28+00:00",
+      "updated_at": "2026-12-30T13:16:52.322253+00:00",
+      "sources": [
+        {
+          "source": "BBC Latin America",
+          "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-30T07:34:28+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Trump says Rubio holding daily talks with Cuba after US strikes",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss",
+          "published_at": "2026-12-30T02:59:33+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c0f92bb5619bf2a6",
+      "signature": "c0f92bb5619bf2a6",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "US isolated as UN security council members condemn attack on Cuba",
+      "source_count": 2,
+      "regions": [
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-30T06:05:02+00:00",
+      "updated_at": "2026-12-30T13:16:52.322275+00:00",
+      "sources": [
+        {
+          "source": "The Guardian World",
+          "title": "US isolated as UN security council members condemn attack on Cuba",
+          "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+          "published_at": "2026-12-30T06:05:02+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "UN Security Council members spar over US strike on Cuba, international law",
+          "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
+          "published_at": "2026-12-29T19:15:05+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Experts say US strike on Cuba violates domestic and international law",
+          "url": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law?traffic_source=rss",
+          "published_at": "2026-12-28T20:02:11+00:00"
         }
       ]
     },
@@ -1074,7 +1525,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-29T23:58:34+00:00",
-      "updated_at": "2026-12-30T03:52:57.924387+00:00",
+      "updated_at": "2026-12-30T13:16:52.322293+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1087,357 +1538,6 @@
           "title": "Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system",
           "url": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk",
           "published_at": "2026-12-29T21:03:34+00:00"
-        }
-      ]
-    },
-    {
-      "id": "5d4c9f5c63ed1386",
-      "signature": "5d4c9f5c63ed1386",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Coquese Washington helped build the WNBA. Now she's shaping its future",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-29T22:30:00+00:00",
-      "updated_at": "2026-12-30T03:52:57.924401+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Coquese Washington helped build the WNBA. Now she's shaping its future",
-          "url": "https://www.stltoday.com/sports/college/basketball/women/article_f0759a91-6fa1-5ca8-971a-d5b5fa232bab.html",
-          "published_at": "2026-12-29T22:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Coquese Washington helped build the WNBA. Now she's shaping its future",
-          "url": "https://buffalonews.com/sports/college/basketball/women/article_45e1af98-3d48-5b68-86d0-72759e94539f.html",
-          "published_at": "2026-12-29T22:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "c0f92bb5619bf2a6",
-      "signature": "c0f92bb5619bf2a6",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "US isolated as UN security council members condemn attack on Cuba",
-      "source_count": 2,
-      "regions": [
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-29T21:44:29+00:00",
-      "updated_at": "2026-12-30T03:52:57.924418+00:00",
-      "sources": [
-        {
-          "source": "The Guardian World",
-          "title": "US isolated as UN security council members condemn attack on Cuba",
-          "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
-          "published_at": "2026-12-29T21:44:29+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "UN Security Council members spar over US strike on Cuba, international law",
-          "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
-          "published_at": "2026-12-29T19:15:05+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Experts say US strike on Cuba violates domestic and international law",
-          "url": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law?traffic_source=rss",
-          "published_at": "2026-12-28T20:02:11+00:00"
-        }
-      ]
-    },
-    {
-      "id": "531b6b7f12a4c2a7",
-      "signature": "531b6b7f12a4c2a7",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Bill Belichick's North Carolina disaster has one year left. Even the NFL can't save him now",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-29T21:30:00+00:00",
-      "updated_at": "2026-12-30T03:52:57.924430+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Bill Belichick's North Carolina disaster has one year left. Even the NFL can't save him now",
-          "url": "https://www.stltoday.com/sports/college/football/article_431708f7-87fa-5862-86b7-0d8ed188b7ec.html",
-          "published_at": "2026-12-29T21:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Bill Belichick's North Carolina disaster has one year left. Even the NFL can't save him now",
-          "url": "https://buffalonews.com/sports/college/football/article_80c069dc-f405-5a1c-a2a5-35cdab7f4027.html",
-          "published_at": "2026-12-29T21:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "ca7daedb8762cf95",
-      "signature": "ca7daedb8762cf95",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Trump’s proposed remittance ban threatens a lifeline for Somali families already facing hunger",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-29T20:56:09+00:00",
-      "updated_at": "2026-12-30T03:52:57.924444+00:00",
-      "sources": [
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Trump’s proposed remittance ban threatens a lifeline for Somali families already facing hunger",
-          "url": "https://www.inquirer.com/news/nation-world/trump-ban-somalis-remittance-hunger-20261229.html",
-          "published_at": "2026-12-29T20:56:09+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Trump threatens US remittance ban to stop alleged Somali ‘scammers’",
-          "url": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss",
-          "published_at": "2026-12-27T20:45:19+00:00"
-        }
-      ]
-    },
-    {
-      "id": "9b404150f47f6af8",
-      "signature": "9b404150f47f6af8",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Trump’s Cuba allegations revive Cold War-era accusations",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-29T20:30:00+00:00",
-      "updated_at": "2026-12-30T03:52:57.924457+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Trump’s Cuba allegations revive Cold War-era accusations",
-          "url": "https://www.stltoday.com/news/nation-world/article_dbf5c966-b4e7-5c4c-933f-ee53e0e82180.html",
-          "published_at": "2026-12-29T20:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Trump’s Cuba allegations revive Cold War-era accusations",
-          "url": "https://buffalonews.com/news/nation-world/article_acda0de0-502e-52a3-b379-2bda712ac9af.html",
-          "published_at": "2026-12-29T20:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "8660a7b34265c397",
-      "signature": "8660a7b34265c397",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Trump’s Cuba strike raises concerns for Taiwan",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-29T20:30:00+00:00",
-      "updated_at": "2026-12-30T03:52:57.924470+00:00",
-      "sources": [
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Trump’s Cuba strike raises concerns for Taiwan",
-          "url": "https://www.staradvertiser.com/2026/12/29/breaking-news/trumps-cuba-strike-raises-concerns-for-taiwan/",
-          "published_at": "2026-12-29T20:30:00+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "US launches strike against Cuba, Trump says",
-          "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba?traffic_source=rss",
-          "published_at": "2026-12-28T07:14:26+00:00"
-        }
-      ]
-    },
-    {
-      "id": "c3ec38b76ad273b2",
-      "signature": "c3ec38b76ad273b2",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "NFL power rankings Week 17: Who's in No. 1 spot after Bills match 49ers for best record?",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-29T19:30:00+00:00",
-      "updated_at": "2026-12-30T03:52:57.924483+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "NFL power rankings Week 17: Who's in No. 1 spot after Bills match 49ers for best record?",
-          "url": "https://www.stltoday.com/sports/professional/nfl/article_9924bc6f-ce2a-5137-8a25-62a0cc929f02.html",
-          "published_at": "2026-12-29T19:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "NFL power rankings Week 17: Who's in No. 1 spot after Bills match 49ers for best record?",
-          "url": "https://buffalonews.com/sports/professional/nfl/article_39716706-0a45-5f9e-9f1d-7111eab7b9b7.html",
-          "published_at": "2026-12-29T19:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "668d60ffa465c43e",
-      "signature": "668d60ffa465c43e",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Trump’s comments on Black Lives Matter, Minnesota protests draw rebukes",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-29T18:40:26+00:00",
-      "updated_at": "2026-12-30T03:52:57.924496+00:00",
-      "sources": [
-        {
-          "source": "The Forum of Fargo-Moorhead",
-          "title": "Trump’s comments on Black Lives Matter, Minnesota protests draw rebukes",
-          "url": "https://www.inforum.com/news/minnesota/trumps-comments-on-black-lives-matter-minnesota-protests-draw-rebukes",
-          "published_at": "2026-12-29T18:40:26+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Trump blames Cuba for funding Black Lives Matter protests",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/trump-blames-cuba-for-funding-black-lives-matter-protests?traffic_source=rss",
-          "published_at": "2026-12-29T00:18:06+00:00"
-        }
-      ]
-    },
-    {
-      "id": "954add1344cfee32",
-      "signature": "954add1344cfee32",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "If a 24-team CFP isn't enough football for you, check out my idea",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-29T18:30:00+00:00",
-      "updated_at": "2026-12-30T03:52:57.924507+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "If a 24-team CFP isn't enough football for you, check out my idea",
-          "url": "https://www.stltoday.com/sports/college/football/article_9cd901c4-baec-584e-8ef4-1c7bf78b681f.html",
-          "published_at": "2026-12-29T18:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "If a 24-team CFP isn't enough football for you, check out my idea",
-          "url": "https://buffalonews.com/sports/college/football/article_fa945e58-43da-5633-8e81-38b8c60cffa2.html",
-          "published_at": "2026-12-29T18:30:00+00:00"
         }
       ]
     },
@@ -1471,7 +1571,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-29T13:00:54+00:00",
-      "updated_at": "2026-12-30T03:52:57.924519+00:00",
+      "updated_at": "2026-12-30T13:16:52.322309+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1484,45 +1584,6 @@
           "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
           "url": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-29T01:01:47+00:00"
-        }
-      ]
-    },
-    {
-      "id": "8efa281b0cb4dde1",
-      "signature": "8efa281b0cb4dde1",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "What did Sheikh Hasina achieve by a failed attempt to return to Bangladesh?",
-      "source_count": 2,
-      "regions": [
-        "アジア",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-29T12:07:57+00:00",
-      "updated_at": "2026-12-30T03:52:57.924532+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "What did Sheikh Hasina achieve by a failed attempt to return to Bangladesh?",
-          "url": "https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh?traffic_source=rss",
-          "published_at": "2026-12-29T12:07:57+00:00"
-        },
-        {
-          "source": "BBC Asia",
-          "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-          "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-28T10:58:53+00:00"
         }
       ]
     },
@@ -1548,7 +1609,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-28T19:50:09+00:00",
-      "updated_at": "2026-12-30T03:52:57.924545+00:00",
+      "updated_at": "2026-12-30T13:16:52.322328+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1587,7 +1648,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-27T23:30:10+00:00",
-      "updated_at": "2026-12-30T03:52:57.924558+00:00",
+      "updated_at": "2026-12-30T13:16:52.322346+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1626,7 +1687,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-27T17:51:10+00:00",
-      "updated_at": "2026-12-30T03:52:57.924571+00:00",
+      "updated_at": "2026-12-30T13:16:52.322363+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1665,7 +1726,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-26T12:10:29+00:00",
-      "updated_at": "2026-12-30T03:52:57.924583+00:00",
+      "updated_at": "2026-12-30T13:16:52.322380+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
