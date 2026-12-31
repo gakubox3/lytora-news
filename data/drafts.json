@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-31T01:28:39.431922+00:00",
+  "generated_at": "2026-12-31T09:56:10.523177+00:00",
   "api_usage": {
     "date": "2026-12-31",
-    "calls": 17,
+    "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 34,
+  "count": 35,
   "drafts": [
     {
       "id": "d3097fca94ecafbe",
@@ -44,7 +44,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-28T01:13:42+00:00",
-      "updated_at": "2026-12-31T01:28:25.667421+00:00",
+      "updated_at": "2026-12-31T09:56:05.116117+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -98,7 +98,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T15:19:58+00:00",
-      "updated_at": "2026-12-31T01:28:25.667463+00:00",
+      "updated_at": "2026-12-31T09:56:05.116157+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -111,6 +111,129 @@
           "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
           "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
           "published_at": "2026-12-26T07:15:27+00:00"
+        }
+      ]
+    },
+    {
+      "id": "06e6e75dabc1e533",
+      "signature": "06e6e75dabc1e533",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "グアテマラが米国の強制送還者を受け入れ、2026年の帰国者は7万3000人に",
+      "summary_ja": "グアテマラが米国の強制送還者の受け取りを完了したと報じられている。2026年を通じて、合計7万3000人が同国へ帰還したとされる。この動きは、Al Jazeera Englishによって2026年12月31日付で伝えられた。",
+      "check": {
+        "agreed": [
+          "グアテマラが米国の強制送還者を受け入れたこと",
+          "2026年の帰国者数が7万3000人であること"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "強制送還に関する米国の具体的な政策や背景",
+          "帰国者のその後の状況に関する詳細"
+        ]
+      },
+      "title": "Guatemala receives final US deportees as 73,000 return in 2026",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Guatemala"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-31T09:14:17+00:00",
+      "updated_at": "2026-12-31T09:56:05.116172+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Guatemala receives final US deportees as 73,000 return in 2026",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/guatemala-receives-final-us-deportees-as-73000-return-in-2026?traffic_source=rss",
+          "published_at": "2026-12-31T09:14:17+00:00"
+        }
+      ]
+    },
+    {
+      "id": "f394dd4cb4684344",
+      "signature": "f394dd4cb4684344",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "ヒズボラのデモ参加者がレバノン中央銀行付近の道路を封鎖",
+      "summary_ja": "レバノンの中央銀行をめぐり、ヒズボラと政府の間で対立が続いている。これに関連して、ヒズボラのデモ参加者が同銀行付近の道路を封鎖したと報じられている。",
+      "check": {
+        "agreed": [
+          "ヒズボラのデモ参加者がレバノン中央銀行付近の道路を封鎖したこと",
+          "レバノン中央銀行がヒズボラと政府の間における継続的な争の中心となっていること"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "デモの規模や具体的な参加者数",
+          "道路封鎖による交通への具体的な影響や治安当局の対応",
+          "今後の両者の動向や協議の予定"
+        ]
+      },
+      "title": "Hezbollah protesters block roads near Lebanon’s central bank",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Lebanon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-31T08:36:54+00:00",
+      "updated_at": "2026-12-31T09:56:06.036114+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Hezbollah protesters block roads near Lebanon’s central bank",
+          "url": "https://www.aljazeera.com/news/2026/12/31/hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss",
+          "published_at": "2026-12-31T08:36:54+00:00"
+        }
+      ]
+    },
+    {
+      "id": "813cd444d57e0d7a",
+      "signature": "813cd444d57e0d7a",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "ニジェールの少数派アラブ系住民、集団追放命令を前に数万人が出国",
+      "summary_ja": "ニジェールの軍事政権による追放命令の期限を前に、数万人のマハミド系アラブ nomads が同国から避難したと報じられている。内務大臣は4月にマハミド系アラブ人の追放を発表し、一部が武装勢力を支援していると主張していた。人権団体はこの違法な命令によって彼らが無国籍になる可能性があると懸念を示している。",
+      "check": {
+        "agreed": [
+          "ニジェールの軍事政権がマハミド系アラブ人に対する追放命令を出したこと",
+          "追放の理由として武装勢力（ジハード主義者）への支持が挙げられていること",
+          "12月31日の期限を前に数万人がニジェールから避難したこと",
+          "人権団体がこの命令を違法とし、無国籍になる懸念を表明していること"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "追放対象となった人々による武装勢力支援の実際の有無",
+          "出国した数万人のその後の移動先や人道状況の詳細"
+        ]
+      },
+      "title": "Tens of thousands of minority Arabs flee Niger ahead of mass expulsion order",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Niger"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-31T05:00:42+00:00",
+      "updated_at": "2026-12-31T09:56:06.960304+00:00",
+      "sources": [
+        {
+          "source": "The Guardian World",
+          "title": "Tens of thousands of minority Arabs flee Niger ahead of mass expulsion order",
+          "url": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order",
+          "published_at": "2026-12-31T05:00:42+00:00"
         }
       ]
     },
@@ -144,7 +267,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-31T01:16:09+00:00",
-      "updated_at": "2026-12-31T01:28:25.667481+00:00",
+      "updated_at": "2026-12-31T09:56:08.062051+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -184,7 +307,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-31T00:45:45+00:00",
-      "updated_at": "2026-12-31T01:28:27.233699+00:00",
+      "updated_at": "2026-12-31T09:56:08.062085+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -226,7 +349,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-30T20:40:36+00:00",
-      "updated_at": "2026-12-31T01:28:28.907237+00:00",
+      "updated_at": "2026-12-31T09:56:08.062101+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -266,47 +389,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-30T19:59:29+00:00",
-      "updated_at": "2026-12-31T01:28:32.976333+00:00",
+      "updated_at": "2026-12-31T09:56:08.062112+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "In Lebanon’s capital, one crisis bleeds into the next",
           "url": "https://www.aljazeera.com/news/2026/12/30/in-lebanons-capital-one-crisis-bleeds-into-the-next?traffic_source=rss",
           "published_at": "2026-12-30T19:59:29+00:00"
-        }
-      ]
-    },
-    {
-      "id": "989e4a973441cd65",
-      "signature": "989e4a973441cd65",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Airstrikes reported across Yemen and Saudi Arabia, and other Mideast news",
-      "source_count": 1,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [
-        "Yemen"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-30T18:58:09+00:00",
-      "updated_at": "2026-12-31T01:28:34.039878+00:00",
-      "sources": [
-        {
-          "source": "Las Vegas Review-Journal",
-          "title": "Airstrikes reported across Yemen and Saudi Arabia, and other Mideast news",
-          "url": "https://www.reviewjournal.com/news/nation-and-world/airstrikes-reported-across-yemen-and-saudi-arabia-and-other-mideast-news-3933126/",
-          "published_at": "2026-12-30T18:58:09+00:00"
         }
       ]
     },
@@ -339,7 +428,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-30T10:49:17+00:00",
-      "updated_at": "2026-12-31T01:28:35.003504+00:00",
+      "updated_at": "2026-12-31T09:56:08.062129+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -385,7 +474,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-30T02:30:36+00:00",
-      "updated_at": "2026-12-31T01:28:35.003546+00:00",
+      "updated_at": "2026-12-31T09:56:08.062140+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -426,7 +515,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-30T02:07:07+00:00",
-      "updated_at": "2026-12-31T01:28:35.003567+00:00",
+      "updated_at": "2026-12-31T09:56:08.062150+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -467,7 +556,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-30T00:01:08+00:00",
-      "updated_at": "2026-12-31T01:28:39.431404+00:00",
+      "updated_at": "2026-12-31T09:56:08.062160+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -508,7 +597,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-29T13:00:27+00:00",
-      "updated_at": "2026-12-31T01:28:39.431443+00:00",
+      "updated_at": "2026-12-31T09:56:08.062170+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -548,7 +637,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-28T07:12:14+00:00",
-      "updated_at": "2026-12-31T01:28:39.431465+00:00",
+      "updated_at": "2026-12-31T09:56:08.062179+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -589,7 +678,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T13:34:38+00:00",
-      "updated_at": "2026-12-31T01:28:39.431485+00:00",
+      "updated_at": "2026-12-31T09:56:08.062189+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -629,7 +718,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T07:27:33+00:00",
-      "updated_at": "2026-12-31T01:28:39.431504+00:00",
+      "updated_at": "2026-12-31T09:56:08.062200+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -671,7 +760,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T00:24:28+00:00",
-      "updated_at": "2026-12-31T01:28:39.431523+00:00",
+      "updated_at": "2026-12-31T09:56:08.062210+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -713,7 +802,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:11:51+00:00",
-      "updated_at": "2026-12-31T01:28:39.431540+00:00",
+      "updated_at": "2026-12-31T09:56:08.062219+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -729,13 +818,20 @@
       "labels": [
         "複数社一致"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "強力な嵐によりカリフォルニア州のローズパレードが前例のない延期を余儀なくされる",
+      "summary_ja": "南カリフォルニアに大雨と危険な強風をもたらすと予想される嵐の影響で、元日恒例のローズパレードの延期が水曜日に発表された。パレードが天候を理由に別の日へ移動されるのは、歴史上初めてのことである。組織委員会によると、延期は1日単位になる可能性があるという。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "強力な嵐の影響により、カリフォルニア州のローズパレードが延期された",
+          "天候を理由としたパレードの延期は歴史上初めてである",
+          "延期が発表されたのは水曜日である",
+          "南カリフォルニアにおいて大雨と危険な強風が予想されている"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "延期された日時の詳細（一部で「1日単位の可能性」と報じられているが、具体的な開催日時は記事内で明確に確定していない）"
+        ]
       },
       "title": "Powerful storm forces unprecedented postponement of California’s Rose Parade",
       "source_count": 3,
@@ -745,7 +841,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-31T00:59:14+00:00",
-      "updated_at": "2026-12-31T01:28:39.431578+00:00",
+      "updated_at": "2026-12-31T09:56:08.062241+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -764,6 +860,147 @@
           "title": "Powerful storm forces unprecedented postponement of California’s Rose Parade",
           "url": "https://www.bangordailynews.com/2026/12/30/nation/powerful-storm-forces-unprecedented-postponement-of-californias-rose-parade/",
           "published_at": "2026-12-30T23:49:21+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9ba2fa22d442a284",
+      "signature": "9ba2fa22d442a284",
+      "labels": [
+        "複数社一致",
+        "食い違いあり"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "カシミールの村で雪崩が発生、多数の安否不明が報じられる",
+      "summary_ja": "インド管理下のカシミール地域で雪崩が発生し、村が埋もれました。複数の報道によると、約60人が巻き込まれ、多数の死者が出ているおそれがあるとされています。数十年ぶりの大雪に見舞われたと伝えられており、救助隊が現地へ向かっていますが、正確な死者数などはまだ確認されていません。",
+      "check": {
+        "agreed": [
+          "カシミール地域で雪崩が発生したこと",
+          "村が雪崩に埋もれたこと",
+          "多数の死者が懸念されていること",
+          "救助活動や現場へのアプローチが試みられていること"
+        ],
+        "discrepancies": [
+          "被害規模について、BBCは具体的な人数に触れず「多数（Dozens）」としている一方、アルジャジーラは「約60人」や「少なくとも60人」と報じている",
+          "被害を受けた村の名称について、アルジャジーラの一部記事ではGG Sheikh村（Gurez地域）と具体的に記載されているが、BBCの概要には記載がない",
+          "オマル・アブドラ氏の発言や「数十年ぶりの大雪」といった詳細な背景情報の有無"
+        ],
+        "unconfirmed": [
+          "最終的な死者数",
+          "雪崩による正確な被災者数"
+        ]
+      },
+      "title": "Dozens feared dead after avalanche buries Kashmir village",
+      "source_count": 2,
+      "regions": [
+        "アジア",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-31T09:34:08+00:00",
+      "updated_at": "2026-12-31T09:56:09.049854+00:00",
+      "sources": [
+        {
+          "source": "BBC Asia",
+          "title": "Dozens feared dead after avalanche buries Kashmir village",
+          "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-31T09:34:08+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "LIVE: About 60 feared dead as avalanche hits India-administered Kashmir",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir?traffic_source=rss",
+          "published_at": "2026-12-31T09:03:59+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Dozens feared dead as avalanche hits India-administered Kashmir’s village",
+          "url": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir?traffic_source=rss",
+          "published_at": "2026-12-31T07:46:48+00:00"
+        }
+      ]
+    },
+    {
+      "id": "657f9e07437e9628",
+      "signature": "657f9e07437e9628",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike",
+      "source_count": 2,
+      "regions": [
+        "アフリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-31T08:06:57+00:00",
+      "updated_at": "2026-12-31T09:56:10.522960+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/al-jazeera-mourns-cameraman-eltayib-hassan-killed-in-sudan-strike?traffic_source=rss",
+          "published_at": "2026-12-31T08:06:57+00:00"
+        },
+        {
+          "source": "BBC Africa",
+          "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+          "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-31T06:32:41+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan",
+          "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
+          "published_at": "2026-12-31T00:40:46+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9bd127c828bcf0c5",
+      "signature": "9bd127c828bcf0c5",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Route 66 inspired songs and road trips. Now it’s being designated as a national historic trail",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-31T02:33:49+00:00",
+      "updated_at": "2026-12-31T09:56:10.522994+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "Route 66 inspired songs and road trips. Now it’s being designated as a national historic trail",
+          "url": "https://www.adn.com/nation-world/2026/12/30/route-66-inspired-songs-and-road-trips-now-its-being-designated-as-a-national-historic-trail/",
+          "published_at": "2026-12-31T02:33:49+00:00"
+        },
+        {
+          "source": "Bangor Daily News",
+          "title": "Fabled Route 66 inspired songs and road trips. Now it’s won designation as a national historic trail",
+          "url": "https://www.bangordailynews.com/2026/12/30/nation/fabled-route-66-inspired-songs-and-road-trips-now-its-won-designation-as-a-national-historic-trail/",
+          "published_at": "2026-12-30T21:14:08+00:00"
         }
       ]
     },
@@ -789,7 +1026,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-30T22:30:00+00:00",
-      "updated_at": "2026-12-31T01:28:39.431605+00:00",
+      "updated_at": "2026-12-31T09:56:10.523010+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -827,7 +1064,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-30T22:26:42+00:00",
-      "updated_at": "2026-12-31T01:28:39.431631+00:00",
+      "updated_at": "2026-12-31T09:56:10.523025+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -865,7 +1102,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-30T20:30:11+00:00",
-      "updated_at": "2026-12-31T01:28:39.431656+00:00",
+      "updated_at": "2026-12-31T09:56:10.523039+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -903,7 +1140,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-30T20:30:00+00:00",
-      "updated_at": "2026-12-31T01:28:39.431678+00:00",
+      "updated_at": "2026-12-31T09:56:10.523051+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -916,158 +1153,6 @@
           "title": "Trump's strike on Cuba should end FIFA 'Peace' Prize once and for all",
           "url": "https://buffalonews.com/sports/professional/fifa/article_83dd493c-c11c-5b74-afc9-d0655e53b55f.html",
           "published_at": "2026-12-30T20:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "762d2450bec0c66a",
-      "signature": "762d2450bec0c66a",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "What will 2027 bring? We make six bold predictions | The Ethical Life podcast",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-30T19:30:00+00:00",
-      "updated_at": "2026-12-31T01:28:39.431697+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "What will 2027 bring? We make six bold predictions | The Ethical Life podcast",
-          "url": "https://www.stltoday.com/opinion/column/article_9802082e-fd29-52b4-ad8f-6285b2f33655.html",
-          "published_at": "2026-12-30T19:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "What will 2027 bring? We make six bold predictions | The Ethical Life podcast",
-          "url": "https://buffalonews.com/opinion/column/article_9d71969f-a3f6-560e-9997-191cabb49773.html",
-          "published_at": "2026-12-30T19:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "cfaef2f2d201b784",
-      "signature": "cfaef2f2d201b784",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "9 sleep trends to watch in 2027",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-30T19:00:10+00:00",
-      "updated_at": "2026-12-31T01:28:39.431716+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "9 sleep trends to watch in 2027",
-          "url": "https://www.stltoday.com/life-entertainment/nation-world/wellness/article_f3b382c9-dee8-574c-b379-308837e520b8.html",
-          "published_at": "2026-12-30T19:00:10+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "9 sleep trends to watch in 2027",
-          "url": "https://buffalonews.com/life-entertainment/nation-world/wellness/article_65cad0cb-a521-5c27-a1fc-d83beace8333.html",
-          "published_at": "2026-12-30T19:00:10+00:00"
-        }
-      ]
-    },
-    {
-      "id": "b225a958f878263a",
-      "signature": "b225a958f878263a",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "China joins global condemnation of US",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-30T18:45:00+00:00",
-      "updated_at": "2026-12-31T01:28:39.431734+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "China joins global condemnation of US",
-          "url": "https://www.stltoday.com/news/nation-world/article_9d7e40e4-06d0-526d-aa2c-434e42e12282.html",
-          "published_at": "2026-12-30T18:45:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "China joins global condemnation of US",
-          "url": "https://buffalonews.com/news/nation-world/article_deaa5edc-304c-51cf-9d24-a13103703557.html",
-          "published_at": "2026-12-30T18:45:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "b8a16e21dfd238aa",
-      "signature": "b8a16e21dfd238aa",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Best LPGA moments of 2026: A mom, a freeze and plenty of Nelly Korda",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-30T18:30:00+00:00",
-      "updated_at": "2026-12-31T01:28:39.431753+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Best LPGA moments of 2026: A mom, a freeze and plenty of Nelly Korda",
-          "url": "https://www.stltoday.com/sports/professional/pga/article_9f65a82b-10af-5459-bffc-95dd6195ba60.html",
-          "published_at": "2026-12-30T18:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Best LPGA moments of 2026: A mom, a freeze and plenty of Nelly Korda",
-          "url": "https://buffalonews.com/sports/professional/pga/article_d0125e8c-896d-5f09-a90e-04f2fb62a931.html",
-          "published_at": "2026-12-30T18:30:00+00:00"
         }
       ]
     },
@@ -1094,7 +1179,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-30T12:21:22+00:00",
-      "updated_at": "2026-12-31T01:28:39.431773+00:00",
+      "updated_at": "2026-12-31T09:56:10.523066+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1133,7 +1218,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-30T11:43:44+00:00",
-      "updated_at": "2026-12-31T01:28:39.431792+00:00",
+      "updated_at": "2026-12-31T09:56:10.523079+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1172,7 +1257,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-30T10:53:25+00:00",
-      "updated_at": "2026-12-31T01:28:39.431816+00:00",
+      "updated_at": "2026-12-31T09:56:10.523097+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1217,7 +1302,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-30T07:34:28+00:00",
-      "updated_at": "2026-12-31T01:28:39.431835+00:00",
+      "updated_at": "2026-12-31T09:56:10.523111+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1255,7 +1340,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-30T06:05:02+00:00",
-      "updated_at": "2026-12-31T01:28:39.431859+00:00",
+      "updated_at": "2026-12-31T09:56:10.523129+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1299,7 +1384,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-29T23:58:34+00:00",
-      "updated_at": "2026-12-31T01:28:39.431879+00:00",
+      "updated_at": "2026-12-31T09:56:10.523143+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1345,7 +1430,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-29T13:00:54+00:00",
-      "updated_at": "2026-12-31T01:28:39.431898+00:00",
+      "updated_at": "2026-12-31T09:56:10.523156+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1383,7 +1468,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-28T19:50:09+00:00",
-      "updated_at": "2026-12-31T01:28:39.431918+00:00",
+      "updated_at": "2026-12-31T09:56:10.523173+00:00",
       "sources": [
         {
           "source": "The Guardian World",
