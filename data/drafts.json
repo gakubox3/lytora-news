@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-31T09:56:10.523177+00:00",
+  "generated_at": "2026-12-31T19:09:31.199778+00:00",
   "api_usage": {
     "date": "2026-12-31",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 35,
+  "count": 38,
   "drafts": [
     {
       "id": "d3097fca94ecafbe",
@@ -44,7 +44,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-28T01:13:42+00:00",
-      "updated_at": "2026-12-31T09:56:05.116117+00:00",
+      "updated_at": "2026-12-31T19:09:31.199102+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -98,7 +98,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T15:19:58+00:00",
-      "updated_at": "2026-12-31T09:56:05.116157+00:00",
+      "updated_at": "2026-12-31T19:09:31.199148+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -111,6 +111,176 @@
           "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
           "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
           "published_at": "2026-12-26T07:15:27+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b4e544ceb050cf4e",
+      "signature": "b4e544ceb050cf4e",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "UN peacekeeping mandate in Lebanon ends",
+      "source_count": 1,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [
+        "Lebanon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-31T18:32:03+00:00",
+      "updated_at": "2026-12-31T19:09:31.199169+00:00",
+      "sources": [
+        {
+          "source": "Las Vegas Review-Journal",
+          "title": "UN peacekeeping mandate in Lebanon ends",
+          "url": "https://www.reviewjournal.com/news/politics-and-government/un-peacekeeping-mandate-in-lebanon-ends-3933526/",
+          "published_at": "2026-12-31T18:32:03+00:00"
+        }
+      ]
+    },
+    {
+      "id": "f34ad09a0a46a925",
+      "signature": "f34ad09a0a46a925",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Pressure piles on Lebanon’s army to confront Hezbollah, keep civil peace",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Lebanon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-31T18:13:52+00:00",
+      "updated_at": "2026-12-31T19:09:31.199187+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Pressure piles on Lebanon’s army to confront Hezbollah, keep civil peace",
+          "url": "https://www.aljazeera.com/news/2026/12/31/pressure-piles-on-lebanons-army-to-confront-hezbollah-keep-civil-peace?traffic_source=rss",
+          "published_at": "2026-12-31T18:13:52+00:00"
+        }
+      ]
+    },
+    {
+      "id": "38f22b24f09de1a3",
+      "signature": "38f22b24f09de1a3",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Across the border in Costa Rica, exiled dissidents fear Nicaragua’s reach",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Nicaragua"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-31T16:33:09+00:00",
+      "updated_at": "2026-12-31T19:09:31.199202+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Across the border in Costa Rica, exiled dissidents fear Nicaragua’s reach",
+          "url": "https://www.aljazeera.com/features/longform/2026/12/31/across-the-border-in-costa-rica-exiled-dissidents-fear-nicaraguas-reach?traffic_source=rss",
+          "published_at": "2026-12-31T16:33:09+00:00"
+        }
+      ]
+    },
+    {
+      "id": "4d4f8b2a23e000bc",
+      "signature": "4d4f8b2a23e000bc",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Australia pushed to lead 2006 Timor-Leste military operation, cabinet papers show",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Timor-Leste"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-31T13:05:51+00:00",
+      "updated_at": "2026-12-31T19:09:31.199219+00:00",
+      "sources": [
+        {
+          "source": "The Guardian World",
+          "title": "Australia pushed to lead 2006 Timor-Leste military operation, cabinet papers show",
+          "url": "https://www.theguardian.com/australia-news/2027/jan/01/john-howard-australia-timor-leste-security-mission",
+          "published_at": "2026-12-31T13:05:51+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b0a48255076e1905",
+      "signature": "b0a48255076e1905",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+      "source_count": 1,
+      "regions": [
+        "ヨーロッパ"
+      ],
+      "countries": [
+        "Georgia"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-31T11:08:35+00:00",
+      "updated_at": "2026-12-31T19:09:31.199252+00:00",
+      "sources": [
+        {
+          "source": "BBC Europe",
+          "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+          "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-31T11:08:35+00:00"
         }
       ]
     },
@@ -144,7 +314,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-31T09:14:17+00:00",
-      "updated_at": "2026-12-31T09:56:05.116172+00:00",
+      "updated_at": "2026-12-31T19:09:31.199272+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -185,7 +355,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-31T08:36:54+00:00",
-      "updated_at": "2026-12-31T09:56:06.036114+00:00",
+      "updated_at": "2026-12-31T19:09:31.199287+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -227,7 +397,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-31T05:00:42+00:00",
-      "updated_at": "2026-12-31T09:56:06.960304+00:00",
+      "updated_at": "2026-12-31T19:09:31.199301+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -267,7 +437,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-31T01:16:09+00:00",
-      "updated_at": "2026-12-31T09:56:08.062051+00:00",
+      "updated_at": "2026-12-31T19:09:31.199314+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -307,7 +477,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-31T00:45:45+00:00",
-      "updated_at": "2026-12-31T09:56:08.062085+00:00",
+      "updated_at": "2026-12-31T19:09:31.199327+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -349,7 +519,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-30T20:40:36+00:00",
-      "updated_at": "2026-12-31T09:56:08.062101+00:00",
+      "updated_at": "2026-12-31T19:09:31.199339+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -389,7 +559,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-30T19:59:29+00:00",
-      "updated_at": "2026-12-31T09:56:08.062112+00:00",
+      "updated_at": "2026-12-31T19:09:31.199352+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -428,7 +598,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-30T10:49:17+00:00",
-      "updated_at": "2026-12-31T09:56:08.062129+00:00",
+      "updated_at": "2026-12-31T19:09:31.199371+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -474,7 +644,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-30T02:30:36+00:00",
-      "updated_at": "2026-12-31T09:56:08.062140+00:00",
+      "updated_at": "2026-12-31T19:09:31.199385+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -515,7 +685,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-30T02:07:07+00:00",
-      "updated_at": "2026-12-31T09:56:08.062150+00:00",
+      "updated_at": "2026-12-31T19:09:31.199398+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -556,7 +726,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-30T00:01:08+00:00",
-      "updated_at": "2026-12-31T09:56:08.062160+00:00",
+      "updated_at": "2026-12-31T19:09:31.199412+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -597,53 +767,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-29T13:00:27+00:00",
-      "updated_at": "2026-12-31T09:56:08.062170+00:00",
+      "updated_at": "2026-12-31T19:09:31.199424+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Lebanon’s second airport brings optimism over potential economic boost",
           "url": "https://www.aljazeera.com/features/2026/12/29/lebanons-second-airport-brings-optimism-over-potential-economic-boost?traffic_source=rss",
           "published_at": "2026-12-29T13:00:27+00:00"
-        }
-      ]
-    },
-    {
-      "id": "4c087c1b8f2e3571",
-      "signature": "4c087c1b8f2e3571",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "レバノン東部のライブ中継中にイスラエルの空爆が発生",
-      "summary_ja": "レバノン東部のナビ・シートにある建物に対し、イスラエルによる空爆が行われた。この空爆により、テレビの生中継が中断される事態となった。現時点では報道内容の照合元が1件のみであるため、他メディアとの詳細な比較は含まれていない。",
-      "check": {
-        "agreed": [
-          "イスラエルによる空爆がレバノン東部の建物に対して行われたこと",
-          "その空爆がテレビの生中継を中断させたこと"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "被害の全容や死傷者の有無",
-          "空爆の具体的な目的や背景"
-        ]
-      },
-      "title": "Israeli air strike interrupts live report in eastern Lebanon",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Lebanon"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-28T07:12:14+00:00",
-      "updated_at": "2026-12-31T09:56:08.062179+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Israeli air strike interrupts live report in eastern Lebanon",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/israeli-air-strike-interrupts-live-report-in-eastern-lebanon?traffic_source=rss",
-          "published_at": "2026-12-28T07:12:14+00:00"
         }
       ]
     },
@@ -678,53 +808,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T13:34:38+00:00",
-      "updated_at": "2026-12-31T09:56:08.062189+00:00",
+      "updated_at": "2026-12-31T19:09:31.199442+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
           "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
           "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-27T13:34:38+00:00"
-        }
-      ]
-    },
-    {
-      "id": "44b71b46700ec5f3",
-      "signature": "44b71b46700ec5f3",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "エクアドルの土砂崩れで少なくとも17人が死亡、ペルーの死者も70人超に",
-      "summary_ja": "エルニーニョ現象に関連した大雨により、ラテンアメリカ各地で気象災害が発生している。エクアドルでは激しい雨による土砂崩れで少なくとも17人が死亡した。一方、ペルーでも泥流災害により死者が73人に増加した。今回のエルニーニョは数十年ぶり、あるいはそれ以上の強力な規模となっている。",
-      "check": {
-        "agreed": [
-          "エルニーニョに関連する気象災害がラテンアメリカで発生している点",
-          "エクアドルで大雨による土砂崩れが発生し、少なくとも17人が死亡した点",
-          "ペルーでも泥流により死者数が70人を超えている点"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "災害の最終的な被害規模や今後の天候への影響について"
-        ]
-      },
-      "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Ecuador"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-26T07:27:33+00:00",
-      "updated_at": "2026-12-31T09:56:08.062200+00:00",
-      "sources": [
-        {
-          "source": "The Guardian World",
-          "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
-          "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
-          "published_at": "2026-12-26T07:27:33+00:00"
         }
       ]
     },
@@ -760,7 +850,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T00:24:28+00:00",
-      "updated_at": "2026-12-31T09:56:08.062210+00:00",
+      "updated_at": "2026-12-31T19:09:31.199455+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -802,7 +892,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:11:51+00:00",
-      "updated_at": "2026-12-31T09:56:08.062219+00:00",
+      "updated_at": "2026-12-31T19:09:31.199467+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -813,53 +903,91 @@
       ]
     },
     {
-      "id": "9ae301c40d2698bb",
-      "signature": "9ae301c40d2698bb",
+      "id": "b3703b9d5e6037c4",
+      "signature": "b3703b9d5e6037c4",
       "labels": [
         "複数社一致"
       ],
-      "check_status": "gemini",
-      "headline_ja": "強力な嵐によりカリフォルニア州のローズパレードが前例のない延期を余儀なくされる",
-      "summary_ja": "南カリフォルニアに大雨と危険な強風をもたらすと予想される嵐の影響で、元日恒例のローズパレードの延期が水曜日に発表された。パレードが天候を理由に別の日へ移動されるのは、歴史上初めてのことである。組織委員会によると、延期は1日単位になる可能性があるという。",
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
       "check": {
-        "agreed": [
-          "強力な嵐の影響により、カリフォルニア州のローズパレードが延期された",
-          "天候を理由としたパレードの延期は歴史上初めてである",
-          "延期が発表されたのは水曜日である",
-          "南カリフォルニアにおいて大雨と危険な強風が予想されている"
-        ],
+        "agreed": [],
         "discrepancies": [],
-        "unconfirmed": [
-          "延期された日時の詳細（一部で「1日単位の可能性」と報じられているが、具体的な開催日時は記事内で明確に確定していない）"
-        ]
+        "unconfirmed": []
       },
-      "title": "Powerful storm forces unprecedented postponement of California’s Rose Parade",
+      "title": "Russia, Ukraine enter 2-day New Year’s ceasefire and swap hundreds more prisoners",
+      "source_count": 3,
+      "regions": [
+        "アメリカ",
+        "ヨーロッパ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-31T18:58:51+00:00",
+      "updated_at": "2026-12-31T19:09:31.199491+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "Russia, Ukraine enter 2-day New Year’s ceasefire and swap hundreds more prisoners",
+          "url": "https://www.adn.com/nation-world/2026/12/31/russia-ukraine-enter-2-day-new-years-ceasefire-and-swap-hundreds-more-prisoners/",
+          "published_at": "2026-12-31T18:58:51+00:00"
+        },
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Russia and Ukraine enter 2-day New Year's ceasefire and swap hundreds more prisoners",
+          "url": "https://www.inquirer.com/news/nation-world/ukraine-russia-new-years-truce-prisoner-exchange-20261231.html",
+          "published_at": "2026-12-31T16:51:15+00:00"
+        },
+        {
+          "source": "BBC Europe",
+          "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-31T14:55:56+00:00"
+        }
+      ]
+    },
+    {
+      "id": "f6c3f45a508526f8",
+      "signature": "f6c3f45a508526f8",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Rose Parade organizers confident of Saturday return after historic delay",
       "source_count": 3,
       "regions": [
         "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-31T00:59:14+00:00",
-      "updated_at": "2026-12-31T09:56:08.062241+00:00",
+      "latest_at": "2026-12-31T18:52:42+00:00",
+      "updated_at": "2026-12-31T19:09:31.199513+00:00",
       "sources": [
         {
-          "source": "Anchorage Daily News",
-          "title": "Powerful storm forces unprecedented postponement of California’s Rose Parade",
-          "url": "https://www.adn.com/nation-world/2026/12/30/powerful-storm-forces-unprecedented-postponement-of-californias-rose-parade/",
-          "published_at": "2026-12-31T00:59:14+00:00"
+          "source": "The Philadelphia Inquirer",
+          "title": "Rose Parade organizers confident of Saturday return after historic delay",
+          "url": "https://www.inquirer.com/news/nation-world/rose-bowl-postponed-january-2-california-extreme-weather-20261231.html",
+          "published_at": "2026-12-31T18:52:42+00:00"
         },
         {
           "source": "Las Vegas Review-Journal",
-          "title": "Powerful storm forces unprecedented postponement of California’s Rose Parade",
-          "url": "https://www.reviewjournal.com/news/nation-and-world/powerful-storm-forces-unprecedented-postponement-of-californias-rose-parade-3933214/",
-          "published_at": "2026-12-31T00:16:47+00:00"
+          "title": "Rose Parade organizers confident of Saturday return after historic delay",
+          "url": "https://www.reviewjournal.com/news/nation-and-world/rose-parade-organizers-confident-of-saturday-return-after-historic-delay-3933516/",
+          "published_at": "2026-12-31T18:09:34+00:00"
         },
         {
           "source": "Bangor Daily News",
-          "title": "Powerful storm forces unprecedented postponement of California’s Rose Parade",
-          "url": "https://www.bangordailynews.com/2026/12/30/nation/powerful-storm-forces-unprecedented-postponement-of-californias-rose-parade/",
-          "published_at": "2026-12-30T23:49:21+00:00"
+          "title": "Rose Parade organizers confident of Saturday return after historic delay",
+          "url": "https://www.bangordailynews.com/2026/12/31/nation/rose-parade-organizers-confident-of-saturday-return-after-historic-delay/",
+          "published_at": "2026-12-31T17:54:01+00:00"
         }
       ]
     },
@@ -890,7 +1018,7 @@
           "雪崩による正確な被災者数"
         ]
       },
-      "title": "Dozens feared dead after avalanche buries Kashmir village",
+      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
       "source_count": 2,
       "regions": [
         "アジア",
@@ -898,14 +1026,14 @@
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-31T09:34:08+00:00",
-      "updated_at": "2026-12-31T09:56:09.049854+00:00",
+      "latest_at": "2026-12-31T17:53:40+00:00",
+      "updated_at": "2026-12-31T19:09:31.199535+00:00",
       "sources": [
         {
           "source": "BBC Asia",
-          "title": "Dozens feared dead after avalanche buries Kashmir village",
+          "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
           "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-31T09:34:08+00:00"
+          "published_at": "2026-12-31T17:53:40+00:00"
         },
         {
           "source": "Al Jazeera English",
@@ -922,8 +1050,8 @@
       ]
     },
     {
-      "id": "657f9e07437e9628",
-      "signature": "657f9e07437e9628",
+      "id": "d853d7e40a9423bc",
+      "signature": "d853d7e40a9423bc",
       "labels": [
         "複数社一致"
       ],
@@ -935,7 +1063,83 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike",
+      "title": "‘Mr. Irrelevant’ hits hardest when it surprises",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-31T17:30:00+00:00",
+      "updated_at": "2026-12-31T19:09:31.199553+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "‘Mr. Irrelevant’ hits hardest when it surprises",
+          "url": "https://www.stltoday.com/life-entertainment/nation-world/movies-tv/article_ecfc10dd-718c-5595-962a-7a466573e71f.html",
+          "published_at": "2026-12-31T17:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "‘Mr. Irrelevant’ hits hardest when it surprises",
+          "url": "https://buffalonews.com/life-entertainment/nation-world/movies-tv/article_c975e594-10c2-55ef-8a42-bc26a369548b.html",
+          "published_at": "2026-12-31T17:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "479e2b3e3e784e0e",
+      "signature": "479e2b3e3e784e0e",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Defiant Netanyahu draws accusations of incitement with campaign against his rival",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-31T16:34:10+00:00",
+      "updated_at": "2026-12-31T19:09:31.199570+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "Defiant Netanyahu draws accusations of incitement with campaign against his rival",
+          "url": "https://www.adn.com/nation-world/2026/12/31/defiant-netanyahu-draws-accusations-of-incitement-with-campaign-against-his-rival/",
+          "published_at": "2026-12-31T16:34:10+00:00"
+        },
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "A defiant Netanyahu draws accusations of incitement with campaign against his rival",
+          "url": "https://www.inquirer.com/news/nation-world/israel-netanyahu-protests-arabs-incitement-20261231.html",
+          "published_at": "2026-12-31T16:33:58+00:00"
+        }
+      ]
+    },
+    {
+      "id": "6cb961fe6cbbb3d9",
+      "signature": "6cb961fe6cbbb3d9",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Al Jazeera staff honour colleague killed in Sudan drone strike",
       "source_count": 2,
       "regions": [
         "アフリカ",
@@ -943,20 +1147,26 @@
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-31T08:06:57+00:00",
-      "updated_at": "2026-12-31T09:56:10.522960+00:00",
+      "latest_at": "2026-12-31T16:12:15+00:00",
+      "updated_at": "2026-12-31T19:09:31.199597+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
-          "title": "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/al-jazeera-mourns-cameraman-eltayib-hassan-killed-in-sudan-strike?traffic_source=rss",
-          "published_at": "2026-12-31T08:06:57+00:00"
+          "title": "Al Jazeera staff honour colleague killed in Sudan drone strike",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss",
+          "published_at": "2026-12-31T16:12:15+00:00"
         },
         {
           "source": "BBC Africa",
           "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
           "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-31T06:32:41+00:00"
+          "published_at": "2026-12-31T10:52:37+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/al-jazeera-mourns-cameraman-eltayib-hassan-killed-in-sudan-strike?traffic_source=rss",
+          "published_at": "2026-12-31T08:06:57+00:00"
         },
         {
           "source": "Al Jazeera English",
@@ -967,8 +1177,8 @@
       ]
     },
     {
-      "id": "9bd127c828bcf0c5",
-      "signature": "9bd127c828bcf0c5",
+      "id": "a8fdcd415316fa24",
+      "signature": "a8fdcd415316fa24",
       "labels": [
         "複数社一致"
       ],
@@ -980,33 +1190,33 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Route 66 inspired songs and road trips. Now it’s being designated as a national historic trail",
+      "title": "Trump signs bill banning Chinese autos from US for at least 15 years, handing win to American automakers",
       "source_count": 2,
       "regions": [
         "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-31T02:33:49+00:00",
-      "updated_at": "2026-12-31T09:56:10.522994+00:00",
+      "latest_at": "2026-12-31T16:06:11+00:00",
+      "updated_at": "2026-12-31T19:09:31.199615+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
-          "title": "Route 66 inspired songs and road trips. Now it’s being designated as a national historic trail",
-          "url": "https://www.adn.com/nation-world/2026/12/30/route-66-inspired-songs-and-road-trips-now-its-being-designated-as-a-national-historic-trail/",
-          "published_at": "2026-12-31T02:33:49+00:00"
+          "title": "Trump signs bill banning Chinese autos from US for at least 15 years, handing win to American automakers",
+          "url": "https://www.adn.com/business-economy/2026/12/31/trump-signs-bill-banning-chinese-autos-from-us-for-at-least-15-years-handing-win-to-american-automakers/",
+          "published_at": "2026-12-31T16:06:11+00:00"
         },
         {
-          "source": "Bangor Daily News",
-          "title": "Fabled Route 66 inspired songs and road trips. Now it’s won designation as a national historic trail",
-          "url": "https://www.bangordailynews.com/2026/12/30/nation/fabled-route-66-inspired-songs-and-road-trips-now-its-won-designation-as-a-national-historic-trail/",
-          "published_at": "2026-12-30T21:14:08+00:00"
+          "source": "Honolulu Star-Advertiser",
+          "title": "Trump signs bill banning Chinese cars from U.S. for 15 years",
+          "url": "https://www.staradvertiser.com/2026/12/31/breaking-news/trump-signs-bill-banning-chinese-cars-from-u-s-for-15-years/",
+          "published_at": "2026-12-31T15:01:00+00:00"
         }
       ]
     },
     {
-      "id": "4fac2daa8380177d",
-      "signature": "4fac2daa8380177d",
+      "id": "d4279d64821de8cf",
+      "signature": "d4279d64821de8cf",
       "labels": [
         "複数社一致"
       ],
@@ -1018,141 +1228,33 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Chicago deep-fried pizza invention turns 50. Here’s how it started",
+      "title": "Scoreboard – December 31, 2026",
       "source_count": 2,
       "regions": [
         "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-30T22:30:00+00:00",
-      "updated_at": "2026-12-31T09:56:10.523010+00:00",
+      "latest_at": "2026-12-31T10:05:20+00:00",
+      "updated_at": "2026-12-31T19:09:31.199636+00:00",
       "sources": [
         {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Chicago deep-fried pizza invention turns 50. Here’s how it started",
-          "url": "https://www.stltoday.com/life-entertainment/nation-world/food-drink/article_d54c4ae8-91dc-5aec-9103-5e889d27efab.html",
-          "published_at": "2026-12-30T22:30:00+00:00"
+          "source": "Honolulu Star-Advertiser",
+          "title": "Scoreboard – December 31, 2026",
+          "url": "https://www.staradvertiser.com/2026/12/31/sports/scoreboard-december-31-2026/",
+          "published_at": "2026-12-31T10:05:20+00:00"
         },
         {
-          "source": "The Buffalo News",
-          "title": "Chicago deep-fried pizza invention turns 50. Here’s how it started",
-          "url": "https://buffalonews.com/life-entertainment/nation-world/food-drink/article_162ddd20-9bbd-5f30-8848-2941a2007b40.html",
-          "published_at": "2026-12-30T22:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "2ae6cb90ba3861dc",
-      "signature": "2ae6cb90ba3861dc",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Report: Staff at Epstein’s New Mexico ranch saw young women coming and going but no red flags",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-30T22:26:42+00:00",
-      "updated_at": "2026-12-31T09:56:10.523025+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "Report: Staff at Epstein’s New Mexico ranch saw young women coming and going but no red flags",
-          "url": "https://www.adn.com/nation-world/2026/12/30/report-staff-at-epsteins-new-mexico-ranch-saw-young-women-coming-and-going-but-no-red-flags/",
-          "published_at": "2026-12-30T22:26:42+00:00"
+          "source": "Honolulu Star-Advertiser",
+          "title": "Television and radio – December 31, 2026",
+          "url": "https://www.staradvertiser.com/2026/12/31/sports/television-and-radio-december-31-2026/",
+          "published_at": "2026-12-31T10:05:12+00:00"
         },
         {
-          "source": "Bangor Daily News",
-          "title": "Staff at Epstein’s New Mexico ranch saw young women but no red flags, report says",
-          "url": "https://www.bangordailynews.com/2026/12/30/nation/staff-at-epsteins-new-mexico-ranch-saw-young-women-but-no-red-flags-report-says/",
-          "published_at": "2026-12-30T21:53:08+00:00"
-        }
-      ]
-    },
-    {
-      "id": "98a04194744b5b8d",
-      "signature": "98a04194744b5b8d",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "From chat to checkout: How Shopify agentic storefronts are changing online shopping",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-30T20:30:11+00:00",
-      "updated_at": "2026-12-31T09:56:10.523039+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "From chat to checkout: How Shopify agentic storefronts are changing online shopping",
-          "url": "https://www.stltoday.com/life-entertainment/nation-world/article_9c517f3f-3ce8-58a4-989d-d8021ddb79a3.html",
-          "published_at": "2026-12-30T20:30:11+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "From chat to checkout: How Shopify agentic storefronts are changing online shopping",
-          "url": "https://buffalonews.com/life-entertainment/nation-world/article_9656e112-f2e1-5c31-8a03-011b32d25ff2.html",
-          "published_at": "2026-12-30T20:30:11+00:00"
-        }
-      ]
-    },
-    {
-      "id": "595d74dc3dda1341",
-      "signature": "595d74dc3dda1341",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Trump's strike on Cuba should end FIFA 'Peace' Prize once and for all",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-30T20:30:00+00:00",
-      "updated_at": "2026-12-31T09:56:10.523051+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "Trump's strike on Cuba should end FIFA 'Peace' Prize once and for all",
-          "url": "https://www.stltoday.com/sports/professional/fifa/article_ec8458a0-21ac-5d56-a155-ee2fb92966c5.html",
-          "published_at": "2026-12-30T20:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "Trump's strike on Cuba should end FIFA 'Peace' Prize once and for all",
-          "url": "https://buffalonews.com/sports/professional/fifa/article_83dd493c-c11c-5b74-afc9-d0655e53b55f.html",
-          "published_at": "2026-12-30T20:30:00+00:00"
+          "source": "The Post and Courier",
+          "title": "Deaths Summary for Thursday, December 31, 2026",
+          "url": "https://www.postandcourier.com/news/obituaries/deaths-summary-for-thursday-december-31-2026/article_346835ef-5cab-45d5-85ec-d71975b0fe78.html",
+          "published_at": "2026-12-31T05:00:00+00:00"
         }
       ]
     },
@@ -1179,7 +1281,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-30T12:21:22+00:00",
-      "updated_at": "2026-12-31T09:56:10.523066+00:00",
+      "updated_at": "2026-12-31T19:09:31.199653+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1218,7 +1320,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-30T11:43:44+00:00",
-      "updated_at": "2026-12-31T09:56:10.523079+00:00",
+      "updated_at": "2026-12-31T19:09:31.199669+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1257,7 +1359,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-30T10:53:25+00:00",
-      "updated_at": "2026-12-31T09:56:10.523097+00:00",
+      "updated_at": "2026-12-31T19:09:31.199689+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1302,7 +1404,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-30T07:34:28+00:00",
-      "updated_at": "2026-12-31T09:56:10.523111+00:00",
+      "updated_at": "2026-12-31T19:09:31.199705+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1340,7 +1442,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-30T06:05:02+00:00",
-      "updated_at": "2026-12-31T09:56:10.523129+00:00",
+      "updated_at": "2026-12-31T19:09:31.199725+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1384,7 +1486,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-29T23:58:34+00:00",
-      "updated_at": "2026-12-31T09:56:10.523143+00:00",
+      "updated_at": "2026-12-31T19:09:31.199741+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1430,7 +1532,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-29T13:00:54+00:00",
-      "updated_at": "2026-12-31T09:56:10.523156+00:00",
+      "updated_at": "2026-12-31T19:09:31.199758+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1468,7 +1570,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-28T19:50:09+00:00",
-      "updated_at": "2026-12-31T09:56:10.523173+00:00",
+      "updated_at": "2026-12-31T19:09:31.199774+00:00",
       "sources": [
         {
           "source": "The Guardian World",
