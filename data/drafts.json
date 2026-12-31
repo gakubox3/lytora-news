@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-30T20:58:44.913885+00:00",
+  "generated_at": "2026-12-31T01:28:39.431922+00:00",
   "api_usage": {
     "date": "2026-12-31",
-    "calls": 5,
+    "calls": 13,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 39,
+  "count": 34,
   "drafts": [
     {
       "id": "d3097fca94ecafbe",
@@ -44,7 +44,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-28T01:13:42+00:00",
-      "updated_at": "2026-12-30T20:58:44.913301+00:00",
+      "updated_at": "2026-12-31T01:28:25.667421+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -98,7 +98,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T15:19:58+00:00",
-      "updated_at": "2026-12-30T20:58:44.913345+00:00",
+      "updated_at": "2026-12-31T01:28:25.667463+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -115,18 +115,106 @@
       ]
     },
     {
-      "id": "e9ab3999183bc781",
-      "signature": "e9ab3999183bc781",
+      "id": "59d4d76fb2c6c4e3",
+      "signature": "59d4d76fb2c6c4e3",
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "モザンビークで30人以上のキリスト教徒が斬首されたと司教が発表",
+      "summary_ja": "モザンビークにおいて、30人以上のキリスト教徒が斬首されたと司教が明らかにしました。一連の最新の攻撃に対して、世界各国から非難の声が寄せられています。これらは提供された報道に基づく内容です。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "モザンビークで30人以上のキリスト教徒が斬首されたと司教が述べている点",
+          "最新の攻撃に対して世界各国から非難が起きている点"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "攻撃の正確な実行犯や背景",
+          "非難を表明した具体的な国名や国際機関"
+        ]
+      },
+      "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+      "source_count": 1,
+      "regions": [
+        "アフリカ"
+      ],
+      "countries": [
+        "Mozambique"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-31T01:16:09+00:00",
+      "updated_at": "2026-12-31T01:28:25.667481+00:00",
+      "sources": [
+        {
+          "source": "BBC Africa",
+          "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+          "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-31T01:16:09+00:00"
+        }
+      ]
+    },
+    {
+      "id": "30ed4f3007bfc82a",
+      "signature": "30ed4f3007bfc82a",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "イスラエルのドローンが北部レバノンのシリア人乗合バスを攻撃",
+      "summary_ja": "北部レバノンにおいて、イスラエルのドローンがシリア人の乗合バスを攻撃したと報じられている。報道によると、当該のバスにはヒズボラ向けの武器が積まれていたとされる。この攻撃により何らかの被害が発生したことが示唆されているが、詳細な人的被害や物的損害の規模については伝えられていない。",
+      "check": {
+        "agreed": [
+          "イスラエルのドローンが北部レバノンでシリア人の乗合バスを攻撃した点",
+          "バスがヒズボラ向けの武器を運んでいたとされている点"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "実際にバスに武器が積まれていたかどうかの客観的な証拠",
+          "攻撃による死傷者や具体的な被害の有無・規模"
+        ]
+      },
+      "title": "Israeli drone strikes Syrian passenger bus in north Lebanon",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Lebanon"
+      ],
+      "priority": true,
+      "latest_at": "2026-12-31T00:45:45+00:00",
+      "updated_at": "2026-12-31T01:28:27.233699+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Israeli drone strikes Syrian passenger bus in north Lebanon",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss",
+          "published_at": "2026-12-31T00:45:45+00:00"
+        }
+      ]
+    },
+    {
+      "id": "e9ab3999183bc781",
+      "signature": "e9ab3999183bc781",
+      "labels": [
+        "単独報道",
+        "食い違いあり"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "イスラエル軍、レバノン北部トリポリを空爆—6月以降初",
+      "summary_ja": "イスラエル軍がレバノン北部のトリポリを攻撃した。この攻撃は6月以降でレバノン北部における初めてのものとなった。イスラエル軍側はヒズボラの武器輸送を標的にしたと主張している。一方、レバノン軍側は現地で武器は見つからなかったと発表している。",
+      "check": {
+        "agreed": [
+          "イスラエル軍によるレバノン北部トリポリへの攻撃があった点",
+          "これが6月以降でレバノン北部における初めての攻撃である点"
+        ],
+        "discrepancies": [
+          "イスラエル軍がヒズボラの武器輸送を狙ったと主張しているのに対し、レバノン軍は武器を発見できなかったと発表している点"
+        ],
+        "unconfirmed": [
+          "実際に武器輸送が存在したのかどうか"
+        ]
       },
       "title": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
       "source_count": 1,
@@ -138,7 +226,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-30T20:40:36+00:00",
-      "updated_at": "2026-12-30T20:58:44.913364+00:00",
+      "updated_at": "2026-12-31T01:28:28.907237+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -154,13 +242,19 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "レバノンの首都ベイルートで続く複合的な危機",
+      "summary_ja": "アリ・ハシェム記者が静かな夜を過ごそうとしていたところ、混乱が発生した。この出来事は、レバノンという国が現在どのような状況に陥っているのかを浮き彫りにした。提供された情報では、具体的な事件の詳細は言及されていない。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "アリ・ハシェムが静かな夜を過ごそうとしていたこと",
+          "レバノンの首都で混乱や危機が発生したこと"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "混乱を引き起こした具体的な出来事や原因",
+          "この危機がもたらした被害や影響の詳細は不明である"
+        ]
       },
       "title": "In Lebanon’s capital, one crisis bleeds into the next",
       "source_count": 1,
@@ -172,7 +266,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-30T19:59:29+00:00",
-      "updated_at": "2026-12-30T20:58:44.913378+00:00",
+      "updated_at": "2026-12-31T01:28:32.976333+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -206,47 +300,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-30T18:58:09+00:00",
-      "updated_at": "2026-12-30T20:58:44.913391+00:00",
+      "updated_at": "2026-12-31T01:28:34.039878+00:00",
       "sources": [
         {
           "source": "Las Vegas Review-Journal",
           "title": "Airstrikes reported across Yemen and Saudi Arabia, and other Mideast news",
           "url": "https://www.reviewjournal.com/news/nation-and-world/airstrikes-reported-across-yemen-and-saudi-arabia-and-other-mideast-news-3933126/",
           "published_at": "2026-12-30T18:58:09+00:00"
-        }
-      ]
-    },
-    {
-      "id": "59d4d76fb2c6c4e3",
-      "signature": "59d4d76fb2c6c4e3",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Bishop says more than 30 Christians beheaded in Mozambique",
-      "source_count": 1,
-      "regions": [
-        "アフリカ"
-      ],
-      "countries": [
-        "Mozambique"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-30T15:35:16+00:00",
-      "updated_at": "2026-12-30T20:58:44.913406+00:00",
-      "sources": [
-        {
-          "source": "BBC Africa",
-          "title": "Bishop says more than 30 Christians beheaded in Mozambique",
-          "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-30T15:35:16+00:00"
         }
       ]
     },
@@ -279,7 +339,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-30T10:49:17+00:00",
-      "updated_at": "2026-12-30T20:58:44.913422+00:00",
+      "updated_at": "2026-12-31T01:28:35.003504+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -325,7 +385,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-30T02:30:36+00:00",
-      "updated_at": "2026-12-30T20:58:44.913437+00:00",
+      "updated_at": "2026-12-31T01:28:35.003546+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -341,13 +401,20 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "11歳の少年にモンゴルの最高仏教指導者の座",
+      "summary_ja": "11歳の少年がモンゴルの最高仏教指導者となった。ダライ・ラマは20th centuryではなく2023年に、その子供をボグド系譜の最新の存在として公に認めたと報じられている。この報道は、同少年に関する継承や認定の経緯について伝えている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "11歳の子供に関する内容である点",
+          "ダライ・ラマがその子供をボグド系譜として公に認めたとされる点",
+          "認定された時期が2023年である点"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "この就任または認定に関する詳細な宗教的・政治的影響",
+          "今後の具体的な活動予定"
+        ]
       },
       "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
       "source_count": 1,
@@ -359,7 +426,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-30T02:07:07+00:00",
-      "updated_at": "2026-12-30T20:58:44.913450+00:00",
+      "updated_at": "2026-12-31T01:28:35.003567+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -400,7 +467,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-30T00:01:08+00:00",
-      "updated_at": "2026-12-30T20:58:44.913460+00:00",
+      "updated_at": "2026-12-31T01:28:39.431404+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -441,7 +508,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-29T13:00:27+00:00",
-      "updated_at": "2026-12-30T20:58:44.913469+00:00",
+      "updated_at": "2026-12-31T01:28:39.431443+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -481,138 +548,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-28T07:12:14+00:00",
-      "updated_at": "2026-12-30T20:58:44.913480+00:00",
+      "updated_at": "2026-12-31T01:28:39.431465+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Israeli air strike interrupts live report in eastern Lebanon",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/israeli-air-strike-interrupts-live-report-in-eastern-lebanon?traffic_source=rss",
           "published_at": "2026-12-28T07:12:14+00:00"
-        }
-      ]
-    },
-    {
-      "id": "d8cbcedbd1d025c1",
-      "signature": "d8cbcedbd1d025c1",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "エクアドルのボート事故、エルニーニョに伴う嵐の中で少なくとも6人が死亡",
-      "summary_ja": "エクアドル・エスメラルダス州でボートが転覆する事故が発生した。エルニーニョに伴う嵐の中で起きたこの事故により、少なくとも6人が死亡した。また、10代の若者を含む3人が依然として行方不明となっている。",
-      "check": {
-        "agreed": [
-          "エクアドルでボート事故が発生したこと",
-          "少なくとも6人が死亡したこと",
-          "エルニーニョに伴う嵐に関連していること",
-          "エスメラルダス州での出来事であること",
-          "3人が行方不明であり、その中には10代の若者が含まれていること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "行方不明となっている3人のその後の安否や捜索活動の進展",
-          "事故の具体的な発生時刻やボートに乗っていた総人数"
-        ]
-      },
-      "title": "Boat accident in Ecuador kills at least six during El Nino-fuelled storms",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Ecuador"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-27T23:11:19+00:00",
-      "updated_at": "2026-12-30T20:58:44.913489+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Boat accident in Ecuador kills at least six during El Nino-fuelled storms",
-          "url": "https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms?traffic_source=rss",
-          "published_at": "2026-12-27T23:11:19+00:00"
-        }
-      ]
-    },
-    {
-      "id": "ed03de86de3127b9",
-      "signature": "ed03de86de3127b9",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "カメルーンのスタジアムでのティアコラ公演前の雑踏事故で20人以上が死亡",
-      "summary_ja": "カメルーンにある会場の入り口付近で人々が押し合いになり、一部の人が転倒して踏みつけられたと目撃者が報じている。この事故により、20人以上が死亡したと伝えられている。具体的な事故の発生状況や死者数については、現時点で得られた情報に基づく内容となっている。",
-      "check": {
-        "agreed": [
-          "カメルーンのスタジアム（会場）で事故が発生したこと",
-          "ティアコラ（Tiakola）のコンサート前であったこと",
-          "入り口付近での押し合いにより、人々が転倒して踏みつけられた（クラッシュが起きた）と目撃者が伝えていること",
-          "20人以上が死亡したこと"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "事故の原因となった混雑の詳しい経緯や主催者側の対応",
-          "負傷者の総数や重傷者の状況"
-        ]
-      },
-      "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-      "source_count": 1,
-      "regions": [
-        "アフリカ"
-      ],
-      "countries": [
-        "Cameroon"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-27T21:55:31+00:00",
-      "updated_at": "2026-12-30T20:58:44.913499+00:00",
-      "sources": [
-        {
-          "source": "BBC Africa",
-          "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-          "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-27T21:55:31+00:00"
-        }
-      ]
-    },
-    {
-      "id": "85cfce51d35b34ea",
-      "signature": "85cfce51d35b34ea",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "フーシ派、イエメンのタイズへ弾道ミサイルとドローン14機を発射",
-      "summary_ja": "Al Jazeera Englishの報道によると、イエメンの包ッ囲された都市タイズに向けて、フーシ派が14発の弾道ミサイルとドローンを発射した。同地では戦闘が激化し続けており、当局がより厳格な保護を求めている。この出来事は2026年12月27日に報じられた。",
-      "check": {
-        "agreed": [
-          "フーシ派がイエメンのタイズに向けて14発の弾道ミサイルとドローンを発射したこと",
-          "タイズにおいて戦闘が激化していること",
-          "当局がより厳格な保護を求めていること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "他のメディアによる同件の報道や被害状況の詳細"
-        ]
-      },
-      "title": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Yemen"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-27T20:37:26+00:00",
-      "updated_at": "2026-12-30T20:58:44.913522+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
-          "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
-          "published_at": "2026-12-27T20:37:26+00:00"
         }
       ]
     },
@@ -647,7 +589,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T13:34:38+00:00",
-      "updated_at": "2026-12-30T20:58:44.913536+00:00",
+      "updated_at": "2026-12-31T01:28:39.431485+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -687,53 +629,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T07:27:33+00:00",
-      "updated_at": "2026-12-30T20:58:44.913547+00:00",
+      "updated_at": "2026-12-31T01:28:39.431504+00:00",
       "sources": [
         {
           "source": "The Guardian World",
           "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
           "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
           "published_at": "2026-12-26T07:27:33+00:00"
-        }
-      ]
-    },
-    {
-      "id": "5d9ad44b96ff0ea2",
-      "signature": "5d9ad44b96ff0ea2",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "ボツワナにある37億年前の大陸核がプレートテクトニクスを書き換えている",
-      "summary_ja": "ボツワナにおいて、37億年前の安定した古い大陸核が割れ始めていることが報じられている。再活性化した断層が従来のプレートテクトニクスの前提に挑戦し、大陸リフトの形成過程についての貴重な知見を地質学者に提供している。2017年4月には、マグニチュード6.5の地震がこの地域を揺るがしたという。この発見は地質学者らに驚きを与え、プレートテクトニクスの仕組みに関する従来の仮説に疑問を投げかけている。",
-      "check": {
-        "agreed": [
-          "ボツワナに37億年前の大陸核が存在すること",
-          "その大陸核に関連してプレートテクトニクスの前提に挑戦するような現象が起きていること",
-          "2017年4月にマグニチュード6.5の地震が発生したこと"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "この大陸核の亀裂が将来的にプレートテクトニクスの理論全体をどのように書き換えることになるのかという詳細な影響"
-        ]
-      },
-      "title": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Botswana"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-23T06:00:25+00:00",
-      "updated_at": "2026-12-30T20:58:44.913558+00:00",
-      "sources": [
-        {
-          "source": "The Guardian World",
-          "title": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
-          "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
-          "published_at": "2026-12-23T06:00:25+00:00"
         }
       ]
     },
@@ -769,7 +671,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T00:24:28+00:00",
-      "updated_at": "2026-12-30T20:58:44.913569+00:00",
+      "updated_at": "2026-12-31T01:28:39.431523+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -811,7 +713,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:11:51+00:00",
-      "updated_at": "2026-12-30T20:58:44.913579+00:00",
+      "updated_at": "2026-12-31T01:28:39.431540+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -822,8 +724,8 @@
       ]
     },
     {
-      "id": "5e4471ff03606e27",
-      "signature": "5e4471ff03606e27",
+      "id": "9ae301c40d2698bb",
+      "signature": "9ae301c40d2698bb",
       "labels": [
         "複数社一致"
       ],
@@ -835,119 +737,109 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "AR-15 bans could fall, but states may still have options. Here’s what to know",
-      "source_count": 7,
+      "title": "Powerful storm forces unprecedented postponement of California’s Rose Parade",
+      "source_count": 3,
       "regions": [
         "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-30T13:00:00+00:00",
-      "updated_at": "2026-12-30T20:58:44.913615+00:00",
+      "latest_at": "2026-12-31T00:59:14+00:00",
+      "updated_at": "2026-12-31T01:28:39.431578+00:00",
       "sources": [
         {
-          "source": "The Oregonian",
-          "title": "AR-15 bans could fall, but states may still have options. Here’s what to know",
-          "url": "https://www.oregonlive.com/nation/2026/12/supreme-court-could-overturn-ar-15-bans-could-states-still-heavily-restrict-the-rifles.html",
-          "published_at": "2026-12-30T13:00:00+00:00"
+          "source": "Anchorage Daily News",
+          "title": "Powerful storm forces unprecedented postponement of California’s Rose Parade",
+          "url": "https://www.adn.com/nation-world/2026/12/30/powerful-storm-forces-unprecedented-postponement-of-californias-rose-parade/",
+          "published_at": "2026-12-31T00:59:14+00:00"
         },
         {
-          "source": "Cleveland.com",
-          "title": "AR-15 bans could fall, but states may still have options. Here’s what to know",
-          "url": "https://www.cleveland.com/news/2026/12/supreme-court-could-overturn-ar-15-bans-could-states-still-heavily-restrict-the-rifles.html",
-          "published_at": "2026-12-30T13:00:00+00:00"
+          "source": "Las Vegas Review-Journal",
+          "title": "Powerful storm forces unprecedented postponement of California’s Rose Parade",
+          "url": "https://www.reviewjournal.com/news/nation-and-world/powerful-storm-forces-unprecedented-postponement-of-californias-rose-parade-3933214/",
+          "published_at": "2026-12-31T00:16:47+00:00"
         },
         {
-          "source": "NJ.com",
-          "title": "AR-15 bans could fall, but states may still have options. Here’s what to know",
-          "url": "https://www.nj.com/news/2026/12/supreme-court-could-overturn-ar-15-bans-could-states-still-heavily-restrict-the-rifles.html",
-          "published_at": "2026-12-30T13:00:00+00:00"
-        },
-        {
-          "source": "MassLive",
-          "title": "AR-15 bans could fall, but states may still have options. Here’s what to know",
-          "url": "https://www.masslive.com/news/2026/12/supreme-court-could-overturn-ar-15-bans-could-states-still-heavily-restrict-the-rifles.html",
-          "published_at": "2026-12-30T13:00:00+00:00"
-        },
-        {
-          "source": "AL.com",
-          "title": "AR-15 bans could fall, but states may still have options. Here’s what to know",
-          "url": "https://www.al.com/news/2026/12/supreme-court-could-overturn-ar-15-bans-could-states-still-heavily-restrict-the-rifles.html",
-          "published_at": "2026-12-30T13:00:00+00:00"
-        },
-        {
-          "source": "Syracuse.com",
-          "title": "AR-15 bans could fall, but states may still have options. Here’s what to know",
-          "url": "https://www.syracuse.com/us-news/2026/12/supreme-court-could-overturn-ar-15-bans-could-states-still-heavily-restrict-the-rifles.html",
-          "published_at": "2026-12-30T13:00:00+00:00"
-        },
-        {
-          "source": "MLive",
-          "title": "AR-15 bans could fall, but states may still have options. Here’s what to know",
-          "url": "https://www.mlive.com/news/2026/12/supreme-court-could-overturn-ar-15-bans-could-states-still-heavily-restrict-the-rifles.html",
-          "published_at": "2026-12-30T13:00:00+00:00"
+          "source": "Bangor Daily News",
+          "title": "Powerful storm forces unprecedented postponement of California’s Rose Parade",
+          "url": "https://www.bangordailynews.com/2026/12/30/nation/powerful-storm-forces-unprecedented-postponement-of-californias-rose-parade/",
+          "published_at": "2026-12-30T23:49:21+00:00"
         }
       ]
     },
     {
-      "id": "acb9911f1d75b7de",
-      "signature": "acb9911f1d75b7de",
+      "id": "4fac2daa8380177d",
+      "signature": "4fac2daa8380177d",
       "labels": [
         "複数社一致"
       ],
-      "check_status": "gemini",
-      "headline_ja": "トランプ大統領、自身のボールルームを解体したい民主党へメッセージ",
-      "summary_ja": "トランプ大統領が、自身のボールルームの解体を目論む民主党に向けてメッセージを発信した。大統領はワシントン・ポスト紙に対し、解体しようとしても「1日叩いたところでへこみすらしないだろう」と語ったという。複数メディアが同一の見出しと概要でこの発言を報じている。",
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
       "check": {
-        "agreed": [
-          "トランプ大統領が自身のボールルームを解体したいと考えている民主党へメッセージを送ったこと",
-          "トランプ大統領がワシントン・ポスト紙に対して「1日叩いたところでへこみすらしないだろう」と述べたこと"
-        ],
+        "agreed": [],
         "discrepancies": [],
-        "unconfirmed": [
-          "ボールルームの具体的な場所や規模",
-          "民主党側の具体的な解体要求の背景や経緯"
-        ]
+        "unconfirmed": []
       },
-      "title": "Trump has a message for Democrats who want to tear down his ballroom",
-      "source_count": 5,
+      "title": "Chicago deep-fried pizza invention turns 50. Here’s how it started",
+      "source_count": 2,
       "regions": [
         "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-30T12:55:00+00:00",
-      "updated_at": "2026-12-30T20:58:44.913641+00:00",
+      "latest_at": "2026-12-30T22:30:00+00:00",
+      "updated_at": "2026-12-31T01:28:39.431605+00:00",
       "sources": [
         {
-          "source": "The Oregonian",
-          "title": "Trump has a message for Democrats who want to tear down his ballroom",
-          "url": "https://www.oregonlive.com/nation/2026/12/trump-has-a-message-for-democrats-who-want-to-tear-down-his-ballroom.html",
-          "published_at": "2026-12-30T12:55:00+00:00"
+          "source": "St. Louis Post-Dispatch",
+          "title": "Chicago deep-fried pizza invention turns 50. Here’s how it started",
+          "url": "https://www.stltoday.com/life-entertainment/nation-world/food-drink/article_d54c4ae8-91dc-5aec-9103-5e889d27efab.html",
+          "published_at": "2026-12-30T22:30:00+00:00"
         },
         {
-          "source": "Cleveland.com",
-          "title": "Trump has a message for Democrats who want to tear down his ballroom",
-          "url": "https://www.cleveland.com/politics/2026/12/trump-has-a-message-for-democrats-who-want-to-tear-down-his-ballroom.html",
-          "published_at": "2026-12-30T12:55:00+00:00"
+          "source": "The Buffalo News",
+          "title": "Chicago deep-fried pizza invention turns 50. Here’s how it started",
+          "url": "https://buffalonews.com/life-entertainment/nation-world/food-drink/article_162ddd20-9bbd-5f30-8848-2941a2007b40.html",
+          "published_at": "2026-12-30T22:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "2ae6cb90ba3861dc",
+      "signature": "2ae6cb90ba3861dc",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Report: Staff at Epstein’s New Mexico ranch saw young women coming and going but no red flags",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-30T22:26:42+00:00",
+      "updated_at": "2026-12-31T01:28:39.431631+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "Report: Staff at Epstein’s New Mexico ranch saw young women coming and going but no red flags",
+          "url": "https://www.adn.com/nation-world/2026/12/30/report-staff-at-epsteins-new-mexico-ranch-saw-young-women-coming-and-going-but-no-red-flags/",
+          "published_at": "2026-12-30T22:26:42+00:00"
         },
         {
-          "source": "NJ.com",
-          "title": "Trump has a message for Democrats who want to tear down his ballroom",
-          "url": "https://www.nj.com/politics/2026/12/trump-has-a-message-for-democrats-who-want-to-tear-down-his-ballroom.html",
-          "published_at": "2026-12-30T12:55:00+00:00"
-        },
-        {
-          "source": "MassLive",
-          "title": "Trump has a message for Democrats who want to tear down his ballroom",
-          "url": "https://www.masslive.com/politics/2026/12/trump-has-a-message-for-democrats-who-want-to-tear-down-his-ballroom.html",
-          "published_at": "2026-12-30T12:55:00+00:00"
-        },
-        {
-          "source": "MLive",
-          "title": "Trump has a message for Democrats who want to tear down his ballroom",
-          "url": "https://www.mlive.com/politics/2026/12/trump-has-a-message-for-democrats-who-want-to-tear-down-his-ballroom.html",
-          "published_at": "2026-12-30T12:55:00+00:00"
+          "source": "Bangor Daily News",
+          "title": "Staff at Epstein’s New Mexico ranch saw young women but no red flags, report says",
+          "url": "https://www.bangordailynews.com/2026/12/30/nation/staff-at-epsteins-new-mexico-ranch-saw-young-women-but-no-red-flags-report-says/",
+          "published_at": "2026-12-30T21:53:08+00:00"
         }
       ]
     },
@@ -973,7 +865,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-30T20:30:11+00:00",
-      "updated_at": "2026-12-30T20:58:44.913657+00:00",
+      "updated_at": "2026-12-31T01:28:39.431656+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1011,7 +903,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-30T20:30:00+00:00",
-      "updated_at": "2026-12-30T20:58:44.913670+00:00",
+      "updated_at": "2026-12-31T01:28:39.431678+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1049,7 +941,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-30T19:30:00+00:00",
-      "updated_at": "2026-12-30T20:58:44.913683+00:00",
+      "updated_at": "2026-12-31T01:28:39.431697+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1087,7 +979,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-30T19:00:10+00:00",
-      "updated_at": "2026-12-30T20:58:44.913697+00:00",
+      "updated_at": "2026-12-31T01:28:39.431716+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1125,7 +1017,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-30T18:45:00+00:00",
-      "updated_at": "2026-12-30T20:58:44.913710+00:00",
+      "updated_at": "2026-12-31T01:28:39.431734+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1163,7 +1055,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-30T18:30:00+00:00",
-      "updated_at": "2026-12-30T20:58:44.913723+00:00",
+      "updated_at": "2026-12-31T01:28:39.431753+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1176,44 +1068,6 @@
           "title": "Best LPGA moments of 2026: A mom, a freeze and plenty of Nelly Korda",
           "url": "https://buffalonews.com/sports/professional/pga/article_d0125e8c-896d-5f09-a90e-04f2fb62a931.html",
           "published_at": "2026-12-30T18:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "9cb76b99a7dafe05",
-      "signature": "9cb76b99a7dafe05",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Snap to pay states $350 million and strengthen teen safety measures on Snapchat",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-30T18:29:11+00:00",
-      "updated_at": "2026-12-30T20:58:44.913738+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "Snap to pay states $350 million and strengthen teen safety measures on Snapchat",
-          "url": "https://www.adn.com/nation-world/2026/12/30/snap-to-pay-states-350-million-and-strengthen-teen-safety-measures-on-snapchat/",
-          "published_at": "2026-12-30T18:29:11+00:00"
-        },
-        {
-          "source": "Los Angeles Times",
-          "title": "Snap Inc., owner of Snapchat, to pay up to $500 million to resolve states' child safety claims",
-          "url": "https://www.latimes.com/california/story/2026-12-30/snap-inc-owner-of-snapchat-to-pay-up-to-500-million-to-resolve-states-child-safety-claims",
-          "published_at": "2026-12-30T15:25:01+00:00"
         }
       ]
     },
@@ -1240,7 +1094,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-30T12:21:22+00:00",
-      "updated_at": "2026-12-30T20:58:44.913752+00:00",
+      "updated_at": "2026-12-31T01:28:39.431773+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1279,7 +1133,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-30T11:43:44+00:00",
-      "updated_at": "2026-12-30T20:58:44.913765+00:00",
+      "updated_at": "2026-12-31T01:28:39.431792+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1318,7 +1172,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-30T10:53:25+00:00",
-      "updated_at": "2026-12-30T20:58:44.913782+00:00",
+      "updated_at": "2026-12-31T01:28:39.431816+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1363,7 +1217,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-30T07:34:28+00:00",
-      "updated_at": "2026-12-30T20:58:44.913796+00:00",
+      "updated_at": "2026-12-31T01:28:39.431835+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1401,7 +1255,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-30T06:05:02+00:00",
-      "updated_at": "2026-12-30T20:58:44.913813+00:00",
+      "updated_at": "2026-12-31T01:28:39.431859+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1445,7 +1299,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-29T23:58:34+00:00",
-      "updated_at": "2026-12-30T20:58:44.913827+00:00",
+      "updated_at": "2026-12-31T01:28:39.431879+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1491,7 +1345,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-29T13:00:54+00:00",
-      "updated_at": "2026-12-30T20:58:44.913841+00:00",
+      "updated_at": "2026-12-31T01:28:39.431898+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1529,7 +1383,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-28T19:50:09+00:00",
-      "updated_at": "2026-12-30T20:58:44.913854+00:00",
+      "updated_at": "2026-12-31T01:28:39.431918+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1542,84 +1396,6 @@
           "title": "Trump: Cuba was ‘a direct threat to our homeland’",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/trump-cuba-was-a-direct-threat-to-our?traffic_source=rss",
           "published_at": "2026-12-28T17:52:55+00:00"
-        }
-      ]
-    },
-    {
-      "id": "1118433b3e8a5bd3",
-      "signature": "1118433b3e8a5bd3",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return",
-      "source_count": 2,
-      "regions": [
-        "アジア",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-27T23:30:10+00:00",
-      "updated_at": "2026-12-30T20:58:44.913868+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return",
-          "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss",
-          "published_at": "2026-12-27T23:30:10+00:00"
-        },
-        {
-          "source": "BBC Asia",
-          "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-          "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-26T16:14:23+00:00"
-        }
-      ]
-    },
-    {
-      "id": "d6f909c7f0878ad6",
-      "signature": "d6f909c7f0878ad6",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "At least 14 elderly people killed in retirement home fire in Brazil",
-      "source_count": 2,
-      "regions": [
-        "世界",
-        "中南米"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-26T12:10:29+00:00",
-      "updated_at": "2026-12-30T20:58:44.913882+00:00",
-      "sources": [
-        {
-          "source": "BBC Latin America",
-          "title": "At least 14 elderly people killed in retirement home fire in Brazil",
-          "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-26T12:10:29+00:00"
-        },
-        {
-          "source": "The Guardian World",
-          "title": "At least 14 die in retirement home fire in Brazil",
-          "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
-          "published_at": "2026-12-26T05:27:33+00:00"
         }
       ]
     }
