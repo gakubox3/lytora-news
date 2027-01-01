@@ -1,156 +1,51 @@
 {
   "project": "LYTORA",
-  "generated_at": "2027-01-01T01:45:52.944587+00:00",
+  "generated_at": "2027-01-01T10:23:22.817861+00:00",
   "api_usage": {
     "date": "2027-01-01",
-    "calls": 15,
+    "calls": 23,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 39,
+  "count": 35,
   "drafts": [
     {
-      "id": "d3097fca94ecafbe",
-      "signature": "d3097fca94ecafbe",
-      "labels": [
-        "複数社一致",
-        "食い違いあり"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "カメルーンのスタジアムでティアコラ氏のコンサート前に群衆事故、21人死亡",
-      "summary_ja": "カメルーンの首都ヤウンデにある軍事スタジアムで、フランスのラッパーであるティアコラ氏のコンサートの入場待ちの際に群衆事故が発生した。この事故により少なくとも21人が死亡し、負傷者も出ている。政府当局者によると、会場の収容能力を超える多くの来場者が押し寄せたという。また、目撃者の証言によれば、数千人が小さな入口から入場しようとしたことが事故につながったと報じられている。",
-      "check": {
-        "agreed": [
-          "カメルーンのスタジアムで群衆事故が発生したこと",
-          "死者数が少なくとも21人であること",
-          "フランスのラッパーであるティアコラ（Tiakola）氏のコンサートに関連するイベントであったこと",
-          "会場が軍事スタジアム（Ngoa-Ekelle military stadium / スタジアム）であったこと",
-          "会場の収容能力を上回る人々が押し寄せ、狭い入口に殺到したことが背景にあること"
-        ],
-        "discrepancies": [
-          "負傷者数について、Guardian Worldが31人と報じている一方、BBC Africaの概要には具体的な負傷者数の記載がない"
-        ],
-        "unconfirmed": [
-          "主催者の拘束に関する詳細やその後の対応（BBC Africaは主催者が拘束されたと報じているが、The Guardian Worldにはその記載がない）"
-        ]
-      },
-      "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
-      "source_count": 2,
-      "regions": [
-        "アフリカ",
-        "世界"
-      ],
-      "countries": [
-        "Cameroon"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-28T01:13:42+00:00",
-      "updated_at": "2027-01-01T01:45:46.772546+00:00",
-      "sources": [
-        {
-          "source": "BBC Africa",
-          "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
-          "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-28T01:13:42+00:00"
-        },
-        {
-          "source": "The Guardian World",
-          "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
-          "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
-          "published_at": "2026-12-27T16:48:23+00:00"
-        }
-      ]
-    },
-    {
-      "id": "10bd2c8b5b23c784",
-      "signature": "10bd2c8b5b23c784",
-      "labels": [
-        "複数社一致",
-        "食い違いあり"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "ボコ・ハラムがチャド軍兵士56人を殺害、ニジェール国境付近で",
-      "summary_ja": "ニジェール国境に近いチャド湖周辺において、過激派組織ボコ・ハラムによる攻撃により、チャド軍兵士56人が死亡したと軍が発表した。この衝突は、西アフリカ諸国におけるジハード主義者による暴力の再興の最中に発生した。ガーディアン紙の報道によれば、この衝突でチャド軍兵士145人が負傷し、軍側はボコ・ハラムの戦闘員200人以上を殺害したとしている。",
-      "check": {
-        "agreed": [
-          "ボコ・ハラムがチャド湖周辺でチャド軍を攻撃したこと",
-          "チャド軍兵士56人が死亡したこと",
-          "西アフリカにおけるジハード主義者の暴力が再興している中で発生したこと"
-        ],
-        "discrepancies": [
-          "負傷者数について、ガーディアン紙は145人と報じているが、BBCアフリカの概要には記載がない",
-          "ボコ・ハラム側の死者数について、ガーディアン紙は200人以上と報じているが、BBCアフリカの概要には記載がない",
-          "公開日時に数時間の差がある（BBCが2026-12-26T15:19:58+00:00、ガーディアンが同日07:15:27+00:00）"
-        ],
-        "unconfirmed": [
-          "攻撃の詳細な発生時刻（ガーディアンでは金曜日の遅くに軍が発表、とある）",
-          "チャド軍側が主張する戦闘員200人殺害の裏付け"
-        ]
-      },
-      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-      "source_count": 2,
-      "regions": [
-        "アフリカ",
-        "世界"
-      ],
-      "countries": [
-        "Cameroon",
-        "Niger"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-26T15:19:58+00:00",
-      "updated_at": "2027-01-01T01:45:46.772590+00:00",
-      "sources": [
-        {
-          "source": "BBC Africa",
-          "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-26T15:19:58+00:00"
-        },
-        {
-          "source": "The Guardian World",
-          "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
-          "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
-          "published_at": "2026-12-26T07:15:27+00:00"
-        }
-      ]
-    },
-    {
-      "id": "b4e544ceb050cf4e",
-      "signature": "b4e544ceb050cf4e",
+      "id": "77f4897fe8d01367",
+      "signature": "77f4897fe8d01367",
       "labels": [
         "単独報道"
       ],
       "check_status": "gemini",
-      "headline_ja": "レバノンにおける国連平和維持活動の任務が終了",
-      "summary_ja": "レバノンにおける国連平和維持部隊（UNIFIL）の任務が終了することが報じられている。同部隊は、活動を段階的に縮小するための1年間の猶予期間が与えられると伝えられている。具体的な縮小プロセスや今後の詳細については明らかにされていない。",
+      "headline_ja": "ジョーダン議員、縮小した共和党を率いてトランプ擁護へ",
+      "summary_ja": "ワシントン発の報道によると、共和党のジム・ジョーダン下院議員（オハイオ州選出）は、これまでカメラの前や委員会室で扇動的な存在感を高めてきた。待望されていた下院共和党トップへの就任を果たした今、自身が率いる共和党議員団をまとめ上げられることを証明しなければならない。",
       "check": {
         "agreed": [
-          "レバノンにおける国連平和維持部隊（UNIFIL）の任務が終了する点",
-          "活動を段階的に縮小するための1年の期間が設けられる点"
+          "ジム・ジョーダン下院議員が下院共和党のトップに就任したこと",
+          "同議員がこれまで委員会等で強い存在感を示してきたこと",
+          "縮小した共和党議員団を率いてトランプ擁護等の役割を担うこと"
         ],
         "discrepancies": [],
         "unconfirmed": [
-          "任務終了の具体的な背景や経緯",
-          "1年の期間を経た後の具体的な撤収計画"
+          "ジョーダン議員が実際に共和党議員団をまとめ上げられるかどうか",
+          "今後のトランプ擁護における具体的な戦略や影響"
         ]
       },
-      "title": "UN peacekeeping mandate in Lebanon ends",
+      "title": "Jordan set to lead diminished GOP in defense of Trump",
       "source_count": 1,
       "regions": [
         "アメリカ"
       ],
       "countries": [
-        "Lebanon"
+        "Jordan"
       ],
       "priority": true,
-      "latest_at": "2026-12-31T18:32:03+00:00",
-      "updated_at": "2027-01-01T01:45:46.772610+00:00",
+      "latest_at": "2027-01-01T07:26:17+00:00",
+      "updated_at": "2027-01-01T10:23:16.093715+00:00",
       "sources": [
         {
-          "source": "Las Vegas Review-Journal",
-          "title": "UN peacekeeping mandate in Lebanon ends",
-          "url": "https://www.reviewjournal.com/news/politics-and-government/un-peacekeeping-mandate-in-lebanon-ends-3933526/",
-          "published_at": "2026-12-31T18:32:03+00:00"
+          "source": "The Buffalo News",
+          "title": "Jordan set to lead diminished GOP in defense of Trump",
+          "url": "https://buffalonews.com/article_bb06f65d-6e59-528d-bd9e-068fc67b3319.html",
+          "published_at": "2027-01-01T07:26:17+00:00"
         }
       ]
     },
@@ -185,7 +80,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-31T18:13:52+00:00",
-      "updated_at": "2027-01-01T01:45:47.626550+00:00",
+      "updated_at": "2027-01-01T10:23:17.084683+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -226,7 +121,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-31T16:33:09+00:00",
-      "updated_at": "2027-01-01T01:45:48.588810+00:00",
+      "updated_at": "2027-01-01T10:23:17.084716+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -268,7 +163,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-31T13:05:51+00:00",
-      "updated_at": "2027-01-01T01:45:49.593381+00:00",
+      "updated_at": "2027-01-01T10:23:17.084731+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -311,7 +206,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-31T11:08:35+00:00",
-      "updated_at": "2027-01-01T01:45:50.911595+00:00",
+      "updated_at": "2027-01-01T10:23:17.084745+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -351,7 +246,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-31T09:14:17+00:00",
-      "updated_at": "2027-01-01T01:45:51.872757+00:00",
+      "updated_at": "2027-01-01T10:23:17.084758+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -392,7 +287,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-31T08:36:54+00:00",
-      "updated_at": "2027-01-01T01:45:51.872797+00:00",
+      "updated_at": "2027-01-01T10:23:17.084769+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -434,7 +329,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-31T05:00:42+00:00",
-      "updated_at": "2027-01-01T01:45:51.872818+00:00",
+      "updated_at": "2027-01-01T10:23:17.084784+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -474,7 +369,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-31T01:16:09+00:00",
-      "updated_at": "2027-01-01T01:45:51.872838+00:00",
+      "updated_at": "2027-01-01T10:23:17.084795+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -514,7 +409,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-31T00:45:45+00:00",
-      "updated_at": "2027-01-01T01:45:51.872858+00:00",
+      "updated_at": "2027-01-01T10:23:17.084805+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -556,7 +451,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-30T20:40:36+00:00",
-      "updated_at": "2027-01-01T01:45:51.872877+00:00",
+      "updated_at": "2027-01-01T10:23:17.084815+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -596,7 +491,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-30T19:59:29+00:00",
-      "updated_at": "2027-01-01T01:45:51.872896+00:00",
+      "updated_at": "2027-01-01T10:23:17.084826+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -635,7 +530,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-30T10:49:17+00:00",
-      "updated_at": "2027-01-01T01:45:51.872924+00:00",
+      "updated_at": "2027-01-01T10:23:17.084844+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -681,7 +576,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-30T02:30:36+00:00",
-      "updated_at": "2027-01-01T01:45:51.872943+00:00",
+      "updated_at": "2027-01-01T10:23:17.084854+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -722,7 +617,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-30T02:07:07+00:00",
-      "updated_at": "2027-01-01T01:45:51.872962+00:00",
+      "updated_at": "2027-01-01T10:23:17.084864+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -763,7 +658,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-30T00:01:08+00:00",
-      "updated_at": "2027-01-01T01:45:51.872980+00:00",
+      "updated_at": "2027-01-01T10:23:17.084873+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -804,7 +699,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-29T13:00:27+00:00",
-      "updated_at": "2027-01-01T01:45:51.872997+00:00",
+      "updated_at": "2027-01-01T10:23:17.084882+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -815,85 +710,86 @@
       ]
     },
     {
-      "id": "e7521846517a255a",
-      "signature": "e7521846517a255a",
+      "id": "cbb85c6b59387fbe",
+      "signature": "cbb85c6b59387fbe",
       "labels": [
         "単独報道"
       ],
       "check_status": "gemini",
-      "headline_ja": "ボリビアでエルニーニョに関連する熱波により13人が死亡と大統領が発表",
-      "summary_ja": "BBC Latin Americaの報道によると、ボリビアでエルニーニョに関連する熱波が発生し、13人が死亡したとロドリゴ・パス大統領が述べたとされている。気温は40度に達した。大統領はこの死者数に対して「深く悲しんでいる」と表明した。今回の情報源は1件のみである。",
+      "headline_ja": "カメルーンのスタジアムで発生したフランス人ラッパーの公演前の群衆事故により少なくとも21人が死亡",
+      "summary_ja": "カメルーンの首都ヤウンデの軍用スタジアムで、フランス・コンゴ出身のラッパー、ティアコラのコンサートに向かうファンが詰めかけました。会場の狭い入口に何千人もの人々が殺到したことで群衆事故が発生しました。この事故により、少なくとも21人が死亡し、31人が負傷したと報じられています。",
       "check": {
         "agreed": [
-          "ボリビアで熱波により13人が死亡したと伝えられている点",
-          "気温が40度に達したとされている点",
-          "ロドリゴ・パス大統領が発言したとされている点"
+          "カメルーンのスタジアムで群衆事故が発生したこと",
+          "フランス人ラッパー（ティアコラ）のコンサートに関連していたこと",
+          "少なくとも21人が死亡、31人が負傷したこと",
+          "会場の狭い入口に何千人もの人が殺到したことが原因とされていること",
+          "場所がヤウンデのスタジアムであること"
         ],
         "discrepancies": [],
         "unconfirmed": [
-          "他のメディアによる裏付けや追加の情報",
-          "被害を受けた具体的な地域や詳細な状況"
+          "事故を引き起こした具体的な警備体制の不備の有無",
+          "主催者や当局による公式な責任の所在"
         ]
       },
-      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+      "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
       "source_count": 1,
       "regions": [
-        "中南米"
+        "世界"
       ],
       "countries": [
-        "Bolivia"
+        "Cameroon"
       ],
       "priority": true,
-      "latest_at": "2026-12-27T13:34:38+00:00",
-      "updated_at": "2027-01-01T01:45:51.873015+00:00",
+      "latest_at": "2026-12-27T16:48:23+00:00",
+      "updated_at": "2027-01-01T10:23:17.084891+00:00",
       "sources": [
         {
-          "source": "BBC Latin America",
-          "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
-          "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-27T13:34:38+00:00"
+          "source": "The Guardian World",
+          "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+          "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+          "published_at": "2026-12-27T16:48:23+00:00"
         }
       ]
     },
     {
-      "id": "3a3b425a43ac2878",
-      "signature": "3a3b425a43ac2878",
+      "id": "9f988cf110e9f35f",
+      "signature": "9f988cf110e9f35f",
       "labels": [
         "単独報道"
       ],
       "check_status": "gemini",
-      "headline_ja": "ジョージアの代理出産禁止により、カップルが胚の救出を急ぐ",
-      "summary_ja": "12月上旬より、ジョージア国内で代理出産の組織化や代理母の募集を行うことが犯罪となり、最長6年の禁錮刑が科されることになった。この法的変更を受け、現地で代理出産を進めていたカップルたちが自身の胚を救い出すための対応に追われている。",
+      "headline_ja": "ボコ・ハラムがチャド軍兵士56人を殺害、ジハーディストの暴力が急増する中",
+      "summary_ja": "チャド軍によると、チャド湖地域でボコ・ハラム武装勢力が軍のパトロール隊を襲撃し、兵士56人が死亡、145人が負傷した。この衝突は金曜日の遅くに発表され、その前日の出来事であるとされている。軍側は、この衝突でジハーディストグループの戦闘員200人以上を殺害したと主張している。この大きな犠牲は、ナイジェリアやカメルーンなどにまたがるチャド湖周辺でのジハーディストによる攻撃の再燃の中で発生した。",
       "check": {
         "agreed": [
-          "ジョージアにおいて代理出産の組織化や代理母の募集が犯罪となったこと",
-          "罰則として最長6年の禁錮刑が科されること",
-          "施行時期が12月上旬であること",
-          "この規制によりカップルが胚の救出を急ぐ事態となっていること"
+          "ボコ・ハラムがチャド湖地域で軍に対する攻撃を行ったこと",
+          "チャド軍兵士56人が死亡したこと",
+          "多数の負傷者が出たこと"
         ],
         "discrepancies": [],
         "unconfirmed": [
-          "実際に刑事訴追された人数や事例の詳細",
-          "国外への胚の移送成功率や具体的な救出手段の全体像"
+          "軍側が主張する戦闘員200人以上の死亡の正確性",
+          "負傷者145人のその後の容体や詳細"
         ]
       },
-      "title": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
+      "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
       "source_count": 1,
       "regions": [
-        "ヨーロッパ"
+        "世界"
       ],
       "countries": [
-        "Georgia"
+        "Cameroon"
       ],
       "priority": true,
-      "latest_at": "2026-12-23T00:24:28+00:00",
-      "updated_at": "2027-01-01T01:45:51.873035+00:00",
+      "latest_at": "2026-12-26T07:15:27+00:00",
+      "updated_at": "2027-01-01T10:23:18.268965+00:00",
       "sources": [
         {
-          "source": "BBC Europe",
-          "title": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
-          "url": "https://www.bbc.co.uk/news/articles/cw7727lxj6v6o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-23T00:24:28+00:00"
+          "source": "The Guardian World",
+          "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+          "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+          "published_at": "2026-12-26T07:15:27+00:00"
         }
       ]
     },
@@ -929,7 +825,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:11:51+00:00",
-      "updated_at": "2027-01-01T01:45:51.873054+00:00",
+      "updated_at": "2027-01-01T10:23:19.338949+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -940,62 +836,164 @@
       ]
     },
     {
-      "id": "b3703b9d5e6037c4",
-      "signature": "b3703b9d5e6037c4",
+      "id": "51ba3bcb03bf8b2a",
+      "signature": "51ba3bcb03bf8b2a",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "トランプ氏、キューバに取り残されたアメリカ人の救出に向け作業中と発言",
+      "summary_ja": "アメリカによるキューバの海軍造船所への攻撃以降、同国への商業便が混乱している。ドナルド・トランプ氏はNBCニュースに対し、取り残されたアメリカ人をキューバから出国させるために政権が取り組んでいると述べた。また、国務省はアメリカ人の安全が「これ以上の優先事項はない」としている。一方、ラウル・カストロ前国家評議会議長は、米国の攻撃以降では初となる声明で、キューバはすべての障害を克服できると述べたと報じられている。",
+      "check": {
+        "agreed": [
+          "トランプ氏がキューバに取り残されたアメリカ人の救出・出国に向けて動いていると述べたこと",
+          "キューバへの商業便が混乱していること",
+          "ラウル・カストロ前国家評議会議長が声明を出したこと"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "キューバにおける取り残されたアメリカ人の正確な人数や具体的な救出の手順",
+          "ラウル・カストロ前国家評議会議長の声明が出された正確な日時や詳細な発言の全体像"
+        ]
+      },
+      "title": "US working to get stranded Americans out of Cuba, Trump says",
+      "source_count": 2,
+      "regions": [
+        "世界",
+        "中南米"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2027-01-01T10:08:20+00:00",
+      "updated_at": "2027-01-01T10:23:19.338984+00:00",
+      "sources": [
+        {
+          "source": "BBC Latin America",
+          "title": "US working to get stranded Americans out of Cuba, Trump says",
+          "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2027-01-01T10:08:20+00:00"
+        },
+        {
+          "source": "The Guardian World",
+          "title": "Trump says US working to get stranded Americans out of Cuba",
+          "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
+          "published_at": "2026-12-31T20:27:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "978f589507739dc8",
+      "signature": "978f589507739dc8",
       "labels": [
         "複数社一致",
         "食い違いあり"
       ],
       "check_status": "gemini",
-      "headline_ja": "ロシアとウクライナが新年を前に2日間の停戦に入り、大規模な捕虜交換を実施",
-      "summary_ja": "ロシアとウクライナの間で48時間の新年停戦が開始された。両国はこれに合わせて多数の捕虜交換も行った。停戦をめぐっては、双方から違反の主張や死者の発生が伝えられているものの、おおむね維持されていると報じられている。また、クリスマスに続く今回の停戦に加え、1月6日から8日にも正教会のクリスマスに向けた第3のホリデー停戦が予定されている。",
+      "headline_ja": "カシミールの村で雪崩が発生し、多数の死者・行方不明者",
+      "summary_ja": "インド管理下のカシミール地方の遠隔地の村やグルズ渓谷において、大規模な雪崩が発生した。複数の報道機関によると、多くの人々が埋まり、捜索・救助活動が行われている。死者数や行方不明者の見積もりについては、報道や時間経過によって変動が見られる。また、記録的な大雪が影響していると伝えられている。",
       "check": {
         "agreed": [
-          "ロシアとウクライナの間で2日間（48時間）の新年停戦に入ったこと",
-          "大規模な捕虜交換が行われたこと"
+          "カシミール地方の村（または渓谷）で雪崩が発生したこと",
+          "多数の死者や行方不明者が発生していること",
+          "現地で捜索・救助活動が行われていること"
         ],
         "discrepancies": [
-          "BBC Europeではウクライナ側が初日に3人の死亡を報告したと伝えているが、他の媒体ではその詳細な数字に触れていない"
+          "死者数・被害者数（BBCの報道では31人以上または40人以上、アルジャジーラの報道では約60人が死亡または埋まったと伝えられている）",
+          "発生および報道の日時（2026年12月31日から2027年1月1日にかけて報じられている）"
         ],
         "unconfirmed": [
-          "停戦違反に関する双方の主張の正確な規模や実態",
-          "交換された捕虜の具体的な総人数"
+          "最終的な正確な死者数および行方不明者数",
+          "今後の救助活動による被害規模の拡大予測の確実性"
         ]
       },
-      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-      "source_count": 3,
+      "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
+      "source_count": 2,
       "regions": [
-        "アメリカ",
-        "ヨーロッパ"
+        "アジア",
+        "世界"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-31T20:15:31+00:00",
-      "updated_at": "2027-01-01T01:45:51.873088+00:00",
+      "latest_at": "2027-01-01T10:06:43+00:00",
+      "updated_at": "2027-01-01T10:23:20.340621+00:00",
       "sources": [
         {
-          "source": "BBC Europe",
-          "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-31T20:15:31+00:00"
+          "source": "BBC Asia",
+          "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
+          "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2027-01-01T10:06:43+00:00"
         },
         {
-          "source": "Anchorage Daily News",
-          "title": "Russia, Ukraine enter 2-day New Year’s ceasefire and swap hundreds more prisoners",
-          "url": "https://www.adn.com/nation-world/2026/12/31/russia-ukraine-enter-2-day-new-years-ceasefire-and-swap-hundreds-more-prisoners/",
-          "published_at": "2026-12-31T18:58:51+00:00"
+          "source": "BBC Asia",
+          "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+          "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-31T17:53:40+00:00"
         },
         {
-          "source": "The Philadelphia Inquirer",
-          "title": "Russia and Ukraine enter 2-day New Year's ceasefire and swap hundreds more prisoners",
-          "url": "https://www.inquirer.com/news/nation-world/ukraine-russia-new-years-truce-prisoner-exchange-20261231.html",
-          "published_at": "2026-12-31T16:51:15+00:00"
+          "source": "Al Jazeera English",
+          "title": "LIVE: About 60 feared dead as avalanche hits India-administered Kashmir",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir?traffic_source=rss",
+          "published_at": "2026-12-31T09:03:59+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Dozens feared dead as avalanche hits India-administered Kashmir’s village",
+          "url": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir?traffic_source=rss",
+          "published_at": "2026-12-31T07:46:48+00:00"
         }
       ]
     },
     {
-      "id": "f6c3f45a508526f8",
-      "signature": "f6c3f45a508526f8",
+      "id": "1be8ba598aaef6cf",
+      "signature": "1be8ba598aaef6cf",
+      "labels": [
+        "複数社一致",
+        "食い違いあり"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "2026年に失った人々を追悼する各メディアの報道",
+      "summary_ja": "The Philadelphia Inquirer紙は、ボブ・ブーン氏やノラ・ムチャニック氏、フランク・P・オリヴィエリ氏など、2026年にフィラデルフィアで影響を与え亡くなった人々を追悼している。Bangor Daily News紙は、ホットドッグ業者から裁判官になった人物やキリスト教セクトのメンバー、マスタードの相続人、民権指導者、ファーストレスポンダーなど、2026年にメイン州で亡くなった著名な人々を振り返っている。両紙ともに、2027年1月1日付で2026年に死去した地域ゆかりの人物らを回顧する記事を報じている。",
+      "check": {
+        "agreed": [
+          "2026年に亡くなった地域ゆかりの人物や故人を回顧・追悼する内容である点",
+          "公開日が2027年1月1日である点"
+        ],
+        "discrepancies": [
+          "追悼の対象地域が異なる（フィラデルフィアとメイン州）",
+          "取り上げられている具体的な人物や職業が異なる"
+        ],
+        "unconfirmed": [
+          "それぞれの地域で他にもどのような人物が追悼の対象となっているか",
+          "記事で言及された人物の具体的な死因や詳細な背景"
+        ]
+      },
+      "title": "Remembering those Philly lost in 2026",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2027-01-01T10:01:00+00:00",
+      "updated_at": "2027-01-01T10:23:21.554221+00:00",
+      "sources": [
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Remembering those Philly lost in 2026",
+          "url": "https://www.inquirer.com/obituaries/philadelphia-deaths-2026-in-memoriam-20270101.html",
+          "published_at": "2027-01-01T10:01:00+00:00"
+        },
+        {
+          "source": "Bangor Daily News",
+          "title": "The notable Mainers we lost in 2026",
+          "url": "https://www.bangordailynews.com/2027/01/01/state/state-culture/maine-notable-deaths-2026-obituaries-joam40zk0w/",
+          "published_at": "2027-01-01T06:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "7a24a6216aa9ffd8",
+      "signature": "7a24a6216aa9ffd8",
       "labels": [
         "複数社一致"
       ],
@@ -1007,33 +1005,66 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Rose Parade organizers confident of Saturday return after historic delay",
-      "source_count": 3,
+      "title": "Trump signs bill to improve access to Katahdin Woods and Waters",
+      "source_count": 2,
       "regions": [
         "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-31T18:52:42+00:00",
-      "updated_at": "2027-01-01T01:45:52.944197+00:00",
+      "latest_at": "2027-01-01T09:00:00+00:00",
+      "updated_at": "2027-01-01T10:23:22.817669+00:00",
       "sources": [
         {
-          "source": "The Philadelphia Inquirer",
-          "title": "Rose Parade organizers confident of Saturday return after historic delay",
-          "url": "https://www.inquirer.com/news/nation-world/rose-bowl-postponed-january-2-california-extreme-weather-20261231.html",
-          "published_at": "2026-12-31T18:52:42+00:00"
-        },
-        {
-          "source": "Las Vegas Review-Journal",
-          "title": "Rose Parade organizers confident of Saturday return after historic delay",
-          "url": "https://www.reviewjournal.com/news/nation-and-world/rose-parade-organizers-confident-of-saturday-return-after-historic-delay-3933516/",
-          "published_at": "2026-12-31T18:09:34+00:00"
+          "source": "Portland Press Herald",
+          "title": "Trump signs bill to improve access to Katahdin Woods and Waters",
+          "url": "https://www.pressherald.com/2027/01/01/trump-signs-bill-to-improve-access-to-katahdin-woods-and-waters/",
+          "published_at": "2027-01-01T09:00:00+00:00"
         },
         {
           "source": "Bangor Daily News",
-          "title": "Rose Parade organizers confident of Saturday return after historic delay",
-          "url": "https://www.bangordailynews.com/2026/12/31/nation/rose-parade-organizers-confident-of-saturday-return-after-historic-delay/",
-          "published_at": "2026-12-31T17:54:01+00:00"
+          "title": "Donald Trump signs bill to expand North Woods national monument access",
+          "url": "https://www.bangordailynews.com/2026/12/31/politics/washington/donald-trump-signs-bill-expand-maine-north-woods-national-monument-access/",
+          "published_at": "2026-12-31T21:02:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "6557efe79a3a0e87",
+      "signature": "6557efe79a3a0e87",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "U.S. strikes threaten China's partnership with Cuba",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
+        "中南米"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2027-01-01T07:26:20+00:00",
+      "updated_at": "2027-01-01T10:23:22.817703+00:00",
+      "sources": [
+        {
+          "source": "The Buffalo News",
+          "title": "U.S. strikes threaten China's partnership with Cuba",
+          "url": "https://buffalonews.com/article_39e10639-77e8-51b2-bb03-de5672048739.html",
+          "published_at": "2027-01-01T07:26:20+00:00"
+        },
+        {
+          "source": "BBC Latin America",
+          "title": "How is China reacting to US strikes on Cuba?",
+          "url": "https://www.bbc.co.uk/news/videos/c61kkj8rkx1zo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-29T12:16:21+00:00"
         }
       ]
     },
@@ -1059,7 +1090,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2027-01-01T00:17:15+00:00",
-      "updated_at": "2027-01-01T01:45:52.944240+00:00",
+      "updated_at": "2027-01-01T10:23:22.817720+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1076,8 +1107,8 @@
       ]
     },
     {
-      "id": "42c79da76f21dbec",
-      "signature": "42c79da76f21dbec",
+      "id": "30f1a1e7e0933b7c",
+      "signature": "30f1a1e7e0933b7c",
       "labels": [
         "複数社一致"
       ],
@@ -1089,7 +1120,7 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Iran war live: Tehran warns of ‘immediate’ response as Trump mulls strikes",
+      "title": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
       "source_count": 2,
       "regions": [
         "アメリカ",
@@ -1097,59 +1128,20 @@
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2027-01-01T00:00:00+00:00",
-      "updated_at": "2027-01-01T01:45:52.944269+00:00",
+      "latest_at": "2026-12-31T22:27:48+00:00",
+      "updated_at": "2027-01-01T10:23:22.817734+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
-          "title": "Iran war live: Tehran warns of ‘immediate’ response as Trump mulls strikes",
-          "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss",
-          "published_at": "2027-01-01T00:00:00+00:00"
+          "title": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
+          "url": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss",
+          "published_at": "2026-12-31T22:27:48+00:00"
         },
         {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Iran warns it is ready for return to war as Trump considers resuming strikes",
-          "url": "https://www.staradvertiser.com/2026/12/31/breaking-news/iran-warns-it-is-ready-for-return-to-war-as-trump-considers-resuming-strikes/",
-          "published_at": "2026-12-31T15:25:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "51ba3bcb03bf8b2a",
-      "signature": "51ba3bcb03bf8b2a",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Trump says US working to get stranded Americans out of Cuba",
-      "source_count": 2,
-      "regions": [
-        "世界",
-        "中南米"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-31T21:46:27+00:00",
-      "updated_at": "2027-01-01T01:45:52.944297+00:00",
-      "sources": [
-        {
-          "source": "BBC Latin America",
-          "title": "Trump says US working to get stranded Americans out of Cuba",
-          "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-31T21:46:27+00:00"
-        },
-        {
-          "source": "The Guardian World",
-          "title": "Trump says US working to get stranded Americans out of Cuba",
-          "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
-          "published_at": "2026-12-31T20:27:00+00:00"
+          "source": "The Philadelphia Inquirer",
+          "title": "Trump says EPA’s Lee Zeldin will serve as acting U.S. ambassador to the U.N., replacing Mike Waltz",
+          "url": "https://www.inquirer.com/news/nation-world/trump-lee-zeldin-un-ambassador-20261231.html",
+          "published_at": "2026-12-31T21:51:44+00:00"
         }
       ]
     },
@@ -1176,7 +1168,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-31T21:17:56+00:00",
-      "updated_at": "2027-01-01T01:45:52.944345+00:00",
+      "updated_at": "2027-01-01T10:23:22.817760+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1211,178 +1203,6 @@
       ]
     },
     {
-      "id": "9ba2fa22d442a284",
-      "signature": "9ba2fa22d442a284",
-      "labels": [
-        "複数社一致",
-        "食い違いあり"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "カシミールの村で雪崩が発生、多数の安否不明が報じられる",
-      "summary_ja": "インド管理下のカシミール地域で雪崩が発生し、村が埋もれました。複数の報道によると、約60人が巻き込まれ、多数の死者が出ているおそれがあるとされています。数十年ぶりの大雪に見舞われたと伝えられており、救助隊が現地へ向かっていますが、正確な死者数などはまだ確認されていません。",
-      "check": {
-        "agreed": [
-          "カシミール地域で雪崩が発生したこと",
-          "村が雪崩に埋もれたこと",
-          "多数の死者が懸念されていること",
-          "救助活動や現場へのアプローチが試みられていること"
-        ],
-        "discrepancies": [
-          "被害規模について、BBCは具体的な人数に触れず「多数（Dozens）」としている一方、アルジャジーラは「約60人」や「少なくとも60人」と報じている",
-          "被害を受けた村の名称について、アルジャジーラの一部記事ではGG Sheikh村（Gurez地域）と具体的に記載されているが、BBCの概要には記載がない",
-          "オマル・アブドラ氏の発言や「数十年ぶりの大雪」といった詳細な背景情報の有無"
-        ],
-        "unconfirmed": [
-          "最終的な死者数",
-          "雪崩による正確な被災者数"
-        ]
-      },
-      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-      "source_count": 2,
-      "regions": [
-        "アジア",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-31T17:53:40+00:00",
-      "updated_at": "2027-01-01T01:45:52.944378+00:00",
-      "sources": [
-        {
-          "source": "BBC Asia",
-          "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-          "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-31T17:53:40+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "LIVE: About 60 feared dead as avalanche hits India-administered Kashmir",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir?traffic_source=rss",
-          "published_at": "2026-12-31T09:03:59+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Dozens feared dead as avalanche hits India-administered Kashmir’s village",
-          "url": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir?traffic_source=rss",
-          "published_at": "2026-12-31T07:46:48+00:00"
-        }
-      ]
-    },
-    {
-      "id": "d853d7e40a9423bc",
-      "signature": "d853d7e40a9423bc",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "‘Mr. Irrelevant’ hits hardest when it surprises",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-31T17:30:00+00:00",
-      "updated_at": "2027-01-01T01:45:52.944402+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "‘Mr. Irrelevant’ hits hardest when it surprises",
-          "url": "https://www.stltoday.com/life-entertainment/nation-world/movies-tv/article_ecfc10dd-718c-5595-962a-7a466573e71f.html",
-          "published_at": "2026-12-31T17:30:00+00:00"
-        },
-        {
-          "source": "The Buffalo News",
-          "title": "‘Mr. Irrelevant’ hits hardest when it surprises",
-          "url": "https://buffalonews.com/life-entertainment/nation-world/movies-tv/article_c975e594-10c2-55ef-8a42-bc26a369548b.html",
-          "published_at": "2026-12-31T17:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "479e2b3e3e784e0e",
-      "signature": "479e2b3e3e784e0e",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Defiant Netanyahu draws accusations of incitement with campaign against his rival",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-31T16:34:10+00:00",
-      "updated_at": "2027-01-01T01:45:52.944422+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "Defiant Netanyahu draws accusations of incitement with campaign against his rival",
-          "url": "https://www.adn.com/nation-world/2026/12/31/defiant-netanyahu-draws-accusations-of-incitement-with-campaign-against-his-rival/",
-          "published_at": "2026-12-31T16:34:10+00:00"
-        },
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "A defiant Netanyahu draws accusations of incitement with campaign against his rival",
-          "url": "https://www.inquirer.com/news/nation-world/israel-netanyahu-protests-arabs-incitement-20261231.html",
-          "published_at": "2026-12-31T16:33:58+00:00"
-        }
-      ]
-    },
-    {
-      "id": "a8fdcd415316fa24",
-      "signature": "a8fdcd415316fa24",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Trump signs bill banning Chinese autos from US for at least 15 years, handing win to American automakers",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-31T16:06:11+00:00",
-      "updated_at": "2027-01-01T01:45:52.944441+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "Trump signs bill banning Chinese autos from US for at least 15 years, handing win to American automakers",
-          "url": "https://www.adn.com/business-economy/2026/12/31/trump-signs-bill-banning-chinese-autos-from-us-for-at-least-15-years-handing-win-to-american-automakers/",
-          "published_at": "2026-12-31T16:06:11+00:00"
-        },
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Trump signs bill banning Chinese cars from U.S. for 15 years",
-          "url": "https://www.staradvertiser.com/2026/12/31/breaking-news/trump-signs-bill-banning-chinese-cars-from-u-s-for-15-years/",
-          "published_at": "2026-12-31T15:01:00+00:00"
-        }
-      ]
-    },
-    {
       "id": "1224acca89b02ec9",
       "signature": "1224acca89b02ec9",
       "labels": [
@@ -1405,7 +1225,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-30T12:21:22+00:00",
-      "updated_at": "2027-01-01T01:45:52.944462+00:00",
+      "updated_at": "2027-01-01T10:23:22.817775+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1444,7 +1264,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-30T11:43:44+00:00",
-      "updated_at": "2027-01-01T01:45:52.944481+00:00",
+      "updated_at": "2027-01-01T10:23:22.817787+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1483,7 +1303,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-30T10:53:25+00:00",
-      "updated_at": "2027-01-01T01:45:52.944506+00:00",
+      "updated_at": "2027-01-01T10:23:22.817804+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1528,7 +1348,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-30T07:34:28+00:00",
-      "updated_at": "2027-01-01T01:45:52.944525+00:00",
+      "updated_at": "2027-01-01T10:23:22.817817+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1566,7 +1386,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-30T06:05:02+00:00",
-      "updated_at": "2027-01-01T01:45:52.944543+00:00",
+      "updated_at": "2027-01-01T10:23:22.817830+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1604,7 +1424,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-29T23:58:34+00:00",
-      "updated_at": "2027-01-01T01:45:52.944561+00:00",
+      "updated_at": "2027-01-01T10:23:22.817843+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1650,7 +1470,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-29T13:00:54+00:00",
-      "updated_at": "2027-01-01T01:45:52.944580+00:00",
+      "updated_at": "2027-01-01T10:23:22.817856+00:00",
       "sources": [
         {
           "source": "The Guardian World",
