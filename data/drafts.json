@@ -1,13 +1,81 @@
 {
   "project": "LYTORA",
-  "generated_at": "2027-01-01T10:23:22.817861+00:00",
+  "generated_at": "2027-01-01T19:09:39.789018+00:00",
   "api_usage": {
     "date": "2027-01-01",
-    "calls": 23,
+    "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 35,
+  "count": 39,
   "drafts": [
+    {
+      "id": "fb417c8b9ed97522",
+      "signature": "fb417c8b9ed97522",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Yemen"
+      ],
+      "priority": true,
+      "latest_at": "2027-01-01T18:19:04+00:00",
+      "updated_at": "2027-01-01T19:09:39.788449+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
+          "url": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss",
+          "published_at": "2027-01-01T18:19:04+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8bb916a48fd52d8b",
+      "signature": "8bb916a48fd52d8b",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "No. 1 Georgia eyes end to CFP drought vs. BYU in Peach Bowl",
+      "source_count": 1,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [
+        "Georgia"
+      ],
+      "priority": true,
+      "latest_at": "2027-01-01T18:00:00+00:00",
+      "updated_at": "2027-01-01T19:09:39.788482+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "No. 1 Georgia eyes end to CFP drought vs. BYU in Peach Bowl",
+          "url": "https://www.stltoday.com/sports/college/football/article_f3eef141-b53a-53eb-a15c-c1d5d44d9c26.html",
+          "published_at": "2027-01-01T18:00:00+00:00"
+        }
+      ]
+    },
     {
       "id": "77f4897fe8d01367",
       "signature": "77f4897fe8d01367",
@@ -39,7 +107,7 @@
       ],
       "priority": true,
       "latest_at": "2027-01-01T07:26:17+00:00",
-      "updated_at": "2027-01-01T10:23:16.093715+00:00",
+      "updated_at": "2027-01-01T19:09:39.788497+00:00",
       "sources": [
         {
           "source": "The Buffalo News",
@@ -80,7 +148,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-31T18:13:52+00:00",
-      "updated_at": "2027-01-01T10:23:17.084683+00:00",
+      "updated_at": "2027-01-01T19:09:39.788513+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -121,7 +189,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-31T16:33:09+00:00",
-      "updated_at": "2027-01-01T10:23:17.084716+00:00",
+      "updated_at": "2027-01-01T19:09:39.788527+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -163,7 +231,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-31T13:05:51+00:00",
-      "updated_at": "2027-01-01T10:23:17.084731+00:00",
+      "updated_at": "2027-01-01T19:09:39.788541+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -206,7 +274,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-31T11:08:35+00:00",
-      "updated_at": "2027-01-01T10:23:17.084745+00:00",
+      "updated_at": "2027-01-01T19:09:39.788554+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -246,7 +314,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-31T09:14:17+00:00",
-      "updated_at": "2027-01-01T10:23:17.084758+00:00",
+      "updated_at": "2027-01-01T19:09:39.788571+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -287,7 +355,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-31T08:36:54+00:00",
-      "updated_at": "2027-01-01T10:23:17.084769+00:00",
+      "updated_at": "2027-01-01T19:09:39.788584+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -329,7 +397,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-31T05:00:42+00:00",
-      "updated_at": "2027-01-01T10:23:17.084784+00:00",
+      "updated_at": "2027-01-01T19:09:39.788596+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -369,7 +437,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-31T01:16:09+00:00",
-      "updated_at": "2027-01-01T10:23:17.084795+00:00",
+      "updated_at": "2027-01-01T19:09:39.788608+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -409,7 +477,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-31T00:45:45+00:00",
-      "updated_at": "2027-01-01T10:23:17.084805+00:00",
+      "updated_at": "2027-01-01T19:09:39.788619+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -451,7 +519,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-30T20:40:36+00:00",
-      "updated_at": "2027-01-01T10:23:17.084815+00:00",
+      "updated_at": "2027-01-01T19:09:39.788630+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -491,7 +559,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-30T19:59:29+00:00",
-      "updated_at": "2027-01-01T10:23:17.084826+00:00",
+      "updated_at": "2027-01-01T19:09:39.788643+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -530,7 +598,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-30T10:49:17+00:00",
-      "updated_at": "2027-01-01T10:23:17.084844+00:00",
+      "updated_at": "2027-01-01T19:09:39.788659+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -576,7 +644,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-30T02:30:36+00:00",
-      "updated_at": "2027-01-01T10:23:17.084854+00:00",
+      "updated_at": "2027-01-01T19:09:39.788671+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -617,7 +685,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-30T02:07:07+00:00",
-      "updated_at": "2027-01-01T10:23:17.084864+00:00",
+      "updated_at": "2027-01-01T19:09:39.788682+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -658,54 +726,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-30T00:01:08+00:00",
-      "updated_at": "2027-01-01T10:23:17.084873+00:00",
+      "updated_at": "2027-01-01T19:09:39.788692+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Mahamid Arabs fleeing Niger raise tensions along Nigeria border",
           "url": "https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border?traffic_source=rss",
           "published_at": "2026-12-30T00:01:08+00:00"
-        }
-      ]
-    },
-    {
-      "id": "93255625228ccd1b",
-      "signature": "93255625228ccd1b",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "レバノンの2つ目の空港、潜在的な経済効果への期待をもたらす",
-      "summary_ja": "アル・ジャジーラ・イングリッシュの報道によると、レバノンで2つ目となる空港が開設された。ルネ・モアワッド国際空港の開港により、恩恵の行き届いていない地域が支援されることが期待されている。地元住民の間では、潜在的な経済的押し上げ効果に対して高い期待が寄せられている。",
-      "check": {
-        "agreed": [
-          "レバノンで2つ目の空港としてルネ・モアワッド国際空港が開設されたこと",
-          "同空港の開設により、恩恵の行き届いていない地域における経済的押し上げ効果への期待があること",
-          "地元住民の間で高い希望が持たれていること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "実際にどのような経済的効果がもたらされるのかという具体的な成果",
-          "今後の具体的な運航スケジュールや利用状況"
-        ]
-      },
-      "title": "Lebanon’s second airport brings optimism over potential economic boost",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Lebanon"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-29T13:00:27+00:00",
-      "updated_at": "2027-01-01T10:23:17.084882+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Lebanon’s second airport brings optimism over potential economic boost",
-          "url": "https://www.aljazeera.com/features/2026/12/29/lebanons-second-airport-brings-optimism-over-potential-economic-boost?traffic_source=rss",
-          "published_at": "2026-12-29T13:00:27+00:00"
         }
       ]
     },
@@ -742,7 +769,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T16:48:23+00:00",
-      "updated_at": "2027-01-01T10:23:17.084891+00:00",
+      "updated_at": "2027-01-01T19:09:39.788704+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -783,7 +810,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T07:15:27+00:00",
-      "updated_at": "2027-01-01T10:23:18.268965+00:00",
+      "updated_at": "2027-01-01T19:09:39.788715+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -825,13 +852,257 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:11:51+00:00",
-      "updated_at": "2027-01-01T10:23:19.338949+00:00",
+      "updated_at": "2027-01-01T19:09:39.788725+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
           "title": "Houthis and Yemen government trade blame after strike kills 17",
           "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-22T17:11:51+00:00"
+        }
+      ]
+    },
+    {
+      "id": "53f2c1428892d9a1",
+      "signature": "53f2c1428892d9a1",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "US intel agencies brief Congress but provide no evidence Cuba was planning an imminent drone attack",
+      "source_count": 3,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2027-01-01T17:46:07+00:00",
+      "updated_at": "2027-01-01T19:09:39.788746+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "US intel agencies brief Congress but provide no evidence Cuba was planning an imminent drone attack",
+          "url": "https://www.adn.com/nation-world/2027/01/01/us-intel-agencies-brief-congress-but-provide-no-evidence-cuba-was-planning-an-imminent-drone-attack/",
+          "published_at": "2027-01-01T17:46:07+00:00"
+        },
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "U.S. intel agencies brief Congress but provide no evidence Cuba was planning an imminent attack",
+          "url": "https://www.inquirer.com/news/nation-world/us-attack-cuba-intelligence-agencies-congress-drone-program-no-imminent-threat-20270101.html",
+          "published_at": "2027-01-01T17:14:20+00:00"
+        },
+        {
+          "source": "Las Vegas Review-Journal",
+          "title": "Intel agencies brief Congress on Cuba drone program but didn’t assess imminent threat before strike",
+          "url": "https://www.reviewjournal.com/news/politics-and-government/intel-agencies-brief-congress-on-cuba-drone-program-but-didnt-assess-imminent-threat-before-strike-3934015/",
+          "published_at": "2027-01-01T16:39:40+00:00"
+        }
+      ]
+    },
+    {
+      "id": "4c5f8df62af6d326",
+      "signature": "4c5f8df62af6d326",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2027-01-01T18:54:46+00:00",
+      "updated_at": "2027-01-01T19:09:39.788761+00:00",
+      "sources": [
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
+          "url": "https://www.inquirer.com/news/nation-world/trump-tariffs-canada-auto-industry-usmca-retaliation-20270101.html",
+          "published_at": "2027-01-01T18:54:46+00:00"
+        },
+        {
+          "source": "Anchorage Daily News",
+          "title": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
+          "url": "https://www.adn.com/business-economy/2027/01/01/trump-boosts-tariff-on-autos-from-canada-to-35-from-25-in-latest-protectionist-move/",
+          "published_at": "2027-01-01T16:02:16+00:00"
+        }
+      ]
+    },
+    {
+      "id": "2bb5f23cc9f5f876",
+      "signature": "2bb5f23cc9f5f876",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Kashmir avalanches kill at least 72 people",
+      "source_count": 2,
+      "regions": [
+        "アジア",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2027-01-01T18:29:39+00:00",
+      "updated_at": "2027-01-01T19:09:39.788776+00:00",
+      "sources": [
+        {
+          "source": "BBC Asia",
+          "title": "Kashmir avalanches kill at least 72 people",
+          "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2027-01-01T18:29:39+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Rescues continue as 72 die in two avalanches in Indian-administered Kashmir",
+          "url": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir?traffic_source=rss",
+          "published_at": "2027-01-01T17:33:51+00:00"
+        }
+      ]
+    },
+    {
+      "id": "5ea929459dde7049",
+      "signature": "5ea929459dde7049",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "World welcomes 2027 with fireworks and hopes for peace",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2027-01-01T18:06:00+00:00",
+      "updated_at": "2027-01-01T19:09:39.788795+00:00",
+      "sources": [
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "World welcomes 2027 with fireworks and hopes for peace",
+          "url": "https://www.staradvertiser.com/2027/01/01/breaking-news/world-welcomes-2027-with-fireworks-and-hopes-for-peace/",
+          "published_at": "2027-01-01T18:06:00+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Nigerian capital welcomes 2027 with first New Year fireworks",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/nigerian-capital-welcomes-2027-with-first-new-year-fireworks?traffic_source=rss",
+          "published_at": "2027-01-01T07:08:24+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "World welcomes 2027 with fireworks, music and traditional ceremonies",
+          "url": "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies?traffic_source=rss",
+          "published_at": "2026-12-31T18:01:29+00:00"
+        }
+      ]
+    },
+    {
+      "id": "5b39f5fdbb943763",
+      "signature": "5b39f5fdbb943763",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+      "source_count": 2,
+      "regions": [
+        "世界",
+        "中東"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2027-01-01T16:22:45+00:00",
+      "updated_at": "2027-01-01T19:09:39.788810+00:00",
+      "sources": [
+        {
+          "source": "BBC Middle East",
+          "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+          "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2027-01-01T16:22:45+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Israeli attacks in Gaza kill 14, including two children",
+          "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss",
+          "published_at": "2027-01-01T08:36:29+00:00"
+        }
+      ]
+    },
+    {
+      "id": "544430ee0bc40c48",
+      "signature": "544430ee0bc40c48",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Cuba strikes may play well for Marco Rubio — in South Florida",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2027-01-01T10:30:00+00:00",
+      "updated_at": "2027-01-01T19:09:39.788825+00:00",
+      "sources": [
+        {
+          "source": "Tampa Bay Times",
+          "title": "Cuba strikes may play well for Marco Rubio — in South Florida",
+          "url": "https://www.tampabay.com/news/florida-politics/elections/2027/01/01/marco-rubio-cuba-strikes-presidential-politics/",
+          "published_at": "2027-01-01T10:30:00+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba?",
+          "url": "https://www.aljazeera.com/news/2026/12/29/what-roles-did-marco-rubio-and-pete-hegseth-play-in-us-strikes-on-cuba?traffic_source=rss",
+          "published_at": "2026-12-29T23:44:52+00:00"
         }
       ]
     },
@@ -865,7 +1136,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2027-01-01T10:08:20+00:00",
-      "updated_at": "2027-01-01T10:23:19.338984+00:00",
+      "updated_at": "2027-01-01T19:09:39.788839+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -878,68 +1149,6 @@
           "title": "Trump says US working to get stranded Americans out of Cuba",
           "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
           "published_at": "2026-12-31T20:27:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "978f589507739dc8",
-      "signature": "978f589507739dc8",
-      "labels": [
-        "複数社一致",
-        "食い違いあり"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "カシミールの村で雪崩が発生し、多数の死者・行方不明者",
-      "summary_ja": "インド管理下のカシミール地方の遠隔地の村やグルズ渓谷において、大規模な雪崩が発生した。複数の報道機関によると、多くの人々が埋まり、捜索・救助活動が行われている。死者数や行方不明者の見積もりについては、報道や時間経過によって変動が見られる。また、記録的な大雪が影響していると伝えられている。",
-      "check": {
-        "agreed": [
-          "カシミール地方の村（または渓谷）で雪崩が発生したこと",
-          "多数の死者や行方不明者が発生していること",
-          "現地で捜索・救助活動が行われていること"
-        ],
-        "discrepancies": [
-          "死者数・被害者数（BBCの報道では31人以上または40人以上、アルジャジーラの報道では約60人が死亡または埋まったと伝えられている）",
-          "発生および報道の日時（2026年12月31日から2027年1月1日にかけて報じられている）"
-        ],
-        "unconfirmed": [
-          "最終的な正確な死者数および行方不明者数",
-          "今後の救助活動による被害規模の拡大予測の確実性"
-        ]
-      },
-      "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
-      "source_count": 2,
-      "regions": [
-        "アジア",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2027-01-01T10:06:43+00:00",
-      "updated_at": "2027-01-01T10:23:20.340621+00:00",
-      "sources": [
-        {
-          "source": "BBC Asia",
-          "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
-          "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2027-01-01T10:06:43+00:00"
-        },
-        {
-          "source": "BBC Asia",
-          "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-          "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-31T17:53:40+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "LIVE: About 60 feared dead as avalanche hits India-administered Kashmir",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir?traffic_source=rss",
-          "published_at": "2026-12-31T09:03:59+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Dozens feared dead as avalanche hits India-administered Kashmir’s village",
-          "url": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir?traffic_source=rss",
-          "published_at": "2026-12-31T07:46:48+00:00"
         }
       ]
     },
@@ -975,7 +1184,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2027-01-01T10:01:00+00:00",
-      "updated_at": "2027-01-01T10:23:21.554221+00:00",
+      "updated_at": "2027-01-01T19:09:39.788855+00:00",
       "sources": [
         {
           "source": "The Philadelphia Inquirer",
@@ -988,44 +1197,6 @@
           "title": "The notable Mainers we lost in 2026",
           "url": "https://www.bangordailynews.com/2027/01/01/state/state-culture/maine-notable-deaths-2026-obituaries-joam40zk0w/",
           "published_at": "2027-01-01T06:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "7a24a6216aa9ffd8",
-      "signature": "7a24a6216aa9ffd8",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Trump signs bill to improve access to Katahdin Woods and Waters",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2027-01-01T09:00:00+00:00",
-      "updated_at": "2027-01-01T10:23:22.817669+00:00",
-      "sources": [
-        {
-          "source": "Portland Press Herald",
-          "title": "Trump signs bill to improve access to Katahdin Woods and Waters",
-          "url": "https://www.pressherald.com/2027/01/01/trump-signs-bill-to-improve-access-to-katahdin-woods-and-waters/",
-          "published_at": "2027-01-01T09:00:00+00:00"
-        },
-        {
-          "source": "Bangor Daily News",
-          "title": "Donald Trump signs bill to expand North Woods national monument access",
-          "url": "https://www.bangordailynews.com/2026/12/31/politics/washington/donald-trump-signs-bill-expand-maine-north-woods-national-monument-access/",
-          "published_at": "2026-12-31T21:02:00+00:00"
         }
       ]
     },
@@ -1052,7 +1223,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2027-01-01T07:26:20+00:00",
-      "updated_at": "2027-01-01T10:23:22.817703+00:00",
+      "updated_at": "2027-01-01T19:09:39.788870+00:00",
       "sources": [
         {
           "source": "The Buffalo News",
@@ -1090,7 +1261,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2027-01-01T00:17:15+00:00",
-      "updated_at": "2027-01-01T10:23:22.817720+00:00",
+      "updated_at": "2027-01-01T19:09:39.788885+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1103,45 +1274,6 @@
           "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
           "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
           "published_at": "2026-12-31T23:20:27+00:00"
-        }
-      ]
-    },
-    {
-      "id": "30f1a1e7e0933b7c",
-      "signature": "30f1a1e7e0933b7c",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-31T22:27:48+00:00",
-      "updated_at": "2027-01-01T10:23:22.817734+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
-          "url": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss",
-          "published_at": "2026-12-31T22:27:48+00:00"
-        },
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Trump says EPA’s Lee Zeldin will serve as acting U.S. ambassador to the U.N., replacing Mike Waltz",
-          "url": "https://www.inquirer.com/news/nation-world/trump-lee-zeldin-un-ambassador-20261231.html",
-          "published_at": "2026-12-31T21:51:44+00:00"
         }
       ]
     },
@@ -1168,7 +1300,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-31T21:17:56+00:00",
-      "updated_at": "2027-01-01T10:23:22.817760+00:00",
+      "updated_at": "2027-01-01T19:09:39.788911+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1203,6 +1335,51 @@
       ]
     },
     {
+      "id": "9ba2fa22d442a284",
+      "signature": "9ba2fa22d442a284",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "source_count": 2,
+      "regions": [
+        "アジア",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-31T17:53:40+00:00",
+      "updated_at": "2027-01-01T19:09:39.788930+00:00",
+      "sources": [
+        {
+          "source": "BBC Asia",
+          "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+          "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-31T17:53:40+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "LIVE: About 60 feared dead as avalanche hits India-administered Kashmir",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir?traffic_source=rss",
+          "published_at": "2026-12-31T09:03:59+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Dozens feared dead as avalanche hits India-administered Kashmir’s village",
+          "url": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir?traffic_source=rss",
+          "published_at": "2026-12-31T07:46:48+00:00"
+        }
+      ]
+    },
+    {
       "id": "1224acca89b02ec9",
       "signature": "1224acca89b02ec9",
       "labels": [
@@ -1225,7 +1402,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-30T12:21:22+00:00",
-      "updated_at": "2027-01-01T10:23:22.817775+00:00",
+      "updated_at": "2027-01-01T19:09:39.788944+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1264,7 +1441,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-30T11:43:44+00:00",
-      "updated_at": "2027-01-01T10:23:22.817787+00:00",
+      "updated_at": "2027-01-01T19:09:39.788959+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1281,8 +1458,8 @@
       ]
     },
     {
-      "id": "1c28bea38b6dc03f",
-      "signature": "1c28bea38b6dc03f",
+      "id": "a089b7eeecb9cbfb",
+      "signature": "a089b7eeecb9cbfb",
       "labels": [
         "複数社一致"
       ],
@@ -1303,19 +1480,13 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-30T10:53:25+00:00",
-      "updated_at": "2027-01-01T10:23:22.817804+00:00",
+      "updated_at": "2027-01-01T19:09:39.788972+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Bangladesh launches security crackdown after Sheikh Hasina’s failed return",
           "url": "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return?traffic_source=rss",
           "published_at": "2026-12-30T10:53:25+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "What did Sheikh Hasina achieve by a failed attempt to return to Bangladesh?",
-          "url": "https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh?traffic_source=rss",
-          "published_at": "2026-12-29T12:07:57+00:00"
         },
         {
           "source": "BBC Asia",
@@ -1348,7 +1519,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-30T07:34:28+00:00",
-      "updated_at": "2027-01-01T10:23:22.817817+00:00",
+      "updated_at": "2027-01-01T19:09:39.788986+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1386,7 +1557,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-30T06:05:02+00:00",
-      "updated_at": "2027-01-01T10:23:22.817830+00:00",
+      "updated_at": "2027-01-01T19:09:39.789000+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1424,7 +1595,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-29T23:58:34+00:00",
-      "updated_at": "2027-01-01T10:23:22.817843+00:00",
+      "updated_at": "2027-01-01T19:09:39.789015+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1437,52 +1608,6 @@
           "title": "Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system",
           "url": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk",
           "published_at": "2026-12-29T21:03:34+00:00"
-        }
-      ]
-    },
-    {
-      "id": "2b2e6769eadba9c3",
-      "signature": "2b2e6769eadba9c3",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "アメリカによるキューバへの軍事攻撃の行方に専門家や当局者が疑問視",
-      "summary_ja": "トランプ米大統領はキューバに対するアメリカ軍の空爆の成功を宣言した。しかし、軍事行動後の政権側の発言により、ワシントンの今後の計画や目標、次の展開について専門家や当局者の間で疑問が呈されている。BBCの報道では、月曜日の早朝にアメリカ軍がキューバの軍事基地を攻撃したとされている。現在、断絶された関係の行方や今後の対応について議論が続いている。",
-      "check": {
-        "agreed": [
-          "アメリカによるキューバへの軍事攻撃が行われたこと",
-          "攻撃が行われた時期が月曜日であること",
-          "今後の展開や目的、方針について疑問視されていること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "ワシントンの具体的な今後の計画や目標",
-          "マルコ・ルビオ国務長官が提示したとされるアウトラインの詳細"
-        ]
-      },
-      "title": "Experts and officials question what’s next after Trump’s strikes on Cuba",
-      "source_count": 2,
-      "regions": [
-        "世界",
-        "中南米"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-29T13:00:54+00:00",
-      "updated_at": "2027-01-01T10:23:22.817856+00:00",
-      "sources": [
-        {
-          "source": "The Guardian World",
-          "title": "Experts and officials question what’s next after Trump’s strikes on Cuba",
-          "url": "https://www.theguardian.com/world/2026/dec/29/whats-next-trump-airstrikes-cuba",
-          "published_at": "2026-12-29T13:00:54+00:00"
-        },
-        {
-          "source": "BBC Latin America",
-          "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
-          "url": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-29T01:01:47+00:00"
         }
       ]
     }
