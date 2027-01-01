@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2026-12-31T19:09:31.199778+00:00",
+  "generated_at": "2027-01-01T01:45:52.944587+00:00",
   "api_usage": {
-    "date": "2026-12-31",
-    "calls": 24,
+    "date": "2027-01-01",
+    "calls": 8,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 38,
+  "count": 39,
   "drafts": [
     {
       "id": "d3097fca94ecafbe",
@@ -44,7 +44,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-28T01:13:42+00:00",
-      "updated_at": "2026-12-31T19:09:31.199102+00:00",
+      "updated_at": "2027-01-01T01:45:46.772546+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -98,7 +98,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T15:19:58+00:00",
-      "updated_at": "2026-12-31T19:09:31.199148+00:00",
+      "updated_at": "2027-01-01T01:45:46.772590+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -120,13 +120,19 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "レバノンにおける国連平和維持活動の任務が終了",
+      "summary_ja": "レバノンにおける国連平和維持部隊（UNIFIL）の任務が終了することが報じられている。同部隊は、活動を段階的に縮小するための1年間の猶予期間が与えられると伝えられている。具体的な縮小プロセスや今後の詳細については明らかにされていない。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "レバノンにおける国連平和維持部隊（UNIFIL）の任務が終了する点",
+          "活動を段階的に縮小するための1年の期間が設けられる点"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "任務終了の具体的な背景や経緯",
+          "1年の期間を経た後の具体的な撤収計画"
+        ]
       },
       "title": "UN peacekeeping mandate in Lebanon ends",
       "source_count": 1,
@@ -138,7 +144,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-31T18:32:03+00:00",
-      "updated_at": "2026-12-31T19:09:31.199169+00:00",
+      "updated_at": "2027-01-01T01:45:46.772610+00:00",
       "sources": [
         {
           "source": "Las Vegas Review-Journal",
@@ -154,13 +160,20 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "レバノン軍に対しヒズボラとの対決と治安維持を求める圧力が強まる",
+      "summary_ja": "レバノン軍（LAF）に対し、ヒズボラと対決するよう求める圧力が強まっていると報じられている。この圧力は、米国およびイスラエルからのもののほか、レバノン国内からも寄せられているとされる。レバノン軍はヒズボラへの対応と国内の平和維持の双方を求められている状況にある。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "レバノン軍（LAF）に対してヒズボラと対決するよう求める圧力が強まっている点",
+          "圧力が米国、イスラエル、およびレバノン国内から発生している点",
+          "レバノン国内の平和維持が課題とされている点"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "レバノン軍が実際にヒズボラと対決するかどうか",
+          "国内外からの圧力が具体的にどのような結果をもたらすのか"
+        ]
       },
       "title": "Pressure piles on Lebanon’s army to confront Hezbollah, keep civil peace",
       "source_count": 1,
@@ -172,7 +185,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-31T18:13:52+00:00",
-      "updated_at": "2026-12-31T19:09:31.199187+00:00",
+      "updated_at": "2027-01-01T01:45:47.626550+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -188,13 +201,20 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "コスタリカの国境を越え、亡命したニカラグアの反体制派がその影響を恐れる",
+      "summary_ja": "コスタリカにおいて、ニカラグアの抑圧的な政府を批判する人々が国外で安全を求めているにもかかわらず、攻撃を受けていると専門家が指摘している。ニカラグアから亡命した反体制派の間では、同国政府の手が及ぶことに対する恐れが広がっている。記事では、こうした国境を越えた状況や懸念について報じられている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "ニカラグアの反体制派がコスタリカに亡命している点",
+          "亡命者がニカラグア政府の影響や攻撃を恐れている点",
+          "専門家が国外での安全を求める批判者への攻撃について言及している点"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "具体的な攻撃の件数や被害者の詳細",
+          "ニカラグア政府による具体的な関与の証拠"
+        ]
       },
       "title": "Across the border in Costa Rica, exiled dissidents fear Nicaragua’s reach",
       "source_count": 1,
@@ -206,7 +226,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-31T16:33:09+00:00",
-      "updated_at": "2026-12-31T19:09:31.199202+00:00",
+      "updated_at": "2027-01-01T01:45:48.588810+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -222,13 +242,21 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "公開された内閣文書から、2006年の東ティモール軍事作戦をオーストラリアが主導するようハワード政権が働きかけていたことが判明",
+      "summary_ja": "新たに公開された内閣文書により、東ティモール側の反対があったにもかかわらず、ハワード政権が政治危機における軍事および警察作戦をオーストラリアが主導するよう国連に働きかけていたことが明らかになった。また、同文書からはニック・ミンチン氏が9/11攻撃についてペンタゴンへの墜落に「いくつかの異論がある」と疑問を呈したことや、ハワード氏とコステロ氏の指導体制を巡る「取引」が激しい内閣の論争を引き起こしたという元大臣の暴露も含まれている。報道によれば、これらは政権当時の裏側を示す記録として示されている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "内閣文書が公開されたこと",
+          "ハワード政権が2006年の東ティモールでの軍事・警察作戦をオーストラリアが主導するよう国連に働きかけていたこと",
+          "東ティモール側の指導者からの反対があったこと",
+          "ニック・ミンチン氏が9/11攻撃のペンタゴン墜落に関して疑問を呈していたとされる点"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "内閣文書に記載されたすべての詳細な経緯や背景",
+          "ハワード・コステロ間の「取引」に関する元大臣の主張の正確な真偽"
+        ]
       },
       "title": "Australia pushed to lead 2006 Timor-Leste military operation, cabinet papers show",
       "source_count": 1,
@@ -240,7 +268,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-31T13:05:51+00:00",
-      "updated_at": "2026-12-31T19:09:31.199219+00:00",
+      "updated_at": "2027-01-01T01:45:49.593381+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -256,13 +284,22 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "トルコで観光バスが転落、23人死亡・25人負傷",
+      "summary_ja": "トルコにおいて、新年のお祝いのためジョージアへ向かっていた観光バスが事故に遭い、50メートル下の斜面に転落したと報じられている。この事故により23人が死亡し、25人が負傷したと伝えられている。バスの運行目的や被害状況については、新年のお祝いに向けた移動中であったことなどが挙げられている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "トルコで観光バスが事故を起こしたこと",
+          "死者が23人、負傷者が25人であること",
+          "バスはジョージアへ向かって新年のお祝いに行く予定であったこと",
+          "車両が50メートル下の斜面に転落したこと"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "事故の具体的な発生日時や詳しい場所",
+          "バスの所有会社や乗客の国籍・詳細な身元",
+          "事故を引き起こした具体的な原因"
+        ]
       },
       "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
       "source_count": 1,
@@ -274,7 +311,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-31T11:08:35+00:00",
-      "updated_at": "2026-12-31T19:09:31.199252+00:00",
+      "updated_at": "2027-01-01T01:45:50.911595+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -314,7 +351,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-31T09:14:17+00:00",
-      "updated_at": "2026-12-31T19:09:31.199272+00:00",
+      "updated_at": "2027-01-01T01:45:51.872757+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -355,7 +392,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-31T08:36:54+00:00",
-      "updated_at": "2026-12-31T19:09:31.199287+00:00",
+      "updated_at": "2027-01-01T01:45:51.872797+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -397,7 +434,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-31T05:00:42+00:00",
-      "updated_at": "2026-12-31T19:09:31.199301+00:00",
+      "updated_at": "2027-01-01T01:45:51.872818+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -437,7 +474,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-31T01:16:09+00:00",
-      "updated_at": "2026-12-31T19:09:31.199314+00:00",
+      "updated_at": "2027-01-01T01:45:51.872838+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -477,7 +514,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-31T00:45:45+00:00",
-      "updated_at": "2026-12-31T19:09:31.199327+00:00",
+      "updated_at": "2027-01-01T01:45:51.872858+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -519,7 +556,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-30T20:40:36+00:00",
-      "updated_at": "2026-12-31T19:09:31.199339+00:00",
+      "updated_at": "2027-01-01T01:45:51.872877+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -559,7 +596,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-30T19:59:29+00:00",
-      "updated_at": "2026-12-31T19:09:31.199352+00:00",
+      "updated_at": "2027-01-01T01:45:51.872896+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -598,7 +635,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-30T10:49:17+00:00",
-      "updated_at": "2026-12-31T19:09:31.199371+00:00",
+      "updated_at": "2027-01-01T01:45:51.872924+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -644,7 +681,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-30T02:30:36+00:00",
-      "updated_at": "2026-12-31T19:09:31.199385+00:00",
+      "updated_at": "2027-01-01T01:45:51.872943+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -685,7 +722,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-30T02:07:07+00:00",
-      "updated_at": "2026-12-31T19:09:31.199398+00:00",
+      "updated_at": "2027-01-01T01:45:51.872962+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -726,7 +763,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-30T00:01:08+00:00",
-      "updated_at": "2026-12-31T19:09:31.199412+00:00",
+      "updated_at": "2027-01-01T01:45:51.872980+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -767,7 +804,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-29T13:00:27+00:00",
-      "updated_at": "2026-12-31T19:09:31.199424+00:00",
+      "updated_at": "2027-01-01T01:45:51.872997+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -808,7 +845,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T13:34:38+00:00",
-      "updated_at": "2026-12-31T19:09:31.199442+00:00",
+      "updated_at": "2027-01-01T01:45:51.873015+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -850,7 +887,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-23T00:24:28+00:00",
-      "updated_at": "2026-12-31T19:09:31.199455+00:00",
+      "updated_at": "2027-01-01T01:45:51.873035+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -892,7 +929,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:11:51+00:00",
-      "updated_at": "2026-12-31T19:09:31.199467+00:00",
+      "updated_at": "2027-01-01T01:45:51.873054+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -906,17 +943,26 @@
       "id": "b3703b9d5e6037c4",
       "signature": "b3703b9d5e6037c4",
       "labels": [
-        "複数社一致"
+        "複数社一致",
+        "食い違いあり"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "ロシアとウクライナが新年を前に2日間の停戦に入り、大規模な捕虜交換を実施",
+      "summary_ja": "ロシアとウクライナの間で48時間の新年停戦が開始された。両国はこれに合わせて多数の捕虜交換も行った。停戦をめぐっては、双方から違反の主張や死者の発生が伝えられているものの、おおむね維持されていると報じられている。また、クリスマスに続く今回の停戦に加え、1月6日から8日にも正教会のクリスマスに向けた第3のホリデー停戦が予定されている。",
       "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
+        "agreed": [
+          "ロシアとウクライナの間で2日間（48時間）の新年停戦に入ったこと",
+          "大規模な捕虜交換が行われたこと"
+        ],
+        "discrepancies": [
+          "BBC Europeではウクライナ側が初日に3人の死亡を報告したと伝えているが、他の媒体ではその詳細な数字に触れていない"
+        ],
+        "unconfirmed": [
+          "停戦違反に関する双方の主張の正確な規模や実態",
+          "交換された捕虜の具体的な総人数"
+        ]
       },
-      "title": "Russia, Ukraine enter 2-day New Year’s ceasefire and swap hundreds more prisoners",
+      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
       "source_count": 3,
       "regions": [
         "アメリカ",
@@ -924,9 +970,15 @@
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2026-12-31T18:58:51+00:00",
-      "updated_at": "2026-12-31T19:09:31.199491+00:00",
+      "latest_at": "2026-12-31T20:15:31+00:00",
+      "updated_at": "2027-01-01T01:45:51.873088+00:00",
       "sources": [
+        {
+          "source": "BBC Europe",
+          "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-31T20:15:31+00:00"
+        },
         {
           "source": "Anchorage Daily News",
           "title": "Russia, Ukraine enter 2-day New Year’s ceasefire and swap hundreds more prisoners",
@@ -938,12 +990,6 @@
           "title": "Russia and Ukraine enter 2-day New Year's ceasefire and swap hundreds more prisoners",
           "url": "https://www.inquirer.com/news/nation-world/ukraine-russia-new-years-truce-prisoner-exchange-20261231.html",
           "published_at": "2026-12-31T16:51:15+00:00"
-        },
-        {
-          "source": "BBC Europe",
-          "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-31T14:55:56+00:00"
         }
       ]
     },
@@ -969,7 +1015,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-31T18:52:42+00:00",
-      "updated_at": "2026-12-31T19:09:31.199513+00:00",
+      "updated_at": "2027-01-01T01:45:52.944197+00:00",
       "sources": [
         {
           "source": "The Philadelphia Inquirer",
@@ -988,6 +1034,179 @@
           "title": "Rose Parade organizers confident of Saturday return after historic delay",
           "url": "https://www.bangordailynews.com/2026/12/31/nation/rose-parade-organizers-confident-of-saturday-return-after-historic-delay/",
           "published_at": "2026-12-31T17:54:01+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c62f3f89fdc84c52",
+      "signature": "c62f3f89fdc84c52",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "US raises tariffs on Canadian autos from 25 to 35 percent",
+      "source_count": 2,
+      "regions": [
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2027-01-01T00:17:15+00:00",
+      "updated_at": "2027-01-01T01:45:52.944240+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "US raises tariffs on Canadian autos from 25 to 35 percent",
+          "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss",
+          "published_at": "2027-01-01T00:17:15+00:00"
+        },
+        {
+          "source": "The Guardian World",
+          "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+          "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+          "published_at": "2026-12-31T23:20:27+00:00"
+        }
+      ]
+    },
+    {
+      "id": "42c79da76f21dbec",
+      "signature": "42c79da76f21dbec",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Iran war live: Tehran warns of ‘immediate’ response as Trump mulls strikes",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2027-01-01T00:00:00+00:00",
+      "updated_at": "2027-01-01T01:45:52.944269+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Iran war live: Tehran warns of ‘immediate’ response as Trump mulls strikes",
+          "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss",
+          "published_at": "2027-01-01T00:00:00+00:00"
+        },
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Iran warns it is ready for return to war as Trump considers resuming strikes",
+          "url": "https://www.staradvertiser.com/2026/12/31/breaking-news/iran-warns-it-is-ready-for-return-to-war-as-trump-considers-resuming-strikes/",
+          "published_at": "2026-12-31T15:25:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "51ba3bcb03bf8b2a",
+      "signature": "51ba3bcb03bf8b2a",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Trump says US working to get stranded Americans out of Cuba",
+      "source_count": 2,
+      "regions": [
+        "世界",
+        "中南米"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-31T21:46:27+00:00",
+      "updated_at": "2027-01-01T01:45:52.944297+00:00",
+      "sources": [
+        {
+          "source": "BBC Latin America",
+          "title": "Trump says US working to get stranded Americans out of Cuba",
+          "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-31T21:46:27+00:00"
+        },
+        {
+          "source": "The Guardian World",
+          "title": "Trump says US working to get stranded Americans out of Cuba",
+          "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
+          "published_at": "2026-12-31T20:27:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "11ee78ceefd2e362",
+      "signature": "11ee78ceefd2e362",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "UN condemns drone strike that killed Al Jazeera cameraman in Sudan",
+      "source_count": 2,
+      "regions": [
+        "アフリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2026-12-31T21:17:56+00:00",
+      "updated_at": "2027-01-01T01:45:52.944345+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "UN condemns drone strike that killed Al Jazeera cameraman in Sudan",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
+          "published_at": "2026-12-31T21:17:56+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Al Jazeera staff honour colleague killed in Sudan drone strike",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss",
+          "published_at": "2026-12-31T16:12:15+00:00"
+        },
+        {
+          "source": "BBC Africa",
+          "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+          "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-31T10:52:37+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/al-jazeera-mourns-cameraman-eltayib-hassan-killed-in-sudan-strike?traffic_source=rss",
+          "published_at": "2026-12-31T08:06:57+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan",
+          "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
+          "published_at": "2026-12-31T00:40:46+00:00"
         }
       ]
     },
@@ -1027,7 +1246,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-31T17:53:40+00:00",
-      "updated_at": "2026-12-31T19:09:31.199535+00:00",
+      "updated_at": "2027-01-01T01:45:52.944378+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1071,7 +1290,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-31T17:30:00+00:00",
-      "updated_at": "2026-12-31T19:09:31.199553+00:00",
+      "updated_at": "2027-01-01T01:45:52.944402+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -1109,7 +1328,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-31T16:34:10+00:00",
-      "updated_at": "2026-12-31T19:09:31.199570+00:00",
+      "updated_at": "2027-01-01T01:45:52.944422+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1122,57 +1341,6 @@
           "title": "A defiant Netanyahu draws accusations of incitement with campaign against his rival",
           "url": "https://www.inquirer.com/news/nation-world/israel-netanyahu-protests-arabs-incitement-20261231.html",
           "published_at": "2026-12-31T16:33:58+00:00"
-        }
-      ]
-    },
-    {
-      "id": "6cb961fe6cbbb3d9",
-      "signature": "6cb961fe6cbbb3d9",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Al Jazeera staff honour colleague killed in Sudan drone strike",
-      "source_count": 2,
-      "regions": [
-        "アフリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-31T16:12:15+00:00",
-      "updated_at": "2026-12-31T19:09:31.199597+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Al Jazeera staff honour colleague killed in Sudan drone strike",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss",
-          "published_at": "2026-12-31T16:12:15+00:00"
-        },
-        {
-          "source": "BBC Africa",
-          "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-          "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-31T10:52:37+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/al-jazeera-mourns-cameraman-eltayib-hassan-killed-in-sudan-strike?traffic_source=rss",
-          "published_at": "2026-12-31T08:06:57+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan",
-          "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
-          "published_at": "2026-12-31T00:40:46+00:00"
         }
       ]
     },
@@ -1198,7 +1366,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-31T16:06:11+00:00",
-      "updated_at": "2026-12-31T19:09:31.199615+00:00",
+      "updated_at": "2027-01-01T01:45:52.944441+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1211,50 +1379,6 @@
           "title": "Trump signs bill banning Chinese cars from U.S. for 15 years",
           "url": "https://www.staradvertiser.com/2026/12/31/breaking-news/trump-signs-bill-banning-chinese-cars-from-u-s-for-15-years/",
           "published_at": "2026-12-31T15:01:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "d4279d64821de8cf",
-      "signature": "d4279d64821de8cf",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Scoreboard – December 31, 2026",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-31T10:05:20+00:00",
-      "updated_at": "2026-12-31T19:09:31.199636+00:00",
-      "sources": [
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Scoreboard – December 31, 2026",
-          "url": "https://www.staradvertiser.com/2026/12/31/sports/scoreboard-december-31-2026/",
-          "published_at": "2026-12-31T10:05:20+00:00"
-        },
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "Television and radio – December 31, 2026",
-          "url": "https://www.staradvertiser.com/2026/12/31/sports/television-and-radio-december-31-2026/",
-          "published_at": "2026-12-31T10:05:12+00:00"
-        },
-        {
-          "source": "The Post and Courier",
-          "title": "Deaths Summary for Thursday, December 31, 2026",
-          "url": "https://www.postandcourier.com/news/obituaries/deaths-summary-for-thursday-december-31-2026/article_346835ef-5cab-45d5-85ec-d71975b0fe78.html",
-          "published_at": "2026-12-31T05:00:00+00:00"
         }
       ]
     },
@@ -1281,7 +1405,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-30T12:21:22+00:00",
-      "updated_at": "2026-12-31T19:09:31.199653+00:00",
+      "updated_at": "2027-01-01T01:45:52.944462+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1320,7 +1444,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-30T11:43:44+00:00",
-      "updated_at": "2026-12-31T19:09:31.199669+00:00",
+      "updated_at": "2027-01-01T01:45:52.944481+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1359,7 +1483,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-30T10:53:25+00:00",
-      "updated_at": "2026-12-31T19:09:31.199689+00:00",
+      "updated_at": "2027-01-01T01:45:52.944506+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1404,7 +1528,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-30T07:34:28+00:00",
-      "updated_at": "2026-12-31T19:09:31.199705+00:00",
+      "updated_at": "2027-01-01T01:45:52.944525+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1421,8 +1545,8 @@
       ]
     },
     {
-      "id": "c0f92bb5619bf2a6",
-      "signature": "c0f92bb5619bf2a6",
+      "id": "eb9f92301a45b440",
+      "signature": "eb9f92301a45b440",
       "labels": [
         "複数社一致"
       ],
@@ -1442,7 +1566,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-30T06:05:02+00:00",
-      "updated_at": "2026-12-31T19:09:31.199725+00:00",
+      "updated_at": "2027-01-01T01:45:52.944543+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1455,12 +1579,6 @@
           "title": "UN Security Council members spar over US strike on Cuba, international law",
           "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
           "published_at": "2026-12-29T19:15:05+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Experts say US strike on Cuba violates domestic and international law",
-          "url": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law?traffic_source=rss",
-          "published_at": "2026-12-28T20:02:11+00:00"
         }
       ]
     },
@@ -1486,7 +1604,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-29T23:58:34+00:00",
-      "updated_at": "2026-12-31T19:09:31.199741+00:00",
+      "updated_at": "2027-01-01T01:45:52.944561+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1532,7 +1650,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-29T13:00:54+00:00",
-      "updated_at": "2026-12-31T19:09:31.199758+00:00",
+      "updated_at": "2027-01-01T01:45:52.944580+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -1545,44 +1663,6 @@
           "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
           "url": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-29T01:01:47+00:00"
-        }
-      ]
-    },
-    {
-      "id": "37339ce2fd88dfd9",
-      "signature": "37339ce2fd88dfd9",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes",
-      "source_count": 2,
-      "regions": [
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-28T19:50:09+00:00",
-      "updated_at": "2026-12-31T19:09:31.199774+00:00",
-      "sources": [
-        {
-          "source": "The Guardian World",
-          "title": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes",
-          "url": "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference",
-          "published_at": "2026-12-28T19:50:09+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Trump: Cuba was ‘a direct threat to our homeland’",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/trump-cuba-was-a-direct-threat-to-our?traffic_source=rss",
-          "published_at": "2026-12-28T17:52:55+00:00"
         }
       ]
     }
