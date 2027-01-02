@@ -1,13 +1,53 @@
 {
   "project": "LYTORA",
-  "generated_at": "2027-01-02T01:46:08.319156+00:00",
+  "generated_at": "2027-01-02T09:42:26.826343+00:00",
   "api_usage": {
     "date": "2027-01-02",
-    "calls": 16,
+    "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 40,
+  "count": 34,
   "drafts": [
+    {
+      "id": "3376bd51d7d92dd0",
+      "signature": "3376bd51d7d92dd0",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "イラクとレバノン：イランの地域的影響力は転換点にあるのか",
+      "summary_ja": "バグダッドとベイルートが武器を国家管理下に置こうと試みている中、テヘランは武装した同盟国に対してどこまで要求できるのかという疑問が呈されている。イラクとレバノンにおけるイランの地域的影響力の行方について報じられている。",
+      "check": {
+        "agreed": [
+          "イラク（バグダッド）とレバノン（ベイルート）が武器を国家管理下に置こうとしていること",
+          "イラン（テヘラン）と武装勢力との関係や影響力が問われていること"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "イランの地域的影響力が実際に転換点を迎えているのかどうか",
+          "武装勢力が国家管理を受け入れるかどうか"
+        ]
+      },
+      "title": "Iraq and Lebanon: Is Iran’s regional influence at a turning point?",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Lebanon"
+      ],
+      "priority": true,
+      "latest_at": "2027-01-02T08:09:05+00:00",
+      "updated_at": "2027-01-02T09:42:21.088661+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Iraq and Lebanon: Is Iran’s regional influence at a turning point?",
+          "url": "https://www.aljazeera.com/news/2027/1/2/iraq-and-lebanon-is-irans-regional-influence-at-a-turning-point?traffic_source=rss",
+          "published_at": "2027-01-02T08:09:05+00:00"
+        }
+      ]
+    },
     {
       "id": "d3e4303c26ac8bbc",
       "signature": "d3e4303c26ac8bbc",
@@ -38,7 +78,7 @@
       ],
       "priority": true,
       "latest_at": "2027-01-02T01:25:22+00:00",
-      "updated_at": "2027-01-02T01:46:02.273904+00:00",
+      "updated_at": "2027-01-02T09:42:21.928408+00:00",
       "sources": [
         {
           "source": "Las Vegas Review-Journal",
@@ -79,7 +119,7 @@
       ],
       "priority": true,
       "latest_at": "2027-01-02T00:55:24+00:00",
-      "updated_at": "2027-01-02T01:46:03.192003+00:00",
+      "updated_at": "2027-01-02T09:42:21.928445+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -119,7 +159,7 @@
       ],
       "priority": true,
       "latest_at": "2027-01-01T18:19:04+00:00",
-      "updated_at": "2027-01-02T01:46:04.246305+00:00",
+      "updated_at": "2027-01-02T09:42:21.928465+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -159,7 +199,7 @@
       ],
       "priority": true,
       "latest_at": "2027-01-01T18:00:00+00:00",
-      "updated_at": "2027-01-02T01:46:05.229667+00:00",
+      "updated_at": "2027-01-02T09:42:21.928484+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
@@ -200,7 +240,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-31T18:13:52+00:00",
-      "updated_at": "2027-01-02T01:46:06.242427+00:00",
+      "updated_at": "2027-01-02T09:42:21.928509+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -241,7 +281,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-31T16:33:09+00:00",
-      "updated_at": "2027-01-02T01:46:06.242461+00:00",
+      "updated_at": "2027-01-02T09:42:21.928525+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -283,7 +323,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-31T13:05:51+00:00",
-      "updated_at": "2027-01-02T01:46:06.242474+00:00",
+      "updated_at": "2027-01-02T09:42:21.928545+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -326,7 +366,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-31T11:08:35+00:00",
-      "updated_at": "2027-01-02T01:46:06.242490+00:00",
+      "updated_at": "2027-01-02T09:42:21.928561+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -366,7 +406,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-31T09:14:17+00:00",
-      "updated_at": "2027-01-02T01:46:06.242501+00:00",
+      "updated_at": "2027-01-02T09:42:21.928576+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -407,7 +447,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-31T08:36:54+00:00",
-      "updated_at": "2027-01-02T01:46:06.242512+00:00",
+      "updated_at": "2027-01-02T09:42:21.928591+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -449,7 +489,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-31T05:00:42+00:00",
-      "updated_at": "2027-01-02T01:46:06.242521+00:00",
+      "updated_at": "2027-01-02T09:42:21.928606+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -489,7 +529,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-31T01:16:09+00:00",
-      "updated_at": "2027-01-02T01:46:06.242532+00:00",
+      "updated_at": "2027-01-02T09:42:21.928622+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -529,7 +569,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-31T00:45:45+00:00",
-      "updated_at": "2027-01-02T01:46:06.242541+00:00",
+      "updated_at": "2027-01-02T09:42:21.928636+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -571,7 +611,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-30T20:40:36+00:00",
-      "updated_at": "2027-01-02T01:46:06.242551+00:00",
+      "updated_at": "2027-01-02T09:42:21.928651+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -611,98 +651,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-30T19:59:29+00:00",
-      "updated_at": "2027-01-02T01:46:06.242561+00:00",
+      "updated_at": "2027-01-02T09:42:21.928666+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "In Lebanon’s capital, one crisis bleeds into the next",
           "url": "https://www.aljazeera.com/news/2026/12/30/in-lebanons-capital-one-crisis-bleeds-into-the-next?traffic_source=rss",
           "published_at": "2026-12-30T19:59:29+00:00"
-        }
-      ]
-    },
-    {
-      "id": "f31ded76a17bb846",
-      "signature": "f31ded76a17bb846",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "イランがホルムズ海峡付近での韓国の海軍作戦拡大に警告",
-      "summary_ja": "韓国議会が船舶の航行支援のため、海軍部隊の任務範囲をオマーン南部海域まで拡大することを投票で可決したと報じられている。これに対しイラン側は、自国により近い地域への海軍作戦拡大に対して韓国が「結果」に直面することになると警告している。両メディアの記事はいずれもアルジャジーラ・イングリッシュによるもので、イランの警告と韓国の海軍作戦拡大に関する動きを伝えている。",
-      "check": {
-        "agreed": [
-          "イランが韓国に対し、海軍作戦の拡大に関して警告を発したこと",
-          "韓国側の海軍作戦・任務範囲がホルムズ海峡付近やオマーン南部等の水域へ拡大する動きがあること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "韓国の決定に対するイラン側の具体的な対抗措置や、韓国政府の最終的な対応"
-        ]
-      },
-      "title": "Why Iran has warned South Korea over naval operations near Hormuz",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Oman"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-30T10:49:17+00:00",
-      "updated_at": "2027-01-02T01:46:06.242575+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Why Iran has warned South Korea over naval operations near Hormuz",
-          "url": "https://www.aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz?traffic_source=rss",
-          "published_at": "2026-12-30T10:49:17+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
-          "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
-          "published_at": "2026-12-29T23:42:03+00:00"
-        }
-      ]
-    },
-    {
-      "id": "ca19974052c08763",
-      "signature": "ca19974052c08763",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "イエメンのフーシ派、サウジアラビアのエネルギー施設への攻撃を主張し、紅海の港湾に警告",
-      "summary_ja": "イエメンのフーシ派がサウジアラビアのエネルギー施設への攻撃を主張し、紅海の港湾に警告を発したと報じられている。これに対し、サウジアラビア主導の有志連合は、イエメン国内にあるフーシ派の弾道ミサイルやドローンの作業場を標的にしたと発表している。本件に関する報道内容の照合が行われている。",
-      "check": {
-        "agreed": [
-          "イエメンのフーシ派がサウジアラビアのエネルギー施設等に関連する動きを見せていること",
-          "サウジアラビア主導の連合軍がイエメン国内のミサイル・ドローン関連施設を標的にしていること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "フーシ派による攻撃が実際にサウジアラビアの施設に与えた具体的な被害の状況",
-          "有志連合による攻撃による具体的な被害や成果の詳細"
-        ]
-      },
-      "title": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Yemen"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-30T02:30:36+00:00",
-      "updated_at": "2027-01-02T01:46:06.242585+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
-          "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss",
-          "published_at": "2026-12-30T02:30:36+00:00"
         }
       ]
     },
@@ -737,54 +692,13 @@
       ],
       "priority": true,
       "latest_at": "2026-12-30T02:07:07+00:00",
-      "updated_at": "2027-01-02T01:46:06.242594+00:00",
+      "updated_at": "2027-01-02T09:42:21.928680+00:00",
       "sources": [
         {
           "source": "BBC Asia",
           "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
           "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-30T02:07:07+00:00"
-        }
-      ]
-    },
-    {
-      "id": "6bc768e8cda0fbbb",
-      "signature": "6bc768e8cda0fbbb",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "ニジェールから逃れるマハミッド・アラブ人、ナイジェリアとの国境沿いで緊張を高める",
-      "summary_ja": "ニジェールから逃れてきたマハミッド・アラブ人がナイジェリア国境沿いに移動し、緊張が高まっている。国境地域の住民らは、安全保障上の懸念と、家族関係や生活の維持との間でバランスを取ることを迫られている。本件はナイジェリアとの国境付近での動向として報じられている。",
-      "check": {
-        "agreed": [
-          "マハミッド・アラブ人がニジェールから逃避していること",
-          "ナイジェリア国境沿いで緊張が生じていること",
-          "国境地域の住民が安全保障上の懸念と家族関係・生活の間で悩んでいること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "逃避したマハミッド・アラブ人の正確な人数や規模",
-          "国境周辺での具体的な緊張の様子や発生している事象の詳細"
-        ]
-      },
-      "title": "Mahamid Arabs fleeing Niger raise tensions along Nigeria border",
-      "source_count": 1,
-      "regions": [
-        "世界"
-      ],
-      "countries": [
-        "Niger"
-      ],
-      "priority": true,
-      "latest_at": "2026-12-30T00:01:08+00:00",
-      "updated_at": "2027-01-02T01:46:06.242603+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Mahamid Arabs fleeing Niger raise tensions along Nigeria border",
-          "url": "https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border?traffic_source=rss",
-          "published_at": "2026-12-30T00:01:08+00:00"
         }
       ]
     },
@@ -821,7 +735,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T16:48:23+00:00",
-      "updated_at": "2027-01-02T01:46:06.242612+00:00",
+      "updated_at": "2027-01-02T09:42:21.928695+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -862,7 +776,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T07:15:27+00:00",
-      "updated_at": "2027-01-02T01:46:06.242621+00:00",
+      "updated_at": "2027-01-02T09:42:21.928709+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -904,7 +818,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:11:51+00:00",
-      "updated_at": "2027-01-02T01:46:06.242630+00:00",
+      "updated_at": "2027-01-02T09:42:21.928724+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -915,36 +829,35 @@
       ]
     },
     {
-      "id": "e5f45e8962db6aa3",
-      "signature": "e5f45e8962db6aa3",
+      "id": "0a5fbe8a01caedc5",
+      "signature": "0a5fbe8a01caedc5",
       "labels": [
         "複数社一致"
       ],
-      "check_status": "gemini",
-      "headline_ja": "トランプ氏、米国とイスラエルがイランに対する共同作戦を開始したと発表",
-      "summary_ja": "トランプ米大統領は、米国とイスラエルがイランに対して新たな共同攻撃（共同作戦）を開始したと発表した。このストライキは、10カ月に及ぶ紛争の中で数カ月にわたる小康状態を経て、大規模な軍事作戦への回帰を示すものであると報じられている。また、今回の攻撃はこの紛争の重大なエスカレーションであり、世界経済や米国政治に影響を与えていると伝えられている。",
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
       "check": {
-        "agreed": [
-          "トランプ氏が、米国とイスラエルがイランに対する共同作戦（共同ストライキ）を開始したと述べたこと",
-          "紛争が10カ月経過していること",
-          "数カ月の小康状態を経て大規模な作戦が再開されたこと"
-        ],
+        "agreed": [],
         "discrepancies": [],
-        "unconfirmed": [
-          "実際の被害状況や軍事作戦の具体的な規模",
-          "イラン側の公式な反応や対応"
-        ]
+        "unconfirmed": []
       },
-      "title": "Trump says US, Israel have launched joint campaign against Iran",
+      "title": "U.S. and Israel launch joint campaign against Iran as unpopular war intensifies anew",
       "source_count": 4,
       "regions": [
         "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2027-01-02T00:21:23+00:00",
-      "updated_at": "2027-01-02T01:46:06.242653+00:00",
+      "latest_at": "2027-01-02T02:52:39+00:00",
+      "updated_at": "2027-01-02T09:42:21.928780+00:00",
       "sources": [
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "U.S. and Israel launch joint campaign against Iran as unpopular war intensifies anew",
+          "url": "https://www.inquirer.com/news/nation-world/us-israel-strikes-iran-20270101.html",
+          "published_at": "2027-01-02T02:52:39+00:00"
+        },
         {
           "source": "Portland Press Herald",
           "title": "Trump says US, Israel have launched joint campaign against Iran",
@@ -972,71 +885,24 @@
       ]
     },
     {
-      "id": "53f2c1428892d9a1",
-      "signature": "53f2c1428892d9a1",
-      "labels": [
-        "複数社一致",
-        "食い違いあり"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "米情報機関が議会にキューバに関するブリーフィングを行うも、切迫した攻撃の証拠は示されず",
-      "summary_ja": "アメリカの情報機関が議会に対し、キューバのドローン計画などについてブリーフィングを実施した。しかし、キューバによる差し迫った攻撃の計画や脅威を示す証拠は提供されなかったとされる。この動きは、国際的な反発や国際法違反の指摘を招いた米国のキューバ攻撃に対する正当化を試みるものとして報じられている。ハバナ側は脅威となる兵器の保有を否定している。",
-      "check": {
-        "agreed": [
-          "米情報機関が議会に対してキューバに関するブリーフィングを行ったこと",
-          "切迫した攻撃や脅威に関する証拠が示されなかったこと"
-        ],
-        "discrepancies": [
-          "Anchorage Daily Newsの見出しでは「ドローン攻撃」とされているが、The Philadelphia Inquirerの見出しでは単に「攻撃」とされている点"
-        ],
-        "unconfirmed": [
-          "キューバ側が保有する兵器の正確な実態",
-          "米国による攻撃の法的正当性に関する最終的な公式判断"
-        ]
-      },
-      "title": "US intel agencies brief Congress but provide no evidence Cuba was planning an imminent drone attack",
-      "source_count": 3,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2027-01-01T17:46:07+00:00",
-      "updated_at": "2027-01-02T01:46:07.193868+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "US intel agencies brief Congress but provide no evidence Cuba was planning an imminent drone attack",
-          "url": "https://www.adn.com/nation-world/2027/01/01/us-intel-agencies-brief-congress-but-provide-no-evidence-cuba-was-planning-an-imminent-drone-attack/",
-          "published_at": "2027-01-01T17:46:07+00:00"
-        },
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "U.S. intel agencies brief Congress but provide no evidence Cuba was planning an imminent attack",
-          "url": "https://www.inquirer.com/news/nation-world/us-attack-cuba-intelligence-agencies-congress-drone-program-no-imminent-threat-20270101.html",
-          "published_at": "2027-01-01T17:14:20+00:00"
-        },
-        {
-          "source": "Las Vegas Review-Journal",
-          "title": "Intel agencies brief Congress on Cuba drone program but didn’t assess imminent threat before strike",
-          "url": "https://www.reviewjournal.com/news/politics-and-government/intel-agencies-brief-congress-on-cuba-drone-program-but-didnt-assess-imminent-threat-before-strike-3934015/",
-          "published_at": "2027-01-01T16:39:40+00:00"
-        }
-      ]
-    },
-    {
       "id": "29147cde2bb2eca6",
       "signature": "29147cde2bb2eca6",
       "labels": [
         "複数社一致"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "新年の嵐がカリフォルニア州を直撃し、豪雨や山岳部の吹雪をもたらした",
+      "summary_ja": "元日に強力な冬の嵐がカリフォルニア州を襲い、南部都市で道路が冠水したほか、山岳部では吹雪となり大雪が降った。この影響により、ロサンゼルス近郊のパサデナでは、第138回ローズパレードとローズボウルゲームが土曜日まで延期された。各メディアの報道によると、悪天候により大規模な混乱が生じている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "新年の嵐がカリフォルニア州を直撃したこと",
+          "激しい雨（豪雨）と山岳部での吹雪が発生したこと"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "嵐による具体的な被害総額や負傷者の有無",
+          "延期されたイベントが予定通り土曜日に開催されるかどうか"
+        ]
       },
       "title": "New Year’s storm batters California with drenching rains, blizzard in mountains",
       "source_count": 2,
@@ -1046,7 +912,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2027-01-02T00:11:39+00:00",
-      "updated_at": "2027-01-02T01:46:08.318878+00:00",
+      "updated_at": "2027-01-02T09:42:22.541730+00:00",
       "sources": [
         {
           "source": "Las Vegas Review-Journal",
@@ -1066,15 +932,24 @@
       "id": "5b39f5fdbb943763",
       "signature": "5b39f5fdbb943763",
       "labels": [
-        "複数社一致"
+        "複数社一致",
+        "食い違いあり"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "ガザ地区でのイスラエル軍の攻撃により死者が発生",
+      "summary_ja": "イスラエルによるガザ地区での攻撃により、複数のパレスチナ人が死亡したと報じられている。BBCは医療関係者や目撃者の話として20人が死亡したと伝えている。一方、Al Jazeeraは子ども2人を含む14人が死亡したと報じている。また、Al Jazeeraの報道では死亡者の中に同じ家族のメンバー7人が含まれているとしている。",
       "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
+        "agreed": [
+          "ガザ地区においてイスラエルによる攻撃が発生したこと",
+          "攻撃によりパレスチナ人に死者が出ていること"
+        ],
+        "discrepancies": [
+          "死亡者数（BBCは20人、Al Jazeeraは14人としている）"
+        ],
+        "unconfirmed": [
+          "正確な犠牲者の総数",
+          "被害を受けた個別の家庭や関係者の詳細"
+        ]
       },
       "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
       "source_count": 2,
@@ -1085,7 +960,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2027-01-01T22:20:53+00:00",
-      "updated_at": "2027-01-02T01:46:08.318913+00:00",
+      "updated_at": "2027-01-02T09:42:23.723892+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1107,13 +982,18 @@
       "labels": [
         "複数社一致"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "「殺人への制作」登場人物の終身刑が退任間際のウィスコンシン州知事によって減刑される",
+      "summary_ja": "ウィスコンシン州知事が、Netflixのドキュメンタリー番組「殺人への制作」で取り上げられた人物の終身刑を減刑したと報じられている。これにより、ブレンダン・ダシーの仮釈放適格時期が前倒しされることになった。報道によれば、仮釈放の可能性が生じる時期は2048年から2036年に変更されるという。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "「Making a Murderer」の主題となった人物の終身刑がウィスコンシン州知事によって減刑されたこと",
+          "減刑の結果、ブレンダン・ダシーの仮釈放の時期が早まり、最短で2036年になること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "知事による減刑の具体的な決定プロセスや背景事情の詳細"
+        ]
       },
       "title": "‘Making a Murderer’ subject gets life prison sentence commuted by lame-duck Wisconsin governor",
       "source_count": 2,
@@ -1123,7 +1003,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2027-01-01T20:15:34+00:00",
-      "updated_at": "2027-01-02T01:46:08.318929+00:00",
+      "updated_at": "2027-01-02T09:42:24.958019+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -1140,56 +1020,28 @@
       ]
     },
     {
-      "id": "4c5f8df62af6d326",
-      "signature": "4c5f8df62af6d326",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2027-01-01T18:54:46+00:00",
-      "updated_at": "2027-01-02T01:46:08.318943+00:00",
-      "sources": [
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
-          "url": "https://www.inquirer.com/news/nation-world/trump-tariffs-canada-auto-industry-usmca-retaliation-20270101.html",
-          "published_at": "2027-01-01T18:54:46+00:00"
-        },
-        {
-          "source": "Anchorage Daily News",
-          "title": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
-          "url": "https://www.adn.com/business-economy/2027/01/01/trump-boosts-tariff-on-autos-from-canada-to-35-from-25-in-latest-protectionist-move/",
-          "published_at": "2027-01-01T16:02:16+00:00"
-        }
-      ]
-    },
-    {
       "id": "2bb5f23cc9f5f876",
       "signature": "2bb5f23cc9f5f876",
       "labels": [
-        "複数社一致"
+        "複数社一致",
+        "食い違いあり"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "インド管理下のカシミールで雪崩により少なくとも72人が死亡",
+      "summary_ja": "インド管理下のカシミールで2度の雪崩が発生し、少なくとも72人が死亡したと報じられている。遠隔地にある村では救助活動が続けられており、多くの人々が行方不明となっている。村が孤立している状況もあり、今後の状況推移によっては死者数がさらに増加する可能性が懸念されている。",
       "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
+        "agreed": [
+          "インド管理下のカシミールで雪崩が発生したこと",
+          "死者数が少なくとも72人であること",
+          "現地で救助活動が継続されていること"
+        ],
+        "discrepancies": [
+          "BBC Asiaが「遠隔地の村（remote village）」としているのに対し、Al Jazeera Englishは「Gund Gul SheikhとAbdulahanの2つの村が孤立した（Gund Gul Sheikh and Abdulahan villages cut off）」と具体的な村名および2つの村であることを挙げている"
+        ],
+        "unconfirmed": [
+          "行方不明者の具体的な人数や総数",
+          "最終的な死者数がどの程度まで増えるかという見通しの正確な規模"
+        ]
       },
       "title": "Kashmir avalanches kill at least 72 people",
       "source_count": 2,
@@ -1200,7 +1052,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2027-01-01T18:29:39+00:00",
-      "updated_at": "2027-01-02T01:46:08.318956+00:00",
+      "updated_at": "2027-01-02T09:42:25.834590+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1239,7 +1091,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2027-01-01T18:06:00+00:00",
-      "updated_at": "2027-01-02T01:46:08.318974+00:00",
+      "updated_at": "2027-01-02T09:42:26.826135+00:00",
       "sources": [
         {
           "source": "Honolulu Star-Advertiser",
@@ -1262,8 +1114,8 @@
       ]
     },
     {
-      "id": "544430ee0bc40c48",
-      "signature": "544430ee0bc40c48",
+      "id": "b55056f14f0490b8",
+      "signature": "b55056f14f0490b8",
       "labels": [
         "複数社一致"
       ],
@@ -1275,28 +1127,27 @@
         "discrepancies": [],
         "unconfirmed": []
       },
-      "title": "Cuba strikes may play well for Marco Rubio — in South Florida",
+      "title": "US intel agencies brief Congress but provide no evidence Cuba was planning an imminent drone attack",
       "source_count": 2,
       "regions": [
-        "アメリカ",
-        "世界"
+        "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2027-01-01T10:30:00+00:00",
-      "updated_at": "2027-01-02T01:46:08.318989+00:00",
+      "latest_at": "2027-01-01T17:46:07+00:00",
+      "updated_at": "2027-01-02T09:42:26.826175+00:00",
       "sources": [
         {
-          "source": "Tampa Bay Times",
-          "title": "Cuba strikes may play well for Marco Rubio — in South Florida",
-          "url": "https://www.tampabay.com/news/florida-politics/elections/2027/01/01/marco-rubio-cuba-strikes-presidential-politics/",
-          "published_at": "2027-01-01T10:30:00+00:00"
+          "source": "Anchorage Daily News",
+          "title": "US intel agencies brief Congress but provide no evidence Cuba was planning an imminent drone attack",
+          "url": "https://www.adn.com/nation-world/2027/01/01/us-intel-agencies-brief-congress-but-provide-no-evidence-cuba-was-planning-an-imminent-drone-attack/",
+          "published_at": "2027-01-01T17:46:07+00:00"
         },
         {
-          "source": "Al Jazeera English",
-          "title": "What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba?",
-          "url": "https://www.aljazeera.com/news/2026/12/29/what-roles-did-marco-rubio-and-pete-hegseth-play-in-us-strikes-on-cuba?traffic_source=rss",
-          "published_at": "2026-12-29T23:44:52+00:00"
+          "source": "The Philadelphia Inquirer",
+          "title": "U.S. intel agencies brief Congress but provide no evidence Cuba was planning an imminent attack",
+          "url": "https://www.inquirer.com/news/nation-world/us-attack-cuba-intelligence-agencies-congress-drone-program-no-imminent-threat-20270101.html",
+          "published_at": "2027-01-01T17:14:20+00:00"
         }
       ]
     },
@@ -1330,7 +1181,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2027-01-01T10:08:20+00:00",
-      "updated_at": "2027-01-02T01:46:08.319003+00:00",
+      "updated_at": "2027-01-02T09:42:26.826197+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1368,7 +1219,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2027-01-01T00:17:15+00:00",
-      "updated_at": "2027-01-02T01:46:08.319018+00:00",
+      "updated_at": "2027-01-02T09:42:26.826220+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1407,7 +1258,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-31T21:17:56+00:00",
-      "updated_at": "2027-01-02T01:46:08.319065+00:00",
+      "updated_at": "2027-01-02T09:42:26.826256+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1464,7 +1315,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-31T17:53:40+00:00",
-      "updated_at": "2027-01-02T01:46:08.319086+00:00",
+      "updated_at": "2027-01-02T09:42:26.826282+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1509,7 +1360,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-30T12:21:22+00:00",
-      "updated_at": "2027-01-02T01:46:08.319100+00:00",
+      "updated_at": "2027-01-02T09:42:26.826301+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1548,7 +1399,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-30T11:43:44+00:00",
-      "updated_at": "2027-01-02T01:46:08.319114+00:00",
+      "updated_at": "2027-01-02T09:42:26.826319+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1587,7 +1438,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-30T10:53:25+00:00",
-      "updated_at": "2027-01-02T01:46:08.319127+00:00",
+      "updated_at": "2027-01-02T09:42:26.826339+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1600,83 +1451,6 @@
           "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
           "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-28T10:58:53+00:00"
-        }
-      ]
-    },
-    {
-      "id": "f10e5d4a4ab6ad8f",
-      "signature": "f10e5d4a4ab6ad8f",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
-      "source_count": 2,
-      "regions": [
-        "世界",
-        "中南米"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-30T07:34:28+00:00",
-      "updated_at": "2027-01-02T01:46:08.319140+00:00",
-      "sources": [
-        {
-          "source": "BBC Latin America",
-          "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-30T07:34:28+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Trump says Rubio holding daily talks with Cuba after US strikes",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss",
-          "published_at": "2026-12-30T02:59:33+00:00"
-        }
-      ]
-    },
-    {
-      "id": "b247408fc9ee6ba8",
-      "signature": "b247408fc9ee6ba8",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Astronauts complete spacewalk to repair ISS cooling system",
-      "source_count": 2,
-      "regions": [
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-29T23:58:34+00:00",
-      "updated_at": "2027-01-02T01:46:08.319152+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Astronauts complete spacewalk to repair ISS cooling system",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/astronauts-complete-spacewalk-to-repair-iss-cooling-system?traffic_source=rss",
-          "published_at": "2026-12-29T23:58:34+00:00"
-        },
-        {
-          "source": "The Guardian World",
-          "title": "Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system",
-          "url": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk",
-          "published_at": "2026-12-29T21:03:34+00:00"
         }
       ]
     }
