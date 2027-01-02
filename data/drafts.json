@@ -1,26 +1,113 @@
 {
   "project": "LYTORA",
-  "generated_at": "2027-01-01T19:09:39.789018+00:00",
+  "generated_at": "2027-01-02T01:46:08.319156+00:00",
   "api_usage": {
     "date": "2027-01-02",
-    "calls": 5,
+    "calls": 13,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 39,
+  "count": 40,
   "drafts": [
+    {
+      "id": "d3e4303c26ac8bbc",
+      "signature": "d3e4303c26ac8bbc",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "第1シードのジョージア大、ピーチボウル準々決勝でBYUを圧倒",
+      "summary_ja": "金曜日に行われた大学フットボール・プレーオフのピーチボウル準々決勝において、第1シードのジョージア大学が第8シードのBYUを破った。ジョージア大のガナー・ストックトンはこの試合で2つのタッチダウンパスを通した。報道によると、ジョージア大が勝利を収めたとされている。",
+      "check": {
+        "agreed": [
+          "ジョージア大学がBYUに勝利したこと",
+          "試合がピーチボウル（大学フットボール・プレーオフ準々決勝）で行われたこと",
+          "試合日が金曜日であること",
+          "ジョージア大学が第1シード、BYUが第8シードであったこと",
+          "ガナー・ストックトンが2つのタッチダウンパスを通したこと"
+        ],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Top seed Georgia rolls past BYU in Peach Bowl quarterfinal",
+      "source_count": 1,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [
+        "Georgia"
+      ],
+      "priority": true,
+      "latest_at": "2027-01-02T01:25:22+00:00",
+      "updated_at": "2027-01-02T01:46:02.273904+00:00",
+      "sources": [
+        {
+          "source": "Las Vegas Review-Journal",
+          "title": "Top seed Georgia rolls past BYU in Peach Bowl quarterfinal",
+          "url": "https://www.reviewjournal.com/sports/football/top-seed-georgia-rolls-past-byu-in-peach-bowl-quarterfinal-3934201/",
+          "published_at": "2027-01-02T01:25:22+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1fd02e9505ee2c94",
+      "signature": "1fd02e9505ee2c94",
+      "labels": [
+        "単独報道"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "ウガンダのエルゴン山周辺の住民、土地を守るために立ち上がる",
+      "summary_ja": "ウガンダのエルゴン山において、地滑りの危険性を理由に立ち退きを迫られている住民らが、自分たちの土地を守るために闘っている。住民らは、政府から提示された補償金では新生活を始めるには少なすぎると主張している。この立ち退きと補償をめぐる問題に対し、住民らは反発を示している。",
+      "check": {
+        "agreed": [
+          "ウガンダのエルゴン山周辺の住民が地滑りリスクによる立ち退きに直面していること",
+          "政府からの補償金が少なすぎて新生活を始められないと住民が主張していること",
+          "住民が土地を守るために闘っていること"
+        ],
+        "discrepancies": [],
+        "unconfirmed": [
+          "政府側の具体的な補償金の額面や対応の詳細",
+          "強制立ち退きが実行される具体的な時期"
+        ]
+      },
+      "title": "Uganda’s Mount Elgon families fight to keep their land",
+      "source_count": 1,
+      "regions": [
+        "世界"
+      ],
+      "countries": [
+        "Uganda"
+      ],
+      "priority": true,
+      "latest_at": "2027-01-02T00:55:24+00:00",
+      "updated_at": "2027-01-02T01:46:03.192003+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Uganda’s Mount Elgon families fight to keep their land",
+          "url": "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss",
+          "published_at": "2027-01-02T00:55:24+00:00"
+        }
+      ]
+    },
     {
       "id": "fb417c8b9ed97522",
       "signature": "fb417c8b9ed97522",
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "イエメン政府、タイズでのモスク砲撃でフーシ派を非難",
+      "summary_ja": "イエメン政府が、タイズを見下ろす山岳地帯のマスラアとハドナンにおいて、イエメン軍が反撃を開始したと発表した。政府側はフーシ派がタイズのモスクを砲撃したと非難している。この報道はアルジャジーラ・イングリッシュによって伝えられた。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "イエメン政府（または軍）がタイズの山岳地帯（マスラアおよびハドナン）に関連していること",
+          "フーシ派によるモスクへの砲撃が非難されていること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "実際にモスクが砲撃されたかどうか",
+          "イエメン軍の反撃による具体的な被害や戦況の詳細は示されていない"
+        ]
       },
       "title": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
       "source_count": 1,
@@ -32,7 +119,7 @@
       ],
       "priority": true,
       "latest_at": "2027-01-01T18:19:04+00:00",
-      "updated_at": "2027-01-01T19:09:39.788449+00:00",
+      "updated_at": "2027-01-02T01:46:04.246305+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -48,13 +135,19 @@
       "labels": [
         "単独報道"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "第1シードのジョージア大、ピーチボウルでBYUと対戦しCFP優勝からの遠ざかっていた期間の終了を狙う",
+      "summary_ja": "全米のFBS138チームの大部分にとって、過去4シーズンにおけるジョージア大学の成功はプログラム史上最高の時期の1つに数えられるものとなる。ジョージア大はピーチボウルにおいてBYUとの対戦を控えている。この記事はジョージア大の近年の成功や今後の試合に向けた状況について報じている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "ジョージア大学が過去4シーズンにわたり高い成功を収めている点",
+          "ピーチボウルにおいてジョージア大学とBYUが対戦すること"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "試合の具体的な勝敗や詳細な経過",
+          "両チームの最終的な成績やランキングに関する詳細"
+        ]
       },
       "title": "No. 1 Georgia eyes end to CFP drought vs. BYU in Peach Bowl",
       "source_count": 1,
@@ -66,54 +159,13 @@
       ],
       "priority": true,
       "latest_at": "2027-01-01T18:00:00+00:00",
-      "updated_at": "2027-01-01T19:09:39.788482+00:00",
+      "updated_at": "2027-01-02T01:46:05.229667+00:00",
       "sources": [
         {
           "source": "St. Louis Post-Dispatch",
           "title": "No. 1 Georgia eyes end to CFP drought vs. BYU in Peach Bowl",
           "url": "https://www.stltoday.com/sports/college/football/article_f3eef141-b53a-53eb-a15c-c1d5d44d9c26.html",
           "published_at": "2027-01-01T18:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "77f4897fe8d01367",
-      "signature": "77f4897fe8d01367",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "ジョーダン議員、縮小した共和党を率いてトランプ擁護へ",
-      "summary_ja": "ワシントン発の報道によると、共和党のジム・ジョーダン下院議員（オハイオ州選出）は、これまでカメラの前や委員会室で扇動的な存在感を高めてきた。待望されていた下院共和党トップへの就任を果たした今、自身が率いる共和党議員団をまとめ上げられることを証明しなければならない。",
-      "check": {
-        "agreed": [
-          "ジム・ジョーダン下院議員が下院共和党のトップに就任したこと",
-          "同議員がこれまで委員会等で強い存在感を示してきたこと",
-          "縮小した共和党議員団を率いてトランプ擁護等の役割を担うこと"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "ジョーダン議員が実際に共和党議員団をまとめ上げられるかどうか",
-          "今後のトランプ擁護における具体的な戦略や影響"
-        ]
-      },
-      "title": "Jordan set to lead diminished GOP in defense of Trump",
-      "source_count": 1,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [
-        "Jordan"
-      ],
-      "priority": true,
-      "latest_at": "2027-01-01T07:26:17+00:00",
-      "updated_at": "2027-01-01T19:09:39.788497+00:00",
-      "sources": [
-        {
-          "source": "The Buffalo News",
-          "title": "Jordan set to lead diminished GOP in defense of Trump",
-          "url": "https://buffalonews.com/article_bb06f65d-6e59-528d-bd9e-068fc67b3319.html",
-          "published_at": "2027-01-01T07:26:17+00:00"
         }
       ]
     },
@@ -148,7 +200,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-31T18:13:52+00:00",
-      "updated_at": "2027-01-01T19:09:39.788513+00:00",
+      "updated_at": "2027-01-02T01:46:06.242427+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -189,7 +241,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-31T16:33:09+00:00",
-      "updated_at": "2027-01-01T19:09:39.788527+00:00",
+      "updated_at": "2027-01-02T01:46:06.242461+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -231,7 +283,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-31T13:05:51+00:00",
-      "updated_at": "2027-01-01T19:09:39.788541+00:00",
+      "updated_at": "2027-01-02T01:46:06.242474+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -274,7 +326,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-31T11:08:35+00:00",
-      "updated_at": "2027-01-01T19:09:39.788554+00:00",
+      "updated_at": "2027-01-02T01:46:06.242490+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -314,7 +366,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-31T09:14:17+00:00",
-      "updated_at": "2027-01-01T19:09:39.788571+00:00",
+      "updated_at": "2027-01-02T01:46:06.242501+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -355,7 +407,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-31T08:36:54+00:00",
-      "updated_at": "2027-01-01T19:09:39.788584+00:00",
+      "updated_at": "2027-01-02T01:46:06.242512+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -397,7 +449,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-31T05:00:42+00:00",
-      "updated_at": "2027-01-01T19:09:39.788596+00:00",
+      "updated_at": "2027-01-02T01:46:06.242521+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -437,7 +489,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-31T01:16:09+00:00",
-      "updated_at": "2027-01-01T19:09:39.788608+00:00",
+      "updated_at": "2027-01-02T01:46:06.242532+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -477,7 +529,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-31T00:45:45+00:00",
-      "updated_at": "2027-01-01T19:09:39.788619+00:00",
+      "updated_at": "2027-01-02T01:46:06.242541+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -519,7 +571,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-30T20:40:36+00:00",
-      "updated_at": "2027-01-01T19:09:39.788630+00:00",
+      "updated_at": "2027-01-02T01:46:06.242551+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -559,7 +611,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-30T19:59:29+00:00",
-      "updated_at": "2027-01-01T19:09:39.788643+00:00",
+      "updated_at": "2027-01-02T01:46:06.242561+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -598,7 +650,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-30T10:49:17+00:00",
-      "updated_at": "2027-01-01T19:09:39.788659+00:00",
+      "updated_at": "2027-01-02T01:46:06.242575+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -644,7 +696,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-30T02:30:36+00:00",
-      "updated_at": "2027-01-01T19:09:39.788671+00:00",
+      "updated_at": "2027-01-02T01:46:06.242585+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -685,7 +737,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-30T02:07:07+00:00",
-      "updated_at": "2027-01-01T19:09:39.788682+00:00",
+      "updated_at": "2027-01-02T01:46:06.242594+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -726,7 +778,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-30T00:01:08+00:00",
-      "updated_at": "2027-01-01T19:09:39.788692+00:00",
+      "updated_at": "2027-01-02T01:46:06.242603+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -769,7 +821,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T16:48:23+00:00",
-      "updated_at": "2027-01-01T19:09:39.788704+00:00",
+      "updated_at": "2027-01-02T01:46:06.242612+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -810,7 +862,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T07:15:27+00:00",
-      "updated_at": "2027-01-01T19:09:39.788715+00:00",
+      "updated_at": "2027-01-02T01:46:06.242621+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -852,7 +904,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:11:51+00:00",
-      "updated_at": "2027-01-01T19:09:39.788725+00:00",
+      "updated_at": "2027-01-02T01:46:06.242630+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -863,18 +915,84 @@
       ]
     },
     {
-      "id": "53f2c1428892d9a1",
-      "signature": "53f2c1428892d9a1",
+      "id": "e5f45e8962db6aa3",
+      "signature": "e5f45e8962db6aa3",
       "labels": [
         "複数社一致"
       ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
+      "check_status": "gemini",
+      "headline_ja": "トランプ氏、米国とイスラエルがイランに対する共同作戦を開始したと発表",
+      "summary_ja": "トランプ米大統領は、米国とイスラエルがイランに対して新たな共同攻撃（共同作戦）を開始したと発表した。このストライキは、10カ月に及ぶ紛争の中で数カ月にわたる小康状態を経て、大規模な軍事作戦への回帰を示すものであると報じられている。また、今回の攻撃はこの紛争の重大なエスカレーションであり、世界経済や米国政治に影響を与えていると伝えられている。",
       "check": {
-        "agreed": [],
+        "agreed": [
+          "トランプ氏が、米国とイスラエルがイランに対する共同作戦（共同ストライキ）を開始したと述べたこと",
+          "紛争が10カ月経過していること",
+          "数カ月の小康状態を経て大規模な作戦が再開されたこと"
+        ],
         "discrepancies": [],
-        "unconfirmed": []
+        "unconfirmed": [
+          "実際の被害状況や軍事作戦の具体的な規模",
+          "イラン側の公式な反応や対応"
+        ]
+      },
+      "title": "Trump says US, Israel have launched joint campaign against Iran",
+      "source_count": 4,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2027-01-02T00:21:23+00:00",
+      "updated_at": "2027-01-02T01:46:06.242653+00:00",
+      "sources": [
+        {
+          "source": "Portland Press Herald",
+          "title": "Trump says US, Israel have launched joint campaign against Iran",
+          "url": "https://www.pressherald.com/2027/01/01/trump-says-us-israel-have-launched-joint-campaign-against-iran/",
+          "published_at": "2027-01-02T00:21:23+00:00"
+        },
+        {
+          "source": "Anchorage Daily News",
+          "title": "Trump says U.S. and Israel have launched joint campaign against Iran",
+          "url": "https://www.adn.com/nation-world/2027/01/01/us-israel-launch-new-joint-strikes-against-iran/",
+          "published_at": "2027-01-01T23:46:56+00:00"
+        },
+        {
+          "source": "Las Vegas Review-Journal",
+          "title": "US, Israel have launched joint campaign against Iran",
+          "url": "https://www.reviewjournal.com/news/nation-and-world/president-trump-says-us-israel-have-launched-joint-campaign-against-iran-3934141/",
+          "published_at": "2027-01-01T23:34:22+00:00"
+        },
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "Trump says U.S. and Israel have launched joint campaign against Iran",
+          "url": "https://www.inquirer.com/news/nation-world/us-iran-war-meeting-regional-mideast-leaders-israel-trump-strikes-hormuz-20270101.html",
+          "published_at": "2027-01-01T19:16:06+00:00"
+        }
+      ]
+    },
+    {
+      "id": "53f2c1428892d9a1",
+      "signature": "53f2c1428892d9a1",
+      "labels": [
+        "複数社一致",
+        "食い違いあり"
+      ],
+      "check_status": "gemini",
+      "headline_ja": "米情報機関が議会にキューバに関するブリーフィングを行うも、切迫した攻撃の証拠は示されず",
+      "summary_ja": "アメリカの情報機関が議会に対し、キューバのドローン計画などについてブリーフィングを実施した。しかし、キューバによる差し迫った攻撃の計画や脅威を示す証拠は提供されなかったとされる。この動きは、国際的な反発や国際法違反の指摘を招いた米国のキューバ攻撃に対する正当化を試みるものとして報じられている。ハバナ側は脅威となる兵器の保有を否定している。",
+      "check": {
+        "agreed": [
+          "米情報機関が議会に対してキューバに関するブリーフィングを行ったこと",
+          "切迫した攻撃や脅威に関する証拠が示されなかったこと"
+        ],
+        "discrepancies": [
+          "Anchorage Daily Newsの見出しでは「ドローン攻撃」とされているが、The Philadelphia Inquirerの見出しでは単に「攻撃」とされている点"
+        ],
+        "unconfirmed": [
+          "キューバ側が保有する兵器の正確な実態",
+          "米国による攻撃の法的正当性に関する最終的な公式判断"
+        ]
       },
       "title": "US intel agencies brief Congress but provide no evidence Cuba was planning an imminent drone attack",
       "source_count": 3,
@@ -884,7 +1002,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2027-01-01T17:46:07+00:00",
-      "updated_at": "2027-01-01T19:09:39.788746+00:00",
+      "updated_at": "2027-01-02T01:46:07.193868+00:00",
       "sources": [
         {
           "source": "Anchorage Daily News",
@@ -903,6 +1021,121 @@
           "title": "Intel agencies brief Congress on Cuba drone program but didn’t assess imminent threat before strike",
           "url": "https://www.reviewjournal.com/news/politics-and-government/intel-agencies-brief-congress-on-cuba-drone-program-but-didnt-assess-imminent-threat-before-strike-3934015/",
           "published_at": "2027-01-01T16:39:40+00:00"
+        }
+      ]
+    },
+    {
+      "id": "29147cde2bb2eca6",
+      "signature": "29147cde2bb2eca6",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "New Year’s storm batters California with drenching rains, blizzard in mountains",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2027-01-02T00:11:39+00:00",
+      "updated_at": "2027-01-02T01:46:08.318878+00:00",
+      "sources": [
+        {
+          "source": "Las Vegas Review-Journal",
+          "title": "New Year’s storm batters California with drenching rains, blizzard in mountains",
+          "url": "https://www.reviewjournal.com/news/nation-and-world/new-years-storm-batters-california-with-drenching-rains-blizzard-in-mountains-3934162/",
+          "published_at": "2027-01-02T00:11:39+00:00"
+        },
+        {
+          "source": "The Philadelphia Inquirer",
+          "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
+          "url": "https://www.inquirer.com/wires/ap/california-extreme-storms-floods-mudslides-snow-rose-bowl-parade-game-postponed-20270101.html",
+          "published_at": "2027-01-01T20:59:47+00:00"
+        }
+      ]
+    },
+    {
+      "id": "5b39f5fdbb943763",
+      "signature": "5b39f5fdbb943763",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+      "source_count": 2,
+      "regions": [
+        "世界",
+        "中東"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2027-01-01T22:20:53+00:00",
+      "updated_at": "2027-01-02T01:46:08.318913+00:00",
+      "sources": [
+        {
+          "source": "BBC Middle East",
+          "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+          "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2027-01-01T22:20:53+00:00"
+        },
+        {
+          "source": "Al Jazeera English",
+          "title": "Israeli attacks in Gaza kill 14, including two children",
+          "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss",
+          "published_at": "2027-01-01T08:36:29+00:00"
+        }
+      ]
+    },
+    {
+      "id": "71d990a2e10f1348",
+      "signature": "71d990a2e10f1348",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "‘Making a Murderer’ subject gets life prison sentence commuted by lame-duck Wisconsin governor",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2027-01-01T20:15:34+00:00",
+      "updated_at": "2027-01-02T01:46:08.318929+00:00",
+      "sources": [
+        {
+          "source": "Anchorage Daily News",
+          "title": "‘Making a Murderer’ subject gets life prison sentence commuted by lame-duck Wisconsin governor",
+          "url": "https://www.adn.com/nation-world/2027/01/01/making-a-murderer-subject-gets-life-prison-sentence-commuted-by-lame-duck-wisconsin-governor/",
+          "published_at": "2027-01-01T20:15:34+00:00"
+        },
+        {
+          "source": "Bangor Daily News",
+          "title": "‘Making a Murderer’ subject gets life prison sentence commuted by lame-duck Wisconsin governor",
+          "url": "https://www.bangordailynews.com/2027/01/01/nation/making-a-murderer-subject-gets-life-prison-sentence-commuted-by-lame-duck-wisconsin-governor/",
+          "published_at": "2027-01-01T18:57:37+00:00"
         }
       ]
     },
@@ -928,7 +1161,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2027-01-01T18:54:46+00:00",
-      "updated_at": "2027-01-01T19:09:39.788761+00:00",
+      "updated_at": "2027-01-02T01:46:08.318943+00:00",
       "sources": [
         {
           "source": "The Philadelphia Inquirer",
@@ -967,7 +1200,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2027-01-01T18:29:39+00:00",
-      "updated_at": "2027-01-01T19:09:39.788776+00:00",
+      "updated_at": "2027-01-02T01:46:08.318956+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1006,7 +1239,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2027-01-01T18:06:00+00:00",
-      "updated_at": "2027-01-01T19:09:39.788795+00:00",
+      "updated_at": "2027-01-02T01:46:08.318974+00:00",
       "sources": [
         {
           "source": "Honolulu Star-Advertiser",
@@ -1025,45 +1258,6 @@
           "title": "World welcomes 2027 with fireworks, music and traditional ceremonies",
           "url": "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies?traffic_source=rss",
           "published_at": "2026-12-31T18:01:29+00:00"
-        }
-      ]
-    },
-    {
-      "id": "5b39f5fdbb943763",
-      "signature": "5b39f5fdbb943763",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-      "source_count": 2,
-      "regions": [
-        "世界",
-        "中東"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2027-01-01T16:22:45+00:00",
-      "updated_at": "2027-01-01T19:09:39.788810+00:00",
-      "sources": [
-        {
-          "source": "BBC Middle East",
-          "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-          "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2027-01-01T16:22:45+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Israeli attacks in Gaza kill 14, including two children",
-          "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss",
-          "published_at": "2027-01-01T08:36:29+00:00"
         }
       ]
     },
@@ -1090,7 +1284,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2027-01-01T10:30:00+00:00",
-      "updated_at": "2027-01-01T19:09:39.788825+00:00",
+      "updated_at": "2027-01-02T01:46:08.318989+00:00",
       "sources": [
         {
           "source": "Tampa Bay Times",
@@ -1136,7 +1330,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2027-01-01T10:08:20+00:00",
-      "updated_at": "2027-01-01T19:09:39.788839+00:00",
+      "updated_at": "2027-01-02T01:46:08.319003+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1149,93 +1343,6 @@
           "title": "Trump says US working to get stranded Americans out of Cuba",
           "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
           "published_at": "2026-12-31T20:27:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "1be8ba598aaef6cf",
-      "signature": "1be8ba598aaef6cf",
-      "labels": [
-        "複数社一致",
-        "食い違いあり"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "2026年に失った人々を追悼する各メディアの報道",
-      "summary_ja": "The Philadelphia Inquirer紙は、ボブ・ブーン氏やノラ・ムチャニック氏、フランク・P・オリヴィエリ氏など、2026年にフィラデルフィアで影響を与え亡くなった人々を追悼している。Bangor Daily News紙は、ホットドッグ業者から裁判官になった人物やキリスト教セクトのメンバー、マスタードの相続人、民権指導者、ファーストレスポンダーなど、2026年にメイン州で亡くなった著名な人々を振り返っている。両紙ともに、2027年1月1日付で2026年に死去した地域ゆかりの人物らを回顧する記事を報じている。",
-      "check": {
-        "agreed": [
-          "2026年に亡くなった地域ゆかりの人物や故人を回顧・追悼する内容である点",
-          "公開日が2027年1月1日である点"
-        ],
-        "discrepancies": [
-          "追悼の対象地域が異なる（フィラデルフィアとメイン州）",
-          "取り上げられている具体的な人物や職業が異なる"
-        ],
-        "unconfirmed": [
-          "それぞれの地域で他にもどのような人物が追悼の対象となっているか",
-          "記事で言及された人物の具体的な死因や詳細な背景"
-        ]
-      },
-      "title": "Remembering those Philly lost in 2026",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2027-01-01T10:01:00+00:00",
-      "updated_at": "2027-01-01T19:09:39.788855+00:00",
-      "sources": [
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Remembering those Philly lost in 2026",
-          "url": "https://www.inquirer.com/obituaries/philadelphia-deaths-2026-in-memoriam-20270101.html",
-          "published_at": "2027-01-01T10:01:00+00:00"
-        },
-        {
-          "source": "Bangor Daily News",
-          "title": "The notable Mainers we lost in 2026",
-          "url": "https://www.bangordailynews.com/2027/01/01/state/state-culture/maine-notable-deaths-2026-obituaries-joam40zk0w/",
-          "published_at": "2027-01-01T06:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "6557efe79a3a0e87",
-      "signature": "6557efe79a3a0e87",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "U.S. strikes threaten China's partnership with Cuba",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "中南米"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2027-01-01T07:26:20+00:00",
-      "updated_at": "2027-01-01T19:09:39.788870+00:00",
-      "sources": [
-        {
-          "source": "The Buffalo News",
-          "title": "U.S. strikes threaten China's partnership with Cuba",
-          "url": "https://buffalonews.com/article_39e10639-77e8-51b2-bb03-de5672048739.html",
-          "published_at": "2027-01-01T07:26:20+00:00"
-        },
-        {
-          "source": "BBC Latin America",
-          "title": "How is China reacting to US strikes on Cuba?",
-          "url": "https://www.bbc.co.uk/news/videos/c61kkj8rkx1zo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-29T12:16:21+00:00"
         }
       ]
     },
@@ -1261,7 +1368,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2027-01-01T00:17:15+00:00",
-      "updated_at": "2027-01-01T19:09:39.788885+00:00",
+      "updated_at": "2027-01-02T01:46:08.319018+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1300,7 +1407,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-31T21:17:56+00:00",
-      "updated_at": "2027-01-01T19:09:39.788911+00:00",
+      "updated_at": "2027-01-02T01:46:08.319065+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1357,7 +1464,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-31T17:53:40+00:00",
-      "updated_at": "2027-01-01T19:09:39.788930+00:00",
+      "updated_at": "2027-01-02T01:46:08.319086+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1402,7 +1509,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-30T12:21:22+00:00",
-      "updated_at": "2027-01-01T19:09:39.788944+00:00",
+      "updated_at": "2027-01-02T01:46:08.319100+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -1441,7 +1548,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-30T11:43:44+00:00",
-      "updated_at": "2027-01-01T19:09:39.788959+00:00",
+      "updated_at": "2027-01-02T01:46:08.319114+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1480,7 +1587,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-30T10:53:25+00:00",
-      "updated_at": "2027-01-01T19:09:39.788972+00:00",
+      "updated_at": "2027-01-02T01:46:08.319127+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1519,7 +1626,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-30T07:34:28+00:00",
-      "updated_at": "2027-01-01T19:09:39.788986+00:00",
+      "updated_at": "2027-01-02T01:46:08.319140+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1532,44 +1639,6 @@
           "title": "Trump says Rubio holding daily talks with Cuba after US strikes",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss",
           "published_at": "2026-12-30T02:59:33+00:00"
-        }
-      ]
-    },
-    {
-      "id": "eb9f92301a45b440",
-      "signature": "eb9f92301a45b440",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "US isolated as UN security council members condemn attack on Cuba",
-      "source_count": 2,
-      "regions": [
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-30T06:05:02+00:00",
-      "updated_at": "2027-01-01T19:09:39.789000+00:00",
-      "sources": [
-        {
-          "source": "The Guardian World",
-          "title": "US isolated as UN security council members condemn attack on Cuba",
-          "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
-          "published_at": "2026-12-30T06:05:02+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "UN Security Council members spar over US strike on Cuba, international law",
-          "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
-          "published_at": "2026-12-29T19:15:05+00:00"
         }
       ]
     },
@@ -1595,7 +1664,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-29T23:58:34+00:00",
-      "updated_at": "2027-01-01T19:09:39.789015+00:00",
+      "updated_at": "2027-01-02T01:46:08.319152+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
