@@ -1,12 +1,12 @@
 {
   "project": "LYTORA",
-  "generated_at": "2027-01-02T09:42:26.826343+00:00",
+  "generated_at": "2027-01-02T17:37:37.584145+00:00",
   "api_usage": {
     "date": "2027-01-02",
     "calls": 24,
     "model": "gemini-3.5-flash-lite"
   },
-  "count": 34,
+  "count": 32,
   "drafts": [
     {
       "id": "3376bd51d7d92dd0",
@@ -38,7 +38,7 @@
       ],
       "priority": true,
       "latest_at": "2027-01-02T08:09:05+00:00",
-      "updated_at": "2027-01-02T09:42:21.088661+00:00",
+      "updated_at": "2027-01-02T17:37:37.583604+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -78,7 +78,7 @@
       ],
       "priority": true,
       "latest_at": "2027-01-02T01:25:22+00:00",
-      "updated_at": "2027-01-02T09:42:21.928408+00:00",
+      "updated_at": "2027-01-02T17:37:37.583634+00:00",
       "sources": [
         {
           "source": "Las Vegas Review-Journal",
@@ -119,7 +119,7 @@
       ],
       "priority": true,
       "latest_at": "2027-01-02T00:55:24+00:00",
-      "updated_at": "2027-01-02T09:42:21.928445+00:00",
+      "updated_at": "2027-01-02T17:37:37.583653+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -159,53 +159,13 @@
       ],
       "priority": true,
       "latest_at": "2027-01-01T18:19:04+00:00",
-      "updated_at": "2027-01-02T09:42:21.928465+00:00",
+      "updated_at": "2027-01-02T17:37:37.583669+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
           "title": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
           "url": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss",
           "published_at": "2027-01-01T18:19:04+00:00"
-        }
-      ]
-    },
-    {
-      "id": "8bb916a48fd52d8b",
-      "signature": "8bb916a48fd52d8b",
-      "labels": [
-        "単独報道"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "第1シードのジョージア大、ピーチボウルでBYUと対戦しCFP優勝からの遠ざかっていた期間の終了を狙う",
-      "summary_ja": "全米のFBS138チームの大部分にとって、過去4シーズンにおけるジョージア大学の成功はプログラム史上最高の時期の1つに数えられるものとなる。ジョージア大はピーチボウルにおいてBYUとの対戦を控えている。この記事はジョージア大の近年の成功や今後の試合に向けた状況について報じている。",
-      "check": {
-        "agreed": [
-          "ジョージア大学が過去4シーズンにわたり高い成功を収めている点",
-          "ピーチボウルにおいてジョージア大学とBYUが対戦すること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "試合の具体的な勝敗や詳細な経過",
-          "両チームの最終的な成績やランキングに関する詳細"
-        ]
-      },
-      "title": "No. 1 Georgia eyes end to CFP drought vs. BYU in Peach Bowl",
-      "source_count": 1,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [
-        "Georgia"
-      ],
-      "priority": true,
-      "latest_at": "2027-01-01T18:00:00+00:00",
-      "updated_at": "2027-01-02T09:42:21.928484+00:00",
-      "sources": [
-        {
-          "source": "St. Louis Post-Dispatch",
-          "title": "No. 1 Georgia eyes end to CFP drought vs. BYU in Peach Bowl",
-          "url": "https://www.stltoday.com/sports/college/football/article_f3eef141-b53a-53eb-a15c-c1d5d44d9c26.html",
-          "published_at": "2027-01-01T18:00:00+00:00"
         }
       ]
     },
@@ -240,7 +200,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-31T18:13:52+00:00",
-      "updated_at": "2027-01-02T09:42:21.928509+00:00",
+      "updated_at": "2027-01-02T17:37:37.583685+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -281,7 +241,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-31T16:33:09+00:00",
-      "updated_at": "2027-01-02T09:42:21.928525+00:00",
+      "updated_at": "2027-01-02T17:37:37.583700+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -323,7 +283,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-31T13:05:51+00:00",
-      "updated_at": "2027-01-02T09:42:21.928545+00:00",
+      "updated_at": "2027-01-02T17:37:37.583715+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -366,7 +326,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-31T11:08:35+00:00",
-      "updated_at": "2027-01-02T09:42:21.928561+00:00",
+      "updated_at": "2027-01-02T17:37:37.583734+00:00",
       "sources": [
         {
           "source": "BBC Europe",
@@ -406,7 +366,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-31T09:14:17+00:00",
-      "updated_at": "2027-01-02T09:42:21.928576+00:00",
+      "updated_at": "2027-01-02T17:37:37.583749+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -447,7 +407,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-31T08:36:54+00:00",
-      "updated_at": "2027-01-02T09:42:21.928591+00:00",
+      "updated_at": "2027-01-02T17:37:37.583762+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -489,7 +449,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-31T05:00:42+00:00",
-      "updated_at": "2027-01-02T09:42:21.928606+00:00",
+      "updated_at": "2027-01-02T17:37:37.583775+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -529,7 +489,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-31T01:16:09+00:00",
-      "updated_at": "2027-01-02T09:42:21.928622+00:00",
+      "updated_at": "2027-01-02T17:37:37.583788+00:00",
       "sources": [
         {
           "source": "BBC Africa",
@@ -569,7 +529,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-31T00:45:45+00:00",
-      "updated_at": "2027-01-02T09:42:21.928636+00:00",
+      "updated_at": "2027-01-02T17:37:37.583800+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -611,7 +571,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-30T20:40:36+00:00",
-      "updated_at": "2027-01-02T09:42:21.928651+00:00",
+      "updated_at": "2027-01-02T17:37:37.583812+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -651,7 +611,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-30T19:59:29+00:00",
-      "updated_at": "2027-01-02T09:42:21.928666+00:00",
+      "updated_at": "2027-01-02T17:37:37.583825+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -692,7 +652,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-30T02:07:07+00:00",
-      "updated_at": "2027-01-02T09:42:21.928680+00:00",
+      "updated_at": "2027-01-02T17:37:37.583837+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -735,7 +695,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-27T16:48:23+00:00",
-      "updated_at": "2027-01-02T09:42:21.928695+00:00",
+      "updated_at": "2027-01-02T17:37:37.583849+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -776,7 +736,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-26T07:15:27+00:00",
-      "updated_at": "2027-01-02T09:42:21.928709+00:00",
+      "updated_at": "2027-01-02T17:37:37.583861+00:00",
       "sources": [
         {
           "source": "The Guardian World",
@@ -818,7 +778,7 @@
       ],
       "priority": true,
       "latest_at": "2026-12-22T17:11:51+00:00",
-      "updated_at": "2027-01-02T09:42:21.928724+00:00",
+      "updated_at": "2027-01-02T17:37:37.583872+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -829,8 +789,8 @@
       ]
     },
     {
-      "id": "0a5fbe8a01caedc5",
-      "signature": "0a5fbe8a01caedc5",
+      "id": "cd8bcd20c5aedbae",
+      "signature": "cd8bcd20c5aedbae",
       "labels": [
         "複数社一致"
       ],
@@ -843,14 +803,14 @@
         "unconfirmed": []
       },
       "title": "U.S. and Israel launch joint campaign against Iran as unpopular war intensifies anew",
-      "source_count": 4,
+      "source_count": 3,
       "regions": [
         "アメリカ"
       ],
       "countries": [],
       "priority": false,
       "latest_at": "2027-01-02T02:52:39+00:00",
-      "updated_at": "2027-01-02T09:42:21.928780+00:00",
+      "updated_at": "2027-01-02T17:37:37.583896+00:00",
       "sources": [
         {
           "source": "The Philadelphia Inquirer",
@@ -865,66 +825,239 @@
           "published_at": "2027-01-02T00:21:23+00:00"
         },
         {
-          "source": "Anchorage Daily News",
-          "title": "Trump says U.S. and Israel have launched joint campaign against Iran",
-          "url": "https://www.adn.com/nation-world/2027/01/01/us-israel-launch-new-joint-strikes-against-iran/",
-          "published_at": "2027-01-01T23:46:56+00:00"
-        },
-        {
           "source": "Las Vegas Review-Journal",
           "title": "US, Israel have launched joint campaign against Iran",
           "url": "https://www.reviewjournal.com/news/nation-and-world/president-trump-says-us-israel-have-launched-joint-campaign-against-iran-3934141/",
           "published_at": "2027-01-01T23:34:22+00:00"
-        },
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "Trump says U.S. and Israel have launched joint campaign against Iran",
-          "url": "https://www.inquirer.com/news/nation-world/us-iran-war-meeting-regional-mideast-leaders-israel-trump-strikes-hormuz-20270101.html",
-          "published_at": "2027-01-01T19:16:06+00:00"
         }
       ]
     },
     {
-      "id": "29147cde2bb2eca6",
-      "signature": "29147cde2bb2eca6",
+      "id": "3316e4d61810fd73",
+      "signature": "3316e4d61810fd73",
       "labels": [
         "複数社一致"
       ],
-      "check_status": "gemini",
-      "headline_ja": "新年の嵐がカリフォルニア州を直撃し、豪雨や山岳部の吹雪をもたらした",
-      "summary_ja": "元日に強力な冬の嵐がカリフォルニア州を襲い、南部都市で道路が冠水したほか、山岳部では吹雪となり大雪が降った。この影響により、ロサンゼルス近郊のパサデナでは、第138回ローズパレードとローズボウルゲームが土曜日まで延期された。各メディアの報道によると、悪天候により大規模な混乱が生じている。",
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
       "check": {
-        "agreed": [
-          "新年の嵐がカリフォルニア州を直撃したこと",
-          "激しい雨（豪雨）と山岳部での吹雪が発生したこと"
-        ],
+        "agreed": [],
         "discrepancies": [],
-        "unconfirmed": [
-          "嵐による具体的な被害総額や負傷者の有無",
-          "延期されたイベントが予定通り土曜日に開催されるかどうか"
-        ]
+        "unconfirmed": []
       },
-      "title": "New Year’s storm batters California with drenching rains, blizzard in mountains",
+      "title": "Bernadette Peters sets a standard for Jesse Eisenberg’s ‘The Debut’",
       "source_count": 2,
       "regions": [
         "アメリカ"
       ],
       "countries": [],
       "priority": false,
-      "latest_at": "2027-01-02T00:11:39+00:00",
-      "updated_at": "2027-01-02T09:42:22.541730+00:00",
+      "latest_at": "2027-01-02T17:30:00+00:00",
+      "updated_at": "2027-01-02T17:37:37.583913+00:00",
       "sources": [
         {
-          "source": "Las Vegas Review-Journal",
-          "title": "New Year’s storm batters California with drenching rains, blizzard in mountains",
-          "url": "https://www.reviewjournal.com/news/nation-and-world/new-years-storm-batters-california-with-drenching-rains-blizzard-in-mountains-3934162/",
-          "published_at": "2027-01-02T00:11:39+00:00"
+          "source": "St. Louis Post-Dispatch",
+          "title": "Bernadette Peters sets a standard for Jesse Eisenberg’s ‘The Debut’",
+          "url": "https://www.stltoday.com/life-entertainment/nation-world/movies-tv/article_d4f25c8b-3396-50b0-ad12-5d04d73b2fd4.html",
+          "published_at": "2027-01-02T17:30:00+00:00"
         },
         {
+          "source": "The Buffalo News",
+          "title": "Bernadette Peters sets a standard for Jesse Eisenberg’s ‘The Debut’",
+          "url": "https://buffalonews.com/life-entertainment/nation-world/movies-tv/article_e09ae41a-f733-593a-a485-eb6a945b0aea.html",
+          "published_at": "2027-01-02T17:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b482babaf8f94044",
+      "signature": "b482babaf8f94044",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Whole Earth Catalog founder, counterculture hero Stewart Brand dies at age 88",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2027-01-02T16:53:20+00:00",
+      "updated_at": "2027-01-02T17:37:37.583929+00:00",
+      "sources": [
+        {
+          "source": "Bangor Daily News",
+          "title": "Whole Earth Catalog founder, counterculture hero Stewart Brand dies at age 88",
+          "url": "https://www.bangordailynews.com/2027/01/02/nation/whole-earth-catalog-founder-counterculture-hero-stewart-brand-dies-at-age-88/",
+          "published_at": "2027-01-02T16:53:20+00:00"
+        },
+        {
+          "source": "Los Angeles Times",
+          "title": "Stewart Brand, visionary futurist whose 'Whole Earth Catalog' inspired a generation, dies",
+          "url": "https://www.latimes.com/california/story/2027-01-01/stewart-brand-noted-futurist-who-published-whole-earth-catalog-dies",
+          "published_at": "2027-01-02T03:31:17+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b8f4d2c9454cd7e6",
+      "signature": "b8f4d2c9454cd7e6",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Scientists discover new US mammal for first time in 80 years",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2027-01-02T16:30:00+00:00",
+      "updated_at": "2027-01-02T17:37:37.583945+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "Scientists discover new US mammal for first time in 80 years",
+          "url": "https://www.stltoday.com/news/nation-world/science/article_094d6db7-d8ac-56f2-88f9-ecb8f7d20651.html",
+          "published_at": "2027-01-02T16:30:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "Scientists discover new US mammal for first time in 80 years",
+          "url": "https://buffalonews.com/news/nation-world/science/article_b7ce8ef4-6cfe-569f-b0cd-7e487ba5aa93.html",
+          "published_at": "2027-01-02T16:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "5755d17a11dc6358",
+      "signature": "5755d17a11dc6358",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "U.S. and Israel target Iran’s leaders as Tehran’s retaliation kills at least 16 across the Gulf",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2027-01-02T16:27:38+00:00",
+      "updated_at": "2027-01-02T17:37:37.583961+00:00",
+      "sources": [
+        {
           "source": "The Philadelphia Inquirer",
-          "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
-          "url": "https://www.inquirer.com/wires/ap/california-extreme-storms-floods-mudslides-snow-rose-bowl-parade-game-postponed-20270101.html",
-          "published_at": "2027-01-01T20:59:47+00:00"
+          "title": "U.S. and Israel target Iran’s leaders as Tehran’s retaliation kills at least 16 across the Gulf",
+          "url": "https://www.inquirer.com/news/nation-world/iran-us-war-israel-retaliation-nuclear-chemical-biological-weapons-fentanyl-khamenei-trump-hegseth-rubio-moab-20270102.html",
+          "published_at": "2027-01-02T16:27:38+00:00"
+        },
+        {
+          "source": "Anchorage Daily News",
+          "title": "US, Israel target Iran’s leaders as Tehran’s retaliation kills at least 16 across the Gulf",
+          "url": "https://www.adn.com/nation-world/2027/01/01/us-israel-launch-new-joint-strikes-against-iran/",
+          "published_at": "2027-01-01T23:46:56+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d25d2295d50a16c5",
+      "signature": "d25d2295d50a16c5",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "Trump says massive US strikes on Iran aim to ‘demolish’ its threat",
+      "source_count": 2,
+      "regions": [
+        "アメリカ",
+        "世界"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2027-01-02T15:32:11+00:00",
+      "updated_at": "2027-01-02T17:37:37.583982+00:00",
+      "sources": [
+        {
+          "source": "Al Jazeera English",
+          "title": "Trump says massive US strikes on Iran aim to ‘demolish’ its threat",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/trump-says-massive-us-strikes-on-iran-aim-to-demolish-its-threat?traffic_source=rss",
+          "published_at": "2027-01-02T15:32:11+00:00"
+        },
+        {
+          "source": "Las Vegas Review-Journal",
+          "title": "Trump cites threat of chemical weapons in justifying new Iran strikes",
+          "url": "https://www.reviewjournal.com/news/nation-and-world/us-suggests-iran-was-weeks-from-having-material-to-arm-chemical-weapon-3934231/",
+          "published_at": "2027-01-02T03:35:05+00:00"
+        }
+      ]
+    },
+    {
+      "id": "51bf61a3909b5a5b",
+      "signature": "51bf61a3909b5a5b",
+      "labels": [
+        "複数社一致"
+      ],
+      "check_status": "rule",
+      "headline_ja": "",
+      "summary_ja": "",
+      "check": {
+        "agreed": [],
+        "discrepancies": [],
+        "unconfirmed": []
+      },
+      "title": "United States, Israel restart Iran war with massive strikes",
+      "source_count": 2,
+      "regions": [
+        "アメリカ"
+      ],
+      "countries": [],
+      "priority": false,
+      "latest_at": "2027-01-02T14:15:00+00:00",
+      "updated_at": "2027-01-02T17:37:37.584001+00:00",
+      "sources": [
+        {
+          "source": "St. Louis Post-Dispatch",
+          "title": "United States, Israel restart Iran war with massive strikes",
+          "url": "https://www.stltoday.com/news/nation-world/government-politics/article_68dca75c-accf-5e98-b7e3-d9f8b2c5a680.html",
+          "published_at": "2027-01-02T14:15:00+00:00"
+        },
+        {
+          "source": "The Buffalo News",
+          "title": "United States, Israel restart Iran war with massive strikes",
+          "url": "https://buffalonews.com/news/nation-world/government-politics/article_ae8462d5-1afd-5c89-9290-50f886d075c8.html",
+          "published_at": "2027-01-02T14:15:00+00:00"
         }
       ]
     },
@@ -960,7 +1093,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2027-01-01T22:20:53+00:00",
-      "updated_at": "2027-01-02T09:42:23.723892+00:00",
+      "updated_at": "2027-01-02T17:37:37.584018+00:00",
       "sources": [
         {
           "source": "BBC Middle East",
@@ -973,49 +1106,6 @@
           "title": "Israeli attacks in Gaza kill 14, including two children",
           "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss",
           "published_at": "2027-01-01T08:36:29+00:00"
-        }
-      ]
-    },
-    {
-      "id": "71d990a2e10f1348",
-      "signature": "71d990a2e10f1348",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "gemini",
-      "headline_ja": "「殺人への制作」登場人物の終身刑が退任間際のウィスコンシン州知事によって減刑される",
-      "summary_ja": "ウィスコンシン州知事が、Netflixのドキュメンタリー番組「殺人への制作」で取り上げられた人物の終身刑を減刑したと報じられている。これにより、ブレンダン・ダシーの仮釈放適格時期が前倒しされることになった。報道によれば、仮釈放の可能性が生じる時期は2048年から2036年に変更されるという。",
-      "check": {
-        "agreed": [
-          "「Making a Murderer」の主題となった人物の終身刑がウィスコンシン州知事によって減刑されたこと",
-          "減刑の結果、ブレンダン・ダシーの仮釈放の時期が早まり、最短で2036年になること"
-        ],
-        "discrepancies": [],
-        "unconfirmed": [
-          "知事による減刑の具体的な決定プロセスや背景事情の詳細"
-        ]
-      },
-      "title": "‘Making a Murderer’ subject gets life prison sentence commuted by lame-duck Wisconsin governor",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2027-01-01T20:15:34+00:00",
-      "updated_at": "2027-01-02T09:42:24.958019+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "‘Making a Murderer’ subject gets life prison sentence commuted by lame-duck Wisconsin governor",
-          "url": "https://www.adn.com/nation-world/2027/01/01/making-a-murderer-subject-gets-life-prison-sentence-commuted-by-lame-duck-wisconsin-governor/",
-          "published_at": "2027-01-01T20:15:34+00:00"
-        },
-        {
-          "source": "Bangor Daily News",
-          "title": "‘Making a Murderer’ subject gets life prison sentence commuted by lame-duck Wisconsin governor",
-          "url": "https://www.bangordailynews.com/2027/01/01/nation/making-a-murderer-subject-gets-life-prison-sentence-commuted-by-lame-duck-wisconsin-governor/",
-          "published_at": "2027-01-01T18:57:37+00:00"
         }
       ]
     },
@@ -1052,7 +1142,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2027-01-01T18:29:39+00:00",
-      "updated_at": "2027-01-02T09:42:25.834590+00:00",
+      "updated_at": "2027-01-02T17:37:37.584035+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1065,89 +1155,6 @@
           "title": "Rescues continue as 72 die in two avalanches in Indian-administered Kashmir",
           "url": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir?traffic_source=rss",
           "published_at": "2027-01-01T17:33:51+00:00"
-        }
-      ]
-    },
-    {
-      "id": "5ea929459dde7049",
-      "signature": "5ea929459dde7049",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "World welcomes 2027 with fireworks and hopes for peace",
-      "source_count": 2,
-      "regions": [
-        "アメリカ",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2027-01-01T18:06:00+00:00",
-      "updated_at": "2027-01-02T09:42:26.826135+00:00",
-      "sources": [
-        {
-          "source": "Honolulu Star-Advertiser",
-          "title": "World welcomes 2027 with fireworks and hopes for peace",
-          "url": "https://www.staradvertiser.com/2027/01/01/breaking-news/world-welcomes-2027-with-fireworks-and-hopes-for-peace/",
-          "published_at": "2027-01-01T18:06:00+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "Nigerian capital welcomes 2027 with first New Year fireworks",
-          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/nigerian-capital-welcomes-2027-with-first-new-year-fireworks?traffic_source=rss",
-          "published_at": "2027-01-01T07:08:24+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "World welcomes 2027 with fireworks, music and traditional ceremonies",
-          "url": "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies?traffic_source=rss",
-          "published_at": "2026-12-31T18:01:29+00:00"
-        }
-      ]
-    },
-    {
-      "id": "b55056f14f0490b8",
-      "signature": "b55056f14f0490b8",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "US intel agencies brief Congress but provide no evidence Cuba was planning an imminent drone attack",
-      "source_count": 2,
-      "regions": [
-        "アメリカ"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2027-01-01T17:46:07+00:00",
-      "updated_at": "2027-01-02T09:42:26.826175+00:00",
-      "sources": [
-        {
-          "source": "Anchorage Daily News",
-          "title": "US intel agencies brief Congress but provide no evidence Cuba was planning an imminent drone attack",
-          "url": "https://www.adn.com/nation-world/2027/01/01/us-intel-agencies-brief-congress-but-provide-no-evidence-cuba-was-planning-an-imminent-drone-attack/",
-          "published_at": "2027-01-01T17:46:07+00:00"
-        },
-        {
-          "source": "The Philadelphia Inquirer",
-          "title": "U.S. intel agencies brief Congress but provide no evidence Cuba was planning an imminent attack",
-          "url": "https://www.inquirer.com/news/nation-world/us-attack-cuba-intelligence-agencies-congress-drone-program-no-imminent-threat-20270101.html",
-          "published_at": "2027-01-01T17:14:20+00:00"
         }
       ]
     },
@@ -1181,7 +1188,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2027-01-01T10:08:20+00:00",
-      "updated_at": "2027-01-02T09:42:26.826197+00:00",
+      "updated_at": "2027-01-02T17:37:37.584051+00:00",
       "sources": [
         {
           "source": "BBC Latin America",
@@ -1219,7 +1226,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2027-01-01T00:17:15+00:00",
-      "updated_at": "2027-01-02T09:42:26.826220+00:00",
+      "updated_at": "2027-01-02T17:37:37.584067+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1258,7 +1265,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-31T21:17:56+00:00",
-      "updated_at": "2027-01-02T09:42:26.826256+00:00",
+      "updated_at": "2027-01-02T17:37:37.584112+00:00",
       "sources": [
         {
           "source": "Al Jazeera English",
@@ -1315,7 +1322,7 @@
       "countries": [],
       "priority": false,
       "latest_at": "2026-12-31T17:53:40+00:00",
-      "updated_at": "2027-01-02T09:42:26.826282+00:00",
+      "updated_at": "2027-01-02T17:37:37.584141+00:00",
       "sources": [
         {
           "source": "BBC Asia",
@@ -1334,123 +1341,6 @@
           "title": "Dozens feared dead as avalanche hits India-administered Kashmir’s village",
           "url": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir?traffic_source=rss",
           "published_at": "2026-12-31T07:46:48+00:00"
-        }
-      ]
-    },
-    {
-      "id": "1224acca89b02ec9",
-      "signature": "1224acca89b02ec9",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Flydubai co-pilot to stand trial in UAE on hijacking and terrorism charges",
-      "source_count": 2,
-      "regions": [
-        "世界",
-        "中東"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-30T12:21:22+00:00",
-      "updated_at": "2027-01-02T09:42:26.826301+00:00",
-      "sources": [
-        {
-          "source": "BBC Middle East",
-          "title": "Flydubai co-pilot to stand trial in UAE on hijacking and terrorism charges",
-          "url": "https://www.bbc.co.uk/news/articles/ckwyydy89njyo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-30T12:21:22+00:00"
-        },
-        {
-          "source": "Al Jazeera English",
-          "title": "UAE orders trial of flydubai co-pilot for attempted murder and hijacking",
-          "url": "https://www.aljazeera.com/news/2026/12/30/uae-orders-trial-of-flydubai-co-pilot-for-attempted-murder-and-hijacking?traffic_source=rss",
-          "published_at": "2026-12-30T11:51:06+00:00"
-        }
-      ]
-    },
-    {
-      "id": "e6126d36da80724e",
-      "signature": "e6126d36da80724e",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "What reasons are US leaders giving for Cuba strikes?",
-      "source_count": 2,
-      "regions": [
-        "ヨーロッパ",
-        "中南米"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-30T11:43:44+00:00",
-      "updated_at": "2027-01-02T09:42:26.826319+00:00",
-      "sources": [
-        {
-          "source": "BBC Latin America",
-          "title": "What reasons are US leaders giving for Cuba strikes?",
-          "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-30T11:43:44+00:00"
-        },
-        {
-          "source": "BBC Europe",
-          "title": "What Russia thinks of US strikes on Cuba",
-          "url": "https://www.bbc.co.uk/news/videos/c6744epz0vk0o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-28T15:26:43+00:00"
-        }
-      ]
-    },
-    {
-      "id": "a089b7eeecb9cbfb",
-      "signature": "a089b7eeecb9cbfb",
-      "labels": [
-        "複数社一致"
-      ],
-      "check_status": "rule",
-      "headline_ja": "",
-      "summary_ja": "",
-      "check": {
-        "agreed": [],
-        "discrepancies": [],
-        "unconfirmed": []
-      },
-      "title": "Bangladesh launches security crackdown after Sheikh Hasina’s failed return",
-      "source_count": 2,
-      "regions": [
-        "アジア",
-        "世界"
-      ],
-      "countries": [],
-      "priority": false,
-      "latest_at": "2026-12-30T10:53:25+00:00",
-      "updated_at": "2027-01-02T09:42:26.826339+00:00",
-      "sources": [
-        {
-          "source": "Al Jazeera English",
-          "title": "Bangladesh launches security crackdown after Sheikh Hasina’s failed return",
-          "url": "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return?traffic_source=rss",
-          "published_at": "2026-12-30T10:53:25+00:00"
-        },
-        {
-          "source": "BBC Asia",
-          "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-          "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-28T10:58:53+00:00"
         }
       ]
     }
